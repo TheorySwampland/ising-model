@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第四十三批：含环块的实际正时间似然质量（2026-10-12）
+
+[报告](output/batch-43.md) · [报告核对](work/review-batch-43.md) · [来源](input/batch43-source.json) · [第 42 批收据](input/batch42-publication-receipt.json)。原题仍 OPEN。
+
+- [FCM 联合支付](work/finite-cycle-mass-curl-payment.md)：保留原质量与负 score 项，证明 \(\mathcal L'\le-\mathcal M+6t\Xi_t\mathcal L\)、\(\mathcal R_{\rm curl}\le-\mathcal M+8t\Xi_t\mathcal L\)，充分条件仅使用初始谱和原速率。
+- 等正完整来源、原全局 \(q=w/\max F\) 下，最大连通块 \(n_*\) 给出 MC9 的 \(t\rho\le[4(n_*+1)]^{-1}\) 和 \(\mathcal L\le1\) 且非增的 \(t\rho\le(3n_*+4)^{-1}\)。原 \(\Pi_0\) 的 \(T_{0,b}/T_0\) 块权重和全部实际 pair normalizer 保留，块数可任意有限，块内可含环。
+- [完整独审](work/review-finite-cycle-mass-curl-payment.md)与[作者接收](input/batch43-finite-cycle-author-acceptance.md)闭合一张新 FCM 票。复制整体断开模型时区分内部连通块权重；fixed-R 的未付内容只指本结果尚未提供 moving tensor 的统一上界传递。
+- 最大连通块增长、原异质来源和移动 Hessian 仍是缺口；原已证 fixed-R passage、相对下界及第 42 批零场成果保持。归档的普通浮点小图检查不作定理证据。
+
 ### 第四十二批：原完整来源八阶界与 Taylor 路线边界（2026-10-12）
 
 [报告](output/batch-42.md) · [报告核对](work/review-batch-42.md) · [来源](input/batch42-source.json) · [第 41 批收据](input/batch41-publication-receipt.json)。原题仍 OPEN。

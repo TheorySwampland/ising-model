@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十二批，2026-10-12
+## 当前接续记录：第四十三批，2026-10-12
+
+[报告](output/batch-43.md) · [报告核对](work/review-batch-43.md) · [来源](input/batch43-source.json) · [第 42 批真实发布收据](input/batch42-publication-receipt.json)。原题仍 OPEN，unit 和全部原目标保持。
+
+[FCM](work/finite-cycle-mass-curl-payment.md)及其[完整独审](work/review-finite-cycle-mass-curl-payment.md)支付原固定矩阵标记的正时间质量—旋度：完整等正来源、原全局速率、最大正耦合连通块大小 \(n_*\) 时，\(t\rho\le[4(n_*+1)]^{-1}\) 保证原 MC9，\(t\rho\le(3n_*+4)^{-1}\) 保证原似然质量 \(\mathcal L\) 非增且 \(\le1\)。允许真实的环和任意有限块数，保留原 \(\Pi_0\)、每个 pair 质量以及同一实际输出。
+
+一般有限部分给出 \(\mathcal L'\le-\mathcal M+6t\Xi_t\mathcal L\)、\(\mathcal R_{\rm curl}\le-\mathcal M+8t\Xi_t\mathcal L\)。块结论按原 \(\theta_b=T_{0,b}/T_0\) 回到完整图，不在块内重调率；复制已断开的整体模型时，内部块权重仍须保留。[作者全文接收](input/batch43-finite-cycle-author-acceptance.md)收受这一澄清和 fixed-R 范围说明，一张 FCM 非作者票，作者侧接收与报告核对不增票。
+
+区间仍依赖最大连通块大小。原三维增长连通图、异质高斯全来源和从初始矩阵到实际 moving Hessian 的统一上界未付；此前完整 fixed-R passage 与原相对下界保持。有限浮点诊断仅归档，不作证明。
+
+## 历史接续记录：第四十二批，2026-10-12
 
 [报告](output/batch-42.md) · [报告核对](work/review-batch-42.md) · [来源](input/batch42-source.json) · [第 41 批真实发布收据](input/batch41-publication-receipt.json)。原题仍 OPEN，unit 和完整原目标保持。
 

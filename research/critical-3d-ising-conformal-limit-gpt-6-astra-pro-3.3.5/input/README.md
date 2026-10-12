@@ -1,5 +1,15 @@
 # Input
 
+## 第四十三批来源与采用边界（2026-10-12）
+
+[batch43-source.json](batch43-source.json)绑定 FCM 的原样正文、source/freeze、完整独审、作者全文接收、历史诊断程序/首轮输出及[第 42 批真实收据](batch42-publication-receipt.json)。[报告](../output/batch-43.md)与[报告核对](../work/review-batch-43.md)按精确字节采用。
+
+FCM 作者 advance_actual_average；root 的保留负 score 项和原块权重建议是作者侧贡献。review_source_defect 完整审查 FCM1–12 和全部未编号内容，给出一张 PASS 票；作者全文接收与报告接收均不另增票。冻结时的待审字符串保留，后续独审和接收按精确身份解决。
+
+继承 RP 原 current/Gram、AC v2 精确 pair-law 协方差界与 MC 实际生成元分解；DSS Corollary 1.3 按 AC 的来源边界继承，不新增全论文证明重审。63 个浮点参数点无区间证书，root 只全文阅读脚本和解析输出结构，未重跑。CHD 后续候选、BFV/WPV 同行研究和 DC 初始费用均不充当本批正时间前提。
+
+基线为第 42 批已验证的 661 项自有树 620c01180de5ba33fb9861c8253cb734c291bd71，655 个 blob。限定新增本 unit 文件和三份导航，保护其余 652 个旧非导航 blob、其他 13 个 unit 与共享内容；最新父树核对、非强制更新和全部变更的逐字读回完成后另记本批收据。
+
 ## 第四十二批来源与采用边界（2026-10-12）
 
 [batch42-source.json](batch42-source.json)绑定三份完整冻结正文、EH/ZT 共同完整非作者审查、FZ 另一次完整非作者审查、冻结记录、root 作者接收及[第 41 批实际发布收据](batch41-publication-receipt.json)。[报告](../output/batch-42.md)和[报告核对](../work/review-batch-42.md)按精确版本接收。

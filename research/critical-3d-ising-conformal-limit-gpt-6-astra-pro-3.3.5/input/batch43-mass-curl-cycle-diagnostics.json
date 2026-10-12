@@ -1,0 +1,2008 @@
+{
+  "status": "Exploratory floating-point product-quadrature diagnostics only; no theorem or certified sign.",
+  "author": "/root/advance_actual_average",
+  "date": "2026-10-12",
+  "cases": [
+    {
+      "label": "independent3",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.5,
+          0.2
+        ],
+        "rates": [
+          1.0,
+          0.5,
+          0.2
+        ],
+        "rho": 1.0,
+        "T0": 4.12628,
+        "Q_probability_error": 0.0,
+        "initial_tensor_identity_error": 1.1102230246251565e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 1.0,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.9120100561477381,
+          "mass_payment": 1.7228867340581921,
+          "full_gradient": 0.143561057221495,
+          "half_curl_square": 7.53972846461781e-33,
+          "four_J": 0.14356105722149456,
+          "R_curl": -1.7228867340581921,
+          "L_prime": -1.5793256768366972,
+          "curl_over_mass": 4.376218305923266e-33,
+          "MC8_contraction_cap": 0.22800251403693453,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 1.0,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.7791034891255474,
+          "mass_payment": 1.3965555775490848,
+          "full_gradient": 0.26949995731593546,
+          "half_curl_square": 9.582907074879738e-33,
+          "four_J": 0.2694999573159339,
+          "R_curl": -1.3965555775490848,
+          "L_prime": -1.1270556202331492,
+          "curl_over_mass": 6.861815762246617e-33,
+          "MC8_contraction_cap": 1.168655233688321,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 1.0,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.6891644424901076,
+          "mass_payment": 1.1984177921250083,
+          "full_gradient": 0.3097230557175512,
+          "half_curl_square": 8.473297121153256e-33,
+          "four_J": 0.3097230557175507,
+          "R_curl": -1.1984177921250083,
+          "L_prime": -0.8886947364074571,
+          "curl_over_mass": 7.070403307454732e-33,
+          "MC8_contraction_cap": 16.539946619762567,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "triangle_J0.1_w[1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.1,
+            0.1
+          ],
+          [
+            0.1,
+            0.0,
+            0.1
+          ],
+          [
+            0.1,
+            0.1,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.8203535659946318,
+          0.8203535659946318,
+          0.8203535659946318
+        ],
+        "rho": 1.0000000000000002,
+        "T0": 10.569505540816625,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 4.440892098500626e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 1.0000000000000002,
+          "actual_density_integral": 1.0,
+          "L": 0.9081962800561615,
+          "mass_payment": 1.7697646993056328,
+          "full_gradient": 0.11070107513952847,
+          "half_curl_square": 0.0035363860630298035,
+          "four_J": 0.10716468907649852,
+          "R_curl": -1.766228313242603,
+          "L_prime": -1.6590636241661043,
+          "curl_over_mass": 0.0019982238680754027,
+          "MC8_contraction_cap": 0.2270490700140405,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 1.0000000000000002,
+          "actual_density_integral": 1.0,
+          "L": 0.7678486075146704,
+          "mass_payment": 1.4039263867120626,
+          "full_gradient": 0.2108750869758462,
+          "half_curl_square": 0.006026066214521465,
+          "four_J": 0.20484902076132497,
+          "R_curl": -1.397900320497541,
+          "L_prime": -1.1930512997362164,
+          "curl_over_mass": 0.0042922950031833666,
+          "MC8_contraction_cap": 1.1517729112720063,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 1.0000000000000002,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.672771255158337,
+          "mass_payment": 1.180112797780729,
+          "full_gradient": 0.24300507691350862,
+          "half_curl_square": 0.006457506370079181,
+          "four_J": 0.2365475705434289,
+          "R_curl": -1.17365529141065,
+          "L_prime": -0.9371077208672205,
+          "curl_over_mass": 0.005471939955420277,
+          "MC8_contraction_cap": 16.14651012380017,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "triangle_J0.1_w[1, 0.2, 0.01]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.1,
+            0.1
+          ],
+          [
+            0.1,
+            0.0,
+            0.1
+          ],
+          [
+            0.1,
+            0.1,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.2,
+          0.01
+        ],
+        "rates": [
+          0.9775232292453864,
+          0.19550464584907729,
+          0.009775232292453863
+        ],
+        "rho": 0.980566233808675,
+        "T0": 3.9430425013485864,
+        "Q_probability_error": 1.1102230246251565e-16,
+        "initial_tensor_identity_error": 2.220446049250313e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.980566233808675,
+          "actual_density_integral": 1.0,
+          "L": 0.9119292235798934,
+          "mass_payment": 1.7240959259157325,
+          "full_gradient": 0.14158400100154278,
+          "half_curl_square": 3.222294205257819e-05,
+          "four_J": 0.14155177805949,
+          "R_curl": -1.7240637029736798,
+          "L_prime": -1.5825119249141897,
+          "curl_over_mass": 1.8689761728578627e-05,
+          "MC8_contraction_cap": 0.2181474420087562,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.980566233808675,
+          "actual_density_integral": 1.0,
+          "L": 0.7785952686089691,
+          "mass_payment": 1.3985886225175284,
+          "full_gradient": 0.26681624890742955,
+          "half_curl_square": 6.73182470295416e-05,
+          "four_J": 0.2667489306603998,
+          "R_curl": -1.398521304270499,
+          "L_prime": -1.1317723736100989,
+          "curl_over_mass": 4.813298631613737e-05,
+          "MC8_contraction_cap": 1.0911336139776657,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.980566233808675,
+          "actual_density_integral": 1.0,
+          "L": 0.6882412411440295,
+          "mass_payment": 1.200287158773016,
+          "full_gradient": 0.30718360453146865,
+          "half_curl_square": 8.363662702171162e-05,
+          "four_J": 0.30709996790444605,
+          "R_curl": -1.2002035221459941,
+          "L_prime": -0.8931035542415473,
+          "curl_over_mass": 6.968051470883726e-05,
+          "MC8_contraction_cap": 10.830544079733615,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "triangle_J0.4_w[1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.4,
+            0.4
+          ],
+          [
+            0.4,
+            0.0,
+            0.4
+          ],
+          [
+            0.4,
+            0.4,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.5014807770832045,
+          0.5014807770832045,
+          0.5014807770832045
+        ],
+        "rho": 0.9999999999999998,
+        "T0": 16.600796218396535,
+        "Q_probability_error": 0.0,
+        "initial_tensor_identity_error": 2.220446049250313e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999998,
+          "actual_density_integral": 1.0,
+          "L": 0.903081349415832,
+          "mass_payment": 1.862329609114125,
+          "full_gradient": 0.11119706004634701,
+          "half_curl_square": 0.005302606170116597,
+          "four_J": 0.10589445387623038,
+          "R_curl": -1.8570270029440084,
+          "L_prime": -1.751132549067778,
+          "curl_over_mass": 0.0028472973549719515,
+          "MC8_contraction_cap": 0.22577033735395788,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999998,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.754929647956431,
+          "mass_payment": 1.463849760364364,
+          "full_gradient": 0.20433286149582736,
+          "half_curl_square": 0.010238933077836396,
+          "four_J": 0.19409392841799045,
+          "R_curl": -1.4536108272865278,
+          "L_prime": -1.2595168988685368,
+          "curl_over_mass": 0.006994524544163496,
+          "MC8_contraction_cap": 1.1323944719346457,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999998,
+          "actual_density_integral": 1.0,
+          "L": 0.6545806973649411,
+          "mass_payment": 1.2175916457407108,
+          "full_gradient": 0.22903924905904838,
+          "half_curl_square": 0.012091939476907362,
+          "four_J": 0.21694730958214098,
+          "R_curl": -1.2054997062638033,
+          "L_prime": -0.9885523966816624,
+          "curl_over_mass": 0.009931030258959556,
+          "MC8_contraction_cap": 15.709936736758475,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "triangle_J0.4_w[1, 0.2, 0.01]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.4,
+            0.4
+          ],
+          [
+            0.4,
+            0.0,
+            0.4
+          ],
+          [
+            0.4,
+            0.4,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.2,
+          0.01
+        ],
+        "rates": [
+          0.9054855044856671,
+          0.18109710089713343,
+          0.009054855044856671
+        ],
+        "rho": 0.9601401658322788,
+        "T0": 4.24449360883264,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 2.220446049250313e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9601401658322788,
+          "actual_density_integral": 1.0,
+          "L": 0.9129372979743556,
+          "mass_payment": 1.7028591827158008,
+          "full_gradient": 0.13451971764127002,
+          "half_curl_square": 0.000251883512923947,
+          "four_J": 0.1342678341283461,
+          "R_curl": -1.702607299202877,
+          "L_prime": -1.5683394650745308,
+          "curl_over_mass": 0.00014791799314975136,
+          "MC8_contraction_cap": 0.20832621786879918,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9601401658322788,
+          "actual_density_integral": 1.0,
+          "L": 0.780385193886151,
+          "mass_payment": 1.3831141859294764,
+          "full_gradient": 0.25487559462583664,
+          "half_curl_square": 0.0005361515812838405,
+          "four_J": 0.25433944304455214,
+          "R_curl": -1.3825780343481926,
+          "L_prime": -1.12823859130364,
+          "curl_over_mass": 0.00038764086634216497,
+          "MC8_contraction_cap": 1.0182392665821585,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9601401658322788,
+          "actual_density_integral": 1.0,
+          "L": 0.6901782935294493,
+          "mass_payment": 1.1869859892210484,
+          "full_gradient": 0.29412518260078735,
+          "half_curl_square": 0.00068122004936687,
+          "four_J": 0.29344396255141997,
+          "R_curl": -1.1863047691716815,
+          "L_prime": -0.892860806620261,
+          "curl_over_mass": 0.000573907405439483,
+          "MC8_contraction_cap": 7.8042607255455865,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "triangle_J1.0_w[1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.349515108053645,
+          0.349515108053645,
+          0.349515108053645
+        ],
+        "rho": 0.9999999999999996,
+        "T0": 32.900762855668184,
+        "Q_probability_error": 0.0,
+        "initial_tensor_identity_error": 2.220446049250313e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999996,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.90961462512569,
+          "mass_payment": 1.7651536690777858,
+          "full_gradient": 0.1420673871019523,
+          "half_curl_square": 7.797555916304284e-05,
+          "four_J": 0.1419894115427891,
+          "R_curl": -1.7650756935186227,
+          "L_prime": -1.6230862819758336,
+          "curl_over_mass": 4.417494098617578e-05,
+          "MC8_contraction_cap": 0.22740365628142234,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999996,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.7729813501245532,
+          "mass_payment": 1.4236495376626268,
+          "full_gradient": 0.26488632766398634,
+          "half_curl_square": 0.00016698680391587995,
+          "four_J": 0.2647193408600707,
+          "R_curl": -1.423482550858711,
+          "L_prime": -1.1587632099986405,
+          "curl_over_mass": 0.00011729488156898633,
+          "MC8_contraction_cap": 1.1594720251868278,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999996,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.6805327616612797,
+          "mass_payment": 1.2155634761336613,
+          "full_gradient": 0.3023936953266749,
+          "half_curl_square": 0.00021916396969798307,
+          "four_J": 0.30217453135697747,
+          "R_curl": -1.2153443121639633,
+          "L_prime": -0.9131697808069864,
+          "curl_over_mass": 0.00018029825179930313,
+          "MC8_contraction_cap": 16.332786279870504,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "triangle_J1.0_w[1, 0.2, 0.01]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.2,
+          0.01
+        ],
+        "rates": [
+          0.8365287348839417,
+          0.16730574697678835,
+          0.008365287348839418
+        ],
+        "rho": 0.9921693817665027,
+        "T0": 5.546948619002359,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 2.220446049250313e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9921693817665027,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.9110802408842872,
+          "mass_payment": 1.7401191237778293,
+          "full_gradient": 0.14382304922614822,
+          "half_curl_square": 1.4923602624869501e-05,
+          "four_J": 0.14380812562352346,
+          "R_curl": -1.7401042001752045,
+          "L_prime": -1.596296074551681,
+          "curl_over_mass": 8.576195974715855e-06,
+          "MC8_contraction_cap": 0.2237787844275423,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9921693817665027,
+          "actual_density_integral": 1.0000000000000004,
+          "L": 0.7767438093243354,
+          "mass_payment": 1.4089681801535459,
+          "full_gradient": 0.269924193328353,
+          "half_curl_square": 3.3100665673012506e-05,
+          "four_J": 0.26989109266267935,
+          "R_curl": -1.4089350794878728,
+          "L_prime": -1.139043986825193,
+          "curl_over_mass": 2.3492841172186923e-05,
+          "MC8_contraction_cap": 1.1336245331132968,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9921693817665027,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.6858685257376479,
+          "mass_payment": 1.2076262700449805,
+          "full_gradient": 0.3099321916928628,
+          "half_curl_square": 4.431792069283306e-05,
+          "four_J": 0.30988787377216986,
+          "R_curl": -1.2075819521242876,
+          "L_prime": -0.8976940783521177,
+          "curl_over_mass": 3.669837415112074e-05,
+          "MC8_contraction_cap": 13.640526635309365,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "triangle_J2.0_w[1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            0.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.3336314889958859,
+          0.3336314889958859,
+          0.3336314889958859
+        ],
+        "rho": 0.9999999999999997,
+        "T0": 35.93924818403704,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 6.661338147750939e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999997,
+          "actual_density_integral": 1.0000000000000004,
+          "L": 0.9106906159504683,
+          "mass_payment": 1.7483569360079863,
+          "full_gradient": 0.14667574265745623,
+          "half_curl_square": 2.638453873094668e-08,
+          "four_J": 0.14667571627291712,
+          "R_curl": -1.7483569096234475,
+          "L_prime": -1.60168119335053,
+          "curl_over_mass": 1.5091048165021928e-08,
+          "MC8_contraction_cap": 0.22767265398761694,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999997,
+          "actual_density_integral": 1.0000000000000004,
+          "L": 0.7760715487649905,
+          "mass_payment": 1.4149329517005889,
+          "full_gradient": 0.2747948683657297,
+          "half_curl_square": 5.723160851049148e-08,
+          "four_J": 0.27479481113412163,
+          "R_curl": -1.4149328944689803,
+          "L_prime": -1.140138083334859,
+          "curl_over_mass": 4.044828303822141e-08,
+          "MC8_contraction_cap": 1.1641073231474843,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9999999999999997,
+          "actual_density_integral": 1.0000000000000007,
+          "L": 0.6851677400521857,
+          "mass_payment": 1.2127725028069956,
+          "full_gradient": 0.3153346688093303,
+          "half_curl_square": 7.632571564521746e-08,
+          "four_J": 0.31533459248361445,
+          "R_curl": -1.2127724264812798,
+          "L_prime": -0.8974378339976652,
+          "curl_over_mass": 6.293489955334532e-08,
+          "MC8_contraction_cap": 16.444025761252295,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "triangle_J2.0_w[1, 0.2, 0.01]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            0.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.2,
+          0.01
+        ],
+        "rates": [
+          0.8266385976443424,
+          0.16532771952886852,
+          0.008266385976443425
+        ],
+        "rho": 0.9998445223611396,
+        "T0": 5.8501530182733,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 4.440892098500626e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9998445223611396,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.9107180599751107,
+          "mass_payment": 1.7478855150103276,
+          "full_gradient": 0.14670428087875167,
+          "half_curl_square": 6.163052533405586e-09,
+          "four_J": 0.14670427471569905,
+          "R_curl": -1.7478855088472751,
+          "L_prime": -1.6011812341315759,
+          "curl_over_mass": 3.5260046956617585e-09,
+          "MC8_contraction_cap": 0.227599875677907,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9998445223611396,
+          "actual_density_integral": 1.0000000000000002,
+          "L": 0.7761417864385568,
+          "mass_payment": 1.414653436988277,
+          "full_gradient": 0.27488294712807754,
+          "half_curl_square": 1.3783627721674855e-08,
+          "four_J": 0.27488293334444996,
+          "R_curl": -1.4146534232046493,
+          "L_prime": -1.1397704898601995,
+          "curl_over_mass": 9.74346604000728e-09,
+          "MC8_contraction_cap": 1.16357932387471,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 20,
+          "quadrature_points": 8000,
+          "rho": 0.9998445223611396,
+          "actual_density_integral": 1.0000000000000004,
+          "L": 0.6852673992190289,
+          "mass_payment": 1.2126178146109816,
+          "full_gradient": 0.31547071100889296,
+          "half_curl_square": 1.866660052536921e-08,
+          "four_J": 0.3154706923422916,
+          "R_curl": -1.2126177959443811,
+          "L_prime": -0.8971471036020886,
+          "curl_over_mass": 1.5393638705000897e-08,
+          "MC8_contraction_cap": 16.380181830591344,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "square_J0.2_w[1, 1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.2,
+            0.0,
+            0.2
+          ],
+          [
+            0.2,
+            0.0,
+            0.2,
+            0.0
+          ],
+          [
+            0.0,
+            0.2,
+            0.0,
+            0.2
+          ],
+          [
+            0.2,
+            0.0,
+            0.2,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.6723577599016929,
+          0.6723577599016929,
+          0.6723577599016929,
+          0.6723577599016929
+        ],
+        "rho": 1.0,
+        "T0": 13.845068866315819,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 8.881784197001252e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.905037597748606,
+          "mass_payment": 1.8144514782697696,
+          "full_gradient": 0.09343024224191339,
+          "half_curl_square": 0.007289772864009595,
+          "four_J": 0.08614046937790373,
+          "R_curl": -1.80716170540576,
+          "L_prime": -1.7210212360278563,
+          "curl_over_mass": 0.004017617969570065,
+          "MC8_contraction_cap": 0.2262593994371515,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.7591692764116034,
+          "mass_payment": 1.4183818618278017,
+          "full_gradient": 0.17775480291542622,
+          "half_curl_square": 0.012872862095737661,
+          "four_J": 0.16488194081968877,
+          "R_curl": -1.405508999732064,
+          "L_prime": -1.2406270589123753,
+          "curl_over_mass": 0.009075737953352711,
+          "MC8_contraction_cap": 1.1387539146174048,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.6604218887556951,
+          "mass_payment": 1.1752124672908255,
+          "full_gradient": 0.2037656393886843,
+          "half_curl_square": 0.01409945191699401,
+          "four_J": 0.18966618747169023,
+          "R_curl": -1.1611130153738316,
+          "L_prime": -0.9714468279021412,
+          "curl_over_mass": 0.011997364144287,
+          "MC8_contraction_cap": 15.850125330136668,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "square_J0.2_w[1, 0.3, 0.03, 0.002]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.2,
+            0.0,
+            0.2
+          ],
+          [
+            0.2,
+            0.0,
+            0.2,
+            0.0
+          ],
+          [
+            0.0,
+            0.2,
+            0.0,
+            0.2
+          ],
+          [
+            0.2,
+            0.0,
+            0.2,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.3,
+          0.03,
+          0.002
+        ],
+        "rates": [
+          0.939699920894921,
+          0.2819099762684763,
+          0.028190997626847628,
+          0.0018793998417898422
+        ],
+        "rho": 0.9565058852533938,
+        "T0": 3.9373189112327593,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 3.2612801348363973e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9565058852533938,
+          "actual_density_integral": 0.9999999999999998,
+          "L": 0.9130405255432937,
+          "mass_payment": 1.7007139175515615,
+          "full_gradient": 0.13396001645145614,
+          "half_curl_square": 0.0003182635005763243,
+          "four_J": 0.13364175295087968,
+          "R_curl": -1.7003956540509853,
+          "L_prime": -1.5667539011001055,
+          "curl_over_mass": 0.00018713523614513218,
+          "MC8_contraction_cap": 0.20658963671988684,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9565058852533938,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.7805996673825522,
+          "mass_payment": 1.3815242049793293,
+          "full_gradient": 0.2540979254267583,
+          "half_curl_square": 0.000643107098485898,
+          "four_J": 0.25345481832827194,
+          "R_curl": -1.3808810978808435,
+          "L_prime": -1.127426279552571,
+          "curl_over_mass": 0.00046550548746666394,
+          "MC8_contraction_cap": 1.005650259959444,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9565058852533938,
+          "actual_density_integral": 0.9999999999999998,
+          "L": 0.6904544094481434,
+          "mass_payment": 1.1857052336105514,
+          "full_gradient": 0.29348291665890397,
+          "half_curl_square": 0.0007788071527603603,
+          "four_J": 0.29270410950614395,
+          "R_curl": -1.184926426457791,
+          "L_prime": -0.8922223169516474,
+          "curl_over_mass": 0.0006568303239995329,
+          "MC8_contraction_cap": 7.417723877082451,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "square_J0.7_w[1, 1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.7,
+            0.0,
+            0.7
+          ],
+          [
+            0.7,
+            0.0,
+            0.7,
+            0.0
+          ],
+          [
+            0.0,
+            0.7,
+            0.0,
+            0.7
+          ],
+          [
+            0.7,
+            0.0,
+            0.7,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.3225266915551732,
+          0.3225266915551732,
+          0.3225266915551732,
+          0.3225266915551732
+        ],
+        "rho": 1.0000000000000004,
+        "T0": 39.43111511610883,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 3.3306690738754696e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000004,
+          "actual_density_integral": 1.0,
+          "L": 0.9051160385552046,
+          "mass_payment": 1.83470103082697,
+          "full_gradient": 0.12329231619826093,
+          "half_curl_square": 0.0016170389880642046,
+          "four_J": 0.12167527721019668,
+          "R_curl": -1.8330839918389057,
+          "L_prime": -1.7114087146287091,
+          "curl_over_mass": 0.0008813637540364509,
+          "MC8_contraction_cap": 0.22627900963880135,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000004,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.7603992063545121,
+          "mass_payment": 1.4573543927190646,
+          "full_gradient": 0.22615169099643187,
+          "half_curl_square": 0.0032969899978227747,
+          "four_J": 0.2228547009986088,
+          "R_curl": -1.4540574027212418,
+          "L_prime": -1.2312027017226328,
+          "curl_over_mass": 0.002262311771450047,
+          "MC8_contraction_cap": 1.1405988095317696,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000004,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.6621203665640761,
+          "mass_payment": 1.224197049297189,
+          "full_gradient": 0.25364428589329124,
+          "half_curl_square": 0.004100097252999153,
+          "four_J": 0.24954418864029204,
+          "R_curl": -1.2200969520441898,
+          "L_prime": -0.9705527634038977,
+          "curl_over_mass": 0.0033492134745407346,
+          "MC8_contraction_cap": 15.890888797538004,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "square_J0.7_w[1, 0.3, 0.03, 0.002]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.7,
+            0.0,
+            0.7
+          ],
+          [
+            0.7,
+            0.0,
+            0.7,
+            0.0
+          ],
+          [
+            0.0,
+            0.7,
+            0.0,
+            0.7
+          ],
+          [
+            0.7,
+            0.0,
+            0.7,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.3,
+          0.03,
+          0.002
+        ],
+        "rates": [
+          0.8069786894322527,
+          0.2420936068296758,
+          0.024209360682967578,
+          0.0016139573788645054
+        ],
+        "rho": 0.9653308585472647,
+        "T0": 5.357555450943023,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 2.220446049250313e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9653308585472647,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.9120583761688329,
+          "mass_payment": 1.7176118521515702,
+          "full_gradient": 0.13303554088627292,
+          "half_curl_square": 0.00037840855528358647,
+          "four_J": 0.13265713233098922,
+          "R_curl": -1.7172334435962866,
+          "L_prime": -1.5845763112652973,
+          "curl_over_mass": 0.00022031086639834964,
+          "MC8_contraction_cap": 0.21065272830264906,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9653308585472647,
+          "actual_density_integral": 0.9999999999999998,
+          "L": 0.7781020344703352,
+          "mass_payment": 1.3914387816510678,
+          "full_gradient": 0.2510931962982049,
+          "half_curl_square": 0.0008052779005908591,
+          "four_J": 0.250287918397614,
+          "R_curl": -1.390633503750477,
+          "L_prime": -1.140345585352863,
+          "curl_over_mass": 0.000578737570930231,
+          "MC8_contraction_cap": 1.0338628176830054,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9653308585472647,
+          "actual_density_integral": 0.9999999999999998,
+          "L": 0.6869316745250403,
+          "mass_payment": 1.1910646677117198,
+          "full_gradient": 0.288778335036542,
+          "half_curl_square": 0.001033678342644955,
+          "four_J": 0.2877446566938972,
+          "R_curl": -1.1900309893690748,
+          "L_prime": -0.9022863326751778,
+          "curl_over_mass": 0.0008678608061062408,
+          "MC8_contraction_cap": 8.38566702315666,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "square_J1.5_w[1, 1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            1.5,
+            0.0,
+            1.5
+          ],
+          [
+            1.5,
+            0.0,
+            1.5,
+            0.0
+          ],
+          [
+            0.0,
+            1.5,
+            0.0,
+            1.5
+          ],
+          [
+            1.5,
+            0.0,
+            1.5,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.2530923112008014,
+          0.2530923112008014,
+          0.2530923112008014,
+          0.2530923112008014
+        ],
+        "rho": 1.0000000000000002,
+        "T0": 62.558475984506615,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 2.220446049250313e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000002,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.9104393074912454,
+          "mass_payment": 1.7522898448601292,
+          "full_gradient": 0.14560223710244727,
+          "half_curl_square": 3.4626358924856754e-06,
+          "four_J": 0.1455987744665548,
+          "R_curl": -1.7522863822242367,
+          "L_prime": -1.606687607757682,
+          "curl_over_mass": 1.976063436447107e-06,
+          "MC8_contraction_cap": 0.22760982687281148,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000002,
+          "actual_density_integral": 1.0,
+          "L": 0.7753474219504153,
+          "mass_payment": 1.4169982436394604,
+          "full_gradient": 0.2724689740081004,
+          "half_curl_square": 7.472353834390826e-06,
+          "four_J": 0.2724615016542659,
+          "R_curl": -1.416990771285626,
+          "L_prime": -1.14452926963136,
+          "curl_over_mass": 5.273368451889263e-06,
+          "MC8_contraction_cap": 1.1630211329256237,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000002,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.6840777277658718,
+          "mass_payment": 1.2134585056996205,
+          "full_gradient": 0.3122747037266565,
+          "half_curl_square": 9.896413113130924e-06,
+          "four_J": 0.3122648073135433,
+          "R_curl": -1.2134486092865073,
+          "L_prime": -0.9011838019729641,
+          "curl_over_mass": 8.155543075142186e-06,
+          "MC8_contraction_cap": 16.417865466381006,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "square_J1.5_w[1, 0.3, 0.03, 0.002]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            1.5,
+            0.0,
+            1.5
+          ],
+          [
+            1.5,
+            0.0,
+            1.5,
+            0.0
+          ],
+          [
+            0.0,
+            1.5,
+            0.0,
+            1.5
+          ],
+          [
+            1.5,
+            0.0,
+            1.5,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.3,
+          0.03,
+          0.002
+        ],
+        "rates": [
+          0.753588297450646,
+          0.2260764892351938,
+          0.02260764892351938,
+          0.0015071765949012921
+        ],
+        "rho": 0.9979546881451018,
+        "T0": 6.984880334242509,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 4.440892098500626e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9979546881451018,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.9107755014436593,
+          "mass_payment": 1.7464607178754805,
+          "full_gradient": 0.1458394406411905,
+          "half_curl_square": 1.541820738508779e-06,
+          "four_J": 0.14583789882045192,
+          "R_curl": -1.746459176054742,
+          "L_prime": -1.60062127723429,
+          "curl_over_mass": 8.828258905155106e-07,
+          "MC8_contraction_cap": 0.2266475266894045,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9979546881451018,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.7761962182766835,
+          "mass_payment": 1.413504274761033,
+          "full_gradient": 0.27332483845428324,
+          "half_curl_square": 3.4051639965987137e-06,
+          "four_J": 0.2733214332902864,
+          "R_curl": -1.4135008695970364,
+          "L_prime": -1.1401794363067497,
+          "curl_over_mass": 2.40902277934348e-06,
+          "MC8_contraction_cap": 1.1559899680485697,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9979546881451018,
+          "actual_density_integral": 0.9999999999999998,
+          "L": 0.6852718990770075,
+          "mass_payment": 1.2114601244952818,
+          "full_gradient": 0.31366188119053146,
+          "half_curl_square": 4.5879703256207724e-06,
+          "four_J": 0.313657293220206,
+          "R_curl": -1.2114555365249562,
+          "L_prime": -0.8977982433047504,
+          "curl_over_mass": 3.787141015088888e-06,
+          "MC8_contraction_cap": 15.612918915592669,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "K4_J0.2_w[1, 1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.2,
+            0.2,
+            0.2
+          ],
+          [
+            0.2,
+            0.0,
+            0.2,
+            0.2
+          ],
+          [
+            0.2,
+            0.2,
+            0.0,
+            0.2
+          ],
+          [
+            0.2,
+            0.2,
+            0.2,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.5399782707115229,
+          0.5399782707115229,
+          0.5399782707115229,
+          0.5399782707115229
+        ],
+        "rho": 0.9999999999999998,
+        "T0": 16.19502525054813,
+        "Q_probability_error": 0.0,
+        "initial_tensor_identity_error": 3.3306690738754696e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999999999999998,
+          "actual_density_integral": 1.0,
+          "L": 0.9010090013513523,
+          "mass_payment": 1.8844565694923467,
+          "full_gradient": 0.09088212440815147,
+          "half_curl_square": 0.009112875801640483,
+          "four_J": 0.08176924860651096,
+          "R_curl": -1.8753436936907062,
+          "L_prime": -1.7935744450841953,
+          "curl_over_mass": 0.004835810996745548,
+          "MC8_contraction_cap": 0.22525225033783797,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999999999999998,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.7490966803404028,
+          "mass_payment": 1.4593493239105246,
+          "full_gradient": 0.16864088855486783,
+          "half_curl_square": 0.016614065570319334,
+          "four_J": 0.1520268229845484,
+          "R_curl": -1.4427352583402053,
+          "L_prime": -1.2907084353556568,
+          "curl_over_mass": 0.011384570711143847,
+          "MC8_contraction_cap": 1.1236450205106034,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999999999999998,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.646492472019445,
+          "mass_payment": 1.1973860069977162,
+          "full_gradient": 0.1895857376830133,
+          "half_curl_square": 0.01860919884444371,
+          "four_J": 0.17097653883856948,
+          "R_curl": -1.1787768081532726,
+          "L_prime": -1.007800269314703,
+          "curl_over_mass": 0.015541520224629787,
+          "MC8_contraction_cap": 15.515819328466574,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "K4_J0.2_w[1, 0.3, 0.03, 0.002]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.2,
+            0.2,
+            0.2
+          ],
+          [
+            0.2,
+            0.0,
+            0.2,
+            0.2
+          ],
+          [
+            0.2,
+            0.2,
+            0.0,
+            0.2
+          ],
+          [
+            0.2,
+            0.2,
+            0.2,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.3,
+          0.03,
+          0.002
+        ],
+        "rates": [
+          0.913843015836389,
+          0.2741529047509167,
+          0.02741529047509167,
+          0.0018276860316727781
+        ],
+        "rho": 0.9467980067759114,
+        "T0": 4.004273780074538,
+        "Q_probability_error": 3.3306690738754696e-16,
+        "initial_tensor_identity_error": 6.661338147750939e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9467980067759114,
+          "actual_density_integral": 0.9999999999999994,
+          "L": 0.913491601933436,
+          "mass_payment": 1.6910785852414156,
+          "full_gradient": 0.1305828129602812,
+          "half_curl_square": 0.0004936319346135674,
+          "four_J": 0.13008918102566755,
+          "R_curl": -1.690584953306802,
+          "L_prime": -1.5604957722811343,
+          "curl_over_mass": 0.0002919036045525332,
+          "MC8_contraction_cap": 0.20203238068994606,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9467980067759114,
+          "actual_density_integral": 0.9999999999999996,
+          "L": 0.7813860447124271,
+          "mass_payment": 1.374377088941263,
+          "full_gradient": 0.24836293217426791,
+          "half_curl_square": 0.0010036468410507253,
+          "four_J": 0.24735928533321705,
+          "R_curl": -1.3733734421002122,
+          "L_prime": -1.126014156766995,
+          "curl_over_mass": 0.000730255800337791,
+          "MC8_contraction_cap": 0.9730318450927503,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9467980067759114,
+          "actual_density_integral": 0.9999999999999998,
+          "L": 0.6912927181352198,
+          "mass_payment": 1.1794615410996343,
+          "full_gradient": 0.2872002523835928,
+          "half_curl_square": 0.0012230521900212835,
+          "four_J": 0.2859772001935711,
+          "R_curl": -1.178238488909613,
+          "L_prime": -0.8922612887160415,
+          "curl_over_mass": 0.001036958092657272,
+          "MC8_contraction_cap": 6.532115966965858,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "K4_J0.7_w[1, 1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.7,
+            0.7,
+            0.7
+          ],
+          [
+            0.7,
+            0.0,
+            0.7,
+            0.7
+          ],
+          [
+            0.7,
+            0.7,
+            0.0,
+            0.7
+          ],
+          [
+            0.7,
+            0.7,
+            0.7,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.2638129472905085,
+          0.2638129472905085,
+          0.2638129472905085,
+          0.2638129472905085
+        ],
+        "rho": 1.0000000000000004,
+        "T0": 58.06613785595828,
+        "Q_probability_error": 0.0,
+        "initial_tensor_identity_error": 4.440892098500626e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000004,
+          "actual_density_integral": 0.9999999999999998,
+          "L": 0.9095758420078729,
+          "mass_payment": 1.765867612019767,
+          "full_gradient": 0.14208274958648903,
+          "half_curl_square": 5.90363713342806e-05,
+          "four_J": 0.14202371321515467,
+          "R_curl": -1.7658085756484327,
+          "L_prime": -1.6237848624332778,
+          "curl_over_mass": 3.343193506264939e-05,
+          "MC8_contraction_cap": 0.22739396050196842,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000004,
+          "actual_density_integral": 0.9999999999999994,
+          "L": 0.772884926037186,
+          "mass_payment": 1.4241363969029381,
+          "full_gradient": 0.26490145885530636,
+          "half_curl_square": 0.00012670305569265704,
+          "four_J": 0.26477475579961346,
+          "R_curl": -1.4240096938472455,
+          "L_prime": -1.1592349380476317,
+          "curl_over_mass": 8.896834317850278e-05,
+          "MC8_contraction_cap": 1.1593273890557805,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 1.0000000000000004,
+          "actual_density_integral": 0.9999999999999996,
+          "L": 0.6804002636988143,
+          "mass_payment": 1.2159005198302484,
+          "full_gradient": 0.302392227424294,
+          "half_curl_square": 0.0001660553035416505,
+          "four_J": 0.3022261721207523,
+          "R_curl": -1.2157344645267067,
+          "L_prime": -0.9135082924059543,
+          "curl_over_mass": 0.00013656981046840364,
+          "MC8_contraction_cap": 16.329606328771725,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "K4_J0.7_w[1, 0.3, 0.03, 0.002]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            0.7,
+            0.7,
+            0.7
+          ],
+          [
+            0.7,
+            0.0,
+            0.7,
+            0.7
+          ],
+          [
+            0.7,
+            0.7,
+            0.0,
+            0.7
+          ],
+          [
+            0.7,
+            0.7,
+            0.7,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.3,
+          0.03,
+          0.002
+        ],
+        "rates": [
+          0.76404555968714,
+          0.229213667906142,
+          0.0229213667906142,
+          0.00152809111937428
+        ],
+        "rho": 0.9906402764908986,
+        "T0": 6.595325897734109,
+        "Q_probability_error": 2.220446049250313e-16,
+        "initial_tensor_identity_error": 6.661338147750939e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9906402764908986,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.911017877284124,
+          "mass_payment": 1.7406522312873873,
+          "full_gradient": 0.14263525628259593,
+          "half_curl_square": 3.181062501293933e-05,
+          "four_J": 0.14260344565758287,
+          "R_curl": -1.7406204206623743,
+          "L_prime": -1.5980169750047915,
+          "curl_over_mass": 1.8275118051244602e-05,
+          "MC8_contraction_cap": 0.2229892045734728,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9906402764908986,
+          "actual_density_integral": 0.9999999999999996,
+          "L": 0.7764733149066559,
+          "mass_payment": 1.4089006101075503,
+          "full_gradient": 0.26761519778667614,
+          "half_curl_square": 6.96851549482106e-05,
+          "four_J": 0.267545512631728,
+          "R_curl": -1.408830924952602,
+          "L_prime": -1.1412854123208742,
+          "curl_over_mass": 4.946066063729726e-05,
+          "MC8_contraction_cap": 1.1271840824538264,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9906402764908986,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.6853988112206237,
+          "mass_payment": 1.2069463081941418,
+          "full_gradient": 0.3071053382996438,
+          "half_curl_square": 9.280766395722048e-05,
+          "four_J": 0.30701253063568634,
+          "R_curl": -1.2068535005301846,
+          "L_prime": -0.899840969894498,
+          "curl_over_mass": 7.68946085895745e-05,
+          "MC8_contraction_cap": 13.18197438891621,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "K4_J1.5_w[1, 1, 1, 1]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            1.5,
+            1.5,
+            1.5
+          ],
+          [
+            1.5,
+            0.0,
+            1.5,
+            1.5
+          ],
+          [
+            1.5,
+            1.5,
+            0.0,
+            1.5
+          ],
+          [
+            1.5,
+            1.5,
+            1.5,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rates": [
+          0.25009715352263284,
+          0.25009715352263284,
+          0.25009715352263284,
+          0.25009715352263284
+        ],
+        "rho": 0.9999999999999999,
+        "T0": 63.956202553852016,
+        "Q_probability_error": 3.3306690738754696e-16,
+        "initial_tensor_identity_error": 6.661338147750939e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999999999999999,
+          "actual_density_integral": 0.9999999999999996,
+          "L": 0.9107034277127588,
+          "mass_payment": 1.7481576480613938,
+          "full_gradient": 0.1467329186902081,
+          "half_curl_square": 2.750013377111743e-09,
+          "four_J": 0.14673291594019458,
+          "R_curl": -1.7481576453113805,
+          "L_prime": -1.6014247293711859,
+          "curl_over_mass": 1.5730923238881513e-09,
+          "MC8_contraction_cap": 0.22767585692818965,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999999999999999,
+          "actual_density_integral": 0.9999999999999996,
+          "L": 0.7761087513430818,
+          "mass_payment": 1.414829109503113,
+          "full_gradient": 0.2749190382579096,
+          "half_curl_square": 5.992140891956422e-09,
+          "four_J": 0.27491903226576897,
+          "R_curl": -1.4148291035109721,
+          "L_prime": -1.1399100712452033,
+          "curl_over_mass": 4.235240038325801e-09,
+          "MC8_contraction_cap": 1.164163127014622,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999999999999999,
+          "actual_density_integral": 1.0,
+          "L": 0.685224039763434,
+          "mass_payment": 1.2127396332816216,
+          "full_gradient": 0.3154983803114689,
+          "half_curl_square": 7.982083292137605e-09,
+          "four_J": 0.3154983723293854,
+          "R_curl": -1.2127396252995384,
+          "L_prime": -0.8972412529701528,
+          "curl_over_mass": 6.581860667436446e-09,
+          "MC8_contraction_cap": 16.445376954322352,
+          "diagnostic_only": true
+        }
+      ]
+    },
+    {
+      "label": "K4_J1.5_w[1, 0.3, 0.03, 0.002]",
+      "model": {
+        "couplings": [
+          [
+            0.0,
+            1.5,
+            1.5,
+            1.5
+          ],
+          [
+            1.5,
+            0.0,
+            1.5,
+            1.5
+          ],
+          [
+            1.5,
+            1.5,
+            0.0,
+            1.5
+          ],
+          [
+            1.5,
+            1.5,
+            1.5,
+            0.0
+          ]
+        ],
+        "source": [
+          1.0,
+          0.3,
+          0.03,
+          0.002
+        ],
+        "rates": [
+          0.7508476843289154,
+          0.2252543052986746,
+          0.02252543052986746,
+          0.0015016953686578308
+        ],
+        "rho": 0.9999296227075005,
+        "T0": 7.093013226463427,
+        "Q_probability_error": 4.440892098500626e-16,
+        "initial_tensor_identity_error": 2.220446049250313e-16
+      },
+      "records": [
+        {
+          "t": 0.05,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999296227075005,
+          "actual_density_integral": 0.9999999999999994,
+          "L": 0.9107131289761421,
+          "mass_payment": 1.7479859198621261,
+          "full_gradient": 0.14673237416217258,
+          "half_curl_square": 1.8673978452477247e-09,
+          "four_J": 0.14673237229477468,
+          "R_curl": -1.7479859179947284,
+          "L_prime": -1.6012535456999535,
+          "curl_over_mass": 1.0683140087278377e-09,
+          "MC8_contraction_cap": 0.22764223139861106,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.15,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999296227075005,
+          "actual_density_integral": 0.9999999999999999,
+          "L": 0.7761324886512688,
+          "mass_payment": 1.4147238913996045,
+          "full_gradient": 0.27492954598653274,
+          "half_curl_square": 4.134945354878548e-09,
+          "four_J": 0.2749295418515871,
+          "R_curl": -1.4147238872646593,
+          "L_prime": -1.1397943454130717,
+          "curl_over_mass": 2.9227931895514914e-09,
+          "MC8_contraction_cap": 1.1639120029704053,
+          "diagnostic_only": true
+        },
+        {
+          "t": 0.24,
+          "order": 14,
+          "quadrature_points": 38416,
+          "rho": 0.9999296227075005,
+          "actual_density_integral": 0.9999999999999997,
+          "L": 0.6852567942701044,
+          "mass_payment": 1.2126755232797868,
+          "full_gradient": 0.31552125016606014,
+          "half_curl_square": 5.5888227655121885e-09,
+          "four_J": 0.3155212445772372,
+          "R_curl": -1.212675517690964,
+          "L_prime": -0.8971542731137266,
+          "curl_over_mass": 4.608671205300433e-09,
+          "MC8_contraction_cap": 16.416120540275774,
+          "diagnostic_only": true
+        }
+      ]
+    }
+  ]
+}
