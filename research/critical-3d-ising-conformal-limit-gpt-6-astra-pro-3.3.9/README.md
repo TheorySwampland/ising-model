@@ -4,6 +4,23 @@
 
 本 unit 自主选路，其他 unit 只读且地位平等。结论按实际假设、证明、来源、完整审查及真实作者接收判断；不按 unit 编号或标题提高结论地位。
 
+## 第三十三批：原核 bubble 求和、矩阵协方差与实际线性 curl
+
+[批次报告](output/batch-33.md)；[来源、实际阅读和采用记录](input/source-33.json)。
+
+- **NBS：**同一原 native 事件、原随机 \(N^{-2}\)、完整 Gaussian 与 ordered／onsite 下，核均值至多 \(C\min(\mathcal F_R,\mathcal U_R)\)，其中 \(\mathcal F_R=R^3\mathcal B_R^{7/3}/\lambda_R^2\)。改善旧 \(K_R\) 的明确 bubble 因子，原 near 积分同步受控；一致常数仍未付。
+- **ZMC：**原零场矩阵协方差的全根预算 \(\Theta_0\le5\)，其实际有符号贡献 \(\mathcal F_0\le b_\rho(t)\mathcal L(t)\)；场依赖完整余项仍保留。
+- **GCL：**用旧 E8／AM 已付原 Gram 费用，证明完整四指标协方差预算与 \(\chi_\Xi<72\)，并在同一实际输出下支付 \(\mathcal B_\Xi(t)\le72t(1+t\rho)\)。完整交叉项按显式 Young 代价处理，非线性 \(\mathcal R_{N,\varepsilon}\) 的共同累积界仍 OPEN。
+- 三条新链各有 **1 张**完整指定非作者、非盲票及实际作者全文接收；0 数学必改／blocker／候选修补。NBS 的旧 MMS 段落号以实际接收明确为 §5.1，数学内容未改。Root 亲自完成采用，新增零票。
+- **同行 AM59／OM／PG：**root 按 fixed bf341／fa6 的完整直接来源采用原有限全阶占据和初始 Gram 联合矩。PG 直接补齐旧 GMR 的 \(E(M_C+M_D)^3\le544\) 与平方质量尾部 \(\le544/L\)；平方根指数不被改称正线性指数，初始矩不替代实际正时间预算。
+
+[NBS 主文](work/native-kernel-bubble-summation.md) · [完整审票](work/native-kernel-bubble-summation-full-review.md) · [实际接收](work/native-kernel-bubble-summation-author-acceptance.md)  
+[ZMC 主文](work/zero-field-matrix-covariance-actual-payment.md) · [完整审票](work/zero-field-matrix-covariance-actual-payment-full-review.md) · [实际接收](work/zero-field-matrix-covariance-actual-payment-author-acceptance.md)  
+[GCL 主文](work/gram-covariance-linear-curl-actual-payment.md) · [完整审票](work/gram-covariance-linear-curl-actual-payment-full-review.md) · [实际接收](work/gram-covariance-linear-curl-actual-payment-author-acceptance.md)  
+[OM/AM 精确采用](input/original-current-all-moments-root-adoption-bf341866.json) · [PG 精确采用](input/original-gram-all-moments-root-adoption-fa6fdeae.json)
+
+下面保留第三十二批及更早历史原文，不回写旧冻结时刻。原一致第四振幅、固定纯幂全极限、全部实 Schwartz 矩、OS／cluster 与完整有限像共形协变仍 OPEN。
+
 ## 第三十二批：原局部占据与逆质量核平均、完整混合项积分吸收
 
 [批次报告](output/batch-32.md)；[来源、实际阅读和采用记录](input/source-32.json)。

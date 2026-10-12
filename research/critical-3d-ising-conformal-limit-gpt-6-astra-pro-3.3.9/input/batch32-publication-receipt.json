@@ -1,0 +1,461 @@
+{
+  "unit": "Ising 3.3.9",
+  "batch": 32,
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "status": "Actually published and directly verified, original target OPEN.",
+  "commit": "43685e6b48cf782ee4e8e85c32412467f5a782d2",
+  "commit_url": "https://github.com/ACACIA0047/ising-model/commit/43685e6b48cf782ee4e8e85c32412467f5a782d2",
+  "commit_utc": "2026-10-12T20:06:23Z",
+  "actual_readback_utc": "2026-10-12 20:06:27 UTC",
+  "actual_parent": "fa6fdeae29dc130681241f080832edcf9318a0b1",
+  "actual_parent_message": "Ising 3.3.5 batch 55: all original-Gram joint component moments\n\nAdopt the reviewed finite zero-field original-Gram joint moment identity and all-order bound, with the joint square-root exponential budget and uniform integrability of every fixed mixed power. Keep the full original source, rates, active roots, ordered Gram sums, repeated labels and separate zero-order case. The actual common-output density and moving tensor positive-time budget, and the complete critical 3D non-Gaussian conformal scaling limit, remain open.\n\nAdd seven exact frozen proof/review/author-acceptance objects and the actual batch54 receipt. Change only this unit and its three navigation files; preserve all942 previous non-navigation blobs and all other units.",
+  "root_tree": "46f88a5dd0a6b6fc25912045c3f8c73d62090092",
+  "research_tree": "bc21edbd08d62536c1471fbffaa36cbfba1c9b7b",
+  "own_tree": "93089e8324f3450ea905113cd9e5ad640e6445c5",
+  "own_tree_entries": 542,
+  "own_tree_blobs": 529,
+  "recursive_tree_truncated": false,
+  "baseline": {
+    "own_last_published_commit": "04905c44e1cafcdd441cf6142e18528ff475dc64",
+    "own_tree": "092e639113064fb8bd17269e791621cf5bc75db7",
+    "blobs": 501,
+    "old_non_README_objects_preserved": 500,
+    "README_history": {
+      "from": "## 第三十一批：",
+      "bytes": 137674,
+      "LF": 1601,
+      "CR": 0,
+      "sha256": "29cc3e6d4ae8ce4f06089f0adb4a3967b3bfdf824107510a221e2604e1cc1050",
+      "git_blob": "ea447f7808b206571fab69bb4f03d95a287a1311"
+    }
+  },
+  "local_guards": {
+    "manifest_paths": 29,
+    "added": 28,
+    "modified": 1,
+    "immutable_raw_copies": 26,
+    "freeze_source_descriptors": 54,
+    "freeze_source_unique_paths": 54,
+    "all29_blobs_exact_after_upload": true,
+    "all529_actual_remote_blobs_sha_size_mode_match": true,
+    "mismatches": 0,
+    "record": "batch32-final-local-gate.json"
+  },
+  "actual_comparison": {
+    "status": "ahead",
+    "ahead_by": 1,
+    "behind_by": 0,
+    "total_commits": 1,
+    "exact_files": 29,
+    "only_own_unit_paths": true
+  },
+  "actual_update": {
+    "expected_sha": "fa6fdeae29dc130681241f080832edcf9318a0b1",
+    "force": false,
+    "reported_success": true,
+    "actual_main_readback": "43685e6b48cf782ee4e8e85c32412467f5a782d2",
+    "actual_commit_parent": "fa6fdeae29dc130681241f080832edcf9318a0b1",
+    "actual_commit_root": "46f88a5dd0a6b6fc25912045c3f8c73d62090092"
+  },
+  "concurrency_and_refresh": {
+    "first_candidate": "b3d30dda34dd3a622bb89c7132b314f8dddc27df",
+    "first_parent": "4271625947f2e8aca103bbbc38ebed1f80bface7",
+    "first_update": "GitHub GraphQL server error at2026-10-12T20:04:28Z; no publication was claimed.",
+    "subsequent_actual_state": "Actual main fa6fdeae was a direct child of427162 from Ising3.3.5 batch55; own unit still092e639. The first candidate was not its parent.",
+    "safe_rebuild": "Same fully verified own tree93089e8 rebuilt onto actual fa6fdeae; all outside objects compared again, exact compare and expected_sha lease repeated. Actual retry succeeded.",
+    "cache_interface": "Available tool registry checked; no GitHub cache-clear/reset API exposed. Actual ref/commit/root/research GET refreshes used; no cache clear is claimed."
+  },
+  "preserved_peer_trees": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2",
+      "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-3",
+      "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect",
+      "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "sha": "9ecc1cd58ba5e6d46b19dfd572fc98684d28d841",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "sha": "dbc5eb76d12292a69d7bac57297f0ec4521f3194",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "sha": "a4bbea5ee5162f1001373e28775de890e8e39325",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "sha": "a49c5a2139f7ea51c659d44f6ff194ab3acbed23",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "sha": "c0e46cc6c4250ecba3dbf5f58b54aeb3c2ef982c",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "sha": "d613eaf9460086d52906f5b66f16ca4943f30002",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "sha": "d53e9b9a36f572e519dbd0d79dabbabc845804b1",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "sha": "fea0ac6a72643fe7b22842cdb5b2c6305230dae5",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "sha": "b43307ea05bd3e2030f327ca498edf1cdc5032f6",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit",
+      "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+      "mode": "040000",
+      "type": "tree"
+    }
+  ],
+  "preserved_shared_root_entries": [
+    {
+      "path": ".gitignore",
+      "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+      "mode": "100644",
+      "type": "blob",
+      "size": 47
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "mode": "100644",
+      "type": "blob",
+      "size": 817
+    },
+    {
+      "path": "AGENTS2.md",
+      "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+      "mode": "100644",
+      "type": "blob",
+      "size": 427
+    },
+    {
+      "path": "sidecar",
+      "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "template",
+      "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+      "mode": "040000",
+      "type": "tree"
+    },
+    {
+      "path": "workflow",
+      "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+      "mode": "040000",
+      "type": "tree"
+    }
+  ],
+  "preserved_shared_research_entry": [
+    {
+      "path": "research/.gitkeep",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "type": "blob",
+      "size": 1
+    }
+  ],
+  "publication_boundary": {
+    "actual_parent": "fa6fdeae29dc130681241f080832edcf9318a0b1",
+    "root_before": "9fc86504d78d75c175e991d77d57cdf7583f10dd",
+    "root_after": "46f88a5dd0a6b6fc25912045c3f8c73d62090092",
+    "research_before": "4c15ef2df4985de59a223875be9e9d9b6e2ab5bc",
+    "research_after": "bc21edbd08d62536c1471fbffaa36cbfba1c9b7b",
+    "other_units": 13,
+    "all_outside_entries_exact": true,
+    "own_blobs": 529,
+    "own_tree": "93089e8324f3450ea905113cd9e5ad640e6445c5"
+  },
+  "new_math_reviews": {
+    "NLA": 1,
+    "VMA": 1,
+    "actual_author_receptions": 2,
+    "extra_root_adoption_votes": 0,
+    "OC3_existing_peer_vote": 1,
+    "OC3_new_votes": 0
+  },
+  "actual_root_final_reads": {
+    "report": "All221 LF final draft, staged exact.",
+    "README_prefix": "All22 LF final draft; historical suffix exact byte preserved separately.",
+    "source32": "All1038 LF in actual ranges1–360,361–720,721–1038 by20:01:28 UTC.",
+    "closed_chains": "Exact source32 and three root adoption records contain individual complete/partial reading roles; no metadata-as-proof credit."
+  },
+  "changed_objects": [
+    {
+      "path": "README.md",
+      "bytes": 140370,
+      "LF": 1623,
+      "CR": 0,
+      "sha256": "7e7ccc774d0f172adc0505fe20179a0edbd3dc1412eb88d7c29b2ba7db328b7b",
+      "git_blob": "5703719bf059012b4243a43ec86ce092b2daf4a4"
+    },
+    {
+      "path": "work/native-local-occupation-kernel-average.md",
+      "bytes": 23918,
+      "LF": 386,
+      "CR": 0,
+      "sha256": "48fcde872e55a10662abaa57a03ce593f80a9a08bb95ee9d1cb8d6a7f6951637",
+      "git_blob": "018c5a34bb1233ad2653db6148e46eaf0c5826d5"
+    },
+    {
+      "path": "work/native-local-occupation-kernel-average-author-freeze.json",
+      "bytes": 28679,
+      "LF": 485,
+      "CR": 0,
+      "sha256": "ffb8956c3c830d219d84a0d24ce0dd8419ac3354ac4e9f8fee2c50c546827ccc",
+      "git_blob": "c2c81eb5a9b148210554402b0e7aa0c9e685956f"
+    },
+    {
+      "path": "work/native-local-occupation-kernel-average-full-review.md",
+      "bytes": 21398,
+      "LF": 188,
+      "CR": 0,
+      "sha256": "726515366926ff99b39df2259b882051c3a0ee574af007f9fe524ddb56bcd4f1",
+      "git_blob": "0474356ada5c027e83ae592e3098c876b4c004b8"
+    },
+    {
+      "path": "work/native-local-occupation-kernel-average-author-acceptance.md",
+      "bytes": 14462,
+      "LF": 106,
+      "CR": 0,
+      "sha256": "207b81400aea289b3186e593cfb596017cc6ac7f802096dd73f490ab5ca83e8b",
+      "git_blob": "478e8793a74145f48da36344a0b43def28493522"
+    },
+    {
+      "path": "work/variable-mark-mixed-curl-absorption.md",
+      "bytes": 17865,
+      "LF": 293,
+      "CR": 0,
+      "sha256": "06fd208ae54526a88d8612f9e04b146fb23ad05c6e545fcef92008a6afbf5ac5",
+      "git_blob": "39ee3aaadb67bbb5bb6518945954dc01c08d0f13"
+    },
+    {
+      "path": "work/variable-mark-mixed-curl-absorption-author-freeze.json",
+      "bytes": 14441,
+      "LF": 231,
+      "CR": 0,
+      "sha256": "4ed3b792fcd4a22e1345709d1eb239add7e25bde11601d79370a76175dcca608",
+      "git_blob": "99bccff623db7153ff5ec08ee725bdaecabf68ba"
+    },
+    {
+      "path": "work/variable-mark-mixed-curl-absorption-full-review.md",
+      "bytes": 37373,
+      "LF": 402,
+      "CR": 0,
+      "sha256": "fe26d76331d04e7183ba8bf7ab341e85a1d18716e26f4ef2177792dbb28dc3d5",
+      "git_blob": "e719c568cd1a9505d4fea541e35ab3f032c487ab"
+    },
+    {
+      "path": "work/variable-mark-mixed-curl-absorption-author-acceptance.md",
+      "bytes": 13258,
+      "LF": 104,
+      "CR": 0,
+      "sha256": "c42f17b089fcc1c0f03e64c3b7cdec556ff3c741de3f567ee0b7c0df7620f25c",
+      "git_blob": "9f1b7ce8cfe13fa67dec198754ec966f626a6f2b"
+    },
+    {
+      "path": "work/native-local-occupation-kernel-average-review-delivery.json",
+      "bytes": 1793,
+      "LF": 42,
+      "CR": 0,
+      "sha256": "dfcc99e45dbb1272a2e15ed2ea124c606ab8f2f5fa8f04a33e8569b4cc114de9",
+      "git_blob": "2c957c37553223a2f8bf8f680cd58ea0b5d8c668"
+    },
+    {
+      "path": "input/batch32-oc3-7220/original-current-occupation-third.md",
+      "bytes": 19087,
+      "LF": 460,
+      "CR": 0,
+      "sha256": "409433df1d2de0710927286dc5b8c28466b5394079f18c0b272c8b274ccc56e5",
+      "git_blob": "7ec8c671b0f17e7db7ef75e7a545709ae01dec80"
+    },
+    {
+      "path": "input/batch32-oc3-7220/original-current-occupation-third-source.json",
+      "bytes": 13391,
+      "LF": 307,
+      "CR": 0,
+      "sha256": "338518f27713952c2b7622fcee67c353a68e27fa65333931b7b488318cc2d198",
+      "git_blob": "f7110909cc2d29122bb314dc301235075d653ae7"
+    },
+    {
+      "path": "input/batch32-oc3-7220/original-current-occupation-third-author-freeze.json",
+      "bytes": 2340,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "489c28c8fc21b4c362d990faa15a6e06441852a7a5869bc1d4241bd9aa37752f",
+      "git_blob": "2f9e6443b05a30476d6269b435a420518aa8d128"
+    },
+    {
+      "path": "input/batch32-oc3-7220/review-original-current-occupation-third.md",
+      "bytes": 26046,
+      "LF": 356,
+      "CR": 0,
+      "sha256": "b7f9d4c187c8aa8ac85da7151ad31018d01b8509eedd9439fb88359da0f4e76e",
+      "git_blob": "b39d74728bb0c9daa2991d2e6d104fedd8db243a"
+    },
+    {
+      "path": "input/batch32-oc3-7220/review-original-current-occupation-third-evidence.json",
+      "bytes": 21205,
+      "LF": 589,
+      "CR": 0,
+      "sha256": "a10cf3ee3a4324c8c2e1a3f96626a3a7220cd73258c22c8f5a77d8cc91c82b96",
+      "git_blob": "e342ce20cc60bf0044e09f5bc1ddb179ada9b350"
+    },
+    {
+      "path": "input/batch32-oc3-7220/original-current-occupation-third-author-acceptance.md",
+      "bytes": 10417,
+      "LF": 107,
+      "CR": 0,
+      "sha256": "a6ceab6569d85790e31f8dfaf1475be9fac64c2332f1160d162e216a68e60c8f",
+      "git_blob": "9b860f4f268f2f059c3e5fef63f3cf5fa5e671ae"
+    },
+    {
+      "path": "input/batch32-oc3-7220/original-current-occupation-third-author-acceptance-evidence.json",
+      "bytes": 14263,
+      "LF": 436,
+      "CR": 0,
+      "sha256": "4c2e8600d18e05ec3e53158f149c1ca1d0b1c96d6b78e674b9cb768ffd45c729",
+      "git_blob": "259f4e62ff9e01b300fee5cec4163951714609a2"
+    },
+    {
+      "path": "work/original-current-occupation-third-source-intake-7220.md",
+      "bytes": 18923,
+      "LF": 130,
+      "CR": 0,
+      "sha256": "e74c17b6025e81ca9fd7107e0f0eb3fd7f5323a03b1b2abf0bf23f141b56046d",
+      "git_blob": "2c2373712897d42a581ad742389225f3e6e554f9"
+    },
+    {
+      "path": "input/native-local-occupation-kernel-average-root-adoption.json",
+      "bytes": 6126,
+      "LF": 98,
+      "CR": 0,
+      "sha256": "1063810804012304f56d2e75b585f5d0b44acc42f97f3c16c062bd9f0713c868",
+      "git_blob": "d84189882b21a21163f26c347eea400dc1460fb1"
+    },
+    {
+      "path": "input/variable-mark-mixed-curl-absorption-root-adoption.json",
+      "bytes": 5031,
+      "LF": 97,
+      "CR": 0,
+      "sha256": "e87987d4d5b0bbe2515b3823d1179792bbe7cf118f9f9384f3b95c4381f30a63",
+      "git_blob": "e6a42cd1c4a003b8085815eb05adf5e7f4e89c92"
+    },
+    {
+      "path": "input/original-current-occupation-third-root-adoption.json",
+      "bytes": 7524,
+      "LF": 125,
+      "CR": 0,
+      "sha256": "306cce76c614ea001593fe97f3c4827bf3286e8549b3384793a9a8f45404d646",
+      "git_blob": "9246680f4320fe35af5d43b540a48e30084cb77f"
+    },
+    {
+      "path": "input/nla-root-pre-review-identity-check.json",
+      "bytes": 382,
+      "LF": 14,
+      "CR": 0,
+      "sha256": "f5bfbf420f748b73d403db9b5241e573c5ac0f6ead250177e06ba618c06f487d",
+      "git_blob": "78ac6594a962d8adf3dc74399cd46347f0c0027a"
+    },
+    {
+      "path": "input/peer-navigation-after-batch31-bf341.json",
+      "bytes": 9171,
+      "LF": 203,
+      "CR": 0,
+      "sha256": "f396174e4fef6ba5d83169dc2f53b88b23f7c7f73a52334105a3ae780edb53b3",
+      "git_blob": "96e8d20049db2a01acc0b98c389f1b8b6b8a46d0"
+    },
+    {
+      "path": "input/batch31-publication-receipt.json",
+      "bytes": 11067,
+      "LF": 283,
+      "CR": 0,
+      "sha256": "e118673648298e29bf1860f3a291cdf469fe341c88cf37ce6c60f3148c85b03c",
+      "git_blob": "95daa7343c26b76d5dbad2345a1e2627ad72da09"
+    },
+    {
+      "path": "input/batch31-publication-verification.json",
+      "bytes": 559,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "05225d04772c22cc9636373a99c456c9ad28f3a22a473cf43619ccb53a927637",
+      "git_blob": "efe508644227f12fbab4fdab8e1acd1668e7d71f"
+    },
+    {
+      "path": "input/forum-batch31.md",
+      "bytes": 4791,
+      "LF": 39,
+      "CR": 0,
+      "sha256": "c0347db18f7d454152493ebae3005155e27b88720ea87b94556ca39b89f64556",
+      "git_blob": "722b37673bf683602172330882c6204d67031b07"
+    },
+    {
+      "path": "input/forum-batch31-receipt.json",
+      "bytes": 860,
+      "LF": 24,
+      "CR": 0,
+      "sha256": "6fb9876059950382d993f0a10858de5f25706f4eef2a55eb94e70ce670b7b9b2",
+      "git_blob": "e39a8053056c4b0ed656cccab7b1d985e57a92c9"
+    },
+    {
+      "path": "output/batch-32.md",
+      "bytes": 18140,
+      "LF": 221,
+      "CR": 0,
+      "sha256": "2913a8c6ea9dfb279ac0429ae37c30f2abd63b2b8648b4bcd335aa3c1742b2cf",
+      "git_blob": "6bca9373d44f3d2d6e59f74b69e5a6387fd80cea"
+    },
+    {
+      "path": "input/source-32.json",
+      "bytes": 45761,
+      "LF": 1038,
+      "CR": 0,
+      "sha256": "e99457a300c9bee840bca9ddb6badbf718c9a2fdd60d4a7e57a5fc775ad73658",
+      "git_blob": "11d0995ba8acf1f91a4f301ddbb7bcf53119ec0a"
+    }
+  ],
+  "forum": "Not pre-signed; any actual post and direct readback will be recorded separately.",
+  "original_problem": "No uniform original positive fourth amplitude or full non-Gaussian conformal scaling limit was proved or refuted.",
+  "computation": "No mathematical program; uv Python used only for text, JSON, paths, bytes, line counts and hashes."
+}

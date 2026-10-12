@@ -1,0 +1,266 @@
+{
+  "unit": "Ising 3.3.5",
+  "development": 59,
+  "created_utc": "2026-10-12 01:37:50 UTC",
+  "title": "Coupling monotonicity from a marked-block root induction",
+  "original_problem_status": "OPEN",
+  "authors": [
+    {
+      "name": "/root",
+      "role": "Principal author: marked-block upper bound, two root/source averages, simultaneous all-order induction and self-contained normalized ghost-current reconstruction."
+    },
+    {
+      "name": "/root/higher_energy_oct12",
+      "role": "Contributing author: independent hand checks of the proposed root averages, all-order signs, deletion induction and no-circularity boundaries; author checks, not nonauthor votes."
+    }
+  ],
+  "status_at_author_freeze": "Complete author proof, awaiting complete nonauthor review of the exact main and this source record.",
+  "complete_nonauthor_votes_at_author_freeze": 0,
+  "main_artifact": {
+    "key": "new_main",
+    "path": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+    "bytes": 23307,
+    "LF": 341,
+    "CR": 0,
+    "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+    "git_blob": "46c8717eda97e0b68b39a30870c454fee9cbeb36",
+    "read_scope": [
+      "LF1-170",
+      "LF171-341"
+    ],
+    "last_nontechnical_change": "The Development57 review sentence was changed before this source freeze to state that it is separately authored and its review is not a premise of AM-2. No mathematics changed; the changed paragraph is separately read back.",
+    "review_status": "No future independent verdict or publication success is asserted."
+  },
+  "theorem_scope": {
+    "models": "All finite zero-field ferromagnetic pair-Ising models with spins ±1, finite nonnegative couplings, zero/missing edges permitted.",
+    "quantifiers": "Every fixed finite order m>=1, every 2m labelled physical pin occurrences including arbitrary repetitions, every distinct pair coupling, including evaluation at zero coupling.",
+    "conclusions": [
+      "U2m=(-1)^(m+1) kappa2m is nonnegative.",
+      "The derivative of U2m in every nonnegative pair coupling is nonnegative.",
+      "All retained-domain and zero-extended deletion differences at every fixed even order are nonnegative.",
+      "The corresponding odd-subset cut is exact as a coupling derivative and an upper bound on the next signed cumulant; coincident extra coupling occurrences give equality."
+    ],
+    "original_statement_credit": "The sign statement is credited to Shlosman; the coupling-monotonicity statement is CJN Theorem1. No new theorem-statement priority is claimed.",
+    "method": "Separate proof through the complete two-current root component, a marked block in the labelled derivative partition, and two finite averages. It does not adopt or amend the audited CJN edge-partition or edge-contraction statements."
+  },
+  "self_contained_inputs": [
+    {
+      "equations": "AM3-5",
+      "proof": "Finite normalized current expansion, including 2^-|H| factors, positive two-point function and repeated-site value."
+    },
+    {
+      "equations": "AM6-8",
+      "proof": "Augmented ghost partition at nonnegative fields; fixed-total labelled-edge red/blue path involution; subtract product of means; factor complete root component; extend the finite numerator identity analytically. No correlation denominator is divided out."
+    },
+    {
+      "equations": "AM9-14",
+      "proof": "Exact signed even-block exponential derivative identity; zero extension; unique marked block recurrence. The highest difference can be signed."
+    },
+    {
+      "equations": "AM15-16",
+      "proof": "Prior lower-order monotonicity implies retained-domain comparison by a finite nonnegative coupling path; deleted pins instead use already known physical sign. The highest stage uses only D<=U."
+    },
+    {
+      "equations": "AM17-20",
+      "proof": "Each marked block is replaced by its full cumulant while its proper complement polynomial is nonnegative; the original root component sum on the complement equals a lower cumulant. Average all 2m root occurrences, then exchange the two extra marks and complement the odd subset. The exact coefficient is one, matching the coupling product rule."
+    },
+    {
+      "equations": "AM20-21",
+      "proof": "Simultaneous induction S1 -> M1 -> S2 -> M2 ...; no imported all-order sign, no derivative of a pointwise inequality, no limit over order m, no all-pins-zero-at-J0 assumption. Same-site extra marks use sigma^2=1."
+    }
+  ],
+  "new_reads_of_own_inputs": [
+    {
+      "key": "R6",
+      "path": "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 24504,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob": "208848542d834d7a97873ffe0efe968f849f4a74",
+      "read_scope": [
+        "LF1-225",
+        "LF226-422"
+      ],
+      "use": "Motivation and verification of the pre-existing root identity and the single-sided fourth difference. AM2 does not import the Sylvester sixth sign; AM3-8 supplies the particular current identity afresh."
+    },
+    {
+      "key": "RP",
+      "path": "work/root-pair-posterior-budget.md",
+      "bytes": 15923,
+      "LF": 266,
+      "CR": 0,
+      "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+      "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "read_scope": [
+        "LF1-120",
+        "LF121-266; tool split included the final empty line"
+      ],
+      "retrieval": "Exact GitHub blob 016dbf0d0bddadbda6910aa0f24852657732f497 fetched in full; text ranges displayed; local bytes later independently hash matched.",
+      "use": "Original root measure/partition normalization and finite Pi0 interface; reconstructed afresh for the AM theorem."
+    },
+    {
+      "key": "E8",
+      "path": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+      "bytes": 31109,
+      "LF": 480,
+      "CR": 0,
+      "sha256": "86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa",
+      "git_blob": "d0e502a747927894998b090389293c6e9e37f492",
+      "read_scope": [
+        "LF1-160",
+        "LF160-340",
+        "LF341-480"
+      ],
+      "use": "Exact H4Mon/H6Mon premises; complete already frozen conditional 136^2 source-energy, original source cube, finite Pi0 joint fee, original fixed-real-scale passage. All 480LF newly read by root."
+    },
+    {
+      "key": "E8_source",
+      "path": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy-source.json",
+      "bytes": 12539,
+      "LF": 162,
+      "CR": 0,
+      "sha256": "cbab608d15cbbab81999f48abb24cf7d4ba85e642f98de1d14ee1701576b7942",
+      "git_blob": "c1cbeb92d283e94f1c3c0361a65420896174099f",
+      "read_scope": [
+        "LF1-162"
+      ],
+      "use": "Full historical author dependency record; its pending/conditional statements remain attached to that frozen version."
+    },
+    {
+      "key": "E8_review",
+      "path": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy.md",
+      "bytes": 19843,
+      "LF": 247,
+      "CR": 0,
+      "sha256": "70940d632e70ef5428d80fc03e6ee7bd3ba0c07fc9da9827d97abee69cda4443",
+      "git_blob": "8ea99a40dbf3a9e32f4f02e7869f1e4f349b23ff",
+      "read_scope": [
+        "LF1-145",
+        "LF146-247"
+      ],
+      "use": "Complete earlier one-nonauthor CONDITIONAL ALGEBRA PASS read. It is not promoted to an independent review of the new proof."
+    },
+    {
+      "key": "SB_endpoint",
+      "path": "work/single-observation-endpoint-corollaries.md",
+      "bytes": 4902,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "5424e80d8f3b35acad05247304bd2ba21af691b7c470bbb84084f3f92465b5f5",
+      "git_blob": "c70097eced30d1602107e7ff90aeafe650d4453d",
+      "read_scope": [
+        "LF1-83; tool split displayed 84 including final empty line"
+      ],
+      "retrieval": "Exact blob c70097eced30d1602107e7ff90aeafe650d4453d, full source text displayed; local hash later matched.",
+      "use": "Existing B32.3-5 proof of zero radius of the actual single-observation time Taylor series, not a new result of AM59."
+    },
+    {
+      "key": "problem",
+      "path": "input/problem.md",
+      "bytes": 2304,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "read_scope": [
+        "LF1-19"
+      ],
+      "use": "The original fixed c/Delta, all real meshes, all real-Schwartz mixed moments, non-Gaussian marginal, full scalar OS and finite-admissible Mobius/SCT conjunction remains OPEN."
+    }
+  ],
+  "newly_read_primary_sources": [
+    {
+      "authors": [
+        "Federico Camia",
+        "Jianping Jiang",
+        "Charles M. Newman"
+      ],
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "version": "v2, 07 March 2023",
+      "tool_ref": "turn233view0",
+      "actual_displayed_lines": "L0-189 of 769",
+      "used_domain": "Model and cumulant definitions L41-55; sign attribution L57-58; Theorem1 L61-65; zero-coupling caution L66-70; introductory current definitions and switching statement L128-160.",
+      "adoption": "The theorem statement is credited, not adopted as a premise. Its full proof was not reread this continuation. Earlier restricted/contraction audits remain separate fixed records."
+    },
+    {
+      "author": "S. B. Shlosman",
+      "title": "Signs of the Ising model Ursell functions",
+      "doi": "10.1007/BF01221652",
+      "url": "https://link.springer.com/article/10.1007/BF01221652",
+      "tool_ref": "turn230view1",
+      "actual_displayed_lines": "L0-198",
+      "actual_scope": "Official title, author, abstract, journal/citation metadata and preview-access notice. Full mathematical text was not obtained.",
+      "adoption": "Historical statement/method credit only; no all-order sign theorem is an input to AM2."
+    }
+  ],
+  "retrieval_failures_and_exclusions": [
+    {
+      "url": "https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-102/issue-4/Signs-of-the-Ising-model-Ursell-functions/cmp/1104114545.full",
+      "tool_ref": "turn230view0",
+      "result": "Only an iframe link; following the advertised iframe led to an additional-security-check page turn231view1. No paper text was obtained or claimed."
+    },
+    {
+      "url": "https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-102/issue-4/Signs-of-the-Ising-model-Ursell-functions/cmp/1104114545.pdf",
+      "tool_ref": "turn230view2",
+      "result": "Only an iframe link; no PDF text or images were obtained."
+    },
+    {
+      "url": "https://projecteuclid.org/download/pdf_1/euclid.cmp/1104114545",
+      "tool_ref": "turn231view0",
+      "result": "The tool reported this public archive URL inaccessible. No alternate credential, paywall or security-check bypass was attempted."
+    },
+    {
+      "scope": "Search results turn229,turn231,turn232",
+      "result": "Bibliographic/background discovery only. Third-party summaries, other papers' references, general tree-decay abstracts and unrelated results are not mathematical inputs."
+    },
+    {
+      "scope": "Own Euclidean-tube ET and singleton SB",
+      "result": "Read for route assessment. Their operator-vs-HS, displacement and Taylor limitations are existing results; no duplicate is presented as a new theorem."
+    }
+  ],
+  "source_replacement": {
+    "historical_main_blob": "d0e502a747927894998b090389293c6e9e37f492",
+    "historical_review_blob": "8ea99a40dbf3a9e32f4f02e7869f1e4f349b23ff",
+    "supplied_inputs": [
+      "H4Mon at m=2",
+      "H6Mon at m=3",
+      "The corresponding physical signs and induced/zero-extended deletion differences"
+    ],
+    "consequences_within_existing_conditional_proof": [
+      "E8-39 sharp 136^2 alpha^4 T0 bound",
+      "E8-42 original deterministic source cube",
+      "E8-45 finite original Pi0 joint initial fee",
+      "E8-47 fixed real R full original tensor through genuine free boxes"
+    ],
+    "status_at_this_freeze": "Inputs supplied by author proof awaiting complete nonauthor review. Actual adoption and future publication receipt must be recorded separately after they occur.",
+    "not_done": [
+      "No rewrite of Development55 author/source/review files.",
+      "No claim to fix the audited restricted-coefficient or graph-contraction statements.",
+      "No countable current law or infinite Pi0 construction.",
+      "No positive-time source-cube or fixed-strength cumulative estimate follows solely from AM2."
+    ]
+  },
+  "mathematical_boundaries": [
+    "Only the actual finite zero-field pair-Ising model is covered; no mixed-field higher-sign or higher-monotonicity assertion.",
+    "No extension to all Griffiths-Simon single-site laws is asserted by this proof.",
+    "All orders are separate finite statements; no common factorial estimate, convergent time series, analytic time radius or uniform positive-time relative budget is inferred.",
+    "Development58's positive-time source-cube eighth-energy fee remains a distinct obligation.",
+    "The original non-Gaussian conformal scaling-limit conjunction is not solved."
+  ],
+  "process": {
+    "mathematics": "All derivations, signs, subset coefficients, fixed-total-coloring arguments and zero/repeated cases were checked by hand.",
+    "permitted_code": "Text retrieval, UTF8/line endings, JSON, path identity, SHA256 and Git-blob identity only; Python through uv run.",
+    "mathematical_programs_or_tests": false,
+    "other_units_or_root_files_modified": false,
+    "AGENTS2_body_read": false,
+    "write_scope": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json"
+    ],
+    "remote_mutations_by_this_proof": "None at author freeze.",
+    "old_backend_status": "UNKNOWN; unchanged recovery/own-main trees are not a termination or full-recovery certificate."
+  }
+}
+

@@ -1,0 +1,852 @@
+{
+  "schema": "ising-3.3.5.PG.original-gram-all-component-moments.source.v1",
+  "title": "PG: all joint component-mass moments under the original initial Gram measure",
+  "date_utc": "2026-10-12",
+  "preparation_time_utc": "2026-10-12 18:59:12 UTC",
+  "unit": "Ising3.3.5",
+  "status": "Author-complete analytical proof; main full readback completed. Source full readback and a separate author freeze are the next administrative steps.",
+  "writing_author": "/root/advance_current_occupation",
+  "mathematical_authors": [
+    "/root/advance_current_occupation",
+    "/root"
+  ],
+  "main": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/pi_all_moments/original-gram-all-component-moments.md",
+    "bytes": 32270,
+    "lf": 689,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "19593ad1b9d5d69dddea798bda62cf42426a232cb06281ea9216ac50d61b69f8",
+    "git_blob_sha1": "63293e3867731fa0c277c012db9b7b39914f711c"
+  },
+  "final_main_readback": {
+    "actual_after_last_edit": true,
+    "ranges_lf": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        460
+      ],
+      [
+        461,
+        689
+      ]
+    ],
+    "full_lf": 689,
+    "every_returned_segment_untruncated": true,
+    "scope": "All Sections 1-8 and PG1-PG31, including original law, active-block reduction, cycle splitting, terminal U4 norm, source coefficient, positive extraction, original full-root Gram identity, generating functions and open boundaries.",
+    "prior_unfrozen_read": "An earlier 688-LF full author pass preceded a final syntax correction and a finite-rate clarification. It is not substituted for the present final 689-LF read.",
+    "author_check_only": true,
+    "independent_vote": 0
+  },
+  "claim_scope": {
+    "exact_finite_model": "Finite zero-field free +/-1 pair Ising ferromagnet with finite nonnegative couplings, full finite nonnegative source X=sum_x w_x sigma_x, F=G w, finite rates q>=0 and q_i F_i<=w_i.",
+    "original_Q": "The source({x} symmetric-difference {k}) plus vacuum two-current complete union root-component mixture Q_k=sum_x w_x G_xk/F_k Q_xk. Every integer and positive-even current remains; x=k keeps the marked root.",
+    "original_Gram": "Pi_0(k,C,D)=4 f_k^2 Q_k(C)Q_k(D)<B_C,B_D>/T0, f_k=sqrt(q_k)F_k, P_kij=U4(X,s_k,s_i,s_j)=2 f_k E_Qk B_Cij, T0=||P||_HS^2; full active-root sum and both complete components retained.",
+    "indices_and_degeneracies": "I_*={i:q_i>0,F_i>0}; all ordered physical tensor indices, diagonals and repetitions retained. Bare Q allows q_k=0 if F_k>0; Pi_0 uses only active roots. If there is no active root, no Pi_0 or T0 ratio is formed.",
+    "all_joint_moments": "For every p,q nonnegative integers, E_Pi0[M_C^p M_D^q]=<c_p,c_q>/T0 <= D_p D_q, where c_n=2f E_Q[M^n B], c_0=P.",
+    "coefficient": "D_0=1; D_n=2^(-n) d_n for n>=1; d_n=(-1)^n (d/dz)^(2n) sech(z)^4 at zero.",
+    "first_D_values_indexed_from_zero": [
+      1,
+      2,
+      14,
+      188,
+      4016
+    ],
+    "general_four_endpoint_network": "Every connected even-factor incidence multigraph with four formal leaves X,k,i,j and internal degree-two variables contracts in the three-observation Hilbert-Schmidt norm to at most (product_v K_(r_v))/2 times ||P||, where K_r is the signed 2r one-spin cumulant.",
+    "generating_function": "For 0<=eta,zeta<pi/sqrt(2), E_Pi0[cosh(eta sqrt(M_C)) cosh(zeta sqrt(M_D))] <= sec(eta/sqrt(2))^4 sec(zeta/sqrt(2))^4.",
+    "square_root_exponential": "Marginal exponential <=2 sec(eta/sqrt(2))^4; joint square-root exponential <=4 times the product; total-mass square-root exponential <=4 sec(eta/sqrt(2))^8.",
+    "uniform_integrability": "All fixed finite powers and products of component masses are uniformly integrable over finite families satisfying the hypotheses, using a strictly higher integer total-mass moment.",
+    "original_Gaussian_application": "The unchanged finite original Gaussian source/rate choice q_i=w_i/lambda_R is covered whenever its actual qF<=w hypothesis holds. No source truncation or variance normalization is substituted.",
+    "no_fixed_root_conditional_Gram_claim": true,
+    "no_sharpness_claim": true
+  },
+  "proof_responsibility_and_checks": {
+    "all_order_sign_input": "AM59's internal finite S_r/M_r proof, with repeated physical occurrences, rather than an unverified auxiliary CJN proof statement.",
+    "PG10_deletion": "If all pins survive, integrate coupling monotonicity while incident couplings are lowered to zero; if a pin is deleted, use zero extension and the signed full cumulant. Isolated retained spins are not deleted constants.",
+    "PG11_12_selected_anchors": "Reconstruct old E15 from partial_J log Z=K_ab+K_a K_b. Distinct absent pairs use the zero-coupling derivative; coincident physical anchors use sigma_a^2=1 and exact equality. The source is expanded once with every nonnegative weight.",
+    "PG13_cost": "The full labelled odd-subset recurrence from (log cosh)''=1-((log cosh)')^2, K1=1 and K2=2. It is an old recurrence, not a new cumulant-sign theorem.",
+    "PG15_cycle_choice": "In a connected four-leaf graph, a cycle cannot consist solely of degree-two factor/variable vertices. Choose a degree>=4 factor on a cycle and its two cycle incidences; the rest of that cycle is an external path.",
+    "PG15_every_child_connected": "Each selected-anchor split puts one anchor at each child. The external path connects the children; every component after old-factor removal reattaches to one of them. Incidence edges and variables stay fixed, factor count increases by one, and the connected cycle rank drops by exactly one.",
+    "physical_assignment_order": "Formal graph ports and their cycle/tree proof come first. Physical coincidences are assigned afterwards; no repeated incidence, summation weight, or labelled derivative multiplicity is collapsed.",
+    "PG16_terminal_core": "At cycle rank zero, sum_v(r_v-1)=1. The connected tree has exactly one U4 core and only U2 factors otherwise, giving exactly four arms and no source-free closed trace.",
+    "PG16_17_source_and_legs": "Observed arms give powers of the actual active-block A, with no division by q. The source arm gives u=(D_q G)^s w in this order; D_q G w=qF<=w yields u<=w and U4 source linearity gives P(u)<=P.",
+    "true_spectral_cap": "Af<=f on I_* and the explicit weighted Schur inequality yield ||A||op<=1 there. No cap is claimed on irrelevant source-free positive-rate components.",
+    "PG14_network_norm": "Induction on actual cycle rank, entrywise positivity and triangle inequality. The sum of child cost products is the old parent cost; every terminal tree has product cost K2=2, producing product K/2.",
+    "PG19_root_conversion": "Gamma_n=(-1)^n partial_i partial_j Delta^(n-1)(C r)_k =(-1)^n sqrt(q_k) partial_i partial_j Delta^(n-1)S_k. The component identity uses the same f_k=sqrt(q_k)F_k without differentiation of f or Q.",
+    "PG20_22_source_allocation": "Two covariance factors, one common internal m, n-1 labelled diagonal variables, and four external leaves. There are binom(2n,2a) allocations of size 2a; both factors' signed cumulants have common sign (-1)^n. Total ports 2n+4 and total internal variables n.",
+    "source_coefficient": "Each network costs K_(a+1)K_(n-a+1)/2 in P norm. Summing all even allocations gives d_n/2, with no arbitrary U6 matching assumption.",
+    "PG23_24_component_sign": "Every labelled even derivative of H_C=e^(2 log R_C) and L_C=M_C-||d_C||^2 has the indicated common alternating sign, by nonnegative deletion tensors. Keep L_C(0)=M_C and one designated partition consisting of (i,j) plus n-1 specified diagonal pairs.",
+    "extraction_factor": "The retained term is 2^n M_C B_Cij product_b B_C(l_b,l_b). Summing the diagonal labels gives 2^n M_C^n B_Cij, hence Gamma_n>=2^(n-1)c_n. Even i=j is one labelled partition with no added factorial.",
+    "matrix_order": "B_C is only symmetric and entrywise nonnegative. No PSD deletion order, current FKG/BK, or nonzero-field coordinate concavity is assumed.",
+    "PG27_Gram_payment": "Keep the full original density g, both independent-before-weighting Q components, and all active roots. Obtain exactly <c_p,c_q>/T0; apply Hilbert-space Cauchy-Schwarz and the proved c_n bounds. No Jensen mean-square loss is inserted.",
+    "PG28_31_positive_series": "Use positive scalar coefficients, Tonelli, cosh series and sech(i z)^4=sec(z)^4. Handle n=0 by c0=P directly. Uniform integrability uses a strictly higher moment.",
+    "proof_method": "Entirely analytic. No mathematical program or diagnostic computation is part of the proof."
+  },
+  "adopted_local_sources": [
+    {
+      "label": "RP",
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "role": "Original complete-current Q, RP1 zero-field tensor, RP3 original Pi and RP8 all-real-field averaged identity.",
+      "read_boundary": "Previously read in full 267 LF in this continuing assignment; current final-writing refresh actually displayed 1-120 and 195-267. Exact prior full-reading record is in frozen OM source. Cache is canonical plus exactly one terminal LF."
+    },
+    {
+      "label": "HM",
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md",
+      "role": "Original active block, normalization and identities HM1-4, the old GM7 reproduction, first/cross/second moment priority, and actual posterior open boundary.",
+      "read_boundary": "Freshly fully read 1-195 and 196-387 in the current research resumption; 1-155 additionally refreshed during final writing. Cache is canonical plus exactly one terminal LF."
+    },
+    {
+      "label": "AM59",
+      "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "role": "All finite-order signs and coupling monotonicity, with its internal current and marked-block induction proof; repeated pins and zero couplings included.",
+      "fixed_commit": "62990e040e160b802fbe00f9ccb04153aae9182e",
+      "fixed_blob": "46c8717eda97e0b68b39a30870c454fee9cbeb36",
+      "read_boundary": "Full 1-175 and 176-341 in the immediately preceding checkpoint review; 1-125 additionally refreshed during final writing. The existing complete source, two reviews and intake were also personally read in full as listed below."
+    },
+    {
+      "label": "E15",
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-eighth-tensor.md",
+      "role": "Old selected-anchor pointwise inequality, fully reconstructed as PG11-12 rather than recast as a new result.",
+      "read_boundary": "Historical complete E reading and exact canonical identity are recorded in the frozen OM source; this phase freshly reread its full OM reconstruction. No new full E-body reading is asserted."
+    },
+    {
+      "label": "OM",
+      "path": "/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments.md",
+      "role": "Earlier two-endpoint external-path network method and one-spin recurrence, with full original-source boundaries. PG reconstructs what it needs and does not assume the pending OM all-moment result as a black box.",
+      "read_boundary": "Actual full current resumption reading 1-245,246-490,491-732; additionally refreshed 125-250. Frozen main/source/freeze bytes are preserved."
+    },
+    {
+      "label": "OM-AM59-adoption",
+      "path": "/workspace/scratch/d781838df207/occupation_research/om_am59_adoption/om-am59-premise-adoption.md",
+      "role": "Separate frozen replacement of OM's former external all-order premise by the internally proved AM59 theorem; historical OM text remains intact.",
+      "read_boundary": "Actual full author readback 1-146, source 1-415, freeze 1-132, before this new PG writing."
+    }
+  ],
+  "exact_AM59_read_records": {
+    "main_lf": [
+      [
+        1,
+        175
+      ],
+      [
+        176,
+        341
+      ]
+    ],
+    "source_lf": [
+      [
+        1,
+        266
+      ]
+    ],
+    "first_review_lf": [
+      [
+        1,
+        158
+      ]
+    ],
+    "first_review_source_lf": [
+      [
+        1,
+        263
+      ]
+    ],
+    "second_review_lf": [
+      [
+        1,
+        200
+      ]
+    ],
+    "second_review_source_lf": [
+      [
+        1,
+        252
+      ]
+    ],
+    "intake_lf": [
+      [
+        1,
+        158
+      ]
+    ],
+    "phase": "Immediately preceding assigned checkpoint merge review in this continuing session; no old PASS substituted for body/proof reading.",
+    "existing_AM59_nonauthor_reviews": 2,
+    "votes_transferred_to_PG": 0
+  },
+  "other_actual_read_and_intake_boundaries": {
+    "old_OM_source": {
+      "full_lf": 1080,
+      "requested_lf": [
+        [
+          1,
+          360
+        ],
+        [
+          361,
+          720
+        ],
+        [
+          721,
+          1080
+        ]
+      ],
+      "actual_gap_recovery_lf": [
+        [
+          875,
+          965
+        ]
+      ],
+      "scope": "A short truncation in the last returned block was separately recovered; the actual union is complete. No credit is assigned to omitted output alone."
+    },
+    "old_OM_author_freeze_lf": [
+      [
+        1,
+        146
+      ]
+    ],
+    "OC4_author_acceptance_fresh_full_lf": [
+      [
+        1,
+        118
+      ]
+    ],
+    "OC4_acceptance_evidence": "543-LF identity checked in the current resumption; its earlier full author reading is preserved in its own frozen reception evidence, not claimed as a new full read here.",
+    "own_checkpoint_review_lf": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        407
+      ]
+    ],
+    "own_checkpoint_evidence_lf": [
+      [
+        1,
+        300
+      ],
+      [
+        301,
+        600
+      ],
+      [
+        601,
+        1018
+      ]
+    ],
+    "own_checkpoint_new_mathematical_votes": 0,
+    "prior_local_proof_reading": "Frozen OM source carries the earlier actual full RP/HM/DC/Z/E/OC3/OC4 and fixed-commit WPT reading scopes. This PG manifest neither upgrades historical partial reads nor treats hashing as a body read.",
+    "GM_priority_boundary": "No fresh separate GM main file was located/read in this resumption. The fully read HM manuscript reproduces GM7 and its initial-law first-moment consequences, which are credited as old results.",
+    "parent_reported_old_OM_read": "Root reported actually reading all 732 LF of the existing OM main, with blob 453bb1a9849a4697717470f5b80b214584a3deb8. This is root's author-side contribution, not this writer's independent confirmation of another person's mental reading."
+  },
+  "priority_scope": {
+    "original_GM_HM": "The original Pi first moment 2, same-component second moment 14, cross moment 4, and total second moment 36 retain old GM/HM priority. PG general coefficients reproduce rather than improve these initial values.",
+    "old_OC3": "The separately accepted bare-Q third moment 10 is preserved and is not substituted for the Pi D2=14 coefficient.",
+    "old_OC4": "The separately accepted bare-Q fourth moment 188 and its own premise/review record remain unchanged. Identical numerical constants across different orders/laws do not identify the claims.",
+    "old_OM": "OM already contains the two-endpoint all-order network mechanism and bare-Q general moments with C_n=2^(1-n)d_(n-1); PG's four-endpoint HS payment and full original-Pi joint formula are the new result.",
+    "E15": "The selected-anchor inequality and one-spin recurrence are prior local mathematics; full reconstruction here identifies exact assumptions and multiplicities.",
+    "CMT130_lead": {
+      "local_report": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-11-2224/remote-main-unit-review.md",
+      "actual_partial_ranges_lf": [
+        [
+          35,
+          72
+        ],
+        [
+          64,
+          135
+        ]
+      ],
+      "actual_union_lf": [
+        35,
+        135
+      ],
+      "report_full_lf": 486,
+      "peer_body_newly_read": false,
+      "adopted_peer_proof": false,
+      "reported_law": "Different four-mark two-current law Q_R(a,b,x,y) proportional to w_a w_b w_x w_y times the four-point spin correlation, and (n1,n2)|marks has sources abxy and vacuum. Its fixed H_A envelope-family mass moments are not PG9.",
+      "role": "Scoped priority lead from this unit's local report only. No arbitrary weighted-law transfer, no identification with Pi_0, and no exhaustive literature-priority claim."
+    }
+  },
+  "authorship": {
+    "writer_contribution": "Developed and wrote the four-endpoint connected-network norm bridge, terminal core/source/observation-arm payment, complete joint original-Gram moment formula, and all source/component/series proofs and boundary bookkeeping.",
+    "root_contribution": "Substantive author-side derivation and handcheck of Gamma_n=(-1)^n sqrt(q_k) partial_i partial_j Delta^(n-1)S_k; retained coefficient 2^n f E[M^nB]=2^(n-1)c_n including repeats; port count 2n+4 and d_n sum; cycle connectivity/rank reduction; terminal product-K/2 with K2=2; ordered (D_qG)^s w and active-block spectral payment; and joint sec^4 consequence. Root also originated the preceding OM all-order external-path extension.",
+    "root_and_writer_are_authors": true,
+    "no_author_independent_vote": true,
+    "AM59_authors": "AM59 identifies /root as principal author and /root/higher_energy_oct12 as contributing author. Its theorem statements and internal proof are credited accordingly, with published statement priority as AM59 records.",
+    "source_authors_credited_by_predecessors": "RP/HM and E retain the author/source credits on their exact frozen carriers.",
+    "root_unproved_OC3_improvement": "Root's separate proposal to lower a bare third-moment constant to 6 remains an unproved direction and is not a premise or conclusion here."
+  },
+  "source_and_merge_provenance": {
+    "fixed_downloaded_branch_commit": "62990e040e160b802fbe00f9ccb04153aae9182e",
+    "branch_source": "Exact branch files previously downloaded by root and independently checked against their Git blobs during the assigned checkpoint merge review.",
+    "root_reported_completed_merge": {
+      "commit": "eeae4e81405a754d0312424f293e7496583c1cb0",
+      "parents": [
+        "38ea39225717552303100145bb2eba1c6f5ef61f",
+        "62990e040e160b802fbe00f9ccb04153aae9182e"
+      ],
+      "own_tree": "e687b29a36fd3d5edf6d4d67be56487b236b792c",
+      "writer_new_remote_ref_lookup": false
+    },
+    "current_phase_new_CJN_or_external_paper_lookup": false,
+    "CJN_boundary": "AM59's separately proved finite theorem is the all-order premise. The earlier batch55 audit findings are not silently reversed or declared repaired, and no fresh full CJN paper verification is claimed.",
+    "other_unit_body_or_remote_write": false
+  },
+  "protected_inputs": {
+    "count": 45,
+    "identity_manifest_sha256": "0a771e819fc88fa9b2f27a50b3c7e5f4066655633a6f21ef1c7d6374f434559b",
+    "identity_manifest_serialization": "For each record retain path,bytes,lf,cr,nul,final_lf,sha256,git_blob_sha1; sort records by full path; JSON sort_keys=True,separators=(comma,colon), UTF-8 with one LF per record.",
+    "construction": "29 original OM protected inputs, 12 frozen direct inputs of its AM59 adoption, the 3 frozen AM59-adoption files, and one local partial-read CMT priority report; 45 distinct files.",
+    "all_prewrite_identities_recomputed_and_matched": true,
+    "records": [
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-11-2224/remote-main-unit-review.md",
+        "bytes": 44227,
+        "lf": 486,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "fee48fba520f8657ad65f184f3be168dc8e1e1d5423834d749a43d94cdfb7f7f",
+        "git_blob_sha1": "72d2c6f29eb5cd1f4dccbe05cf59e8b27b40dc8a"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+        "bytes": 14209,
+        "lf": 266,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183",
+        "git_blob_sha1": "1e0763bcc81f4e29c03809c81d4e392d62941efd"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+        "bytes": 23307,
+        "lf": 341,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+        "git_blob_sha1": "46c8717eda97e0b68b39a30870c454fee9cbeb36"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-12-0118/batch59-intake.json",
+        "bytes": 11953,
+        "lf": 158,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "02ce0457e9f72966e3587c9c3f5c1831a09141c13f17f479d0e0f2370760126c",
+        "git_blob_sha1": "22fafc07e360dbcef493ad87e4fffbb198c94de9"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second-source.json",
+        "bytes": 13674,
+        "lf": 252,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "eedd3fa0d27dffa0b02c15aec6ae97b9a508183a52e67fedb9d687030d48964a",
+        "git_blob_sha1": "db83c1f40d355df4dfbd50fb07165b0cdfacc7cc"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second.md",
+        "bytes": 21074,
+        "lf": 200,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "62f91ff5a54635dde07ab6442614fd0a01f1d9038dc054b011f2a00fdd5b190f",
+        "git_blob_sha1": "c3226d697123b448782c429ec612cb25ec91e650"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-source.json",
+        "bytes": 12168,
+        "lf": 263,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "6c3b0245464466c186ae55fe4db5d2755ecd57d71abd362178fd016a62eef551",
+        "git_blob_sha1": "23880a9da57969d3ad1910fbab45ac812643df36"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity.md",
+        "bytes": 16696,
+        "lf": 158,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "a853f711633973792b442e471c4f7169981d2e00aa67e13efdbc6536e463a7fb",
+        "git_blob_sha1": "59fd8cd1be681e6952b6a29482f25beafc605b04"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/reviews/review-55-59-evidence.json",
+        "bytes": 38791,
+        "lf": 1018,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "e5ad09465b5eab7dd6abc808dce9af7512ee44cb70d2f73e1daeaec022456895",
+        "git_blob_sha1": "519be94242b592c3414606510f1542c6e8688499"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/reviews/review-55-59.md",
+        "bytes": 22391,
+        "lf": 407,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "ee05f9466f0b543ee4e886454c1ab0522b0193a0468443cc02d739389b1c4a7a",
+        "git_blob_sha1": "e72ab35588158b743d012a5153af875a0990e69d"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/AGENTS.md",
+        "bytes": 818,
+        "lf": 31,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "146f5a47e93f9dd0211e0f20a4b670cbebf694ac12c00a6583cb0f1156fcb333",
+        "git_blob_sha1": "2307fb700e652810a5d9f9ca85c3753a826bf24f"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch38-source.json",
+        "bytes": 13960,
+        "lf": 275,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "a8678f19c281a289b4665e97fe7e666d4b839f65d16585e56963fbd27dc786b4",
+        "git_blob_sha1": "f415c35530914e52f5da27b78840f53e6cbc3b11"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+        "bytes": 2305,
+        "lf": 20,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "8c3ee8807f1bc07ca1e65bb12d6164369ae87946d41243e0ae56a62e9630cd2f",
+        "git_blob_sha1": "6ea591be991a23159781de1a2ecdda2912ed3514"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md",
+        "bytes": 22821,
+        "lf": 387,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "d7a71b2a3102f71951d36e4a98ddbf3a19491a22ceafd5bafba2ff9e815c1f77",
+        "git_blob_sha1": "62d40b0fb9e688a1088861c6a9c3a39023459ce7"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+        "bytes": 9802,
+        "lf": 154,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "ba60668197bb01a5d7296dec1db29d944b7eb3fabd23807cbdb331e4670fd129",
+        "git_blob_sha1": "5be051823c055845dfde726d6a2f99f5968196ac"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonisolated-root-hessian-payment.md",
+        "bytes": 26360,
+        "lf": 471,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "df02e8fa12b1154f5934a3206e1ec97a754d5d87582393a6b916a519e3aae2f3",
+        "git_blob_sha1": "99646934b23db999b8c71b2e454d4cd88cd2bf58"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-zero-field-eighth-and-zero-radius.md",
+        "bytes": 37346,
+        "lf": 512,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "8ea81e250ab8e8f4356e120bbb7f4a1eaec745cd027394e0247839c26d55ce9d",
+        "git_blob_sha1": "16f321777dd6ad0c0de38b5af6f872b5455a92ae"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-zero-field-sixth-and-energy-curvature.md",
+        "bytes": 19865,
+        "lf": 245,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "4a4bf8c747ac060cf64053fc1c4fc069c6ec96d6123d048cd39d5fba974d9d51",
+        "git_blob_sha1": "5b8153d8f84618d4b122c727c1d3e58889c13f9a"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+        "bytes": 15924,
+        "lf": 267,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+        "git_blob_sha1": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-eighth-tensor.md",
+        "bytes": 21914,
+        "lf": 486,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "4c0c774435c52fea4ba395f43b58e69c9639867e08aeb82aff9c6a5dd547ad79",
+        "git_blob_sha1": "dc1eb4acf6a9715b2d8f721e7e39cac27e3e42ab"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-sixth-and-energy-curvature.md",
+        "bytes": 14434,
+        "lf": 348,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "20c5131eaf411649f2493b7d18cba01866eadbe2361fac8391fa58f6844c7f08",
+        "git_blob_sha1": "9723df8ef9c29c3045dd9116aa576f0a7bccaaa0"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments-author-freeze.json",
+        "bytes": 7666,
+        "lf": 146,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "f8e3a0a90cd51b53dc2d64d34a45545522937b65a0bdeccf68ffb952a250fceb",
+        "git_blob_sha1": "141a959ba3b20ef5af4da3b89edb26833e1da42f"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments-source.json",
+        "bytes": 45813,
+        "lf": 1080,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "bf46a00938b081075f80691d3f633d02f332ce51530e544648e373d6a9d3c5bb",
+        "git_blob_sha1": "7bf325ef28dc2779cc848f0fe4deba1915fcc6e4"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments.md",
+        "bytes": 31822,
+        "lf": 732,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "91ce30f819ebbb4f062dd23ef23bea56ee4e92ab8d5ebe53a3433d867f7cd777",
+        "git_blob_sha1": "453bb1a9849a4697717470f5b80b214584a3deb8"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/fifth_followup/protected-input-baseline.json",
+        "bytes": 3734,
+        "lf": 105,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "9772e8cd1930ed935b304bba37cc8093c678e50a7606d601481e3fd2be3e9ab6",
+        "git_blob_sha1": "433c9e01c02ae28e904af745fbfc03c6ff7ff486"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/om_am59_adoption/om-am59-premise-adoption-author-freeze.json",
+        "bytes": 4906,
+        "lf": 132,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "f75a805edc950ac10b14adff1bbc387319181f2023856935cadff41131d5d388",
+        "git_blob_sha1": "8a9dfbc0a73738989cc6f773e97c231797694da2"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/om_am59_adoption/om-am59-premise-adoption-source.json",
+        "bytes": 14087,
+        "lf": 415,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "ae6c5f44c1d1977e6c686081160ef1ac927d436f85078a6e6fa09af2475e87ac",
+        "git_blob_sha1": "cadae2aa4cea0bb907c1d313cab7f71f4cc14c1b"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/om_am59_adoption/om-am59-premise-adoption.md",
+        "bytes": 7325,
+        "lf": 146,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "c95b804acda854472f339e1d6d4f072c519dea06855a86069d50725a18b0540c",
+        "git_blob_sha1": "8d0cb20cb517c0cd73184615addf13ec83e37b85"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth-author-acceptance-evidence.json",
+        "bytes": 19919,
+        "lf": 543,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "9be41255d9b2f55fbb28001abf7b9c0744fd0791ced99ef9a7314bd80bd62dfe",
+        "git_blob_sha1": "f2949c35ec1754dcfd274c87fc9ab339a90e1dcb"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth-author-acceptance.md",
+        "bytes": 7446,
+        "lf": 118,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "9f38c60cc2e97178b8073a18a1d9b1005c18f84a593dfd2dafc482f0af8b50c7",
+        "git_blob_sha1": "433344d4b4753e2489c916ce141902b1dd83ad7f"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth-author-freeze.json",
+        "bytes": 3859,
+        "lf": 97,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "6173310821dad7afa32bdca9460f92ba75194932cb8c47ae1ca5cc0ee0aab104",
+        "git_blob_sha1": "a9babab0bcf5a6017b4c8f48fef8cdf22c798a1c"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth-source.json",
+        "bytes": 23421,
+        "lf": 598,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "7075318c3121db07f456319464ed95daecf7b3d8f43ced84f85cd8da9f081a01",
+        "git_blob_sha1": "b7a9f92205bcc0811698726de97ade78ca50d665"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth.md",
+        "bytes": 22041,
+        "lf": 498,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "c284b01d21884a43b6a2935b1e57f5b5a6a76ac0634825639b7541c0c7e5b67d",
+        "git_blob_sha1": "f6dceea8925b61c2eddc155dbca7f2530fda40bf"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-acceptance-evidence.json",
+        "bytes": 14263,
+        "lf": 436,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "4c2e8600d18e05ec3e53158f149c1ca1d0b1c96d6b78e674b9cb768ffd45c729",
+        "git_blob_sha1": "259f4e62ff9e01b300fee5cec4163951714609a2"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-acceptance.md",
+        "bytes": 10417,
+        "lf": 107,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "a6ceab6569d85790e31f8dfaf1475be9fac64c2332f1160d162e216a68e60c8f",
+        "git_blob_sha1": "9b860f4f268f2f059c3e5fef63f3cf5fa5e671ae"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-freeze.json",
+        "bytes": 2340,
+        "lf": 62,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "489c28c8fc21b4c362d990faa15a6e06441852a7a5869bc1d4241bd9aa37752f",
+        "git_blob_sha1": "2f9e6443b05a30476d6269b435a420518aa8d128"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-source.json",
+        "bytes": 13391,
+        "lf": 307,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "338518f27713952c2b7622fcee67c353a68e27fa65333931b7b488318cc2d198",
+        "git_blob_sha1": "f7110909cc2d29122bb314dc301235075d653ae7"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third.md",
+        "bytes": 19087,
+        "lf": 460,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "409433df1d2de0710927286dc5b8c28466b5394079f18c0b272c8b274ccc56e5",
+        "git_blob_sha1": "7ec8c671b0f17e7db7ef75e7a545709ae01dec80"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-acceptance.md",
+        "bytes": 9378,
+        "lf": 78,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+        "git_blob_sha1": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-review.md",
+        "bytes": 13622,
+        "lf": 132,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+        "git_blob_sha1": "97467949f68098a05b26b06f9c111551e3747f9a"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold.md",
+        "bytes": 24731,
+        "lf": 440,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+        "git_blob_sha1": "7a86ec21b99b3ad9908685f18a752106fcceb916"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-fourth-evidence.json",
+        "bytes": 30369,
+        "lf": 786,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "517a441f4cbc887a7ae25d65a07448d36bc62c157faca3f4c1c200927b4f2752",
+        "git_blob_sha1": "faa31af21f5919b787d9079fb7aa4b7cd6cedf22"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-fourth.md",
+        "bytes": 28849,
+        "lf": 341,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "d64c90e120be2ffbb5b3e0f05bd91663a89ce4b6e7cf3e3e545b0a68e43cce4a",
+        "git_blob_sha1": "bdc9dda07bc61419d9d5f816f916faa0cec17301"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-third-evidence.json",
+        "bytes": 21205,
+        "lf": 589,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "a10cf3ee3a4324c8c2e1a3f96626a3a7220cd73258c22c8f5a77d8cc91c82b96",
+        "git_blob_sha1": "e342ce20cc60bf0044e09f5bc1ddb179ada9b350"
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-third.md",
+        "bytes": 26046,
+        "lf": 356,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "b7f9d4c187c8aa8ac85da7151ad31018d01b8509eedd9439fb88359da0f4e76e",
+        "git_blob_sha1": "b39d74728bb0c9daa2991d2e6d104fedd8db243a"
+      }
+    ],
+    "canonical_minus_one_terminal_LF_checks": [
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+        "canonical": {
+          "bytes": 15923,
+          "lf": 266,
+          "cr": 0,
+          "nul": 0,
+          "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+          "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497"
+        },
+        "match": true
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md",
+        "canonical": {
+          "bytes": 22820,
+          "lf": 386,
+          "cr": 0,
+          "nul": 0,
+          "sha256": "235f38c338d7d2c5541ec207c3c319a1dca5421d1fc7835a31ff3f3a9e5db5fa",
+          "git_blob": "e49e6d0194262ef4b723a353cd68af2b90aeeeb9"
+        },
+        "match": true
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+        "canonical": {
+          "bytes": 9801,
+          "lf": 153,
+          "cr": 0,
+          "nul": 0,
+          "sha256": "e11771d63b5d502a4e991028a33268e1ad06250091d52770a6f098c48e4891fb",
+          "git_blob": "bc23af8ab7624d2dcd305065830ca404554a6f73"
+        },
+        "match": true
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+        "canonical": {
+          "bytes": 2304,
+          "lf": 19,
+          "cr": 0,
+          "nul": 0,
+          "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+          "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6"
+        },
+        "match": true
+      }
+    ],
+    "canonical_checks_in_memory_only": true,
+    "no_cache_or_protected_input_mutation": true,
+    "hashing_is_not_body_reading": true,
+    "final_after_source_and_freeze_readback_guard_required": true
+  },
+  "proof_vs_diagnostics": {
+    "mathematical_programs": 0,
+    "simulations": 0,
+    "symbolic_or_enumeration_checks": 0,
+    "runtime_use": "uv run python only for metadata, SHA256/Git blob identities, JSON serialization and LF/control-byte checks; it is not mathematical evidence.",
+    "analytic_verification": "All factor signs, selected-subset multiplicities, topological induction, source-chain order, root weights, low coefficients, norm inequalities and series manipulations were hand derived and read in the main proof.",
+    "author_readback_is_not_nonauthor_review": true
+  },
+  "review_status": {
+    "new_complete_nonauthor_PG_votes": 0,
+    "author_votes": 0,
+    "transferred_AM59_OM_OC3_OC4_RP_HM_votes": 0,
+    "natural_review_scope": "All three new PG files and complete PG1-PG31 mathematics, including exact old-source interfaces, repeated-label topology and coefficients, real active-block spectral cap, full original Gram law, n=0, and posterior/open boundaries.",
+    "frozen_predecessors_unchanged": true,
+    "eventual_required_step": "A separate complete nonauthor review of this natural package before mathematical adoption.",
+    "source_self_identity": "Bound by a separate author-freeze after actual complete source readback; the final handoff binds the freeze after its own full read and final guard."
+  },
+  "retained_OPEN": [
+    "A uniform positive-parameter linear exp(lambda M) budget for the general original current or Gram law.",
+    "The actual positive-time common-output p_t^(-3) density factor and signed Hessian/score kernel in RP5/HM15.",
+    "An actual complete-observation relative posterior budget.",
+    "An infinite nonlocal component-law passage for the original source experiment.",
+    "The full three-dimensional critical non-Gaussian conformal scaling limit."
+  ],
+  "write_scope": {
+    "directory": "/workspace/scratch/d781838df207/occupation_research/pi_all_moments",
+    "allowed_new_files": [
+      "original-gram-all-component-moments.md",
+      "original-gram-all-component-moments-source.json",
+      "original-gram-all-component-moments-author-freeze.json"
+    ],
+    "frozen_file_mutations": 0,
+    "repository_other_unit_or_remote_writes": 0,
+    "forum_or_person_directed_messages": 0,
+    "AGENTS2_body_reads": 0,
+    "spawned_agents": 0
+  }
+}
