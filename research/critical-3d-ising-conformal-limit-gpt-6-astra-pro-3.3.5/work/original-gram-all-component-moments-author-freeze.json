@@ -1,0 +1,150 @@
+{
+  "schema": "ising-3.3.5.PG.original-gram-all-component-moments.author-freeze.v1",
+  "title": "PG author freeze: original initial Gram joint component-mass moments",
+  "date_utc": "2026-10-12",
+  "prefreeze_guard_completed_utc": "2026-10-12 19:02:15 UTC",
+  "status": "AUTHOR FROZEN: the exact main/source pair below is complete and is submitted for its own full nonauthor review. No independent PG review vote is supplied by this freeze.",
+  "writing_author": "/root/advance_current_occupation",
+  "mathematical_authors": [
+    "/root/advance_current_occupation",
+    "/root"
+  ],
+  "main": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/pi_all_moments/original-gram-all-component-moments.md",
+    "bytes": 32270,
+    "lf": 689,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "19593ad1b9d5d69dddea798bda62cf42426a232cb06281ea9216ac50d61b69f8",
+    "git_blob_sha1": "63293e3867731fa0c277c012db9b7b39914f711c"
+  },
+  "source": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/pi_all_moments/original-gram-all-component-moments-source.json",
+    "bytes": 42667,
+    "lf": 852,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "cc0a3111b3100ff278a2d101f9e383a973baf0047f080df8a8d4adc1dd9ab654",
+    "git_blob_sha1": "74a61bee2b7835776301ca2423d725fe675dbd9b"
+  },
+  "actual_complete_author_readback": {
+    "main_after_last_edit_lf": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        460
+      ],
+      [
+        461,
+        689
+      ]
+    ],
+    "main_total_lf": 689,
+    "source_after_last_write_lf": [
+      [
+        1,
+        213
+      ],
+      [
+        214,
+        426
+      ],
+      [
+        427,
+        639
+      ],
+      [
+        640,
+        852
+      ]
+    ],
+    "source_total_lf": 852,
+    "all_returned_blocks_untruncated": true,
+    "every_main_and_source_LF_actually_read": true,
+    "scope": "Complete Sections 1-8, PG1-PG31, all source fields and all 45 protected-file identities; reading the source metadata does not imply reading all protected bodies anew.",
+    "algebraic_review_boundary": "Writer's own full proof check, not an independent mathematical review."
+  },
+  "retained_exact_result": {
+    "law": "The original RP3/HM3 initial Gram law Pi_0=4 f_k^2 Q_k(C)Q_k(D)g_k(C,D)/T0 over all active roots, with full original source-current components.",
+    "model": "Finite zero-field free ferromagnetic pair Ising model, finite nonnegative full source/rates, F=G w and q_iF_i<=w_i.",
+    "coefficients": "D_0=1; D_n=2^(-n)d_n for n>=1; d_n=(-1)^n (d/dz)^(2n) sech(z)^4 at zero.",
+    "moments": "E_Pi0[M_C^p M_D^q]=<c_p,c_q>/T0 <=D_pD_q for every p,q nonnegative integers.",
+    "first_D_values_from_zero": [
+      1,
+      2,
+      14,
+      188,
+      4016
+    ],
+    "joint_cosh": "E_Pi0[cosh(eta sqrt(M_C))cosh(zeta sqrt(M_D))] <=sec(eta/sqrt(2))^4 sec(zeta/sqrt(2))^4 for 0<=eta,zeta<pi/sqrt(2).",
+    "fixed_power_UI": true,
+    "no_n_zero_derivative_shortcut": "c_0=P is handled directly, with no Gamma_0 or inverse Laplacian."
+  },
+  "hand_proof_gates_retained": [
+    "PG14: connected four-leaf incidence multigraph; formal physical coincidences assigned only after topology.",
+    "PG15: cycle contains a factor of degree at least four; its two cycle ports have an external connecting path; every selected-anchor summand stays connected and the actual cycle rank drops by one.",
+    "PG16: terminal four-leaf tree has exactly one U4 core; all other factors are U2 on four arms, with no separated source-free trace.",
+    "PG17: source arm is (D_qG)^s w<=w in that order; observed arms are powers of the actual source-active A with ||A||op<=1; no division by q.",
+    "PG21-22: all even Leibniz allocations produce d_n/2 in source-tensor norm; every labelled multiplicity and complete source coefficient is retained.",
+    "PG23-24: AM59 deletion signs make every retained-sign labelled term nonnegative; the designated (i,j) and diagonal-pair partition gives 2^n M^n B_ij even when physical labels coincide.",
+    "PG25-27: original fixed f_k=sqrt(q_k)F_k appears throughout; c_n bound and exact full-root Gram inner product retain g, both complete components, and ||E B||^2.",
+    "PG28-31: positive-series Tonelli argument gives joint square-root-cosh and uniform-integrability consequences.",
+    "B_C is never asserted PSD; no arbitrary U6 matching, current FKG/BK, or nonzero-field coordinate concavity is invoked."
+  ],
+  "source_and_priority_boundary": {
+    "internal_all_order_input": "AM59 at fixed branch commit 62990e040e160b802fbe00f9ccb04153aae9182e, main blob 46c8717eda97e0b68b39a30870c454fee9cbeb36, with personally read full proof/source/two reviews/intake.",
+    "pending_OM_not_a_black_box": "The necessary selected-anchor recurrence and network mechanism are reconstructed; no independent vote for pending OM is assumed as a premise for PG.",
+    "old_GM_HM": "Original Pi first moment 2, same-component second moment 14, mixed moment 4 and total second moment 36 retain old priority.",
+    "old_OC3_OC4": "Bare-Q third moment 10 and fourth moment 188 retain their separate claims, proofs and accepted review records.",
+    "CMT130": "Only a partial local-report priority lead concerning a different four-mark/fixed-envelope current law; peer proof not newly read or adopted.",
+    "author_contributions": "Root's substantive coefficient, topology, source-leg and joint-series derivations are explicitly credited in main Section 8 and source. Both named authors supply zero independent votes."
+  },
+  "prefreeze_protection_check": {
+    "source_main_binding_matches_actual_bytes": true,
+    "protected_count": 45,
+    "all_protected_identities_match": true,
+    "protected_identity_manifest_sha256": "0a771e819fc88fa9b2f27a50b3c7e5f4066655633a6f21ef1c7d6374f434559b",
+    "manifest_location": "source.protected_inputs.records",
+    "manifest_serialization": "Sort full paths; for each {path,bytes,lf,cr,nul,final_lf,sha256,git_blob_sha1}, JSON sort_keys=True,separators=(comma,colon), UTF-8 and one LF per record.",
+    "canonical_minus_exactly_one_terminal_LF_checks": 4,
+    "all_canonical_checks_match_in_memory": true,
+    "OM_original_three_preserved": true,
+    "OM_AM59_adoption_three_preserved": true,
+    "OC3_OC4_frozen_proofs_reviews_and_author_acceptances_preserved": true,
+    "no_cache_mutation": true,
+    "hashing_not_body_reading": true
+  },
+  "votes": {
+    "new_complete_nonauthor_PG_reviews": 0,
+    "author_votes": 0,
+    "transferred_old_reviews": 0,
+    "current_status": "Awaiting a separate complete nonauthor review of this natural three-file package."
+  },
+  "administration": {
+    "mathematical_programs": 0,
+    "simulations_or_symbolic_checks": 0,
+    "runtime": "uv run python for identity/JSON/LF administration only.",
+    "writes_only": "/workspace/scratch/d781838df207/occupation_research/pi_all_moments/",
+    "frozen_predecessor_or_other_unit_writes": 0,
+    "remote_or_forum_writes": 0,
+    "AGENTS2_body_reads": 0,
+    "spawned_agents": 0
+  },
+  "retained_OPEN": [
+    "Uniform positive linear exp(lambda M) budget.",
+    "Actual positive-time shared p_t^(-3) inverse-density and signed Hessian/score payment.",
+    "Complete-observation relative posterior budget and infinite nonlocal component-law passage.",
+    "Full 3D critical non-Gaussian conformal scaling limit."
+  ],
+  "final_self_read_and_identity_protocol": {
+    "action_required_after_this_write": "Actually read this entire freeze, then recompute main/source/freeze identities, all 45 protected identities and the four canonical-LF checks. Report the freeze's own exact identity in the final handoff.",
+    "no_self_hash_claim_inside_self": "No circular self-identity is asserted.",
+    "no_postfreeze_edit": "Any substantive correction requires a separately identified successor or addendum; these frozen files are not edited.",
+    "final_readback_is_author_side": true
+  }
+}
