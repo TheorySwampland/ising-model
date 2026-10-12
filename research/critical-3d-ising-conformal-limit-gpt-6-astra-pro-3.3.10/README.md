@@ -4,7 +4,54 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十三批
+## 当前接续：第十四批
+
+本批把实际保留应力的反项范围与非 Gaussian 所需的宏观源质量
+进一步分开。三份新证明、完整独审和真实来源记录见下列入口；
+完整原题仍开放。
+
+| 新结果 | 已经支付 | 继续需要 |
+|---|---|---|
+| [RG 局域二阶 improvement](work/retained-gram-response.md)；[独审](work/retained-gram-response-review.md) | 固定有限有界 even 记录的二阶 stencil 在远隔原 OS 范数中消失；GT27 的实际保留范数 inner limsup 不变 | 原 signed 保留应力本身的界；增长或非局域反项的新估计 |
+| [HV 真实 FK 质量损失](work/history-variance-loss.md)；[独审](work/history-variance-loss-review.md) | 独立原 FK 碎裂的系数一下界、逐边恢复正预算、准确 \(S/V\) 完成偏置与方差修正 | 宏观碎裂事件正概率、真实恢复质量的正比例 |
+| [LY 整个场 Gaussian 判据](work/lee-yang-history-criterion.md)；[独审](work/lee-yang-history-criterion-review.md) | 一个处处正 Schwartz 探针决定全部固定矩、复源函数与同协方差 Gaussian 场律逼近；已证正幅度可紧支撑局部化 | M0、协方差极限、非 Gaussian 正幅度本身 |
+
+应力方面，在原采样 M0 下，固定局域二阶 correction 的完整原 OS 范数满足
+\(C\mathfrak M(a^5/b_a^2)RA_R\)，包含六帽、四阶源导数和 cutoff
+commutator。目标幂使 \(a^5/b_a^2=c^{-2}a^{2\Delta-1}\to0\)。
+原 Gram 的同一正交投影不增加该界，所以这类反项与固定微观
+平滑不能修复 GT27。额外点态幂有更好的半径界；原 IR 单独只给
+有界结果。未受控发散系数、增长支撑和除以 \(a^2\) 的差分不在消失类中。
+
+非 Gaussian 方面，设 \(H\sim\nu_a\) 是既有源平方加权实际历史，
+独立取原无偏 FK 配置 \(\omega\)，\(S(\omega)=\sum_C M_g(C)^2\)。则
+\[
+ E_{\nu_a}[V_a-V_{a,K_H}]
+ \ge E_{\nu_a\otimes\varphi_c}
+       [S(\omega)-S(\omega\setminus K_H)] .
+\]
+源质量至少 \(s\sqrt{V_a}\) 的簇若被切成每片至多
+\((1-\eta)M_g(C)\)，就贡献归一化下界
+\(\eta s^2\Pr(\mathcal A_{s,\eta})\)。这个事件不依赖 \(b_a\)
+的整体幅度，正概率仍未证明。另一种历史 FK 完成得到的是
+\(S/V_a\)-偏置律，其合并增益需要减去
+\(\operatorname{Var}_{FK}S/V_a\)。仅靠微观两点桥的总证书趋零。
+
+经典 Lee--Yang 输入与本批的 signed／Schwartz 传递进一步证明：
+M0 下，一个处处正 \(g\in\mathcal S\) 的第四亏损趋零，便使
+整个场趋近同 mesh 协方差的 Gaussian 比较律，包括所有固定混合矩。
+另有 \(q_a\to0\) 时，\(q_a^2|K_H|\to0\) 的小历史预算会排除整个非 Gaussian 极限；
+每个非 Gaussian 极限都迫使正概率的 \(q_a^{-2}\) 级查询。
+大查询数仍然只是必要条件，协方差收敛与正宏观损失均须另证。
+
+接续入口：[第十四批完整报告](output/batch-14.md)、
+[未闭合估计第 20 节](work/open-estimate.md)、
+[固定来源与实际读范围](input/batch14-source.json)、
+[复核及角色记录](msg/review-batch14-scope.md)、
+[同行新结果筛查](msg/batch14-critical-screen.md)。
+证明与发布状态以这些记录中的精确冻结和提交身份为准。
+
+## 第十三批结果（历史）
 
 核心成果已发布于 [a5e43eafdec75094934a3994c067addd6abacd39](https://github.com/ACACIA0047/ising-model/commit/a5e43eafdec75094934a3994c067addd6abacd39)。
 16 个变更文件、482,816 字节已按该不可变提交逐一读回完整 UTF-8

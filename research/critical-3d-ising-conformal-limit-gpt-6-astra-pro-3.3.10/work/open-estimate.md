@@ -2253,3 +2253,189 @@ PV18--PV19 将 \(\mathcal E_a\) 写为非负多重仿射 HT 分子
 各有明确边界，不重复它们而跳过尚缺的宏观估计。
 完整非高斯场、纯幂全网格、OS clustering、一般 Schwartz 尾、
 共同 \(Z_T\ne0\)、trace/Weyl 与全部有限 Möbius 协变仍开放。
+
+## 20. 第十四批：局域 improvement 的边界与真实 FK 质量损失
+
+本节接续 [RG](retained-gram-response.md)、
+[HV](history-variance-loss.md) 与 [LY](lee-yang-history-criterion.md)。
+三份数学稿的完整非作者审查和冻结身份见
+[批次范围记录](../msg/review-batch14-scope.md)。
+完整原题、同一归一化和先 mesh 后半径的限序保持不变。
+
+### 20.1 固定局域二阶反项不能修复 GT27
+
+设 \(B_{\ell,x}\) 是原模型中有限多个固定支撑、有界、spin-even
+局域记录的平移，\(c_{s\ell}(z)\) 在固定有限支撑上有界，且
+\[
+ \sum_zc_{s\ell}(z)=0,\qquad
+ \sum_z z_i c_{s\ell}(z)=0\quad(i=1,2,3).
+ \tag{20.1}
+\]
+在原顶点／plaquette 分量格上添加
+\(I_s(x)=\sum_{\ell,z}c_{s\ell}(z)B_{\ell,x+z}\)。
+raw 收缩仍是 \(\sum_{s,x}\nu_sH_s I_s\)，没有额外 \(a^3\)。
+把两次差分完整转到含 cap 的系数上，保留 cutoff commutator，
+再用偶记录 covariance 的两个真实跨面连接，得到
+\[
+ \|\theta_\gamma I_a(H^\gamma)\|_{\theta_\gamma}
+ \le C\,a^{-1}R A_R
+          \sup_{\|z\|_\infty\ge cR/a}G(0,z).
+ \tag{20.2}
+\]
+其中 \(\|D^kH\|_\infty\le A_RR^{-k}\)，\(k\le2\)。
+原 IR 单独给 \(CA_R\)。原采样 M0 与同半径 MMS 给
+\(C\mathfrak M(a^5/b_a^2)RA_R\)，没有从稀疏采样插值。
+另有点态幂 \(G(0,z)\le C(1+\|z\|_\infty)^{-2\Delta}\)
+时，给 \(Ca^{2\Delta-1}R^{1-2\Delta}A_R\)。
+
+这些界覆盖完整 recentered SCT 核、全部源导数 \(|\alpha|\le4\)、
+六个合法反射帽、实际中心和完整 Taylor 余项。
+对原四点 Gram 的任何同一正交投影，收缩不引入
+\(\ell^{-1/2}\) 损失。因此在原采样 M0 下，当 \(a^5/b_a^2\to0\) 时，
+在每个大固定 \(R\)，
+\[
+ \limsup_a\sum_\gamma\mathcal N_{a,4,+}^{\gamma,T^0+I}
+             (\mathbb H_{\rm rec})
+ =\limsup_a\sum_\gamma\mathcal N_{a,4,+}^{\gamma,T^0}
+             (\mathbb H_{\rm rec}).
+ \tag{20.3}
+\]
+此处 \(\mathcal N^{\gamma,T}(\mathbb H)\) 明确是 GT18 对完整
+\(\mathbb H^\gamma=w_\gamma\mathbb H\) 的范数；cap、反射面、源集合、
+Gram、阈值及投影在源导数中固定。这是 RG 独审要求补明并已完成的约定。
+等式允许两边为无穷。统一源族版保持 \(\limsup_a\sup_{\mathcal K}\)
+及共同包络，不交换上确界与极限。目标纯幂给
+\(a^5/b_a^2=c^{-2}a^{2\Delta-1}\to0\)。
+
+RG30 的原 NN 局部能量 tracefree Hessian 与固定对称平滑均属此类；
+前者还给真实有限 NN 耦合导数。一般 even seed 不自动有张量反演字符，
+其 literal shell 直接多付一个 \(R\)，固定半径仍消失。
+这不覆盖 \(a^{-2}\) 除法差分、增长支撑、非局域反项或未受控发散系数。
+乘 \(Z_a\) 后的已付窗口是 \(|Z_a|a^5/b_a^2\to0\)；窗口外没有结论。
+因此下一步应直接估计 GT27 的实际保留响应，不能靠这类反项消去它。
+
+### 20.2 一个处处正探针已经决定整个场的 Gaussian 判据
+
+固定 \(g\in\mathcal S\)，\(g>0\) 处处，设
+\(d_a(g)=3V_a(g)^2-\mu\Phi_a(g)^4\)。在同一 M0 下，
+LY 复用 Newman 的经典 Lee--Yang product，随后证明
+\[
+ d_a(g)\to0
+ \quad\Longleftrightarrow\quad
+ \text{全部固定 Schwartz 混合矩趋近同 mesh 协方差的 Wick 和}
+ \quad\Longleftrightarrow\quad
+ d_{\mathrm{BL},E}(\mu_a,\gamma_a)\to0.
+ \tag{20.4}
+\]
+\(E\) 是一个固定弱 Hilbert 场空间，\(\gamma_a\) 是与原场具有
+完全相同 \(Q_a\) 的 Gaussian 比较律。所有有限源 entire generating
+functions 及固定源导数也在复紧集上一致趋近。
+没有先假定协方差收敛。非负 scalar Lee--Yang 经带 offset 的极化
+处理 signed compact tests，再经固定 cutoff／mesh／cutoff 限序
+处理所有 Schwartz 测试；没有把任意 Schwartz 函数压到固定 Gaussian 包络下。
+
+因此任何目标矩类中的非 Gaussian 极限，在每个这样的 \(g\) 上都满足
+\(d(g)>0\)。这补足了 SP 原先只对“由第四矩见证的非 Gaussian”给出的边界。
+在 M0 与 \(q_a\to0\) 下，只要该单一探针的实际历史满足
+\(q_a^2|K_H|\to0\) 依概率，就会迫使整个场 Gaussian。
+反过来，非 Gaussian 极限迫使同一 \(\nu_a\) 中正概率的
+\(|K_H|\ge c_g q_a^{-2}\)，目标幂下是 \(a^{-2\Delta}\) 级。
+这里的正概率由既有非 Gaussian 极限推出；还没有在临界模型中直接证明它。
+
+另有明确的幅度局部化。若 \(g_R=\chi_Rg\)，\(0\le\chi_R\le1\)，则
+\[
+ 0\le d_a(g)-d_a(g_R)
+ \le12\mathfrak M^2\mathcal W(g)^3\mathcal W(g-g_R).
+ \tag{20.5}
+\]
+故一个已证的 full-support 正幅度可转到某个固定 compact probe，
+保留例如一半下界；它不提供初始幅度，也不选择预先指定的小支撑。
+normalized Binder 的下界仍须配合方差下界，才给未归一化幅度。
+
+### 20.3 正删图损失有独立原 FK 碎裂的实际证书
+
+保留第 19 节同一 \(\nu_a\) 与全部零查询。设
+\(w_x=|b_a|g(ax)\)，原无偏自由 FK 律为 \(\varphi_c\)，
+\(M(C)=\sum_{x\in C}w_x\)，\(S(\omega)=\sum_CM(C)^2\)。
+对 \(H\sim\nu_a\)，另独立取 \(\omega\sim\varphi_c\)。
+HV 证明
+\[
+ \Lambda_a:=E_{\nu_a}[V_a-V_{a,K_H}]
+ =E_{\nu_a\otimes\varphi_c}
+       [S(\omega)-S(\omega\setminus K_H)]+\mathcal R_a,
+ \qquad\mathcal R_a\ge0.
+ \tag{20.6}
+\]
+\(\mathcal R_a\) 是剪去原配置的边与真正改成自由删图之间的外边重加权。
+删边配置的外边分布随机支配全闭条件下的 FK 分布，所以符号有真实证明。
+这不需要以很小的全闭概率作分母估计。
+
+若某个原簇的质量至少 \(s\sqrt{V_a}\)，且删去实际 \(K_H\)
+后每一碎片的质量至多 \((1-\eta)M(C)\)，记此事件为
+\(\mathcal A_{s,\eta}\)。则
+\[
+ 1-\frac{\mu\Phi_a(g)^4}{3V_a^2}
+ \ge\frac{\Lambda_a}{V_a}
+ \ge\eta s^2(\nu_a\otimes\varphi_c)(\mathcal A_{s,\eta}).
+ \tag{20.7}
+\]
+这个事件、\(\nu_a\) 与归一化不等式均不依赖 \(b_a\) 的整体幅度。
+可以先在同一临界模型中研究它的概率，再面对 \(c,\Delta\) 的构造。
+目前还没有得到固定 \(s,\eta\) 的正概率下界。
+
+### 20.4 恢复边的正预算与完成 FK 的平方偏置不能混同
+
+将每个实际查询集从自由删图开始逐边恢复到 \(\beta_c\)。
+在第 \(j\) 步的真实无该边图上，记 \(C_e=1_{u\leftrightarrow v}\)，
+\(A_e=(1-C_e)M(C(u))M(C(v))\)，\(t=\tanh\beta_c\)。
+准确方差增量为
+\[
+ \frac{t}{1+tE C_e}
+       \{\operatorname{Cov}_{FK}(S,C_e)+2E_{FK}A_e\}.
+ \tag{20.8}
+\]
+两项均非负。按 \(\nu_a\) 积分并累加的完整量 \(\mathcal Q_a\)
+满足 \(\tfrac{t}{1+t}\mathcal Q_a\le\Lambda_a\le t\mathcal Q_a\)
+及 \(\mathcal Q_a\le(1+t)V_a/t\)。这是真正的有限源质量预算，
+不要求 \(E_{\nu_a}|K_H|<\infty\)。双簇项自身的正下界仍未证明。
+
+另一种准确实验是：给定完整历史，从 fresh 自由删图 FK 开始，
+将奇查询边强制开，将零查询边独立按 \(\operatorname{Ber}(t)\) 加回。
+完成图的边缘律是 \((S/V_a)\varphi_c\)。其合并增益 \(\mathcal M_a\) 满足
+\[
+ \mathcal M_a=\Lambda_a+
+                 \frac{\operatorname{Var}_{\varphi_c}S}{V_a}.
+ \tag{20.9}
+\]
+两点 NN 精确例子证实这个修正不能删除。它与 (20.6) 的独立无偏
+上图不是同一个实验，不能用图的包含关系把两者认作同一概率。
+
+仅靠有限能量保证的孤立两点桥，虽能给实际正下界，却至多使用
+\(C\sum_xw_x^2\le Cb_a^2a^{-3}=Ca^{3-2\Delta}\to0\) 的源质量。
+这是该证书的失效，不是 \(\Lambda_a\to0\) 的定理。
+没有新的集体簇质量机制时，不重复这一微观下界来宣称正宏观幅度。
+
+### 20.5 下一批投入与原题未闭合处
+
+两项直接研究目标继续并行，但新的证据改变了候选的优先级：
+
+1. 对原保留 Gram 应力直接证明 GT27 的 signed 四阶源 Sobolev
+   界；固定有界二阶局域 improvement 和固定微观平滑已被 (20.3)
+   排除为修复手段。增长反项若另行尝试，须从真实 NN 实现及新的
+   统一估计开始，不能把 RG 的固定支撑常数当作已付。
+2. 在同一原临界实验中证明 (20.7) 的正碎裂概率，或 (20.8)
+   的正恢复质量比例；查询数只是必要尺度。优先估计有宏观源质量
+   的簇和集体外边重加权，避免把平方偏置完成增益当成损失。
+
+同行本批筛查实际核对了 3.3.7 的正场 thermal-score 主稿／独审、
+3.3.9 的 complete-support parity 主稿／独审。前者有原临界
+\(\Xi_R=o(R^5)\)，后者有固定可和正场的单 current 全组件有限性；
+二者的符号、源分母、条件化和限序均保留，尚未支付上述两个目标。
+经典 unit 3 的 native-energy 候选依赖未核完整祖先链及 \(A_c>0\)
+分支，本批未采用。详见实际读范围与失败端点记录。
+
+M0、固定 \(c>0,\Delta\in(1/2,1)\)、全实网格唯一非零极限、
+正非 Gaussian 幅度、完整 OS/clustering、光滑分离核、共同非零
+Ward 幅度、scalar trace/Weyl 与所有有限 Möbius 协变仍未闭合。
+新 Gaussian 传递保留全部 Schwartz 测试，但不冒充一般目标场的
+存在证明或应力 Ward 估计。

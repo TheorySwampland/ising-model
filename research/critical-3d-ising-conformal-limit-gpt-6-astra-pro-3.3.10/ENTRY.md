@@ -427,3 +427,46 @@ SP 的 root 协作输入不计独立审票；GT、SP、PV 分别由非作者
 新增临界模型前提。下一主力是 GT27 保留模式的有符号应力，
 以及同一源加权历史下的正方差损失；M0、原全网格非高斯场、
 共同非零 Ward 幅度、scalar trace/Weyl 和完整共形协变仍开放。
+
+## 第十四批记录，2026-10-12 UTC
+
+完整题面及原网格量词保持不变。本批沿原实际应力继续研究，证明
+固定有限有界 spin-even 局域记录的零总和、零一阶矩 stencil
+improvement，在原采样 M0 下，每个合法远隔帽的完整原 OS 范数满足
+\(C\mathfrak M(a^5/b_a^2)RA_R\)。额外点态幂前提另给
+\(Ca^{2\Delta-1}R^{1-2\Delta}A_R\)。原 IR 单独只给 \(CA_R\)。
+两次差分转到完整系数，包括帽的 commutator；全部四阶源导数、
+真实分量格与完整中心余项保留。原投影收缩不付逆谱阈值，故目标幂下
+这类反项与固定微观平滑不改变 GT27 的 mesh-first inner limsup。
+原 NN 局部能量 Hessian 例子同时保留实际张量字符与耦合导数。
+这不覆盖增长支撑、除以 \(a^2\) 的 stencil 或未受控发散系数。
+
+HV 对同一实际两源历史及全部零查询给出两种真实正证书：
+独立原无偏 FK 配置删去查询边后的源簇质量平方损失，以系数一
+下界实际自由方差损失；逐边恢复还有准确正 FK covariance 与双簇
+质量项，总预算有限而不需有限平均查询数。宏观簇被分成无大主片的
+事件给归一化不变的正 Binder 证书，其正概率仍待证。
+fresh FK 加回奇查询与 Bernoulli 零查询则得到 \(S/V\)-偏置上图，
+合并增益必须减去 \(\operatorname{Var}_{FK}S/V\) 才是实际损失。
+两点 NN 例子核实此差；孤立微观桥的整个证书至多
+\(Cb_a^2a^{-3}\to0\)，不是实际损失的上界。
+
+LY 复用 Newman 的经典 Lee--Yang product 并完成新的接口：
+M0 下，一个处处正 Schwartz 探针的第四亏损趋零，等价于全部
+固定 Schwartz 混合矩、有限源 entire generating functions 及整个
+弱 Hilbert 场律趋近同 mesh 协方差的 Gaussian 比较律。
+不需先给协方差极限；signed 源由 offset 极化及 cutoff 传递处理。
+故每个非 Gaussian 目标极限都在每个处处正探针上有正第四亏损；
+在另有 \(q_a\to0\) 时，SP 的小实际查询预算现在排除整个非 Gaussian 场。
+已证 full-support 正幅度还可在固定 compact cutoff 后保留一半，
+但没有得到初始正幅度或任意预定 compact probe 的下界。
+
+接续见 [第十四批报告](output/batch-14.md)、
+[第 20 节待证估计](work/open-estimate.md)、
+[固定来源](input/batch14-source.json)、
+[完整复核及角色](msg/review-batch14-scope.md)。
+RG、HV、LY 分别由非贡献者对冻结版本完整审查，实际身份和修正记录
+以范围文档为准。下一主力是原保留谱的 signed 应力，以及同一
+\(\nu_a\) 下宏观 FK 碎裂／真实恢复质量的正概率或下界。
+原题全实网格、非 Gaussian 共形场、M0、有效纯幂、共同 Ward 幅度
+和全部特殊共形协变仍未闭合。

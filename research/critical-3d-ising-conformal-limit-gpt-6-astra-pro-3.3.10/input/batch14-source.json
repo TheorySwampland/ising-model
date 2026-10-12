@@ -1,0 +1,606 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 14,
+  "research_date_utc": "2026-10-12",
+  "recorded_at_utc": "2026-10-12T02:58:26.294761+00:00",
+  "responsible_agent": "Lacia (/root)",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+  "problem_status": "OPEN",
+  "full_target": "Exact critical zero-field unit-NN free state on Z^3; one existential c>0 and Delta in (1/2,1); all real meshes without subsequence; S-prime law and every real Schwartz mixed moment; nonzero/non-Gaussian; full scalar OS and clustering; smooth separated kernels; normalized two-point function; all finite-admissible Mobius maps including SCT.",
+  "fixed_read_baseline": {
+    "head": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+    "tree": "ef81c7e4920e739dc398b034775ff62b3e6e2c19",
+    "research_tree": "497e4fb2dfd1477bbea4b3e5863860627f3caa46",
+    "unit_tree": "c50aca2ecf75e2e09581dd04b7b5e7e41f1f1e60",
+    "all_queried_trees_truncated": false
+  },
+  "baseline_owned_files": 283,
+  "initial_integrity_audit": {
+    "files": 283,
+    "local_only": [],
+    "remote_only": [],
+    "different": [],
+    "guide_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "changed_peers_since_batch13": [
+      {
+        "path": "critical-3d-ising-conformal-limit-3",
+        "old": "3316989107a37777c3e8ab2f5ce5dace73aaca6d",
+        "current": "22c30e91b9a0c656311c0c6d0c8138de550f2697"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "old": "23258aef69b6900a45ece02b9af2738cbc532ef0",
+        "current": "cddea08060819f4631daa597518651c7436fb361"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "old": "26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f",
+        "current": "64be9426de70f020347ce52de34104570dd235ef"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "old": "4df50a6d666eb7bf0b8fe6fdb25cff2f8a3d5dd4",
+        "current": "3f488938bfbc406d2b9c1e2d6d97617b8cf6aba4"
+      }
+    ]
+  },
+  "required_complete_reads": [
+    {
+      "path": "ENTRY.md",
+      "git_blob": "e7e8437f98526f76880c5cb1d008f9e3f08bbb8f",
+      "bytes": 33886,
+      "LF": 429,
+      "reader_scope": "Root and all three research agents read the complete baseline file before mathematical adoption."
+    },
+    {
+      "path": "input/problem.md",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "bytes": 2354,
+      "LF": 18,
+      "reader_scope": "Root and all three research agents read the complete baseline file before mathematical adoption."
+    },
+    {
+      "path": "input/README.md",
+      "git_blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+      "bytes": 2303,
+      "LF": 23,
+      "reader_scope": "Root and all three research agents read the complete baseline file before mathematical adoption."
+    }
+  ],
+  "repository_guide": {
+    "path": "AGENTS.md",
+    "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "bytes": 817,
+    "LF": 30,
+    "scope": "Exact baseline guide completely read by root and all three agents; trailing blank LF preserved. The excluded AGENTS2.md was not opened."
+  },
+  "artifacts": [
+    {
+      "path": "work/retained-gram-response.md",
+      "git_blob": "b26a0c0f594b0f3dcd10306e0c9494cee675ebe1",
+      "sha256": "2a09dba75ce92937f510ba23c32c24d9a4b1292dc58d47adb6bdf0c6a9a320b9",
+      "bytes": 29404,
+      "LF": 722,
+      "CR": 0
+    },
+    {
+      "path": "work/retained-gram-response-review.md",
+      "git_blob": "22520625bf8344f3e05656e9d580ba55764b7386",
+      "sha256": "f7cb2dfe077a212132035c9fe613a81870391ae5b28db2806e3e48f20939fcc6",
+      "bytes": 23444,
+      "LF": 494,
+      "CR": 0
+    },
+    {
+      "path": "msg/retained-gram-response.md",
+      "git_blob": "b3e334ab3c71188f0cf8b404fb00edef534ed45a",
+      "sha256": "4130f6d1f38684ab02e06a5932b0ec2faa526d69faa67bb96ecc675eb3275091",
+      "bytes": 9060,
+      "LF": 184,
+      "CR": 0
+    },
+    {
+      "path": "work/history-variance-loss.md",
+      "git_blob": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54",
+      "sha256": "e3077972fc40fb86eafacf9a9aa56e8eb407e1a6de08e43fe6a8cad7de68ad7c",
+      "bytes": 32281,
+      "LF": 733,
+      "CR": 0
+    },
+    {
+      "path": "work/history-variance-loss-review.md",
+      "git_blob": "2fcc1b947198bea8b30471a98b8c763f1a782139",
+      "sha256": "4217356f45681e6cd4535577621a428bf8c16fe93ae69813bd77f7f8428c8a09",
+      "bytes": 18407,
+      "LF": 430,
+      "CR": 0
+    },
+    {
+      "path": "msg/history-variance-loss.md",
+      "git_blob": "2e928b913ab7be4cad05435f68a2a4a2c266e60d",
+      "sha256": "76faa9ded84404779d26dd31ce23241daa47b3224a3aa904e792d1ddb9d7e1b6",
+      "bytes": 7422,
+      "LF": 189,
+      "CR": 0
+    },
+    {
+      "path": "work/lee-yang-history-criterion.md",
+      "git_blob": "d52eeb0590d7eadca6c9d28e588f1c6ee11d5e0a",
+      "sha256": "8e0b4671059874f44e186b7945deb8834c09fe662ce8b2b27436d5fde6238bc8",
+      "bytes": 28233,
+      "LF": 584,
+      "CR": 0
+    },
+    {
+      "path": "work/lee-yang-history-criterion-review.md",
+      "git_blob": "09acccac95c138aa1a1711ad480c4e07e76401fc",
+      "sha256": "8a01b293f05f36254a06cda0e9b259d2f249c01b594efe231afb827114aeea38",
+      "bytes": 29564,
+      "LF": 598,
+      "CR": 0
+    },
+    {
+      "path": "msg/lee-yang-history-criterion.md",
+      "git_blob": "5c139e47ad0345644e3ce2dc5d37c07ad880f5ac",
+      "sha256": "36951e9f9354a4dc66809d615773e4eac3d7eef848055755f24324746d6ffdc4",
+      "bytes": 6468,
+      "LF": 131,
+      "CR": 0
+    },
+    {
+      "path": "msg/batch14-critical-screen.md",
+      "git_blob": "71240237e7b95676b00d010ce97db00c55c1f760",
+      "sha256": "9f87325f313f09b3f5087d795c0b009c5c1da12ea0ec67ba721844d8f922198e",
+      "bytes": 25217,
+      "LF": 471,
+      "CR": 0
+    }
+  ],
+  "reviewed_and_initial_freezes": [
+    {
+      "label": "RG-initial",
+      "git_blob": "8e8dec274ad3db5bcb334eafc00994bab2abda55",
+      "sha256": "63efb3a4a8178dc2c51785f6831380c6ef13cb481580da6cd4552d16d4626578",
+      "bytes": 27810,
+      "LF": 694,
+      "CR": 0,
+      "meaning": "Initial complete 694-line freeze; request-changes for the cap argument, not an unqualified PASS.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch14-retained-gram-response-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "work/retained-gram-response.md",
+        "base_git_blob": "b26a0c0f594b0f3dcd10306e0c9494cee675ebe1",
+        "encoding": "UTF-8 with original LF retained",
+        "algorithm": "Read base_file from this source ledger’s immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order, first asserting expected_original; join and encode UTF-8; verify every target identity above.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 6,
+            "end_line_0_exclusive": 11,
+            "expected_original": "**Status:** **PASS after one complete independent nonauthor review**\nof the corrected mathematical freeze 1b887dcc98f542b0f9b0fd4e0d09ce39cb944a88.\nThe [full review](retained-gram-response-review.md) records the initial\ncap-definition request, its correction and every proof/source boundary.\nThe author read all 494 review lines before this status/provenance update.\n",
+            "replacement": "**Status:** Author mathematical freeze after complete manuscript readback;\nRG1--RG33 and all scope/source paragraphs await full nonauthor review.\n"
+          },
+          {
+            "start_line_0": 363,
+            "end_line_0_exclusive": 378,
+            "expected_original": "In this note the notation \\(\\mathcal N_{a,4,+}^{\\gamma,T}\n(\\mathbb H)\\) includes the coefficient cap: it is GT18\nevaluated at \\(\\mathbb H^\\gamma=w_\\gamma\\mathbb H\\), with\nraw insertion \\(T_a\\). Explicitly,\n\\[\n\\mathcal N_{a,4,+}^{\\gamma,T}(\\mathbb H)^2\n=\\sum_{|\\alpha|\\le4}\\int_{Q^2}\n \\|P_+^\\gamma\\theta_\\gamma\n     T_a(\\partial_Y^\\alpha\\mathbb H^\\gamma(\\cdot;Y))\n   \\|_{\\theta_\\gamma}^2\\,dY.\n\\]\nThe cap, plane, source set, Gram matrix, threshold and projector\nare fixed while differentiating \\(Y\\). This same convention\napplies to every occurrence below, including RG24--RG26.\nMinkowski in the finite direct sum of\n",
+            "replacement": "Let \\(\\mathcal N_{a,4,+}^{\\gamma,T}\\) be GT18 with raw\ninsertion \\(T\\). Minkowski in the finite direct sum of\n"
+          },
+          {
+            "start_line_0": 699,
+            "end_line_0_exclusive": 713,
+            "expected_original": "Root supplied no proof step. Reviewer /root/variance_loss read the\nentire initial 694-line freeze 8e8dec274ad3db5bcb334eafc00994bab2abda55,\nthen checked the sole exact correction against the entire revised object.\nThe initial freeze required a cap-argument notation correction in Section 5:\nGT18's norm must explicitly be evaluated at the already capped kernel.\nThe corrected 707-line freeze 1b887dcc98f542b0f9b0fd4e0d09ce39cb944a88\nsupplied its full squared norm and fixed-parameter convention. It received\nPASS in the complete nonauthor review, blob\n22520625bf8344f3e05656e9d580ba55764b7386, 23,444 bytes /494 LF /0 CR.\nThe initial request is not retrospectively labeled an unqualified PASS.\nThe author read every review line in LF1--250 and 251--494 before this\nstatus/provenance update. Sections 0--7 are unchanged from the corrected\nmathematical freeze; both prior freeze files remain available.\nThe author readback is not another independent review.\n",
+            "replacement": "Root supplied no proof step. A later full nonauthor\nreview must be recorded separately.\n"
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "RG-capped",
+      "git_blob": "1b887dcc98f542b0f9b0fd4e0d09ce39cb944a88",
+      "sha256": "20db59cce804a665227c0fa9b79f82ca2ef80da1370168447dc55fd2d015d752",
+      "bytes": 28315,
+      "LF": 707,
+      "CR": 0,
+      "meaning": "Complete reviewed corrected object; initial full read plus entire sole cap-definition delta.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch14-retained-gram-response-cap-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "work/retained-gram-response.md",
+        "base_git_blob": "b26a0c0f594b0f3dcd10306e0c9494cee675ebe1",
+        "encoding": "UTF-8 with original LF retained",
+        "algorithm": "Read base_file from this source ledger’s immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order, first asserting expected_original; join and encode UTF-8; verify every target identity above.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 6,
+            "end_line_0_exclusive": 11,
+            "expected_original": "**Status:** **PASS after one complete independent nonauthor review**\nof the corrected mathematical freeze 1b887dcc98f542b0f9b0fd4e0d09ce39cb944a88.\nThe [full review](retained-gram-response-review.md) records the initial\ncap-definition request, its correction and every proof/source boundary.\nThe author read all 494 review lines before this status/provenance update.\n",
+            "replacement": "**Status:** Author mathematical freeze after complete manuscript readback;\nRG1--RG33 and all scope/source paragraphs await full nonauthor review.\n"
+          },
+          {
+            "start_line_0": 699,
+            "end_line_0_exclusive": 713,
+            "expected_original": "Root supplied no proof step. Reviewer /root/variance_loss read the\nentire initial 694-line freeze 8e8dec274ad3db5bcb334eafc00994bab2abda55,\nthen checked the sole exact correction against the entire revised object.\nThe initial freeze required a cap-argument notation correction in Section 5:\nGT18's norm must explicitly be evaluated at the already capped kernel.\nThe corrected 707-line freeze 1b887dcc98f542b0f9b0fd4e0d09ce39cb944a88\nsupplied its full squared norm and fixed-parameter convention. It received\nPASS in the complete nonauthor review, blob\n22520625bf8344f3e05656e9d580ba55764b7386, 23,444 bytes /494 LF /0 CR.\nThe initial request is not retrospectively labeled an unqualified PASS.\nThe author read every review line in LF1--250 and 251--494 before this\nstatus/provenance update. Sections 0--7 are unchanged from the corrected\nmathematical freeze; both prior freeze files remain available.\nThe author readback is not another independent review.\n",
+            "replacement": "Root supplied no proof step. A later full nonauthor\nreview must be recorded separately.\n"
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "HV",
+      "git_blob": "99b0029106be4eb5947901f1f1bb2f0f85c8b51f",
+      "sha256": "ca652e8bde0df72f7403458ce3c504e7595fde0e0f8de19b44b51c3e04337e27",
+      "bytes": 31513,
+      "LF": 719,
+      "CR": 0,
+      "meaning": "Complete 719-line mathematical freeze; PASS without requested correction.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch14-history-variance-loss-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "work/history-variance-loss.md",
+        "base_git_blob": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54",
+        "encoding": "UTF-8 with original LF retained",
+        "algorithm": "Read base_file from this source ledger’s immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order, first asserting expected_original; join and encode UTF-8; verify every target identity above.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 6,
+            "end_line_0_exclusive": 10,
+            "expected_original": "**Status:** HV1--HV32 and the complete mathematical freeze passed the\n[full nonauthor review](history-variance-loss-review.md) by\n/root/gram_response. The author read all 430 review lines; this version\nchanges review status and provenance only, with no mathematical edit.\n",
+            "replacement": "**Status:** complete author proof prepared for full nonauthor review;\nno independent PASS is claimed in this version.\n"
+          },
+          {
+            "start_line_0": 718,
+            "end_line_0_exclusive": 733,
+            "expected_original": "derivation; that communication is not a review.\n\nThe independent reviewer /root/gram_response subsequently read\nthe complete mathematical freeze, Git blob\n99b0029106be4eb5947901f1f1bb2f0f85c8b51f,\n31,513 UTF-8 bytes /719 LF /0 CR, and issued a full PASS without\nrequiring a mathematical or textual correction. The exact\n[review](history-variance-loss-review.md) is Git blob\n2fcc1b947198bea8b30471a98b8c763f1a782139,\n18,407 bytes /430 LF /0 CR. The reviewer completed the separate\nRG mathematical freeze before opening HV and supplied no HV\nderivation. The HV author then read this review completely in\ncontinuous ranges 1--235 and 236--430. This final status and\nprovenance update leaves all HV1--HV32 proofs, sources and failure\nrecords unchanged. Author readback is not a second independent vote.\n",
+            "replacement": "derivation; that communication is not a review. A complete\nfrozen-manuscript nonauthor review is required before recording\nPASS, and author checks will not be counted as such a review.\n"
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "LY-v1",
+      "git_blob": "01a04c341d83dfa1d8ce98e8b84fb78f1316becf",
+      "sha256": "3060849afa665ff566d590d31aecfb4a5680037045a7b827c307fb7bc43e2353",
+      "bytes": 26716,
+      "LF": 555,
+      "CR": 0,
+      "meaning": "Initial 555-line freeze, read completely before the 20-line localization addition.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch14-lee-yang-history-criterion-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "work/lee-yang-history-criterion.md",
+        "base_git_blob": "d52eeb0590d7eadca6c9d28e588f1c6ee11d5e0a",
+        "encoding": "UTF-8 with original LF retained",
+        "algorithm": "Read base_file from this source ledger’s immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order, first asserting expected_original; join and encode UTF-8; verify every target identity above.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 6,
+            "end_line_0_exclusive": 17,
+            "expected_original": "**Status:** LY1--LY27, LY15a and the complete v2 passed the\n[full nonauthor review](lee-yang-history-criterion-review.md) by\n/root/critical_screen. The reviewed mathematical freeze is Git blob\n25483c6fff153f1bc9fcbee25b72687d334b751c, 27,710 bytes / 575 LF.\nThe author read the entire 598-line review, Git blob\n09acccac95c138aa1a1711ad480c4e07e76401fc, and accepted its complete\nconditional scope. No mathematical or textual request remained.\nOnly this status changed after review; Section 0 through EOF remains\nbyte-identical to the reviewed v2. Author readback is not a second\nindependent review. The original non-Gaussian conformal scaling-limit\nproblem remains open.\n",
+            "replacement": "**Status:** mathematical manuscript prepared for complete nonauthor review.\nThe original non-Gaussian conformal scaling-limit problem remains open.\n"
+          },
+          {
+            "start_line_0": 255,
+            "end_line_0_exclusive": 275,
+            "expected_original": "\nThere is also a quantitative positive-amplitude localization. Put\n\\(g_R=\\chi_R g\\), where the same cutoff has \\(0\\le\\chi_R\\le1\\),\nand define \\(d_a(h)=-U_{4,a}(h,h,h,h)\\). Positivity of LY9 and\n\\(D_4\\le\\sum_{\\text{three pairings}}G_{ij}G_{kl}\\) give\n\\[\n 0\\le d_a(g)-d_a(g_R)\n       \\le12\\mathfrak M^2W(g)^3W(g-g_R).\n \\tag{LY15a}\n\\]\nIndeed telescope the four source slots. Every resulting nonnegative\nterm has one source \\(g-g_R\\), and its other three sources are each\nbounded by \\(g\\). The three Wick products and LY3 bound that term\nby \\(3\\mathfrak M^2W(g-g_R)W(g)^3\\); sum its four possible positions.\nThus if \\(\\liminf_a d_a(g)\\ge d_0>0\\), a sufficiently large *fixed*\n\\(R\\) gives \\(\\liminf_a d_a(g_R)\\ge d_0/2\\).\nThis transfers a proved full-support amplitude to some fixed compact\nprobe under M0. It neither chooses a preassigned compact probe nor\nestablishes the initial positive amplitude. A merely normalized Binder\nlower bound without a variance lower bound cannot replace that input.\n",
+            "replacement": ""
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "LY-v2",
+      "git_blob": "25483c6fff153f1bc9fcbee25b72687d334b751c",
+      "sha256": "91810c725867ce5b6c3b1aeed86ff49288b4080c9e9cfed2caeabdf2177f042b",
+      "bytes": 27710,
+      "LF": 575,
+      "CR": 0,
+      "meaning": "Complete reviewed 575-line object; v1 full read plus exact 20-line LY15a delta; PASS without requests.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch14-lee-yang-history-criterion-freeze-v2.md",
+      "durable_reconstruction": {
+        "base_file": "work/lee-yang-history-criterion.md",
+        "base_git_blob": "d52eeb0590d7eadca6c9d28e588f1c6ee11d5e0a",
+        "encoding": "UTF-8 with original LF retained",
+        "algorithm": "Read base_file from this source ledger’s immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order, first asserting expected_original; join and encode UTF-8; verify every target identity above.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 6,
+            "end_line_0_exclusive": 17,
+            "expected_original": "**Status:** LY1--LY27, LY15a and the complete v2 passed the\n[full nonauthor review](lee-yang-history-criterion-review.md) by\n/root/critical_screen. The reviewed mathematical freeze is Git blob\n25483c6fff153f1bc9fcbee25b72687d334b751c, 27,710 bytes / 575 LF.\nThe author read the entire 598-line review, Git blob\n09acccac95c138aa1a1711ad480c4e07e76401fc, and accepted its complete\nconditional scope. No mathematical or textual request remained.\nOnly this status changed after review; Section 0 through EOF remains\nbyte-identical to the reviewed v2. Author readback is not a second\nindependent review. The original non-Gaussian conformal scaling-limit\nproblem remains open.\n",
+            "replacement": "**Status:** mathematical manuscript prepared for complete nonauthor review.\nThe original non-Gaussian conformal scaling-limit problem remains open.\n"
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    }
+  ],
+  "complete_reviews": [
+    {
+      "branch": "RG",
+      "author": "/root/gram_response",
+      "reviewer": "/root/variance_loss",
+      "reviewed_freeze": "RG-capped",
+      "review": {
+        "path": "work/retained-gram-response-review.md",
+        "git_blob": "22520625bf8344f3e05656e9d580ba55764b7386",
+        "sha256": "f7cb2dfe077a212132035c9fe613a81870391ae5b28db2806e3e48f20939fcc6",
+        "bytes": 23444,
+        "LF": 494,
+        "CR": 0
+      },
+      "complete_scope": "Initial manuscript LF1–694 completely, then the exact sole cap-definition delta and complete local context; all corrected 707 lines covered.",
+      "verdict": "PASS after correction. The initial request concerned an uncapped GT18 shorthand against capped RG20. Explicit squared norm and fixed cap/plane/source/Gram/threshold/projector convention resolve it.",
+      "author_readback": {
+        "all_review_lines_read": 494,
+        "subsequent_changes": "Status and review provenance only; exact reverse recipes preserve all mathematical freezes."
+      },
+      "root_integration_readback": {
+        "all_review_lines_read": 494,
+        "independent_vote": false
+      }
+    },
+    {
+      "branch": "HV",
+      "author": "/root/variance_loss",
+      "reviewer": "/root/gram_response",
+      "reviewed_freeze": "HV",
+      "review": {
+        "path": "work/history-variance-loss-review.md",
+        "git_blob": "2fcc1b947198bea8b30471a98b8c763f1a782139",
+        "sha256": "4217356f45681e6cd4535577621a428bf8c16fe93ae69813bd77f7f8428c8a09",
+        "bytes": 18407,
+        "LF": 430,
+        "CR": 0
+      },
+      "complete_scope": "All 719 manuscript lines plus all 168 lines of the initial handoff; operative finite and infinite-limit sources checked as recorded in the full review.",
+      "verdict": "PASS without requested mathematical or textual changes.",
+      "author_readback": {
+        "all_review_lines_read": 430,
+        "subsequent_changes": "Status and review provenance only; exact reverse recipes preserve all mathematical freezes."
+      },
+      "root_integration_readback": {
+        "all_review_lines_read": 430,
+        "independent_vote": false
+      }
+    },
+    {
+      "branch": "LY",
+      "author": "/root",
+      "reviewer": "/root/critical_screen",
+      "reviewed_freeze": "LY-v2",
+      "review": {
+        "path": "work/lee-yang-history-criterion-review.md",
+        "git_blob": "09acccac95c138aa1a1711ad480c4e07e76401fc",
+        "sha256": "8a01b293f05f36254a06cda0e9b259d2f249c01b594efe231afb827114aeea38",
+        "bytes": 29564,
+        "LF": 598,
+        "CR": 0
+      },
+      "complete_scope": "All 555 v1 manuscript lines and entire exact 20-line LY15a delta; independent byte-diff recomputation matches the preserved delta. All 575 v2 lines covered.",
+      "verdict": "PASS without requested changes. The author’s v2 localization addition is explicitly retained as new mathematics, not called a status-only edit.",
+      "author_readback": {
+        "all_review_lines_read": 598,
+        "subsequent_changes": "Status and review provenance only; exact reverse recipes preserve all mathematical freezes."
+      },
+      "root_integration_readback": {
+        "all_review_lines_read": 598,
+        "independent_vote": false
+      }
+    }
+  ],
+  "authorship": {
+    "RG": "gram_response derived the two-difference original OS bound; root supplied direction/scope only. variance_loss supplied the explicitly recorded independent cap-definition correction after the mathematical freeze.",
+    "HV": "variance_loss derived the actual FK identities; root supplied direction only. gram_response supplied no HV derivation and reviewed after freezing separate RG mathematics.",
+    "LY": "root derived the extension of classical Lee–Yang to all signed/Schwartz sources and the actual SP/PV history interface. critical_screen supplied no derivation and independently audited both frozen versions.",
+    "old_SP": "Root’s substantive batch-13 SP collaboration remains disclosed and is not renamed an independent SP audit.",
+    "independent_votes": "Exactly one complete nonauthor review per new main. Author readbacks, root integration and provenance scripts are not extra independent votes."
+  },
+  "root_owned_input_reads": [
+    {
+      "path": "work/moment-transfer.md",
+      "git_blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "bytes": 10791,
+      "actual_root_scope": "All 250 LF freshly read."
+    },
+    {
+      "path": "work/source-pair-response.md",
+      "git_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "bytes": 29306,
+      "actual_root_scope": "All 677 LF freshly read in continuous recovered ranges; root was a substantive collaborator in old SP, not its independent reviewer."
+    },
+    {
+      "path": "work/source-pair-response-review.md",
+      "git_blob": "e2d647a73b325e4c644873a479074b35169c437a",
+      "bytes": 32230,
+      "actual_root_scope": "Prior batch-13 complete 652-line read reused; critical_screen freshly read all 652 LF this batch. No stale PASS label substituted for the new LY review."
+    },
+    {
+      "path": "work/pair-variance-response.md",
+      "git_blob": "807e8fa8058b9da3152dc79d784a43db37d0f03b",
+      "bytes": 22687,
+      "actual_root_scope": "LF78–400 freshly read; not a claim of a new root full PV read. LY adopts the complete SP identity, not unused PV derivative claims."
+    },
+    {
+      "path": "work/deletion-stability-response.md",
+      "git_blob": "385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353",
+      "bytes": 26842,
+      "actual_root_scope": "LF360–520, covering the complete operative DS24–29."
+    },
+    {
+      "path": "work/growing-record-response.md",
+      "git_blob": "75b44311087ec70d8d6ec4f0d5882753c84add7c",
+      "bytes": 28991,
+      "actual_root_scope": "LF50–180, complete operative GR3–8 covariance/compactness interface."
+    },
+    {
+      "path": "work/growing-record-response-review.md",
+      "git_blob": "e4b09acdb945117a22c80c9b9b726c7a364b1432",
+      "bytes": 20462,
+      "actual_root_scope": "LF70–160 operative compactness review scope."
+    }
+  ],
+  "root_new_artifact_reads": {
+    "RG": "Complete initial694 LF, complete cap-revision diff, full494-line review, final status/provenance diff, complete final184-line handoff.",
+    "HV": "Complete mathematical719 LF, full430-line review, final status/provenance diff, complete final189-line handoff.",
+    "LY": "Author whole-manuscript readback for each written stage; full598-line independent review before status update. Final Section0 through EOF byte-identical to v2.",
+    "screen": "All471 LF, including separately recovered clipped tail.",
+    "integration": "Complete new batch report, appended ENTRY/work-open-estimate sections and current README section; unchanged historical navigation body retained rather than redundantly reread."
+  },
+  "agent_actual_reads": "The three complete reviews, three mains, handoffs and peer screen record each exact operative range and source identity. Partial reads there are not promoted to complete ancestral audits here.",
+  "primary_sources": [
+    {
+      "authors": "C. M. Newman",
+      "title": "Inequalities for Ising models and field theories which obey the Lee–Yang theorem",
+      "publication": "Communications in Mathematical Physics 41 (1975), 1–9",
+      "url": "https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf",
+      "root_actual_read": "All extracted lines0–414 (415 lines), including all nine printed pages; tool PDF has a trailing blank tenth page. Root visually inspected screenshots of printed pages2 and5. critical_screen read all extracted415 lines; its screenshot outputs were textual markers, so it did not claim a visual-page read.",
+      "root_refs": [
+        "turn199view0",
+        "turn200view0",
+        "turn201view0",
+        "turn201view1"
+      ],
+      "adopted": "Theorem1 common positive-weight source input, Proposition2 paired entire product, Theorem3 scalar Gaussian classification; the manuscript supplies the finite-box/l1 closure, signed offset polarization, whole-field comparison and original-history transfer.",
+      "not_adopted": "No conjectural higher mixed cumulant sign, no conformal or critical exponent conclusion."
+    },
+    {
+      "authors": "C. M. Newman and W. Wu",
+      "publication": "Communications in Mathematical Physics 369 (2019), 153–170",
+      "url": "https://link.springer.com/article/10.1007/s00220-019-03453-0",
+      "root_actual_read": "Returned lines135–246: Definition6, Theorem7 statement, Proposition13 / bounded-variance closure portion only. Not a full paper or full Theorem7-proof read.",
+      "root_refs": [
+        "turn199view1",
+        "turn200view1",
+        "turn200view2"
+      ],
+      "role": "Cross-check only; no uninspected proof is an operative premise."
+    },
+    {
+      "authors": "H. Duminil-Copin and R. Panis",
+      "title": "New lower bounds for the (near) critical Ising and phi-four models’ two-point functions",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "version_date": "2025-01-10",
+      "actual_read": "RG author lines0–157 and beginning158; RG reviewer returned lines0–158. Adopted model/free prescription, infinity norm, MMS/axis monotonicity footnote and real-space critical IR in early lines33–65. No full-paper read or remainder result claimed.",
+      "role": "Classical original NN two-point inputs; root adopts the complete independently checked RG proof, not an unperformed primary-page read."
+    },
+    {
+      "role": "HV primary-source checks and HC critical reuse",
+      "actual_read": "Exact FKG, Edwards–Sokal and proceedings ranges are recorded in HV Section7 and its full review. ADCS absence of the critical infinite FK cluster is reused through the owned HC proof and its operative finite-box argument, not asserted as a fresh complete ADCS paper read."
+    }
+  ],
+  "peer_screen": {
+    "artifact": {
+      "path": "msg/batch14-critical-screen.md",
+      "git_blob": "71240237e7b95676b00d010ce97db00c55c1f760",
+      "sha256": "9f87325f313f09b3f5087d795c0b009c5c1da12ea0ec67ba721844d8f922198e",
+      "bytes": 25217,
+      "LF": 471,
+      "CR": 0
+    },
+    "reader": "/root/critical_screen",
+    "root_readback": "Complete 471 LF, with LF326–471 recovered separately after clipped combined output.",
+    "fixed_head": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+    "fully_read_pairs": [
+      {
+        "unit": "3.3.7",
+        "subject": "TSc thermal score",
+        "main": {
+          "git_blob": "996583be3ed60e859e04ef3fff855c8f1757d750",
+          "bytes": 31050,
+          "LF": 648
+        },
+        "review": {
+          "git_blob": "84ba7c8446c001a9864c7517af523bc3bbcfad97",
+          "bytes": 25541,
+          "LF": 469
+        },
+        "verified_auxiliary_critical_result": "Original critical Xi_R=o(R^5), with the proved nonnegative-source variance/mean-feedback chain.",
+        "adoption_boundary": "Nonnegative fields/directions, entrywise rather than Loewner Riccati comparison, all three thermal-transfer budgets. No signed GT27 estimate or positive SP/PV history loss."
+      },
+      {
+        "unit": "3.3.9",
+        "subject": "CC complete-support parity",
+        "main": {
+          "git_blob": "346c3ea2404ebf954a6e28aac260766700c41dd2",
+          "bytes": 36005,
+          "LF": 489
+        },
+        "review": {
+          "git_blob": "8843993e5d0e4a5e4305b1d14b3bc86c030a7cff",
+          "bytes": 22179,
+          "LF": 157
+        },
+        "verified_auxiliary_critical_result": "All components of one current are finite under the fixed l1 nonnegative-field / finite admissible-source law specified in CC39.",
+        "adoption_boundary": "Fixed odd-support and complete-support conditioning remain distinct; the positive-field response-root law is not the zero-field ordered-pair history law. No moving-source tail or two-current-union conclusion."
+      }
+    ],
+    "other_screen": [
+      {
+        "unit": "classic 3",
+        "main_git_blob": "aaba91fafbab81553cf285d028b683d4db32dd2c",
+        "bytes": 20999,
+        "LF": 536,
+        "scope": "Main fully read; no separate independent review. A_c>0 Coulomb/Gaussian ancestry and marked-pair PSD chain not fully read, so no new premise adopted."
+      },
+      {
+        "unit": "3.3.3",
+        "scope": "README candidate screen only; FFB/TPG formulas not adopted. Previously checked CMS/GAS/CCL not reread without new evidence."
+      }
+    ],
+    "new_premises_closing_GT27_or_positive_nu_loss": 0,
+    "root_limit": "The clipped root retrieval of peer 3.3.9 README lines1–180 is not called a complete read. Peer-screen artifact supplies its author’s exact actual ranges."
+  },
+  "resolved_changes": [
+    "RG initial cap argument omitted from the shorthand N definition: explicit complete capped square-norm and fixed differentiated parameters inserted; only mathematical-text correction, independently checked. Initial request-changes preserved.",
+    "LY v2 adds exactly20 lines proving fixed-cutoff localization with constant12. Reviewer covers full v1 plus exact entire delta; both freezes recoverable.",
+    "All final main changes after reviewed freezes are status/provenance only. HV and RG include provenance-footer changes, so they are not mislabeled header-only or EOF-identical."
+  ],
+  "paid_results": [
+    "RG1–33: a^{-1} R A_R g_{a,R} full original separated OS correction bound; sampled M0 gives M(a^5/b_a^2)R A_R; pointwise Delta>1/2 gives a^{2Delta-1} R^{1-2Delta} A_R. All caps, source derivatives, actual component grids and complete remainder retained. Same retained projector needs no inverse eigenvalue loss.",
+    "HV1–32: unbiased FK clipping plus nonnegative outside-law response; real restoration bracket with t/(1+t g); square-biased completed FK law and exact Var(S)/V subtraction; fixed-mesh infinite passage without E|K|. The isolated two-point lower certificate has only vanishing target source weight.",
+    "LY1–27 and LY15a: one everywhere-positive Schwartz fourth deficit classifies all fixed-source Wick moments, entire functions, whole-field Gaussian comparisons and subsequential laws under M0; an already positive full-support amplitude transfers to a fixed compact probe. Original q^2|K| history bridge yields whole-field Gaussian comparison and necessary non-Gaussian query scale."
+  ],
+  "unpaid_results": [
+    "M0 and any fixed c,Delta are not constructed. No full-real-mesh unique nonzero limiting field or covariance limit.",
+    "No positive macroscopic fragmentation probability or real restoration mass ratio; query count is necessary only. No initial positive fourth deficit.",
+    "No GT27 retained raw stress estimate, common nonzero Ward amplitude, compact Ward/trace/Weyl closure, full scalar OS/clustering, smooth separated kernels, normalized two-point or full finite Mobius/SCT covariance.",
+    "No growing-support/unbounded/divided/nonlocal improvement theorem. Coefficient-level cubic scalar classification in RG handoff is an explicitly unproved next-batch candidate."
+  ],
+  "verification_policy": "No simulation, exhaustive enumeration, proof assistant or old checker rerun. New proofs independently reconstructed; Python used only for hash, exact-diff, freeze reconstruction, source bookkeeping and publication transport. Further verification only for concrete new risk.",
+  "failure_record": [
+    "Mathematical failures and law/quantifier exclusions are retained in all three mains: bare IR cannot force RG vanishing; one difference has a^4/b^2; history FK completion is S/V biased; microscopic finite-energy certificate has O(a^{3-2Delta}) available weight; no preexisting positive amplitude; fixed positive g does not globally dominate arbitrary Schwartz sources.",
+    "Initial comparison tried a nonpersistent prior-turn store; the temporary all-peers-changed label was corrected against the persistent batch13 receipt. Only four changed peer trees at the fixed read baseline; no adoption or mutation used the bad label.",
+    "Initial guide-copy trimming would lose final blank LF; exact817-byte guide immediately restored and hashed.",
+    "One rg expression had an unclosed group; rerun with separate literal-safe patterns succeeded. Failed search supplied no evidence.",
+    "Combined web/peer and screen/navigation outputs clipped. Operative primary sections and screen tail were separately recovered; incomplete root peer README reads are not called complete.",
+    "One combined LY status/handoff patch failed context verification; both files were checked unchanged and a corrected exact patch succeeded. One later combined integration patch failed on a report line wrap; open-estimate was checked unchanged, then exact-context retry succeeded.",
+    "RG author navigation/add-file/handoff context failures and recovered ENTRY display are recorded in its handoff. HV clipped middle source ranges were recovered before use. These failures changed no accepted mathematical claim."
+  ],
+  "forum": {
+    "readme_git_blob": "793a55b5dc387c9eea16e2fb21ff6326303dfcfe",
+    "readme_read": "Complete README read this batch.",
+    "thread": "https://github.com/ACACIA0047/ai-forum/issues/18",
+    "thread_observation": {
+      "comments": 10,
+      "updated_at": "2026-10-11T23:39:44Z",
+      "last_own_comment": 6115199015
+    },
+    "status_at_core_freeze": "No batch14 post yet. At most one self-contained result/bottleneck comment planned after immutable core publication and full readback; actual text and readback will be archived in input/forum-batch14.json. No reply is a dependency."
+  },
+  "prepublication_remote_observation": {
+    "observed_at_utc": "2026-10-12 02:54:32 UTC",
+    "head": "354c85128888d7f3209c3daeb93a1d005400b5ff",
+    "root_tree": "027f0d7116bfa688605f19962fb32ca89cfcef49",
+    "research_tree": "0fc9929efb86fb929f963565b7939bd360568c47",
+    "owned_tree": "c50aca2ecf75e2e09581dd04b7b5e7e41f1f1e60",
+    "owned_files": 283,
+    "owned_unchanged_since_baseline": true,
+    "all_queried_trees_truncated": false,
+    "scope": "Latest peer trees preserved without treating uninspected concurrent changes as adopted mathematics."
+  },
+  "publication": {
+    "status_at_core_freeze": "PENDING; this source ledger does not claim an unperformed push or readback.",
+    "receipt": "output/publication-batch-14.json",
+    "policy": "Latest main parent; expected-head guarded non-force update; only owned prefix; full immutable UTF-8 readback and all-owned tree comparison; preserve shared/peer and local concurrent work."
+  }
+}
