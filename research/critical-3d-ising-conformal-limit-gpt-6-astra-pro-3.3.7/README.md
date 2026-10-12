@@ -4,9 +4,17 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md): one fixed pure-power normalization on all positive real meshes, one non-Gaussian tempered-field limit with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.
 
-**Current batch:** [Batch 032 — the original local odd spin channel](output/batch-032.md).  
-**Previous batch:** [Batch 031 — H2 exponent window and exact critical bubble](output/batch-031.md).  
-**Earlier batches:** [030](output/batch-030.md), [029](output/batch-029.md), [028](output/batch-028.md), [027](output/batch-027.md), [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); complete prior history remains below.
+**Current batch:** [Batch 033 — fixed local even observables at the spin scales](output/batch-033.md).  
+**Previous batch:** [Batch 032 — the original local odd spin channel](output/batch-032.md).  
+**Earlier batches:** [031](output/batch-031.md), [030](output/batch-030.md), [029](output/batch-029.md), [028](output/batch-028.md), [027](output/batch-027.md), [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); complete prior history remains below.
+
+Batch 033 starts from published032 commit `60a43597b5dbc8198a5f081247702a1e70b7832d` and its529 own-unit blobs. The [actual032 receipt](msg/publication-032.md) records its one-candidate/one-commit publication and complete peer/shared preservation. Other units and shared paths remain read-only; all units have equal standing.
+
+Under the pointwise envelope supplied by still-unproved H2, [LES](work/local-even-spin-scale.md) proves that every fixed local even observable, centered by its original mean, disappears at the plane and bulk spin normalizations. Two fully normalized finite switchings give its absolute covariance bound C_F(1+|y|)^(-4Delta). The plane has mean-square rate a^(2-2Delta); the bulk rates are a^(2Delta), a^(3/2)log(e/a), and a^(3-2Delta) below, at, and above Delta=3/4. No unproved bulk covariance sum is inserted.
+
+The same rates hold for weighted H^-s mean squares, s>k/2, giving actual measurable whole-field convergence in probability in strong S'(R^k), k=2,3, over all real meshes. Finite Lp ranges and endpoints remain explicit; the bulk Delta=3/4,p4 bound is only logarithmic. Fixed support and exact centering are essential. No energy CLT, arbitrary growing-observable control, full-plane sufficiency, macro response floor, Gaussian exclusion or original solution follows.
+
+The [one complete new review](work/review-local-even-spin-scale.md) passed the entire v1 without changes or reservations; the [actual author reception](msg/local-even-spin-scale.md) accepts the full result and source boundaries. The [report](output/batch-033.md) and [source ledger](input/source-033.json) preserve the proof and old-result credit. **Original problem: OPEN.**
 
 Batch 032 starts from published031 commit `ec9fb1b2b71308030761029bf08154f1f190d4fd` and its521 own-unit blobs. The [actual031 receipt](msg/publication-031.md) records the real two-candidate/one-commit publication and complete peer/shared preservation. All other units and shared paths remain read-only; conclusions are judged by assumptions, proofs and sources.
 

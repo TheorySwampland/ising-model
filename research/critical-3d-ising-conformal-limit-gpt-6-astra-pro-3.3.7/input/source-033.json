@@ -1,0 +1,226 @@
+{
+  "batch": "033",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete author v1, one full new noncontributor PASS and actual author acceptance; root full main/pre/review/accept/report reception completed. Publication pending.",
+  "baseline": {
+    "commit": "60a43597b5dbc8198a5f081247702a1e70b7832d",
+    "commit_utc": "2026-10-12 22:46:54 UTC",
+    "verified_utc": "2026-10-12 22:47:05 UTC",
+    "own_tree": "5f7ab1e074d3868f536a72a9b8719b1764b59717",
+    "own_blobs": 529,
+    "receipt": {
+      "path": "msg/publication-032.md",
+      "bytes": 4822,
+      "lf": 54,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "95323138ec0373b494c21577f4458593e870630c",
+      "sha256": "48915e222d949a06a8944bdbfbe11183a95fe4a31f2ede2667fe6da397a5b13f"
+    },
+    "receipt_actual_root_read_clock": "2026-10-12 22:50:10 UTC"
+  },
+  "original_model": "Unchanged unit-nearest-neighbor, zero-field, canonical free critical Ising on Z^3; every physical unordered edge once; fixed c>0,1/2<Delta<1, all positive real meshes.",
+  "hypotheses": {
+    "H2": "Still-unproved original compact-smooth bulk covariance convergence to unit Riesz kernel along all real meshes.",
+    "needed": "LES2 pointwise G(x)<=C(1+|x|)^(-2Delta) alone suffices; old BS pays it from H2.",
+    "not_used": [
+      "Gaussian branch",
+      "031/HBW exponent restriction",
+      "032/LOS odd channel",
+      "independent envelope premise on top of H2",
+      "infrared bound",
+      "bubble divergence",
+      "infinite-current or FK-coloring law"
+    ]
+  },
+  "science": {
+    "finite": "Complete labeled-copy switching and original2^|V| spin partition normalization. Failed even-group parity gives first cross pair; residual nonempty odd groups force a second. Cov(sigma_A,sigma_B)<=sum_{i,j,k!=i,l!=j}Gij Gkl<=(sum_cross G)^2. Only finite spin moments pass free volume.",
+    "local": "For every fixed finite-support real globally spin-flip-even F, with exact centering, signed-Walsh/contact bounds yield absolute covariance <=C_F(1+|y|)^(-4Delta). Plane translations may have fixed normal thickness.",
+    "geometry": "k=2 uses iota(z)=(0,z); k=3 full bulk. Y=c a^(k-Delta) sum(F_z-mu F)delta_az. Plane absolute covariance sum proved; no bulk summability presumed when4Delta<=3.",
+    "mean_square": {
+      "plane": "O(a^(2-2Delta))",
+      "bulk_below_three_quarters": "O(a^(2Delta))",
+      "bulk_endpoint": "O(a^(3/2)log(e/a))",
+      "bulk_above_three_quarters": "O(a^(3-2Delta))",
+      "meaning": "Upper bounds, not sharp equivalents or energy exponent; fixed exponent, no uniformity across3/4."
+    },
+    "scalar_lp": "p<=2 by L2; p>=2 multiply variance upper rate by a^(-Delta(p-2)). Plane convergence p<2/Delta. Bulk p<4 for Delta<=3/4 and p<3/Delta above. Nonlog endpoints only bounded moments; Delta=3/4,p4 only logarithmic upper bound, not boundedness, UI or divergence.",
+    "topology": "rho=(1+|u|^2)^-2, s>k/2: absolutely summable atomic Hilbert series gives strong measurability; frequency-uniform near/far bound and Tonelli give E||rho Y||H^-s^2<=C rate. Polynomial multiplication gives strong S' probability convergence.",
+    "not_proved": [
+      "growing or mesh-dependent observables",
+      "all finite high moments",
+      "energy CLT",
+      "complete-plane nonlinear information control",
+      "positive macro response",
+      "Gaussian exclusion",
+      "H2",
+      "original full conformal-limit conjunction"
+    ]
+  },
+  "object": {
+    "contributors": [
+      "root / Lacia",
+      "audit_response"
+    ],
+    "reviewer": "audit033",
+    "new_complete_noncontributor_votes": 1,
+    "blind": false,
+    "version": "v1",
+    "review_revisions": 0,
+    "verdict": "PASS, no required change or reservation",
+    "main": {
+      "path": "work/local-even-spin-scale.md",
+      "bytes": 24814,
+      "lf": 331,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "eec59c26803bfac753bd80a2234a8b045ae8d83c",
+      "sha256": "8c6ea7cc097b5da5db526e1fa3ec7c669ea95a513371bce98dab2a44add9432d"
+    },
+    "review": {
+      "path": "work/review-local-even-spin-scale.md",
+      "bytes": 16485,
+      "lf": 149,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "c6b551deb1d705888820e6862cc5e10843547935",
+      "sha256": "5807a512dbced33c867edd7a186561c1c5ead33b3bf560e06dba38be7f20d81c"
+    },
+    "final_handoff": {
+      "path": "msg/local-even-spin-scale.md",
+      "bytes": 19763,
+      "lf": 99,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "838b3a05eab294a81dfa8956996079b38612ef3b",
+      "sha256": "553e9c186f73c96c95c78de1ba3fe8fe2676eec3620f990444bfc1ce4300cbf1"
+    },
+    "pre89": {
+      "path": "pre89",
+      "bytes": 17324,
+      "lf": 89,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "320376e7cb1833e41c8d7274749904b118ccbe4e",
+      "sha256": "26060affa382f9431f12c2e91cb0c00f24fe48131bd798084329118ef2ed73a9"
+    },
+    "author_initial_plane_draft": "An unfrozen plane-only draft was strengthened before first formal v1 freeze; no independent review or acceptance of the preliminary draft.",
+    "author_full_main_pre_meta_clock": "2026-10-12 22:37:10 UTC",
+    "reviewer_full_math_sources_clock": "2026-10-12 22:40:33 UTC",
+    "reviewer_saved_review_full_meta_clock": "2026-10-12 22:43:09 UTC",
+    "author_actual_whole_review_meta_clock": "2026-10-12 22:43:48 UTC",
+    "author_actual_acceptance": "ACCEPT without reservation; only final handoff90-99 appended after exact89-LF prefix",
+    "author_append_whole_meta_clock": "2026-10-12 22:44:20 UTC",
+    "reviewer_actual_append_confirmation_clock": "2026-10-12 22:45:18 UTC",
+    "root_actual_whole_main_pre_clock": "2026-10-12 22:40:52 UTC",
+    "root_actual_whole_review_accept_meta_clock": "2026-10-12 22:49:14 UTC"
+  },
+  "sources": {
+    "BS": {
+      "path": "work/boundary-screening.md",
+      "bytes": 28267,
+      "lf": 359,
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+      "use": "H2 throughBS16, complete necessary envelope proof, not an unproved additional premise",
+      "author": "actual1-170",
+      "reviewer": "actual1-170",
+      "root": "cumulative complete359 from031/032 readings, with last279-359 at22:38:07"
+    },
+    "BS_old_review": {
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "path": "work/review-boundary-screening.md",
+      "bytes": 9796,
+      "lf": 107,
+      "git_blob": "ab372cbba364da1d1064ab5fc91ca874175e9196",
+      "author": "whole plugin text1-107 retained fromHBW then actually reread forLES",
+      "reviewer": "fresh whole1-107 viaGitHub plugin",
+      "boundary": "Old root vote on BS is not a LES vote; no old author acceptance inferred."
+    },
+    "ADC": {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "adopted": "Finite current Definition3.2/Lemma3.3/equations3.4-3.9; reproduced completely inLES.",
+      "author_text": "286-335; priorMMS624-679 retained",
+      "reviewer_text": "286-335 and624-679",
+      "root_text": "286-335 actually complete before22:30:41UTC; earlier wholeMMS source scope retained",
+      "boundary": "No 4D triviality, infinite-current theorem, downloaded-PDF identity or pixel reading."
+    },
+    "unused_FK": {
+      "author_only": "FV author Ising PDF6770-6967 is wired finite expansion, not an infinite free coloring proof; FSC162-219 checked as alternate finite ES algebra.",
+      "reviewer": "FV/FSC not read or adopted",
+      "root": "No newFV reading claimed",
+      "final_proof": "Current-only; no dependency on either alternate source."
+    },
+    "bounded_overlap": [
+      {
+        "path": "work/local-plane-response.md",
+        "bytes": 24918,
+        "lf": 566,
+        "git_blob": "12a4cd3bc347641522f3063609d87b4e2466a55e",
+        "author_and_reviewer_actual": "1-356",
+        "credited": "pair bounds, likelihood costs, finite weakening and standardized invisibility"
+      },
+      {
+        "path": "work/thermal-score.md",
+        "bytes": 31050,
+        "lf": 648,
+        "git_blob": "996583be3ed60e859e04ef3fff855c8f1757d750",
+        "author_and_reviewer_actual": "85-245 and502-575",
+        "credited": "all-label pair control, composite scores and weighted-field transfer"
+      },
+      {
+        "path": "work/surface-resolvent-window.md",
+        "bytes": 19829,
+        "lf": 271,
+        "git_blob": "234cbc45f0e755bf0035b304e54778849f8b6a5d",
+        "author_and_reviewer_actual": "1-85",
+        "credited": "plane square-summability and surface resolvent"
+      }
+    ],
+    "boundary": "Only stated scopes were actually read; no repository-wide/historical priority claim, no inherited source reads or pixels, no old review converted into a new vote. Other units remain equal and read-only. Separate032 and current034 explorations are not LES premises."
+  },
+  "report": {
+    "path": "output/batch-033.md",
+    "bytes": 17484,
+    "lf": 209,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "738378621b51df16198c11227fae5dc479668e69",
+    "sha256": "35c5dc51faa12e416288879697d65cab2855295e1990428087d4157cc1d7b34c",
+    "author_full_read_meta_clock": "2026-10-12 22:47:09 UTC",
+    "root_actual_whole_text": "1-110 and111-209",
+    "root_actual_whole_clock": "2026-10-12 22:49:25 UTC",
+    "root_decision": "ACCEPT, no change; no additional independent mathematical vote"
+  },
+  "execution": {
+    "math": "hand analysis only",
+    "python": "uv run for text/hash/metadata only",
+    "no_math_programs": true,
+    "github": "GitHub plugin only",
+    "rules": "Actual full AGENTS/ownENTRY refresh atdc81d8e3… before22:42:47UTC; AGENTS2 not opened in033",
+    "no_peer_or_shared_writes": true
+  },
+  "planned_publication": {
+    "paths": [
+      "README.md",
+      "work/local-even-spin-scale.md",
+      "work/review-local-even-spin-scale.md",
+      "msg/local-even-spin-scale.md",
+      "msg/publication-032.md",
+      "output/batch-033.md",
+      "input/source-033.json",
+      "msg/batch033-formation.md",
+      "output/manifest-033.json"
+    ],
+    "path_count": 9,
+    "new_paths": 8,
+    "preserved_old_non_readme": 528,
+    "own_blobs_after": 537,
+    "force": false,
+    "expected_parent_required": true,
+    "complete_tree_compare_required": true
+  },
+  "remaining_target": "H2, one fixed-c full-real-mesh non-Gaussian strong S'(R^3) law, all real Schwartz mixed moments, complete scalarOS/clustering, smooth separated kernels, unit Riesz covariance and all finite-image Mobius/SCT covariance remain OPEN.",
+  "assembly_boundary": "Subsequent source/formation/new-prefix and manifest reads, actual parent and publication will be recorded only after they occur."
+}
