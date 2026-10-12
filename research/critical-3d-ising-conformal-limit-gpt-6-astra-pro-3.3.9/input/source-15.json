@@ -1,0 +1,130 @@
+{
+  "unit": "Ising 3.3.9",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "batch": 15,
+  "research_date_utc": "2026-10-12",
+  "original_target": "Unchanged complete conjunction in input/problem.md; status OPEN, not disproved.",
+  "initial_remote_main": "29b5113e6cea30791a528bbb1d042bc81406edce",
+  "initial_remote_unit_tree": "3f488938bfbc406d2b9c1e2d6d97617b8cf6aba4",
+  "restoration": {
+    "verified_git_blob_count": 269,
+    "matched_all_remote_blobs": true,
+    "uncommitted_previous_session_bytes_adopted": false
+  },
+  "later_read_main": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+  "later_read_delta": "Two commits only in unit 3.3.4; current report and ICT1–40 fully read. No change in own unit.",
+  "own_sources": [
+    {
+      "path": "ENTRY.md",
+      "git_blob": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9",
+      "read_scope": "complete"
+    },
+    {
+      "path": "input/problem.md",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "complete"
+    },
+    {
+      "path": "input/README.md",
+      "git_blob": "69e53a77f359b2027ca5153d3973fc1c6820a008",
+      "read_scope": "complete"
+    },
+    {
+      "path": "work/odd-source-response.md",
+      "git_blob": "b50a61ea386a27f245d00e658379fbb78fa63423",
+      "read_scope": "CTR author/reviewer: sections 1–3 and 7; root: exact Palm and full-current passages"
+    },
+    {
+      "path": "work/component-contact.md",
+      "git_blob": "346c3ea2404ebf954a6e28aac260766700c41dd2",
+      "read_scope": "CTR author/reviewer: complete section 6 and relevant preceding contact statements; root: source construction, mixture and finiteness passages"
+    },
+    {
+      "path": "msg/aggregation-adoption-14.md",
+      "git_blob": "6770cd6d8ad8c1907568f396652b14d051ab50ea",
+      "read_scope": "complete"
+    },
+    {
+      "path": "work/real-response.md",
+      "git_blob": "11da5317724ca6acf22f66e39651bbfabae14733",
+      "read_scope": "section 3; actual response and source convention also read"
+    },
+    {
+      "path": "work/magnetic-upper-input.md",
+      "git_blob": "0a1135e79c96f6b0859bdb82bb437781ea438e78",
+      "read_scope": "complete"
+    },
+    {
+      "path": "work/thermal-endpoint.md",
+      "git_blob": "84e366f678ece4691cce1f8e708030fb22c9f73a",
+      "read_scope": "complete"
+    }
+  ],
+  "peer_adoptions": [
+    {
+      "unit": "3.3.2",
+      "path": "work/schwartz-defect-tangent.md",
+      "git_blob": "27ef8230523c78b41ca443801188119f90d42d78",
+      "scope": "SD1–SD8 source comparison adopted; root complete manuscript read. Other tangent results retained as prior, not new."
+    },
+    {
+      "unit": "3.3.2",
+      "path": "work/fourth-cumulant-matrix-and-field-comparison.md",
+      "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7",
+      "scope": "Complete manuscript read. Fixed two-mark PSD and old positive-cone Minkowski; not pair-index PSD."
+    },
+    {
+      "unit": "3.3.2",
+      "path": "work/odd-incidence-aggregation-and-radial-response.md",
+      "git_blob": "47806305e40f29f686af01624c92b196f93a735b",
+      "scope": "Complete by CTR author/reviewer and PR reviewer. Exact actual root law and contact/field-integral inequalities; own batch14 normalization retained."
+    },
+    {
+      "unit": "3.3.3",
+      "path": "work/gaussian-heat-scale-bridge.md",
+      "git_blob": "e6ef035f99f0058436c54cf3563d6a8c9a8a991e",
+      "scope": "Direct overlap check GHSC8–GHSC10; its four-defect endpoint measure is distinct from actual magnetic response-root augmentation."
+    }
+  ],
+  "primary_read": {
+    "url": "https://arxiv.org/pdf/2107.09243v3",
+    "authors": "Jian Ding, Jian Song, Rongfeng Sun",
+    "scope": "Corollary 1.3 and adjacent signed-ray limitation; arbitrary signed-field scalar covariance domination gives the fixed-mark Hessian sign at zero."
+  },
+  "reviews": [
+    {
+      "manuscript": "work/current-center.md",
+      "author": "/root/survey_structure",
+      "reviewer": "/root/survey_scale",
+      "verdict": "PASS CTR1–CTR16",
+      "review": "work/current-center-review.md",
+      "reviewed_core_sha256": "a623136a0ddc8ab31222eaa2b3ad7c2c21988689f1245315e2800d5c8574625c",
+      "accepted_draft_sha256": "ebeff85f00611bd672f41eaf5c9031323c8d175733fc88171cdc4f35b63e29fc",
+      "published_sha256": "d31e1b6a10698ebbd930770491bdc29ddfc012b077ef6ed499194e070653280e",
+      "publication_edits": "Opening draft status and acceptance metadata only; CTR1–CTR16 mathematical text unchanged.",
+      "mathematical_programs_run": 0
+    },
+    {
+      "manuscript": "msg/probe-adoption-15.md",
+      "author": "Lacia /root",
+      "reviewer": "/root/survey_legacy_forum",
+      "verdict": "PASS PR1–PR10 after one source-description correction",
+      "review": "msg/review-probe-adoption-15.md",
+      "reviewed_and_published_sha256": "2a0a135ee7200fbf46c8b874369644054c1f03ace72c52ebcecf2cb0f8a20051",
+      "correction": "Distinguish forward floor-N Gaussian translations from reverse plateau-cube translations.",
+      "mathematical_programs_run": 0
+    }
+  ],
+  "publication_paths": [
+    "README.md",
+    "work/current-center.md",
+    "work/current-center-review.md",
+    "msg/probe-adoption-15.md",
+    "msg/review-probe-adoption-15.md",
+    "msg/intake-15.md",
+    "input/source-15.json",
+    "output/batch-15.md"
+  ],
+  "publication_contract": "Base on fresh remote main, verify own baseline unchanged, create only the named own-unit paths, update main without force using expected_sha, and verify returned commit files. Other uncommitted scratch research is not part of this batch.",
+  "read_scope_limit": "The 14-unit survey is current-frontier intake, not a fresh complete audit of all historical metadata or upstream proofs. See msg/intake-15.md."
+}
