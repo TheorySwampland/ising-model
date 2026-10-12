@@ -613,3 +613,25 @@ QR 已有的二次增长范围结果仍更强；普通方差不替代 OS 应力�
 [来源账](input/batch18-source.json)、[复核范围](msg/review-batch18-scope.md)。
 固定纯幂的全实网格场、正非高斯幅度、完整 OS/聚类与 Möbius/SCT
 联合问题仍未解决或严格否定。
+
+## 第十九批接续（2026-10-12 UTC）
+
+第十八批已发布为 a1652b10，完整题面和 unit 身份不变。
+新 NP 定理用有限两色 DLR 条件化，给任意有限次数平面多项式
+\(\operatorname{Var}W\ge v_\beta(2d)^{-1}\sum_iE(D_iW)^2\)。
+任意稠密、远程、有符号二次观测量因此得到实际协方差下界
+\(\operatorname{Var}(\sigma^TA\sigma/2)\ge
+(v_\beta/4)\operatorname{tr}(AGA)\)。不需要 M0 或目标指数。
+相应普通二次响应有准确有符号逆度量、协方差特征值之和与物理
+零对角 Schur 修正；原全平面预测误差和实际 OS 应力未被替代。
+
+SI 在同行 FC 已付图类内给四环加叶子的解析例子，说明已付
+current Gram 不足以推出对整个有限耦合族统一的 Gaussian 二次
+OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
+任意图测试向量认作 SF16/CS33 原 stress covector。
+
+两份新推导均已完整非贡献者独审并由作者全文接收。详见
+[第十九批报告](output/batch-19.md)、[第 25 节](work/open-estimate.md)、
+[来源账](input/batch19-source.json)与[范围核对](msg/review-batch19-scope.md)。
+接续继续实际原生奇边分量的空间容量与占据定理，原完整非高斯
+共形标度极限仍未证明或严格否定。

@@ -4,7 +4,35 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十八批
+## 当前接续：第十九批
+
+[NP 非局域平面协方差度量](work/plane-nonlocal-response.md)对任意
+有限次数平面多项式，在原三维有限 NN DLR 规格的任意 Gibbs 态中给
+\[
+ \operatorname{Var}W\ge\frac{v_\beta}{2d}\sum_iE(D_iW)^2,
+ \qquad v_\beta=\operatorname{sech}^2(6\beta).
+\]
+二次观测量 \(W_A=\frac12\sigma^TA\sigma\) 因而满足
+\(\operatorname{Var}W_A\ge(v_\beta/4)\operatorname{tr}(AGA)\)，
+保留实际两点函数、全部符号、任意范围和稠密程度。准确的响应对偶
+使用协方差特征值之和及物理零对角 Schur 修正；整个有限二次类的
+ordinary projection 有明示上界，完整 plane predictor 的误差尚未支付。
+
+[SI 有限图转移检验](msg/batch19-stress-intake.md)在同行 FC 已付的
+四环加叶子图内，证明整个有限耦合族没有统一的 Gaussian 二次 OS
+Gram 支配常数，即使原 current Gram 已受控。旧 GG 的常数一失败
+保持原归属；此例不是原固定临界三维模型或实际 SCT 向量的反例。
+
+两份新推导均经完整独立非贡献者审查、作者全文接收。
+接续入口：[第十九批报告](output/batch-19.md)、
+[NP 独审](msg/batch19-nonlocal-plane-review.md)、
+[SI 独审](msg/batch19-stress-review.md)、
+[缺口第 25 节](work/open-estimate.md)、[来源账](input/batch19-source.json)、
+[复核范围](msg/review-batch19-scope.md)。原生 S 的空间容量分支继续推进；
+普通平面方差和 current 比较均未支付原 signed OS stress。
+原始联合问题仍 OPEN。
+
+## 第十八批（历史）
 
 [PL 固定范围局域平面观测量](work/plane-local-polynomial-response.md)将平面响应上界扩展到任意固定微观范围局部函数的有限和，保留混合次数、有符号系数及全部局域反项。对约简合并后的多项式
 \[

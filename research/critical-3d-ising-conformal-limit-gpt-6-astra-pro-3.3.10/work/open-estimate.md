@@ -2928,3 +2928,94 @@ PB/PT/RT 的可预测门限对响应有用，但不产生原生簇的空间下�
 完整原题继续 OPEN。接续需要实际原生空间扩散／容量的新下界、
 超出局域类的真实相关矩阵估计，或 SF/CS 中完整 signed 应力
 消去与共同非零 Ward 幅度，不能靠重复上方截断或更换概率律闭合。
+
+## 25. 第十九批：非局域普通 Gram 的准确度量
+
+### 25.1 不丢弃实际行相关的方差下界
+
+[NP4](plane-nonlocal-response.md)证明任意有限次数平面多项式在
+同一原三维 NN 规格的任意 Gibbs 态中满足
+\[
+ \operatorname{Var}W\ge\frac{v_\beta}{2d}\sum_iE(D_iW)^2,
+ \qquad v_\beta=\operatorname{sech}^2(6\beta).
+ \tag{25.1}
+\]
+每次仅条件化一个有限颜色的全部三维外部，没有把平面边缘律
+当作二维最近邻律。由此得到最高次数系数控制，允许低次反项；
+不是对所有混合次数系数平方和的无范围下界。
+
+对真实不重复无序点对，令 \(W_A=\sigma^TA\sigma/2\)，A 对称且
+物理零对角，G 为端点上的实际二阶矩阵。NP12–15 给
+\[
+ \operatorname{Var}W_A\ge\frac{v_\beta}{4}\operatorname{tr}(AGA),
+ \quad\Gamma_E\succeq\frac{v_\beta}{4}H_E,
+ \quad H_E\succeq v_\beta I.
+ \tag{25.2}
+\]
+H 的对角为 2，共端点条目为剩余两点的 G，其余为零。QR 先前的
+无范围系数下界仍有效；新增的是保留真实行相关的 Loewner 度量。
+完整 n 点 pair sum 的下界为
+\(v_\beta[(n-2)V_S+n]/4\)，\(V_S=E(\sum_S\sigma_i)^2\)。
+因此有实际平面磁化率的改善，尚无保证足够的临界渐近。
+
+### 25.2 原 signed covector 与对角限制
+
+对同一原态 \(Z\in L^2\)，\(r_e=\operatorname{Cov}(Z,\sigma_i\sigma_j)\)。
+NP20–25 给准确普通投影及其上界
+\[
+ \|\Pi_E(Z-EZ)\|_2^2=r^T\Gamma_E^{-1}r
+ \le\frac4{v_\beta}r^TH_E^{-1}r
+ =\frac1{v_\beta}\langle R,T_E^{-1}R\rangle_F,
+ \quad T_EA=P_E(GA+AG)/2.
+ \tag{25.3}
+\]
+符号必须保留，不能把 PL 的逐项上界直接放进逆矩阵。
+完整点对集合的物理零对角约束给
+\[
+ \langle R,T_0^{-1}R\rangle_F
+ =\sum_{kl}\frac{2|\widehat R_{kl}|^2}{\lambda_k+\lambda_l}
+   -b^TQ^{-1}b,
+ \quad Q=D^*T_G^{-1}D,\quad b=D^*T_G^{-1}R.
+ \tag{25.4}
+\]
+这里 \(\lambda_k\) 是实际 G 的特征值，D 嵌入物理坐标对角。
+特征值以和出现；Gaussian pair 的乘积并非这个度量。
+
+若 (25.3) 的右侧在原 mesh 上趋零，则整个指定二次探针类的
+标准化响应趋零；大的上界并不推出响应下界。同行 PV 已有的
+\(\Pi_E E[Z\mid\mathcal P]=\Pi_EZ\) 和准确预测误差保持原归属。
+尚需控制 \(\|E[Z\mid\mathcal P]-EZ-\Pi_E(Z-EZ)\|_2\)，才能从
+二次类推进到完整 plane predictor。有限次数导数界本身没有这个
+统一逼近结论，也不提供全无限平面算子的有界逆。
+
+### 25.3 current 预算不能替代原 OS covector
+
+[SI](../msg/batch19-stress-intake.md)接收同行 FC/TG/RP 的准确原
+current、固定删除矩阵与输出后验，保留 moving Hessian 和图类
+边界。SI8–14 在 FC 允许的四环加四叶上给真实 pair OS Gram K
+及同两点 Gaussian Gram；在显式向量上比值随有限耦合族无界。
+因此 FC current 平均不保证整个耦合族统一的 Gaussian OS 支配。
+旧 GG 已有的常数一失败没有被登记为新发现。
+
+这个有限例子不处理原固定 \(\beta_c\)、不构造原 stress covector
+的失败，也不否定原始联合问题。NP 的普通方差与该 OS Gram
+仍是不同对象；site reflection 固定平面函数不提供从一般 bulk
+OS 向量到这些函数的等距映射。SF16/CS33 需要保留原应力、源
+导数和符号的实际预算，其支付仍待新的机制。
+
+### 25.4 继续正幅度方向
+
+当前同行接收与读深见 [concurrent intake](../msg/batch19-concurrent-intake.md)。
+3.3.1 的新 SAC/QPE 说明在其明示 joint-collapse 条件下，全部
+Gaussian 观察与原 bounded pool 之间可以留下正信息；不能从
+该正差导出矛盾。原生 S、单 sourced 正支撑 T、augmented C
+和 physical FK 的来源始终保持各自定义。
+
+下一批正在研究实际原生 S 的占据/容量及空间分位数；未审草稿
+不并入本批已付结果。第 23–24 节记录的是相应当时已读来源的
+范围，并非后来全部同行原生定理的穷尽断言。需要继续定点读取
+新 ND、NP、SPC 等准确原文，再判断新证明和重叠。
+
+原正幅度目标 \(E\operatorname{Cap}_G(F;S)\ge cV\) 仍未在本批
+证明。即便以后建立，也还需原固定幂、全实网格极限、全部矩、
+完整 OS/聚类、光滑分离核与完整 Möbius/SCT 的联合论证。
