@@ -42,7 +42,7 @@ Coins 已积分的 \(D\) 是完成记录函数，不被提前交给 observer，�
  \mathcal C(wD)
  \le3^{2/7}6^{5/7}C_\xi^{3/7}\lambda_M^{-2/7}.
 \]
-证明先在实际停止及有限 cap、截断 \(D\wedge M\) 上使用点态占用界和 Hölder，再依次释放 cap 与截断；没有在两个有偏法之间交换条件。第二式使用真实总 attachment 质量 \(\mathcal C(w)\le3\)，直接控制这一原费用而非另一个试验的普通概率。
+证明在原实际停止和同一个 admitted finite cap 下，先对解析查询指标截断 \(N\) 及质量截断 \(D\wedge M\) 使用点态占用界和 Hölder，再先令 \(N\to\infty\)、后令 \(M\to\infty\)；实际实验的有限 cap 始终固定，没有在两个有偏法之间交换条件。第二式使用真实总 attachment 质量 \(\mathcal C(w)\le3\)，直接控制这一原费用而非另一个试验的普通概率。
 
 同一个逆矩还给门内**未乘 \(D\)** 的实际费用：
 \[

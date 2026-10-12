@@ -1,0 +1,339 @@
+{
+  "record_type": "WB_COMPLETE_NONAUTHOR_REVIEW_RECEIPT",
+  "unit": "Ising 3.3.6",
+  "review_identifier": "WBR28",
+  "reviewer": "/root/peer_survey_recent",
+  "completed_at_utc": "2026-10-12 10:55:26 UTC",
+  "verdict": {
+    "result": "PASS",
+    "mandatory_mathematical_corrections": 0,
+    "mandatory_source_corrections": 0,
+    "blocking_issues": 0,
+    "unresolved_defects": 0,
+    "reviewer_supplied_repairs": 0,
+    "author_modifications_during_review": 0,
+    "scope": "Complete frozen WB1–23 and all surrounding finite-law, allowed-pin, infinite-cylinder, source and formation statements."
+  },
+  "report": {
+    "path": "independent-review.md",
+    "bytes": 26585,
+    "LF": 218,
+    "sha256": "f02ecfb01d618e6547d9212e922a63b59590284b1dad3f81632239ab51a2a1bf",
+    "git_blob_sha": "87811542b8bc9d0126c2e582a6adb2bb11d1b774",
+    "complete_saved_body_readback": {
+      "first_block": "1–140",
+      "second_block": "141–218",
+      "complete": true
+    }
+  },
+  "checkpoint": {
+    "path": "checkpoint.md",
+    "bytes": 1906,
+    "LF": 11,
+    "sha256": "37c797d843fec25578b7208bd8808f554032b533b98b533ce83f1f9625f3aeb3",
+    "git_blob_sha": "bfda3bb000bbe7bb7dc5d416cf52092b21f6a631",
+    "complete_readback": true,
+    "status": "Historical preliminary checkpoint; final verdict is the report bound above."
+  },
+  "author_freeze_at_utc": "2026-10-12 10:46:44 UTC",
+  "author_inputs": [
+    {
+      "path": "blue-association-investigation/ordinary-blue-open-pin-association.md",
+      "bytes": 20411,
+      "LF": 270,
+      "sha256": "3cd8298f386db387814e3b87c97a53653a78bdda919d0276b5f7505c25e5a2e1",
+      "git_blob_sha": "45d78f8c843a6d0d11c414d475a9b88e43569664",
+      "complete_read": true,
+      "declared_identity_matches": true
+    },
+    {
+      "path": "blue-association-investigation/source-ledger.md",
+      "bytes": 7678,
+      "LF": 34,
+      "sha256": "0b8a2931fb3048696465add059fec15bee6bf0b945a115ea90ae3784652cdeb8",
+      "git_blob_sha": "2d15682b98546ca70dcaa2f21ea78c15c73e392f",
+      "complete_read": true,
+      "declared_identity_matches": true
+    },
+    {
+      "path": "blue-association-investigation/source-manifest.json",
+      "bytes": 6967,
+      "LF": 139,
+      "sha256": "c0cad7d151e5eda9123e4f02711651760654166b90d9560786ed495e423e6db8",
+      "git_blob_sha": "a5cbba896b18acd34525708574c1054915655af8",
+      "complete_read": true,
+      "declared_identity_matches": true
+    },
+    {
+      "path": "blue-association-investigation/author-freeze.json",
+      "bytes": 2184,
+      "LF": 47,
+      "sha256": "91de1a37cf81ad20adce94926f2e1e1cbee999baf8d33df9291be1d19cc82faf",
+      "git_blob_sha": "18e6b99c5f9646bfc98ff8274c1d9a5ba27215cc",
+      "complete_read": true,
+      "declared_identity_matches": true
+    }
+  ],
+  "canonical_sources": [
+    {
+      "id": "GS_MAIN",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_commit": "caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md",
+      "author_copy": "blue-association-investigation/sources/gs-main.md",
+      "bytes": 23923,
+      "LF": 366,
+      "sha256": "93963c69f8b71656c94bc2c5230947496636eeea9f053ee584dddfbdb3bd98c0",
+      "git_blob_sha": "dc26c44fdff95b5c325edf3e6a3b2cbfaa74887a",
+      "fresh_independent_plugin_fetch": true,
+      "complete_returned_utf8_equal": true,
+      "computed_blob_equals_tool_blob": true,
+      "byte_convention": "Exact UTF-8 and final LF; no added or removed source byte.",
+      "complete_same_version_reading": "Complete same-version prior GS author reading and complete OB source reading reused; no new complete-body read claimed for the byte-only WB fetch. Reader is a GS coauthor."
+    },
+    {
+      "id": "GS_REVIEW",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_commit": "caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md",
+      "author_copy": "blue-association-investigation/sources/gs-review.md",
+      "bytes": 27791,
+      "LF": 224,
+      "sha256": "24e17c316cc14b51f2b5f4cc9b5e991c9373af54ebffdff4cf291fe83078c26c",
+      "git_blob_sha": "8bcdfa867da68e2745340174b73ee2b22fa293b6",
+      "fresh_independent_plugin_fetch": true,
+      "complete_returned_utf8_equal": true,
+      "computed_blob_equals_tool_blob": true,
+      "byte_convention": "Exact UTF-8 and final LF; no added or removed source byte.",
+      "complete_same_version_reading": "Entire 224-line nonauthor review by /root/peer_survey_early was read at earlier author acceptance and freshly reread in the preceding AD task; same bytes reused."
+    },
+    {
+      "id": "SF_MAIN",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_commit": "43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-blue-fkg-boundary.md",
+      "author_copy": "blue-association-investigation/sources/sf-main.md",
+      "bytes": 9018,
+      "LF": 113,
+      "sha256": "6f4eef1864eed00d58e96d761ad95403a56cd045de868f97b3098d57071678d1",
+      "git_blob_sha": "2f00eb3fc602ff99c403dad289140a38610a3784",
+      "fresh_independent_plugin_fetch": true,
+      "complete_returned_utf8_equal": true,
+      "computed_blob_equals_tool_blob": true,
+      "byte_convention": "Exact UTF-8 and final LF; no added or removed source byte.",
+      "complete_same_version_reading": "Entire 113-line manuscript, all SF1–7 and scope, freshly read in the source-only preparation immediately before the WB freeze."
+    },
+    {
+      "id": "SF_REVIEW",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_commit": "43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch26-review-blue-fkg-boundary.md",
+      "author_copy": "blue-association-investigation/sources/sf-review.md",
+      "bytes": 16035,
+      "LF": 194,
+      "sha256": "475661db5741eefaf0e2410a6d4f369168317f2904db00ac4237044afa65d309",
+      "git_blob_sha": "a5238dbaba8f71424fe51c9966efb6a90f52e03d",
+      "fresh_independent_plugin_fetch": true,
+      "complete_returned_utf8_equal": true,
+      "computed_blob_equals_tool_blob": true,
+      "byte_convention": "Exact UTF-8 and final LF; no added or removed source byte.",
+      "complete_same_version_reading": "Entire 194-line paired review, all SFR1–7 and provenance/scope, freshly read in that source-only preparation; this is the reader's old one SF review, not an additional vote."
+    }
+  ],
+  "canonical_source_totals": {
+    "count": 4,
+    "bytes": 76767,
+    "LF": 897
+  },
+  "preserved_preparation": [
+    {
+      "path": "blue-association-review/source-reading-ledger.md",
+      "bytes": 11200,
+      "LF": 73,
+      "sha256": "988e2af542ce45270c0f2a3117e83735090827a2b05b4c9ce795227127bf6477",
+      "git_blob_sha": "ca245bd234c1d776d77b17089008b1745ea84755",
+      "unchanged": true,
+      "role": "Source-only record predating new candidate; not a WB verdict."
+    },
+    {
+      "path": "blue-association-review/source-manifest.json",
+      "bytes": 10100,
+      "LF": 198,
+      "sha256": "a75d523535eefae8b663fe2994e39bce6aaaaebe1880fbbab2a7c7c56295a583",
+      "git_blob_sha": "619b9b04ff57a17dbd129b5747289db20d0175ea",
+      "unchanged": true,
+      "role": "Source-only record predating new candidate; not a WB verdict."
+    }
+  ],
+  "primary_source_reading": [
+    {
+      "id": "LEBOWITZ1974",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "reported_pdf_pages": 6,
+      "renderer_total_source_lines": 202,
+      "actual_scope": "Fresh complete renderer 0–201 in the prior frozen source-only preparation, including partition lemma/proof (2.13)–(2.17).",
+      "exact_returned_renderer_payload": {
+        "bytes": 11761,
+        "LF": 204,
+        "sha256": "ba0d9e715dbcccec28ee8695ca101959229af9ab5af814219d84f15dd87113da"
+      },
+      "pdf_binary_sha256": null,
+      "page_image_inspection": false,
+      "limitations": "Damaged or absent equation glyphs/indices are retained as a reading limit. WB14–16 were independently checked from their complete finite proof; no missing typeset index was guessed."
+    },
+    {
+      "id": "FK101_PREPARATION_VERSION",
+      "url": "https://www.ihes.fr/~duminil/publi/2017_PIMS.pdf",
+      "reported_pdf_pages": 101,
+      "renderer_total_source_lines": 8797,
+      "complete_required_reading": [
+        {
+          "from": 367,
+          "to": 478,
+          "scope": "Finite definitions, one-edge conditional probabilities, DMP."
+        },
+        {
+          "from": 480,
+          "to": 649,
+          "scope": "Finite coupling and correlation context."
+        },
+        {
+          "from": 650,
+          "to": 888,
+          "scope": "Full operating Lemma 1.5 / Theorem 1.6 proof."
+        }
+      ],
+      "exact_returned_operating_payload": {
+        "source_lines": {
+          "from": 424,
+          "to": 940
+        },
+        "bytes": 19916,
+        "LF": 519,
+        "sha256": "03af4a1124aed2fd14ec5ace8e7047d260b20c2d7e0f400bd6fe974ee3be5015"
+      },
+      "pdf_binary_sha256": null,
+      "full_lecture_read": false,
+      "record_status": "Existing source-only scope preserved without modification."
+    },
+    {
+      "id": "FK102_AUTHOR_URL_DIRECT_REVIEW",
+      "url": "https://www.ihes.fr/~/duminil/publi/2017PIMS.pdf",
+      "reported_pdf_pages": 102,
+      "renderer_total_source_lines": 8845,
+      "actual_fresh_complete_returned_excerpt": {
+        "from": 585,
+        "to": 1085
+      },
+      "complete_required_proofs": {
+        "lemma_1_5": {
+          "from": 710,
+          "to": 781
+        },
+        "theorem_1_6": {
+          "from": 782,
+          "to": 889
+        }
+      },
+      "exact_returned_operating_payload": {
+        "bytes": 20914,
+        "LF": 503,
+        "sha256": "cc8d2f13cc4ed2bab10b5c25686e82f2244d32accf90c543114efff01d87779d"
+      },
+      "hash_convention": "Exact UTF-8 of returned text block, including header and line labels; not PDF bytes.",
+      "additional_context": "Returned Proposition 1.8 proof read; no arbitrary infinite allocation FK identification is adopted for WB.",
+      "same_full_PDF_or_bytes_as_FK101_claimed": false,
+      "pdf_binary_sha256": null,
+      "full_lecture_read": false,
+      "page_image_inspection": false
+    }
+  ],
+  "independent_proof_coverage": [
+    {
+      "equations": "WB1–7",
+      "report_section": "WBR3",
+      "checked": "Actual ordinary free zero-field pair, exclusive q/t sectors, doubled parameter, allowed pin support, positive compatibility and mixed-order signs."
+    },
+    {
+      "equations": "WB8–13",
+      "report_section": "WBR4",
+      "checked": "Normalized spin counting, 2^{-|V|} factor, both conditional sector laws, equality constraints, exact Bayes posterior and positive original pin normalizer."
+    },
+    {
+      "equations": "WB14–17",
+      "report_section": "WBR5",
+      "checked": "GKS interpolation with both cross-edge classes, cancellation at zero, normalized cardinality factors, finite equality limit including cycles, complementary constrained partition and actual allocation lattice."
+    },
+    {
+      "equations": "WB18–19",
+      "report_section": "WBR6",
+      "checked": "Fixed-open contraction, loops/parallel edges, inhomogeneous conditional probabilities, heat-bath support argument, zero unforced parameters and common-ambient-domain order."
+    },
+    {
+      "equations": "WB20; WB6–7 conclusions",
+      "report_section": "WBR7",
+      "checked": "Independent associated kernels, reversed t order, allocation coordinate in conditional mean, monotone couplings and both total-covariance terms."
+    },
+    {
+      "equations": "WB21",
+      "report_section": "WBR8",
+      "checked": "Adding q-open/D pins or separately t-open/complement pins in the same original law, positive event denominator and direction."
+    },
+    {
+      "equations": "WB22",
+      "report_section": "WBR9",
+      "checked": "Actual original critical free-state cylinder convergence, compatible finite spin/coin pattern with uniform positive finite-energy denominator, bounded tests and products, permitted monotone extension."
+    },
+    {
+      "equations": "WB23; all final boundaries",
+      "report_section": "WBR10–11",
+      "checked": "Exact SF conditional covariance, closed-pin exclusion, no deletion of physical couplings, no exterior-coupling domain order, no infinite doubled-state uniqueness or quantitative response shortcut."
+    }
+  ],
+  "accepted_scope_conditions": [
+    "Finite free zero-field Ising with finite nonnegative original strengths; independent ordinary replicas and the stated two-color coins.",
+    "Compatible membership and open-edge pins with positive probability; zero unforced strengths and redundant forced cycles are included.",
+    "Mixed order increases D and q edges and decreases t edges.",
+    "Infinite extension is to the actual original critical free-state pair-and-coin law, fixed finite allowed pins and bounded increasing cylinder tests.",
+    "Stated bounded monotone limits require the corresponding expectation and product convergence; arbitrary infinite pins or unbounded limit exchanges are not claimed."
+  ],
+  "explicitly_not_established": [
+    "Association after arbitrary closed-blue-edge pins or a blue-marginal FKG lattice condition.",
+    "Strong FKG of the actual infinite critical ordinary blue marginal.",
+    "Stochastic comparison of posterior allocation laws under physical exterior-coupling changes.",
+    "A quantitative positive macroscopic reveal amount, general cyclic native loss, polynomial blue arm, critical exponent or Binder floor.",
+    "Full-mesh uniqueness or the non-Gaussian conformal scaling limit."
+  ],
+  "independence": {
+    "WB_author": "/root only.",
+    "candidate_seen_before_complete_author_freeze": false,
+    "reviewer_participated_in_WB_development": false,
+    "reviewer_GS_role": "Earlier coauthor, disclosed; no independent GS vote.",
+    "reviewer_SF_role": "Earlier one nonauthor reviewer, disclosed; not counted again.",
+    "source_only_preparation": "Predates candidate and remains immutable.",
+    "repair_or_formula_development_for_author_during_review": false
+  },
+  "execution": {
+    "mathematical_programs": false,
+    "finite_enumeration_or_scans": false,
+    "numerical_checks_or_old_check_reruns": false,
+    "Python_scope": "uv run only: file identities, complete canonical UTF-8 comparisons, hashes and JSON bookkeeping.",
+    "browser_use": false,
+    "GitHub_Actions": false,
+    "repository_or_Forum_mutations": false,
+    "other_unit_mutations": false,
+    "author_or_source_mutations": false,
+    "prior_preparation_mutations": false,
+    "AGENTS2_read": false,
+    "new_files_only": [
+      "blue-association-review/checkpoint.md",
+      "blue-association-review/independent-review.md",
+      "blue-association-review/review-receipt.json"
+    ],
+    "nonmathematical_report_edit_before_freeze": "Converted four existing source-table labels to their already defined canonical reference links, then completely read back final report bytes.",
+    "failed_calls_during_WB_review": 0,
+    "truncated_required_reading_during_WB_review": false
+  },
+  "delivery_policy": "Read the complete saved receipt and recheck final report/author/source/preparation identities before delivery. The receipt deliberately has no circular checksum of itself.",
+  "original_goal_status": "OPEN"
+}

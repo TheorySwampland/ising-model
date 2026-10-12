@@ -1,6 +1,21 @@
 # 研究智能体团队
 
-## 2026-10-12 逆 FK 质量费用、根奇偶条件化与固定池自响应当前入口
+## 2026-10-12 弱观测预测与 ordinary 蓝图关联来源当前入口
+
+**Unit 仍为 Ising 3.3.4，原始非高斯共形标度极限问题仍 OPEN。** 本批接收 P64、WB 的明确来源合同，完成真实测度、observer、pins 和切割事件的接口核对；不增加数学候选、证明作者或审票。
+
+[完整接续报告](output/continuation-weak-observation-and-blue-association-interfaces-2026-10-12.md) · [来源与实际读域账](input/continuation-weak-observation-and-blue-association-interfaces-2026-10-12.json) · [上一研究批次已闭合回执](output/publication-inverse-fee-parity-and-root-self-response-2026-10-12.json)
+
+| 来源接口 | 严格已付范围 | 仍未支付 |
+|---|---|---|
+| [P64](input/weak-observation-and-blue-association-interfaces/p64/source-preparation.md) | 同一实际 precolor 选择、固定池门下的预测能量保留 \(\alpha^2\) 上界；尾部、归一化和额外 all-site 观测分别处理。 | 同一族的 \(\upsilon_R=\operatorname{Var}\rho_R\to0\)；变化的 \(B,L,m_L\)；原池宏观正响应。 |
+| [WB](input/weak-observation-and-blue-association-interfaces/wb/source-preparation.md) | ordinary 两复制法在明确 membership／open pins 下的混合关联；BCR／BCO 已支付固定完整根后的 ordinary 外部身份。 | distinct pair 的分离条件、真实 closed-cut 门、全局选中质量与固定有限 cut 的联合正性。 |
+
+**公开文案更正：** 上一研究汇总中 IFM 的“释放 cap”改为先释放解析查询指标截断 \(N\)、后释放 \(D\wedge M\) 截断；实际 admitted finite cap 始终固定。[更正与旧全文保留记录](output/continuation-weak-observation-and-blue-association-interfaces-2026-10-12.md)明确保留先前核读漏检。冻结 IFM 证明、审查和作者接收不变。
+
+P64／WB 来源准备均为后置接收，不回填 IFM、RPC、QSR 的形成或审查。后置 QSR–P64 弱证书联立未产生有效新约束，按探索记录，未立候选。原始问题所有尺度、非高斯性、OS 与完整共形要求仍按原合同保留。
+
+## 2026-10-12 逆 FK 质量费用、根奇偶条件化与固定池自响应历史入口
 
 **Unit 仍为 Ising 3.3.4，原始三维临界 Ising 非高斯共形标度极限问题仍 OPEN。** 本批闭合 IFM、RPC、QSR 三份明确范围内的新推导、各自完整非作者审查及作者接收。每项各一份非作者审票；作者接收、来源准备和旧来源不增加票。
 
