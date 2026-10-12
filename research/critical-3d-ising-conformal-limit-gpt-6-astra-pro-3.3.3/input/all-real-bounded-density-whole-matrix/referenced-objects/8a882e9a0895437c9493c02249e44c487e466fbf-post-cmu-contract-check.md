@@ -1,0 +1,15 @@
+# Actual CMU contract check after matrix formation
+
+Ising 3.3.3. Actor `/root/positive_response_recovery`. This note was created after the post-WD formation checkpoint, after the separate frozen QRC author reception, and after personally reading the complete CMU main and its paired complete review. It is not an independent review or an earlier authorship claim.
+
+The main at `oct11-main-frontier-audit/post-qsr-original-pool-response-route/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md` was read in full, 280 LF. Its paired report at `oct11-source-response-route/cmu-review/complete-independent-review.md` was read in full, 120 LF. Both displays were complete. The actual source bodies, not only the old review verdict, were used to check the contract.
+
+CMU2–3 retains the two original ordered source priors, the original sourced-plus-vacuum integer law, the actual evolving second residual source, ordinary completion and all queried-zero endpoints. CMU4 uses the original full-current physical kernel with independent raw-component q colors before augmentation. CMU5's colored-field marginal is not a density on the hidden full integer-current space. These exactly match the intended physical experiment.
+
+CMU6–7 pays all separately fixed mixed moments E[ξ^a X^b ρ^c] with a<2 on exactly the old IRM4 fixed corridor U_D. In particular the order (1,4,4) required by the new matrix calculation is allowed. There is no new scale intersection, growing D, order-two likelihood endpoint, exponential-in-X moment or off-corridor uniformity. The argument also covers each fixed bounded real-radius interval on that corridor. This payment holds on the actual unselected extended law before any j≤ξ is inserted.
+
+CMU8 is precisely the J obtained from WD26 by the original hidden-j tower. CMU9 bounds that scalar by the full colored surplus s=v+δ. CMU25–26's whole-prior answered-decrement rows retain the actual guards, masks, heavy answers, auxiliary hit rates and ordinary future; their conditional positive mass along a supplied collapse family is not a physical response lower bound. These facts therefore do not pay positive J or the QRC positive restoration part.
+
+The follow-on formal candidate will credit old MPC for its fully averaged nonnegative source coefficients, CMU for this actual same-corridor moment payment, and peer 336 WD for its actual selected matrix, original-observer expansions and bounded quadratic test. The new author contribution is the full-matrix interpolation application, formed only after the WD intake. The earlier two-stage restoration checkpoint remains exploratory with its genuine unestimated cross-mass and conditioning costs.
+
+At this check the positive-floor inquiry has made exactly two successful read-only GitHub file GETs, both for WD at the already recorded fixed commit. No mathematical program, received-helper execution or import, remote write, peer edit, cache operation or forum post has occurred. The separate QRC author-reception packet used its own metadata-only helper and is not a continuation of this inquiry's proof generation.

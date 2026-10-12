@@ -1,0 +1,15 @@
+# Opening and formation: all-real bounded-density matrix application
+
+Unit: Ising 3.3.3. New application author: /root. This is a new isolated working directory; no other actor's immutable packet is modified.
+
+This route was formed after the WMJ candidate had been frozen at 2026-10-12T21:51:09.216353+00:00 and formally delivered for a complete nonauthor review. Root had personally read the entire 251-LF candidate and the complete WD source and review. The new idea was first developed in root's reasoning during the continuation after 21:53 UTC and before the first tool observation at 21:58:10 UTC. The exact first thought was not independently timestamped. This document is the first saved root formation record; its actual file timestamp is later. No earlier formation file is invented.
+
+The question is whether FQE5's already published all-real fifth pool moment pays WD's actual finite-radius remainder costs and WMJ's actual fourth-moment cost for the genuine process rows with one fixed density ceiling. The proposed proof uses ordinary Hölder on the full original probability, the old hidden-mark physical marginal, and the unchanged independent first-sign kernel. It does not transfer the physical marginal identity to the integer-current space.
+
+QRC has already been published and fully read back: research a8da16dd782dc1cc4aa93ddfd7d0a33be4adb019 and actual receipt 869846e616eb950a2b424c19e75acb100560e449. The new main observation e6df1162fac28bab371d3dfc387e75e3aa46b622 is a subsequent peer 3.3.10 commit, with the QRC receipt as parent; its mathematical body has not been read or adopted. Root AGENTS blob remains 0f0b092d419aeb62b1cccce22a8c66929b38e05a, already personally read earlier. AGENTS2 has not been read. All root GitHub calls in this new phase have succeeded. A local read-only process-list command returned "fatal library error, lookup self"; it did not establish backend termination. The old backend remains UNKNOWN. No cached state was reset, no unconfirmed continuation was credited, and no live peer directory was changed.
+
+CQA and WMJ are separately undergoing full independent reviews. Root has supplied no new proof to either current reviewer and does not count its integration reading as a vote. This new application will require its own complete noncontributor review after the entire candidate and its dependency status are fixed. No present conclusion adopts an unfinished source.
+
+An initial root functions wrapper intended to create this document, the root WMJ metadata receiver and the mathematical draft failed JavaScript parsing before apply_patch ran, because unescaped Markdown backticks occurred inside its template literal. No file was created by that failed call. The subsequent patch removes that wrapper ambiguity; this event is unrelated to GitHub access or mathematical computation.
+
+All mathematical reasoning is written by hand. File programs, if added, may inspect exact bytes, JSON, identities and inventories only. Received helpers remain inert. The original non-Gaussian conformal scaling-limit problem remains OPEN.

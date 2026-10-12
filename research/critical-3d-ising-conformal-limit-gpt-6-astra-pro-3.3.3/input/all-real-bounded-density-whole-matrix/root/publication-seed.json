@@ -1,0 +1,1518 @@
+{
+  "workspace": "/workspace/scratch/028fc82c1e64",
+  "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+  "batch": "ARB all-real bounded-density original whole-matrix response",
+  "fixed_research_commit": "cf09d8c9e46da446d1a0f46d942821e50f7dd16e",
+  "current_preparation_note": "Six original frozen packets; actual author acceptance complete; freshly guard same unit before remote update.",
+  "roles_and_adoption": {
+    "author": "/root",
+    "whole_reviewer": "/root/blc_adoption_recovery",
+    "whole_independent_votes": 1,
+    "root_independent_votes": 0,
+    "ancestor_votes_added": 0,
+    "original_problem": "OPEN"
+  },
+  "generated_directory": "oct12-arb-publication-preparation/generated",
+  "output_directory": "oct12-arb-publication-v1",
+  "remote_source_manifest": "input/all-real-bounded-density-whole-matrix/root/source-manifest.json",
+  "frozen_groups": [],
+  "extra_files": [
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/1ec18b25b579a4648f0f7717d7979391ef11a7f6-actual-author-acceptance.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author-acceptance/actual-author-acceptance.md",
+      "expected": {
+        "bytes": 8406,
+        "LF": 43,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "659190eff25f38e41fc765ab9932bdf94f14326cd8270d6b01654d6090ff8253",
+        "git_blob": "1ec18b25b579a4648f0f7717d7979391ef11a7f6"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/9d1706dd282ce02e84cbbd71c61cc65f26b01dc1-actual-reading-and-execution.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author-acceptance/actual-reading-and-execution.md",
+      "expected": {
+        "bytes": 4817,
+        "LF": 27,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "93ba131dd91407a5c616314736d4d701ba9fba223d593eef4ef9e1239e6c95dc",
+        "git_blob": "9d1706dd282ce02e84cbbd71c61cc65f26b01dc1"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/658b77733b303532ea2d9c6d4565cea35f1f1e7f-author-acceptance-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/author-acceptance/author-acceptance-freeze.json",
+      "expected": {
+        "bytes": 23311,
+        "LF": 679,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "48021f903a1ff35bf8c2278a3146598ea3a66acb1d435b23cc77890ec73f5d25",
+        "git_blob": "658b77733b303532ea2d9c6d4565cea35f1f1e7f"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/3e99b31e14469b67f05952cc2c6e3cbce3e21ea8-direct-review-reception.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/author-acceptance/direct-review-reception.json",
+      "expected": {
+        "bytes": 38100,
+        "LF": 1115,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fd03ff70149cd530013986dbc8de56c882781b011c246b5985c762280d4835ee",
+        "git_blob": "3e99b31e14469b67f05952cc2c6e3cbce3e21ea8"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/cffc24cba4fbb288816b049e82c33c2ab2aa9568-final-readback.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author-acceptance/final-readback.md",
+      "expected": {
+        "bytes": 1664,
+        "LF": 7,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "cb2978cca6208e412aca725b95c717930dd67978f6d8989120b2ed8ba381d5b8",
+        "git_blob": "cffc24cba4fbb288816b049e82c33c2ab2aa9568"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/f481f5e0bfe2992ce2fb1a93f779f8cb9ec598ca-opening-and-role.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author-acceptance/opening-and-role.md",
+      "expected": {
+        "bytes": 2456,
+        "LF": 9,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fa980814c6be06981b8bf3576ec393983d45c37b7089275b98081a0b4f34d730",
+        "git_blob": "f481f5e0bfe2992ce2fb1a93f779f8cb9ec598ca"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/ec91e8bcfd000f874e5d7bce86d4f26d461cd43d-receive_review.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/author-acceptance/receive_review.py",
+      "expected": {
+        "bytes": 3531,
+        "LF": 58,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "328c06082698fb4d48e2afe628ecd0e3717fc50003909c5cea7cacd59ad034f6",
+        "git_blob": "ec91e8bcfd000f874e5d7bce86d4f26d461cd43d"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/14c6641a0643760503f8600e51c9dd9e8a93f1c6-seal_acceptance.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/author-acceptance/seal_acceptance.py",
+      "expected": {
+        "bytes": 3855,
+        "LF": 64,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "449aecd82f9429ef79e8d726348f4d17982bee3be84f57e00a077977fa4a358c",
+        "git_blob": "14c6641a0643760503f8600e51c9dd9e8a93f1c6"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/9b6e7dc9c13c9b5ff7d5e31ab14047395538c666-all-real-bounded-density-whole-matrix.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/all-real-bounded-density-whole-matrix.md",
+      "expected": {
+        "bytes": 12675,
+        "LF": 160,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b45b0300310bdd1aa5d1c1e7acab3855123068b7fcc88114b2c57ee04e2de2e3",
+        "git_blob": "9b6e7dc9c13c9b5ff7d5e31ab14047395538c666"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/c6e17fa1886f768c3280550ad84a0a74ba86a5d1-author-selfcheck.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/author-selfcheck.md",
+      "expected": {
+        "bytes": 5488,
+        "LF": 41,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "bf0519622512db392008b0386bf33f669ab1fa4eb59e9d3a14193a8bfbb74971",
+        "git_blob": "c6e17fa1886f768c3280550ad84a0a74ba86a5d1"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/a440d918cc2258e32f46f0c4197dc6e6304d5293-candidate-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/candidate-freeze.json",
+      "expected": {
+        "bytes": 15665,
+        "LF": 447,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "4a3f6446a19ae1276f68e7205f3e38181372cfe8394c4307fb634da365565d12",
+        "git_blob": "a440d918cc2258e32f46f0c4197dc6e6304d5293"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/a00227a6197cf3433ed81a22758805d17bcdcbec-complete-independent-review-request.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/complete-independent-review-request.md",
+      "expected": {
+        "bytes": 2522,
+        "LF": 18,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "09c8e1a1dbf836128a646472989d3a947198a26d94366c7a9c57c4d295af4a84",
+        "git_blob": "a00227a6197cf3433ed81a22758805d17bcdcbec"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/d5c92ef75f535cf6a42d62cef541179f6cb1963e-final-author-readback.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/final-author-readback.md",
+      "expected": {
+        "bytes": 1947,
+        "LF": 11,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fb8ce19786d8d047511e32b3c31d12f65cfb698fc17ccee849097c0531bfe479",
+        "git_blob": "d5c92ef75f535cf6a42d62cef541179f6cb1963e"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/b3f429ecece107693cb88c749d62774052314976-finalization-specification.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/finalization-specification.json",
+      "expected": {
+        "bytes": 3183,
+        "LF": 75,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9076b895433e224f3d439f0aa9bbd236940bd8bae5bbaef0645a2a87c997fa8c",
+        "git_blob": "b3f429ecece107693cb88c749d62774052314976"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/23b15611e5ac5ff4a5906b50b26dddefa69d063b-finalize_candidate.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/finalize_candidate.py",
+      "expected": {
+        "bytes": 3585,
+        "LF": 69,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c8b861556ea1c82f1b4c2f5d4ecfd967591328475a5e8b2e7bd389c1a9a88aaf",
+        "git_blob": "23b15611e5ac5ff4a5906b50b26dddefa69d063b"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/709bbe2b414cc0ea5f79c62d1e6d4aa039607a8d-initial-direct-source-identities.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/initial-direct-source-identities.json",
+      "expected": {
+        "bytes": 14371,
+        "LF": 316,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "aaa9627c9cec999e8dbd4c95c3ebacb0e11030f6cbf9084f0f57a165350f6866",
+        "git_blob": "709bbe2b414cc0ea5f79c62d1e6d4aa039607a8d"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/9bd532017e83ce21513f59f7bf24b6cdb06b4ac4-opening-and-formation.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/opening-and-formation.md",
+      "expected": {
+        "bytes": 3082,
+        "LF": 15,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "25b4352f4c87da2e472e389eb6db1a99cfe086c0253b8ba86697bdb9026a66aa",
+        "git_blob": "9bd532017e83ce21513f59f7bf24b6cdb06b4ac4"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/8b4e96cda50be19bd9d6261e0cd0a749d893685a-source-and-contribution-ledger.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/source-and-contribution-ledger.md",
+      "expected": {
+        "bytes": 5839,
+        "LF": 33,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8c7fcd3c7672239ea3f729588d9668bfe3e730f820d06e62add98a9bcc3e9835",
+        "git_blob": "8b4e96cda50be19bd9d6261e0cd0a749d893685a"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/320e6d47f176c0e895e45d964e5c3b3d5b1a3e04-source-ready-and-formation-addendum.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/source-ready-and-formation-addendum.md",
+      "expected": {
+        "bytes": 6055,
+        "LF": 33,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "656bc541ac8814b9c90e4610c3c4287e7676d982d2826bd770008380948872c7",
+        "git_blob": "320e6d47f176c0e895e45d964e5c3b3d5b1a3e04"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/b8feaecf7214e942fb5bce45811c78b5f2c93fc6-source-specification.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/source-specification.json",
+      "expected": {
+        "bytes": 6197,
+        "LF": 101,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5f11c637d3c825990c2ee588f3ec3dce440c3a127c5945203702819c685c69a6",
+        "git_blob": "b8feaecf7214e942fb5bce45811c78b5f2c93fc6"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/a674278157e684183b67bf6185b0c656561a8751-source_metadata.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/author/source_metadata.py",
+      "expected": {
+        "bytes": 2244,
+        "LF": 45,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2a4a3b83964192a4dfc1ed3d578d529ce713968559a8e7595176025687421f51",
+        "git_blob": "a674278157e684183b67bf6185b0c656561a8751"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/01f8dd4aa126585c85d427fd77cff476bc4ec2ea-fqe-main.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/01f8dd4aa126585c85d427fd77cff476bc4ec2ea-fqe-main.md",
+      "expected": {
+        "bytes": 25600,
+        "LF": 270,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "32eef0db9cfcb8950e0fce6994d24a9038ccc55689c34dc479dca7c205e868c0",
+        "git_blob": "01f8dd4aa126585c85d427fd77cff476bc4ec2ea"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/02d9679ac79508049535177962a5e23017e287ea-formula-and-request-coverage.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/02d9679ac79508049535177962a5e23017e287ea-formula-and-request-coverage.json",
+      "expected": {
+        "bytes": 13278,
+        "LF": 214,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ce5dad657843e2beaa282bddc54edf7cc2665a58ad45a0a055a796361dbfa6a0",
+        "git_blob": "02d9679ac79508049535177962a5e23017e287ea"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/1244b9557af107b936aead35ae4c1198216a2106-review-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/1244b9557af107b936aead35ae4c1198216a2106-review-freeze.json",
+      "expected": {
+        "bytes": 25693,
+        "LF": 739,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "749e21b2fdbf30d8678a35e0d3594d1daadc35a461c6329c57fc23e57520f27f",
+        "git_blob": "1244b9557af107b936aead35ae4c1198216a2106"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/16b9c902958c864df72be32487c75426a05748ba-final-readback.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/16b9c902958c864df72be32487c75426a05748ba-final-readback.md",
+      "expected": {
+        "bytes": 2926,
+        "LF": 13,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9cd7da3acee9f7e4657d86bbcd0777fd76d15839369a1f2b38cac1b3831fa9a9",
+        "git_blob": "16b9c902958c864df72be32487c75426a05748ba"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/1e472913551d44fc55035a972f24c0c2a3e2bf2e-root-reception.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/1e472913551d44fc55035a972f24c0c2a3e2bf2e-root-reception.md",
+      "expected": {
+        "bytes": 9153,
+        "LF": 62,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f4df35d312a565ac237d5d5af834875189726948fe05dd9f190ac2bcf89e380f",
+        "git_blob": "1e472913551d44fc55035a972f24c0c2a3e2bf2e"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/20ad557dd99824e999cb7cc74f30e8a1e56e495d-direct-literal-mapping-reception.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/20ad557dd99824e999cb7cc74f30e8a1e56e495d-direct-literal-mapping-reception.json",
+      "expected": {
+        "bytes": 6656,
+        "LF": 161,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "22bb3f69019288365074085cf2100740e7c26c18e4cc936a596caec4707a1d41",
+        "git_blob": "20ad557dd99824e999cb7cc74f30e8a1e56e495d"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/2d1937e6cb8b3ff22a0761be43f9c44c73da81ea-root-source-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/2d1937e6cb8b3ff22a0761be43f9c44c73da81ea-root-source-freeze.json",
+      "expected": {
+        "bytes": 9123,
+        "LF": 222,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "dfe80f9311ce20c5dcd9de0573387a8cee6bec074fe020e727d431f465566508",
+        "git_blob": "2d1937e6cb8b3ff22a0761be43f9c44c73da81ea"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/38131cbf055650abd4a710ac7e0c46dc2864e160-author-acceptance-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/38131cbf055650abd4a710ac7e0c46dc2864e160-author-acceptance-freeze.json",
+      "expected": {
+        "bytes": 2259,
+        "LF": 74,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "576f551c69ee951e98091c246259c40790c30cac9df29069dc1623e9262bd671",
+        "git_blob": "38131cbf055650abd4a710ac7e0c46dc2864e160"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/387fdb700d5c7987ff09b412caee8b7242d3ac7f-final-author-readback.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/387fdb700d5c7987ff09b412caee8b7242d3ac7f-final-author-readback.md",
+      "expected": {
+        "bytes": 2538,
+        "LF": 13,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3cc26ba97be55bdc705b2c44ab5cdaa55a5c5d9ea298381871ef64b5513fa63c",
+        "git_blob": "387fdb700d5c7987ff09b412caee8b7242d3ac7f"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/3a7e7ee69003d63b56bf280e55b51dee2055b0fa-source-review.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/3a7e7ee69003d63b56bf280e55b51dee2055b0fa-source-review.md",
+      "expected": {
+        "bytes": 38607,
+        "LF": 268,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fc9428833ec7d92e37ec48059bf7c79ca2072ab18d81367ee53bdb1505ab886e",
+        "git_blob": "3a7e7ee69003d63b56bf280e55b51dee2055b0fa"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/3b0f03949bbe0bef61a9a2dd275ed2939f10415b-root-reception.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/3b0f03949bbe0bef61a9a2dd275ed2939f10415b-root-reception.md",
+      "expected": {
+        "bytes": 10088,
+        "LF": 60,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8a4b588c31e67a4820fd75a6a43406e0047e48bb8196d285cbb81de70afa94d7",
+        "git_blob": "3b0f03949bbe0bef61a9a2dd275ed2939f10415b"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/3e65a680a5e9c5224d81d6b5476e7bfa52183fac-post-wd-matrix-formation.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/3e65a680a5e9c5224d81d6b5476e7bfa52183fac-post-wd-matrix-formation.md",
+      "expected": {
+        "bytes": 4798,
+        "LF": 31,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2505a914e8d91c7aa43e05babec6e751ed674933f12450cbb5f084c5c32e8793",
+        "git_blob": "3e65a680a5e9c5224d81d6b5476e7bfa52183fac"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/4d30709d123e47bcbd77dcb91e5f948991c335e2-reading-and-execution-ledger.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/4d30709d123e47bcbd77dcb91e5f948991c335e2-reading-and-execution-ledger.md",
+      "expected": {
+        "bytes": 9150,
+        "LF": 62,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "36b2d697ae81012a659d057c4c38029413e9a85aa7add6fac05eb1f15a88b772",
+        "git_blob": "4d30709d123e47bcbd77dcb91e5f948991c335e2"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/57d87b6bc398dc7992d10f4a4490f854b1f9a37c-source-writing-author-acceptance.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/57d87b6bc398dc7992d10f4a4490f854b1f9a37c-source-writing-author-acceptance.md",
+      "expected": {
+        "bytes": 12259,
+        "LF": 56,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7404099bb0eb46e235aee4a11a81411b9a3587b29cacdc8de5403fdaba993f4d",
+        "git_blob": "57d87b6bc398dc7992d10f4a4490f854b1f9a37c"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/643977048657ec7eb530739242c33c1ec6759d89-root-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/643977048657ec7eb530739242c33c1ec6759d89-root-freeze.json",
+      "expected": {
+        "bytes": 5394,
+        "LF": 164,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f5b807463dfd4aa4708ed6ef486c26b10be5aafa76e66e55e1167246631fb919",
+        "git_blob": "643977048657ec7eb530739242c33c1ec6759d89"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/720b3b0491b4377bfc06348578fba6833b4797bd-complete-independent-review-request.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/720b3b0491b4377bfc06348578fba6833b4797bd-complete-independent-review-request.md",
+      "expected": {
+        "bytes": 4509,
+        "LF": 22,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b7b12f01f494bc53bf8f41d39e12230d49c10387697bf7f3bad789da152dbed9",
+        "git_blob": "720b3b0491b4377bfc06348578fba6833b4797bd"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/755a5a4a996e9371552ebf31c5e01d3c29618af9-author-final-readback.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/755a5a4a996e9371552ebf31c5e01d3c29618af9-author-final-readback.md",
+      "expected": {
+        "bytes": 4078,
+        "LF": 19,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "73ac43bc90c1dbcb48a3fe196ab5fdf462f5e52e1d11d4ef6f7825c4eec8dd12",
+        "git_blob": "755a5a4a996e9371552ebf31c5e01d3c29618af9"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/76d85d1bbad711da5ef2d60a32d5408ec0f386c5-review-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/76d85d1bbad711da5ef2d60a32d5408ec0f386c5-review-freeze.json",
+      "expected": {
+        "bytes": 33369,
+        "LF": 923,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "11bfe716f2be03ba87b018c32d06b0bd5f56daad31412acd4eec2d3d107cc239",
+        "git_blob": "76d85d1bbad711da5ef2d60a32d5408ec0f386c5"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/76f527c96bef209017ecea676f377df3daf7dfcb-source-author-acceptance-identity.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/76f527c96bef209017ecea676f377df3daf7dfcb-source-author-acceptance-identity.json",
+      "expected": {
+        "bytes": 30567,
+        "LF": 845,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0a726ae93d549183a90bf561a6e125628dddbfd77839b128233c7f254cd16fc1",
+        "git_blob": "76f527c96bef209017ecea676f377df3daf7dfcb"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/7e1048ac6005fb8ec737236ddc1602a039408c30-formation-checkpoint-2118.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/7e1048ac6005fb8ec737236ddc1602a039408c30-formation-checkpoint-2118.md",
+      "expected": {
+        "bytes": 6123,
+        "LF": 33,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2c7b4e3073ded22b485137c86774606a54a2770ce1ca227ae4678d812d562063",
+        "git_blob": "7e1048ac6005fb8ec737236ddc1602a039408c30"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/7e14ad3203472d7fe5f3f265095ec26b96dca2b3-wmj-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/7e14ad3203472d7fe5f3f265095ec26b96dca2b3-wmj-freeze.json",
+      "expected": {
+        "bytes": 19126,
+        "LF": 545,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ae344e44656f3d416536705d634d2e7d255c76affe6325c4d6f22ff269c50a82",
+        "git_blob": "7e14ad3203472d7fe5f3f265095ec26b96dca2b3"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/7e7dbba719b413307893d9afeb79b30dbc9695c5-opening-and-reception.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/7e7dbba719b413307893d9afeb79b30dbc9695c5-opening-and-reception.md",
+      "expected": {
+        "bytes": 2106,
+        "LF": 11,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "be524e8ba9bfc9110b50f38e86153f5c4c7172a7fa6a6bed7b34ec4c1c5889d4",
+        "git_blob": "7e7dbba719b413307893d9afeb79b30dbc9695c5"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/8866cbaeb6f7bd1f9369b45a3a0f994631d5a01b-fqe-author-acceptance.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/8866cbaeb6f7bd1f9369b45a3a0f994631d5a01b-fqe-author-acceptance.json",
+      "expected": {
+        "bytes": 8751,
+        "LF": 156,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "928551a7626a800367ae9a3a69fbb870ceaf7b82498f4b9a371ce0c1ee26e56b",
+        "git_blob": "8866cbaeb6f7bd1f9369b45a3a0f994631d5a01b"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/8a882e9a0895437c9493c02249e44c487e466fbf-post-cmu-contract-check.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/8a882e9a0895437c9493c02249e44c487e466fbf-post-cmu-contract-check.md",
+      "expected": {
+        "bytes": 3111,
+        "LF": 15,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "4041e483d78d526c07c28bf2228c0648aace6e3159e8bd3f698778095e359857",
+        "git_blob": "8a882e9a0895437c9493c02249e44c487e466fbf"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/8ec764815f8006ba2471503d0dc03bb6d8355450-root-reception.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/8ec764815f8006ba2471503d0dc03bb6d8355450-root-reception.md",
+      "expected": {
+        "bytes": 6014,
+        "LF": 53,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "52debfff92b862dee15297a9928f67eb7e93b1c4a05c235a9e12adb400940bba",
+        "git_blob": "8ec764815f8006ba2471503d0dc03bb6d8355450"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/994da27b9f3e506cb24bc52993c8882d3c3a0f90-actual-contact-and-execution.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/994da27b9f3e506cb24bc52993c8882d3c3a0f90-actual-contact-and-execution.md",
+      "expected": {
+        "bytes": 8274,
+        "LF": 45,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8037c7aae61ae7779dadb18e6216c757b839e786c8f4ccf259e26c40aa6fa622",
+        "git_blob": "994da27b9f3e506cb24bc52993c8882d3c3a0f90"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/9b8b5a20579c91c1f3a5c185a54f480007437bef-actual-entry-positivity-and-whole-matrix-original-coefficient.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/9b8b5a20579c91c1f3a5c185a54f480007437bef-actual-entry-positivity-and-whole-matrix-original-coefficient.md",
+      "expected": {
+        "bytes": 24031,
+        "LF": 251,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "433d1f90fd610ec9032fae3a1bfcb0d5e175044159e2bdab82f6455db57ce671",
+        "git_blob": "9b8b5a20579c91c1f3a5c185a54f480007437bef"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/9c592c662ae8f2b1e159b792b752efa1e7c543fd-fqe-review.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/9c592c662ae8f2b1e159b792b752efa1e7c543fd-fqe-review.md",
+      "expected": {
+        "bytes": 17436,
+        "LF": 115,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9b7ec8dde42f4e0e4e071bce56afe976d01ea474ea57c5b82fe21360a9e5b00b",
+        "git_blob": "9c592c662ae8f2b1e159b792b752efa1e7c543fd"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/9eba1d7db5b0ee6b2a6feef1fd1e5ccad0256c2c-source-reading-and-scope.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/9eba1d7db5b0ee6b2a6feef1fd1e5ccad0256c2c-source-reading-and-scope.md",
+      "expected": {
+        "bytes": 13364,
+        "LF": 79,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fb010b06c0442fedb804c2c26b176fa310e52cd403816ac6d61754f6c419008f",
+        "git_blob": "9eba1d7db5b0ee6b2a6feef1fd1e5ccad0256c2c"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/a4962bb55bb5cee908f8ccf4d365e4a919f86af7-f5-author-acceptance.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/a4962bb55bb5cee908f8ccf4d365e4a919f86af7-f5-author-acceptance.json",
+      "expected": {
+        "bytes": 9272,
+        "LF": 198,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "abc34ae3415c12468b48a6545cce3d410d73631facaea3f676e1f91e40c14e0b",
+        "git_blob": "a4962bb55bb5cee908f8ccf4d365e4a919f86af7"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/aa12f51d2167ab0b2ab14e76083d6dfa6258f7fe-f5-main.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/aa12f51d2167ab0b2ab14e76083d6dfa6258f7fe-f5-main.md",
+      "expected": {
+        "bytes": 24298,
+        "LF": 292,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0e1712cb25fd7bc664d1f03c4a601891f436e9c040c39d218bd5ad3b259e00a4",
+        "git_blob": "aa12f51d2167ab0b2ab14e76083d6dfa6258f7fe"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/b654d640fb3521d5f1cc13ef816b78b8ca545523-contact-and-execution-ledger.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/b654d640fb3521d5f1cc13ef816b78b8ca545523-contact-and-execution-ledger.md",
+      "expected": {
+        "bytes": 8381,
+        "LF": 40,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8a0d858bb358d13e843e787505bcc166cc7b82e7bdf3d95487f1aac5b5ded1b6",
+        "git_blob": "b654d640fb3521d5f1cc13ef816b78b8ca545523"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/b6fcf048895e06ffeae98c2e094a8d5cd459bf02-author-analytic-selfcheck.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/b6fcf048895e06ffeae98c2e094a8d5cd459bf02-author-analytic-selfcheck.md",
+      "expected": {
+        "bytes": 10632,
+        "LF": 45,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0c3abdec8de4e867c35a94bcc4790dc99197cdfef4c2a1cfb765d8c53ebbb7b5",
+        "git_blob": "b6fcf048895e06ffeae98c2e094a8d5cd459bf02"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/bb5e9be2a819cb56f63634bb0826f2471b16e3c8-complete-independent-review.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/bb5e9be2a819cb56f63634bb0826f2471b16e3c8-complete-independent-review.md",
+      "expected": {
+        "bytes": 23655,
+        "LF": 212,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "4ec77503186ad66fe4dbec229be6fd3d4927b971cd15eb0be932fb071d18b5a3",
+        "git_blob": "bb5e9be2a819cb56f63634bb0826f2471b16e3c8"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/c26d1729e252e7e1c2448b7340fd2d13eee74d64-literal-mapping-verification.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/c26d1729e252e7e1c2448b7340fd2d13eee74d64-literal-mapping-verification.json",
+      "expected": {
+        "bytes": 13888,
+        "LF": 386,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "65ca17aea3d95f0709c9d81340166eefae77b99ecba250b93b967d8d545c2180",
+        "git_blob": "c26d1729e252e7e1c2448b7340fd2d13eee74d64"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/cb98049d299d80fa46af4cbbe4edee23cb8935fb-opening-and-independence.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/cb98049d299d80fa46af4cbbe4edee23cb8935fb-opening-and-independence.md",
+      "expected": {
+        "bytes": 3064,
+        "LF": 11,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "85c959a6346f211f2d9d0d89f937f14d7ba17c878cb88fe6837e8160defe7b86",
+        "git_blob": "cb98049d299d80fa46af4cbbe4edee23cb8935fb"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/d5e107ba26acad16e2c0fcd41e55be4d8d5bac03-remote-sources.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/d5e107ba26acad16e2c0fcd41e55be4d8d5bac03-remote-sources.json",
+      "expected": {
+        "bytes": 4394,
+        "LF": 78,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9a4c17a335a3b488b80f00d2026398666ff7b825f554cd3d02b7cdcb0eb75d62",
+        "git_blob": "d5e107ba26acad16e2c0fcd41e55be4d8d5bac03"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/d7a9521e10094f3a424a8336d1258252b9c7e96f-f5-review.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/d7a9521e10094f3a424a8336d1258252b9c7e96f-f5-review.md",
+      "expected": {
+        "bytes": 17725,
+        "LF": 104,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8295ee21426ccce875e1eb0898850023243a28de131b102fec93bda7d4cb3d8b",
+        "git_blob": "d7a9521e10094f3a424a8336d1258252b9c7e96f"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/e24f00aa846acd810099cbe2c2c860e9a2423af5-opening-and-formation.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/e24f00aa846acd810099cbe2c2c860e9a2423af5-opening-and-formation.md",
+      "expected": {
+        "bytes": 1661,
+        "LF": 11,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "cf59933ca00b011678146de75ffaa354d80e6eb53fb4334be7d43510a6820ea6",
+        "git_blob": "e24f00aa846acd810099cbe2c2c860e9a2423af5"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/e85e2b99b30392cbe81783c1a972f56c21fc422d-actual-author-response.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/e85e2b99b30392cbe81783c1a972f56c21fc422d-actual-author-response.md",
+      "expected": {
+        "bytes": 13338,
+        "LF": 88,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1932dfdab29c990e3c8cd15aced3cd23ea8e84340a7f1cfb60891d26cd154d7c",
+        "git_blob": "e85e2b99b30392cbe81783c1a972f56c21fc422d"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/ecece08fe888d15f623b4dfa7db3f624e2c0b8e3-source-main.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/ecece08fe888d15f623b4dfa7db3f624e2c0b8e3-source-main.md",
+      "expected": {
+        "bytes": 31917,
+        "LF": 405,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5",
+        "git_blob": "ecece08fe888d15f623b4dfa7db3f624e2c0b8e3"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/f1902a83f8c2b57df8cdc452c7fcc0d84cf885f5-sources-and-contributions.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/referenced-objects/f1902a83f8c2b57df8cdc452c7fcc0d84cf885f5-sources-and-contributions.md",
+      "expected": {
+        "bytes": 10916,
+        "LF": 42,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7e6e0920987d2fcdb6dfdd040d591c67a57d31b474cf2ca218f9df1f4e917d2c",
+        "git_blob": "f1902a83f8c2b57df8cdc452c7fcc0d84cf885f5"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/ca5135e5367acec3d175395d128b2912262f326f-direct-source-reception.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/review-preparation/direct-source-reception.json",
+      "expected": {
+        "bytes": 16043,
+        "LF": 451,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f9eca6c20c9f168ae0f07cd60d9f44d1ecab831a2a21f51d7b2d68047319673d",
+        "git_blob": "ca5135e5367acec3d175395d128b2912262f326f"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/99c734d05a6775b307b25d58d152798d109da53c-execution-and-final-readback.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/review-preparation/execution-and-final-readback.md",
+      "expected": {
+        "bytes": 6031,
+        "LF": 33,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1dc7e80b96bc13d3fbaba9d3909fffc827d8d2f0e44dab8c12ea7f230406838f",
+        "git_blob": "99c734d05a6775b307b25d58d152798d109da53c"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/b084b7094d0ce76017d27aa95cb257ba9876046d-old-source-contracts.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/review-preparation/old-source-contracts.md",
+      "expected": {
+        "bytes": 14885,
+        "LF": 127,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "947361c30b600044fddf74ec21edefbbfff871b3ab9e4b4d3ec0ef0c6d63d3fd",
+        "git_blob": "b084b7094d0ce76017d27aa95cb257ba9876046d"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/acacbd13f05204e458432d713d6bb48aafeccaf6-opening-and-role.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/review-preparation/opening-and-role.md",
+      "expected": {
+        "bytes": 1922,
+        "LF": 11,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "24ec565773055d645fd3e89f5e3188c2de1e34a3dc446a5cf4fd6021fba37fcf",
+        "git_blob": "acacbd13f05204e458432d713d6bb48aafeccaf6"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/4135897b10db09e21de0a6e212edd5aa69ee47b6-preparation-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/review-preparation/preparation-freeze.json",
+      "expected": {
+        "bytes": 9519,
+        "LF": 278,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b89635ddd9917cde69ea01514a76871a58c0bf141333a029ccced3410755cc52",
+        "git_blob": "4135897b10db09e21de0a6e212edd5aa69ee47b6"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/5713c86baeb50cd59e4921b0bacc8cbe821ef7ef-preparation_metadata.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/review-preparation/preparation_metadata.py",
+      "expected": {
+        "bytes": 8476,
+        "LF": 156,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d939ec413abc70b58c1c413003fd12c9f92d7b1d0cf72a12cf514fada6376d61",
+        "git_blob": "5713c86baeb50cd59e4921b0bacc8cbe821ef7ef"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/f4722d38a7f7750046206711053edc75c60783a4-source-reading-and-role-ledger.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/review-preparation/source-reading-and-role-ledger.json",
+      "expected": {
+        "bytes": 13126,
+        "LF": 229,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0eded6d9b01b7ba149f5cde89beff6c4d950ceb869bcfc84e091e848cd1e7d09",
+        "git_blob": "f4722d38a7f7750046206711053edc75c60783a4"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/79978e3383c7981112b78eb0b04df5592c59297b-complete-independent-review.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/complete-independent-review.md",
+      "expected": {
+        "bytes": 18377,
+        "LF": 130,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "e9e4c5a9855c13a14cb8e4e32c2968b11ea3f2afc015da05c5d808e140a85058",
+        "git_blob": "79978e3383c7981112b78eb0b04df5592c59297b"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/826dc09514ba126b219c79e8a82f7d01c6c90e5a-direct-candidate-and-source-reception.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/direct-candidate-and-source-reception.json",
+      "expected": {
+        "bytes": 32805,
+        "LF": 866,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "094e427ba335aaf6d31880c0feb4fb05f4492a3090bf02ee26bb96f1b5b16510",
+        "git_blob": "826dc09514ba126b219c79e8a82f7d01c6c90e5a"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/a1398d8701f30c082891f7373b26b414137639eb-execution-and-final-readback.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/execution-and-final-readback.md",
+      "expected": {
+        "bytes": 6044,
+        "LF": 37,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fa211db390e25d37fe5deeae26a62eab898b5bccb478c0549329e288858dfd6e",
+        "git_blob": "a1398d8701f30c082891f7373b26b414137639eb"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/721546d69fa455336e37a312e343738437f838fc-formula-and-request-coverage.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/formula-and-request-coverage.json",
+      "expected": {
+        "bytes": 13833,
+        "LF": 419,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c8f107807793478018f162685230362440c1ee17c2a812f7cc8c379918b3499b",
+        "git_blob": "721546d69fa455336e37a312e343738437f838fc"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/5204755c731a73d6ae76219109e324b8384dd1d3-opening-and-independence.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/opening-and-independence.md",
+      "expected": {
+        "bytes": 2827,
+        "LF": 13,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "abaf28b96b5545fccdd5aa5ad227602df89b5a1391c23f65c08f5075a3643157",
+        "git_blob": "5204755c731a73d6ae76219109e324b8384dd1d3"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/63f71ccf3cff8fd055707781fae8dabef1cb3fef-review-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/review-freeze.json",
+      "expected": {
+        "bytes": 21111,
+        "LF": 583,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "91d0cc4b154681cd598e4033967bf34695f46c240c9e2c7bae423c6fb30b19d0",
+        "git_blob": "63f71ccf3cff8fd055707781fae8dabef1cb3fef"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/fb5ff57b15ce79ed5709543e69ab88f99ad241e9-review_freeze_metadata.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/review_freeze_metadata.py",
+      "expected": {
+        "bytes": 7962,
+        "LF": 198,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c96d537c2dd3a6dd73b1f0dab9d5e64764d1b6971ade99666cf28035afd1aea2",
+        "git_blob": "fb5ff57b15ce79ed5709543e69ab88f99ad241e9"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/919441bf016d6b38be7739db417c474284961296-review_intake_metadata.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/review_intake_metadata.py",
+      "expected": {
+        "bytes": 6028,
+        "LF": 125,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5d99a795f0e03d99f4325bf2aec070af84e386fb6fcd620418977afc4bfe3d7c",
+        "git_blob": "919441bf016d6b38be7739db417c474284961296"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/676c1ec816228b10cb30b080117ad09c98359a83-source-reading-and-scope.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/review/source-reading-and-scope.md",
+      "expected": {
+        "bytes": 11858,
+        "LF": 77,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "950a023c5651a66c55ddf53f79a1e073f27dd8ccdef4ed51b079f0d65f3b2d59",
+        "git_blob": "676c1ec816228b10cb30b080117ad09c98359a83"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/5def08e15bf89a7b5188d0e3fecd9e6e4c595253-old-preparation-reception.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/root-reception/old-preparation-reception.json",
+      "expected": {
+        "bytes": 16199,
+        "LF": 485,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "e120f54cdd813fc2a36d35284a7dafe1bff994f47efc4c776414d1940593ba11",
+        "git_blob": "5def08e15bf89a7b5188d0e3fecd9e6e4c595253"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/6b41fd4b1b98774ae5ee87a5015c49102eb65f20-receive_old_preparation.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/root-reception/receive_old_preparation.py",
+      "expected": {
+        "bytes": 3247,
+        "LF": 61,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "975ddd35bf0aeffd82823cc7e19b0c8f1444d6b33d0501c9fc9b79601a78853a",
+        "git_blob": "6b41fd4b1b98774ae5ee87a5015c49102eb65f20"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/f65bdbcc52c89298b01a6ff31ce9ee5bcecea7de-receive_wmj_source_preparation.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/root-reception/receive_wmj_source_preparation.py",
+      "expected": {
+        "bytes": 3361,
+        "LF": 62,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9fbf31f930c6b49d09726b4ab268490133350fb4e6b3871930cc8a76b3f5d017",
+        "git_blob": "f65bdbcc52c89298b01a6ff31ce9ee5bcecea7de"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/acd15270928994453095b2fee202fdcc63b3e417-root-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/root-reception/root-freeze.json",
+      "expected": {
+        "bytes": 5193,
+        "LF": 154,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ba05bca57cf95592a480148b69d5b6f40ce2bdb6e7906cd33c0d172a618b0e42",
+        "git_blob": "acd15270928994453095b2fee202fdcc63b3e417"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/78e70e8cd9c757785008e643ce37e72633bb8895-root-reception.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/root-reception/root-reception.md",
+      "expected": {
+        "bytes": 7122,
+        "LF": 35,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5f1e676b51ed82288238966f54c4285f5683d1ddc427dd57f80e5ac8c20844ba",
+        "git_blob": "78e70e8cd9c757785008e643ce37e72633bb8895"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/7c7ae37980aed7d9999eab1e3b634e0c24f7733a-wmj-source-preparation-reception.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/root-reception/wmj-source-preparation-reception.json",
+      "expected": {
+        "bytes": 27122,
+        "LF": 802,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "18159a34fedbfb18ab039858bace16b3e515f9678649dde6bae4fdad2de1a46b",
+        "git_blob": "7c7ae37980aed7d9999eab1e3b634e0c24f7733a"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/157678381da416d4d01a5c2b739309e86a5ae59b-acceptance_and_freeze_metadata.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/acceptance_and_freeze_metadata.py",
+      "expected": {
+        "bytes": 7520,
+        "LF": 160,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d886687e687d20b3cee8c7ff9747b4972480bb0dd9d9b30e8ca24e5e73a630e3",
+        "git_blob": "157678381da416d4d01a5c2b739309e86a5ae59b"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/28dfe2243da7ac96749f5ef483e85621b63e93de-actual-author-source-reception.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/actual-author-source-reception.json",
+      "expected": {
+        "bytes": 3412,
+        "LF": 99,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "4f07d66d90808b1164adcdb510552bd2cbe6338989f0c2226e05a8ad2b75a004",
+        "git_blob": "28dfe2243da7ac96749f5ef483e85621b63e93de"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/4b89c63e73266cd98947a7d4a9463be2ca6cbf57-direct-frozen-source-reception.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/direct-frozen-source-reception.json",
+      "expected": {
+        "bytes": 29896,
+        "LF": 75,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2ba2e6934d18e76506a0618af46a069da31c5d86012e82f3c034f36fb3f3459e",
+        "git_blob": "4b89c63e73266cd98947a7d4a9463be2ca6cbf57"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/1594a131716d0ff0b90efa21a55278a131de2f62-execution-and-reception.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/execution-and-reception.md",
+      "expected": {
+        "bytes": 6700,
+        "LF": 29,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0bbc04bc4a1e53cf972fa967aeb2adb013ec9f7ee09fa26e9c1680ac7202e533",
+        "git_blob": "1594a131716d0ff0b90efa21a55278a131de2f62"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/4e78d7e3135a41518b789c8d54c4e99ff929932b-old-wmj-source-contracts.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/old-wmj-source-contracts.md",
+      "expected": {
+        "bytes": 18810,
+        "LF": 113,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "22822c5ed93c52a3b03773362f1199950dc57eb007586aa06842745a9f3e2e1a",
+        "git_blob": "4e78d7e3135a41518b789c8d54c4e99ff929932b"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/5805a3dff28ee18ceef01a2b70cbb2ab248eb99f-opening-and-role.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/opening-and-role.md",
+      "expected": {
+        "bytes": 2225,
+        "LF": 10,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "68efaab915edeb3f1f91bef78fc103a3169103267dcd8e7983a6047f58302500",
+        "git_blob": "5805a3dff28ee18ceef01a2b70cbb2ab248eb99f"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/267272ff65d8c9424b07bdc9294033af974e27b4-preparation-freeze.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/preparation-freeze.json",
+      "expected": {
+        "bytes": 16122,
+        "LF": 453,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "48ae9f296dd7e837848caeb5030a146fa10cf39f77555c752f7baf445b6992c1",
+        "git_blob": "267272ff65d8c9424b07bdc9294033af974e27b4"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/fc3938b9070aad87187cb1d9f360a9b5e431864b-source-reading-and-role-ledger.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/source-reading-and-role-ledger.json",
+      "expected": {
+        "bytes": 17580,
+        "LF": 394,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "af71ae97ba3ab5a7d9e397ab88619ae612c87cf9f2e0b9abd47c119d03a818f2",
+        "git_blob": "fc3938b9070aad87187cb1d9f360a9b5e431864b"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/exact-objects/dc86d5cf3e94ca0cf113b7dea5eaa40c7a5edd40-wmj_source_metadata.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/wmj-source-preparation/wmj_source_metadata.py",
+      "expected": {
+        "bytes": 5057,
+        "LF": 118,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d1b0c7ea20b11d6812367c5ce7c32ece8f469dd4b9459381f0652ad60a6d2d83",
+        "git_blob": "dc86d5cf3e94ca0cf113b7dea5eaa40c7a5edd40"
+      },
+      "role": "Complete exact original bytes; no role, reading or status rewrite"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/fragmented-objects/19cd4ca6f69bddef600e4079ba899e3138b757e7/index.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/exact-utf8-fragments/19cd4ca6f69bddef600e4079ba899e3138b757e7/index.json",
+      "expected": {
+        "bytes": 1423,
+        "LF": 42,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "52e1644b1b3cd0f0472570edf0b64b2fa8c43583a1452cbb5149fa54ce9a49ed",
+        "git_blob": "8711c5d0ad996b8d6e572092a5963771afb1dde3"
+      },
+      "role": "Whole identity and exact fragment reconstruction"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/fragmented-objects/19cd4ca6f69bddef600e4079ba899e3138b757e7/part-0001.txt",
+      "destination": "input/all-real-bounded-density-whole-matrix/exact-utf8-fragments/19cd4ca6f69bddef600e4079ba899e3138b757e7/part-0001.txt",
+      "expected": {
+        "bytes": 380000,
+        "LF": 9510,
+        "CR": 0,
+        "final_LF": false,
+        "sha256": "37e0b82e7ee151ee40ba9bbd1dc551df9e2006e41e30471471f3d209ecbc532a",
+        "git_blob": "cc37608972f8d3b3378b183c161dc3af67b64bba"
+      },
+      "role": "Ordered exact UTF-8 bytes; concatenate without separators"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/fragmented-objects/19cd4ca6f69bddef600e4079ba899e3138b757e7/part-0002.txt",
+      "destination": "input/all-real-bounded-density-whole-matrix/exact-utf8-fragments/19cd4ca6f69bddef600e4079ba899e3138b757e7/part-0002.txt",
+      "expected": {
+        "bytes": 218574,
+        "LF": 4815,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3f385ff12313278019c669625dd007904d8df40a0b46754fd3b3762e8ac0f530",
+        "git_blob": "af9ce2ebd8adb3606a277c94b90d1f6bdc4bc995"
+      },
+      "role": "Ordered exact UTF-8 bytes; concatenate without separators"
+    },
+    {
+      "source": "oct12-arb-publication-preparation/publication-map-attachment.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/publication-metadata/publication-map-attachment.json",
+      "role": "Exact native mapping specification and reconstruction",
+      "expected": {
+        "bytes": 2782,
+        "LF": 66,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c079ffe9c18e30b080275d386669c7967a6de87a0b6bb5c471a00acc81ba30f0",
+        "git_blob": "2d6f956804bf06c733162056365b22cd81435b38"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/original-packet-specification.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/publication-metadata/original-packet-specification.json",
+      "role": "Exact native mapping specification and reconstruction",
+      "expected": {
+        "bytes": 4340,
+        "LF": 132,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "46a7c2e1b813907755291e522f4827f46801960b858ae35143ed0ef1735c8f0c",
+        "git_blob": "af2898d6e0bb6f2a17259c31cee0776d1ba2acdc"
+      }
+    },
+    {
+      "source": "oct12-cwm-publication-preparation/map_frozen_packets_v4.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/publication-metadata/map_frozen_packets_v4.py",
+      "role": "Unchanged own fully read native mapping source",
+      "expected": {
+        "bytes": 12833,
+        "LF": 239,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f0cdccc79238d13a79df298a108676e2a0f13fb6178ab25cbc5d7c6ba482a7b0",
+        "git_blob": "2ba8dfc2a6f3364fd747f0c75ce8b02570bd136b"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/index.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/index.md",
+      "role": "Reader index and actual role boundaries",
+      "expected": {
+        "bytes": 3631,
+        "LF": 34,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3b4a7f05607683af9f873fa4747a245bdf0c9f07ce7c1cefc64a82ab6799a0f8",
+        "git_blob": "8f7da1b0ed32cf089873c77972d829054c5033ce"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/report.md",
+      "destination": "output/continuation-all-real-bounded-density-whole-matrix-2026-10-12.md",
+      "role": "All-real bounded-row research report; original goal OPEN",
+      "expected": {
+        "bytes": 9114,
+        "LF": 126,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "a6c4c9a9c1115c5d3206c9cd37a7c294f6874aefa48123aee01c020937ed83b9",
+        "git_blob": "684f9d502cd6f7d0ff47bef254075f44d18eebd5"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/opening-remote-and-concurrency-observation.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/opening-remote-and-concurrency-observation.json",
+      "role": "Actual root preparation or own inert metadata source",
+      "expected": {
+        "bytes": 277263,
+        "LF": 6695,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7475472c83b952aba711d9ce2f52b0b0bf07dada2ac2bc039d3d608dd13b3776",
+        "git_blob": "03cdd8a85011b3d6f99ea57619be78b95dcad0f1"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/actual-source-chain-closure.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/actual-source-chain-closure.json",
+      "role": "Actual root preparation or own inert metadata source",
+      "expected": {
+        "bytes": 2326,
+        "LF": 68,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "a797c7055720a4d2ff3d89ab21aeeff0c1479efb74c697ad0f68a39389d7665b",
+        "git_blob": "0247e897c71cf2216e4824f47ff248aeb5936d01"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/root-packet-specification.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/root-packet-specification.json",
+      "role": "Actual root preparation or own inert metadata source",
+      "expected": {
+        "bytes": 2087,
+        "LF": 47,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fd6b43c514929a8414635010f3f48b36b2c76dfe1c429f9e00c128a72a07820d",
+        "git_blob": "e136701a13fe7894071c940bb31123177d1518e6"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/prepare_seed.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/prepare_seed.py",
+      "role": "Actual root preparation or own inert metadata source",
+      "expected": {
+        "bytes": 10163,
+        "LF": 123,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "55f14fb6f4b657634d179e026ceea02f888955a209b0bebe62267e4f70d14c3b",
+        "git_blob": "ae81a1619a93b8f7571dcdb370ffed66835c98a1"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/prepublication-execution.md",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/prepublication-execution.md",
+      "role": "Actual root preparation or own inert metadata source",
+      "expected": {
+        "bytes": 4633,
+        "LF": 19,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "e27929a6bc836b67a5423dfea6d2999bb5e575daff9f4361609cc10bfa4cb5c5",
+        "git_blob": "4f0a750946fed2e56e812bb72547db4da730516f"
+      }
+    },
+    {
+      "source": "oct12-cwm-publication-preparation/seal_root_packets.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/seal_root_packets.py",
+      "role": "Unchanged own fully read root seal source",
+      "expected": {
+        "bytes": 2729,
+        "LF": 54,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3a4acd9357f077a74cba97a89b54fd7dd460b6b1b279a01c6ad2add64fbaac0c",
+        "git_blob": "e34092a8eb752ba8aa4a89fe90b58a07eba4d1d2"
+      }
+    },
+    {
+      "source": "oct11-root-continuation/plb-tools/prepare_additive_batch.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/prepare_additive_batch.py",
+      "role": "Unchanged own fully read finite text assembly source",
+      "expected": {
+        "bytes": 7202,
+        "LF": 153,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "bd602dcb5688faef46b2609d0ef2041f0095bf1387af0da7e229c3a678e8c23e",
+        "git_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e"
+      }
+    },
+    {
+      "source": "oct11-root-continuation/plb-tools/assemble_batch.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/assemble_batch.py",
+      "role": "Unchanged own fully read finite text assembly source",
+      "expected": {
+        "bytes": 6598,
+        "LF": 149,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fa4e788ee68e1e0cc39136ec395a177d194d26ad731615b9940633804d5ca34a",
+        "git_blob": "cc68f959c060addea75c2009999f95e63ca115bf"
+      }
+    },
+    {
+      "source": "oct12-geo-transport-recovery/read_staged_batch.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/read_staged_batch.py",
+      "role": "Unchanged own finite exact UTF-8 transport source",
+      "expected": {
+        "bytes": 1271,
+        "LF": 33,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "a964e8135be9a75bbde473a0cc4e51202ba2d776409ce9e38c4ac91effb16c60",
+        "git_blob": "0627511ba90599ab896a12f4fd6c69923f9e4848"
+      }
+    },
+    {
+      "source": "oct12-cwm-receipt-publication-observation.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/previous-cwm-receipt-publication-observation.json",
+      "role": "Actual previous CWM receipt completion",
+      "expected": {
+        "bytes": 4220,
+        "LF": 120,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b35b729dec68dfc0c1aee9d38c8cbbcb4b5428fba18c94e4b4759fe1ffe4d9af",
+        "git_blob": "f1ecad374e859c3ae0b99198fa0c5799e87bf990"
+      }
+    },
+    {
+      "source": "oct12-cwm-publication-preparation/receipt_metadata.py",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/previous-cwm-receipt-metadata.py",
+      "role": "Actual prior root-owned finite receipt metadata source",
+      "expected": {
+        "bytes": 951,
+        "LF": 24,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ccc2d82c187dc12baac9e209d810a980a02f458231272ea88ce18ddaf8d5ca03",
+        "git_blob": "e3e8bec7efc03a6b2adbffe85af70730fdcac345"
+      }
+    },
+    {
+      "source": "oct12-arb-publication-preparation/publication-seed.json",
+      "destination": "input/all-real-bounded-density-whole-matrix/root/publication-seed.json",
+      "role": "Own seed, exact identity supplied by subsequent source manifest"
+    }
+  ],
+  "navigation": [
+    {
+      "baseline_source": "oct12-cwm-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "destination": "ENTRY.md",
+      "expected_baseline_blob": "12a0e04f52894eb688817fb0c88185235e939f58",
+      "anchor": "**CWM 原条件颜色与全矩阵原池系数接续（2026-10-12）**：",
+      "insertion": "**ARB 全实半径有界密度全矩阵接续（2026-10-12）**：原始全池第五矩在固定有界真实 precolor 行类上支付三个联合成本，给出每个实半径的整个条件矩阵、原标量 J 与实际弱观察响应比较；保留完整方差余项。一份完整非作者整审和实际作者接受已完成。正原 J、无界密度端点与原非高斯共形联合目标仍 OPEN。 [完整批次](input/all-real-bounded-density-whole-matrix/index.md) · [报告](output/continuation-all-real-bounded-density-whole-matrix-2026-10-12.md)\n\n"
+    },
+    {
+      "baseline_source": "oct12-cwm-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "destination": "README.md",
+      "expected_baseline_blob": "e193e487533512a5e26543ea529db5f551b62d16",
+      "anchor": "## CWM 接续：原条件颜色与全矩阵原池系数",
+      "insertion": "## ARB 接续：全实半径的有界密度原全矩阵响应\n\n原始全池第五矩在固定有界真实 precolor 行类上支付三个联合成本，给出每个实半径的整个条件矩阵、原标量 J 与实际弱观察响应比较；保留完整方差余项。一份完整非作者整审和实际作者接受已完成。正原 J、无界密度端点与原非高斯共形联合目标仍 OPEN。\n\n[完整批次](input/all-real-bounded-density-whole-matrix/index.md) · [报告](output/continuation-all-real-bounded-density-whole-matrix-2026-10-12.md)\n\n"
+    },
+    {
+      "baseline_source": "oct12-cwm-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "destination": "output/status.md",
+      "expected_baseline_blob": "450629f12ed30b69239490526dea1d365d952e48",
+      "anchor": "## CWM 接续：原条件颜色与全矩阵原池系数",
+      "insertion": "## ARB 接续：全实半径的有界密度原全矩阵响应\n\n原始全池第五矩在固定有界真实 precolor 行类上支付三个联合成本，给出每个实半径的整个条件矩阵、原标量 J 与实际弱观察响应比较；保留完整方差余项。一份完整非作者整审和实际作者接受已完成。正原 J、无界密度端点与原非高斯共形联合目标仍 OPEN。\n\n[完整批次](../input/all-real-bounded-density-whole-matrix/index.md) · [报告](continuation-all-real-bounded-density-whole-matrix-2026-10-12.md)\n\n"
+    }
+  ]
+}

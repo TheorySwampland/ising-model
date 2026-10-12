@@ -1,0 +1,120 @@
+{
+  "unit": "Ising 3.3.3",
+  "actor": "/root",
+  "observed_utc": "2026-10-12 22:57:39 UTC",
+  "kind": "Outside observation created after CWM receipt commit and full readback; intended for the next natural batch",
+  "research_commit": "ebead28e961db0b0a69dd194ebc6b8de0d886b60",
+  "receipt_commit": "f19cdb3f62bc18443ce5ec866721a6e1392d5f96",
+  "receipt_parent": "2677e7a9f0f887d41770b2fce3ee213830fd8997",
+  "receipt_tree": "3d4943d8c5bc17d3d2e40c1bb7f7e4b1717af87a",
+  "receipt_identity": {
+    "path": "/workspace/scratch/028fc82c1e64/oct12-cwm-publication-preparation/publication-receipt.json",
+    "bytes": 140718,
+    "LF": 2730,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "65ec5c0eeb63d57a2973aaba924f45fad1f32a98daa5d88f0c764b1982e7d121",
+    "git_blob": "62a8cbc481a283f6703a6d3a44904b9948d53962"
+  },
+  "receipt_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-conditional-colors-and-whole-matrix-response/root/publication-receipt.json",
+  "ref_update": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "success": true
+    },
+    "isError": false
+  },
+  "receipt_complete_raw_utf8_readback_equal": true,
+  "protected_complements": [
+    {
+      "part": "root",
+      "before_tree": "8ce290ed92c08ace59e04d66f32a16b5caff1b6e",
+      "after_tree": "3d4943d8c5bc17d3d2e40c1bb7f7e4b1717af87a",
+      "allowed_changes": [
+        "research"
+      ],
+      "protected_entries": 6,
+      "identical": true
+    },
+    {
+      "part": "research",
+      "before_tree": "30298dcde69582c6dfaacd74e10aa3c763dea812",
+      "after_tree": "60c8a10759214bd345d6264e1c1b64a981ce65ce",
+      "allowed_changes": [
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3"
+      ],
+      "protected_entries": 14,
+      "identical": true
+    },
+    {
+      "part": "own",
+      "before_tree": "f3460090b54c062ab10626e320a58b2863b0eb88",
+      "after_tree": "6fa9e40dc425361962049c15ac406a1e915ed4af",
+      "allowed_changes": [
+        "input"
+      ],
+      "protected_entries": 6,
+      "identical": true
+    },
+    {
+      "part": "input",
+      "before_tree": "03bc77500176f3cd2bf16ae43b232d8a1a0b7294",
+      "after_tree": "4bb639fbe1a773cd14393b728c3448d870fbee49",
+      "allowed_changes": [
+        "original-conditional-colors-and-whole-matrix-response"
+      ],
+      "protected_entries": 658,
+      "identical": true
+    },
+    {
+      "part": "package",
+      "before_tree": "a2ec410c4f2f2ec9f4b9af0c3e7459e3bfa84897",
+      "after_tree": "b73b0e405e0b84bb8fc6dd598e334f994d5b00f3",
+      "allowed_changes": [
+        "root"
+      ],
+      "protected_entries": 15,
+      "identical": true
+    },
+    {
+      "part": "package-root",
+      "before_tree": "acede0fbb6d4644178da76356b887c7bf036a295",
+      "after_tree": "ca65afcbc70db7135e15e586b2fc60d667c6560b",
+      "allowed_changes": [
+        "publication-receipt.json"
+      ],
+      "protected_entries": 14,
+      "identical": true
+    }
+  ],
+  "receipt_own_tree": "6fa9e40dc425361962049c15ac406a1e915ed4af",
+  "input_tree": "4bb639fbe1a773cd14393b728c3448d870fbee49",
+  "package_tree": "b73b0e405e0b84bb8fc6dd598e334f994d5b00f3",
+  "package_root_tree": "ca65afcbc70db7135e15e586b2fc60d667c6560b",
+  "subsequent_observed_head": {
+    "sha": "cf09d8c9e46da446d1a0f46d942821e50f7dd16e",
+    "parent": [
+      "f19cdb3f62bc18443ce5ec866721a6e1392d5f96"
+    ],
+    "message": "Ising 3.3.2 batch130: shared multiport normalizer and joint response"
+  },
+  "peer_preservation_scope": "All 13 other units and shared paths are byte-identical to the actual receipt parent; later peer main advancement is separately observed.",
+  "old_backend_fully_stopped": "UNKNOWN",
+  "unconfirmed_continuation_credited": false,
+  "root_new_independent_votes": 0,
+  "mathematical_programs": 0,
+  "original_problem": "OPEN",
+  "local_receipt_metadata_execution": {
+    "program": "oct12-cwm-publication-preparation/receipt_metadata.py",
+    "root_authored": true,
+    "actual_full_file_read_before_execution": true,
+    "successful_runs": 1,
+    "failed_runs": 0,
+    "purpose": "Finite JSON/file/hash summary only; no mathematical computation."
+  }
+}

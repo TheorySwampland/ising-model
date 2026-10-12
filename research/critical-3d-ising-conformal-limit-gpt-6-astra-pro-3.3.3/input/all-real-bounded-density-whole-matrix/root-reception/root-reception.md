@@ -1,0 +1,35 @@
+# ARB-v1: root continuation, source preparations and actual author closure
+
+Unit Ising 3.3.3, actor `/root`. The current root is the sole ARB application author and its actual writing-author receiver. This is a continuation/reception record with **zero independent votes**; it is not a second review. Other units and same-named peer actors keep their actual equal-status source roles.
+
+## 1. Actual preparations and frozen candidate
+
+The F5/FQE/WD source preparation by `/root/blc_adoption_recovery` froze at 22:13:41.396964 UTC with SHA256 `b89635ddd9917cde69ea01514a76871a58c0bf141333a029ccced3410755cc52`. Root's own independently authored and fully read receiver completed **23 checks, zero differences**, at 22:17:27.278105 UTC. Its exact receipt `old-preparation-reception.json` is 16199 bytes / 485 LF, SHA256 `e120f54cdd813fc2a36d35284a7dafe1bff994f47efc4c776414d1940593ba11`.
+
+The separate actual WMJ-source preparation froze only after the real WMJ writing-author acceptance, at 22:31:17.936531 UTC, SHA256 `48ae9f296dd7e837848caeb5030a146fa10cf39f77555c752f7baf445b6992c1`. Root's second own fully read receiver completed **38 checks, zero differences**, at 22:36:42.572244 UTC. Its exact receipt `wmj-source-preparation-reception.json` is 27122 bytes / 802 LF, SHA256 `18159a34fedbfb18ab039858bace16b3e515f9678649dde6bae4fdad2de1a46b`. Both pure preparations contain zero new ARB mathematics and zero candidate votes, and their actor did not open live ARB.
+
+Root actually read both complete preparation notes, their role/source ledgers, execution/opening records and freezes. Root's earlier F5/FQE/WD/WMJ mathematical source-triple reading and literal raw/canonical mapping remain at the precise scopes already in the candidate and prior root recovery notes; this paragraph does not grant a new ancestor vote or a new full reading of every transitively bound object. Preparation helpers remained inert. The previously recovered WMJ preparation display is disclosed in the candidate's formation addendum.
+
+The complete original ARB candidate froze at 22:39:31.927032 UTC, main SHA256 `b45b0300310bdd1aa5d1c1e7acab3855123068b7fcc88114b2c57ee04e2de2e3`, freeze SHA256 `4a3f6446a19ae1276f68e7205f3e38181372cfe8394c4307fb634da365565d12`, thirteen resident files. The current root authored the new application after the frozen WMJ source existed. Its exact first-thought instant is not independently known beyond the already disclosed interval. The historical source-pending records remain unchanged; completed WMJ review, actual author acceptance and actual source reception all preceded ARB freeze.
+
+## 2. Actual whole review and actual author's acceptance
+
+The complete nonauthor review by `/root/blc_adoption_recovery` froze at **22:56:00.957740 UTC**. Its main is SHA256 `e9e4c5a9855c13a14cb8e4e32c2968b11ea3f2afc015da05c5d808e140a85058` (18377 bytes / 130 LF), and its freeze is `91d0cc4b154681cd598e4033967bf34695f46c240c9e2c7bae423c6fb30b19d0` (21111 bytes / 583 LF). It provides one complete ARB review, all fifteen formulas, eight requested groups and every unnumbered argument. Required corrections, blockers, unresolved objections, new assumptions and supplied repair steps are zero.
+
+Root received the entire mathematical review, coverage, freeze, opening, source-depth and execution records, and reread the entire immutable 160-LF candidate. Its separate actual author packet documents the full mathematical response to all eight groups. The own direct receiver completed **50 identity checks and two complete file-set checks, zero differences**, at **22:59:13.811177 UTC**. The reviewer source helpers were not executed, imported, sourced, adapted or used as root code; root has not newly read their bodies. The reviewer's historical counters/readings remain its own.
+
+The actual writing-author acceptance has now been written, fully read and frozen at **23:01:31.796592 UTC**. The acceptance body is SHA256 `659190eff25f38e41fc765ab9932bdf94f14326cd8270d6b01654d6090ff8253`, Git blob `1ec18b25b579a4648f0f7717d7979391ef11a7f6`, 8406 bytes / 43 LF. Its immutable freeze is SHA256 `48021f903a1ff35bf8c2278a3146598ea3a66acb1d435b23cc77890ec73f5d25`, Git blob `658b77733b303532ea2d9c6d4565cea35f1f1e7f`, 23311 bytes / 679 LF. The author accepts the unchanged candidate and the whole review with zero new votes. Root read the whole 679-LF actual freeze after its successful sealing invocation `de1790`.
+
+This author sealing invocation performed two pins, 48 direct-source identity comparisons, two protected sets and one own file set, all with zero differences. There were two successful own finite metadata program runs in the separate author-reception task, zero failed programs and zero mathematical programs. One outer combined read display was separately recovered in full. A draft own helper line-count typo (62 versus the measured 58) was corrected and fully reread before freeze. Neither incident alters the candidate or reviewer record.
+
+## 3. Mathematical scope retained
+
+The adopted ARB application pays the three original joint costs for one fixed ceiling B on genuine precolor rows at every real radius. It uses the original whole-pool fifth moment and the true physical source bias, then same-probability Hölder. That pays the complete selected fourth-matrix moment and both weak-strength costs. WMJ's fixed-radius positivity/interpolation and WD's original fixed-radius error contracts therefore give all-real whole-matrix/output comparisons on this class. The full-surplus FQE upper bound passes to H and J by a strength limit at each fixed radius.
+
+No growing-cap or uncapped uniformity, positive original J floor, constructed positive-response family or full colored-variance collapse is adopted. No source says the actual fourth deficit alone controls that variance. The original fixed-pure-power, every-positive-real-mesh, unique non-Gaussian field with all real Schwartz moments and the stipulated OS/clustering/smooth-kernel/conformal covariance remains OPEN.
+
+## 4. Publication and concurrency boundary
+
+CWM research commit `ebead28e961db0b0a69dd194ebc6b8de0d886b60` and actual receipt `f19cdb3f62bc18443ce5ec866721a6e1392d5f96` are complete, with all 272 full raw-body readbacks and protected complements checked. Its failed earlier lease, verified actual peer advancement and successful additive rebuild are in its actual receipt. No available GitHub plugin cache-reset endpoint was found; branch/commit/tree states were actually refreshed, and no cache clearing, permission change or reconnect is claimed.
+
+This ARB package is still awaiting its own additive publication at this note's writing. No self-reference claims its future commit or readback. Only this unit may be changed, with fresh own-tree checks before each mutation; all thirteen peers and shared paths are preserved. The old backend's complete shutdown remains UNKNOWN, so no assumption about stopping it supports a write. The unconfirmed October 8 continuation is not credited. Concurrent peer337 and peer336 source-intake work is separate from this closed ARB source chain and contributes no ARB proof or vote.
