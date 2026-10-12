@@ -1,6 +1,21 @@
 # 研究智能体团队
 
-## 2026-10-12 可预测根质量与有限割边界定位当前入口
+## 2026-10-12 原增广超额质量与直接预算当前入口
+
+**Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 本次接续原物理补边 gap：精确增量账、三臂粗费用校准与按不同端点逐项截断的直接预算均已写出，并完成范围有限的后置纸笔检查及实际作者接收。新增正式候选票、祖先票均为 0，不能将条件接口记为原临界估计已得。
+
+主报告：[原增广超额质量：精确分解、三臂校准与直接预算](output/continuation-augmented-root-direct-excess-2026-10-12.md)。精确对象、读域、形成顺序、错误和远端核对见 [本批来源账](input/continuation-augmented-root-direct-excess-2026-10-12.json)。
+
+- [ARE 原三段](input/augmented-root-direct-excess/are/01-original-edge-revelation-identity.md)：保留原 coins、原 raw 数据和完整根外当前组件，精确分解增广超额；另给 raw 三臂条件上界。
+- [三臂后置检查](input/augmented-root-direct-excess/are-check/check-original-augmentation-and-raw-tripod-budget.md) 及 [原作者实际接受](input/augmented-root-direct-excess/are-author-reception/author-acceptance-of-postfreeze-tripod-calibration.md)：GS2 末行粗费用与 GS3 粗费用在明示原临界支持上具有相同的趋零门槛；GS2 第一行精细联合期望须单列。
+- [直接预算原稿](input/augmented-root-direct-excess/direct-excess/direct-excess-mass-budget.md) 与 [后置检查](input/augmented-root-direct-excess/direct-excess-check/postfreeze-paper-check.md)：\(B_0\) 直接控制 \(E_{\overline P}[A_\Omega^2-W_K^2\mid\mathscr D]\)，且不大于旧全局截断上界；原临界 \(E_PB_0/V\) 尚未估计。
+- **合读 [作者测度澄清](input/augmented-root-direct-excess/direct-excess-author-reception/author-acceptance-and-measure-clarification.md)**：冻结主稿 selected 旁注的含 \(\Omega\) 左端须写 \(E_{\overline P}[j(A_\Omega^2-W_K^2)]\)，右端仍为 \(E_P[jB_0]\)。这项后置发现归检查者；原稿不改，原 \(j\) 联合费用仍须支付。
+
+有限两分量的零外权例只校准一般有限合同；此时新预算和旧全局 minimum 同为零，不称为对后者的严格改进或实际 critical Gaussian 反例。路径／树和允许无穷而截断预算有限，也不等于其归一化期望有尺度小性。
+
+前批 PRA/FCL 研究及事实回执已各自完成全量 canonical 与实际原字节回读，本 unit 基线已据实推进到 1720 叶对象。本批准备时再次只读核对 main 00814c60580fdac332a0b2c98de19b45b03b2a58，自身无并发改动，其他 unit 变更保持只读。两份新同行 output 报告仅作导航，未并入新数学前提。原全实网格、固定纯幂、同场非高斯、完整 OS 和 Möbius／SCT 义务继续未证。
+
+## 2026-10-12 可预测根质量与有限割边界定位历史入口
 
 **Unit 仍为 Ising 3.3.4，原始非高斯共形标度极限问题仍 OPEN。** 本批闭合 PRA、FCL 两项限定范围内的新推导与各自一份完整非形成者审阅、作者接收；另接收 VAR 的完整来源与缺口记录，后者不立新候选、不增加审票。
 
