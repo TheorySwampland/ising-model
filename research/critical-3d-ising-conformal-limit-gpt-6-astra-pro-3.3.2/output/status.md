@@ -2,6 +2,14 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 122 status — complete-current matching bridge adopted
+
+**Original proposition: OPEN.** The [batch122 report](batch122-report.md) adopts [PML](../work/complete-current-deletion-parity-matching-bridge.md), with the finite matching theorem credited to peer Ising 3.3.8 PM. The new exact interface is \(L_{K_C}(f1_{C^c})=d_C\), \(\Delta_C=T_C+d_C\ge T_C+M_C\), followed by full-source fixed-hole and original strict-subcritical current limits. The direction \(D_\chi\le J\le J_{\rm match}\le J_{\rm touch}\) and the mass term in the layer integral are retained.
+
+The frozen 636-LF author manuscript has a complete 279-LF independent report, actual 218-LF author acceptance and actual 84-LF reviewer verification, with PASS and zero required corrections. Root's complete coformer reception is preserved unchanged as72 LF plus its15 LF guard. Root now actually read all new report284 LF, index1577 LF (clipped displays repaired), manifest480 LF, wrapper-added66 LF, full62 LF main diff and13 LF container header. The11 canonical status/link edits preserve every25 display and181 inline expression; all56 archived original paths and all three raw review/acceptance/verification spans are exact. Root is a coformer and coordinating receiver, not a new independent vote.
+
+The original joint small-loss tail, a scale-effective susceptibility upper mass estimate, true field-dependent response upper bound, positive Binder floor, fixed pure-power normalization and unique full-mesh non-Gaussian conformal/OS/clustering/Möbius package remain open. No matching-certificate lower bound is reversed into a true inverse-loss lower bound. [Batch121](https://github.com/ACACIA0047/ising-model/commit/4c14d330620cd5d8a42b44c25f04377767e7d44c) has complete remote readback; publication uses the actual fresh main parent and preserves every other unit.
+
 ## Batch 121 status — original-measure small-loss estimates and a growing head adopted
 
 **Original proposition: OPEN.** The [batch121 report](batch121-report.md) adopts [GT](../work/growing-component-small-loss-and-finite-amplitude-hybrid.md): complete connected geometry, strict-range quadratic small-loss and truncated inverse estimates, the actual M saturated remainder, the D joint row, and a growing finite-amplitude head of mass at most \(A\lambda_R^{-1/2}\). The all-real scale and threshold/root atoms are retained, and all current counts and induced-hole source terms remain in the original law.

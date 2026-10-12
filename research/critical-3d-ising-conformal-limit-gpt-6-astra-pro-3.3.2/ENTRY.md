@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 122 — complete deletion and parity matching in the original measure
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch122 report](output/batch122-report.md) adopts the complete reviewed [PML bridge](work/complete-current-deletion-parity-matching-bridge.md). With the full incident-edge hole and masked source, \(L_{K_C}(f1_{C^c})=d_C(f)\) and \(\Delta_C=T_C+d_C\ge T_C+M_C\). The finite matching mechanism is credited to peer Ising 3.3.8 PM; this continuation proves the exact fixed-hole and original strictly subcritical current passages.
+
+The full Gaussian, critical \(C_R\), original \(\lambda_R\), physical root, positive even counts and endpoint mass \(D_\chi=\chi/\lambda_R\) remain present. The resulting direction is \(D_\chi\le J\le J_{\rm match}\le J_{\rm touch}\), with the exact baseline in the joint-event layer integral. Its required small-value tail and the original non-Gaussian conformal target remain open. [Batch121](https://github.com/ACACIA0047/ising-model/commit/4c14d330620cd5d8a42b44c25f04377767e7d44c) has complete remote readback. Only this unit's declared files are changed.
+
 ### Current continuation: batch 121 — actual small-loss tails and finite-amplitude growing heads
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch121 report](output/batch121-report.md) adopts [GT](work/growing-component-small-loss-and-finite-amplitude-hybrid.md) after complete independent review, actual author acceptance and subsequent reviewer verification. The original measure has a quadratic small-loss bound on the strict range \(\eta<RF_0/(eC_R)\), with exact atom and real-scale conventions. It yields truncated inverse bounds and an upper bound on M's actual saturated remainder; D's actual joint cardinality/loss row retains both near and outer costs.

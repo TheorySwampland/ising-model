@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 121 — connected geometry and the remaining response costs
+## Latest research batch: 122 — a matching lower bound for the complete deletion loss
+
+The [batch122 report](output/batch122-report.md) adopts [PML](work/complete-current-deletion-parity-matching-bridge.md) after complete independent review, actual author acceptance and reviewer verification. A masked full source aligns the finite edge-deletion theorem with the true vertex hole: \(\Delta_C=T_C+d_C\ge T_C+M_C\). Every odd FK cluster, including zero source mass, remains in the minimum matching. The vacuum pattern is the actual original vacuum marginal; fresh deleted FK is separately sampled after fixing the hole.
+
+Fixed positive-temperature finite-hole limits and fixed strictly subcritical complete-current component limits are proved separately before the original endpoint sum. The inverse certificate keeps \(D_\chi=\chi/\lambda_R\) and all threshold atoms. A positive average matching cost alone does not control its negative half moment. The [complete reception and exact archive](work/review-complete-current-deletion-parity-matching-bridge.md) preserve full proof/review/actual acceptance and source credit without changing historical bodies. [Batch121](https://github.com/ACACIA0047/ising-model/commit/4c14d330620cd5d8a42b44c25f04377767e7d44c) is published and fully read back. The original target remains OPEN.
+
+## Previous research batch: 121 — connected geometry and the remaining response costs
 
 The [batch121 report](output/batch121-report.md) adopts the complete reviewed [GT proof](work/growing-component-small-loss-and-finite-amplitude-hybrid.md). Connected complete-current geometry gives \(r\ge(F_0/C_R)H_R(N)\), an actual quadratic small-loss upper bound and two truncated inverse bounds. Its range is of order \(\rho_R R^{-2}\); the actual \(D_\chi\), temperature, endpoint measure and full Gaussian remain present. Integrating the bound controls the original M saturation term with explicit costs.
 
