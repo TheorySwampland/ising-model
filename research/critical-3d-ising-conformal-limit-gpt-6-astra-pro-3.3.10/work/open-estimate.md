@@ -4728,3 +4728,80 @@ E\!\left[\left(R^{-2}\max_J|X_J^B-d_BY_J|\right)^2\right]
 现在允许观察实际相关障碍后选择上述几何窗口，而保护比例与计数下界仍能同时保留。这提供了处理随机几何选择的可用估计。它本身没有控制真实 retained covariance loss、原全 Gaussian 方差的正比例响应或 native 幅度；UMT34 中 raw matching 下证书退零也没有因此变成响应上界。
 
 本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与续接作者均已实际全文接收独审及交接记录；各形成与接收角色逐项披露，不叠加独审票。 见[第三十六批报告](../output/batch-36.md)、[完整独审](../msg/batch36-adaptive-protected-windows-review.md)、[来源账](../input/batch36-source.json)、[采用范围](../msg/review-batch36-scope.md)与[第 35 批发布回执](../output/publication-batch-35.json)。原题的固定纯幂、全实网格场与 Schwartz 混合矩、非高斯、完整 OS/clustering 和 Möbius/SCT 继续 OPEN。
+
+
+## 43. 第三十七批：真实损失已有条件上界，宏观条件预算仍待估计
+
+### 43.1 实际边际密度与两个合法条件增量
+
+[CWC 主稿](conditional-wiring-cavity-bound.md)固定有限删除边 K，令 H=E\K。原真空电流在 K 上的奇标签 B 的真正权重是 \(t^{|B|}g^H_{\partial B}/Z_K\)。完整 FK 法则在 H 上的边际为
+
+\[
+\psi_K=(D_K/Z_K)\phi_H,
+\qquad D_K(\omega)=\sum_{B\subseteq K}t^{|B|}I_{\partial B}(\omega).
+\tag{43.1}
+\]
+
+这不是一般递增倾斜的替代法则。Peer 3.3.8 的 GR42/LP43/QF45 为实际密度、全可行标签局部修补和修正 rank 提供已固定、按假设采用的来源。本批对所需数学和自由态传递作完整证明。可行标签的修补均在有限 P(K) 内，\(|P(K)|\le12|K|\)。事件 \(\mathsf Q_K=\{P(K)\text{ 全开}\}\) 包含于 \(\mathsf J_K=\{D_K=d_K\}\)，二者均有正概率，且密度在其上为同一个常数。
+
+设 \(S_H(z)=\sum_{x,y}z_xz_y\mathbf1_{x\leftrightarrow_H y}\)，定义
+
+\[
+C^T_K(z)=\phi_H(S_H(z)\mid\mathsf T_K)-\phi_H S_H(z),
+\qquad (T,\mathsf T_K)=(P,\mathsf Q_K),(J,\mathsf J_K).
+\tag{43.2}
+\]
+
+实际完整 FK 边际的关联性给 \(0\le R_K(z)\le\min(C^P_K(z),C^J_K(z))\)。各条件连接差逐项非负，故 C 对非负源单调；\(\mathsf Q_K\subseteq\mathsf J_K\) 不自动排列两个条件期望。修正 rank 保留确定删图分量数项 \(r_K=n_K-k_K-(c_H-1)\)，不能在 H 不连通时删去它。
+
+### 43.2 同一确定分量、一般空腔及原方差费用
+
+若 x,y 在同一确定 H 分量，取一条全开路径与一条确定 H 路径。全开路径在 K 上的边集合 B，可由其保留部分与确定路径的对称差修补；在 \(\mathsf J_K\) 上，每个保留开簇内的对应边界均为偶数。因此全图开路径必已由保留开连接实现。结合完整 FK 的关联性，得到该单分量源的完整损失上界
+
+\[
+G_E(z,z)-G_H(z,z)\le\min(C^P_K(z),C^J_K(z)).
+\tag{43.3}
+\]
+
+一般源还含 fragmentation，不能直接沿用式(43.3)。有限顶点障碍 O 留下唯一无限确定保留分量；将保留源分成 \(z_\infty+z_{\rm fin}\)，则
+
+\[
+G_E(z,z)-G_H(z,z)
+\le\min(C^P_K(z),C^J_K(z))+2G_E(z_{\rm fin},w).
+\tag{43.4}
+\]
+
+对任意在 fresh FK 试验前选定的有限 \(O'\subseteq\mathcal O^u\)，完整空域的无限路径仍在保留域中。有限腔概率因而至多 \(1-\theta(u)\)，按原协方差权重 Tonelli 求和给 \(E[2G_E(z_{\rm fin},w)]\le2[1-\theta(u)]V_w\)。原源被直接删去的费用另至多 \(2[1-e^{-u/\gamma}]V_w\)。分母为原 V_w，这两项不需要源振幅假设。
+
+### 43.3 普通障碍连续性与实际无限障碍的传递
+
+本 unit 的 Green 为标准离散 SRW Green 的六分之一，故 \(\operatorname{cap}_g=6\operatorname{cap}_{\rm std}\)，native u 对应标准强度 6u。Sidoravicius–Sznitman 的既有小正强度空域渗流定理适用。精确独立障碍尾并集给下降的 dyadic 强度耦合，其交集逐点为空；连接原点与一个既有无限空域分量的有限路径最终清空。支配收敛及强度单调性由此支付所有实数 \(u\downarrow0\) 的 \(\theta(u)\to1\)。本批不声称速率或 fractional 延伸。
+
+在每个固定源 w，ORM 由原临界 plus 磁化为零及单调自旋耦合给全诱导域统一误差
+
+\[
+E_N(w)=2W\sum_{x\notin Q_N}w_x+
+4W\sum_{x\in Q_N}w_xm_N(x)\longrightarrow0.
+\tag{43.5}
+\]
+
+这支付 \(V_w((O\cap Q_N)^c)\downarrow V_w(O^c)\) 及其实际障碍期望。仅未条件化物理协方差使用该近似。令 \(O_N=\mathcal O^u\cap Q_N\)、\(z_N=w\mathbf1_{O_N^c}\)，则
+
+\[
+0\le\frac{\mathcal I_w(u)}{V_w}\le1-A_w(u)
+\le\mathcal W_w(u)+\epsilon(u),
+\quad
+\mathcal W_w(u)=\liminf_{N\to\infty}
+\frac{E\min(C^P_{K(O_N)}(z_N),C^J_{K(O_N)}(z_N))}{V_w},
+\tag{43.6}
+\]
+
+其中 \(\epsilon(u)=2[1-\theta(u)]+2[1-e^{-u/\gamma}]\to0\)。无需假定 C 随 N 单调或收敛；没有交换期望与 liminf，也没有无限边全开条件法则。对 w_R 的应用先在每个固定实数 R 完成 N 极限，不预设统一 N(R) 或其速率。
+
+### 43.4 校准和仍缺的正响应
+
+在实际有限 NN 偶周期图上，原始强制开边与条件全开的源平方增量比值严格不等；因而不能将式(43.6)的条件预算替换为 raw opening 增量。原全晶格的两个保留孤立源还给出 C^P=C^J=0 而完整同源损失为正的例子，说明一般有限障碍确实需要空腔费用。该机制沿用 LOR31 的明确来源；它不构成 Gaussian 宏观或低强度平均反例。
+
+现在，若某确定源族的 \(\mathcal W_{w_R}(u_R)\to0\)，式(43.6)强制真实损失与归一化累计响应退零。反向推论只到“正真实损失要求正条件预算”；预算正性本身不支付正损失。局部 P(K) 支撑仍不限制完整 FK 簇的源质量或条件影响，有限能量也未给 uniform 条件概率。因此宏观条件预算、实际正响应、native capacity 振幅和非高斯 Binder 缺口仍待新估计。
+
+本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收审票及交接；形成、来源采用和接收各自归属，不叠加独审票。 见[第三十七批报告](../output/batch-37.md)、[完整独审](../msg/batch37-conditional-wiring-cavity-review.md)、[来源账](../input/batch37-source.json)、[采用范围](../msg/review-batch37-scope.md)与[第 36 批发布回执](../output/publication-batch-36.json)。原固定纯幂、全实网格场与 Schwartz 混合矩、非高斯、完整 OS/clustering 和 Möbius/SCT 问题继续 OPEN。

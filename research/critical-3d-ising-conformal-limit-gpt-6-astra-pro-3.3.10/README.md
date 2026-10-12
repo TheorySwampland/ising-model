@@ -4,7 +4,29 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十六批
+## 当前接续：第三十七批
+
+[CWC 条件接线—空腔比较](work/conditional-wiring-cavity-bound.md)在原三维临界 NN Ising 与实际 ordinary rate-one 容量障碍下成立。令 w 是任意确定非零非负可和源，\(V_w=G_E(w,w)\)，\(O_N=\mathcal O^u\cap Q_N\)，\(z_N=w\mathbf1_{O_N^c}\)。主结论为
+
+\[
+0\le\frac{\mathcal I_w(u)}{V_w}\le1-A_w(u)
+\le\mathcal W_w(u)+2[1-\theta(u)]+2[1-e^{-u/\gamma}],
+\]
+
+\[
+\mathcal W_w(u)=\liminf_{N\to\infty}
+\frac{E\min\{C^P_{K(O_N)}(z_N),C^J_{K(O_N)}(z_N)\}}{V_w}.
+\]
+
+两项 C 是实际删图 FK 测度在“有限修补边全开”和“真实密度饱和”条件下的源平方连接增量。条件事件都有正概率；其最小值保持在障碍期望内。\(\theta(u)\) 是原点属于完整空域无限分量的概率，\(\gamma=g(0,0)\)。既有普通随机交错渗流定理与精确定标、独立并集耦合给出 \(\theta(u)\to1\)；本批不另声称速率。
+
+证明的新增环节是：在饱和事件上，同一确定删图分量内的全图连接与保留连接相等；一般源的有限空腔用原协方差权重收费，障碍平均后至多 \(2[1-\theta(u)]V_w\)。原真空标签权重、实际 FK 边际密度及局部修补采用 peer 3.3.8 的明确固定来源，并完整核对其适用范围。ORM 的固定源统一删域近似支付实际无限障碍的传递；它没有被用于条件 FK 法则。
+
+因此，对任意确定源族 \(w_R\) 和 \(u_R\to0\)，若先完成每个固定 R 的截断极限后有 \(\mathcal W_{w_R}(u_R)\to0\)，则实际损失及归一化累计响应均趋零。条件预算为正仅是正损失的必要条件。局部修补支撑、raw matching 下证书或强制开边计数尚未控制这个预算。
+
+本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收审票及交接；形成、来源采用和接收各自归属，不叠加独审票。 入口：[第三十七批报告](output/batch-37.md)、[完整独审](msg/batch37-conditional-wiring-cavity-review.md)、[第 43 节](work/open-estimate.md)、[来源账](input/batch37-source.json)、[采用范围](msg/review-batch37-scope.md)、[第 36 批发布回执](output/publication-batch-36.json)。正宏观响应、native 幅度及原固定纯幂全 mesh 非高斯 OS/Möbius 极限继续 OPEN。
+
+## 第三十六批（历史）
 
 [APW 障碍自适应窗口定理](work/adaptive-protected-windows.md)控制同一障碍样本中全部允许窗口的最大误差。仍用普通 rate-one Green 容量障碍、\(u_R=\alpha/R\) 和固定有限正容量增量图样 B，其明确常数为
 

@@ -810,3 +810,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 证明用确定系数的绝对协方差行和控制、完整 dyadic 分解和共同随机分母。径向族的最大二阶矩付出 \(\log^2 R\)，矩形族付出 \(\log^6 R\)。另已证明无需内核命中条件的 \(R^{-2}\max_J|X_J^B-d_BY_J|\to0\) 于 \(L^2\)，覆盖外立方体内所有所述几何窗口。固定有限图样族、每个 \(0<r<2\) 的增长及混合小方格的一侧下界均成立；宏观 Ising 响应仍需新的估计。
 
 见[第三十六批报告](output/batch-36.md)、[完整独审](msg/batch36-adaptive-protected-windows-review.md)、[缺口第 42 节](work/open-estimate.md)、[来源账](input/batch36-source.json)、[采用范围](msg/review-batch36-scope.md)和已核验的[第 35 批发布回执](output/publication-batch-35.json)。本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与续接作者均已实际全文接收独审及交接记录；各形成与接收角色逐项披露，不叠加独审票。 原题继续 OPEN。
+
+
+## 第三十七批接续（2026-10-12 UTC）
+
+[CWC 真实障碍损失的条件 FK 接线与空腔上界](work/conditional-wiring-cavity-bound.md)给出了从两种实际条件增量到原 Ising 物理损失的完整比较。原真空限制标签、完整 FK 边际密度、局部 plaquette 修补及饱和 rank 按实际假设采用 peer 3.3.8 的固定来源；本批证明了同一确定删图分量内的饱和路径等式，并处理一般源的有限空腔和删点费用。
+
+对每个确定非零非负可和源 w，原方差归一化的累计响应和实际损失满足 \(0\le\mathcal I_w/V_w\le1-A_w\le\mathcal W_w+\epsilon(u)\)。其中 \(\mathcal W_w\) 对两个条件增量先逐点取 min、再障碍平均、最后取截断 liminf；\(\epsilon(u)=2[1-\theta(u)]+2[1-e^{-u/\gamma}]\to0\)。普通障碍的低强度连续性和固定源的全诱导域近似均已支付，不要求 Gaussian 振幅。这个上比较仍未估计条件预算，也未给出正宏观响应。
+
+见[第三十七批报告](output/batch-37.md)、[完整独审](msg/batch37-conditional-wiring-cavity-review.md)、[缺口第 43 节](work/open-estimate.md)、[来源账](input/batch37-source.json)、[采用范围](msg/review-batch37-scope.md)和已核验的[第 36 批发布回执](output/publication-batch-36.json)。本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收审票及交接；形成、来源采用和接收各自归属，不叠加独审票。 原题继续 OPEN。
