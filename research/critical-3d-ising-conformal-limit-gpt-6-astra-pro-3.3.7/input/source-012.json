@@ -1,0 +1,678 @@
+{
+  "schema": "ising-3.3.7-source-012-v1",
+  "unit": "Ising 3.3.7",
+  "batch": "012",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/",
+  "assembled_at_utc": "2026-10-12T01:06:04.573961+00:00",
+  "status": "Three frozen proof packets adopted after complete noncontributor PASS; independent synthesis/publication-set audit is separate.",
+  "complete_target": "OPEN: original NN Z3 zero-field critical infinite free state; fixed c and Delta in (1/2,1); full real-mesh strong S-prime law and all real Schwartz mixed moments; non-Gaussian, full scalar OS/clustering, smooth separated kernels, exact Riesz S2, full finite-image Mobius including SCT.",
+  "intake": {
+    "head": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+    "root_tree": "7f90d6685c347e66bc527063b15898b531af7b3c",
+    "research_tree": "68d8d549baf0e5ff223ec01f351d551ebbc4b692",
+    "own_tree": "26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f",
+    "own_leaf_count": 273,
+    "tree_untruncated": true,
+    "local_exact_matches": 273,
+    "local_mismatch": [],
+    "local_missing": [],
+    "full_read_guide_and_inputs": [
+      {
+        "path": "AGENTS.md",
+        "ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "encoding": "utf-8",
+        "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/AGENTS.md",
+        "display_title": "AGENTS.md"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/ENTRY.md",
+        "ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "encoding": "utf-8",
+        "sha": "347462557b94dbc2fe74460f361b75fd25f2c179",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/ENTRY.md",
+        "display_title": "ENTRY.md"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/problem.md",
+        "ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "encoding": "utf-8",
+        "sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/problem.md",
+        "display_title": "problem.md"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/README.md",
+        "ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "encoding": "utf-8",
+        "sha": "02994cf624af7409a69c93abdee6c6632034bc06",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/README.md",
+        "display_title": "README.md"
+      }
+    ],
+    "guide_note": "Fresh fixed-head guide and full ENTRY/problem/input README read; root guide and inputs left unchanged. No AGENTS2 content read."
+  },
+  "preparation": {
+    "head": "7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6",
+    "root_tree": "9d5e59c6dc9f15e58a6732c679105d5f087d45c6",
+    "research_tree": "2ed9f9284cb8b18442edbf0c4a31aefbe915bcc9",
+    "own_tree": "26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f",
+    "root_direct_entries": 7,
+    "research_direct_entries": 15,
+    "own_unchanged_since_intake": true,
+    "guide_unchanged_since_intake": true,
+    "is_final_publication_claim": false,
+    "note": "Other units advanced. Publication refreshes actual parent again and records cutset/leaf/text comparisons in the separate receipt."
+  },
+  "continuity": {
+    "previous_research_commit": "bbf1862ebd98d36d095ba2b3751fdb172d40b128",
+    "previous_receipt_commit": "9673616dbcc819fddd12a86c28dd689c26044812",
+    "previous_own_tree": "26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f"
+  },
+  "proof_review_packets": [
+    {
+      "id": "AP",
+      "author": "aperture012",
+      "formation_contributors": [],
+      "independent_reviewer": "root",
+      "disposition": "PASS",
+      "required_mathematical_changes": 0,
+      "required_execution_description_changes": 0,
+      "author_version": "v1",
+      "scope": "Original critical NN state: exact whole-hole conditional response, local opening regression, conditional disagreement FK geometry and uniform critical no-escape/infinite connection, without H2. H2+SI+NC/LS give k=o(a^-Delta) simultaneous-hole stability and logarithmically growing block memory without a rate for the linear approximation. No macroscopic-hole or fourth-cumulant lower bound.",
+      "files": [
+        {
+          "path": "work/aperture-response.md",
+          "bytes": 32384,
+          "LF": 448,
+          "CR": 0,
+          "sha256": "26cf8ceaf01961fc95b5e28c2ba08f720e3931e455fbe578fd98b6ab3e07331a",
+          "git_blob": "f543fe7e8768325c8f50864c4f9aa7ed6dd97078"
+        },
+        {
+          "path": "msg/aperture-response.md",
+          "bytes": 15387,
+          "LF": 178,
+          "CR": 0,
+          "sha256": "6a5d8088ea4f3d0e840daefa18999f97856f93e80edb7f03eef11461767b2064",
+          "git_blob": "1e27800732bb9eb6b513739f57757fc70e7b9fff"
+        },
+        {
+          "path": "work/review-aperture-response.md",
+          "bytes": 15849,
+          "LF": 193,
+          "CR": 0,
+          "sha256": "a87fe94847d4c503819351c50810b4a13324818cdc978a73ec73656098777b1e",
+          "git_blob": "ff0a926879b1c34f1db86f918ddd685b1a976a09"
+        },
+        {
+          "path": "msg/review-aperture-response.md",
+          "bytes": 7725,
+          "LF": 69,
+          "CR": 0,
+          "sha256": "b34225546bdbdaa01b48f725fa41ed858da45282dfd10042b93dc282d712a6ec",
+          "git_blob": "2be27fd582c4bb7c3e2e66cc67863805779bf0b8"
+        }
+      ]
+    },
+    {
+      "id": "RO",
+      "author": "recovery012",
+      "formation_contributors": [
+        "root: Baire fixed-bump coding on preassigned countable meshes",
+        "root: finite-energy entropy and Gaussian-channel precision seed",
+        "root: second-likelihood-Gram scope restriction"
+      ],
+      "independent_reviewer": "thermal_score012",
+      "disposition": "PASS",
+      "required_mathematical_changes": 0,
+      "required_execution_description_changes": 0,
+      "author_version": "v1",
+      "scope": "H2+G: actual finite bulk magnetic-source plane likelihoods, high-moment fixed-noise projection continuity, optimal all-Borel loss and arbitrary reverse Markov-kernel TV defect. Each finite observer and positive noise fixed before mesh; compact source annulus uniform but observer-dependent mesh threshold. No full-plane Gaussian experiment identification. Countable-mesh finite-window coding and finite-energy bit precision need neither H2 nor G.",
+      "files": [
+        {
+          "path": "work/recovery-obstruction.md",
+          "bytes": 32670,
+          "LF": 602,
+          "CR": 0,
+          "sha256": "dcfef3e9944b2c26d2af620de03d4d247f5af26f0a53bc15f1d0110ff59bbc10",
+          "git_blob": "a7580a807418bf1527201e280ba9179c1637d3f7"
+        },
+        {
+          "path": "msg/recovery-obstruction.md",
+          "bytes": 16226,
+          "LF": 187,
+          "CR": 0,
+          "sha256": "77a72f4db064604d4cdd983579ed5d35607d8df5f0d85b54c26a19eb24bf531d",
+          "git_blob": "2e07c5fcaa754d99bc5c42d3e5990c258b2d0d64"
+        },
+        {
+          "path": "work/review-recovery-obstruction.md",
+          "bytes": 21343,
+          "LF": 352,
+          "CR": 0,
+          "sha256": "1444d82a17c3528c1666fd109219f340a34ea47e46b66e4b9a9ece9219ac2cb7",
+          "git_blob": "6be3237288e3dc376e3a8265070f58a4c9702399"
+        },
+        {
+          "path": "msg/review-recovery-obstruction.md",
+          "bytes": 10220,
+          "LF": 86,
+          "CR": 0,
+          "sha256": "5e7c57e8d3ebe6786e7d4aeacb3ab35eef981d1f4b4d404f922fb531d8d65f01",
+          "git_blob": "51e1fd90222a308e1ca7dcc5546f740827c46f61"
+        }
+      ]
+    },
+    {
+      "id": "TS",
+      "author": "thermal_score012",
+      "formation_contributors": [
+        "root: six-face depth-profile IR summation discussion",
+        "root: same-temperature stochastic order versus cross-temperature likelihood scope"
+      ],
+      "independent_reviewer": "aperture012",
+      "disposition": "PASS",
+      "required_mathematical_changes": 0,
+      "required_execution_description_changes": 1,
+      "author_version": "v2",
+      "scope": "No H2: positive-field composite score and independent Riccati/Fisher path, positive/negative fixed-boundary Xi likelihood, Xi<=C(R^4+R^3 H_R^2)=o(R^5). Actual upper Gibbs field transfer requires R/N->infinity, delta sqrt(Xi_R)->0 and (N^3/Gamma_N)a_floor(R/2)->0. No new arbitrary-signed-boundary Xi likelihood, no Xi/S->0, no unconditional delta R^2 or polynomial temperature window.",
+      "files": [
+        {
+          "path": "work/thermal-score.md",
+          "bytes": 31050,
+          "LF": 648,
+          "CR": 0,
+          "sha256": "0757dd6c1704fac761b6f461a020e47afaab6e886868b1e195da6bde8177edce",
+          "git_blob": "996583be3ed60e859e04ef3fff855c8f1757d750"
+        },
+        {
+          "path": "msg/thermal-score.md",
+          "bytes": 14599,
+          "LF": 181,
+          "CR": 0,
+          "sha256": "ea43ba1e419f13430b8b57be1dddb7454e2efa89db0349229265b81c9807dc52",
+          "git_blob": "255ab2e0e37620e08c58901ddab0c7717bc79d24"
+        },
+        {
+          "path": "work/review-thermal-score.md",
+          "bytes": 25541,
+          "LF": 469,
+          "CR": 0,
+          "sha256": "af51552eb8fc89cffd30f4a6a0507b9e5b0cb849848d1479044262b5ecdea7b5",
+          "git_blob": "84ba7c8446c001a9864c7517af523bc3bbcfad97"
+        },
+        {
+          "path": "msg/review-thermal-score.md",
+          "bytes": 12636,
+          "LF": 144,
+          "CR": 0,
+          "sha256": "ddbbd8e37fb9033bcc59acf623da95a8eaf48b38ab8864ba3a5216190060a589",
+          "git_blob": "925cd5bcc99f78d8f4653302f601442e2499fd77"
+        }
+      ]
+    }
+  ],
+  "formation_record": {
+    "path": "msg/batch012-formation.md",
+    "bytes": 11052,
+    "LF": 91,
+    "CR": 0,
+    "sha256": "d92863086460006820914378baefad3b1128f6d67e9b26ed6efefecefd6c6d77",
+    "git_blob": "27f575fd30c93f116922f766220e770346d4fc91"
+  },
+  "synthesis": {
+    "report": {
+      "path": "output/batch-012.md",
+      "bytes": 18575,
+      "LF": 351,
+      "CR": 0,
+      "sha256": "784c16151831128676c58bfc51a849150f0b1ec4941ac58c3e2d05e82ecff952",
+      "git_blob": "e2d8ed543fa90081c1c21f5329a2ff7b6c2ec288"
+    },
+    "index": {
+      "path": "README.md",
+      "bytes": 61777,
+      "LF": 367,
+      "CR": 0,
+      "sha256": "e9bc269ce0911c902f2c601acbd6faa106bb2d7d8282bbec902eb1b80d0876e2",
+      "git_blob": "082a65749b8bd93422b2319c37628b059f398f9b"
+    },
+    "readme_preservation": {
+      "baseline_git_blob": "b8e8dcf0677b304fa3e34bce8adb4f92cec1ac51",
+      "baseline_bytes": 57104,
+      "new_bytes": 61777,
+      "preserved_tail_anchor": "Batch 011 starts from remote main ",
+      "preserved_tail_bytes": 55568,
+      "preserved_tail_exact": true,
+      "changed_old_area": "Only current/previous/prior batch navigation; batch012 block inserted before the unchanged batch011 historical body."
+    },
+    "root_reading": "All three final new manuscripts, author handoffs, formal mathematical reviews and review handoffs read in full. AP independently reconstructed by root; RO and TS root readings are synthesis/formation and not independent votes.",
+    "root_prior_reading_in_AP_review": "Full SI and complete SI review; full NC and complete NC review. Merged NC display truncation supplemented by main LF301-634 and review LF1-180. No new ancestor vote.",
+    "audit_scope": "Separate noncontributor batch auditor checks synthesis, source identities, execution scope, README historical-tail preservation and selected publication set, without replacing the three mathematical reviews."
+  },
+  "actual_new_saved_check": {
+    "source": {
+      "path": "check/thermal_score.py",
+      "bytes": 11654,
+      "LF": 279,
+      "CR": 0,
+      "sha256": "48bca9aeb392181278dfdfec86e2182786b07a179663c38fb880b9e51e83b244",
+      "git_blob": "c1616c3c4aab2f22d5c13215466da6a88b115847"
+    },
+    "receipt": {
+      "path": "check/thermal_score.json",
+      "bytes": 5141,
+      "LF": 109,
+      "CR": 0,
+      "sha256": "d020d2fb5513152ed2e941e8c8e18897a07e5e33e099177e67408b766530cfc8",
+      "git_blob": "8d045ab73f07dc7b5c88056b26e16ffeb16834df"
+    },
+    "executions": 1,
+    "exact_assertions": 3845,
+    "status": "PASS",
+    "started_utc": "2026-10-12T00:36:13.136549+00:00",
+    "ended_utc": "2026-10-12T00:36:14.096261+00:00",
+    "python": "3.12.14",
+    "positive_case_count": 4,
+    "replica_checks_by_case": [
+      {
+        "vertices": 2,
+        "boundary_counts": [
+          5,
+          5
+        ],
+        "replica_checks": true
+      },
+      {
+        "vertices": 4,
+        "boundary_counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "replica_checks": true
+      },
+      {
+        "vertices": 4,
+        "boundary_counts": [
+          0,
+          2,
+          4,
+          2
+        ],
+        "replica_checks": true
+      },
+      {
+        "vertices": 8,
+        "boundary_counts": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "replica_checks": false
+      }
+    ],
+    "scope": "First three positive-field cases: repeated-index replica identities and decoupling. All four positive-field cases including cube: Fisher/GHS, covariance, mean response, resolvent endpoints and rational double-likelihood envelope. Separate original-NN two-site signed-field counterexample. No beta_c estimate.",
+    "new_math_executions_AP": 0,
+    "new_math_executions_RO": 0,
+    "old_checker_reruns": 0,
+    "simulations": 0,
+    "review_execution": "Root and all reviewers read code/receipt; none reran this or old mathematics."
+  },
+  "prior_own_dependencies": [
+    {
+      "path": "work/surface-influence.md",
+      "bytes": 25961,
+      "LF": 322,
+      "CR": 0,
+      "sha256": "cfd136a6ccbb2139cb4f11c1e441de726d205e89eef0512a1da185874e17794b",
+      "git_blob": "7be21d4a949b699b20478e2002b7da42b05fa3c2"
+    },
+    {
+      "path": "work/review-surface-influence.md",
+      "bytes": 10949,
+      "LF": 155,
+      "CR": 0,
+      "sha256": "a2f521b92aed8f3e168e70d1bcad0ac498f12e16a5dfc40585353996633954e0",
+      "git_blob": "5c73c79851172bd94b9c7669234adc48bd81302b"
+    },
+    {
+      "path": "work/nonlinear-channel.md",
+      "bytes": 33012,
+      "LF": 634,
+      "CR": 0,
+      "sha256": "b1900b8670f9261e2fb0ab09d4a1435ea88205d2767199b35debb97e78b136f7",
+      "git_blob": "835dfc13605f2354484e61d7594826e51b418dac"
+    },
+    {
+      "path": "work/review-nonlinear-channel.md",
+      "bytes": 25210,
+      "LF": 352,
+      "CR": 0,
+      "sha256": "7ac1d87e5405676fe96bef4b734ec73a9a04007fe455423eb7dce8c454851091",
+      "git_blob": "edd32c7f6ef1a8af0e22f2321dc1fcbccc385696"
+    },
+    {
+      "path": "work/linear-screening.md",
+      "bytes": 26713,
+      "LF": 483,
+      "CR": 0,
+      "sha256": "9aa370fcbf174892058b41223413fcf587b4ffeffb76ef80769e2ac2efd562c5",
+      "git_blob": "9dbe56fbf0fde5fbff8b3551bb11c09a4d7d6f53"
+    },
+    {
+      "path": "work/review-linear-screening.md",
+      "bytes": 19940,
+      "LF": 325,
+      "CR": 0,
+      "sha256": "5c497a86ebe5909e8f027897d638d3b5b0f834e09ea7b5203e7441649b174eca",
+      "git_blob": "4a8fdb22872e26d593208c3f983fbf2d0e1bc1c4"
+    },
+    {
+      "path": "work/boundary-screening.md",
+      "bytes": 28267,
+      "LF": 359,
+      "CR": 0,
+      "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6"
+    },
+    {
+      "path": "work/review-boundary-screening.md",
+      "bytes": 9796,
+      "LF": 107,
+      "CR": 0,
+      "sha256": "1187d324829da4922f114a13f3980483a10e531b59a3fdbaa8d9e9621c581aff",
+      "git_blob": "ab372cbba364da1d1064ab5fc91ca874175e9196"
+    },
+    {
+      "path": "work/information-flow.md",
+      "bytes": 12473,
+      "LF": 159,
+      "CR": 0,
+      "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb"
+    },
+    {
+      "path": "output/plane-rank.md",
+      "bytes": 20427,
+      "LF": 325,
+      "CR": 0,
+      "sha256": "48bf05200fb51311067e759b4953869d9a6ee22776731c4eb2e6cb0ad345ec44",
+      "git_blob": "4d54bc88620c9ebbe0c6eba40e25a2620169cbd4"
+    },
+    {
+      "path": "work/thermal-geometry.md",
+      "bytes": 25565,
+      "LF": 425,
+      "CR": 0,
+      "sha256": "49603eba88b1edb5fd940c194dc008e0278b50793bbbc7ad81aba12b8e744bb4",
+      "git_blob": "cad1cff7bacbfdcd507762a877721fff029dbc47"
+    },
+    {
+      "path": "work/review-thermal-geometry.md",
+      "bytes": 13067,
+      "LF": 226,
+      "CR": 0,
+      "sha256": "6226eb8b27055409eb45158a4f8a20c707eeb3c8471c00a8671e6da2d46ce452",
+      "git_blob": "ebf35c6f7f7a96f9bc0d9be23a2b27a02e1cc1fe"
+    },
+    {
+      "path": "work/thermal-window.md",
+      "bytes": 12564,
+      "LF": 272,
+      "CR": 0,
+      "sha256": "8a6243bdb25601f4f3df31be602e26e43c97565ebcaa3f6a2841e086df37f03d",
+      "git_blob": "cfbaa347d32697447c8daa2804abb9a1c56188cc"
+    },
+    {
+      "path": "work/review-thermal-window.md",
+      "bytes": 17506,
+      "LF": 317,
+      "CR": 0,
+      "sha256": "a1a60501052246b7e73b953a209de53d90fb10d601dcfda43bb8b0ebe5535de2",
+      "git_blob": "9016ca9feb143af8dcb6c0dc385628802f7b36a6"
+    },
+    {
+      "path": "work/thermal-localization.md",
+      "bytes": 26377,
+      "LF": 487,
+      "CR": 0,
+      "sha256": "d65acb6b94ba5ec3e138dde1d7c4fdd24e95f03d78154687cbe9ec93c5ca89e0",
+      "git_blob": "91ba7bc45cf8a3001cea6b875f31a4a2975c0800"
+    },
+    {
+      "path": "work/review-thermal-localization.md",
+      "bytes": 28168,
+      "LF": 531,
+      "CR": 0,
+      "sha256": "30adb4f35b6e10fa631784392fd4d077bfd331d5c1366a001e074e07fe7ed18f",
+      "git_blob": "b1662cb6c7228fe454b341e06d3b0fc796370371"
+    }
+  ],
+  "prior_reading_scope": "Exact per-reader full/partial readings and theorem ranges are in each frozen author/review handoff. Hashing is not proof reading. SI/NC/LS/BS/IF and TG/TW/TL interfaces are adopted within reviewed ranges; no new ancestor or historical full-proof audit is implied.",
+  "other_unit_adoption": {
+    "unit": "Ising 3.3.2",
+    "status": "Read-only and equal status. Overlap credited; bounded-target fixed-noise continuity not claimed new.",
+    "files": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md",
+        "bytes": 17943,
+        "LF": 264,
+        "CR": 0,
+        "sha256": "6dcc76c4f087674251768dcb9741a857ebd8a70391d3442b89b1113e4e63871b",
+        "git_blob": "6502f046c222f34dda3718408c8605705b318bc5",
+        "ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md",
+        "bytes": 11455,
+        "LF": 115,
+        "CR": 0,
+        "sha256": "a3f40193b61af6b75b3a924712ac0b66c03dfa746b9f3508ca021548bbb060cc",
+        "git_blob": "8194bd713f80324abc4cc8d76b283f2868547da2",
+        "ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-peer.md",
+        "bytes": 15576,
+        "LF": 176,
+        "CR": 0,
+        "sha256": "3053f5e1ccf3d35196930e82468d671d05495867e97913e13cb7a9b063d58d2a",
+        "git_blob": "38f6cfb57f98f9cbb134b83b75293793b50c2253",
+        "ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-peer.md"
+      }
+    ],
+    "readers_full_original_and_both_reviews": [
+      "root",
+      "recovery012",
+      "thermal_score012 as RO independent reviewer"
+    ],
+    "adopted": "Only self-contained CP12 Gaussian-convolution denominator/tail method and CP14 mesh-before-noise/observation limits. RO proves its unbounded-target Lp extension and arbitrary-kernel TV result separately.",
+    "not_adopted": "No BL/PS or other CP ancestor certification. CP7 corrected fixed bounded-continuous decoder cannot be expanded to arbitrary mesh-dependent Borel functions without the new noise proof."
+  },
+  "primary_sources": [
+    {
+      "id": "CMR",
+      "authors": [
+        "L. Chayes",
+        "J. Machta",
+        "O. Redner"
+      ],
+      "title": "Graphical Representations for Ising Systems in External Fields",
+      "publication": "Journal of Statistical Physics 93, 17-32 (1998)",
+      "url": "https://www.math.ucla.edu/~lchayes/lchayes_website_folder/old_publications_folder/cmr_ising.pdf",
+      "adopted": "General conditional disagreement FK representation and directed boundary connection comparison; original pinned-aperture and critical no-escape application reconstructed in AP.",
+      "fresh_readers": [
+        "aperture012",
+        "root"
+      ],
+      "fresh_scope": "Complete renderer text LF0-506 and actual original images of printed pp27-30. AP downloaded and rendered; root viewed the four existing rendered pages independently.",
+      "pdf_bytes": 806356,
+      "pdf_sha256": "5fd8cb1fb07d661509a0f88bec874896cca6f75a8d8bbb08f5de0144fb335819",
+      "normalization_note": "Printed p28 final covariance remark conflicts with its preceding replica algebra. AP and root reconstruct covariance=2P(connection); diagonal and exact NN three-site chain agree. Directed wired probability equals magnetization difference/2 and is a separate identity.",
+      "failed_view": "Web screenshot returned text placeholders; actual four local PDF render images were subsequently viewed."
+    },
+    {
+      "id": "Percus-Lebowitz",
+      "authors": [
+        "Joel L. Lebowitz"
+      ],
+      "title": "GHS and other Inequalities",
+      "publication": "Communications in Mathematical Physics 35 (1974), 87-92",
+      "doi": "10.1007/BF01646608",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "fresh_reader": "thermal_score012 during TS formation",
+      "scope": "All six pages/202 renderer lines of extracted text; Section2 Percus variables, disagreement-set partition weights, domain FKG. OCR has missing formulas and screenshot attempts did not yield images. All used formulas including repeated labels and GHS are proved directly in TS. Root reads the full TS proof/review, not a new primary-image audit."
+    },
+    {
+      "id": "DSS",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "title": "A New Correlation Inequality for Ising Models with External Fields",
+      "url": "https://arxiv.org/pdf/2107.09243",
+      "version": "v3",
+      "version_date": "2022-03-28",
+      "adopted": "Arbitrary signed common field finite comparison and entrywise centered two-point domination. No arbitrary signed extension of the new positive-field composite four-point argument.",
+      "fresh_author_scopes": "AP: finite definitions, Theorem1.1/Corollary1.3/Remarks1.2,1.4 LF38-141 plus actual text through LF406; not full induction. TS: finite definitions/main statements/Remark1.4 LF0-157; not full Sections2-3. Reviewer-specific further readings remain in review handoffs.",
+      "root_scope": "This batch adopts the exact signed ranges through freshly fully read SI and complete SI review; root full DSS proof reading belongs to batch011, not a new batch012 full-primary claim."
+    },
+    {
+      "id": "ADS",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin",
+        "Vladas Sidoravicius"
+      ],
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "urls": [
+        "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+        "https://arxiv.org/pdf/1311.1937"
+      ],
+      "adopted": "Critical plus magnetization vanishes for the original nearest-neighbor Z3 model.",
+      "scope": "TS fresh model/free/plus/C1-C4/Theorem1.2 and Section1.4 Corollaries1.4-1.5 applicability; AP/root inherit the theorem through full SI plus full review. No reader is represented as newly auditing all 33 pages of the random-current proof."
+    },
+    {
+      "id": "DCP-IR",
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Christos Panis"
+      ],
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "version": "v2",
+      "version_date": "2025-01-10",
+      "fresh_reader": "thermal_score012 during TS formation",
+      "scope": "Model, original infinite free state and classical critical pointwise IR upper-bound context Eq1.6, renderer LF33-79. Later returned lower-bound text not a new premise. Exact reviewer primary scope is in TS review handoff."
+    },
+    {
+      "id": "historical-MMS-pairing-spectral",
+      "scope": "Dimension-appropriate classical inequalities and previously fully reviewed own proofs only. No new blanket historical MMS, Fourier, current, or four-dimensional-triviality audit."
+    }
+  ],
+  "new_source_search_not_adopted": [
+    {
+      "title": "One-arm exponents of the high-dimensional Ising model",
+      "authors": [
+        "van Engelenburg",
+        "Garban",
+        "Panis",
+        "Severo"
+      ],
+      "url": "https://arxiv.org/html/2510.23423v1",
+      "reader": "root",
+      "actual_scope": "Model/main theorem ranges, entire Section3.2.1 and entire Section4.6.3. Not all 55 pages.",
+      "decision": "Wired plus-boundary upper bound needs d>=4; the discussed d3 result is a conditional infinite-FK one-arm lower bound. It does not supply the missing d3 critical plus-boundary upper power. No theorem imported."
+    }
+  ],
+  "decisions_and_failures": [
+    "AP first tried finite disagreement geometry; local weak convergence alone was insufficient. Uniform directed critical no-escape bound pays the full infinite connection instead of assuming random 2beta_c uniqueness.",
+    "Pinned common signed fields and one-draw-eta conditional-replica weights retained; neither zero-field deletion nor independent replicas conditioned equal may replace them.",
+    "Aperture potential is not Newton capacity; k=o(a^-Delta) is far below a fixed macro-aperture O(a^-2). Positive two-point response has no proved fourth-connected transfer.",
+    "Whole-hole stability cannot simply be summed into a block spectrum. The finite-energy density cost is explicit; the no-rate linear approximation is used only through L2 semigroup contraction.",
+    "CP fixed-noise bounded-target overlap recognized and credited after original plus both reviews. New Lp extension and arbitrary reverse-kernel bound proved separately.",
+    "Second likelihood Gram does not identify a full Gaussian/lognormal plane experiment or higher book-replica limit.",
+    "Fixed smooth exact-real coordinates can encode a finite window on countably many prescribed meshes. Noise and limit order are necessary; microscopic-bit entropy does not prove macroscopic likelihood sufficiency.",
+    "TS preserves the actual coherent linear score term. Xi=o(R^5) does not imply Xi/S->0 or an unconditional delta R^2 true-infinite-state window.",
+    "Positive-field composite bound fails on an explicitly realizable original-NN two-site signed boundary. Across-temperature correlation monotonicity is not stochastic order of whole spin configurations.",
+    "TS v1 execution wording corrected by author after independent review: cube replica_checks=false. No mathematical proof/checker/JSON change and no second execution.",
+    "AP initial JS/plain-string patch lost some math delimiters; author repaired text and reread final object. Its handoff first JS parse failed before file mutation. RO first large JS patch also failed before execution, then raw patch succeeded. These are editing failures, not mathematical executions.",
+    "Wrong initial local input/peer paths and merged-output truncations were followed by correct full reads; per-reader details retained. Root NC combined output supplemented exactly. Hashing or Action completed text not counted as proof reading.",
+    "CMR screenshot placeholders followed by four actual local original-page views. Lebowitz screenshots remained placeholders; TS formulas independently reconstructed rather than relying on missing OCR.",
+    "Only one new mathematical run: TS3845; AP0, RO0, all independent reviews0, all old checkers0, simulations0."
+  ],
+  "forum": {
+    "readme_full_read": true,
+    "readme_git_blob": "793a55b5dc387c9eea16e2fb21ff6326303dfcfe",
+    "read_at": "2026-10-12 00:55:20 UTC",
+    "issue": 17,
+    "comment_count_at_read": 9,
+    "newer_than_previous_post": 0,
+    "previous_post": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6114940283",
+    "plan": "At most one substantive follow-up after immutable publication; no new post claimed here, no reply awaited."
+  },
+  "preserved_unsubmitted": [
+    {
+      "path": "check/__pycache__/time_response.cpython-312.pyc",
+      "bytes": 22678,
+      "LF": 131,
+      "CR": 111,
+      "sha256": "45b9f65df920ee1f8fba0a0f99f4f1de505c497a8511500e83b351b78fa6992b",
+      "git_blob": "64db469a1385800159d4efb12881fb4a7437595b"
+    },
+    {
+      "path": "check/__pycache__/dual_surface.cpython-312.pyc",
+      "bytes": 12147,
+      "LF": 60,
+      "CR": 70,
+      "sha256": "6d519610bb8e66dbf43429c41cbebf248e0a2ec477925d4f9a09f002cd0243f5",
+      "git_blob": "7a9758c2731804e1490bd6cbfe17a2f86f90ec06"
+    }
+  ],
+  "publication_protocol": {
+    "selected_paths": [
+      "README.md",
+      "input/source-012.json",
+      "output/batch-012.md",
+      "output/manifest-012.json",
+      "work/aperture-response.md",
+      "work/recovery-obstruction.md",
+      "work/thermal-score.md",
+      "work/review-aperture-response.md",
+      "work/review-recovery-obstruction.md",
+      "work/review-thermal-score.md",
+      "msg/aperture-response.md",
+      "msg/recovery-obstruction.md",
+      "msg/thermal-score.md",
+      "msg/review-aperture-response.md",
+      "msg/review-recovery-obstruction.md",
+      "msg/review-thermal-score.md",
+      "msg/batch012-formation.md",
+      "msg/batch012-review.md",
+      "msg/batch012-audit-handoff.md",
+      "check/thermal_score.py",
+      "check/thermal_score.json"
+    ],
+    "selected_count": 21,
+    "updated_prior_paths": [
+      "README.md"
+    ],
+    "guards": "Fresh actual parent, full untruncated own tree, all root/research non-target sibling mode/type/SHA, every own nonselected leaf, full UTF8 readback of all selected text, nonforce expected_sha update.",
+    "separate_receipt": "msg/publication-012.md; acyclic and only after successful research publication.",
+    "no_external_scope_mutations": true
+  },
+  "acyclic_hash_scope": "Source binds frozen authors/reviews/checks/formation/report/README, not itself/manifest/audit. Manifest binds source and preceding files; later handoff/audit bind source and manifest. Separate publication receipt records all actual Git objects."
+}
