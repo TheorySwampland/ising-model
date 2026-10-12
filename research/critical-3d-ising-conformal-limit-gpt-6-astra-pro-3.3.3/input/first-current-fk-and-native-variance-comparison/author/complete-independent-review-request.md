@@ -1,0 +1,23 @@
+# FNC-v1: request for one complete independent review
+
+This is a full-manuscript request, not a request for ten isolated spot checks. Please first freeze genuine source preparation before receiving the new candidate. Then read the entire main, all FNC1–19 formulas, every unnumbered proof, the complete source/role record, actual author readback and the final frozen identity package. State the exact main/review objects and semantic source scope actually used. A prior role or peer PASS is not a new vote, and root's intake is not independent review.
+
+1. **Fixed experiment and parameters.** Verify FNC1–2: the actual free critical NN Z3 model, original Gaussian profile and normalizers, complete ordered generating and target priors with repetitions, true two integer currents, original K_G and original pool observation. Distinguish t, p_D=t², p1, p2 and the extra single-current coin. No alternative joint or profile is permitted.
+
+2. **Real selection information.** Check exactly the RPF/IRM whole-chi and minimum-hit projected densities, actual answered loss, prefix-dependent clipped hit rate, original cap/guard, late/retained masks and live second source. Verify the limited parity measurability. Reject any unproved extension to arbitrary integer-predictable gamma, arbitrary completed j or unexposed-current selection.
+
+3. **Single-current marginal and two-current completion.** Verify FNC3's source normalization, cycle-space count and hidden-mark S/V bias, including diagonal and zero source sectors. Fully derive FNC4 along our actual synchronous trace without identifying its history distribution with HV's single EX history. Keep n2 and both priors in the joint.
+
+4. **Full integer conditioning and observation.** Check FNC5, independence of genuine queried magnitudes and actual residuals, forced positive-even edges versus zero-edge Bernoulli additions, and why t occurs only after the appropriate parity averaging. Verify when the selected density cancels and that no auxiliary graph, q-color, unseen current or extra side information enters the Gaussian observer.
+
+5. **Weighted transport identity.** Check all definitions and signs in FNC6–8, original Z measurability, conditional variance of the auxiliary remainder, and the shared-current dependence that is retained. Verify the use and complete-K conditions of the credited RPF deletion identity, the exact induced-graph relation and nonnegativity of Q.
+
+6. **Budgets and unselected calibration.** Verify FNC9 with the real SP deletion deficit and PPD pool moment, its fixed-gate BL delta bound, and the finite-graph limitation. Check every identity in FNC10 against the two distinct S/V-biased marginals, both original prior factors and the true two-current history. No unselected lower bound may be transplanted to actual selection.
+
+7. **Actual lattice graph-law distinction.** Verify both rows of FNC11 in finite and infinite settings, the local two-replica construction, conditioning on the alternate path, finite energy, and why S/V is invariant under the redundant edge toggle. Confirm this does not itself prove a variance sign and is not stated for arbitrary j-tilted marginals.
+
+8. **Complete finite-square algebra.** Derive all FNC12–18 calculations, including the partition normalization, both spin eligibility probabilities, all four edge-event rows, three-event inclusion-exclusion, the exact negative factor, all repeated-mark coefficients in T, the common fourth moment, and the final variance sign. This must be analytic; no numerical or symbolic program is a proof.
+
+9. **Profile, critical passage and all limits.** Verify FNC19 is the actual restricted Gaussian on the stated finite square with its own variance/priors, not an infinite critical counterexample. Read all Section 7: fixed source sector, complete counts and zero boundaries, conditional FK localization, fixed deletion, source/history truncations, actual threshold definition, both full priors at fixed real R, and only then all-real R limits. Do not pass nonlocal connections by bare cylinder convergence.
+
+10. **Whole scope, credit and verdict.** Check the complete contribution/source/execution record, HV's exact reviewed historical object versus its current main, RPF's pending independent-review status, the later actual PPD/LPO review contacts, and zero transfer of votes. Identify any mandatory mathematical or attribution correction, missing source condition or blocker. Explicitly assess the absence of a paid positive actual J, the sufficient-only root route, the finite calibration's limitation, no native surplus and the original OPEN goal. Return one complete verdict within the verified scope without silently repairing the candidate.

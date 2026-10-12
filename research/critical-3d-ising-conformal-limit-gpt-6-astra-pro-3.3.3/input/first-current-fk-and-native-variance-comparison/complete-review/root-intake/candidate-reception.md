@@ -1,0 +1,21 @@
+# FNC-v1 候选的 root 实际接收
+
+当前root于2026-10-12实际全文读取FNC主稿336 LF（1–180、181–336）、roles64、十组请求23、author-readback11，以及旧HV准备15、source-contact61、HV准备freeze51。comparison-source-manifest的23条完整源记录及全部头尾字段也已逐结构读完。FNC新证明作者只有selected_spin_route；root曾在推导后要求范围清楚，此处仍只是协调接收，不形成独立审查票。
+
+execution-and-integrity的全部非重复source_copy_checks字段及4套旧freeze摘要已读，45个重复子检查行未另冒称逐字阅读；fnc-freeze全部非binding字段已读，32绑定实际重算。root于04:36:56.181985核32 bound、33文件集合、23份来源原件/副本和4套旧freeze身份，全部0差异。作者的旧45子绑定不是root本次新执行。精确记录见candidate-verification.json。
+
+初始schema探测把实际comparison-source-manifest.json猜作source-manifest.json，出现一次FileNotFoundError；没有任何写入，后续目标读取也未执行。随后实际rg列出文件，正确manifest已完整读回，原计划在同调用读取的MGC root freeze也另行完整读取。这个root路径失误不同于作者已披露的旧acceptance schema KeyError。
+
+完整候选区分：原n1上的独立1−exp(−J)辅助coins；coarse parity下even边积分后概率t，与full整数下positive-even强开/真零边追加概率不同；双current真实padding概率t²又是另一对象。原n2、两个原prior、真实K_G及同一Gaussian observer全部保留。
+
+FNC的C+M+Q等式严格限制在RPF/IRM规定的parity可测whole-χ/minimum-hit选择。Q的非负性由实际H在K外恰为G删K，并有旧delta预算；C的符号仍未控制，M的macroscopic下界也未付。RPF目前正独审，FNC形成时未收到RPF票的历史不回写。
+
+FNC11在实际临界Z³只显示两种source-biased graph的冗余循环边条件律不同；不能从这条局部差异推出variance符号。FNC12–19另在有限free NN四边形逐个资格概率、边事件、容斥、重复mark系数及共同四阶矩算出负的未选比较成本，保留有限图自己的V和两prior。它排除有限图上普遍非负比较捷径，非critical或固定正质量IRM的反例。
+
+临界等式先固定marks、完整root/零边界与普通完成，再用fixed-pair FK cluster局部化及固定删边，恢复两个full Gaussian priors，最后在每个实R原法上估计。没有用局部counts收敛替代全分量连接，也没有给observer增添辅助图。
+
+HV733/完整review430在RPF冻结之后才读；其719旧review对象未由root或该作者另取逐字比较，当前已读正文与peer报告范围分别保留。RG与MCE/MGC在FNC作者冻结时未读；后续授权属于后续研究，不能回填。Root先前独立固定fcdc的HV/RG读取按自己的已冻证据复用，不转给作者或未来审者。
+
+FNC完整候选尚无独审结论。source_response仅在新的fnc-review-preparation读取已正式交付旧源，暂未收到FNC全文、公式、角色账或请求。完成并冻结准备、root实际接收之后才正式交付整稿。不得以本接收代替该全稿独审。
+
+原实际固定正质量选择上的正J、native comparison及固定纯幂全实mesh唯一非Gaussian共形极限均仍OPEN。没有数学程序、received-helper执行/import或旧文件修改。

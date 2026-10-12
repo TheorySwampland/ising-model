@@ -1,0 +1,469 @@
+{
+  "kind": "FNC-v1 actual final prefreeze byte verification after complete semantic review/readback",
+  "reviewer": "/root/source_response_route",
+  "checked_utc": "2026-10-12T05:25:13.400534+00:00",
+  "own_uv_invocations_through_this_validation": 7,
+  "own_metadata_nonzero_exits": 1,
+  "display_clipping_episodes": 2,
+  "adopted_semantic_gaps_unresolved": [],
+  "retained_original_copy_pairs_checked": 116,
+  "retained_copy_paths": [
+    "received/author-readback.md",
+    "received/comparison-source-manifest.json",
+    "received/complete-independent-review-request.md",
+    "received/execution-and-integrity.json",
+    "received/first-current-fk-completion-and-native-variance-comparison.md",
+    "received/hv-preparation-freeze.json",
+    "received/hv-source-preparation.md",
+    "received/source-contact.json",
+    "received/source-reading-and-contributions.md",
+    "received/sources/ccs-main.md",
+    "received/sources/ccs-review.md",
+    "received/sources/cfk-main.md",
+    "received/sources/cfk-review.md",
+    "received/sources/gm-main.md",
+    "received/sources/gm-review.md",
+    "received/sources/history-variance-loss-review.md",
+    "received/sources/history-variance-loss.md",
+    "received/sources/irm-main.md",
+    "received/sources/irm-review.md",
+    "received/sources/lh-main.md",
+    "received/sources/lh-review.md",
+    "received/sources/own-problem.md",
+    "received/sources/ppd-main.md",
+    "received/sources/ppd-review.md",
+    "received/sources/ppd-roles.md",
+    "received/sources/root-agents.md",
+    "received/sources/rpf-freeze.json",
+    "received/sources/rpf-main.md",
+    "received/sources/rpf-roles.md",
+    "received/sources/rpf-source-manifest.json",
+    "received/sources/sp-main.md",
+    "received/sources/sp-review.md",
+    "received/fnc-freeze.json",
+    "prior-preparation/preparation-freeze.json",
+    "prior-preparation/preparation.md",
+    "prior-preparation/execution-and-contact.md",
+    "prior-preparation/final-readback.md",
+    "prior-preparation/source-scope.json",
+    "prior-preparation/source-original-identity-check.json",
+    "prior-preparation/initial-intake.json",
+    "prior-preparation/supplemental-intake.json",
+    "root-intake/preparation-reception.md",
+    "root-intake/root-preparation-verification.json",
+    "root-intake/candidate-reception.md",
+    "root-intake/candidate-verification.json",
+    "posthandoff-ppd-acceptance/selected-author-acceptance.md",
+    "posthandoff-ppd-acceptance/acceptance-freeze.json",
+    "posthandoff-ppd-acceptance/actual-readback-and-integrity.json",
+    "late-rpf-review/candidate-reception.json",
+    "late-rpf-review/compile_review_metadata.py",
+    "late-rpf-review/complete-independent-review.md",
+    "late-rpf-review/contact-and-execution.md",
+    "late-rpf-review/execution-events.json",
+    "late-rpf-review/final-readback.md",
+    "late-rpf-review/finalize_review.py",
+    "late-rpf-review/formula-and-request-coverage.json",
+    "late-rpf-review/opening-contact.json",
+    "late-rpf-review/own-before-candidate-preparation/contact-and-execution.md",
+    "late-rpf-review/own-before-candidate-preparation/final-readback.md",
+    "late-rpf-review/own-before-candidate-preparation/freeze.json",
+    "late-rpf-review/own-before-candidate-preparation/independent-source-preparation.md",
+    "late-rpf-review/own-before-candidate-preparation/source-intake-and-reuse.json",
+    "late-rpf-review/own-before-candidate-preparation/source-reading-coverage.json",
+    "late-rpf-review/own-old-source-support/CD-main.md",
+    "late-rpf-review/own-old-source-support/CD-review.md",
+    "late-rpf-review/own-old-source-support/IH-main.md",
+    "late-rpf-review/own-old-source-support/OC-main.md",
+    "late-rpf-review/own-old-source-support/PPD-complete-review.md",
+    "late-rpf-review/prefreeze-validation.json",
+    "late-rpf-review/receive_rpf.py",
+    "late-rpf-review/received-rpf/author-readback.md",
+    "late-rpf-review/received-rpf/complete-independent-review-request.md",
+    "late-rpf-review/received-rpf/root-fusion-and-parity-measurable-irm-pool-response.md",
+    "late-rpf-review/received-rpf/rpf-freeze.json",
+    "late-rpf-review/received-rpf/source-manifest.json",
+    "late-rpf-review/received-rpf/source-reading-and-contributions.md",
+    "late-rpf-review/received-rpf/sources/ccs-main.md",
+    "late-rpf-review/received-rpf/sources/ccs-review.md",
+    "late-rpf-review/received-rpf/sources/cfk-main.md",
+    "late-rpf-review/received-rpf/sources/cfk-review.md",
+    "late-rpf-review/received-rpf/sources/cgp-main.md",
+    "late-rpf-review/received-rpf/sources/cgp-review.md",
+    "late-rpf-review/received-rpf/sources/cms-main.md",
+    "late-rpf-review/received-rpf/sources/cms-review.md",
+    "late-rpf-review/received-rpf/sources/gm-main.md",
+    "late-rpf-review/received-rpf/sources/gm-review.md",
+    "late-rpf-review/received-rpf/sources/irm-main.md",
+    "late-rpf-review/received-rpf/sources/irm-review.md",
+    "late-rpf-review/received-rpf/sources/lh-main.md",
+    "late-rpf-review/received-rpf/sources/lh-review.md",
+    "late-rpf-review/received-rpf/sources/lpo-author-freeze.json",
+    "late-rpf-review/received-rpf/sources/lpo-main.md",
+    "late-rpf-review/received-rpf/sources/lpo-roles.md",
+    "late-rpf-review/received-rpf/sources/lpo-source-manifest.json",
+    "late-rpf-review/received-rpf/sources/mpc-main.md",
+    "late-rpf-review/received-rpf/sources/mpc-review.md",
+    "late-rpf-review/received-rpf/sources/mpc-roles.md",
+    "late-rpf-review/received-rpf/sources/own-problem.md",
+    "late-rpf-review/received-rpf/sources/ppd-author-freeze.json",
+    "late-rpf-review/received-rpf/sources/ppd-main.md",
+    "late-rpf-review/received-rpf/sources/ppd-roles.md",
+    "late-rpf-review/received-rpf/sources/ppd-source-manifest.json",
+    "late-rpf-review/received-rpf/sources/root-agents.md",
+    "late-rpf-review/received-rpf/sources/sp-main.md",
+    "late-rpf-review/received-rpf/sources/sp-review.md",
+    "late-rpf-review/received-rpf/sources/ssg-main.md",
+    "late-rpf-review/received-rpf/sources/ssg-review.md",
+    "late-rpf-review/received-rpf/sources/ssg-roles.md",
+    "late-rpf-review/source-object-coverage.json",
+    "late-rpf-review/source-reading-and-scope.md",
+    "late-rpf-review/review-freeze.json",
+    "late-rpf-author-acceptance/opening-contact.json",
+    "late-rpf-author-acceptance/verify_reception_metadata.py",
+    "late-rpf-author-acceptance/identity-verification.json",
+    "late-rpf-author-acceptance/selected-author-acceptance.md",
+    "late-rpf-author-acceptance/acceptance-freeze.json"
+  ],
+  "major_manifests_checked": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-hv-weighted-variance-response/fnc-freeze.json",
+      "identity": {
+        "bytes": 10870,
+        "LF": 356,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "a28d7e3ed4529daed9501e030d50216c6b850642803e66d0cdc408730edbcddb",
+        "git_blob": "3d6d7ae49f96760fb0193d4cf2821883237f22fe"
+      },
+      "bound_key": "bound_objects",
+      "bound_checked": 32,
+      "differences": []
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fnc-review-preparation/preparation-freeze.json",
+      "identity": {
+        "bytes": 77705,
+        "LF": 1766,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "027ef3a589aea66cdaf935afc9157ce462aa746297561521c4a3f219595294b4",
+        "git_blob": "05901bf549674124e3c360b6999380dacb183041"
+      },
+      "bound_key": "bound_files",
+      "bound_checked": 161,
+      "differences": []
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "identity": {
+        "bytes": 20634,
+        "LF": 636,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "787ac448776afc2f5b2e779edd7792481b82dccb86e0570ee657047b3b18cf32",
+        "git_blob": "1b79c56430d7e071d4f5e3ebe6fc7a102717e5ec"
+      },
+      "bound_key": "bound_files",
+      "bound_checked": 62,
+      "differences": []
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rpf-review-author-acceptance/acceptance-freeze.json",
+      "identity": {
+        "bytes": 5950,
+        "LF": 159,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "403c23c25930216f14596ab9999b7da2b7c27b5b76b6634cdbe1cd479fa92469",
+        "git_blob": "7fa42c32615da8e7465cac5304e2d7c4c8a68b6f"
+      },
+      "bound_key": "bound_objects",
+      "bound_checked": 13,
+      "differences": []
+    }
+  ],
+  "author_ancestor_manifests_checked": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/rpf-freeze.json",
+      "identity": {
+        "bytes": 11895,
+        "LF": 398,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "cbac80213f3db59e26ab2149b2abc5474ad92699416eab46453a30d7aab3bcd6",
+        "git_blob": "0107c88075225be4c40b58ab9d320844ee76c265"
+      },
+      "bound_key": "bound_objects",
+      "bound_checked": 37,
+      "differences": []
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-hv-weighted-variance-response/hv-preparation-freeze.json",
+      "identity": {
+        "bytes": 1578,
+        "LF": 51,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "87900ce04a27dc4a654b326827cbc2d633d8cc5d4b36a5defcbb5aa4b78b719a",
+        "git_blob": "39a728063ebb6a90fd122bde42742efc0d422307"
+      },
+      "bound_key": "bound_objects",
+      "bound_checked": 4,
+      "differences": []
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/ppd-review-author-acceptance/acceptance-freeze.json",
+      "identity": {
+        "bytes": 991,
+        "LF": 34,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5c4cf1a46efb42b57cd0f5a6eb48cde1a632d1642644e611d5f85707b337d3af",
+        "git_blob": "e09e58a5401a654444bb898621ffced39977748d"
+      },
+      "bound_key": "bound_objects",
+      "bound_checked": 2,
+      "differences": []
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/lpo-review-author-acceptance/acceptance-freeze.json",
+      "identity": {
+        "bytes": 889,
+        "LF": 29,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "aeaa2e9000bd927136431bba7af21e15013db64c5cf03770fff5e193882d0343",
+        "git_blob": "4e4e3f440363a3c923126fc80822483f22b07400"
+      },
+      "bound_key": "files",
+      "bound_checked": 2,
+      "differences": []
+    }
+  ],
+  "author_ancestor_bound_total_freshly_rechecked": 45,
+  "author_source_original_copy_relationships_checked": [
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/root-agents.md",
+      "author_relative_path": "sources/root-agents.md",
+      "reviewer_copy": "received/sources/root-agents.md",
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/own-problem.md",
+      "author_relative_path": "sources/own-problem.md",
+      "reviewer_copy": "received/sources/own-problem.md",
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/cfk-main.md",
+      "author_relative_path": "sources/cfk-main.md",
+      "reviewer_copy": "received/sources/cfk-main.md",
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/cfk-review.md",
+      "author_relative_path": "sources/cfk-review.md",
+      "reviewer_copy": "received/sources/cfk-review.md",
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/ccs-main.md",
+      "author_relative_path": "sources/ccs-main.md",
+      "reviewer_copy": "received/sources/ccs-main.md",
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/ccs-review.md",
+      "author_relative_path": "sources/ccs-review.md",
+      "reviewer_copy": "received/sources/ccs-review.md",
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/sp-main.md",
+      "author_relative_path": "sources/sp-main.md",
+      "reviewer_copy": "received/sources/sp-main.md",
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/sp-review.md",
+      "author_relative_path": "sources/sp-review.md",
+      "reviewer_copy": "received/sources/sp-review.md",
+      "sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/gm-main.md",
+      "author_relative_path": "sources/gm-main.md",
+      "reviewer_copy": "received/sources/gm-main.md",
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/gm-review.md",
+      "author_relative_path": "sources/gm-review.md",
+      "reviewer_copy": "received/sources/gm-review.md",
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/lh-main.md",
+      "author_relative_path": "sources/lh-main.md",
+      "reviewer_copy": "received/sources/lh-main.md",
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/lh-review.md",
+      "author_relative_path": "sources/lh-review.md",
+      "reviewer_copy": "received/sources/lh-review.md",
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/irm-main.md",
+      "author_relative_path": "sources/irm-main.md",
+      "reviewer_copy": "received/sources/irm-main.md",
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/irm-review.md",
+      "author_relative_path": "sources/irm-review.md",
+      "reviewer_copy": "received/sources/irm-review.md",
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/ppd-main.md",
+      "author_relative_path": "sources/ppd-main.md",
+      "reviewer_copy": "received/sources/ppd-main.md",
+      "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/sources/ppd-roles.md",
+      "author_relative_path": "sources/ppd-roles.md",
+      "reviewer_copy": "received/sources/ppd-roles.md",
+      "sha256": "8f9870ce92df2d32004d694f7a5ab9fa2a5d9abec7ffd618a8c8fc7952bf3369"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/root-fusion-and-parity-measurable-irm-pool-response.md",
+      "author_relative_path": "sources/rpf-main.md",
+      "reviewer_copy": "received/sources/rpf-main.md",
+      "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/source-reading-and-contributions.md",
+      "author_relative_path": "sources/rpf-roles.md",
+      "reviewer_copy": "received/sources/rpf-roles.md",
+      "sha256": "8409555df96388cd51c62a8e726d34335fe4c28d9e6fad889242caf519452c5e"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/rpf-freeze.json",
+      "author_relative_path": "sources/rpf-freeze.json",
+      "reviewer_copy": "received/sources/rpf-freeze.json",
+      "sha256": "cbac80213f3db59e26ab2149b2abc5474ad92699416eab46453a30d7aab3bcd6"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-irm-minimum-hit-response/source-manifest.json",
+      "author_relative_path": "sources/rpf-source-manifest.json",
+      "reviewer_copy": "received/sources/rpf-source-manifest.json",
+      "sha256": "cfdb8fe500a7830ccb02c2f20380b4eafc21f72841df680421b97e6714ee265e"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ppd-review/complete-independent-review.md",
+      "author_relative_path": "sources/ppd-review.md",
+      "reviewer_copy": "received/sources/ppd-review.md",
+      "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/peer3310-batch14-intake/history-variance-loss.md",
+      "author_relative_path": "sources/history-variance-loss.md",
+      "reviewer_copy": "received/sources/history-variance-loss.md",
+      "sha256": "e3077972fc40fb86eafacf9a9aa56e8eb407e1a6de08e43fe6a8cad7de68ad7c"
+    },
+    {
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/peer3310-batch14-intake/history-variance-loss-review.md",
+      "author_relative_path": "sources/history-variance-loss-review.md",
+      "reviewer_copy": "received/sources/history-variance-loss-review.md",
+      "sha256": "4217356f45681e6cd4535577621a428bf8c16fe93ae69813bd77f7f8428c8a09"
+    }
+  ],
+  "late_acceptance_existing_aliases_checked_via_original_bound_and_retained_copy": 9,
+  "RPF_reviewer_or_acceptor_deep_checks_inherited": false,
+  "formula_metadata": {
+    "formulas": 19,
+    "continuous_whole_body_groups": 22,
+    "request_groups": 10,
+    "exact_continuous_LF": 336
+  },
+  "own_core_file_identities_after_readback": [
+    {
+      "path": "complete-independent-review.md",
+      "bytes": 23503,
+      "LF": 155,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "e036cd204f97e0ee4c2fd68133f2892d05c836ef81d2c7d1a90083b79eff1a13",
+      "git_blob": "fd4eef3d25ce5bf36b7187d15f4234b232075516"
+    },
+    {
+      "path": "source-reading-and-scope.md",
+      "bytes": 11733,
+      "LF": 79,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "dbc87445070fc6f92e611482eddaa9afba2580d0748d25e41beff24e034ee3f1",
+      "git_blob": "35eb81e4fbe77a7a95cc7ad35209a653e2d7f6e0"
+    },
+    {
+      "path": "contact-and-execution.md",
+      "bytes": 7194,
+      "LF": 52,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "0e628bf18f4ff201018f01f550b4bdaec1dcc4ffac807bdf029741d83cc17d58",
+      "git_blob": "837a84d70ba778c185e633c0bc5aaf605e6646d5"
+    },
+    {
+      "path": "formula-and-request-coverage.json",
+      "bytes": 28012,
+      "LF": 754,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "a8b5d5d9896c3451bf1e56a005857b996dfb4a729eddf37f416df4c5d0954022",
+      "git_blob": "02c480f36d6150491f5fad1fb659b2fbac156b8d"
+    },
+    {
+      "path": "final-source-object-coverage.json",
+      "bytes": 134932,
+      "LF": 2892,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "90da85e6aa6ecb73cc8b2b47b801bf17fbdd37e023041c1f5fd54983774b80fb",
+      "git_blob": "97c1742522ce9f4e6980561e221de7580356b5ed"
+    }
+  ],
+  "actual_semantic_readback": {
+    "current_report": "Entire155 LF read by cat.",
+    "current_source_prose": "Entire79 LF read by cat.",
+    "current_execution": "Original whole50 LF read, then final34-52 LF reread after factual metadata-scope clarification; all final52 LF covered.",
+    "formula_coverage": "Entire754 LF,1-377/378-754; every field actually read.",
+    "final_source_coverage": "Entire2892 LF read in six contiguous482-line blocks; after two metadata-only classification edits, both complete changed records reread by jq. All116 records and every nested field/headers/tails covered.",
+    "candidate": "Entire336 LF twice,64roles/23request/11readback repeated whole; all466 source and926 integrity and old15/61/51 current whole read.",
+    "late_RPF_review": "Entire200/93/49/40/894/1863/17/53/257/636;reception explicit selected fields only.",
+    "late_RPF_acceptance": "15/159/154 full;5856-LF identity explicit selected fields/headers only.",
+    "PPD_acceptance_integrity": "1335-LF object not claimed full; exact nonrepeated fields/headers only."
+  },
+  "old_stage_pending_states_preserved": true,
+  "late_RPF_review_received_utc": "2026-10-12T05:10:37.039598+00:00",
+  "late_RPF_acceptance_received_utc": "2026-10-12T05:15:47.934112+00:00",
+  "source_coverage_two_metadata_only_aliases_corrected_before_freeze": true,
+  "candidate_or_old_frozen_objects_modified": false,
+  "received_helpers_executed_imported_or_sourced": 0,
+  "mathematical_programs": 0,
+  "new_repository_or_primary_GET": 0,
+  "remote_writes": 0,
+  "metadata_verification_is_not_mathematical_proof": true,
+  "verdict": "PASS within stated scope",
+  "mandatory_corrections": [],
+  "blockers": [],
+  "unresolved_math_objections": [],
+  "new_FNC_complete_nonauthor_votes": 1,
+  "new_ancestor_votes": 0,
+  "original_problem": "OPEN",
+  "differences": []
+}

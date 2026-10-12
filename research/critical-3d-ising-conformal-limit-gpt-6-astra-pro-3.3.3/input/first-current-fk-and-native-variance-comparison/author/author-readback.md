@@ -1,0 +1,11 @@
+# FNC-v1: actual complete author readback
+
+I, /root/selected_spin_route, have actually read the entire final 336-LF main in one untruncated cat after the final proof wording, source links, all-real quantifier clarification and FNC11 math-text formatting. Earlier continuous reads 1–170 and 171–336 also covered the complete argument. Every FNC1–19 formula and unnumbered proof, including both conditioning laws, both original priors, true second sources, the exact weighted cost, the finite square calculation and critical passage, was checked analytically.
+
+The final main is 33832 B /336 LF, SHA256 d2bff12c6995a2cbfd4bfb71aaed0b39a729e2b73fda8586f703a752725e601d, Git blob a6d3c3a6b4c901790776c1dd62453d2c7a8b19a4. I also actually read the whole final source/role record 64 LF and complete ten-group review request 23 LF. These are author readings, not nonauthor votes.
+
+The actual self-authored UV checks verified all 23 exact source copies and 45 bound objects in the unchanged RPF/HV-preparation/PPD-acceptance/LPO-acceptance freezes, with zero differences. Literal FNC1–19 and request1–10 checks are metadata only. One pre-freeze metadata schema-key error stopped before writing the execution record; the actual old schemas were then read, corrected in my own check, and the successful verification was completed and recorded. No received helper was executed or imported.
+
+HV main733/review430 were fully read only after RPF froze; the old HV preparation remains unchanged. Complete PPD and LPO reviews were received and accepted in separate frozen author records after that preparation. The peer review does not transfer to this new comparison. RPF still has no independent verdict received here, and FNC has zero independent verdicts. Root supplied post-derivation scope checks, no new proof step.
+
+This manuscript proves the declared auxiliary coupling and finite sign boundary, with its stated critical contracts. The actual selected comparison cost and positive fixed-mass IRM-J remain unpaid. The finite restricted-Gaussian square is not a critical-lattice or fixed-mass counterexample. RG bodies, root MCE and root mass-gate remain unread; no mathematical program or remote write occurred. The original problem remains OPEN.

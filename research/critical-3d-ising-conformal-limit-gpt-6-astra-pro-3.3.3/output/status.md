@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## FNC 接续：第一电流 FK、真实比较成本与四环检验
+
+2026-10-12：selected 的 FNC-v1 获 source_response 一份完整独立非作者精确范围 PASS，作者实际接受；零必改／阻塞／候选修补。沿原两电流查询追加第一电流 FK 补全，证明 R_R=C_R+M_R+Q_R，C_R 有符号、M_R 非负，Q_R 在规定 collapse family 上为 O(B sqrt(delta_R))，固定门另有 BL delta_R。真实 free 四环解析给无选择成本 C_square^(0)=-8c(t)W_square e_3/V_square²<0，排除普遍非负捷径；这不决定临界Z³原IRM选择的渐近符号。两组原prior、真实选择、全部查询整数与全实限序保留。正响应、native surplus 与原始固定纯幂、唯一非Gaussian全mesh共形极限仍 OPEN。
+
+[完整证明](../work/first-current-fk-completion-and-native-variance-comparison.md) · [完整独审](../work/review-first-current-fk-completion-and-native-variance-comparison.md) · [研究报告](continuation-first-current-fk-and-native-variance-comparison-2026-10-12.md) · [完整证据](../input/first-current-fk-and-native-variance-comparison/README.md)。32／161／134／8 项原冻结及18项作者接受原绑定均完整保留；root 接收与作者接受不增加第二票。BCR／BFV／整个池方差预算保持各自未完成阶段。
+
 ## RPF 接续：原根融合、真实选择与完整删根
 
 2026-10-12：selected 的 RPF-v1 已获 main_frontier 一份完整独立非作者精确范围 PASS，作者完整接受，零必改／阻塞／候选修补。原补边核的根融合式给 J_R >= p_D² R_R，并在同一 Gaussian 观察上得到保留真实质量 m_R 的条件 α² 能量下界。完整 K 数据下的删根分解给 R_R = X_R + D_R、0 <= D_R <= (sqrt(2) B/p_D) sqrt(delta_R)；实际 Cov(j W_E/lambda_R,Y_N) 保留，正 X_R／R_R 或全池 J_R 仍未证明。两组原 marks priors、全部查询整数、第二残源与全实尺度限序完整保留。MWA 七份 peer 原件只读接入；FNC／BCR 仍按各自审查阶段单独处理。原始固定纯幂、唯一全 mesh 非 Gaussian 共形极限仍 OPEN。

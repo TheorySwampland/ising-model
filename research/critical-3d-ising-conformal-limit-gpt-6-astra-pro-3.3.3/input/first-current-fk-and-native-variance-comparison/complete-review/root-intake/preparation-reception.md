@@ -1,0 +1,20 @@
+# FNC 旧来源准备的 root 实际接收
+
+接收者 /root；2026-10-12 UTC。审者 /root/source_response_route 的准备于04:53:10.663238冻结，161绑定加manifest共162件，SHA256为027ef3a589aea66cdaf935afc9157ce462aa746297561521c4a3f219595294b4。该准备仍在FNC正文、公式、roles和request正式交付之前；无FNC verdict，主题已知，不称主题盲。
+
+root实际全文读取最终preparation128、execution63及final-readback33。source-scope全部头尾及100个canonical完整记录的所有嵌套字段均已分批结构读取，含真实旧阅读范围、别名、原路径、角色和后到状态；不声称3709原LF连续逐行显示。identity-check全部53条原副本关系及全部非重复members字段、六组作者旧manifest和四组审者旧manifest及MGC接受manifest的全部非members字段均已读；旧197／323／4重复子绑定数组没有在本root接收中再次逐条语义显示。
+
+initial-intake全部非copies／prior_own_evidence／HV_allowed_copies字段实际读入；后三个重复关系表由原副本核验覆盖，没有冒称2218原LF全文。supplemental105的全部字段与七新增关系实际读入。preparation-freeze全部非binding字段实际读入；161绑定及完整文件集合另独立实测，不声称1766原LF连续显示。
+
+root于04:56:53.878164另用自己现场写的uv元数据核验：161绑定、162文件集合、151原副本、100canonical对象所覆盖的151条canonical／别名路径、151canonical原路径、53显式来源关系均0差异；11个旧manifest仅复核其完整文件身份，不把审者197＋323＋4子绑定工作认作自己的重跑。CGP218删明示出版LF3–4和CD209删前四出版行，仅在内存中精确重建review-bound v2身份；两项均吻合，未改源。详见root-preparation-verification.json。
+
+root首次组合显示canonical1–20时外层默认预算裁剪，内层完整返回已缓存，随后完整重显其全部字段才计入已读。后来组合显示41–100时81–100中段再被裁剪，随后将81–100完整单独重显；41–80已完整显示。两次均已恢复，未采裁剪缺段。它们与审者自身两次旧准备clipping、及root更早读取FNC候选时猜错source-manifest文件名的已恢复错误分开记录。
+
+本准备中的LPO是审者首次完整个人接触，不能回填到其旧PPD或MGC阅读；root最初“已读”概括错误已由双方明确更正。MGC完整作者接受属于后到新事实。SWQ/SCPP早期未读与后来审者本人全读941LF两个时间保留。审者读获准root HV intake时实际遇RG摘要／公式，RG两篇原正文未读／未hash／未复制／未采用；这不等于零公式接触。
+
+HV当前733与完整review430均为root此前固定fcdc的完整原件，历史review绑定719稿未在本准备取得或diff；不补造等同。RPF294在该准备冻结时仍是pending作者直接旧源，审者未收到最终独审，零新增RPF票。LPO完整旧PASS及作者接受保持各自原读者和时序。ordinary FK、有色base、原双current条件法以及same-j选择的边缘／joint范围均在准备中明确区分。
+
+root未执行或import收到的三个新准备helper或其他源程序，只进行自有字节／JSON／路径处理；无数学程序、模拟、符号运算或proof checker。其他unit、旧checkout和所有旧freeze不变。本接收仅证明准备实际到达和核验完成，不是FNC预审票，不增加祖先票，也不替代随后完整独立非作者审查。
+
+此前root已全文读FNC最终336 LF及作者全部核心来源记录／角色／请求，另核32绑定与23原副本，详见candidate-reception.md和candidate-verification.json。现在已具备正式交付其整稿供独立审查的条件。原问题OPEN。
+
