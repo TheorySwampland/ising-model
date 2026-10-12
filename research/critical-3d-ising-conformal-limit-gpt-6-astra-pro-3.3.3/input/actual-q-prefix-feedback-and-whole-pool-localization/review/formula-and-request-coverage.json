@@ -1,0 +1,1300 @@
+{
+  "recorded_utc": "2026-10-12T10:50:32.720150+00:00",
+  "reviewer": "/root/source_response_route",
+  "candidate": "QPF-v1",
+  "coverage_method": "Manual analytic review; script extracts labels and checks coverage indices only. No mathematical program.",
+  "main": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/qpf-review/candidate/actual-q-prefix-feedback-and-whole-pool-localization.md",
+    "bytes": 35625,
+    "LF": 371,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "4e31db011f1bc4955638016c7b96999a4d879ae3ac0909e6016931adf50e3c09",
+    "git_blob": "9c91f8d68b9b7b9ba841ee69d1b69d9853b8a953"
+  },
+  "main_read_ranges_initial": [
+    [
+      1,
+      130
+    ],
+    [
+      131,
+      255
+    ],
+    [
+      256,
+      371
+    ]
+  ],
+  "main_complete_reread_during_final_coverage": [
+    [
+      1,
+      135
+    ],
+    [
+      136,
+      270
+    ],
+    [
+      271,
+      371
+    ]
+  ],
+  "formulas": [
+    {
+      "tag": "QPF1",
+      "tag_LF": 12,
+      "display_LF": [
+        8,
+        13
+      ],
+      "title": "Whole-response tail statement",
+      "related_tags": [
+        "QPF1",
+        "QPF14",
+        "QPF22",
+        "QPF30",
+        "QPF33"
+      ],
+      "review_report_LF": [
+        103,
+        115
+      ],
+      "analytic_check": "The statement is proved by QPF21-22, including both covariance feedback and terminal H. It retains exact finite L_E, cap B and the original two-prior expectation. The critical constant is a separate PPD/GM/SP input, not an assumption on an arbitrary box. No positive-response hypothesis is used.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF2",
+      "tag_LF": 26,
+      "display_LF": [
+        21,
+        27
+      ],
+      "title": "Original variance and ordered prior",
+      "related_tags": [
+        "QPF2",
+        "QPF4"
+      ],
+      "review_report_LF": [
+        42,
+        52
+      ],
+      "analytic_check": "For nonzero nonnegative w on the stipulated finite connected graph, V is positive and sum_{a,b} w_a w_b G_ab/V is one. Repeated physical marks stay in the ordered sum; symmetric difference applies only to current source sets. The independent target prior is identical and retained.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF3",
+      "tag_LF": 41,
+      "display_LF": [
+        31,
+        42
+      ],
+      "title": "Actual completed density and mass units",
+      "related_tags": [
+        "QPF3",
+        "QPF5",
+        "QPF33"
+      ],
+      "review_report_LF": [
+        42,
+        60
+      ],
+      "analytic_check": "The actual answered decrement, guard, allowed crossing and auxiliary minimum factor are the old RPF/BFV construction. Only its pre-color measurability and 0<=j<=B are used. Z=j W_E/lambda is not a normalized probability, and m=E_P j remains separate. Integer-sensitive j is permitted without parity-measurability claims.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF4",
+      "tag_LF": 51,
+      "display_LF": [
+        46,
+        52
+      ],
+      "title": "Two residual currents and restored kernel",
+      "related_tags": [
+        "QPF4"
+      ],
+      "review_report_LF": [
+        44,
+        52
+      ],
+      "analytic_check": "Both exposed integer arrays determine the true residual source sectors. The second source is partial z_F^2 and is not silently emptied at a prefix. At ordinary completion both residual sources are empty, but the appended K_G restores exposed support and original couplings. A later selected Bayes ratio retains j.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF5",
+      "tag_LF": 62,
+      "display_LF": [
+        58,
+        63
+      ],
+      "title": "Initial field and fair q coordinates",
+      "related_tags": [
+        "QPF5",
+        "QPF31"
+      ],
+      "review_report_LF": [
+        54,
+        60
+      ],
+      "analytic_check": "Raw components are enumerated by their first vertex in a fixed vertex order, hence the order is determined by N. All original augmentation coins are drawn before q and used only on equal colors. Conditioning on the full initial field leaves independent fair q bits; conditioning on Omega would not. Dummy bits have zero effect.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF6",
+      "tag_LF": 76,
+      "display_LF": [
+        71,
+        77
+      ],
+      "title": "Cluster masses and zero conventions",
+      "related_tags": [
+        "QPF6"
+      ],
+      "review_report_LF": [
+        62,
+        72
+      ],
+      "analytic_check": "The full-source masses and pool intersections give Y>=0, |a|<=Y<=W^2/V and |b|<=1. Positive source weights are not changed by the q scan. WE=0 sets b and every pool response to zero; the generating mark supports WE>0 almost surely in the stated original experiment.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF7",
+      "tag_LF": 85,
+      "display_LF": [
+        81,
+        86
+      ],
+      "title": "First-sign identity",
+      "related_tags": [
+        "QPF7",
+        "QPF9"
+      ],
+      "review_report_LF": [
+        62,
+        76
+      ],
+      "analytic_check": "The diagonal terms multiply to a*b. Pair orthogonality of independent first signs leaves only matching unordered pairs, with coefficient (q_D+q_Dprime)^2=4 for equal colors and zero otherwise. The denominator is V*WE^2 and all physical collisions remain. H is nonnegative; this identity is the old FCC direct source.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF8",
+      "tag_LF": 92,
+      "display_LF": [
+        90,
+        93
+      ],
+      "title": "Pointwise signed ceiling",
+      "related_tags": [
+        "QPF8",
+        "QPF15"
+      ],
+      "review_report_LF": [
+        64,
+        76
+      ],
+      "analytic_check": "The pool product is bounded by WE^2, while first-sign Cauchy gives Eeps|M1 M2|<=VY. Therefore |g|<=Y even on negative samples. QPF7 together with |a*b|<=Y gives H<=2Y. No negative contribution has been discarded.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF9",
+      "tag_LF": 101,
+      "display_LF": [
+        97,
+        102
+      ],
+      "title": "Same original whole-pool coefficient",
+      "related_tags": [
+        "QPF9",
+        "QPF16",
+        "QPF32"
+      ],
+      "review_report_LF": [
+        64,
+        86
+      ],
+      "analytic_check": "Multiplying g by Z cancels one factor WE, leaving the exact original denominator lambda*V*WE. E_N holds all original pre-color arguments, record and pool fixed, and integrates the stipulated physical kernel. First-sign, q, coin and original P integration yield this averaged equality; it is not a full-current density change.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF10",
+      "tag_LF": 110,
+      "display_LF": [
+        107,
+        111
+      ],
+      "title": "Monotonicity and conditional association",
+      "related_tags": [
+        "QPF10",
+        "QPF12"
+      ],
+      "review_report_LF": [
+        74,
+        82
+      ],
+      "analytic_check": "For fixed coins, q_i times signed connectivity is increasing in every raw color and odd under global reversal. The endpoint flip cases run from {-1,0} to {0,1}; nonnegative mass coefficients preserve monotonicity. Finite product association and bounded finite-coordinate limits give association at every remaining-bit prefix. Initial means are zero.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF11",
+      "tag_LF": 121,
+      "display_LF": [
+        117,
+        122
+      ],
+      "title": "Conditional potentials",
+      "related_tags": [
+        "QPF11",
+        "QPF14",
+        "QPF15"
+      ],
+      "review_report_LF": [
+        78,
+        86
+      ],
+      "analytic_check": "A_i and B_i are signed conditional means, distinct from the selection cap B. Conditional association gives C_i>=0 and adding the nonnegative terminal conditional expectation gives R_i>=0. All quantities are on the same initial field and q-prefix law.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF12",
+      "tag_LF": 128,
+      "display_LF": [
+        124,
+        129
+      ],
+      "title": "Half differences and predictable feedback",
+      "related_tags": [
+        "QPF12",
+        "QPF13"
+      ],
+      "review_report_LF": [
+        78,
+        86
+      ],
+      "analytic_check": "The next bit is fair, so the two conditional values are A_i plus/minus DeltaA and B_i plus/minus DeltaB. Both half differences are nonnegative and their product is measurable at the current prefix. This analytic gamma is not the IRM mask or a realized signed martingale increment.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF13",
+      "tag_LF": 136,
+      "display_LF": [
+        133,
+        137
+      ],
+      "title": "Conditional drift equations",
+      "related_tags": [
+        "QPF13"
+      ],
+      "review_report_LF": [
+        80,
+        84
+      ],
+      "analytic_check": "Averaging the two next-bit products gives A_i B_i+DeltaA DeltaB with no missing factor. The tower property applied to the conditional product and to H yields both drift equations.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF14",
+      "tag_LF": 143,
+      "display_LF": [
+        139,
+        144
+      ],
+      "title": "Inclusive tail and terminal term",
+      "related_tags": [
+        "QPF14"
+      ],
+      "review_report_LF": [
+        80,
+        86
+      ],
+      "analytic_check": "At fixed summable source the signed variables are bounded. Martingale convergence makes C_i tend to zero in L1 and R_i tend to H. Finite telescoping and monotone convergence of nonnegative gamma yield the all-k>=i tail, with its present coefficient and the genuine H term.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF15",
+      "tag_LF": 149,
+      "display_LF": [
+        146,
+        150
+      ],
+      "title": "Complete conditional ceiling",
+      "related_tags": [
+        "QPF15"
+      ],
+      "review_report_LF": [
+        82,
+        86
+      ],
+      "analytic_check": "R_i=E[g|F_i]-A_i B_i, |E[g|F_i]|<=Y_i, |A_i|<=Y_i and |B_i|<=1 give R_i<=2Y_i. At index zero oddness kills both means, giving the sharper R_0<=Y_0. This simultaneously controls feedback and terminal future.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF16",
+      "tag_LF": 156,
+      "display_LF": [
+        152,
+        157
+      ],
+      "title": "Exact positive decomposition in expectation",
+      "related_tags": [
+        "QPF16"
+      ],
+      "review_report_LF": [
+        82,
+        86
+      ],
+      "analytic_check": "Initial measurability and nonnegativity of Z permit the inclusive identity to be integrated with the original completed weight. J=E Z(sum gamma+H)>=0 and J<=E ZY follow. The positive sample sum is not asserted equal to g pointwise.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF17",
+      "tag_LF": 167,
+      "display_LF": [
+        163,
+        168
+      ],
+      "title": "Complete colored-output density and base moments",
+      "related_tags": [
+        "QPF17"
+      ],
+      "review_report_LF": [
+        88,
+        99
+      ],
+      "analytic_check": "CFK supplies one marked connection density, whose generating-prior sum is rho. The independent target prior integrates to one only in this unselected marginal. BFV complete-field conditional Jensen for the average of two squared magnetizations, base replica independence and even-moment pairing give k!, not a full-current Radon-Nikodym identity.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF18",
+      "tag_LF": 181,
+      "display_LF": [
+        176,
+        182
+      ],
+      "title": "Actual source-biased exponential moment",
+      "related_tags": [
+        "QPF18"
+      ],
+      "review_report_LF": [
+        92,
+        101
+      ],
+      "analytic_check": "Under the actual output, moments are E_base rho^(k+1). Positive-series summation of the old (k+1)! bound gives (1-theta)^(-2), and the second moment is at most 6. Ordinary independent FK moment constants are not imported.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF19",
+      "tag_LF": 187,
+      "display_LF": [
+        184,
+        188
+      ],
+      "title": "Maximum including random initial value",
+      "related_tags": [
+        "QPF19"
+      ],
+      "review_report_LF": [
+        99,
+        101
+      ],
+      "analytic_check": "Conditional Jensen gives exp(Y_i/2)<=E[exp(Y/2)|F_i]. The nonnegative martingale maximal inequality, first at finite horizon and then increasing the horizon, uses its total mean at most 4. This includes random Y_0; the terminal tail follows from the same exponential budget.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF20",
+      "tag_LF": 199,
+      "display_LF": [
+        194,
+        200
+      ],
+      "title": "First analytic cutoff",
+      "related_tags": [
+        "QPF20"
+      ],
+      "review_report_LF": [
+        103,
+        115
+      ],
+      "analytic_check": "The strict crossing Y_i>T retains the preceding coefficient causing the next excessive prefix. Crossing at zero removes the full response. Every retained coefficient is at most 2T, and on no crossing Y<=T so h_T<=2T. The terminal event need not be a finite-prefix observable.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF21",
+      "tag_LF": 212,
+      "display_LF": [
+        204,
+        213
+      ],
+      "title": "Whole loss by deterministic-stage disintegration",
+      "related_tags": [
+        "QPF21"
+      ],
+      "review_report_LF": [
+        105,
+        113
+      ],
+      "analytic_check": "On each tau=i event, Z and the event are F_i measurable. The inclusive identity gives the conditional loss R_i; summing disjoint stages uses Tonelli. The bound R_i<=2Y_i and a second tower step produce 2E[ZY;tau<infinity], accounting for both positive components.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF22",
+      "tag_LF": 225,
+      "display_LF": [
+        217,
+        226
+      ],
+      "title": "Exact tail polynomial and norm cost",
+      "related_tags": [
+        "QPF22",
+        "QPF1"
+      ],
+      "review_report_LF": [
+        109,
+        115
+      ],
+      "analytic_check": "The low-terminal-value part contributes 4T^2 exp(-T/2). Tail integration of Y^2 contributes (4T^2+16T+32) exp(-T/2). Cauchy with EZ^2<=B^2 L_E^2 gives the displayed square root and exp(-T/4), coefficient 2. The alternative sqrt(6) B L_E and selected bad mass remain unnormalized.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF23",
+      "tag_LF": 239,
+      "display_LF": [
+        236,
+        240
+      ],
+      "title": "Stopped inclusive budget",
+      "related_tags": [
+        "QPF23"
+      ],
+      "review_report_LF": [
+        117,
+        125
+      ],
+      "analytic_check": "After a first crossing the remaining stopped future is zero. Before it, deleting future cutoff restrictions only increases the nonnegative original tail, whose conditional mean is R_i<=2T=c. This is an inequality, not a claimed equality of stopped and unstopped potentials.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF24",
+      "tag_LF": 246,
+      "display_LF": [
+        244,
+        247
+      ],
+      "title": "Weighted moments with finite terminal closure",
+      "related_tags": [
+        "QPF24"
+      ],
+      "review_report_LF": [
+        119,
+        129
+      ],
+      "analytic_check": "Close the finite sequence by eta_l=E[h_T|F_l]. Its inclusive future budget is c. Nondecreasing multiset expansion and last-index conditioning keep repetitions and measurable Z, and preserve the true first mean; n=1 is equality. eta_l converges but is not monotone. Fatou for powers and exact E Z eta_l plus feedback MCT prove the limiting bound.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF25",
+      "tag_LF": 258,
+      "display_LF": [
+        254,
+        259
+      ],
+      "title": "Finite and infinity response marks",
+      "related_tags": [
+        "QPF25"
+      ],
+      "review_report_LF": [
+        125,
+        129
+      ],
+      "analytic_check": "If J_T=0 then ZX_T=0 almost surely and no probability is formed. If positive, finite weights Za_i/J_T plus the terminal weight Zh_T/J_T total one and yield sample density ZX_T/J_T. This is a response tilt, not j dP/m.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF26",
+      "tag_LF": 268,
+      "display_LF": [
+        263,
+        269
+      ],
+      "title": "Relative exponential and response tail",
+      "related_tags": [
+        "QPF26"
+      ],
+      "review_report_LF": [
+        125,
+        129
+      ],
+      "analytic_check": "Applying the moment inequality at n+1 yields the response-series coefficient n+1, so the same positive J_T cancels. The bound (1-theta)^(-2) and theta=1/2 tail follow. No Gamma law equality, stochastic domination, or arbitrary-event comparison to original P follows.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF27",
+      "tag_LF": 280,
+      "display_LF": [
+        275,
+        281
+      ],
+      "title": "Second accumulated cutoff",
+      "related_tags": [
+        "QPF27"
+      ],
+      "review_report_LF": [
+        131,
+        141
+      ],
+      "analytic_check": "The strict threshold is on the sum before stage i. It retains the increment producing the crossing, and retains the terminal term only on no crossing of the entire scan. All finite decisions are predictable under the original q field.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF28",
+      "tag_LF": 288,
+      "display_LF": [
+        283,
+        289
+      ],
+      "title": "Complete cap and relative loss",
+      "related_tags": [
+        "QPF28"
+      ],
+      "review_report_LF": [
+        133,
+        137
+      ],
+      "analytic_check": "At a finite crossing the preceding sum is at most uc and the final retained increment at most c. With no crossing the feedback sum is at most uc and the terminal contribution at most c. A finite crossing forces X_T>uc, so the loss is dominated by the response tail. This also handles u=0 and zero response mass.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF29",
+      "tag_LF": 299,
+      "display_LF": [
+        294,
+        300
+      ],
+      "title": "Marked total variation",
+      "related_tags": [
+        "QPF29"
+      ],
+      "review_report_LF": [
+        135,
+        141
+      ],
+      "analytic_check": "For u=2 log(4/epsilon), retained mass is at least (1-epsilon)J_T. The retained law is conditioning on the exact marked event, with a separate infinity branch. Supremum-over-events TV is 1-retained mass ratio; L1 has factor two. Finite-mark prefix cancellation requires fixed full initial data; it is not claimed for the terminal mark or forgotten data.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF30",
+      "tag_LF": 315,
+      "display_LF": [
+        310,
+        316
+      ],
+      "title": "Original Gaussian units and true pool norm",
+      "related_tags": [
+        "QPF30"
+      ],
+      "review_report_LF": [
+        143,
+        151
+      ],
+      "analytic_check": "The fixed-source GM6 identity includes collisions and the exterior covariance square. Its unchanged generating-prior sum and GM5 F_u<=lambda_R give E W_K^2<=2lambda_R^2. SP padding conditional only on the coarse parity field and Jensen give p_D^2 E W_E^2<=E W_K^2. j^2<=B^2 is inserted after integration. Exact L_E is retained off the homogeneous critical Gaussian model.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF31",
+      "tag_LF": 326,
+      "display_LF": [
+        321,
+        327
+      ],
+      "title": "Same Gaussian statistic",
+      "related_tags": [
+        "QPF31"
+      ],
+      "review_report_LF": [
+        145,
+        161
+      ],
+      "analytic_check": "The coefficient vector on a positive pool has squared norm one, so the two noise aggregates are conditionally independent unit Gaussians. The original profile, finite intensity and record field are fixed. WE=0 gives statistic zero. q, raw currents and coins are not added to the observer.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF32",
+      "tag_LF": 332,
+      "display_LF": [
+        329,
+        333
+      ],
+      "title": "Exact original observable coefficient",
+      "related_tags": [
+        "QPF32"
+      ],
+      "review_report_LF": [
+        151,
+        161
+      ],
+      "analytic_check": "Noise averaging under the original completed law gives alpha_R times the full J_R with U=M1 M2/V_R. Analytic cutoff summands supply positive expectation certificates, not extra observable statistics or permission to change j.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    },
+    {
+      "tag": "QPF33",
+      "tag_LF": 341,
+      "display_LF": [
+        337,
+        342
+      ],
+      "title": "Normalized mass cost and remaining floor",
+      "related_tags": [
+        "QPF33"
+      ],
+      "review_report_LF": [
+        153,
+        161
+      ],
+      "analytic_check": "Division is only for m_R>0, retains B_R L_E,R/m_R and its displayed threshold cost, and requires separate changing-coupling bounds. At zero mass responses vanish and no normalized law is formed. A fixed response floor would imply a retained floor with the stated sample cap, but that floor is not proved.",
+      "disposition": "Verified within stated scope",
+      "required_change": false,
+      "reviewer_repair": false
+    }
+  ],
+  "continuous_text_blocks": [
+    {
+      "index": 1,
+      "main_LF": [
+        1,
+        17
+      ],
+      "title": "Result, original response and nonconclusion",
+      "tags": [
+        "QPF1"
+      ],
+      "unnumbered_text_check": "The opening is an absolute same-law tail statement and a conditional relative step. It explicitly gives no response floor and changes neither original stopping nor observer.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 2,
+      "main_LF": [
+        18,
+        44
+      ],
+      "title": "Both ordered priors, actual record and completed density",
+      "tags": [
+        "QPF2",
+        "QPF3"
+      ],
+      "unnumbered_text_check": "All collisions, integer answers and actual ordinary pool remain; the broader j class only requires the stipulated pre-color cap.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 3,
+      "main_LF": [
+        45,
+        66
+      ],
+      "title": "Two true residuals, physical kernel and full initial field",
+      "tags": [
+        "QPF4",
+        "QPF5"
+      ],
+      "unnumbered_text_check": "Exposed support is restored, augmentation probabilities and N-dependent enumeration are exact, and q independence is at the initial field rather than conditional on Omega.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 4,
+      "main_LF": [
+        67,
+        95
+      ],
+      "title": "Cluster expansion, zero cases and signed ceilings",
+      "tags": [
+        "QPF6",
+        "QPF7",
+        "QPF8"
+      ],
+      "unnumbered_text_check": "First-sign diagonal and pair products yield the exact coefficients. Negative g remains allowed; the full-pool zero convention is consistent.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 5,
+      "main_LF": [
+        96,
+        113
+      ],
+      "title": "Whole coefficient and product-color association",
+      "tags": [
+        "QPF9",
+        "QPF10"
+      ],
+      "unnumbered_text_check": "First-sign then color/coin averaging retains every original pre-color argument. Endpoint monotonicity and global oddness prove the conditional association source.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 6,
+      "main_LF": [
+        114,
+        137
+      ],
+      "title": "Potentials, half differences and drift",
+      "tags": [
+        "QPF11",
+        "QPF12",
+        "QPF13"
+      ],
+      "unnumbered_text_check": "The analytic gamma is predictable and distinct from the IRM mask; next fair-bit averaging has the correct half-difference normalization.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 7,
+      "main_LF": [
+        138,
+        159
+      ],
+      "title": "Infinite inclusive tail and complete positive decomposition",
+      "tags": [
+        "QPF14",
+        "QPF15",
+        "QPF16"
+      ],
+      "unnumbered_text_check": "Bounded martingales, L1 terminal covariance and positive telescoping keep the genuine terminal H. The complete R bound improves its index-zero constant.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 8,
+      "main_LF": [
+        160,
+        174
+      ],
+      "title": "Unselected source bias and base-field moments",
+      "tags": [
+        "QPF17"
+      ],
+      "unnumbered_text_check": "Complete CFK output and BFV full-field two-replica Jensen are used. The target prior integrates out only for this unselected output.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 9,
+      "main_LF": [
+        175,
+        190
+      ],
+      "title": "Actual exponential budget and maximal tail",
+      "tags": [
+        "QPF18",
+        "QPF19"
+      ],
+      "unnumbered_text_check": "Source bias shifts the moment order. Positive series and conditional Jensen give the actual-law bounds, including random Y_0.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 10,
+      "main_LF": [
+        191,
+        214
+      ],
+      "title": "First stopping definition and complete stopped loss",
+      "tags": [
+        "QPF20",
+        "QPF21"
+      ],
+      "unnumbered_text_check": "Strict crossing, stage-zero branch and terminal retention are correct. Deterministic-stage disintegration avoids an unjustified optional limit.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 11,
+      "main_LF": [
+        215,
+        230
+      ],
+      "title": "Tail integration, cap and normalized bad-event probability",
+      "tags": [
+        "QPF22"
+      ],
+      "unnumbered_text_check": "Every polynomial constant is checked analytically, as are Cauchy, the sqrt6 alternative and the retained B/m probability denominator.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 12,
+      "main_LF": [
+        231,
+        242
+      ],
+      "title": "Old RT method and its new-joint hypotheses",
+      "tags": [
+        "QPF23"
+      ],
+      "unnumbered_text_check": "Only the abstract ordered-future budget is transferred; the actual current/physical law and terminal component are verified anew.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 13,
+      "main_LF": [
+        243,
+        252
+      ],
+      "title": "Complete weighted moments and terminal closure",
+      "tags": [
+        "QPF24"
+      ],
+      "unnumbered_text_check": "Finite eta closure, inclusive repeated-index recursion, n=1, integrability and nonmonotone Fatou passage preserve the same first mean.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 14,
+      "main_LF": [
+        253,
+        271
+      ],
+      "title": "Marked response probability, zero mean and relative tail",
+      "tags": [
+        "QPF25",
+        "QPF26"
+      ],
+      "unnumbered_text_check": "Finite and terminal atoms exhaust the law. The same global mean cancels from its exponential bound, but no original-law density shortcut is asserted.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 15,
+      "main_LF": [
+        272,
+        290
+      ],
+      "title": "Second predictable cutoff, overshoot and sample cap",
+      "tags": [
+        "QPF27",
+        "QPF28"
+      ],
+      "unnumbered_text_check": "Both the finite crossing and no-crossing terminal branches obey the complete (u+1)c cap, including strict threshold zero.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 16,
+      "main_LF": [
+        291,
+        305
+      ],
+      "title": "Marked conditioning, exact TV and finite-prefix cancellation",
+      "tags": [
+        "QPF29"
+      ],
+      "unnumbered_text_check": "The conditional law is correct at full initial data, finite stage and complete prefix; non-atomic data, terminal exclusion and unmarked marginal caveats are explicit.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 17,
+      "main_LF": [
+        306,
+        319
+      ],
+      "title": "Original critical pool norm and its source proof",
+      "tags": [
+        "QPF30"
+      ],
+      "unnumbered_text_check": "GM6 fixed physical marks with its exterior square and GM5 Gaussian positivity precede genuine coarse-parity SP padding. Cap insertion is later.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 18,
+      "main_LF": [
+        320,
+        335
+      ],
+      "title": "Original Gaussian observer and exact noise coefficient",
+      "tags": [
+        "QPF31",
+        "QPF32"
+      ],
+      "unnumbered_text_check": "The unit-noise aggregate is record measurable, the original intensity/profile remain fixed, and analytic retention is not new observer information.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 19,
+      "main_LF": [
+        336,
+        346
+      ],
+      "title": "Normalized density cost and conditional response-floor example",
+      "tags": [
+        "QPF33"
+      ],
+      "unnumbered_text_check": "Positive-mass division and fixed B/m assumptions remain explicit; changing-p and positive-J hypotheses are not silently paid.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 20,
+      "main_LF": [
+        347,
+        353
+      ],
+      "title": "Critical complete-component construction and full two-prior source",
+      "tags": [],
+      "unnumbered_text_check": "CFK complete-component data precede the limiting output, then both original full priors are restored at fixed real R with exact squared mass. j is defined directly on the limiting law.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 21,
+      "main_LF": [
+        354,
+        360
+      ],
+      "title": "Countable conditional, stop, Gaussian and full-real limits",
+      "tags": [],
+      "unnumbered_text_check": "Finite-coordinate association, simultaneous versions, L1 martingale convergence, Tonelli, separate terminal Fatou and direct base exponential series justify their distinct passages. Only then R varies over all reals.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "index": 22,
+      "main_LF": [
+        361,
+        371
+      ],
+      "title": "Historical attribution, source law boundaries and open geometry",
+      "tags": [],
+      "unnumbered_text_check": "Peer methods retain their old independent ordinary FK law and author credit. FCC immediate-source wording retains its MPC ancestry; no new proof or vote is assigned by name. The unpaid positive response and original target remain open.",
+      "complete_read": true,
+      "disposition": "Verified within stated scope"
+    }
+  ],
+  "request_groups": [
+    {
+      "group": 1,
+      "request_LF": 7,
+      "verbatim_request": "**Original model and both priors.** Check QPF2–5 with CFK/SSG/RPF/PPD: all physical collisions, true integer answers, actual residual source sectors including the second source, original ordinary completion, restored support, exact E and completed j. Verify that no fresh deleted kernel, retuned target prior or auxiliary hit future replaces either actual current.",
+      "formula_tags": [
+        "QPF2",
+        "QPF3",
+        "QPF4",
+        "QPF5"
+      ],
+      "continuous_block_indices": [
+        2,
+        3
+      ],
+      "report_LF": [
+        42,
+        52
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 2,
+      "request_LF": 9,
+      "verbatim_request": "**Complete initial field and same observer.** Check the N-dependent component enumeration, original augmentation coin parameter, fair independent raw q bits after the full initial field, zero/dummy conventions and measurable Z. Keep this latent field distinct from original parity history, richer beta, and the Gaussian observer. No conditional independence of q given Omega or padding given full integers may be assumed.",
+      "formula_tags": [
+        "QPF5",
+        "QPF6",
+        "QPF31"
+      ],
+      "continuous_block_indices": [
+        3,
+        4,
+        18
+      ],
+      "report_LF": [
+        54,
+        60
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 3,
+      "request_LF": 11,
+      "verbatim_request": "**Four-sign mixed identity and signs.** Check QPF6–10, all factors and normalizations, the first-sign proof of |g|≤Y, H≥0 and H≤2Y, all zero-pool cases, and the distinction between negative g samples and averaged positivity. Rebuild FCC's signed-connectivity monotonicity and conditional fair-bit association at the needed scope.",
+      "formula_tags": [
+        "QPF6",
+        "QPF7",
+        "QPF8",
+        "QPF9",
+        "QPF10"
+      ],
+      "continuous_block_indices": [
+        4,
+        5
+      ],
+      "report_LF": [
+        62,
+        76
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 4,
+      "request_LF": 13,
+      "verbatim_request": "**Inclusive future with a terminal term.** Check QPF11–16: half differences, nonnegative predictable gamma, conditional covariance drift, all-current-index tail, C_i→0 and R_i→H. Verify R_i≤2Y_i and R_0≤Y_0, exact whole-J expectation, actual Z inside the expectation, and the failure of a samplewise identification with g.",
+      "formula_tags": [
+        "QPF11",
+        "QPF12",
+        "QPF13",
+        "QPF14",
+        "QPF15",
+        "QPF16"
+      ],
+      "continuous_block_indices": [
+        6,
+        7
+      ],
+      "report_LF": [
+        78,
+        86
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 5,
+      "request_LF": 15,
+      "verbatim_request": "**True source-biased exponential law.** Check QPF17–19 from the precise complete colored-FK base field and BFV k! moments. Verify the hidden-mark output density, target-prior summation only when unselected, no full-current Radon–Nikodym claim, and the Gamma(2)-type bound for the actual output. The maximal inequality must include random Y_0.",
+      "formula_tags": [
+        "QPF17",
+        "QPF18",
+        "QPF19"
+      ],
+      "continuous_block_indices": [
+        8,
+        9
+      ],
+      "report_LF": [
+        88,
+        101
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 6,
+      "request_LF": 17,
+      "verbatim_request": "**First whole-response cutoff.** Check QPF20–22, strict threshold and crossing convention, terminal retention event, deterministic-stage disintegration at tau, both positive terms together, and each constant in the second-moment tail integration. Retain exact finite L_E and all selected versus unselected uses of Cauchy. A positive surviving probability is not a response floor.",
+      "formula_tags": [
+        "QPF20",
+        "QPF21",
+        "QPF22"
+      ],
+      "continuous_block_indices": [
+        10,
+        11
+      ],
+      "report_LF": [
+        103,
+        115
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 7,
+      "request_LF": 19,
+      "verbatim_request": "**RT transfer and finite terminal closure.** Check QPF23–26 independently on this different joint, while crediting RT's old ordered recurrence. Include repeated indices, inclusive present term, weighted measurable Z, n=1, finite-horizon integrability, eta_ell's true conditional law, its nonmonotonicity, Fatou and preservation of the same limiting first mean. Verify every response-law denominator and the zero-mean branch.",
+      "formula_tags": [
+        "QPF23",
+        "QPF24",
+        "QPF25",
+        "QPF26"
+      ],
+      "continuous_block_indices": [
+        12,
+        13,
+        14
+      ],
+      "report_LF": [
+        117,
+        129
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 8,
+      "request_LF": 21,
+      "verbatim_request": "**Second cutoff and marked conditional kernels.** Check QPF27–29, overshoot, terminal infinity mark, strict zero-threshold case, sample cap, relative loss and exact total variation convention. Verify fixed-initial-data finite-mark prefix cancellation, including non-atomic initial data, and the explicit refusal to extend it to an unmarked law or terminal mark.",
+      "formula_tags": [
+        "QPF27",
+        "QPF28",
+        "QPF29"
+      ],
+      "continuous_block_indices": [
+        15,
+        16
+      ],
+      "report_LF": [
+        131,
+        141
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 9,
+      "request_LF": 23,
+      "verbatim_request": "**Actual pool units, profile and limits.** Check QPF30–33 against the fixed-source GM6/PPD19 calculation, repeated marks and positive-spectrum GM5 at all real widths, true SP parity padding, original Gaussian profile and arbitrary original finite alpha. Verify finite graph versus homogeneous critical uses, full-source two-prior tails, complete-component critical passage, countable association/martingale limits, and definition of actual j before the analytic cutoffs. Preserve B_R, m_R and any independently justified changing-p cost.",
+      "formula_tags": [
+        "QPF30",
+        "QPF31",
+        "QPF32",
+        "QPF33"
+      ],
+      "continuous_block_indices": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "report_LF": [
+        143,
+        161
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    },
+    {
+      "group": 10,
+      "request_LF": 25,
+      "verbatim_request": "**Contribution, scope and original open question.** Read the complete pre-B17 checkpoint, later contact ledger, current execution/recovery history, source identities and mathematical main. Verify accurate PT/RT/FCC/BFV/CFK/SSG/PPD/GM/WPV credit and all actual source-reading limits. No proof or vote is inherited by root, selected or a new reviewer. No positive original J, spatial/step tightness, nonlinear-prediction upper bound, selected U² upper bound, native surplus, colored-variance floor/collapse, or original conformal result may be inferred.",
+      "formula_tags": [
+        "QPF1",
+        "QPF2",
+        "QPF3",
+        "QPF4",
+        "QPF5",
+        "QPF6",
+        "QPF7",
+        "QPF8",
+        "QPF9",
+        "QPF10",
+        "QPF11",
+        "QPF12",
+        "QPF13",
+        "QPF14",
+        "QPF15",
+        "QPF16",
+        "QPF17",
+        "QPF18",
+        "QPF19",
+        "QPF20",
+        "QPF21",
+        "QPF22",
+        "QPF23",
+        "QPF24",
+        "QPF25",
+        "QPF26",
+        "QPF27",
+        "QPF28",
+        "QPF29",
+        "QPF30",
+        "QPF31",
+        "QPF32",
+        "QPF33"
+      ],
+      "continuous_block_indices": [
+        1,
+        12,
+        22
+      ],
+      "report_LF": [
+        163,
+        185
+      ],
+      "conclusion": "Completely checked; no required change or supplied repair.",
+      "disposition": "Verified within stated scope"
+    }
+  ],
+  "counts": {
+    "formula_tags": 33,
+    "continuous_text_blocks": 22,
+    "all_main_LF": 371,
+    "request_groups": 10,
+    "required_changes": 0,
+    "blockers": 0,
+    "unresolved_mathematical_objections": 0,
+    "reviewer_repairs": 0
+  },
+  "nonblocking_note": "N1: immediate FCC attribution preserves its own older MPC source-chain credit; no requested manuscript change.",
+  "verdict": "PASS within stated scope",
+  "independent_QPF_votes": 1,
+  "original_problem": "OPEN"
+}

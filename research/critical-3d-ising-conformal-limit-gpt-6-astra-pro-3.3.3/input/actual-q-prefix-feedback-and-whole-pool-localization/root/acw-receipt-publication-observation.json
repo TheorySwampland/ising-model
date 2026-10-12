@@ -1,0 +1,153 @@
+{
+  "kind": "ACW receipt publication observation outside the already frozen ACW root packet",
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "observed_utc": "2026-10-12 10:56:46 UTC",
+  "research_commit": "bcde02dc8917330da6459eedf9ab1068554cfcce",
+  "research_parent": "0401afae536252f4f3a57a71db775a4f0829da49",
+  "research_full_readback": {
+    "files": 166,
+    "completed_utc": "2026-10-12 10:54:06 UTC",
+    "all_full_bodies_and_returned_blobs_matched": true
+  },
+  "receipt_commit": "34495cd60c109e72efa3b7ac16368489fa1f0761",
+  "receipt_actual_parent": "bcde02dc8917330da6459eedf9ab1068554cfcce",
+  "receipt_actual_root": "2f03e148090d35263354eec6fee62a81b6cba74a",
+  "receipt_actual_research": "edab0f00bd2f0147f0ed5ee9e6134bc082e388df",
+  "receipt_actual_own": "90f27fc70564274e77c727035f74984a21ed742f",
+  "receipt_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-attachment-cost-and-whole-pool-variance/root/publication-receipt.json",
+  "receipt_identity": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/acw-publication-receipt.json",
+    "bytes": 185185,
+    "LF": 3444,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "b90ef2021f38c026e177a884710e2239beff06cd2bb6740a2495fb9c59b375f3",
+    "git_blob": "9e2cd116c67a7cac79d8d0618e8f63fdd5307d3c"
+  },
+  "receipt_complete_readback": {
+    "commit": "34495cd60c109e72efa3b7ac16368489fa1f0761",
+    "blob": "9e2cd116c67a7cac79d8d0618e8f63fdd5307d3c",
+    "body_equal": true,
+    "identity": {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/acw-publication-receipt.json",
+      "bytes": 185185,
+      "LF": 3444,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "b90ef2021f38c026e177a884710e2239beff06cd2bb6740a2495fb9c59b375f3",
+      "git_blob": "9e2cd116c67a7cac79d8d0618e8f63fdd5307d3c"
+    },
+    "observed_utc": "2026-10-12 10:56:46 UTC"
+  },
+  "actual_after_CAS_main": "34495cd60c109e72efa3b7ac16368489fa1f0761",
+  "actual_commit_parent_and_tree_checked": true,
+  "tree_verification": {
+    "frames": [
+      {
+        "frame": "root",
+        "before": "56c4f1d5beab6eba3ce8f59d7d54490567eb60b3",
+        "after": "2f03e148090d35263354eec6fee62a81b6cba74a",
+        "only_allowed": "research",
+        "old_children": 7,
+        "new_children": 7,
+        "all_other_children_equal": true
+      },
+      {
+        "frame": "research",
+        "before": "7f195de0b114cf4f2cd34e4ffe653fa3c39ea1d8",
+        "after": "edab0f00bd2f0147f0ed5ee9e6134bc082e388df",
+        "only_allowed": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "old_children": 15,
+        "new_children": 15,
+        "all_other_children_equal": true
+      },
+      {
+        "frame": "own",
+        "before": "79b3d8f2095c0f6eef93c2a5114d8d93cc0b818f",
+        "after": "90f27fc70564274e77c727035f74984a21ed742f",
+        "only_allowed": "input",
+        "old_children": 7,
+        "new_children": 7,
+        "all_other_children_equal": true
+      },
+      {
+        "frame": "input",
+        "before": "afaa2fb6f9b47363a05477fb5799748b7bd6005a",
+        "after": "7ce2b276e85e0734bcc2152c40f6bb0d0e34c8b0",
+        "only_allowed": "actual-attachment-cost-and-whole-pool-variance",
+        "old_children": 649,
+        "new_children": 649,
+        "all_other_children_equal": true
+      },
+      {
+        "frame": "package",
+        "before": "585f81fbabe02e730b6ff1a07b72ea2e65ad05b5",
+        "after": "9b253b4167b16b77d2b97d4426911247d293873f",
+        "only_allowed": "root",
+        "old_children": 8,
+        "new_children": 8,
+        "all_other_children_equal": true
+      },
+      {
+        "frame": "evidence-root",
+        "before": "a5a729db3b41f21cc7f9521f52d5a8f526d998e3",
+        "after": "8c7273ea24f8403ae50883283bb537e185ff85c5",
+        "only_allowed": "publication-receipt.json",
+        "old_children": 24,
+        "new_children": 25,
+        "all_other_children_equal": true
+      }
+    ],
+    "added_leaf": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-attachment-cost-and-whole-pool-variance/root/publication-receipt.json",
+    "only_one_added_blob": true,
+    "owned_entries": 14204,
+    "owned_blob_leaves": 12345,
+    "peer_units_preserved": 13
+  },
+  "receipt_expected_parent": "bcde02dc8917330da6459eedf9ab1068554cfcce",
+  "receipt_nonforce": true,
+  "receipt_CAS_success": true,
+  "research_errors": [],
+  "receipt_errors": [],
+  "research_unused_trees": [],
+  "receipt_unused_trees": [],
+  "research_orphan_commits": [],
+  "receipt_orphan_commits": [],
+  "rejected_CAS": 0,
+  "root_frozen_packets_modified": 0,
+  "peer_units_modified": 0,
+  "exact_navigation_at_receipt": [
+    {
+      "path": "ENTRY.md",
+      "git_blob": "682599477043f108a84a2195f3c1b84728eada96",
+      "sha256": "4c628e7969da1bbc6db3cc59c67c305aed9820df3164d99acd8116e970597ca8",
+      "bytes": 178795,
+      "LF": 454,
+      "CR": 0
+    },
+    {
+      "path": "README.md",
+      "git_blob": "6ca0d85c2722c95eb70fe55b009a964a274ba11a",
+      "sha256": "321890b96af920803bf061f699cdd0a2799c96f81e7bd66a53036e9dcd67dbf2",
+      "bytes": 438824,
+      "LF": 3473,
+      "CR": 0
+    },
+    {
+      "path": "output/status.md",
+      "git_blob": "dd4e95ef0b5337a65547d8c2376a7e82fe28c773",
+      "sha256": "f0b0248ab98eda24d83054af9175387daf3bb361794d036e6db189daa887a6c2",
+      "bytes": 575608,
+      "LF": 6129,
+      "CR": 0
+    }
+  ],
+  "original_problem": "OPEN",
+  "old_backend_fully_stopped": "UNKNOWN",
+  "root_new_proof": 0,
+  "root_new_review_votes": 0,
+  "received_helper_execution_import_source": 0,
+  "mathematical_programs": 0,
+  "boundary": "This observation is newly written after the actual receipt commit and full fixed-commit readback. The earlier ACW reception freeze and research receipt remain unchanged. Receipt adds one leaf beyond the original frozen root resident set; it does not retroactively expand that freeze."
+}

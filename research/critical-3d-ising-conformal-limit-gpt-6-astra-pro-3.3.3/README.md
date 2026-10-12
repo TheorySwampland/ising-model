@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## QPF 接续：原始 q 前缀反馈与完整终末池响应定位
+
+已完整接收QPF371 LF、33式、全部证明、完整独审及作者接受。原始两先验、真实整数completion、原池及物理Gaussian观察者保持；非负平均分解与两次截断给出实际B、池范数及m归一化成本。终端无穷标记不变成有限记录，正响应与native surplus仍待证明。单票PASS、0候选证明修补；原题OPEN。[报告](output/continuation-actual-q-prefix-feedback-and-whole-pool-localization-2026-10-12.md) · [完整包](input/actual-q-prefix-feedback-and-whole-pool-localization/index.md)。
+
 ## ACW 接续：实际 attachment 成本与完整原池着色方差
 
 已完整接收ACW310 LF、27式、全证明、完整独审及作者接受。真实两原先验、整数completion、原池和全图kernel保持；源偏置Hölder估计扩展到有限Lq密度，两个成本版本保留不同cap依赖及实际m²归一化。正响应下界、完成质量、成本控制及全实网格原题仍待证明。单票PASS、0候选修订；原题OPEN。[报告](output/continuation-actual-attachment-cost-and-whole-pool-variance-2026-10-12.md) · [完整包](input/actual-attachment-cost-and-whole-pool-variance/index.md)。

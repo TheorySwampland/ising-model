@@ -1,0 +1,48 @@
+{
+  "kind": "Root QPF reception incidents, separate from author/reviewer history",
+  "actor": "/root",
+  "preparation_display": [
+    {
+      "kind": "functions outer display clipping",
+      "reported_original_tokens": 13077,
+      "affected": "combined preparation reading-notes and execution/final-readback display; complete underlying responses retained",
+      "recovery": "complete reading-notes123 displayed as LF1-63 and64-123 from retained response; complete execution52 and final-readback27 redisplayed separately"
+    }
+  ],
+  "candidate_navigation": [
+    {
+      "command": "rg schema navigation included source-verification.json",
+      "exit_code": 2,
+      "error": "guessed source-verification.json does not exist",
+      "recovery": "actual immutable manifest identifies source-final-verification.json; schema and direct checks will use that file",
+      "missing_mathematical_body": false
+    }
+  ],
+  "root_direct_intake_UV_failures": [
+    {
+      "run": "oct12-root-QPF-actual-intake-run",
+      "exit_code": 1,
+      "error": "Root helper assumed bound_objects/bound_files for every old authority; one old manifest uses a different member key. Failed in candidate old-member loop before writing either output.",
+      "mathematical_program": false,
+      "received_code_execution": false,
+      "recovery": "Actual FCC review freeze has direct members in files[71]; root helper now explicitly accepts the three observed keys bound_objects, bound_files, files. Original failed helper archived unchanged, no old data changed; corrected rerun pending. Corrected full rerun succeeded with all stated direct relations and file sets zero-difference."
+    }
+  ],
+  "first_failed_run": {
+    "chunk_id": "16d310",
+    "wall_time_seconds": 0.053841334,
+    "exit_code": 1,
+    "original_token_count": 126,
+    "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/qpf-root-intake/verify-intake-metadata.py\", line 179, in <module>\n    matches = [x for x in bindings(read(f)) if resolved(f.parent, x[\"path\"]) == p]\n                          ^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/qpf-root-intake/verify-intake-metadata.py\", line 47, in bindings\n    return d[\"bound_files\"]\n           ~^^^^^^^^^^^^^^^\nKeyError: 'bound_files'\n"
+  },
+  "corrected_successful_run": {
+    "chunk_id": "156873",
+    "wall_time_seconds": 0.050748871,
+    "exit_code": 0,
+    "original_token_count": 210,
+    "output": "{\"path\": \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/qpf-root-intake/preparation-verification.json\", \"identity\": {\"bytes\": 114371, \"LF\": 3508, \"CR\": 0, \"final_LF\": true, \"sha256\": \"0dee510c6151a60b5ad0dd736e65c1a8c44a9163d25d00adae7f514eab68cf33\", \"git_blob\": \"ed8ac485b24b8bb8eb9c6eb10f5b76d4bd0b33fd\"}, \"verified_utc\": \"2026-10-12T10:29:40.808522+00:00\"}\n{\"path\": \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/qpf-root-intake/candidate-verification.json\", \"identity\": {\"bytes\": 81297, \"LF\": 2491, \"CR\": 0, \"final_LF\": true, \"sha256\": \"a80b9bae42b2c6d23a65f9fc56c44ddfc4a48f7326fb966658ec397bee32e239\", \"git_blob\": \"8496323fae802ee207288539b36dfba4c53fe496\"}, \"verified_utc\": \"2026-10-12T10:29:40.808522+00:00\"}\n{\"prep\": [120, 52, 35, 7, 19, 19, 14, 14], \"candidate\": [109, 85, 20, 19, 5, 33], \"differences\": 0}\n"
+  },
+  "received_helpers_executed_imported_sourced": 0,
+  "mathematical_programs": 0,
+  "old_frozen_or_other_unit_writes": 0
+}

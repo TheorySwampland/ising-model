@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**QPF 原始 q 前缀反馈与完整终末池响应定位接续（2026-10-12）**：[报告](output/continuation-actual-q-prefix-feedback-and-whole-pool-localization-2026-10-12.md) · [完整包](input/actual-q-prefix-feedback-and-whole-pool-localization/index.md)。完整原池平均响应的非负反馈/终端分解、实际尾部成本和相对响应停止已获完整非作者PASS并由作者接受；保留MPC/FCC及PT/RT来源信用。正响应下界仍缺，原题OPEN。
+
 **ACW 实际 attachment 成本与完整原池方差接续（2026-10-12）**：[报告](output/continuation-actual-attachment-cost-and-whole-pool-variance-2026-10-12.md) · [完整包](input/actual-attachment-cost-and-whole-pool-variance/index.md)。原完成密度的有限Lq估计与同原P池矩给出两种真实成本约束；同族正归一化响应与方差坍缩才迫使成本增长。完整非作者PASS、作者逐项接受、0数学修补；原题OPEN。
 
 **GCV 高斯磁化与完整着色 FK 方差缺口接续（2026-10-12）**：[报告](output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md) · [完整包](input/curie-weiss-gaussian-and-colored-fk-variance-gap/index.md)。真实有限 Curie–Weiss 族中磁化及全部固定阶矩趋于高斯、较小颜色方差消失而完整方差趋于1；排除一般铁磁图上的无额外几何比较。一份完整非作者PASS、作者接受、0数学修补；原题OPEN。
