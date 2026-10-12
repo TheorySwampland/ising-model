@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P74 report](output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.md), [P74 route record](work/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P73](output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P75 report](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.md), [P75 route record](work/p75-global-hit-time-boundary-and-original-count-tail-payment.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P74](output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P75: global-hit time boundary and original count-tail payment
+
+[GHT](work/global-hit-probability-and-the-lifetime-fee-check.md) gives shifted original full-Gaussian target hit estimates, including both internal diagonal deductions. On the same fixed-A H/IP-H family with explicitly assumed positive-deficit collapse, lambda times the actual ungated global boundary-hit probability has a positive lower limit. The specified global-hit/lifetime upper expression has a floor, including its initial-density cutoff. This supplies no lower bound on the actual weighted query fee, selected mass or response.
+
+[OCT](work/original-count-tail-information-payment.md) pays original unnormalized plane-count information above a stated deterministic cutoff by o(J_R), with vanishing absolute removed original mass and same-q split allowance. Its separate original opposite-profile selected scales and fixed-L order remain. Old PS spatial/cap payments compose; all compact bins and the full original overflow reference, activities and exterior remain. The retained fine-count/source-activity information and positive original response are unpaid.
+
+Both complete independent reviews, actual author acceptances, unchanged raw histories and completed P74 publication/Forum receipts are in the [P75 formation record](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.json). No intersection of the GHT and OCT scale families is asserted. Continue the actual weighted query term and the retained original plane information. General growing-core common-output and signed inverse-Gram costs, and all O1-O5, remain OPEN.
 
 ## P74: four-mark fees, two-terminal information and cyclic block costs
 

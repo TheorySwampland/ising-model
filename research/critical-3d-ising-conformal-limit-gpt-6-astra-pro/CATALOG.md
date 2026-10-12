@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1797 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1817 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (362)
+## Derivation and working note (365)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/actual-attachment-fees-and-query-origin-spread.md](work/actual-attachment-fees-and-query-origin-spread.md)
@@ -153,6 +153,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/gaussian-observation-transport.md](work/gaussian-observation-transport.md)
 * [work/gaussian-readout-admissibility.md](work/gaussian-readout-admissibility.md)
 * [work/gaussianizing-rung-majorant-obstruction.md](work/gaussianizing-rung-majorant-obstruction.md)
+* [work/global-hit-probability-and-the-lifetime-fee-check.md](work/global-hit-probability-and-the-lifetime-fee-check.md)
 * [work/harmonic-cut-expansion.md](work/harmonic-cut-expansion.md)
 * [work/harmonic-cut-finite-order-audit.md](work/harmonic-cut-finite-order-audit.md)
 * [work/horizon-entropy-clearing-criterion.md](work/horizon-entropy-clearing-criterion.md)
@@ -255,6 +256,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/ordinary-fold-mesoscopic-source-separation.md](work/ordinary-fold-mesoscopic-source-separation.md)
 * [work/ordinary-fold-record-source-separation.md](work/ordinary-fold-record-source-separation.md)
 * [work/ordinary-spin-potentials-on-the-actual-current-support.md](work/ordinary-spin-potentials-on-the-actual-current-support.md)
+* [work/original-count-tail-information-payment.md](work/original-count-tail-information-payment.md)
 * [work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md](work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md)
 * [work/original-plane-core-count-tail-and-entropy-cutoff.md](work/original-plane-core-count-tail-and-entropy-cutoff.md)
 * [work/original-plane-fine-entropy-polynomial-localization.md](work/original-plane-fine-entropy-polynomial-localization.md)
@@ -285,6 +287,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/p74-current-peer-gram-moment-intake.md](work/p74-current-peer-gram-moment-intake.md)
 * [work/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.md](work/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.md)
 * [work/p74-latest-peer-report-intake.md](work/p74-latest-peer-report-intake.md)
+* [work/p75-global-hit-time-boundary-and-original-count-tail-payment.md](work/p75-global-hit-time-boundary-and-original-count-tail-payment.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -530,7 +533,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (409)
+## Input and decision registry (417)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -940,6 +943,14 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/received/p74/e872f5b2539c484169ac7a2141d4195d68015a7e-OSMP-main.md.txt](input/received/p74/e872f5b2539c484169ac7a2141d4195d68015a7e-OSMP-main.md.txt)
 * [input/received/p74/f275e09189ba2004e0d8a2df1f33fc0877f961f1-personal-source-ledger.json.txt](input/received/p74/f275e09189ba2004e0d8a2df1f33fc0877f961f1-personal-source-ledger.json.txt)
 * [input/received/p74/f487b93958992f99e248ca6638bc1cf5ed139ab6-PG-author-acceptance.md.txt](input/received/p74/f487b93958992f99e248ca6638bc1cf5ed139ab6-PG-author-acceptance.md.txt)
+* [input/received/p75/069d6f8517bc10802f2b5855af069b73f1eb84c1-ATW-author-acceptance.json.txt](input/received/p75/069d6f8517bc10802f2b5855af069b73f1eb84c1-ATW-author-acceptance.json.txt)
+* [input/received/p75/46344e0147057f6f35086bb96d6bb5097deb7000-QF-report.md.txt](input/received/p75/46344e0147057f6f35086bb96d6bb5097deb7000-QF-report.md.txt)
+* [input/received/p75/59730c392605de582be06174bb2709b7633342be-ATW-main.md.txt](input/received/p75/59730c392605de582be06174bb2709b7633342be-ATW-main.md.txt)
+* [input/received/p75/5e062b61cb4f7f10c33f54b0368e99706c08880e-QF-main.md.txt](input/received/p75/5e062b61cb4f7f10c33f54b0368e99706c08880e-QF-main.md.txt)
+* [input/received/p75/929e30a87e8b35549084c0d923882bcc15a9f34f-ATW-acceptance-freeze.json.txt](input/received/p75/929e30a87e8b35549084c0d923882bcc15a9f34f-ATW-acceptance-freeze.json.txt)
+* [input/received/p75/c5f036ae0b5849ebfdff41e3ac6cae88850a3a5a-QF-review.md.txt](input/received/p75/c5f036ae0b5849ebfdff41e3ac6cae88850a3a5a-QF-review.md.txt)
+* [input/received/p75/db9a8d422e3fc5db3fc0afdc089be42270d2358f-ATW-acceptance-verification.json.txt](input/received/p75/db9a8d422e3fc5db3fc0afdc089be42270d2358f-ATW-acceptance-verification.json.txt)
+* [input/received/p75/e05ce9398e6eb8b08a8648482b8bb0e790449493-QF-formation.md.txt](input/received/p75/e05ce9398e6eb8b08a8648482b8bb0e790449493-QF-formation.md.txt)
 * [input/research-plan.json](input/research-plan.json)
 
 ## Pending recovery (20)
@@ -965,7 +976,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (193)
+## Proof review (195)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -1120,6 +1131,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p74-actual-attachment-fees-near-four-marks.md](work/review-p74-actual-attachment-fees-near-four-marks.md)
 * [work/review-p74-original-gram-likelihood-at-a-finite-cyclic-block-cost.md](work/review-p74-original-gram-likelihood-at-a-finite-cyclic-block-cost.md)
 * [work/review-p74-two-terminal-response-and-original-information.md](work/review-p74-two-terminal-response-and-original-information.md)
+* [work/review-p75-global-hit-probability-and-the-lifetime-fee-check.md](work/review-p75-global-hit-probability-and-the-lifetime-fee-check.md)
+* [work/review-p75-original-count-tail-information-payment.md](work/review-p75-original-count-tail-information-payment.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -1201,7 +1214,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (269)
+## Result and check report (271)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1265,6 +1278,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.md](output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.md)
 * [output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.json](output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.json)
 * [output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.md](output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.md)
+* [output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.json](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.json)
+* [output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.md](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1473,7 +1488,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (354)
+## Source record (359)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/actual-attachment-fees-and-query-origin-spread-adoption.json](input/sources/actual-attachment-fees-and-query-origin-spread-adoption.json)
@@ -1594,6 +1609,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/gaussian-geometry-cost-of-small-hole-cuts.json](input/sources/gaussian-geometry-cost-of-small-hole-cuts.json)
 * [input/sources/gaussian-observation-transport.json](input/sources/gaussian-observation-transport.json)
 * [input/sources/gaussianizing-rung-majorant-obstruction.json](input/sources/gaussianizing-rung-majorant-obstruction.json)
+* [input/sources/global-hit-probability-and-the-lifetime-fee-check-adoption.json](input/sources/global-hit-probability-and-the-lifetime-fee-check-adoption.json)
+* [input/sources/global-hit-probability-and-the-lifetime-fee-check.json](input/sources/global-hit-probability-and-the-lifetime-fee-check.json)
 * [input/sources/horizon-entropy-clearing-criterion.json](input/sources/horizon-entropy-clearing-criterion.json)
 * [input/sources/iic-fixed-target-localization.json](input/sources/iic-fixed-target-localization.json)
 * [input/sources/induced-path-likelihood-budget.json](input/sources/induced-path-likelihood-budget.json)
@@ -1691,6 +1708,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/ordinary-fold-record-source-separation.json](input/sources/ordinary-fold-record-source-separation.json)
 * [input/sources/ordinary-spin-potentials-on-the-actual-current-support-adoption.json](input/sources/ordinary-spin-potentials-on-the-actual-current-support-adoption.json)
 * [input/sources/ordinary-spin-potentials-on-the-actual-current-support.json](input/sources/ordinary-spin-potentials-on-the-actual-current-support.json)
+* [input/sources/original-count-tail-information-payment-adoption.json](input/sources/original-count-tail-information-payment-adoption.json)
+* [input/sources/original-count-tail-information-payment.json](input/sources/original-count-tail-information-payment.json)
 * [input/sources/original-four-source-contact-and-response.json](input/sources/original-four-source-contact-and-response.json)
 * [input/sources/original-gram-likelihood-at-a-finite-cyclic-block-cost-adoption.json](input/sources/original-gram-likelihood-at-a-finite-cyclic-block-cost-adoption.json)
 * [input/sources/original-gram-likelihood-at-a-finite-cyclic-block-cost.json](input/sources/original-gram-likelihood-at-a-finite-cyclic-block-cost.json)
@@ -1749,6 +1768,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p74-current-peer-gram-moment-intake.json](input/sources/p74-current-peer-gram-moment-intake.json)
 * [input/sources/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.json](input/sources/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.json)
 * [input/sources/p74-latest-peer-report-intake.json](input/sources/p74-latest-peer-report-intake.json)
+* [input/sources/p75-global-hit-time-boundary-and-original-count-tail-payment.json](input/sources/p75-global-hit-time-boundary-and-original-count-tail-payment.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)

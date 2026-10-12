@@ -1,0 +1,155 @@
+{
+  "schema": "ising331-ATW-v1-author-acceptance-source-preservation-v1",
+  "author": "/root/peer_audit_c",
+  "actual_verification_UTC": "2026-10-12T20:57:32.936273+00:00",
+  "purpose": "Current exact byte recheck supporting actual author acceptance, not a second independent proof review.",
+  "author_acceptance": {
+    "path": "/workspace/scratch/feb981e0eb0a/p74-target-window-attachment/author-acceptance/author-acceptance.json",
+    "bytes": 14758,
+    "LF": 309,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "91f7160234d87e407a3c2a306023af2d047b5c94e0891b297334671b4b0d192a",
+    "git_blob": "069d6f8517bc10802f2b5855af069b73f1eb84c1"
+  },
+  "opening_guard": {
+    "path": "/workspace/scratch/feb981e0eb0a/p74-target-window-attachment/author-acceptance/opening-identity-guard.json",
+    "bytes": 43309,
+    "LF": 1185,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "5485006522838b562a2ad2dc8654aac2fcec2cd59b1a42dec2d55386563e7c05",
+    "git_blob": "e67cb4cf04bada9fd404097286a8363a13fb2184"
+  },
+  "complete_checked_identity_record": {
+    "path": "/workspace/scratch/feb981e0eb0a/p74-target-window-attachment/author-acceptance/completed-preservation-check.json",
+    "bytes": 80058,
+    "LF": 2149,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "9850496b4f2c5f57ac4479bbea1895e31d84fe9da5898048562828a313548a31",
+    "git_blob": "fafc56c85709e7ec6aa9549ee4a5f7ff157f96ee"
+  },
+  "reviewer_completed_guard_anchor": {
+    "path": "/workspace/scratch/feb981e0eb0a/atw-review/completed-source-preservation.json",
+    "bytes": 94402,
+    "LF": 2513,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "e6e6d5bca287574ec6c702c51eebad90646a5faa65825d79c64b71d8eebdb3e4",
+    "git_blob": "0748c32d0e89d6a249bd741b7ec80830def72939"
+  },
+  "checks": {
+    "handed_core_identities_verified": 12,
+    "ATW_author_core": 4,
+    "ATW_review_core": 4,
+    "separate_R2C_review_core": 4,
+    "new_review_receipt_copies": 4,
+    "opening_existing_paths": 114,
+    "reviewer_original_protected_path_count": 142,
+    "combined_distinct_path_count": 229,
+    "identity_record_occurrences_checked": 496,
+    "mismatches": [],
+    "all_fields": [
+      "bytes",
+      "LF",
+      "CR",
+      "final_LF",
+      "sha256",
+      "git_blob"
+    ],
+    "whole_body_equal_source_triples": 10,
+    "whole_body_equal_local_source_pairs": 21,
+    "all_core_receipts_equal_originals": true
+  },
+  "source_triples": [
+    {
+      "source": "P60-main.md",
+      "git_blob": "203517a7055ce2837c21d5b926fdf3bc3db213d2",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "P60-review.md",
+      "git_blob": "f427cdc4a56f2f43fcddbacf40536c2e0bffbde2",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "QOL-main.md",
+      "git_blob": "df1f3d224407cc0b9ab2887b1a8340294f3dfe5c",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "QOL-review.md",
+      "git_blob": "baa6ad3f3cfdc8698df6640b8e15ee7bcd63a65e",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "OSMP-main.md",
+      "git_blob": "e872f5b2539c484169ac7a2141d4195d68015a7e",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "OSMP-review.md",
+      "git_blob": "bd2bf4ca8f227637327c6a7f8a0983c91f44f6cc",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "GN-main.md",
+      "git_blob": "b25a381f08b384dc9a663890d1250539ff45ea0a",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "GN-review.md",
+      "git_blob": "80fa0829e2a582fa0a8035c6d44ffaedb51394ae",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "PGN-main.md",
+      "git_blob": "0db20ecbd0b4cec593bac2ca49a2cad054bdafb6",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    },
+    {
+      "source": "PGN-review.md",
+      "git_blob": "b701a515c42cbb3e55fd0fb97a5d584355ee1b4c",
+      "author_source_prior_read": "As recorded in unchanged ATW author-source-ledger; not reviewer-reading inheritance.",
+      "all_three_whole_bytes_equal": true
+    }
+  ],
+  "remote_scope": {
+    "fresh_API_calls_by_author_during_this_acceptance": 0,
+    "method": "Recomputed hashes and exact whole-byte equality of the locally preserved complete author and reviewer fetched bodies. The original exact pins remain the source identities.",
+    "reviewer_retrieval": "Reviewer reports ten independent complete GETs, six raw blob objects and four fixed P71 file bodies. The read four review records preserve that distinction; no raw-blob fetch alone is treated as historical canonical placement.",
+    "primary_scope": "No new web retrieval in this acceptance. Own bounded primary reading from ATW author formation remains bounded and personally distinct from reviewer primary reading."
+  },
+  "reading_boundary": {
+    "actual_four_review_core_read_LF": 2534,
+    "additional_author_freeze_read_LF": 117,
+    "whole_read_chunks": [
+      "f6fd0e",
+      "56a9ce",
+      "e02b34",
+      "491d72",
+      "81865f",
+      "a7afa7",
+      "feed66",
+      "8a0865",
+      "39325d",
+      "ec9089",
+      "f493e5"
+    ],
+    "all_untruncated": true,
+    "prior_source_semantic_reading": "Reused only own author-recorded complete or bounded reads on verified identical bytes; no whole fresh ancestor rereading claimed.",
+    "administrative_records": "Recursive identity parsing verifies every listed current path; it is not semantic reading of every path. Opening and detailed preservation auxiliaries are machine-parsed administrative records."
+  },
+  "history": "No existing object modified. This new author acceptance does not rewrite the historical ATW pending-review freeze or the earlier APT scope-revision history; it also adds no review vote.",
+  "self_read_state_at_creation": "New verification body not yet self-read; actual whole read is a later event recorded by acceptance-freeze."
+}
