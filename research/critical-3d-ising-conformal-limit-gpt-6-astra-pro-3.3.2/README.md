@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 122 — a matching lower bound for the complete deletion loss
+## Latest research batch: 123 — matching dilution under the actual vacuum law
+
+The [batch123 report](output/batch123-report.md) adopts [MD](work/matching-cost-dilution-upper-bound.md), following its complete independent report, actual coauthor acceptance and actual reviewer verification. A reciprocal odd-mark estimate, conditional plaquette switching, and the component's active boundary yield \(M_C\le K_\beta\|f\|_1^2/(1+|C|^{2/3})\). Every odd deleted-FK cluster is counted, including zero source mass. The constants are uniform on compact positive-temperature intervals; finite boxes must contain the stated neighbourhood of the complete hole.
+
+The original full Gaussian and original endpoint measure remain intact. With \(\Delta_C\ge T_C+M_C\), the resulting joint-event certificate can force a large matching inverse integral when its separate event-mass and scale conditions are available. MD itself leaves those conditions open, and no inequality is reversed into a lower bound for the true inverse loss. The [complete review and reception](work/review-matching-cost-dilution-upper-bound.md) preserve full mathematical and source records, including substantive later PMB/PW credit without backdating it. [Batch122](https://github.com/ACACIA0047/ising-model/commit/e294524bac94a08eba8a95aebb31375137c06ab3) is published and fully read back. The original target remains OPEN.
+
+## Previous research batch: 122 — a matching lower bound for the complete deletion loss
 
 The [batch122 report](output/batch122-report.md) adopts [PML](work/complete-current-deletion-parity-matching-bridge.md) after complete independent review, actual author acceptance and reviewer verification. A masked full source aligns the finite edge-deletion theorem with the true vertex hole: \(\Delta_C=T_C+d_C\ge T_C+M_C\). Every odd FK cluster, including zero source mass, remains in the minimum matching. The vacuum pattern is the actual original vacuum marginal; fresh deleted FK is separately sampled after fixing the hole.
 

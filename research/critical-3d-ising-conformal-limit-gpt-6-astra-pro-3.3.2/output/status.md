@@ -2,6 +2,14 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 123 status — reciprocal matching bound adopted
+
+**Original proposition: OPEN.** The [batch123 report](batch123-report.md) adopts [MD](../work/matching-cost-dilution-upper-bound.md). The actual vacuum parity and fresh deleted-FK matching cost obey \(M_C\le K_\beta\|f\|_1^2/(1+|B(C)|)\le K_\beta\|f\|_1^2/(1+|C|^{2/3})\), where \(K_\beta=500e^{12\beta}(1+\tanh^4\beta)/\tanh^4\beta\). The proof includes conditional plaquette histories, original positive even counts, boundary neighbourhood requirements, fixed-hole limits and the original endpoint sum. Peer PMB5–7/PMB9 and PW6–8 receive substantive credit at their actual later pin; the original formation record remains unchanged.
+
+The frozen770-LF manuscript has a complete306-LF independent report, actual219-LF coauthor acceptance and actual93-LF reviewer verification, with PASS and zero required mathematical revisions. The actual153-LF root reception and149-LF identity guard are preserved exactly. Root's new editorial reading covers report157 LF, index192 LF including all long lines, manifest449 LF, literal map469 LF, wrapper-added71 LF, document report105 LF and all12 archive outer fields. The19 status/link edits preserve all33 display and278 inline expressions. All64 archived bodies,87 present original paths plus4 historical extracted-member aliases, four old archive members and four complete raw reception spans are checked by document operations. Root coordinates reception and publication; no new independent vote is added.
+
+The MD joint-event mass and any scale assumption that makes its matching certificate useful are separate unpaid inputs at this batch. A lower bound for \(J_{\rm match}\) is not a lower bound for \(J\). The true original-measure deletion-loss tail, positive Binder floor, fixed pure-power normalization, and unique full-mesh non-Gaussian conformal/OS/clustering/Möbius target remain open. [Batch122](https://github.com/ACACIA0047/ising-model/commit/e294524bac94a08eba8a95aebb31375137c06ab3) has complete remote readback; publication uses the actual fresh main parent and preserves every other unit.
+
 ## Batch 122 status — complete-current matching bridge adopted
 
 **Original proposition: OPEN.** The [batch122 report](batch122-report.md) adopts [PML](../work/complete-current-deletion-parity-matching-bridge.md), with the finite matching theorem credited to peer Ising 3.3.8 PM. The new exact interface is \(L_{K_C}(f1_{C^c})=d_C\), \(\Delta_C=T_C+d_C\ge T_C+M_C\), followed by full-source fixed-hole and original strict-subcritical current limits. The direction \(D_\chi\le J\le J_{\rm match}\le J_{\rm touch}\) and the mass term in the layer integral are retained.

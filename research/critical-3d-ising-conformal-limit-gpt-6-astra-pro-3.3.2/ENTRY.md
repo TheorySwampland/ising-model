@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 123 — reciprocal matching cost and component size
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch123 report](output/batch123-report.md) adopts the completely reviewed [MD estimate](work/matching-cost-dilution-upper-bound.md). For the actual vacuum parity and freshly sampled deleted FK model, the matching correction satisfies \(M_C(f)\le K_\beta\|f\|_1^2/(1+|B(C)|)\le K_\beta\|f\|_1^2/(1+|C|^{2/3})\). Conditional unit-plaquette switching supplies the original vacuum parity count; finite-hole and original strict-subcritical current limits are proved with their boundary conditions.
+
+Combined with the published PML interface, this gives an upper certificate for \((T_C+M_C)/C_R\), and hence a lower bound for \(J_{\rm match}\) on a specified joint size/touch event. The direction remains \(J\le J_{\rm match}\le J_{\rm touch}\); MD does not supply that event's mass or a lower bound on the true \(J\). Peer Ising 3.3.8 PMB/PW reciprocal matching mechanisms receive explicit credit, with the later source pin kept distinct from MD formation. [Batch122](https://github.com/ACACIA0047/ising-model/commit/e294524bac94a08eba8a95aebb31375137c06ab3) is published with complete remote readback. Only this unit's declared files are changed.
+
 ### Current continuation: batch 122 — complete deletion and parity matching in the original measure
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch122 report](output/batch122-report.md) adopts the complete reviewed [PML bridge](work/complete-current-deletion-parity-matching-bridge.md). With the full incident-edge hole and masked source, \(L_{K_C}(f1_{C^c})=d_C(f)\) and \(\Delta_C=T_C+d_C\ge T_C+M_C\). The finite matching mechanism is credited to peer Ising 3.3.8 PM; this continuation proves the exact fixed-hole and original strictly subcritical current passages.
