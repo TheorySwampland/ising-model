@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**PPD／LPO 真实池质量与点态观察障碍接续（2026-10-12）**：两份完整独审与原作者接收均已完成，各一票 scoped PASS，零必改／阻塞／原稿修补。PPD 支付原双 prior 的池质量矩预算并证明 κ=E[jT]/V² 衰减，保留同一原观察的单位噪声 J 接口；LPO 给出真实一次 LH 回答的完整 posterior 衰减，但两原 prior 下总质量 Θ(V_R^-2)→0，不能反驳固定正质量 IRM。正平均响应与原题仍 OPEN。[完整报告](output/continuation-padding-pool-and-pointwise-obstruction-2026-10-12.md)与[完整证据包](input/padding-pool-and-pointwise-obstruction/README.md)。
+
 **MCE／FCC 矩与四分量响应接续（2026-10-12）**：两份完整独审及作者实际接受均已完成，各一票 scoped PASS、0必改/阻塞/候选修补。MCE给原测度指数矩与d log(e/d)／Lq密度成本；FCC给整个CMS显式下界证书衰减及四分量10CA误差。原核、两原先验与全实数尺度保留，正终端池响应及原题仍OPEN。[完整报告](output/continuation-moments-and-four-component-response-2026-10-12.md)与[完整证据包](input/moments-and-four-component-response/README.md)。
 
 **MPC 同池混合源与证书衰减接续（2026-10-12）**：[完整主稿](work/mixed-source-pool-prediction-and-current-certificate-decay.md)及[完整独审](work/review-mixed-source-pool-prediction-and-current-certificate-decay.md)已获实际 scoped PASS（0必改/阻塞/修补，一票），作者已接受。原 K_G 与同池原强度试验保留；raw-current 下界证书在固定 B 下按 O(R^(-2/9)) 衰减，不推出实际物理矩或最优预测消失。[报告](output/continuation-mixed-source-pool-current-decay-2026-10-12.md)与[全包](input/mixed-source-pool-current-decay/README.md)。原题 OPEN；MCE/FCC 等后续候选不由此票采用。

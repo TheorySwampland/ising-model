@@ -1,0 +1,46 @@
+{
+  "reviewer": "/root/main_frontier_audit",
+  "repaired_utc": "2026-10-12T02:53:42.486313+00:00",
+  "kind": "Reviewer local serialization repair before any full source read or preparation freeze",
+  "cause": "Own Add File patch serialized the source final empty split item as one extra LF; original tool full UTF-8 bodies and repository leaves were correct. Removed exactly that one added local LF only after hash comparison proved the resulting bytes equal the returned/tree blob.",
+  "affected_new_local_copies": 2,
+  "old_or_author_objects_modified": false,
+  "network_retries": 0,
+  "network_failures": 0,
+  "rows": [
+    {
+      "file": "sources/cgp-main.md",
+      "before": {
+        "bytes": 18751,
+        "LF": 219,
+        "sha256": "44b81f6b3d587d0e4ae297ea4b25799ff0dd2954fae80cbbab9dacc47e7d6b67",
+        "git_blob": "df55e4c29c7dd981a51e17a3cf1daea279730261"
+      },
+      "after": {
+        "bytes": 18750,
+        "LF": 218,
+        "sha256": "f68ef3f9601bf3b321d41d63c4f302dca06d4f9b1c2a5c9816ef8ebc9611d2b0",
+        "git_blob": "a5116d8553b2e352dd39ca33c15f71061facf322"
+      },
+      "expected_returned_and_tree_git_blob": "a5116d8553b2e352dd39ca33c15f71061facf322",
+      "source_GET_itself_failed": false
+    },
+    {
+      "file": "sources/cgp-review.md",
+      "before": {
+        "bytes": 22462,
+        "LF": 144,
+        "sha256": "9acb957ef571bcf745d8db67731a1e6af05afa9cb1d030953210646838995a30",
+        "git_blob": "e9b79ff01f676df575a9fbb9c0e1623e0b5fc5b5"
+      },
+      "after": {
+        "bytes": 22461,
+        "LF": 143,
+        "sha256": "9df9251299dae85c2d02c75505796ec43d4afb60a1f694ec44bf57476f957b19",
+        "git_blob": "dd4983647069a4d000ce58100656c812ae699a85"
+      },
+      "expected_returned_and_tree_git_blob": "dd4983647069a4d000ce58100656c812ae699a85",
+      "source_GET_itself_failed": false
+    }
+  ]
+}

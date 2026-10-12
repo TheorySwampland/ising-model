@@ -1,0 +1,144 @@
+{
+  "candidate": "PPD-v1",
+  "reviewer": "/root/source_response_route",
+  "completed_utc": "2026-10-12T03:32:00.392874+00:00",
+  "formal_handoff_preceded_all_four_semantic_reads": true,
+  "new_semantic_source_count": 4,
+  "full_new_semantic_LF": 941,
+  "new_remote_GETs": 0,
+  "new_primary_reading": null,
+  "new_source_reads": [
+    {
+      "path": "received/sources/swq-main.md",
+      "bytes": 25709,
+      "LF": 327,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "89b9bbcc4f1490212fdd979c9249241663d537bd833bf0de8fd25793babba6ed",
+      "git_blob": "e84aedb9860394d2237231dd60ce509bdad7ff3b",
+      "actual_current_full_read_ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          327
+        ]
+      ],
+      "previous_frozen_preparation_body_reading": "Direct mathematical body unread; bytes/scope only. This is post-preparation full semantic intake.",
+      "role_boundary": "historical coordinating /root; no identity inherited by current root or reviewer",
+      "use": "Verify PPD source/information comparison; not a new proof premise or a new independent source review."
+    },
+    {
+      "path": "received/sources/swq-review.md",
+      "bytes": 24231,
+      "LF": 153,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "f7d71a2ee1ac3760f411ceb503987a1232179ad53f8a67aceb23ff84f26be1f8",
+      "git_blob": "a684a900b337f5e8d5beef75f9d884e64473611d",
+      "actual_current_full_read_ranges": [
+        [
+          1,
+          80
+        ],
+        [
+          81,
+          153
+        ]
+      ],
+      "previous_frozen_preparation_body_reading": "Direct mathematical body unread; bytes/scope only. This is post-preparation full semantic intake.",
+      "role_boundary": "historical review_native_initial_cost (NI); no new SWQ review vote",
+      "use": "Verify PPD source/information comparison; not a new proof premise or a new independent source review."
+    },
+    {
+      "path": "received/sources/scpp-main.md",
+      "bytes": 19428,
+      "LF": 241,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "be5bb8983baa2acb4712899459051ad18fad4468134a089de82aede881531edf",
+      "git_blob": "5586b35a10d8bdb0cb18f779bf27400ae2d91c76",
+      "actual_current_full_read_ranges": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          241
+        ]
+      ],
+      "previous_frozen_preparation_body_reading": "Direct mathematical body unread; bytes/scope only. This is post-preparation full semantic intake.",
+      "role_boundary": "historical retained_profile_continuation and root; neither role inherited",
+      "use": "Verify PPD source/information comparison; not a new proof premise or a new independent source review."
+    },
+    {
+      "path": "received/sources/scpp-review.md",
+      "bytes": 27200,
+      "LF": 220,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "478b5fa0bf6e57eb8ca94d794e3995a2d83917eb44a6f723e1c5dc654baf193c",
+      "git_blob": "bb12222d516babfd6ba623ff1992ef5279d01492",
+      "actual_current_full_read_ranges": [
+        [
+          1,
+          115
+        ],
+        [
+          116,
+          220
+        ]
+      ],
+      "previous_frozen_preparation_body_reading": "Direct mathematical body unread; bytes/scope only. This is post-preparation full semantic intake.",
+      "role_boundary": "historical review_native_initial_cost; no new PT review vote",
+      "use": "Verify PPD source/information comparison; not a new proof premise or a new independent source review."
+    }
+  ],
+  "review_target_navigation_checks": [
+    {
+      "published_path": "received/sources/swq-main.md",
+      "operation": "In memory remove exactly published navigation LF3 and following blank LF4; no source file edited.",
+      "expected_reviewed_original_identity": {
+        "bytes": 25262,
+        "LF": 325,
+        "sha256": "d1a43e393ab8afa39f037f1109affaf322f99566ede8da975ba8918669410ae6",
+        "git_blob": "c5f5b7bd89f056db77ddceb8922a30c146722456"
+      },
+      "actual_identity_after_removing_navigation": {
+        "bytes": 25262,
+        "LF": 325,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d1a43e393ab8afa39f037f1109affaf322f99566ede8da975ba8918669410ae6",
+        "git_blob": "c5f5b7bd89f056db77ddceb8922a30c146722456"
+      },
+      "differences": 0
+    },
+    {
+      "published_path": "received/sources/scpp-main.md",
+      "operation": "In memory remove exactly published navigation LF3 and following blank LF4; no source file edited.",
+      "expected_reviewed_original_identity": {
+        "bytes": 19059,
+        "LF": 239,
+        "sha256": "c8e49e17f82e952a9693588193f6479296861c0274294dc6c27efd0097e6350d",
+        "git_blob": "35a8b8beaaf9bb1e5438150a7f4255c41a0e41b0"
+      },
+      "actual_identity_after_removing_navigation": {
+        "bytes": 19059,
+        "LF": 239,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c8e49e17f82e952a9693588193f6479296861c0274294dc6c27efd0097e6350d",
+        "git_blob": "35a8b8beaaf9bb1e5438150a7f4255c41a0e41b0"
+      },
+      "differences": 0
+    }
+  ],
+  "received_helpers_executed_or_imported": false,
+  "mathematical_programs": false,
+  "root_mass_gate_LPO_IRM_J_contact": false,
+  "candidate_verdict": null
+}

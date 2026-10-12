@@ -1,0 +1,519 @@
+{
+  "reviewer": "/root/main_frontier_audit",
+  "candidate": "FCC-v1",
+  "compiled_utc": "2026-10-12T02:30:38.667540+00:00",
+  "candidate_sha256": "87df3bba44528c8fd59e8b8869d4f9fbc03f65b89ef89d8d695c7d22407d0a1e",
+  "scope": "All 29 formulas, all 10 review-request groups and all unnumbered arguments; detailed analytic proof is the complete review, not this metadata table.",
+  "verdict": "PASS within stated scope",
+  "mandatory_corrections": 0,
+  "unresolved_blockers": 0,
+  "candidate_mathematical_repairs": 0,
+  "formula_count": 29,
+  "request_group_count": 10,
+  "formulas": [
+    {
+      "formula": "FCC1",
+      "candidate_tag_LF": 16,
+      "full_review_section": "1",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Original ordinary terminal pool, full exposed integer restoration and supported vacuum residuals; general selected Bayes ratio retains j.",
+      "source_contract": "SSG5–11; NFK/IH/OC; NPF terminal pool; LH actual completed weight",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC2",
+      "candidate_tag_LF": 31,
+      "full_review_section": "1",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Conditional fair first-spin second moment equals S_Omega; C<=A_N<=W²; A_N is unnormalized and Y=A_N/V.",
+      "source_contract": "CFK/NFK/SSG original physical kernel",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC3",
+      "candidate_tag_LF": 42,
+      "full_review_section": "1",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "P_ij<=1/2 before conditioning on Omega; d_i and A_N-C=Σa_i d_i include both ordered endpoints.",
+      "source_contract": "CMS3 and original independent component colors",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC4",
+      "candidate_tag_LF": 49,
+      "full_review_section": "2",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Exact full CMS10 right side C²+4J+4T; never identified with the complete physical conditional moment.",
+      "source_contract": "CMS main233 / complete review207, both reread in full",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC5",
+      "candidate_tag_LF": 56,
+      "full_review_section": "2",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Substitution of J<=C(A-C), T<=CA gives exactly 8CA-3C²; C<=A ensures nonnegativity.",
+      "source_contract": "FCC6–7 with exact CMS10 lower theorem",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC6",
+      "candidate_tag_LF": 62,
+      "full_review_section": "2",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Nonnegative pair bracket, symmetric endpoint collection, and a_i²<=C give J<=C(A-C) with no factor lost.",
+      "source_contract": "Finite nonnegative mass algebra",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC7",
+      "candidate_tag_LF": 72,
+      "full_review_section": "2",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Conditional Jensen for d_i² then augmented-component grouping gives T<=CA on the same kernel.",
+      "source_contract": "Conditional Jensen and deterministic mass grouping",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC8",
+      "candidate_tag_LF": 83,
+      "full_review_section": "3",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Original infinite critical free Z3 covariance, actual Gaussian w_R, original lambda_R and V_R; no deletion renormalization.",
+      "source_contract": "CFK/NFK fixed-source construction; SG; SSG profile",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC9",
+      "candidate_tag_LF": 91,
+      "full_review_section": "3",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "MPC complete fixed-sector connection passage, both pairing terms, all-real ratios, exact 105 sqrt3 L4 ceiling and L1-to-L2 interpolation checked.",
+      "source_contract": "MPC full390; own prior complete MPC review298; CFK F17–23; SG; GM5; SSG31",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC10",
+      "candidate_tag_LF": 101,
+      "full_review_section": "4",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "A_N²<=E_N M1⁴; natural h_w eta and eighth Wick ceiling yield E Y²<=sqrt315.",
+      "source_contract": "SSG3–4; QAC7–8; same natural density and nonnegative-source Wick bound",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC11",
+      "candidate_tag_LF": 110,
+      "full_review_section": "4",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Same-P Cauchy yields 315^(1/4) sqrt(E X²); no selected density was inserted into an unselected identity.",
+      "source_contract": "FCC9–10",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC12",
+      "candidate_tag_LF": 118,
+      "full_review_section": "4",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "j<=B applied after the pointwise full-certificate bound yields 0<=E[jL]/V²<=8B e_R on every fixed-B all-real family.",
+      "source_contract": "FCC5 and FCC11; actual OC/LH j only",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC13",
+      "candidate_tag_LF": 129,
+      "full_review_section": "5",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "T_N is the exact conditional mixed moment with a pre-color source v<=w; no new current prior.",
+      "source_contract": "MPC mixed-kernel construction",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC14",
+      "candidate_tag_LF": 137,
+      "full_review_section": "5",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "f_ij=f_ji and component sums give exact Q_a and Q_b; overlapping and diagonal indices retained.",
+      "source_contract": "MPC5–8; original q/coins/epsilon kernel",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC15",
+      "candidate_tag_LF": 143,
+      "full_review_section": "5",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Every f is coordinatewise increasing and globally odd at fixed coins; finite-bit association induction then coin average gives nonnegative coefficients.",
+      "source_contract": "MPC6 proof reproduced; no conditional-q independence",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC16",
+      "candidate_tag_LF": 152,
+      "full_review_section": "5",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Independent epsilon expansion, orthogonal unordered pairs and (q_D+q_E)² give exactly factor4, including empty color classes.",
+      "source_contract": "MPC8 complete proof",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC17",
+      "candidate_tag_LF": 164,
+      "full_review_section": "6",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Off-diagonal disjoint unordered pairs have factor4; H_D H_E uses two distinct raw components in each distinct augmented component; all four raw components distinct.",
+      "source_contract": "FCC14–16; after-q-average positivity only",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC18",
+      "candidate_tag_LF": 174,
+      "full_review_section": "7",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Every discarded contribution is nonnegative after the prescribed average; separate 2CA+4CA+4CA costs give 10CA.",
+      "source_contract": "FCC19–21 full collision accounting",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC19",
+      "candidate_tag_LF": 181,
+      "full_review_section": "7",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Diagonal/off-diagonal expansion and E D_aD_b>=0 justify the subtraction; |Q| bounds yield 2CA.",
+      "source_contract": "FCC15 and S_Omega mass identity",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC20",
+      "candidate_tag_LF": 190,
+      "full_review_section": "7",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Each of i=k,i=l,j=k,j=l costs CA; common-root sign product is the joint connectivity indicator; nonnegative union overcount is harmless.",
+      "source_contract": "b_i<=a_i and exact cluster grouping",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC21",
+      "candidate_tag_LF": 202,
+      "full_review_section": "7",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Expand P_DP_E-H_DH_E; source domination and Σ c_D<=C give a separate 4CA variance cost.",
+      "source_contract": "FCC16–17 exact epsilon variance",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC22",
+      "candidate_tag_LF": 212,
+      "full_review_section": "8",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Original alpha_R w_R/lambda_R channel on actual E_beta; same record information and no latent current/color/coin oracle.",
+      "source_contract": "SSG/MPC original Gaussian experiment",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC23",
+      "candidate_tag_LF": 220,
+      "full_review_section": "8",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Record-measurable coefficients give signal M_v/sqrtA and independent noises of variance rho<=1; rho=0 handled without division.",
+      "source_contract": "MPC17; unchanged A=lambda W/alpha",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC24",
+      "candidate_tag_LF": 228,
+      "full_review_section": "8",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "kappa and r4 use exactly the same original j, P, kernel and V^-2 normalization.",
+      "source_contract": "Actual selected full-current law; no fresh replacement",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC25",
+      "candidate_tag_LF": 236,
+      "full_review_section": "8",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Pointwise 10CA integrated against actual j gives 10B e_R; product response is exactly k kappa.",
+      "source_contract": "FCC11 and FCC18; independent centered Gaussian noise",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC26",
+      "candidate_tag_LF": 247,
+      "full_review_section": "9",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Projection under F/m with energy integrated under F gives denominator m+6Bk+3sqrt3 Bk²; source-moment monotonicity used conditionally; m=0 is zero.",
+      "source_contract": "MPC15–20, actual natural density, FCC15–16",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC27",
+      "candidate_tag_LF": 256,
+      "full_review_section": "10",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Global q-flip zero mean, exact damping, averaged leading positivity, sixth-degree AM–GM and twelfth Wick moment give sqrt31185/3; conditional Lipschitz and original strength checked.",
+      "source_contract": "MPC21–23; SSG31 lower plus GM5/MPC28 upper; separate locator clarification",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC28",
+      "candidate_tag_LF": 269,
+      "full_review_section": "11",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "v=w makes T=V² E_N U²; same error compares the actual selected bulk moment to r4_bulk.",
+      "source_contract": "FCC18 and FCC24–25",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "FCC29",
+      "candidate_tag_LF": 274,
+      "full_review_section": "11",
+      "disposition": "PASS within stated scope",
+      "analytic_check": "Only the originally stipulated fixed-B, positive-mass, original-source Binder-collapse family invokes QAC; finite delta(B/m)^8 condition and m^9/B^8 cost retained.",
+      "source_contract": "QAC1–14 and complete own review225, both reread; no collapse-family existence or pool capture",
+      "mandatory_correction": false
+    }
+  ],
+  "request_groups": [
+    {
+      "group": 1,
+      "formulas": [
+        "FCC1",
+        "FCC2",
+        "FCC3"
+      ],
+      "review_sections": [
+        "1"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Both original pi priors, physical collisions, original integer restoration, proper/ordinary contract, current-only versus record-measurable selection and unchanged physical kernel."
+    },
+    {
+      "group": 2,
+      "formulas": [
+        "FCC4",
+        "FCC5",
+        "FCC6",
+        "FCC7"
+      ],
+      "review_sections": [
+        "2"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Complete CMS source/review reread; exact full lower right side and every finite 8CA-3C² step; isolates/zero masses and no edge monotonicity."
+    },
+    {
+      "group": 3,
+      "formulas": [
+        "FCC8",
+        "FCC9",
+        "FCC10",
+        "FCC11",
+        "FCC12"
+      ],
+      "review_sections": [
+        "3",
+        "4"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Full MPC dependency and actual status, fixed-sector complete-connection TV, both critical ratios, all-real scope, density/Jensen constants and same-selection decay."
+    },
+    {
+      "group": 4,
+      "formulas": [
+        "FCC13",
+        "FCC14",
+        "FCC15",
+        "FCC16"
+      ],
+      "review_sections": [
+        "5"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Fixed-coin increasing/odd proof, complete product association induction, later coin average and exact epsilon identity including shared indices."
+    },
+    {
+      "group": 5,
+      "formulas": [
+        "FCC17"
+      ],
+      "review_sections": [
+        "6"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Both remainder definitions, all ordered/unordered factors, four distinct original components and average-only coefficient positivity."
+    },
+    {
+      "group": 6,
+      "formulas": [
+        "FCC18",
+        "FCC19",
+        "FCC20",
+        "FCC21"
+      ],
+      "review_sections": [
+        "7",
+        "12"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "All diagonal, four cross-equality and epsilon-variance collision costs; b=0,b=a,fewer than four components and countable sums."
+    },
+    {
+      "group": 7,
+      "formulas": [
+        "FCC22",
+        "FCC23",
+        "FCC24",
+        "FCC25",
+        "FCC26"
+      ],
+      "review_sections": [
+        "8",
+        "9",
+        "12"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Actual same-pool observer, true selected posterior, original source/strength, measurable coefficients, exact product response, unnormalized m denominator and zero cases."
+    },
+    {
+      "group": 8,
+      "formulas": [
+        "FCC27"
+      ],
+      "review_sections": [
+        "10"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Fair-q mean zero, Gaussian damping, full sine error and AM–GM-before-source-comparison, sqrt31185/3, Lipschitz and correctly located original k bounds."
+    },
+    {
+      "group": 9,
+      "formulas": [
+        "FCC28",
+        "FCC29"
+      ],
+      "review_sections": [
+        "11"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Exact finite QAC hypotheses and mass/ceiling powers; bulk localization only; pool upper comparison cannot pay pool lower bound or native surplus."
+    },
+    {
+      "group": 10,
+      "formulas": [
+        "FCC1",
+        "FCC2",
+        "FCC3",
+        "FCC4",
+        "FCC5",
+        "FCC6",
+        "FCC7",
+        "FCC8",
+        "FCC9",
+        "FCC10",
+        "FCC11",
+        "FCC12",
+        "FCC13",
+        "FCC14",
+        "FCC15",
+        "FCC16",
+        "FCC17",
+        "FCC18",
+        "FCC19",
+        "FCC20",
+        "FCC21",
+        "FCC22",
+        "FCC23",
+        "FCC24",
+        "FCC25",
+        "FCC26",
+        "FCC27",
+        "FCC28",
+        "FCC29"
+      ],
+      "review_sections": [
+        "0",
+        "3",
+        "12",
+        "13"
+      ],
+      "disposition": "PASS within stated scope",
+      "complete_scope_checked": "Complete countable and critical limits, actual completion, Gaussian projection, all object identities, real prior reading, dedup, authorship, pending-status chronology and received-helper nonexecution."
+    }
+  ],
+  "unnumbered_coverage": [
+    {
+      "scope": "Introduction and original problem",
+      "review_sections": [
+        "0",
+        "13"
+      ],
+      "check": "No full selected-moment upper bound or original critical conformal-limit solution claimed."
+    },
+    {
+      "scope": "Current measurability and ordinary completion",
+      "review_sections": [
+        "1"
+      ],
+      "check": "General selected Bayes ratio and narrower residual-vacuum conditional law kept distinct."
+    },
+    {
+      "scope": "Four-component coefficients and index cases",
+      "review_sections": [
+        "5",
+        "6",
+        "7"
+      ],
+      "check": "Association and epsilon orthogonality precede positivity; all four cross-equalities explicitly charged."
+    },
+    {
+      "scope": "Positive original-strength trial consequence",
+      "review_sections": [
+        "10"
+      ],
+      "check": "Divide by alpha before uniform small-t comparison; alpha_R may tend to zero; only scaled floors under separately paid r4>=r0."
+    },
+    {
+      "scope": "All critical/countable/Gaussian passages",
+      "review_sections": [
+        "3",
+        "12"
+      ],
+      "check": "Complete-component TV is distinct from finite-path approximation on an already defined full kernel; fixed-R source/noise limits precede real-scale limits."
+    },
+    {
+      "scope": "Bulk/pool/native nonconclusions",
+      "review_sections": [
+        "11",
+        "13"
+      ],
+      "check": "Testing-mass positions are not relabeled as LH auxiliary hit or original target priors; no pool fraction, kernel gap, native surplus or collapse-family existence follows."
+    },
+    {
+      "scope": "Role and metadata histories",
+      "review_sections": [
+        "0",
+        "13"
+      ],
+      "check": "Candidate pending MPC historical status retained; actual MPC acceptance is post-prep source uptake; two pre-delivered locator clarifications are not mathematical repairs or new votes."
+    }
+  ],
+  "edge_cases": [
+    "w nonzero and V>0",
+    "zero prior sectors",
+    "all physical mark collisions",
+    "isolated vertices and zero component mass",
+    "b=0",
+    "b=a",
+    "fewer than four raw components",
+    "empty color classes",
+    "rho=0",
+    "m=0 including B=0",
+    "countably many components at fixed summable source",
+    "alpha_R tending to zero",
+    "conditional Binder-collapse family only"
+  ],
+  "metadata_not_mathematical_test": true,
+  "received_helper_execution": false,
+  "old_or_other_candidate_votes_added": 0,
+  "original_problem": "OPEN"
+}

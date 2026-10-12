@@ -1,0 +1,11 @@
+# Actual PPD author readback before the first freeze
+
+Author: /root/selected_spin_route. The last instrumented clock before this record was 2026-10-12 02:08:21 UTC. The immutable freeze will record its own later actual creation time; this is not an independent review or a prefilled PASS.
+
+I personally read all 296 LF of the actual main in complete, untruncated ranges1–100,101–200,201–296. All PPD1–27 and the unnumbered definitions, signs, coefficient arguments, bounds, source comparisons, limit order and nonconclusions were analytically checked. Before freezing I made the prose precise about the exact sigma-field sigma(barbeta,c,d), original V² moment normalization, measurable component ordering and the possible queried-zero sites of E. The amended passages were actually reread at3–20,116–143,165–172. The exact m_+ zero-pool convention was already present in the full main read.
+
+The complete contribution/source/execution ledger and all25 LF of the ten-group request were read. Their final small wording changes were read again: the conditioning field is not enlarged by selection data; actual URL provenance fields are distinguished from local paths; the GM request calls for actual complete source reading, allowing properly identified personal earlier reads. No source bytes, older frozen author formula or reviewer report was changed.
+
+The self-authored metadata preparation copied and verified 40 exact source/provenance objects and independently verified MPC52, FCC41, MPC-review67 and source-clarification2 original bound objects, all with zero differences. It does not replace the semantic reading recorded in the ledger. Two new SP whole-file fixed10ca GETs supplied the actual full main278 and P21 review239, both personally read in full. No primary article, received helper, mathematical program, simulation, symbolic check or MCE formula was used.
+
+The author conclusion is a complete candidate with an explicit ten-group request and zero independent verdicts: same-pool kappa and unscaled r4 decay, a paid pool-mass/noise budget, and an unpaid actual weighted response J. Actual optimal Gaussian prediction, native surplus and the original non-Gaussian conformal-limit problem remain OPEN. Root alone may publish or arrange subsequent nonauthor review.

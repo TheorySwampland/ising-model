@@ -1,0 +1,114 @@
+{
+  "reviewer": "/root/main_frontier_audit",
+  "fixed_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+  "new_whole_file_GETs": 2,
+  "new_direct_tree_GETs": 1,
+  "retries": 0,
+  "failures": 0,
+  "actual_gets": [
+    {
+      "id": "cgp-main",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md",
+        "encoding": "utf-8"
+      },
+      "response_metadata": {
+        "encoding": "utf-8",
+        "sha": "a5116d8553b2e352dd39ca33c15f71061facf322",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md",
+        "display_title": "completed-geometry-and-pinned-response-interface.md"
+      },
+      "error": false,
+      "full_body_returned": true,
+      "semantic_reading": "Pending full body read; GET/copy does not imply it."
+    },
+    {
+      "id": "cgp-review",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-completed-geometry-and-pinned-response-interface.md",
+        "encoding": "utf-8"
+      },
+      "response_metadata": {
+        "encoding": "utf-8",
+        "sha": "dd4983647069a4d000ce58100656c812ae699a85",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-completed-geometry-and-pinned-response-interface.md",
+        "display_title": "review-completed-geometry-and-pinned-response-interface.md"
+      },
+      "error": false,
+      "full_body_returned": true,
+      "semantic_reading": "Pending full body read; GET/copy does not imply it."
+    },
+    {
+      "id": "own-unit-tree",
+      "tool": "mcp__codex_apps__github_fetch",
+      "request": {
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/0bc162c63006f0d174c227e2cc7eedb50042cc85"
+      },
+      "response": {
+        "sha": "0bc162c63006f0d174c227e2cc7eedb50042cc85",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/0bc162c63006f0d174c227e2cc7eedb50042cc85",
+        "tree": [
+          {
+            "path": "ENTRY.md",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "cc48a55ce42d6164102f10c40f203bfe58752f08",
+            "size": 167759,
+            "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cc48a55ce42d6164102f10c40f203bfe58752f08"
+          },
+          {
+            "path": "README.md",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "98258a16a2aac4d9b7ffa9cb4677282cfc05e435",
+            "size": 418055,
+            "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/98258a16a2aac4d9b7ffa9cb4677282cfc05e435"
+          },
+          {
+            "path": "checks",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "2ca334b9afb673698582fcdbff2b88e9ad9eae1a",
+            "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2ca334b9afb673698582fcdbff2b88e9ad9eae1a"
+          },
+          {
+            "path": "code",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "23d8780a438e9691f66eb42d79ae54610d40794a",
+            "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/23d8780a438e9691f66eb42d79ae54610d40794a"
+          },
+          {
+            "path": "input",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "db3fecd993893b5ef1214c87355b3caf7cb46c8f",
+            "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/db3fecd993893b5ef1214c87355b3caf7cb46c8f"
+          },
+          {
+            "path": "output",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "62c72ef81e05bfe424753848611a26bf3b7f1822",
+            "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/62c72ef81e05bfe424753848611a26bf3b7f1822"
+          },
+          {
+            "path": "work",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "aa3f80c87fe9e541f5ea4b5b0d59fdb2807dfb7e",
+            "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/aa3f80c87fe9e541f5ea4b5b0d59fdb2807dfb7e"
+          }
+        ],
+        "truncated": false
+      },
+      "error": false
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "kind": "Bounded direct primary-source reading before FCC receipt",
+  "preparer": "/root/main_frontier_audit",
+  "repository_sources_are_recorded_separately": true,
+  "paper": {
+    "authors": [
+      "Ulrik Thinggaard Hansen",
+      "Jianping Jiang",
+      "Frederik Ravn Klausen"
+    ],
+    "title": "A General Coupling for Ising Models and Beyond",
+    "arxiv_version": "2506.10765v2",
+    "version_date_observed": "2026-08-05",
+    "URL": "https://arxiv.org/html/2506.10765v2",
+    "displayed_total_lines": 951,
+    "full_paper_read": false,
+    "PDF_opened": false,
+    "raw_primary_body_or_images_saved": false,
+    "current_new_semantic_ranges": [
+      [
+        46,
+        62
+      ],
+      [
+        66,
+        92
+      ],
+      [
+        114,
+        128
+      ],
+      [
+        136,
+        209
+      ],
+      [
+        493,
+        634
+      ]
+    ],
+    "adopted_scope": "Finite-graph normalization and augmentation source input only. No new critical infinite-component theorem is attributed to this primary read."
+  },
+  "actual_operations": [
+    {
+      "operation": "open URL",
+      "reference": "turn342view0",
+      "returned_line_range": [
+        0,
+        164
+      ]
+    },
+    {
+      "operation": "find Proposition 3.",
+      "reference": "turn343view0",
+      "returned": "scattered matching contexts, used only to locate exact statement"
+    },
+    {
+      "operation": "find B.2 Proof",
+      "reference": "turn343view1",
+      "returned": "scattered matching contexts, used only to locate exact proof"
+    },
+    {
+      "operation": "find B.3 Proof",
+      "reference": "turn343view2",
+      "returned": "scattered matching contexts, used only to locate exact proof"
+    },
+    {
+      "operation": "open at line164",
+      "reference": "turn344view0",
+      "returned_line_range": [
+        113,
+        254
+      ]
+    },
+    {
+      "operation": "open at line546",
+      "reference": "turn345view0",
+      "returned_line_range": [
+        484,
+        647
+      ]
+    }
+  ],
+  "web_tool_calls": 4,
+  "web_commands": 6,
+  "open_commands": 3,
+  "find_commands": 3,
+  "failures": 0,
+  "retries": 0,
+  "own_understanding": "I read the finite graphical setup, source-feasibility event, Theorem 1 and proof, Proposition 3, traced-current formulas, Appendix A.1 including the identity used in B.2, Appendix A.2, and the B.31/B.32 statements with B.1–B.3 proofs. The current notation there denotes the positive-edge trace. For the pair-plus-vacuum specialization the source-feasibility event is automatic. The stated conditional measure after coloring is on agreement edges with doubled coupling. The old CFK integer reconstruction supplies its factorial-count lift and original mark normalization. The single-current parity-plus-sprinkling identity and the loop/FK source coupling give the old augmentation parameters. These statements concern finite graphs; critical complete-component passage still uses the separately read CFK contract. No domain or source stochastic monotonicity for a single current is inferred.",
+  "upstream_not_newly_read": [
+    "ADTW 2018 complete paper or PDF",
+    "Burton–Keane complete primary paper",
+    "all other HJK appendices and references"
+  ],
+  "copyright_boundary": "Only this provenance and this preparer own short understanding are saved; no primary whole body, PDF, or page image is archived."
+}

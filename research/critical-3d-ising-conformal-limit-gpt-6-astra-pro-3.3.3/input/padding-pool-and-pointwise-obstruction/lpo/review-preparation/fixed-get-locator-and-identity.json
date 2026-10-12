@@ -1,0 +1,97 @@
+{
+  "reviewer": "/root/main_frontier_audit",
+  "fixed_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+  "authenticated_identity_call": {
+    "tool": "mcp__codex_apps__github_get_user_login",
+    "arguments": {},
+    "actual_result": {
+      "login": "yuriever",
+      "id": 104705457
+    }
+  },
+  "new_work_tree_GET": {
+    "tool": "mcp__codex_apps__github_fetch",
+    "request": {
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/aa3f80c87fe9e541f5ea4b5b0d59fdb2807dfb7e"
+    },
+    "returned_tree": "aa3f80c87fe9e541f5ea4b5b0d59fdb2807dfb7e",
+    "truncated": false,
+    "actual_target_leaves_read": [
+      {
+        "path": "capped-original-completion-and-terminal-variance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d",
+        "size": 20451,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+      },
+      {
+        "path": "completed-geometry-and-pinned-response-interface.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a5116d8553b2e352dd39ca33c15f71061facf322",
+        "size": 18750,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a5116d8553b2e352dd39ca33c15f71061facf322"
+      },
+      {
+        "path": "minimal-source-hit-lift-of-the-original-late-chi.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+        "size": 19570,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+      },
+      {
+        "path": "original-input-retention-on-sq-corridors.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+        "size": 18056,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+      },
+      {
+        "path": "review-capped-original-completion-and-terminal-variance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da",
+        "size": 18496,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da"
+      },
+      {
+        "path": "review-completed-geometry-and-pinned-response-interface.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dd4983647069a4d000ce58100656c812ae699a85",
+        "size": 22461,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/dd4983647069a4d000ce58100656c812ae699a85"
+      },
+      {
+        "path": "review-minimal-source-hit-lift-of-the-original-late-chi.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+        "size": 13131,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+      },
+      {
+        "path": "review-original-input-retention-on-sq-corridors.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+        "size": 18760,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0eee27c546f34d20fe66818bc534dd237f3349e1"
+      }
+    ],
+    "full_tree_body_archived_here": false
+  },
+  "fixed_chain_qualification": "The immutable 10ca commit/tree/research/own-unit relation is from this same reviewer's prior authenticated fixed-tree GETs retained in review-preparation/source-manifest.json; the own unit and work tree were fetched again now. No default or live main ref was used.",
+  "phase_new_repository_calls": {
+    "whole_UTF8_file_GETs": 2,
+    "direct_tree_GETs": 2,
+    "identity_calls": 1,
+    "retries": 0,
+    "network_failures": 0
+  },
+  "local_copy_repair": "See copy-serialization-repair.json; two new local Add File copies initially had one extra final LF, removed after exact blob check. Original GET bodies had no error.",
+  "new_math_body_full_reading_not_claimed_by_hash": true
+}

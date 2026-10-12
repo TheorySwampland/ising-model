@@ -1,0 +1,54 @@
+{
+  "author": "/root/selected_spin_route",
+  "checked_utc": "2026-10-12T01:44:50.799525+00:00",
+  "actual_complete_review_read": {
+    "main": "1-152,153-298",
+    "contact_and_execution": "1-60",
+    "source_reading_and_scope": "1-100"
+  },
+  "checks": [
+    {
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+      "identity": {
+        "bytes": 23979,
+        "LF": 694,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "bea7b2c8b4c64db420866855a0e7090a790c581fb583ee89dc51fa47d4374c0b",
+        "git_blob": "c2dd5c15936cb581b3a3525bf0d05fe1a80dbfca"
+      },
+      "bound_count": 67,
+      "mismatches": []
+    },
+    {
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-terminal-natural-observation/mpc-freeze.json",
+      "identity": {
+        "bytes": 23509,
+        "LF": 581,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b5e847045fc7deebac854a9e8352cd2219c644747f5702ba22db4bbf7d4af192",
+        "git_blob": "4911615e137336aeff8538132aee2b420c2a7ec1"
+      },
+      "bound_count": 52,
+      "mismatches": []
+    },
+    {
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-augmentation-pool-observation/fcc-freeze.json",
+      "identity": {
+        "bytes": 11501,
+        "LF": 381,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "53636ec53ffc3f69f36a94a0dcc3fb69e4179a064afbf7c893de079918155723",
+        "git_blob": "2702fcf7de0bd10f079489655f1a0d9b6e730522"
+      },
+      "bound_count": 41,
+      "mismatches": []
+    }
+  ],
+  "old_objects_modified": false,
+  "received_helpers_executed": false,
+  "mathematical_programs_executed": false,
+  "execution_note": "First metadata run verified review and MPC in memory, then stopped before writing because FCC uses bound_files, not bound_objects. Schema was read and corrected in the new self-written script. This is not a source mismatch."
+}

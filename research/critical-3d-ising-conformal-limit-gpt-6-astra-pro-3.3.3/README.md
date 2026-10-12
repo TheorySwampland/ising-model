@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## PPD／LPO 接续：真实池质量与点态观察障碍
+
+2026-10-12：PPD-v1 与 LPO-v1 的完整独立非作者审查和原作者实际接收均完成，各一票 scoped PASS、零必改／阻塞／候选修补。PPD 支付原双 prior、原 currents、原完成和 K_G 下的池质量一二阶预算，证明整个 κ=E[jT]/V² 及包含的四分量系数衰减，并给同一 Gaussian 观察的单位噪声 J 接口；该衰减不能作为最优预测上界。LPO 精确计算真实一次 LH 回答原子的 full-pool posterior，其每质量响应与最优能量趋零，同时原总质量 Θ(V_R^-2)→0；不是固定正质量 IRM 反例，也不证明 selected bulk U² 消失。固定正质量族上的正平均响应、Binder 下界和原三维非 Gaussian 共形极限保持 OPEN。
+
+[PPD完整证明](work/genuine-padding-pool-mass-and-response-certificate-decay.md) · [PPD完整独审](work/review-genuine-padding-pool-mass-and-response-certificate-decay.md) · [LPO完整证明](work/actual-one-answer-lh-hit-and-vanishing-pool-observation.md) · [LPO完整独审](work/review-actual-one-answer-lh-hit-and-vanishing-pool-observation.md) · [研究报告](output/continuation-padding-pool-and-pointwise-obstruction-2026-10-12.md) · [完整证据](input/padding-pool-and-pointwise-obstruction/README.md)。两稿作者 selected_spin_route；PPD 独审 source_response_route、LPO 独审 main_frontier_audit；root 仅汇总与实际接收／发布。PPD 非阻塞 N1、LPO freeze 时尚未收到 PPD review 等历史均保留。peer 3.3.10 HV/RG 四篇只读摄取保留原概率律和审查版本区别；后续未审 MGC/RPF 不计入本批结论。
+
 ## MCE／FCC 接续：矩、密度成本与四分量响应
 
 2026-10-12：MCE-v1和FCC-v1分别完成完整独立非作者审查并由各自作者实际接受，均PASS within stated scope、0必改/阻塞/候选修补。MCE在原P下证明指数矩、d log(e/d)和Lq密度成本；FCC证明整个CMS显式lower certificate的fixed-B all-real衰减，并给实际混合矩的四不同raw分量分解与10CA误差。保留原两ordered priors、整数完成、K_G和Gaussian强度；不把证书衰减当作selected U²或最优池预测上界。正池平均响应、native surplus与原三维非Gaussian共形极限保持OPEN。

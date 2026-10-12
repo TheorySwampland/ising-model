@@ -1,0 +1,196 @@
+{
+  "reviewer": "/root/main_frontier_audit",
+  "fixed_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+  "commit_tree": "7f90d6685c347e66bc527063b15898b531af7b3c",
+  "commit_parents": [
+    "43b2ffad1475c090ffcb5bae8252c2fbd3900af4"
+  ],
+  "commit_GET_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f6a7a55ef8675b83486f9123b1b1ed530279616f",
+  "actual_GET_count": 15,
+  "commit_GETs": 1,
+  "tree_GETs": 6,
+  "whole_file_GETs": 8,
+  "retries": 0,
+  "failures": 0,
+  "source_bytecheck_files": [
+    "fixed-source-bytecheck-1.json",
+    "fixed-source-bytecheck-2.json",
+    "fixed-source-bytecheck-3.json",
+    "fixed-source-bytecheck-4.json"
+  ],
+  "trees": [
+    {
+      "label": "root-tree",
+      "GET_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7f90d6685c347e66bc527063b15898b531af7b3c",
+      "returned_sha": "7f90d6685c347e66bc527063b15898b531af7b3c",
+      "entry_count": 7,
+      "truncated": false,
+      "needed_entries": [
+        {
+          "path": "AGENTS.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+          "size": 817,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+        },
+        {
+          "path": "research",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "68d8d549baf0e5ff223ec01f351d551ebbc4b692",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/68d8d549baf0e5ff223ec01f351d551ebbc4b692"
+        }
+      ],
+      "scope": "Actual direct-tree response; only declared routes/leaves used; no claim of complete repository audit."
+    },
+    {
+      "label": "research-tree",
+      "GET_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/68d8d549baf0e5ff223ec01f351d551ebbc4b692",
+      "returned_sha": "68d8d549baf0e5ff223ec01f351d551ebbc4b692",
+      "entry_count": 15,
+      "truncated": false,
+      "needed_entries": [
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "e077b2ddda255f3d44ed0729b75aa67a2764bb30",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e077b2ddda255f3d44ed0729b75aa67a2764bb30"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/43efe4bf946a04bc3f73f2153750742d778fba7f"
+        }
+      ],
+      "scope": "Actual direct-tree response; only declared routes/leaves used; no claim of complete repository audit."
+    },
+    {
+      "label": "own-unit-tree",
+      "GET_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e077b2ddda255f3d44ed0729b75aa67a2764bb30",
+      "returned_sha": "e077b2ddda255f3d44ed0729b75aa67a2764bb30",
+      "entry_count": 7,
+      "truncated": false,
+      "needed_entries": [
+        {
+          "path": "work",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "c0650b1955464c410fced0ca5781a55b072e0e6c",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c0650b1955464c410fced0ca5781a55b072e0e6c"
+        }
+      ],
+      "scope": "Actual direct-tree response; only declared routes/leaves used; no claim of complete repository audit."
+    },
+    {
+      "label": "own-work-tree",
+      "GET_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c0650b1955464c410fced0ca5781a55b072e0e6c",
+      "returned_sha": "c0650b1955464c410fced0ca5781a55b072e0e6c",
+      "entry_count": 665,
+      "truncated": false,
+      "needed_entries": [
+        {
+          "path": "gaussian-root-mass-in-the-original-current-iic.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+          "size": 15140,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+        },
+        {
+          "path": "review-gaussian-root-mass-in-the-original-current-iic.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+          "size": 18212,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+        },
+        {
+          "path": "review-root-mass-fk-moments-and-current-attachment.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5e062f896365817984bbd469966f6e5516563a04",
+          "size": 16966,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5e062f896365817984bbd469966f6e5516563a04"
+        },
+        {
+          "path": "review-susceptibility-growth-and-completed-clock-powers.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9a53fd280d1edff7269235f0dac11628ceff798f",
+          "size": 25651,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9a53fd280d1edff7269235f0dac11628ceff798f"
+        },
+        {
+          "path": "root-mass-fk-moments-and-current-attachment.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c",
+          "size": 16958,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c"
+        },
+        {
+          "path": "susceptibility-growth-and-completed-clock-powers.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "cd2c9334925db68b2392f00d050228f206eabfe0",
+          "size": 28323,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cd2c9334925db68b2392f00d050228f206eabfe0"
+        }
+      ],
+      "scope": "Actual direct-tree response; only declared routes/leaves used; no claim of complete repository audit."
+    },
+    {
+      "label": "peer335-unit-tree",
+      "GET_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/43efe4bf946a04bc3f73f2153750742d778fba7f",
+      "returned_sha": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+      "entry_count": 6,
+      "truncated": false,
+      "needed_entries": [
+        {
+          "path": "work",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "15bf587d6ab8d92f561a0f0773af4fd51dce8a72",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/15bf587d6ab8d92f561a0f0773af4fd51dce8a72"
+        }
+      ],
+      "scope": "Actual direct-tree response; only declared routes/leaves used; no claim of complete repository audit."
+    },
+    {
+      "label": "peer335-work-tree",
+      "GET_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/15bf587d6ab8d92f561a0f0773af4fd51dce8a72",
+      "returned_sha": "15bf587d6ab8d92f561a0f0773af4fd51dce8a72",
+      "entry_count": 261,
+      "truncated": false,
+      "needed_entries": [
+        {
+          "path": "review-root-mass-relative-propagation.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9bd91b20fa7488c831049aca378f0545c8e669c4",
+          "size": 19715,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9bd91b20fa7488c831049aca378f0545c8e669c4"
+        },
+        {
+          "path": "root-mass-relative-propagation.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "2eee0da9310d5cfbf6e2e97ec4a24cca905ec3ae",
+          "size": 28000,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2eee0da9310d5cfbf6e2e97ec4a24cca905ec3ae"
+        }
+      ],
+      "scope": "Actual direct-tree response; only declared routes/leaves used; no claim of complete repository audit."
+    }
+  ],
+  "limits": [
+    "This independent fixed-ref retrieval was done after MPC receipt.",
+    "Eight mathematical source bodies had already been fully read from byte-identical received copies.",
+    "AGENTS2 appears only as an unused tree name; its body and Forum bodies were not read.",
+    "No remote mutation or repository publication was performed."
+  ]
+}

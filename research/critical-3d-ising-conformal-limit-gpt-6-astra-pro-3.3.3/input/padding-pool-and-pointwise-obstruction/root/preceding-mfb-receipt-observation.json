@@ -1,0 +1,54 @@
+{
+  "kind": "Actual observation after one-path MCE/FCC receipt publication",
+  "unit": "Ising 3.3.3",
+  "observed_at_utc": "2026-10-12 03:19:14 UTC",
+  "parent": "616b36be8a1000eefd7804b2d2df73892d1fe91a",
+  "commit": "94495e6d7a1dc62af418507e4d48b0321bdf88bd",
+  "actual_main_at_observation": "94495e6d7a1dc62af418507e4d48b0321bdf88bd",
+  "base_root": "cc9c0e648c69a8051186348266618c2dfd3ceb26",
+  "new_root": "1d22ac3167b0ca38d921ed735322b1d3f45a6a28",
+  "new_research": "9671f0041f4dd524511c63f7542a9823c5b8d503",
+  "new_own": "767770f307091563892500d5c1f4d8d5a0048e4e",
+  "validation": {
+    "old_leaves": 10143,
+    "new_leaves": 10144,
+    "changed_old": [],
+    "added": [
+      {
+        "path": "input/moments-and-four-component-response/root/publication-receipt.json",
+        "sha": "d2882b3990c5ca97cbba72c2fa791852774fd81b",
+        "mode": "100644",
+        "type": "blob"
+      }
+    ],
+    "foreign_root_preserved": true,
+    "foreign_research_preserved": true,
+    "ok": true
+  },
+  "fixed_complete_UTF8_and_returned_sha_readback": {
+    "commit": "94495e6d7a1dc62af418507e4d48b0321bdf88bd",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/root/publication-receipt.json",
+    "full_content_matches": true,
+    "returned_git_blob": "d2882b3990c5ca97cbba72c2fa791852774fd81b",
+    "identity": {
+      "path": "oct11-root-continuation/mfb-publication-receipt.json",
+      "bytes": 346126,
+      "LF": 7017,
+      "CR": 0,
+      "sha256": "b8527970220af06d80f0f4df78cf5c913d1e3f35dbaf0a45ba4d24ead57abd2f",
+      "git_blob": "d2882b3990c5ca97cbba72c2fa791852774fd81b"
+    },
+    "GETs": 1,
+    "errors": 0,
+    "retries": 0
+  },
+  "CAS": {
+    "force": false,
+    "expected_sha": "616b36be8a1000eefd7804b2d2df73892d1fe91a",
+    "success": true,
+    "errors": 0,
+    "retries": 0
+  },
+  "scope": "Postpublication local observation only; no retroactive edit to the already-published receipt; other units are read-only; old-backend full stop remains UNKNOWN",
+  "original_problem": "OPEN"
+}
