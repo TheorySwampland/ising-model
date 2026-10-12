@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第五十二批 v2，2026-10-12
+## 当前接续记录：第五十三批，2026-10-12
+
+[报告](output/batch-53.md) · [采用核对](work/review-batch-53.md) · [来源](input/batch53-source.json) · [第52批实际收据](input/batch52-publication-receipt.json)。checkpoint 合并已完成；完整三维非高斯共形全题继续 OPEN，unit 仍为 Ising 3.3.5。
+
+[OC4](work/original-current-occupation-fourth.md)对原完整 source-plus-vacuum 根组件给 E_Qk M⁴≤188 H4,k/Fk≤188，覆盖原 qF≤w、重复物理标签与 qk=0 的有效根。组件侧指定标签分拆给8M⁴；源侧192个单四阶网络与280个双四阶网络各保留一条原source链，费用1504H4，不增体积trace。
+
+新得三阶尾≤188/L及全部p<4的一致可积性；第四次方自身UI未由单独四阶有界推出。[WPT](input/batch52-peer-wpt-main.md)给必要下界24，故24≤sup E_Qk M⁴≤188，最优常数未定。[OC4完整独审](work/review-original-current-occupation-fourth.md)一张PASS与[作者接收](work/original-current-occupation-fourth-author-acceptance.md)均已真实完成；本批采用零新增数学票。
+
+冻结OC4只采用CJN k=2的四阶前提；已合并[AM59](work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md)另有有限模型内部来源及删除桥，旧件不回写。原Gram加权Π的共同输出分母、N_CD和移动张量预算仍待证；OC4不依赖后续OM候选。
+
+## 历史接续记录：第五十二批 v2，2026-10-12
 
 [合并后报告](output/batch-52-v2.md) · [采用核对](work/review-batch-52-v2.md) · [来源](input/batch52-v2-source.json) · [实际 merge 收据](input/checkpoint-merge-2026-10-12-publication-receipt.json)。Owner 指定 checkpoint 已先以双亲提交 eeae4e81 合并，117 原件＋9 审阅件全部逐字回读；原三维完整目标继续 OPEN，unit 不变。
 

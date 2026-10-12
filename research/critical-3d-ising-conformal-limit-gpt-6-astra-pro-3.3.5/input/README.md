@@ -1,5 +1,15 @@
 # Input
 
+## 第五十三批来源：OC4 原件与真实接收（2026-10-12）
+
+[batch53-source.json](batch53-source.json)绑定OC4七件原始字节：正文、来源、作者冻结、完整非作者独审及证据、作者接收及证据。[本批采用核对](../work/review-batch-53.md)只核报告和发布采用，零新增数学票；不把OC3票或AM59票转成OC4新票。
+
+[第52批实际收据](batch52-publication-receipt.json)在024a7329成功更新且21件537346B不可变raw全部精确回读后形成。三导航从该提交的已回读原文生成diff。按实际路径集合推导，本批11新文件＋3导航共14变更，从920 blobs/19目录/939项得到931 blobs/19目录/950项，917既有非导航blob原样继承；实际提交以执行时最新main为父树，保护其他13个unit及共享文件。
+
+OC4保持原Q、完整source、原q与qF≤w。唯一新增外部阶数是CJN k=2；已合并[AM59内部证明](../work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md)及其删除桥另作来源，不回写OC4冻结稿。[WPT原件](batch52-peer-wpt-main.md)和原审阅沿用上批精确副本，只支付24的必要下界。
+
+原稿的形成时pending、零票和OF17缺口原样留存，后续独审和接收由新件承载。全阶OM、原Π高阶矩或正时间预算均不作为本批前提；原完整目标继续OPEN。没有数学枚举、模拟、符号运算或旧测试复跑。
+
 ## 第五十二批 v2 来源：真实合并后采用 OC3（2026-10-12）
 
 [batch52-v2-source.json](batch52-v2-source.json)绑定新报告、三导航及发布集合；[v1来源](batch52-source.json)和[v1采用审](../work/review-batch-52.md)原样保留。OC3七件原正文/source/freeze/独审/证据/作者接收/证据以及WPT三件同行精确副本不变，已有OC3完整独审一张，v2采用零新增数学票。
