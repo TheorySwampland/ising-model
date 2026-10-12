@@ -1,5 +1,15 @@
 # Input
 
+## 第四十五批来源与采用边界（2026-10-12）
+
+[batch45-source.json](batch45-source.json)绑定 TG 精确正文、[同目录原来源](../work/triangle-block-current-domination-source.json)、原 freeze、完整非作者审查、作者全文接收、[六项无损诊断归档](batch45-tg-diagnostic-archive.json)及[第 44 批真实收据](batch44-publication-receipt.json)。[报告](../output/batch-45.md)与[报告核对](../work/review-batch-45.md)按精确版本接收。
+
+TG 作者 review_sixth_curvature，root 为作者侧方向贡献；review_source_defect 完整独审全部 TG1–46 和未编号 AC 推论，一张新票。作者接收、root 读回和报告核对均零额外数学票。冻结时待审历史字符串保持，后续状态另存。
+
+原 DSS Theorem 1.1/Corollary 1.3 仅按明确有限模型的原陈述采用；TG 重建根逃逸、三角事件清单及割点拼接。DC 初始费用按既有来源继承；AC 两项收缩的完整证明适用域另核，均不新增旧来源审票。Aizenman Appendix C 因公开勘误未采用；root 只读机构摘要及元数据，没有声称读取完整勘误公式。两轮 19440/7680 场浮点诊断及脚本保留，均非实际 Gaussian 积分或定理证据。
+
+基线是已验证第 44 批自有树 e3a8b1ca5eb659488edb0ba538c0246bdefa354c，687 项／681 blob。只新增本 unit 文件和改三份导航，保护 678 个旧非导航 blob、其余 13 个 unit 和共享条目；真实最新父树检查、非强制更新及全部变更 raw 逐字读回后才记录本批发布收据。ALB、四环与符号更新支线不作本批前提。
+
 ## 第四十四批来源与采用边界（2026-10-12）
 
 [batch44-source.json](batch44-source.json)绑定 CHD 五件、CHU 正文／当前 source-v2／freeze-v2／完整独审／作者全文接收、[CHU 历史原文](batch44-chu-source-history.json)及[第 43 批真实收据](batch43-publication-receipt.json)。[报告](../output/batch-44.md)与[报告核对](../work/review-batch-44.md)采用精确字节。

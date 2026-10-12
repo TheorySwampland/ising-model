@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第四十五批：原三角块电流比较与实际 Gram 费用（2026-10-12）
+
+[报告](output/batch-45.md) · [报告核对](work/review-batch-45.md) · [来源](input/batch45-source.json) · [第 44 批收据](input/batch44-publication-receipt.json)。原题仍 OPEN。
+
+- [TG 原分量比较](work/triangle-block-current-domination.md)覆盖边/三角形块图的任意实场及全部非负递增标记，保留原端点与重复根、完整来源和未经重新归一化的倾斜质量；单割点拼接无总图大小或块数费用。
+- 原实际 \(\mathcal L(t)=E_{\Pi_0}N_{C,D}(t)\le1\) 对所有有限 \(t\ge0\) 成立，保留同一输出与三次逆幂；不推每个 pair 质量或时间导数的符号。
+- 既有 DC 费用在原适配条件下获得实际加权 \(14/28/36\) 支付；判据是 \(g\Phi\) 对两分量分别递增。AC17/19 的固定标记得分/散度收缩随之有已付右端。
+- [完整非作者审查](work/review-triangle-block-current-domination.md)一票及[作者接收](input/batch45-tg-author-acceptance.md)已闭合；[诊断归档](input/batch45-tg-diagnostic-archive.json)只记录浮点选路，不充当证明。
+- 一般四点以上多连通块、moving \(H_C\)、完整梯度 trace 和原实际四阶相对上界仍未付；本批不新增原三维无限记录/尺度传递，也不撤回旧已证结果。
+
 ### 第四十四批：逐 pair 障碍与同族原实际四阶上界（2026-10-12）
 
 [报告](output/batch-44.md) · [报告核对](work/review-batch-44.md) · [来源](input/batch44-source.json) · [第 43 批收据](input/batch43-publication-receipt.json)。原题仍 OPEN。

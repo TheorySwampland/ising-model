@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十四批，2026-10-12
+## 当前接续记录：第四十五批，2026-10-12
+
+[报告](output/batch-45.md) · [报告核对](work/review-batch-45.md) · [来源](input/batch45-source.json) · [第 44 批真实收据](input/batch44-publication-receipt.json)。原题仍 OPEN，unit 和原始全部目标保持。
+
+[TG](work/triangle-block-current-domination.md)直接证明原 complete source-plus-vacuum 分量的非负递增标记比较，并给出保留全部 exterior partitions 的单割点拼接。结论覆盖任意有限边/三角形块图、任意有限块数与度数、原全非负来源、重复根和任意实场；未重新归一化原倾斜分量的子概率。
+
+在同一原 \(\Pi_0\)、同一实际输出和完整 \(p^{-3}\) 下，所有有限 \(t\ge0\) 有 \(\mathcal L(t)\le1\)。原 DC 的 \(14/28/36\) 初始费用由分别递增的 \(g\Phi\) 传到实际加权平均；适配和 \(\rho\le1\) 只用于这些数值常数。AC17/19 收缩在 \(0<t\rho<1/4\) 的完整证明范围内得到已付右端，完整梯度 trace 仍在。
+
+[完整独审](work/review-triangle-block-current-domination.md)提供一张 TG 非作者票，[作者全文接收](input/batch45-tg-author-acceptance.md)与报告核对不增票。此为原平均上界，不声明每个 \(N_{C,D}\le1\)、\(\mathcal L'\le0\) 或 MC9。一般四点以上二连通块、moving Hessian、三维增长多环图与原实际四阶相对上界仍未付，旧 fixed-\(R\) passage 与原下界保持。
+
+## 历史接续记录：第四十四批，2026-10-12
 
 [报告](output/batch-44.md) · [报告核对](work/review-batch-44.md) · [来源](input/batch44-source.json) · [第 43 批真实收据](input/batch43-publication-receipt.json)。原题仍 OPEN，unit 与原目标不变。
 
