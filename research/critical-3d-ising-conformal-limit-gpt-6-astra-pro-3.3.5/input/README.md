@@ -1,5 +1,15 @@
 # Input
 
+## 第四十四批来源与采用边界（2026-10-12）
+
+[batch44-source.json](batch44-source.json)绑定 CHD 五件、CHU 正文／当前 source-v2／freeze-v2／完整独审／作者全文接收、[CHU 历史原文](batch44-chu-source-history.json)及[第 43 批真实收据](batch43-publication-receipt.json)。[报告](../output/batch-44.md)与[报告核对](../work/review-batch-44.md)采用精确字节。
+
+CHD 作者 advance_actual_average、root 作者侧路线贡献；CHU 作者 root。review_source_defect 对两份完整候选分别独审 PASS，各一张新数学票；作者接收与报告接收零额外票。CHU 只应用精确旧 CA5，其 TP5 祖先按原链继承；root 新读完整 CA 413 LF／独审 278 LF，但 TP 正文只新读 1–100、TP 独审仅核身份，均不冒充新的 CA/TP 审票。
+
+CHU 数学正文仍为 156-LF author-v1。source-v2 仅修正作者已完整读取的命令范围记录，旧 source、旧 freeze 与 38-LF diff 的 UTF-8 原文及散列全部保留。两稿解析证明均不依赖数学程序、浮点或数值验证。后续原增标记平均、幅值／sign 添叶桥、其他 unit 与搜索支线不是本批前提。
+
+基线是第 43 批自有树 88597f8aadb82b6b0b7b7705ccb8c33ed5402eeb 的 672 项／666 blob。只新增本 unit 文件并改三份导航，保护 663 个旧非导航 blob、其他 13 个 unit 和共享内容；实际最新父树核对、非强制更新与全部 18 个变更逐字 raw 读回成功后才记录本批收据。
+
 ## 第四十三批来源与采用边界（2026-10-12）
 
 [batch43-source.json](batch43-source.json)绑定 FCM 的原样正文、source/freeze、完整独审、作者全文接收、历史诊断程序/首轮输出及[第 42 批真实收据](batch42-publication-receipt.json)。[报告](../output/batch-43.md)与[报告核对](../work/review-batch-43.md)按精确字节采用。

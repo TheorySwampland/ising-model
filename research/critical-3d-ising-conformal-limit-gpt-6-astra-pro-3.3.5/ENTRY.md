@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十三批，2026-10-12
+## 当前接续记录：第四十四批，2026-10-12
+
+[报告](output/batch-44.md) · [报告核对](work/review-batch-44.md) · [来源](input/batch44-source.json) · [第 43 批真实收据](input/batch43-publication-receipt.json)。原题仍 OPEN，unit 与原目标不变。
+
+[CHD](work/cyclic-hub-deletion-obstruction.md)证明：同一原全源、原速率 \(q_N=6/(3N+14)\) 的 hub–triangle 族，合法 singleton deletion 有 \(M_N\to0\) 而 \(\tau_N\to1/4\)；固定 \(0<t<1/4\) 的原 pair mass 极限 \(>1\)、原 pair self-score 极限 \(>0\)，否定仅用删除质量的逐分量支付。但指定坏 atom 的原 \(\Pi_0\) 权重及实际加权费用以 \((9/16)^N\) 衰减，不能当作原平均反例。
+
+[CHU](work/cyclic-hub-original-energy-compatibility.md)逐项应用旧 CA5，在这个完全相同的原模型上证明所有有限 \(t\ge0\) 的原实际四阶能量 \(\mathcal E_N(t;a)\le(1+6\sqrt t)^2T_{0,N}\)，统一于 \(N\) 与确定的 \(0\le a\le1\)，保留原 \(6V_N\)。显式潜在树保持 full posterior，却把删除物理 0 后的标记 \(B_{12}=q_N/6\) 变成 0；CHU8 精确记录删域 likelihood 的差，原 current marks 不自动转移。
+
+两稿各有[CHD 完整独审](work/review-cyclic-hub-deletion-obstruction.md)与[CHU 完整独审](work/review-cyclic-hub-original-energy-compatibility.md)，各一张新票及独立作者全文接收，报告接收不增票。CHU 正文 author-v1 未改，source-v2 只纠正读取范围的历史记录并原样归档旧件。一般原加权平均、moving Hessian 与三维增长多环图仍未付；以前 fixed-R passage 和原相对下界保持。
+
+## 历史接续记录：第四十三批，2026-10-12
 
 [报告](output/batch-43.md) · [报告核对](work/review-batch-43.md) · [来源](input/batch43-source.json) · [第 42 批真实发布收据](input/batch42-publication-receipt.json)。原题仍 OPEN，unit 和全部原目标保持。
 

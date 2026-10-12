@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第四十四批：逐 pair 障碍与同族原实际四阶上界（2026-10-12）
+
+[报告](output/batch-44.md) · [报告核对](work/review-batch-44.md) · [来源](input/batch44-source.json) · [第 43 批收据](input/batch43-publication-receipt.json)。原题仍 OPEN。
+
+- [CHD](work/cyclic-hub-deletion-obstruction.md)：原全观测 hub–triangle 族中，合法删除的质量趋零，而其矩阵费用和固定正时间 pair self-score 不趋零、pair mass 极限大于一。逐分量或固定 pair 的删除质量支付因此失败。
+- 原坏 atom 权重 \(\Pi_0(\mathcal A_N)\le(64/81)(9/16)^N\)，其实际似然与 self-score 加权贡献也指数小。该结果只处理指定 atom，不等于反驳或证明整个原平均。
+- [CHU](work/cyclic-hub-original-energy-compatibility.md)：同一原模型、原 \(q_N\)、全部有序重复观测与原 \(T_{0,N},6V_N\) 下，旧 CA5 给出所有有限 \(t\ge0\) 的 \(\mathcal E_N(t;a)\le(1+6\sqrt t)^2T_{0,N}\)，系数统一于 \(N\) 和确定的 \(0\le a\le1\)。
+- 完整物理 posterior 的潜在树表示不保持原删除操作：本例原 \(B_{12}=q_N/6\)，增广删除标记该项为零，删域 likelihood 差由 CHU8 明算。不得据此转移原 current/Gram。
+- [CHD 独审](work/review-cyclic-hub-deletion-obstruction.md)与[CHU 独审](work/review-cyclic-hub-original-energy-compatibility.md)各完成一张新票，作者接收均不增票。一般原平均、moving tensor、三维多环 block 和完整原题继续 OPEN；先前已支付成果保持。
+
 ### 第四十三批：含环块的实际正时间似然质量（2026-10-12）
 
 [报告](output/batch-43.md) · [报告核对](work/review-batch-43.md) · [来源](input/batch43-source.json) · [第 42 批收据](input/batch42-publication-receipt.json)。原题仍 OPEN。
