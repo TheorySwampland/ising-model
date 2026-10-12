@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 37 已发布于 [d665be75](https://github.com/ACACIA0047/ising-model/commit/d665be75d7188b289d07144250a713fbfd8f8a76)。[发布核对](msg/publication-batch-37.json)保存实际父提交 e723ef71、8 个文件共 194,811 字节的完整逐字与 Git blob 回读，以及其余十三个 unit 子树不变；一个并发提交的 8 个外部路径全部保留。首次 ref 更新遇到插件服务端 UNKNOWN 错误；重新读取 main、候选父提交和差异后，以同一候选和预期父提交重试一次成功，最终完整验证一致。可用插件未暴露缓存清理接口，没有改动认证或其他缓存。
+
 批次 36 已发布于 [a55f101d](https://github.com/ACACIA0047/ising-model/commit/a55f101d6bedfb2343391a50de0b8e6659af19f8)。[发布核对](msg/publication-batch-36.json)保存实际父提交 7eb25bf1、7 个文件共 183,523 字节的完整逐字与 Git blob 回读，以及其余十三个 unit 子树不变；从前一数学提交至实际父提交无并发增量。PM 全稿完整非作者 PASS 与作者实际全文接受均已保存，原始问题保持开放。
 
 批次 35 已发布于 [7eb25bf1](https://github.com/ACACIA0047/ising-model/commit/7eb25bf1a0a5a52027bb88ce7a51736962cd3374)。[发布核对](msg/publication-batch-35.json)保存实际父提交 3c981e22、9 个文件共 212,132 字节的完整逐字与 Git blob 回读，以及其余十三个 unit 子树不变；八个并发提交、144 个外部路径全部保留。完整非作者 PASS 与共同作者实际全文接受已保存，root 的个人收审继续如实 pending；临时接续没有代签或改写冻结形成记录。
@@ -48,9 +50,13 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十七批把完整奇簇匹配费用对标记数的二次预算改进为线性预算：对真正自由删边图、两个非负源及全部零质量奇簇，\(\mathbb E_Hm_A(f,g)\le\chi e^{2b}|A|F_{*,H}^fF_{*,H}^g\)。随机外部奇簇数的倒数和标记重数均在原概率下支付，常数不依赖删除集或其矩。在原真空标签与原高斯历史律下，全部 \(|\partial B|\le m_N=o(N)\) 扇区的匹配证书消失；这个标记数不是查询时钟，也不能由证书消失反推真实响应消失。完整匹配证书的宏观正平均仍未支付。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十八批为完整奇簇匹配证书支付高标记数的倒数预算，与前批线性预算合成双侧窗口：在原高斯历史与原真空标签联合律下，令 \(n_N=N^3/\Gamma_N\)，每一标签的 fresh FK 匹配均值受 \(\min\{a_0|\partial B|/n_N,b_0n_N/(|\partial B|+1)\}\) 控制。因此任何假设的宏观正匹配均值，都要求 \(|\partial B|\asymp n_N\) 的确定窗口承载正原概率；全部过低或过高标记数扇区的证书均消失。这里的 \(n_N\) 与 \(n_{\mathrm{eff}}\) 分别定义，常数界只控制 fresh 条件均值；正窗口质量及匹配均值本身仍未支付，结论不能反推真实响应消失。
 
-本批采用保持候选文件名和形成时序不变的 [PMB 主稿](work/linear-parity-matching-budget-candidate.md)、[完整独审](msg/review-linear-parity-matching-budget-candidate.md)、[作者形成与实际接受](msg/formation-linear-parity-matching-budget-candidate.md)、[报告](output/batch-37.md)和[来源账](input/batch-37-source-ledger.json)；另保存此前的 [LC 探索](work/exploration-low-parity-cost-after-batch-36.md)。PMB 全稿 PASS、必修 0、完整非作者票 1；LC 保持探索地位，未增加独审票。
+第三十八批保存 [PW 主稿](work/parity-window-matching-budget-batch-38.md)、[完整独审](msg/review-parity-window-matching-budget-batch-38.md)、[作者形成与实际接受](msg/formation-parity-window-matching-budget-batch-38.md)、[报告](output/batch-38.md)和[来源账](input/batch-38-source-ledger.json)。PW 全稿 PASS、必修 0、完整非作者票 1；审者曾是 NG 前件作者，该既有来源关系与本次未参与 PW 证明形成均已明确记录，没有增加任何前件审票。
+
+第三十七批把完整奇簇匹配费用对标记数的二次预算改进为线性预算：对真正自由删边图、两个非负源及全部零质量奇簇，\(\mathbb E_Hm_A(f,g)\le\chi e^{2b}|A|F_{*,H}^fF_{*,H}^g\)。随机外部奇簇数的倒数和标记重数均在原概率下支付，常数不依赖删除集或其矩。在原真空标签与原高斯历史律下，全部 \(|\partial B|\le m_N=o(N)\) 扇区的匹配证书消失；这个标记数不是查询时钟，也不能由证书消失反推真实响应消失。完整匹配证书的宏观正平均仍未支付。
+
+第三十七批采用保持候选文件名和形成时序不变的 [PMB 主稿](work/linear-parity-matching-budget-candidate.md)、[完整独审](msg/review-linear-parity-matching-budget-candidate.md)、[作者形成与实际接受](msg/formation-linear-parity-matching-budget-candidate.md)、[报告](output/batch-37.md)和[来源账](input/batch-37-source-ledger.json)；另保存此前的 [LC 探索](work/exploration-low-parity-cost-after-batch-36.md)。PMB 全稿 PASS、必修 0、完整非作者票 1；LC 保持探索地位，未增加独审票。
 
 第三十六批把真正全 K 删除图上的全部 parity-odd 簇纳入一个集体响应下界：保留零质量奇簇，以源质量的最小完美匹配计费，再按原 vacuum 在 K 上的实际边际平均，得到 \(0\le\mathcal M_K\le R_K\le L_K\le V\)。有限条件单调耦合和无限局部极限均已支付；这个证书也适用于原 history 权重下的真正 far 源。实际匹配费用的宏观正平均仍未证明，完整原题继续开放。
 
