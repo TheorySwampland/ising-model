@@ -1,0 +1,760 @@
+{
+  "actor": "/root/source_response_route",
+  "kind": "Complete independent CMU formula, continuous-prose and request coverage",
+  "assembled_utc": "2026-10-12T15:47:28.134012+00:00",
+  "main_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-qsr-original-pool-response-route/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+  "main_identity": {
+    "bytes": 23980,
+    "LF": 280,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+    "git_blob": "8db784d19087441bbf6d270010073eaace32a3c7"
+  },
+  "main_complete_read": [
+    1,
+    280
+  ],
+  "formulas": [
+    {
+      "tag": "CMU1",
+      "display_lines": [
+        14,
+        20
+      ],
+      "exact_display_text": "\\[\n w_R(z)=e^{-|z|_2^2/(2R^2)},\\quad W_R=\\sum_z w_R(z),\\quad\n F_R(z)=\\sum_yw_R(y)G(z-y),\\quad \\lambda_R=F_R(0),\\quad\n V_R=\\sum_{u,v}w_R(u)w_R(v)G(u-v),\\quad\n \\delta_R=\\frac{3V_R^2-\\langle M_{w_R}^4\\rangle}{2V_R^2}.\n \\tag{CMU1}\n\\]",
+      "complete_associated_main_range": [
+        13,
+        22
+      ],
+      "reviewer_check": "Original full Gaussian, original external V squared, homogeneous comparisons only; V/W is comparable to lambda and is not identified with it.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU2",
+      "display_lines": [
+        24,
+        30
+      ],
+      "exact_display_text": "\\[\n \\pi_R(a,b)=\\frac{w_R(a)w_R(b)G(a-b)}{V_R},\\qquad\n P_R=\\pi_R(a,b)\\pi_R(x,y)P^{a\\triangle b,\\varnothing},\\qquad\n \\xi_R=\\frac{g(a\\triangle b\\triangle x\\triangle y)}{G(a-b)G(x-y)}\\ge1,\n \\quad E_{P_R}\\xi_R=3-2\\delta_R\\le3.\n \\tag{CMU2}\n\\]",
+      "complete_associated_main_range": [
+        23,
+        32
+      ],
+      "reviewer_check": "Both ordered original pair priors retained. Summing xi yields 3-2 delta, not one; repeated physical labels and true later second residual are preserved.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU3",
+      "display_lines": [
+        34,
+        40
+      ],
+      "exact_display_text": "\\[\n Z_R=\\frac{W_{K_a\\cup K_b}}{\\lambda_R},\\qquad\n X_R=\\frac{W_E}{\\lambda_R},\\qquad\n \\mathscr D=\\sigma(a,b,x,y,n_1,n_2,\\beta),\\qquad\n \\mathscr H_{\\rm par}=\\sigma(\\bar\\beta,x,y),\\qquad p_{\\rm D}=\\tanh^2\\beta_c>0.\n \\tag{CMU3}\n\\]",
+      "complete_associated_main_range": [
+        33,
+        42
+      ],
+      "reviewer_check": "Complete positive total-current components retain positive even counts. Actual ordinary pool includes zero-query endpoints. W_E is positive; E need not be a subset of K_a.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU4",
+      "display_lines": [
+        44,
+        49
+      ],
+      "exact_display_text": "\\[\n \\rho_R=\\sum_Ca_C^2/V_R,\\quad d_R=\\sum_Cq_Ca_C^2/V_R,\\quad\n a_{*,R}=\\sup_C a_C^2/V_R,\\quad T_{4,R}=\\sum_Ca_C^4/V_R^2,\\quad\n \\upsilon_R=\\operatorname{Var}_{\\mathcal B_R}\\rho_R,\\qquad s_R=\\upsilon_R+\\delta_R.\n \\tag{CMU4}\n\\]",
+      "complete_associated_main_range": [
+        43,
+        49
+      ],
+      "reviewer_check": "Full colored-field definitions and original physical kernel checked. Its average holds all pre-color data and the realized pool fixed.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU5",
+      "display_lines": [
+        51,
+        57
+      ],
+      "exact_display_text": "\\[\n (\\overline P_R)_{q,\\Omega}=\\rho_R\\mathcal B_R,\\quad\n E_{\\mathcal B_R}\\rho_R=1,\\quad E_{\\mathcal B_R}\\rho_R^k\\le k!\\ (k\\ge1\\text{ integer}),\\quad\n E_{\\mathcal B_R}d_R^2=s_R,\\quad\n E_{\\mathcal B_R}T_{4,R}=\\tfrac32\\upsilon_R+\\delta_R\\le\\tfrac32s_R,\\quad 0\\le s_R\\le1.\n \\tag{CMU5}\n\\]",
+      "complete_associated_main_range": [
+        50,
+        59
+      ],
+      "reviewer_check": "Exact source-biased field marginal only. Factorial moments, full variance, d second moment and T4 budget checked from WPV; no full-current density identity.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU6",
+      "display_lines": [
+        63,
+        70
+      ],
+      "exact_display_text": "\\[\n G(z)\\le\n \\begin{cases}\n H_D\\lambda_RR^{-3/2}(1+|z|_\\infty)^{-3/2},&|z|_\\infty\\le R,\\\\\n H_D\\lambda_RR^{-3},&|z|_\\infty>R.\n \\end{cases}\n \\tag{CMU6}\n\\]",
+      "complete_associated_main_range": [
+        60,
+        71
+      ],
+      "reviewer_check": "The exact fixed IRM corridor envelope applies at every displacement including zero, with the original outside branch.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU7",
+      "display_lines": [
+        73,
+        78
+      ],
+      "exact_display_text": "\\[\n \\sup_{R\\in\\mathcal U_D}E_{P_R}(Z_R^p+X_R^p)<\\infty,\\qquad\n \\sup_{R\\in\\mathcal U_D}E_{P_R}\\xi_R^t<\\infty,\\qquad\n \\sup_{R\\in\\mathcal U_D}E_{\\overline P_R}[\\xi_R^aX_R^b\\rho_R^c]<\\infty.\n \\tag{CMU7}\n\\]",
+      "complete_associated_main_range": [
+        72,
+        80
+      ],
+      "reviewer_check": "All separately fixed root/pool moments, strict likelihood moments and nonnegative real mixed powers are paid on the same corridor by the following proofs and bounded-radius remainder.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU8",
+      "display_lines": [
+        82,
+        87
+      ],
+      "exact_display_text": "\\[\n \\mathcal T_N=E_N[M_{w_R}^1M_{w_R}^2M_{w_R1_E}^1M_{w_R1_E}^2],\\qquad\n \\mathcal J_R(j)=E_{P_R}\\frac{j_R\\mathcal T_N}{\\lambda_RV_RW_E},\\qquad\n m_R=E_{P_R}j_R\\le3.\n \\tag{CMU8}\n\\]",
+      "complete_associated_main_range": [
+        81,
+        89
+      ],
+      "reviewer_check": "Original coefficient with lambda V W_E denominator; pre-color 0<=j<=xi class and full-kernel positivity only after the whole physical average.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU9",
+      "display_lines": [
+        91,
+        97
+      ],
+      "exact_display_text": "\\[\n 0\\le\\mathcal J_R(j)\\le\n C_{D,\\kappa}\\,s_R^\\kappa\n       [1+\\log(A_\\kappa/s_R)]^{1-\\kappa}\n \\quad(R\\in\\mathcal U_D),\n \\tag{CMU9}\n\\]",
+      "complete_associated_main_range": [
+        90,
+        99
+      ],
+      "reviewer_check": "Finite-scale quantitative bound follows from same-measure Holder, real-p exponential cutoff and exact source bias, including zero s and strict kappa<1/2.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU10",
+      "display_lines": [
+        101,
+        108
+      ],
+      "exact_display_text": "\\[\n \\begin{split}\n 0&\\le m_R-Ej_R^{B,L}\\le C_{D,\\theta,n}(B^{-\\theta}+L^{-n}),\\\\\n 0&\\le\\mathcal J_R(j)-\\mathcal J_R(j^{B,L})\n       \\le C_{D,\\theta,n}(B^{-\\theta}+L^{-n}).\n \\end{split}\n \\tag{CMU10}\n\\]",
+      "complete_associated_main_range": [
+        100,
+        112
+      ],
+      "reviewer_check": "Original likelihood and original completed-pool cuts give nonnegative uniform mass/coefficient differences; no new stopping rule or order-uniform tail.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU11",
+      "display_lines": [
+        114,
+        119
+      ],
+      "exact_display_text": "\\[\n \\mathcal U_D\\cap[R_D,\\infty)\\subseteq\n \\mathcal H_{2^{\\gamma-3/2}H_D,\\gamma}\n \\quad\\text{for every separately fixed }\\gamma\\in(3/2,3).\n \\tag{CMU11}\n\\]",
+      "complete_associated_main_range": [
+        113,
+        121
+      ],
+      "reviewer_check": "u>=1/2 gives u^(3/2)<=2^(gamma-3/2)u^gamma. OPRM hypothesis is literally satisfied for each fixed strict gamma on the unchanged corridor.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU12",
+      "display_lines": [
+        123,
+        126
+      ],
+      "exact_display_text": "\\[\n p<p_*(\\gamma)=\\frac{2\\gamma}{2\\gamma-3}.\n \\tag{CMU12}\n\\]",
+      "complete_associated_main_range": [
+        122,
+        128
+      ],
+      "reviewer_check": "For any fixed finite p choose one gamma>3/2 with p below the strict OPRM threshold. Root union is bounded by the sum of the two original-law root masses.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU13",
+      "display_lines": [
+        130,
+        135
+      ],
+      "exact_display_text": "\\[\n p_{\\rm D}W_E\\le E[W_T\\mid\\mathscr H_{\\rm par}],\\qquad\n p_{\\rm D}^{p}E W_E^p\\le E W_T^p\\le E W_{K_a}^p\n \\quad(p\\ge1).\n \\tag{CMU13}\n\\]",
+      "complete_associated_main_range": [
+        129,
+        139
+      ],
+      "reviewer_check": "Original parity-conditioned genuine padding precedes conditional Jensen. T subset K_a, with p_D=tanh(beta_c)^2; no selected-padding independence.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU14",
+      "display_lines": [
+        141,
+        144
+      ],
+      "exact_display_text": "\\[\n \\chi_{\\lfloor\\varepsilon R\\rfloor}\\le C H_D\\lambda_R\\varepsilon^{3/2}.\n \\tag{CMU14}\n\\]",
+      "complete_associated_main_range": [
+        140,
+        146
+      ],
+      "reviewer_check": "Inner shell sum includes zero; fixed epsilon makes its mass at most half the homogeneous susceptibility lower bound, giving the annular lower bound.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU15",
+      "display_lines": [
+        148,
+        152
+      ],
+      "exact_display_text": "\\[\n q(m)\\ge c_D A_R,\\qquad q(m/2)\\le C_D A_R,\\qquad\n q(m/2)/q(m)\\le K_D<\\infty.\n \\tag{CMU15}\n\\]",
+      "complete_associated_main_range": [
+        147,
+        154
+      ],
+      "reviewer_check": "The positive even integer m and integer n have the stated order bounds for R>=8/epsilon. Upper and lower axial comparisons use the same original covariance.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU16",
+      "display_lines": [
+        156,
+        160
+      ],
+      "exact_display_text": "\\[\n G(z)\\ge c_D A_R e^{-C_D|z|_1/R}\n \\quad(z\\in\\mathbb Z^3,\\ R\\in\\mathcal U_D\\text{ sufficiently large}).\n \\tag{CMU16}\n\\]",
+      "complete_associated_main_range": [
+        155,
+        162
+      ],
+      "reviewer_check": "The adopted GRC/SUI axial log-convex secant and lower MMS give an exponential lower bound at every displacement. GRC's record theorem is not transplanted.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU17",
+      "display_lines": [
+        164,
+        168
+      ],
+      "exact_display_text": "\\[\n E_{P_R}U_1^t=V_R^{-2}\\sum_{a,b,x,y}\n w_aw_bw_xw_yG_{ax}^{t}G_{by}^{t}(G_{ab}G_{xy})^{1-t}.\n \\tag{CMU17}\n\\]",
+      "complete_associated_main_range": [
+        163,
+        168
+      ],
+      "reviewer_check": "Exact original two-pair sum keeps both denominator powers and V^-2. Repeated-label pairing and extended nonnegative sums are valid.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU18",
+      "display_lines": [
+        170,
+        175
+      ],
+      "exact_display_text": "\\[\n E_{P_R}U_1^t\\le C A_R^{-2(t-1)}V_R^{-2}J_{t,R}^2,\\qquad\n J_{t,R}=\\sum_{a,x}e^{-(|a|_2^2+|x|_2^2)/(4R^2)}G(a-x)^t\n          \\le C_{D,t}A_R^tR^6.\n \\tag{CMU18}\n\\]",
+      "complete_associated_main_range": [
+        169,
+        184
+      ],
+      "reviewer_check": "Negative powers are paid by the reconstructed lower bound; half-Gaussian absorption and square completion give both factors and strict t<2 shell integrability. All normalizer powers cancel.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU19",
+      "display_lines": [
+        187,
+        192
+      ],
+      "exact_display_text": "\\[\n 0\\le\\mathcal J_R(j)\\le\n E_{\\overline P_R}[j_RX_R(|d_R|+2a_{*,R})]\n \\le3E_{\\overline P_R}[\\xi_RX_R\\rho_R]<\\infty.\n \\tag{CMU19}\n\\]",
+      "complete_associated_main_range": [
+        185,
+        194
+      ],
+      "reviewer_check": "Absolute four-sign bound applied with all pre-color data fixed. Full-kernel positivity supplies the lower bound and paid mixed moments ensure finite integrability.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU20",
+      "display_lines": [
+        196,
+        201
+      ],
+      "exact_display_text": "\\[\n E_{\\mathcal B_R}[\\rho_R^{p+1}1_{\\{\\rho_R>L\\}}]\n \\le A_p e^{-L/4},\\qquad\n A_p=\\max\\{e,\\,2[4(p+1)/e]^{p+1}\\}.\n \\tag{CMU20}\n\\]",
+      "complete_associated_main_range": [
+        195,
+        203
+      ],
+      "reviewer_check": "Factorial moments imply E exp(rho/2)<=2. The real-p scalar maximum yields the displayed A_p and exponential tail at power p+1.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU21",
+      "display_lines": [
+        205,
+        209
+      ],
+      "exact_display_text": "\\[\n E_{\\overline P_R}|d_R|^p\\le s_RL^{p-1}+A_pe^{-L/4},\\qquad\n E_{\\overline P_R}a_{*,R}^p\\le\\tfrac32s_RL^{p-1}+A_pe^{-L/4}.\n \\tag{CMU21}\n\\]",
+      "complete_associated_main_range": [
+        204,
+        209
+      ],
+      "reviewer_check": "Exact rho bias retained. Low-rho terms use d^2 and a_*^2<=T4; complementary terms use the p+1 exponential tail with the 3/2 coefficient.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU22",
+      "display_lines": [
+        211,
+        215
+      ],
+      "exact_display_text": "\\[\n \\||d_R|+2a_{*,R}\\|_{L^p(\\overline P_R)}\n \\le C_p s_R^{1/p}[1+\\log(A_p/s_R)]^{1-1/p}.\n \\tag{CMU22}\n\\]",
+      "complete_associated_main_range": [
+        210,
+        218
+      ],
+      "reviewer_check": "L=4 log(A_p/s) is admissible and balances the remainder. Minkowski yields the stated logarithmic power; zero s is treated under both field laws.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU23",
+      "display_lines": [
+        221,
+        225
+      ],
+      "exact_display_text": "\\[\n E[j1_{\\{\\xi>B\\}}]\\le B^{-\\theta}E\\xi^{1+\\theta},\\qquad\n E[j1_{\\{X>L\\}}]\\le L^{-n}E[\\xi X^n].\n \\tag{CMU23}\n\\]",
+      "complete_associated_main_range": [
+        219,
+        225
+      ],
+      "reviewer_check": "Union bound and j<=xi retain exponents 1+theta<2 and finite n. Mass loss is uniform over the stated densities.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU24",
+      "display_lines": [
+        227,
+        234
+      ],
+      "exact_display_text": "\\[\n \\begin{split}\n \\mathcal J_R(j)-\\mathcal J_R(j^{B,L})\n &\\le3B^{-\\theta}E_{\\overline P_R}[\\xi^{1+\\theta}X\\rho]\n      +3L^{-n}E_{\\overline P_R}[\\xi X^{n+1}\\rho].\n \\end{split}\n \\tag{CMU24}\n\\]",
+      "complete_associated_main_range": [
+        226,
+        236
+      ],
+      "reviewer_check": "Each discarded coefficient uses full-kernel positivity and the two exact mixed moments xi^(1+theta) X rho and xi X^(n+1) rho.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU25",
+      "display_lines": [
+        238,
+        243
+      ],
+      "exact_display_text": "\\[\n j_{\\rm all}^{\\chi}=\\sum_kd_k\\gamma_k\\chi_k,\\qquad\n j_{\\rm all}^{\\min}=\\sum_kd_k\\gamma_k\\chi_k\\omega_k,\\qquad\n 0\\le j_{\\rm all}^{\\min}\\le j_{\\rm all}^{\\chi}\\le\\xi_R.\n \\tag{CMU25}\n\\]",
+      "complete_associated_main_range": [
+        237,
+        247
+      ],
+      "reviewer_check": "Actual whole-prior answered decrements telescope below xi. Auxiliary rate normalized then integrated; actual source, heavy answer, ordinary future and parity extension preserved.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU26",
+      "display_lines": [
+        249,
+        254
+      ],
+      "exact_display_text": "\\[\n \\liminf E j_{\\rm all}^{\\chi}\\ge m_*:=A_D^{-12}(2-\\log3)>0,\n \\qquad\n \\liminf E j_{\\rm all}^{\\min}\\ge m_*.\n \\tag{CMU26}\n\\]",
+      "complete_associated_main_range": [
+        248,
+        256
+      ],
+      "reviewer_check": "IRM whole-prior retained cost plus chi>=f yields m_*. LH no-hit loss is at most delta without bounded-sector K. Given collapse family only; fixed B,L chosen afterward.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    },
+    {
+      "tag": "CMU27",
+      "display_lines": [
+        258,
+        263
+      ],
+      "exact_display_text": "\\[\n 0\\le\\frac{\\mathcal J_R(j)}{m_R}\\le\n \\frac{C_{D,\\kappa}}{m_0}s_R^\\kappa\n      [1+\\log(A_\\kappa/s_R)]^{1-\\kappa}.\n \\tag{CMU27}\n\\]",
+      "complete_associated_main_range": [
+        257,
+        266
+      ],
+      "reviewer_check": "Normalization keeps 1/m and a specified positive mass bound. Positive limiting normalized coefficient and delta collapse imply positive liminf of the full variance, but do not prove either quantity positive.",
+      "result": "PASS within stated scope",
+      "required_changes": [],
+      "reviewer_repair": false
+    }
+  ],
+  "continuous_main_groups": [
+    {
+      "lines": [
+        1,
+        12
+      ],
+      "scope": "Title, exact source locators, author role, novelty statement, original critical model and OPEN boundary.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        13,
+        22
+      ],
+      "scope": "Original full Gaussian, original external V squared, homogeneous comparisons only; V/W is comparable to lambda and is not identified with it.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        23,
+        32
+      ],
+      "scope": "Both ordered original pair priors retained. Summing xi yields 3-2 delta, not one; repeated physical labels and true later second residual are preserved.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        33,
+        42
+      ],
+      "scope": "Complete positive total-current components retain positive even counts. Actual ordinary pool includes zero-query endpoints. W_E is positive; E need not be a subset of K_a.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        43,
+        49
+      ],
+      "scope": "Full colored-field definitions and original physical kernel checked. Its average holds all pre-color data and the realized pool fixed.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        50,
+        59
+      ],
+      "scope": "Exact source-biased field marginal only. Factorial moments, full variance, d second moment and T4 budget checked from WPV; no full-current density identity.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        60,
+        71
+      ],
+      "scope": "The exact fixed IRM corridor envelope applies at every displacement including zero, with the original outside branch.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        72,
+        80
+      ],
+      "scope": "All separately fixed root/pool moments, strict likelihood moments and nonnegative real mixed powers are paid on the same corridor by the following proofs and bounded-radius remainder.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        81,
+        89
+      ],
+      "scope": "Original coefficient with lambda V W_E denominator; pre-color 0<=j<=xi class and full-kernel positivity only after the whole physical average.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        90,
+        99
+      ],
+      "scope": "Finite-scale quantitative bound follows from same-measure Holder, real-p exponential cutoff and exact source bias, including zero s and strict kappa<1/2.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        100,
+        112
+      ],
+      "scope": "Original likelihood and original completed-pool cuts give nonnegative uniform mass/coefficient differences; no new stopping rule or order-uniform tail.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        113,
+        121
+      ],
+      "scope": "u>=1/2 gives u^(3/2)<=2^(gamma-3/2)u^gamma. OPRM hypothesis is literally satisfied for each fixed strict gamma on the unchanged corridor.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        122,
+        128
+      ],
+      "scope": "For any fixed finite p choose one gamma>3/2 with p below the strict OPRM threshold. Root union is bounded by the sum of the two original-law root masses.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        129,
+        139
+      ],
+      "scope": "Original parity-conditioned genuine padding precedes conditional Jensen. T subset K_a, with p_D=tanh(beta_c)^2; no selected-padding independence.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        140,
+        146
+      ],
+      "scope": "Inner shell sum includes zero; fixed epsilon makes its mass at most half the homogeneous susceptibility lower bound, giving the annular lower bound.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        147,
+        154
+      ],
+      "scope": "The positive even integer m and integer n have the stated order bounds for R>=8/epsilon. Upper and lower axial comparisons use the same original covariance.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        155,
+        162
+      ],
+      "scope": "The adopted GRC/SUI axial log-convex secant and lower MMS give an exponential lower bound at every displacement. GRC's record theorem is not transplanted.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        163,
+        168
+      ],
+      "scope": "Exact original two-pair sum keeps both denominator powers and V^-2. Repeated-label pairing and extended nonnegative sums are valid.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        169,
+        184
+      ],
+      "scope": "Negative powers are paid by the reconstructed lower bound; half-Gaussian absorption and square completion give both factors and strict t<2 shell integrability. All normalizer powers cancel.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        185,
+        194
+      ],
+      "scope": "Absolute four-sign bound applied with all pre-color data fixed. Full-kernel positivity supplies the lower bound and paid mixed moments ensure finite integrability.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        195,
+        203
+      ],
+      "scope": "Factorial moments imply E exp(rho/2)<=2. The real-p scalar maximum yields the displayed A_p and exponential tail at power p+1.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        204,
+        209
+      ],
+      "scope": "Exact rho bias retained. Low-rho terms use d^2 and a_*^2<=T4; complementary terms use the p+1 exponential tail with the 3/2 coefficient.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        210,
+        218
+      ],
+      "scope": "L=4 log(A_p/s) is admissible and balances the remainder. Minkowski yields the stated logarithmic power; zero s is treated under both field laws.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        219,
+        225
+      ],
+      "scope": "Union bound and j<=xi retain exponents 1+theta<2 and finite n. Mass loss is uniform over the stated densities.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        226,
+        236
+      ],
+      "scope": "Each discarded coefficient uses full-kernel positivity and the two exact mixed moments xi^(1+theta) X rho and xi X^(n+1) rho.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        237,
+        247
+      ],
+      "scope": "Actual whole-prior answered decrements telescope below xi. Auxiliary rate normalized then integrated; actual source, heavy answer, ordinary future and parity extension preserved.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        248,
+        256
+      ],
+      "scope": "IRM whole-prior retained cost plus chi>=f yields m_*. LH no-hit loss is at most delta without bounded-sector K. Given collapse family only; fixed B,L chosen afterward.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        257,
+        266
+      ],
+      "scope": "Normalization keeps 1/m and a specified positive mass bound. Positive limiting normalized coefficient and delta collapse imply positive liminf of the full variance, but do not prove either quantity positive.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        267,
+        274
+      ],
+      "scope": "All useful-scope and nonconclusion paragraphs, original observer, full versus smaller field, source/volume/full-Gaussian/real-corridor order.",
+      "result": "PASS"
+    },
+    {
+      "lines": [
+        275,
+        280
+      ],
+      "scope": "All attribution, withdrawn novelty, prior roles, source reading and execution boundaries; no candidate self-vote.",
+      "result": "PASS"
+    }
+  ],
+  "main_all_280_lines_exactly_once": true,
+  "complete_original_request_text": "# Complete independent review request: CMU-v1\n\nReview the entire main, all CMU1–27, every unnumbered proof, the source/role/execution records, actual cuts, limits and nonconclusions. The author is /root/main_frontier_audit; root provided question/coordination only. There is no predetermined verdict and no current independent vote. Request a new isolated author revision if necessary; do not edit a frozen object or silently repair the proof. Do not execute, import or source any received helper.\n\n1. **Original experiment and fields, CMU1–5.** Check both ordered priors, repetitions, actual complete currents, second residual source, original ordinary pool, unchanged physical kernel, full colored-field source bias and the exact meaning of its variance. Distinguish that marginal density from any density on the full current sample space.\n2. **Exact scale hypothesis, CMU6 and CMU11–12.** Verify the same unchanged fixed \\(D\\) corridor, the all-displacement onsite branch, embedding into OPRM's strict general exponent range, and the order of choosing fixed exponents versus varying real \\(R\\). In particular test whether all separately fixed moment orders really apply on one family, without a record-set intersection or endpoint theorem.\n3. **Actual pool moments, CMU7 and CMU13.** Check OPRM's original-P law and normalizer, actual queried padding, conditional Jensen, root versus union mass, and current/target/parity measurability. Do not replace queried-zero vertices by a new support or condition the original padding law on an arbitrary selected density.\n4. **Input likelihood, CMU14–18.** Reconstruct the inner susceptibility sum including zero, annular lower bound, integer rounding, axial secant and original homogeneous lower MMS. Check the exact GRC/ADC adopted contract and ensure its record theorem is not merely quoted outside its domain. Verify all original prior denominators, full Gaussian tails, diagonal marks, strict \\(t<2\\), and the bounded-radius remainder.\n5. **Same-measure mixed moments, CMU7 and CMU19.** Check every Hölder choice, including arbitrary fixed real nonnegative powers, zero exponents, dependence between marks/pool/field and the actual source-biased field moments. Verify the class \\(0\\le j\\le\\xi_R\\) is pre-color and that fixed-field sign indefiniteness is handled before the nonnegative kernel coefficient is used.\n6. **Uncapped quantitative coefficient, CMU9 and CMU20–22.** Check the factorial exponential bound, real-\\(p\\) maximum, cutoff, constants, \\(s=0\\), \\(s\\le1\\), the powers of the logarithm and the strict \\(\\kappa<1/2\\) range. This is a finite-scale inequality; a qualitative uniform-integrability statement does not replace its proof.\n7. **Two actual cuts, CMU10 and CMU23–24.** Verify the nonnegative difference of coefficient integrals, the union bound, both finite mixed moments, all exponents and uniformity over \\(j\\). Confirm that the fixed cut is the original likelihood and original pool, with neither a new stopping rule nor a source-law replacement.\n8. **Whole-prior IRM application, CMU25–26.** Check the actual answered decrements, \\(\\chi\\) and minimum-hit factors, normalized auxiliary rate, genuine future and actual initial all-prior law. Independently verify the whole-prior parity extension and LH no-hit remainder, rather than importing the bounded-sector \\(K\\) assertion. Check positive mass is conditional on a given original corridor-collapse family and that \\(B,L\\) can then be fixed.\n9. **Normalization and useful scope, CMU27 and section 7.** Keep \\(m\\) and \\(1/m\\), the original \\(\\lambda_R,V_R,\\alpha_R\\), and full versus small-field variance distinct. Determine whether the claimed necessary variance condition follows. Do not infer positive physical response from retained hit mass, QSR's decaying finite-scale lower bound, or a vanishing-mass normalized experiment; do not turn this coefficient bound into an optimal predictor upper bound.\n10. **Complete source, role, execution and novelty boundaries.** Read the actual source contract ranges and frozen identities. Reuse only your own prior complete reading; no source-author/root/old-review reading or metadata checks are inherited. Check the explicit three-component and generic-tail retractions, current author versus prior reviewer roles, no unhanded candidate contact, the unfrozen transport repair and all execution failures/recoveries. State all required findings and limitations; original problem OPEN.\n\nThe pure old locator was separately sent before the new main was handed to any prospective reviewer. Independent preparation, candidate exposure, review, author response and any publication must retain their actual separate timestamps.\n",
+  "requests": [
+    {
+      "number": 1,
+      "exact_request": "1. **Original experiment and fields, CMU1–5.** Check both ordered priors, repetitions, actual complete currents, second residual source, original ordinary pool, unchanged physical kernel, full colored-field source bias and the exact meaning of its variance. Distinguish that marginal density from any density on the full current sample space.",
+      "determination": "PASS: Section 2 of the complete review checks both ordered priors, repetitions, true residuals, actual ordinary pool, original physical kernel and full-field marginal-only source bias."
+    },
+    {
+      "number": 2,
+      "exact_request": "2. **Exact scale hypothesis, CMU6 and CMU11–12.** Verify the same unchanged fixed \\(D\\) corridor, the all-displacement onsite branch, embedding into OPRM's strict general exponent range, and the order of choosing fixed exponents versus varying real \\(R\\). In particular test whether all separately fixed moment orders really apply on one family, without a record-set intersection or endpoint theorem.",
+      "determination": "PASS: Section 3 checks the actual all-displacement envelope, strict fixed gamma choice, original-P OPRM normalization and same unchanged corridor for each fixed order."
+    },
+    {
+      "number": 3,
+      "exact_request": "3. **Actual pool moments, CMU7 and CMU13.** Check OPRM's original-P law and normalizer, actual queried padding, conditional Jensen, root versus union mass, and current/target/parity measurability. Do not replace queried-zero vertices by a new support or condition the original padding law on an arbitrary selected density.",
+      "determination": "PASS: Section 3 checks root versus union mass, original conditional queried padding and Jensen before selection. No arbitrary selected density is inserted into the conditional bit law."
+    },
+    {
+      "number": 4,
+      "exact_request": "4. **Input likelihood, CMU14–18.** Reconstruct the inner susceptibility sum including zero, annular lower bound, integer rounding, axial secant and original homogeneous lower MMS. Check the exact GRC/ADC adopted contract and ensure its record theorem is not merely quoted outside its domain. Verify all original prior denominators, full Gaussian tails, diagonal marks, strict \\(t<2\\), and the bounded-radius remainder.",
+      "determination": "PASS: Section 4 reconstructs shell and annular bounds, integer rounding, exact adopted axial contract, Gaussian absorption, both prior denominators, diagonals, strict t<2 and bounded radii."
+    },
+    {
+      "number": 5,
+      "exact_request": "5. **Same-measure mixed moments, CMU7 and CMU19.** Check every Hölder choice, including arbitrary fixed real nonnegative powers, zero exponents, dependence between marks/pool/field and the actual source-biased field moments. Verify the class \\(0\\le j\\le\\xi_R\\) is pre-color and that fixed-field sign indefiniteness is handled before the nonnegative kernel coefficient is used.",
+      "determination": "PASS: Sections 4-5 check real mixed powers, zero factors, reciprocal Holder slack and the same original joint law, with pre-color j and fixed-field sign indefiniteness retained."
+    },
+    {
+      "number": 6,
+      "exact_request": "6. **Uncapped quantitative coefficient, CMU9 and CMU20–22.** Check the factorial exponential bound, real-\\(p\\) maximum, cutoff, constants, \\(s=0\\), \\(s\\le1\\), the powers of the logarithm and the strict \\(\\kappa<1/2\\) range. This is a finite-scale inequality; a qualitative uniform-integrability statement does not replace its proof.",
+      "determination": "PASS: Section 5 checks the real-p maximum, factorial exponential budget, source-bias power, cutoff constants, zero s, s<=1, logarithmic exponents and strict kappa range."
+    },
+    {
+      "number": 7,
+      "exact_request": "7. **Two actual cuts, CMU10 and CMU23–24.** Verify the nonnegative difference of coefficient integrals, the union bound, both finite mixed moments, all exponents and uniformity over \\(j\\). Confirm that the fixed cut is the original likelihood and original pool, with neither a new stopping rule nor a source-law replacement.",
+      "determination": "PASS: Section 6 checks both nonnegative differences and the precise mixed moments paying original likelihood/pool cuts uniformly over j, without a new stop."
+    },
+    {
+      "number": 8,
+      "exact_request": "8. **Whole-prior IRM application, CMU25–26.** Check the actual answered decrements, \\(\\chi\\) and minimum-hit factors, normalized auxiliary rate, genuine future and actual initial all-prior law. Independently verify the whole-prior parity extension and LH no-hit remainder, rather than importing the bounded-sector \\(K\\) assertion. Check positive mass is conditional on a given original corridor-collapse family and that \\(B,L\\) can then be fixed.",
+      "determination": "PASS: Section 6 independently checks the whole-prior row, actual answered decrements, normalized minimum-hit rate, parity extension, genuine future and LH no-hit loss without bounded-sector K."
+    },
+    {
+      "number": 9,
+      "exact_request": "9. **Normalization and useful scope, CMU27 and section 7.** Keep \\(m\\) and \\(1/m\\), the original \\(\\lambda_R,V_R,\\alpha_R\\), and full versus small-field variance distinct. Determine whether the claimed necessary variance condition follows. Do not infer positive physical response from retained hit mass, QSR's decaying finite-scale lower bound, or a vanishing-mass normalized experiment; do not turn this coefficient bound into an optimal predictor upper bound.",
+      "determination": "PASS: Sections 6-7 keep m and 1/m, original units and observer; the claimed variance necessity follows, while positive physical response and optimal predictor upper bounds remain unpaid."
+    },
+    {
+      "number": 10,
+      "exact_request": "10. **Complete source, role, execution and novelty boundaries.** Read the actual source contract ranges and frozen identities. Reuse only your own prior complete reading; no source-author/root/old-review reading or metadata checks are inherited. Check the explicit three-component and generic-tail retractions, current author versus prior reviewer roles, no unhanded candidate contact, the unfrozen transport repair and all execution failures/recoveries. State all required findings and limitations; original problem OPEN.",
+      "determination": "PASS: Sections 8-9 and the source/execution ledgers cover all direct objects, exact own old reading, roles, withdrawn routes, author prefreeze repair and every current recovery. Original problem OPEN."
+    }
+  ],
+  "original_request_header_and_closing": "Read in full; candidate preparation and exposure sequence, no helper execution and no prefilled verdict respected.",
+  "verdict": "PASS within stated scope",
+  "required": 0,
+  "optional": 0,
+  "blocking": 0,
+  "unresolved": 0,
+  "repairs": 0,
+  "new_independent_CMU_votes": 1,
+  "new_ancestor_votes": 0,
+  "mathematical_programs": 0,
+  "literal_formula_extraction_is_metadata_only": true,
+  "original_problem": "OPEN"
+}

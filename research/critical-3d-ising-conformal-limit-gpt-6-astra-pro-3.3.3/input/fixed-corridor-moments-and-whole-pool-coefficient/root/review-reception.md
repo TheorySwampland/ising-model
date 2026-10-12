@@ -1,0 +1,44 @@
+# Root reception of CMU-v1's complete independent review
+
+Actor /root, Ising 3.3.3. This is complete review reception and direct provenance verification, not another mathematical review ticket or a proof contribution. The sole CMU new-proof author is /root/main_frontier_audit and the complete nonauthor reviewer is /root/source_response_route. The original problem remains OPEN.
+
+## Fixed objects and accepted disposition
+
+The complete review is 27,398 B / 120 LF, SHA256 ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c, blob 36ce62edaf3eb040ce1be08883498b68bfabc40c. Its review-freeze.json is 46,179 B / 1,097 LF, SHA256 cca7bbe6b03f1b0f924f0fb2642798943381bf845e42b60b1038d95b584619d5, blob e2a36705e5049e5f53493a2e4f780b241c2a48f4, frozen at 2026-10-12T15:54:26.235390+00:00. It has 106 direct bindings, 32 resident plus 74 external, and 33 resident files including freeze.
+
+The decision is PASS within stated scope, with required, optional, blocking, unresolved and reviewer-repair counts all zero. It adds one complete independent CMU vote and zero ancestor votes. The reviewed author main remains 23,980 B / 280 LF, SHA256 20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3; the author freeze remains 701239da61f62792c7fac5063afd94c59cdf39ca6e3fe23a2b484ff63866e2cd. The reviewer's separate pure-old preparation d12a688118d874cb39c930e2750213ecc8718821952ca1fc0d814cd36c3d8235 was frozen before candidate contact. Root's prior candidate/preparation reception records retain their own actual scopes and checks.
+
+## Complete actual reception
+
+Root read the full review at LF1–65 (f25273) and LF66–120 (052d5c), execution56 (deedec) and final-readback25 (f43f52). All fields of opening39 and failure41 were read. The formula/prose/request object was parsed from complete UTF-8 and every field actually read: all 27 literal display texts and reasons, 30 consecutive groups covering main LF1–280, all ten original requests, their determinations and the complete original request with its opening/closing.
+
+Root likewise parsed the complete source/object ledger and actually read every field of all 30 personal source records and all 67 author-object scopes, plus every nonarray scope/header field. The current complete versus selected mathematical rereads remain the reviewer's own: five full sources, six selected source ranges, and AGENTS30. Neither the 1,834 current source lines nor any earlier primary or author reading is counted as a new root read.
+
+For source-relation metadata, root read all 39 direct source/context member records, all seven supplied complete authority headers and all four evidence-member records. The 30 personal projections are preserved exactly inside the already fully read source ledger; root independently checked that equality and every canonical own-preparation record identity. The author-evidence projection received complete byte parsing, scalar headers and the first full record; all 23 selected records were checked equal to their exact old JSON pointers. Root does not claim a new complete semantic reading of that entire 787-LF projection or either large old author-scope file. No entire transitive authority binding set was rerun.
+
+Root read the complete final-verification object, including its category totals, seven exact old preparation members and ten own core-object identities. The earlier reception/source reports received exact bytes, necessary complete headers and structural result/count checks, rather than a claim to literal reading of their duplicated generated assertions. All 32 resident manifest records and the exact 33-file set were read or directly checked; the external 74-object union is exactly the 67 author objects plus seven selected own preparation objects. Every 17 received author copy matches its unchanged original. Received helpers were not executed, imported, sourced, adapted or inspected as program sources by root in this review reception.
+
+## Mathematical scope carried forward
+
+CMU pays the moment hypotheses on the same fixed IRM corridor. The 3/2 envelope literally implies each separately fixed strict OPRM exponent hypothesis after paying its fixed constant. Choosing the exponent before the scale supplies every fixed finite original-P root moment. Genuine queried padding and conditional Jensen then supply the actual ordinary-pool moments, including zero-query vertices. There is no new independent padding and no intersection of unrelated scale families.
+
+The input likelihood estimate reconstructs the annular/axial lower bound in the original homogeneous state from the exact GRC/SUI/ADC contract. The proof retains lattice rounding, diagonal marks, both ordered prior denominators, full Gaussian tails, the bounded-radius remainder, and the strict order below two. This does not promote the reviewer's bounded primary access to an entire ADC reading or provide a deleted-domain theorem.
+
+The resulting mixed moments apply under the same source-biased joint law. They support a finite-scale bound for the particular whole-pool coefficient over every pre-color density 0 <= j <= xi, with the original lambda V W_E denominator and strict 0 < kappa < 1/2 logarithmic modulus. Its zero endpoint is paid. Full-kernel positivity is used only after the entire physical average at fixed original pre-color data; fixed-field sign indefiniteness is not discarded. This coefficient estimate is not an upper bound on the optimal nonlinear Gaussian predictor.
+
+Both actual likelihood and pool cuts have uniform mass and coefficient losses in the displayed finite orders. In the application, true whole-prior answered decrements, particular parity measurability and LH's normalized no-hit loss supply the conditional positive retained mass without a bounded-sector K. This remains conditional on a given original fixed-corridor family with deficit collapse. The normalization keeps m and 1/m. A positive limiting normalized coefficient would force full colored-variance noncollapse under the stated hypotheses, but CMU itself pays no positive coefficient or full-variance floor.
+
+The QSR finite-scale floor, positive retained hit mass and positive native physical response remain distinct. The current whole-pool theorem preserves both ordered priors, repeated labels, genuine second residual, true integer history, ordinary completion, original physical kernel and Gaussian observer. Neither an overlap variance nor a latent full field becomes the actual observed pool. The original fixed-amplitude/pure-power, every-real-mesh, unique non-Gaussian S-prime law and finite conformal conclusion remain unproved.
+
+The author's two novelty withdrawals remain: BCO already contains the multipoint color mechanism; RGT/PRT already contain the generic moment-to-tail mechanism. CMU's accepted addition is the stated fixed-corridor hypothesis payment and same-law consequences. All earlier CFK/SSG/MPC/PPD/WPV, OPRM/GRC, LH/RPF roles are retained; same actor labels across historical units do not transfer authorship or votes.
+
+## Actual root verification and next gate
+
+Root newly wrote verify_review_metadata.py, fully read its actual file in 2dd2c5, then ran its sole UV invocation f80c79. It completed at 2026-10-12T16:02:21.795554+00:00 with 549 direct metadata checks and zero differences. The report is 704,021 B / 15,823 LF, SHA256 1d9de83cc4fd728288ec957fff59fee7783c7252a0179317c699b33396418660, blob a05ba428b3d45cdee9491e2330adc343924ac227. Root parsed the full report and read its complete nonduplicate header, all-success structural result and empty differences. It records 109 exact observed identities; these counts are not mathematical tests or inherited reviewer executions.
+
+The check covers all 106 review bindings, exact resident/author/copy sets, 27 exact display relations and full textual coverage, all 30 canonical own-preparation source relationships, 67 author scopes, the seven direct authorities and 43 selected source/evidence-member relations, and exact equality of 23 bounded author evidence projections. The reviewer's older 300 and final308 checks remain attributed to that reviewer and overlap in scope.
+
+Current root review-reception command failures, UV failures and display clips are zero. The reviewer's two recovered outer clips, one prefreeze wording refinement, earlier preparation incidents and the author's prefreeze repairs/incident history remain separately attributed. Root executed no mathematical program or received helper, changed no frozen object and made no remote write in this reception. Unknown old background activity is not declared stopped.
+
+The complete review is ready for the sole author's actual response after its current BPT candidate reaches its natural freeze. No author response, new candidate repair, publication mapping or remote commit is prefilled. Root's proof, repair and additional independent-vote counts are zero.
+

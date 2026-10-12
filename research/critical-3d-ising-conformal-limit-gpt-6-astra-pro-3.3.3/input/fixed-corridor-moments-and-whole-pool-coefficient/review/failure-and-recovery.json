@@ -1,0 +1,41 @@
+{
+  "actor": "/root/source_response_route",
+  "phase": "CMU complete independent review only",
+  "current_display_clips": 2,
+  "incidents": [
+    {
+      "id": "C1",
+      "kind": "outer aggregate display clipping",
+      "reported_original_tokens": 10017,
+      "nested_results": ["c50f0d", "44cfed"],
+      "affected_needed_text": "LH line 205; 17 visible omitted tokens",
+      "recovery": "ac7565: complete LH lines 191-209",
+      "unaffected_scope": "RPF main 1-155 was fully visible in its nested original result",
+      "needed_ranges_fully_recovered": true,
+      "source_or_candidate_modified": false,
+      "mathematical_repair": false
+    },
+    {
+      "id": "C2",
+      "kind": "outer aggregate metadata display clipping",
+      "reported_original_tokens": 11335,
+      "original_call_ranges": ["source-relation-verification.json:1217-1540", "source-relation-verification.json:1541-1860", "candidate-reception-verification.json:1-110"],
+      "visible_nested_results": ["6d940e", "cb15b3"],
+      "recovery": ["e4d41f: complete source relation 1217-1540", "d4d5ce: complete source relation 1541-1860"],
+      "unaffected_scope": "candidate reception header 1-110 fully visible in cb15b3",
+      "needed_ranges_fully_recovered": true,
+      "source_or_candidate_modified": false,
+      "mathematical_repair": false
+    }
+  ],
+  "current_command_failures": 0,
+  "current_pretool_js_parse_failures": 0,
+  "current_remote_access_failures": 0,
+  "candidate_proof_repairs": 0,
+  "own_review_prefreeze_wording_refinements": 1,
+  "old_preparation_incidents_not_current": "2 display clips and 1 pre-tool JavaScript parse failure, already frozen separately",
+  "author_incidents_not_current": "All seven entries in the author role/execution ledger were read; no author incident is inherited as reviewer execution",
+  "math_programs": 0,
+  "received_helper_execution_import_source_or_adaptation": 0,
+  "unresolved_failures": 0
+}

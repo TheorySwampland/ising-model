@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## CMU 接续：固定走廊原矩与完整同池系数
+
+完整接收280 LF/27式、全部未编号论证、整篇独审及作者接受。IRM输入包络在原同走廊支付OPRM/GRC的实际矩假设，保持两原先验、真实整数/物理核与实际池；0≤j≤ξ无需固定逐点cap即可控制全池系数和固定似然/池截断。κ<1/2、固定D及各固定阶、实际m归一化保留。正响应/色场方差下界与原共形目标仍缺，0候选修补，原题OPEN。[报告](output/continuation-fixed-corridor-moments-and-whole-pool-coefficient-2026-10-12.md) · [完整包](input/fixed-corridor-moments-and-whole-pool-coefficient/index.md)。
+
 ## FEP 接续：最近邻强制性与原物理源投影
 
 完整接收337 LF/28式、全部未编号论证、整篇独审及作者接受。81诱导匹配支付原最近邻方差下界及有限噪声比；物理方差、共同 q 缺口、H 响应与 TV 界保留同一原两先验/整数/物理核和尺度族。噪声比无需消失的条件物理分离结论不证明正热比，不替代终端池高斯观察。独立11/13读数附注保留，0候选修补；原题 OPEN。[报告](output/continuation-finite-energy-coercivity-and-physical-source-projection-2026-10-12.md) · [完整包](input/finite-energy-coercivity-and-physical-source-projection/index.md)。
