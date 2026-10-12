@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-11 UTC, after review of the nineteenth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twentieth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,20 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twentieth batch](batch-20.md) resumes the saved unit after a [read-only fourteen-unit intake](../input/batch20-intake.md) at main `7ba29d5ef91d706ed84c3a845880e4b312dd9a67`. No predecessor uncommitted state was inherited. The original problem remains open.
+
+* [FC](../work/batch20-finite-magnetic-certificate.md), FC1–20: the reciprocal magnetic certificate recovers relative fraction tending to one from an ordered comparator when \(\epsilon=o(\sqrt\delta)\). For the original full source, a finite grid determined only by \(q_R=C_R/W_R^2\) works under the boundary bracket \(q_R^{3/4}\). The common grid also works uniformly on ordinary variance-retaining domains, using \(D_S=r^2\delta_S\) and the unchanged physical \(u/\sqrt{C_R}\). No radius growth or positive deficit floor is obtained.
+* [CB](../work/batch20-certificate-sharpness.md), CB1–12: a heavy independent spin and a bath of fixed-coupling Ising pairs give \(\epsilon/\sqrt\delta\to1\) while every positive-field certificate has vanishing relative size. The general finite-class threshold is sharp in order. The physical law, positive source weights and all-field proof are explicit; the original cubic and NB-specific scopes remain open.
+* [IW](../work/batch20-inverse-loss-window.md), IW1–33: preserve the homogeneous field, exact two-current source law and original \(C_R\). Raw fourth ordering gives \(\epsilon_R(s)\le\delta_R\); the full row obeys an explicit inverse-fourth lower requirement and a stronger conditional low-loss-tail estimate. The automatic thermal window \(\tau_R=O(h_R)\) and bounded \(\delta_Ru_R^4\) budget force \(J_R/u_R\to\infty\), so this particular combination cannot close an upper response. A true subcritical fourth-error suppression, a broader paid nonlinear thermal transfer, or stronger use of the actual homogeneous normalizer is needed.
+
+The [FC/CB review](../msg/batch20-review-finite-certificate.md) and [IW review](../msg/batch20-review-inverse-loss.md) bind the final complete manuscripts. Development and independent review roles are explicitly separated. The 48 [exact rational checks](../check/batch20-certificate-check.json) calibrate the finite example; no numerical fit underwrites a critical theorem.
+
+Immediate research questions are the actual complete-component joint membership/thickness, the homogeneous-field loss outside the Gaussian observation source, and whether any correctly scoped correlation-capacity estimate can control actual deletion loss. These are questions, not adopted lemmas. Keep \(F_R=D_R\mathbb P^\chi(r<\rho)\) with \(D_R=\chi_\beta/\lambda_R\ge1/s\); discarding that factor or substituting FK/current laws changes the required estimate. A mere fixed positive large-loss probability does not pay IW21 in a shrinking thermal window.
+
+The earlier conjecture \(\widehat M-M\le h(\widehat C-C)\) remains unproved and is not used by FC. General higher-Ursell monotonicity and positive-field bond monotonicity of truncated correlations remain outside the adopted scope. The original fixed-power/full-law/conformal obligations are unchanged.
+
+### Historical strongest interface after B19
 
 The [nineteenth batch](batch-19.md) has three complete frozen manuscript/review pairs, all nonparticipant PASS without author-text amendment. Its [interface audit](../msg/batch19-interface-audit.md), [direction/intake](../msg/batch19-direction-and-intake.md), [complete coordinator acceptance](../input/batch19-root-review-acceptance.json) and [limited synthesis reader](../msg/batch19-integration-reader-note.md) retain separate mathematical and integration roles.
 

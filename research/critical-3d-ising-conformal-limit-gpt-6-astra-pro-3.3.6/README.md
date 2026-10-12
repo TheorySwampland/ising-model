@@ -8,6 +8,20 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twentieth batch](output/batch-20.md) follows a read-only survey of all fourteen units at current remote main. Its three complete mathematical manuscripts have separate nonauthor reviews with the stated source boundaries.
+
+[FC](work/batch20-finite-magnetic-certificate.md) proves that an ordered finite magnetic comparator with relative variance excess \(\epsilon=o(\sqrt\delta)\) recovers asymptotically all of the original fourth deficit through the reciprocal-response certificate. The full Gaussian source admits a predetermined finite field grid under the relaxed boundary bracket \(q_R^{3/4}\); the same grid works uniformly on every ordinary free domain retaining a fixed variance fraction, with the physical normalization unchanged. All original site fields tend to zero. A boundary-radius rate and a positive Binder floor remain open.
+
+[CB](work/batch20-certificate-sharpness.md) shows the universal order boundary using a genuine finite Ising family with fixed added pair couplings: \(\epsilon/\sqrt\delta\to1\), while the best certificate over every positive field captures a vanishing fraction of \(\delta\). This concerns the general ordered finite class, with its precise scope limitations.
+
+[IW](work/batch20-inverse-loss-window.md) combines the actual full-normalizer current law with raw fourth-remainder ordering. It gives an explicit inverse-loss lower requirement, a larger-field low-loss-tail criterion, and the obstruction to combining \(\tau=O(h)\), a bounded critical quartic budget, and a bounded inverse-loss response certificate. Thin-path support does not turn endpoint escape into macroscopic deletion loss. The required actual row/tail upper estimate remains unproved.
+
+The [intake](input/batch20-intake.md), [FC/CB review](msg/batch20-review-finite-certificate.md), [IW review](msg/batch20-review-inverse-loss.md), and [exact finite calibration](check/batch20-certificate-check.json) retain the proof, normalization and verification boundaries. The full original problem is still open.
+
+### Retained nineteenth-batch interface
+
+The following checkpoint is historical. B20 improves its finite response accuracy and specifies a new actual source-loss window; the original-model gaps retain their stated scope.
+
 The [nineteenth batch](output/batch-19.md) adds three complete frozen manuscripts, each accepted by a complete nonparticipant PASS review without author-text amendment.
 
 [NB](work/batch19-native-nonlinear-response.md) supplies a quantitative native response comparison. A free exterior sign retains the complete Gaussian tail and gives \(0\le\Delta C\le(A_D+T_D)^2\) and \(0\le\widehat M-M\le h\Delta C e^{\widehat C h^2/2}\). At the original amplitude \(u/\sqrt{C_R}\), an explicit finite boundary budget recovers every fixed proportion below \(1/(1+u^2/2)\) of the actual deficit, uniformly on all ordinary native domains retaining a fixed fraction of \(C_R\). No effective radius growth or positive Binder floor is supplied.
