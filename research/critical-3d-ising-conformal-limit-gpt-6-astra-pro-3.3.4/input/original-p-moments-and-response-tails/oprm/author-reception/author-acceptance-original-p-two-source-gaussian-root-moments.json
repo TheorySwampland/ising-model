@@ -1,0 +1,831 @@
+{
+  "schema": "Ising-3.3.4-OPRM-author-reception-v1",
+  "unit": "Ising 3.3.4",
+  "candidate": "OPRM-v1",
+  "receiving_author": "/root/explore_occupation",
+  "other_author": "/root",
+  "independent_reviewer": "/root/frontier_review",
+  "stage": "AUTHOR_RECEPTION_AFTER_COMPLETE_NONAUTHOR_REVIEW",
+  "decision": "Accept the exact final complete review, source ledger and freeze in their stated scope, with no author repair or alteration of any frozen object.",
+  "new_independent_review_votes_from_this_reception": 0,
+  "existing_OPRM_complete_nonauthor_votes_acknowledged": 1,
+  "new_ancestor_votes": 0,
+  "mandatory_findings": 0,
+  "optional_findings": 0,
+  "blockers": 0,
+  "author_repairs": 0,
+  "original_problem": "OPEN",
+  "actual_reading": {
+    "first_actual_final_review_body_exposure_utc": "2026-10-12 06:19:03 UTC",
+    "review_full_read": {
+      "physical_LF": 211,
+      "ranges": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          211
+        ]
+      ],
+      "completed_by_observed_utc": "2026-10-12 06:19:08 UTC"
+    },
+    "review_source_ledger_full_read": {
+      "physical_LF": 1086,
+      "ranges": [
+        [
+          1,
+          360
+        ],
+        [
+          361,
+          730
+        ],
+        [
+          731,
+          1086
+        ]
+      ],
+      "completed_by_observed_utc": "2026-10-12 06:19:33 UTC"
+    },
+    "review_freeze_full_read": {
+      "physical_LF": 422,
+      "ranges": [
+        [
+          1,
+          422
+        ]
+      ],
+      "completed_by_observed_utc": "2026-10-12 06:19:42 UTC"
+    },
+    "all_three_fresh_complete_personal_reads": true,
+    "fresh_underlying_mathematical_source_body_reads_in_reception": 0,
+    "retained_personal_author_source_reading": "This same author had personally read the six exact CET/GM/GRC main/review objects completely during OPRM formation, as recorded in the immutable author ledger. This reception does not relabel that old read as fresh or inherit the independent reviewer's reading.",
+    "parent_or_reviewer_reading_not_inherited": true,
+    "first_metadata_guards_completed_by_utc": "2026-10-12 06:20:38 UTC",
+    "clock_note": "These are observed tool clocks or enclosing completion bounds. The later self-read and freeze times of this reception are recorded only after those actions."
+  },
+  "role_and_temporal_boundary": {
+    "original_OPRM_role": "Joint author with root, not an independent reviewer of OPRM.",
+    "actual_review_scope_accepted": "One complete nonauthor OPRM-v1 review by frontier_review, all 32 numbered formulas and every unnumbered proof, definition, source/role statement, limit and qualification; no author revision cycle.",
+    "RGT_role": "The receiving author separately completed the RGT independent review before this OPRM author-reception stage.",
+    "RGT_preservation": "RGT review three objects were frozen at the observed 06:16:57 UTC clock and their freeze readback completed by 06:17:11. They remain unchanged. RGT2 remained an explicit hypothesis; this later author reception is not backfilled into that review.",
+    "first_OPRM_final_disposition_notice": "Frontier's final PASS/identity notification was received after the RGT freeze creation tool returned and before this new reception body-reading stage; no OPRM final review body was read until 06:19:03 UTC.",
+    "forbidden_parallel_draft": "The root-moment-response-synthesis draft has not been opened, copied, read, edited or used, and this author has not formed its proof.",
+    "source_roles": "GM/CET/GRC and their prior authors/reviewers keep their exact source roles; a historical source actor named root is not automatically current root.",
+    "no_new_votes_from_author_reception": true
+  },
+  "responses_to_all_numbered_conclusions": [
+    {
+      "label": "OPRM1",
+      "response": "Accepted: the same homogeneous critical free state and complete Gaussian source/normalizers are the theorem's objects; fixed-R nonnegative sums remain finite."
+    },
+    {
+      "label": "OPRM2",
+      "response": "Accepted: the homogeneous row and Gaussian comparisons, including lambda>=1 from the diagonal, are retained; no random-deletion version is asserted."
+    },
+    {
+      "label": "OPRM3",
+      "response": "Accepted: ordered original pi_R is a probability, with physical coincidences and positive V retained."
+    },
+    {
+      "label": "OPRM4",
+      "response": "Accepted: the independent target pair remains a mark; conditional currents are sourced by a triangle b and vacuum, not proper Q."
+    },
+    {
+      "label": "OPRM5",
+      "response": "Accepted: complete positive integer-count support, singleton roots and the distinction between the double-counted root sum and root union are preserved."
+    },
+    {
+      "label": "OPRM6",
+      "response": "Accepted: A and gamma are fixed and the full envelope includes every displacement and outer tail; the theorem does not assert nonemptiness of an arbitrary assumed family."
+    },
+    {
+      "label": "OPRM7",
+      "response": "Accepted: the stated positive h/beta and fixed odd-n exponents are retained with strict gamma>3/2; no endpoint extension."
+    },
+    {
+      "label": "OPRM8",
+      "response": "Accepted: original-prior one/two-hit integration gives the displayed 1,2,2,8 low-moment constants; double roots need not be assumed connected."
+    },
+    {
+      "label": "OPRM9",
+      "response": "Accepted: the single/double-root second-moment tails use the paid near/separated estimates and diagonal absorption; no independence of root components."
+    },
+    {
+      "label": "OPRM10",
+      "response": "Accepted: each fixed p below the strict threshold is paid with a fixed odd order; no uniform-in-order constant or endpoint moment is claimed."
+    },
+    {
+      "label": "OPRM11",
+      "response": "Accepted: finite undivided switching includes empty, infeasible and coincident physical-source sectors; only the needed one-sided critical upper passage is used."
+    },
+    {
+      "label": "OPRM12",
+      "response": "Accepted: the exact GM6 fixed-physical-source two-hit upper bound is used with all coincidences; no IIC law replaces original P."
+    },
+    {
+      "label": "OPRM13",
+      "response": "Accepted: the prior cancels exactly one G_ab and retains absolute observer coordinates and the displayed V denominator."
+    },
+    {
+      "label": "OPRM14",
+      "response": "Accepted: deterministic nonnegative sums, the row bound and ordered a/b symmetry pay the low moments; no component-independence premise."
+    },
+    {
+      "label": "OPRM15",
+      "response": "Accepted: exact diagonal and distinct-near pairs are separated, with D_a<=M_a samplewise."
+    },
+    {
+      "label": "OPRM16",
+      "response": "Accepted: Gaussian overlap and shells yield the stated near cost; when epsilon R<1 the distinct-near sum is genuinely empty."
+    },
+    {
+      "label": "OPRM17",
+      "response": "Accepted: inside, sublattice-scale and complete outer Gaussian regions are all paid by the truncated bubble cost; no untruncated R-uniform bubble bound follows."
+    },
+    {
+      "label": "OPRM18",
+      "response": "Accepted: separated observers belong to the actual complete generating-root component, with source coincidences still allowed."
+    },
+    {
+      "label": "OPRM19",
+      "response": "Accepted: the two even-spin factors each have n+1 formal slots and the only source denominator is the original V; the target pair is integrated out only for this target-independent observable."
+    },
+    {
+      "label": "OPRM20",
+      "response": "Accepted: the finite masked matrix is symmetric and entrywise nonnegative; positive semidefiniteness is not assumed."
+    },
+    {
+      "label": "OPRM21",
+      "response": "Accepted: the weighted row argument controls absolute real eigenvalues and only even traces are used, with nonnegative finite-observer limits."
+    },
+    {
+      "label": "OPRM22",
+      "response": "Accepted: one open path supplies exactly V times its lambda cost, while even cycles retain all formal Gaussian weights; coincident positions do not merge formal slots."
+    },
+    {
+      "label": "OPRM23",
+      "response": "Accepted: the finite pairing count, maximum cycle count and one V cancellation give the original-P separated-moment bound; this is not a renamed Q moment."
+    },
+    {
+      "label": "OPRM24",
+      "response": "Accepted: the bad-pair union bound is samplewise in the actual random component; no product of independent mean costs is inserted."
+    },
+    {
+      "label": "OPRM25",
+      "response": "Accepted: absorption precedes division on the positive large-mass event and expectation, avoiding circular use of the desired high moment."
+    },
+    {
+      "label": "OPRM26",
+      "response": "Accepted: the deterministic epsilon(L) choice balances the paid terms, and the sublattice-scale cases were already covered."
+    },
+    {
+      "label": "OPRM27",
+      "response": "Accepted: the nonnegative Tonelli identity uses separately paid low/high thresholds and a strict tail exponent; no endpoint integral is asserted finite."
+    },
+    {
+      "label": "OPRM28",
+      "response": "Accepted: the original GRC selector keeps j>=1, comparison against every i from 0 to j-1, strict records and half-open dyadic intervals."
+    },
+    {
+      "label": "OPRM29",
+      "response": "Accepted: upper logarithmic density and the complete envelope are on the same GRC family; no separately selected-family intersection."
+    },
+    {
+      "label": "OPRM30",
+      "response": "Accepted: positive lower logarithmic density is asserted only in its eta<4/3 range; it is not interchanged with upper density."
+    },
+    {
+      "label": "OPRM31",
+      "response": "Accepted: the new original-P result is applied to the GRC envelope with the stated fixed-order/family quantifiers; no Q-root renaming or one-family-all-orders theorem."
+    },
+    {
+      "label": "OPRM32",
+      "response": "Accepted: the joint likelihood/root moment is ordinary generalized Holder on the same original four-mark probability, retaining fixed strict input exponents, zero-index conventions and slack; no conditional-history or independence theorem."
+    }
+  ],
+  "responses_to_unnumbered_review_sections": [
+    {
+      "section": "Review sections 1-2: identity, independent role, direct sources and raw bindings",
+      "response": "Accepted. The final independent reviewer is a noncontributor to OPRM and the exact 372/595/201-LF author package is bound. Reading the review does not transfer its fresh source reading or create ancestor votes. Literal CET/GRC prefixes and the no-prefix GM binding are rechecked as bytes in this reception."
+    },
+    {
+      "section": "Review section 4: original P, whole root components and low moments",
+      "response": "Accepted. Positive even counts and singletons remain; Gaussian absolute positions and the generating/target roles remain. The summed/double-counted roots and the union are not conflated."
+    },
+    {
+      "section": "Review section 5: finite switching and critical passage",
+      "response": "Accepted. Finite source/observer positions and finite connection witnesses precede the outer-volume and increasing-witness limits; then nonnegative finite-source/observer truncations restore full Gaussian sums. No full-component or full-array TV and no finite-component assumption."
+    },
+    {
+      "section": "Review section 6: distinct-near, diagonal and Gaussian tails",
+      "response": "Accepted. Exact diagonal absorption is separate from distinct-near cost, and all epsilon R regimes and the outer Gaussian tail remain in the theorem's constants."
+    },
+    {
+      "section": "Review section 7: formal paths and cycles",
+      "response": "Accepted. There is exactly one formal a-b path, the other components are even cycles, and the source prior's V is canceled only after its path contraction. Repeated physical labels keep separate formal source/observer weights."
+    },
+    {
+      "section": "Review section 8: absorption and strict moments",
+      "response": "Accepted. Only already-paid costs enter the large-mass estimate; low thresholds are paid by the all-real second moment. Order, exponent and envelope parameters are fixed before R varies."
+    },
+    {
+      "section": "Review section 9: density quantifiers, example and joint bound",
+      "response": "Accepted. Upper and lower logarithmic density have their distinct ranges. The eta=5/4, n=27 sixth-moment example is an interior fixed-order consequence, not a seventh-order endpoint. Same-P Holder provides no arbitrary history conditional bound."
+    },
+    {
+      "section": "Review section 10: attribution, failures and remaining work",
+      "response": "Accepted. GM6, CET and GRC retain the exact adopted scope and ancestors. The reviewer's two source-display gaps were disclosed and recovered in its own history, not counted as this author's fresh events or reads. The original problem remains open."
+    }
+  ],
+  "responses_to_every_material_limit": [
+    {
+      "limit": "Only W_K/lambda_R moments are paid.",
+      "author_response": "Retain this normalization. No uniform unnormalized W_K growth bound or automatic lambda_R times hit-probability decay is asserted."
+    },
+    {
+      "limit": "The assumed envelope or GRC selected family has an exact quantified scope.",
+      "author_response": "Retain fixed parameters, complete outer/on-site envelope, strict moment endpoints and possible dependence of the selected family on the fixed desired moment."
+    },
+    {
+      "limit": "Upper density differs from lower density.",
+      "author_response": "Retain the positive upper-density range eta<3/2 and the lower-density range eta<4/3; do not assert lower density throughout the larger range."
+    },
+    {
+      "limit": "No all-real high moment, moving-exponent estimate or intersection with an independently prescribed collapse family.",
+      "author_response": "Accept and preserve all three restrictions; the all-real low-moment baseline does not imply them."
+    },
+    {
+      "limit": "No fixed-source or arbitrary rare-history conditional root estimate.",
+      "author_response": "Keep the original prior average and original four-mark probability. Joint Holder does not alter this scope."
+    },
+    {
+      "limit": "Actual source/hit posterior/remaining denominator and attachment or excess fee are unclosed.",
+      "author_response": "Accept. The theorem does not settle these joint costs, does not remove query-origin constraints, and does not change k<nu, the proper stop or the completed law."
+    },
+    {
+      "limit": "No native positive response, Binder floor, common-loss closure or original conformal-limit solution.",
+      "author_response": "Accept. The fixed-power all-real-mesh normalization, uniqueness, non-Gaussianity and required conformal/OS conclusions remain separate obligations."
+    },
+    {
+      "limit": "No wholesale literature priority or new ancestor review votes.",
+      "author_response": "Keep the original authorship and cited mechanisms. This author reception contributes zero independent votes."
+    }
+  ],
+  "final_review_history_acknowledgement": {
+    "reviewer_first_body_read_utc": "2026-10-12 05:58:45 UTC",
+    "reviewer_analytic_conclusion_utc": "2026-10-12 06:03:35 UTC",
+    "reviewer_report_fullread_completed_by_utc": "2026-10-12 06:11:24 UTC",
+    "reviewer_ledger_fullread_completed_by_utc": "2026-10-12 06:14:35 UTC",
+    "reviewer_pre_guard_and_freeze_clock_utc": "2026-10-12 06:15:54 UTC",
+    "reviewer_post_freeze_fullread_clock_as_reported_in_handoff": "2026-10-12 06:16:05 UTC",
+    "interpretation": "These are the independent reviewer's recorded or handed-off events. This receiving author does not claim to have witnessed them or inherit their direct source reads."
+  },
+  "execution": {
+    "new_destination": "occupation/original-p-root-moment-exploration/author-reception/",
+    "only_self_written_text_JSON_hash_metadata_via_uv": true,
+    "mathematical_programs": 0,
+    "received_helper_body_reads": 0,
+    "received_helper_executions": 0,
+    "received_helper_imports": 0,
+    "Git_CLI": 0,
+    "remote_writes": 0,
+    "other_unit_edits": 0,
+    "old_frozen_object_edits": 0,
+    "fresh_remote_or_whole_main_audit": 0,
+    "root_moment_response_synthesis_accesses_or_proof_contributions": 0,
+    "own_display_clipping_in_this_reception": 0,
+    "identity_mismatches": 0,
+    "helper_filename_metadata_does_not_imply_body_read": true
+  },
+  "handoff_boundary": "This completes only this author's reception after its final self-read/freeze. Root's separate reception or publication is not prefilled, and no further theorem or synthesis is formed.",
+  "received_final_review_objects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/review-original-p-two-source-gaussian-root-moments.md",
+      "identity": {
+        "bytes": 26137,
+        "LF": 211,
+        "CR": 0,
+        "git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+        "sha256": "cea5140814dc7f05c4d160ba1130ee898548bb788ebbc84162e765482f7eefe7",
+        "final_LF": true
+      },
+      "all_five_match_final_handoff": true,
+      "fully_personally_read_in_this_reception": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+      "identity": {
+        "bytes": 49758,
+        "LF": 1086,
+        "CR": 0,
+        "git_blob": "6313fb8251666bbd0c9ccede9d9a9ba81e87c428",
+        "sha256": "a80f117c448452e3d1fca71ee769b6fafdda81f0135e180eda408c6f9057f328",
+        "final_LF": true
+      },
+      "all_five_match_final_handoff": true,
+      "fully_personally_read_in_this_reception": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/freeze.json",
+      "identity": {
+        "bytes": 15302,
+        "LF": 422,
+        "CR": 0,
+        "git_blob": "999c7e846e40c41ef0e7c2bc25449a7ca71d6733",
+        "sha256": "c0fccb4d3a8013419b174656a398aaa503f751ae57f6f7a48dfab48513b1d76b",
+        "final_LF": true
+      },
+      "all_five_match_final_handoff": true,
+      "fully_personally_read_in_this_reception": true
+    }
+  ],
+  "author_originals_and_review_copies": [
+    {
+      "author_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/original-p-two-source-gaussian-root-moments.md",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/candidate-v1/original-p-two-source-gaussian-root-moments.md",
+      "identity": {
+        "bytes": 26121,
+        "LF": 372,
+        "CR": 0,
+        "git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+        "sha256": "73dc4f884b1cf06153e8256afe636d809001f9d59a512c8f947e72deb2f27734",
+        "final_LF": true
+      },
+      "matched_across_review_report_ledger_freeze_and_originals": true,
+      "operation": "Byte metadata only in this author-reception stage; author full original reading remains its already-recorded formation history."
+    },
+    {
+      "author_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/original-p-two-source-gaussian-root-moments-source-ledger.json",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/candidate-v1/original-p-two-source-gaussian-root-moments-source-ledger.json",
+      "identity": {
+        "bytes": 36005,
+        "LF": 595,
+        "CR": 0,
+        "git_blob": "3fb58f1c01e78e9be6d86e32e8eab48ce8dbf60d",
+        "sha256": "79171a679291a2930741c6c3ff56940f2fd8b906a587335cfb5a46b5b6e8ba86",
+        "final_LF": true
+      },
+      "matched_across_review_report_ledger_freeze_and_originals": true,
+      "operation": "Byte metadata only in this author-reception stage; author full original reading remains its already-recorded formation history."
+    },
+    {
+      "author_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/freeze.json",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/candidate-v1/freeze.json",
+      "identity": {
+        "bytes": 8060,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "efdf5a3ffd75b9adbcee0766cdb0de01e169774c",
+        "sha256": "4990528e54e15c3cc5d5166eea1c385f1b01967a50e3c19bfc5e9d529e39cb6c",
+        "final_LF": true
+      },
+      "matched_across_review_report_ledger_freeze_and_originals": true,
+      "operation": "Byte metadata only in this author-reception stage; author full original reading remains its already-recorded formation history."
+    }
+  ],
+  "direct_source_identity_guards": [
+    {
+      "id": "CET-main",
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/CET-main.md",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/sources/CET-main.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md",
+      "fixed_commit": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+      "identity": {
+        "bytes": 26381,
+        "LF": 377,
+        "CR": 0,
+        "git_blob": "97cee89bcb97c1668cca465a5c94ca2bf2885645",
+        "sha256": "3085d7a607112d80b5cd2bd04db69e03d39d5dbab12567540059f2d866b9e410",
+        "final_LF": true
+      },
+      "all_fields_match": true,
+      "operation": "Hash metadata only; no fresh semantic source read or new remote GET in this reception."
+    },
+    {
+      "id": "CET-review",
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/CET-review.md",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/sources/CET-review.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-cycle-moments-and-completed-clock-transfer.md",
+      "fixed_commit": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+      "identity": {
+        "bytes": 22546,
+        "LF": 115,
+        "CR": 0,
+        "git_blob": "b6e2aa33d51c11755f2e0edc9944b5eb047bd890",
+        "sha256": "ac1cc9814a01b3baddab92191cec1d1b6d02b6db581efbec5d547b848e4f75c3",
+        "final_LF": true
+      },
+      "all_fields_match": true,
+      "operation": "Hash metadata only; no fresh semantic source read or new remote GET in this reception."
+    },
+    {
+      "id": "GM-main",
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GM-main.md",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/sources/GM-main.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md",
+      "fixed_commit": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+      "identity": {
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "final_LF": true
+      },
+      "all_fields_match": true,
+      "operation": "Hash metadata only; no fresh semantic source read or new remote GET in this reception."
+    },
+    {
+      "id": "GM-review",
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GM-review.md",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/sources/GM-review.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-root-mass-in-the-original-current-iic.md",
+      "fixed_commit": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+      "identity": {
+        "bytes": 18212,
+        "LF": 114,
+        "CR": 0,
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+        "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+        "final_LF": true
+      },
+      "all_fields_match": true,
+      "operation": "Hash metadata only; no fresh semantic source read or new remote GET in this reception."
+    },
+    {
+      "id": "GRC-main",
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-main.md",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/sources/GRC-main.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md",
+      "fixed_commit": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+      "identity": {
+        "bytes": 28323,
+        "LF": 369,
+        "CR": 0,
+        "git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+        "sha256": "80e58ccf761745286ab9b1a9de084736aa141c9038d3133dc40624aad1c28db9",
+        "final_LF": true
+      },
+      "all_fields_match": true,
+      "operation": "Hash metadata only; no fresh semantic source read or new remote GET in this reception."
+    },
+    {
+      "id": "GRC-review",
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-review.md",
+      "reviewer_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/sources/GRC-review.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md",
+      "fixed_commit": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+      "identity": {
+        "bytes": 25651,
+        "LF": 137,
+        "CR": 0,
+        "git_blob": "9a53fd280d1edff7269235f0dac11628ceff798f",
+        "sha256": "0249f67fbd8e8ca052bbb5099ed0ce7858f6bdd3aad60c7e53598419cb529760",
+        "final_LF": true
+      },
+      "all_fields_match": true,
+      "operation": "Hash metadata only; no fresh semantic source read or new remote GET in this reception."
+    }
+  ],
+  "canonical_raw_binding_rechecks": [
+    {
+      "id": "CET",
+      "canonical_identity": {
+        "bytes": 26381,
+        "LF": 377,
+        "CR": 0,
+        "git_blob": "97cee89bcb97c1668cca465a5c94ca2bf2885645",
+        "sha256": "3085d7a607112d80b5cd2bd04db69e03d39d5dbab12567540059f2d866b9e410",
+        "final_LF": true
+      },
+      "prefix_identity": {
+        "bytes": 321,
+        "LF": 2,
+        "CR": 0,
+        "git_blob": "2c08931edbcc958da96cf43b3f1eeec5873ee54d",
+        "sha256": "283272e032de11b341d9171046407479c5ba87b199e8e4226eb6607712e20c10",
+        "final_LF": true
+      },
+      "raw_identity": {
+        "bytes": 26060,
+        "LF": 375,
+        "CR": 0,
+        "git_blob": "fef9943d2f828fe6548cfde64ea40a41921308d0",
+        "sha256": "a2e1ccf24c95fcfcac5e2ef0cb581a8b515418841c93d9187212dd111d7111db",
+        "final_LF": true
+      },
+      "exact_prefix_plus_raw_equality": true,
+      "operation": "Literal in-memory byte selection/hash only, preserving all source files."
+    },
+    {
+      "id": "GRC",
+      "canonical_identity": {
+        "bytes": 28323,
+        "LF": 369,
+        "CR": 0,
+        "git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+        "sha256": "80e58ccf761745286ab9b1a9de084736aa141c9038d3133dc40624aad1c28db9",
+        "final_LF": true
+      },
+      "prefix_identity": {
+        "bytes": 335,
+        "LF": 2,
+        "CR": 0,
+        "git_blob": "b59421989e82eb1394f8fc58739db6bb0372fb2f",
+        "sha256": "d0cc7e2632f14a0e442ba3adb24919b043f6ce06ca65ec2662d59fc83e958c10",
+        "final_LF": true
+      },
+      "raw_identity": {
+        "bytes": 27988,
+        "LF": 367,
+        "CR": 0,
+        "git_blob": "8446450998210312479edbe531ea356ed31ba6d4",
+        "sha256": "280422f2b177321c2ea9b682a6224660576ed0c87d5b8af46ea4ab160dd9110e",
+        "final_LF": true
+      },
+      "exact_prefix_plus_raw_equality": true,
+      "operation": "Literal in-memory byte selection/hash only, preserving all source files."
+    },
+    {
+      "id": "GM",
+      "canonical_identity": {
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "final_LF": true
+      },
+      "prefix_identity": {
+        "bytes": 0,
+        "LF": 0,
+        "CR": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "final_LF": false
+      },
+      "raw_identity": {
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "final_LF": true
+      },
+      "exact_prefix_plus_raw_equality": true,
+      "operation": "Literal in-memory byte selection/hash only, preserving all source files."
+    }
+  ],
+  "old_frozen_and_navigation_guards": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/additional-acquisition.json",
+      "identity": {
+        "bytes": 3240,
+        "LF": 69,
+        "CR": 0,
+        "git_blob": "fc44958a3740113185805b79cbfd44270f3f2387",
+        "sha256": "75455de99566eaa3c23a2f504a17b42aa931e60aa1bfc90e76339984017adf66",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/ict-source-preparation/connector-acquisition.json",
+      "identity": {
+        "bytes": 4392,
+        "LF": 56,
+        "CR": 0,
+        "git_blob": "309d94fc3e4fd4a633d1c2a83ace1987fe2ca9a8",
+        "sha256": "c1121b2e561bc0ca442f2a7176b5e7a03a59e89e67c0aea1e1f6154bb9438a10",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation.md",
+      "identity": {
+        "bytes": 31224,
+        "LF": 457,
+        "CR": 0,
+        "git_blob": "c8d12faf593679a356f3433978612c2fe481df3c",
+        "sha256": "84850a05746fcf427ee870565ed7c6b55e69e4b2fa8126488cde6429deea04cd",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation-source-ledger.md",
+      "identity": {
+        "bytes": 23741,
+        "LF": 159,
+        "CR": 0,
+        "git_blob": "034254b3a03f640bb0dabfa57848585b96722371",
+        "sha256": "43526b21f4a60e6d701fb3c353a14d317be73a59d67028e026bbcb6813345d22",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/freeze.json",
+      "identity": {
+        "bytes": 2581,
+        "LF": 53,
+        "CR": 0,
+        "git_blob": "ae25aed7726d58be32db943bce0a926b6244907f",
+        "sha256": "3d161ba14ad69657c784c2b19bceeffc8a7fad917a626750271c0f7c13800be8",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/history/ago-v0-fine-eligibility-candidate.md",
+      "identity": {
+        "bytes": 24085,
+        "LF": 352,
+        "CR": 0,
+        "git_blob": "4461f74ccbe03f1795dfada9a3bdde80289b1433",
+        "sha256": "fc53e67db6f3561fb49d48f42cf3eb5693cff595aa4fb2e41eab5fd7c657b761",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/attachment-density-second-moment-and-certificate-cost.md",
+      "identity": {
+        "bytes": 13453,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "1ba8d33782aa4eff3b30ef1267d35fb52328c56f",
+        "sha256": "ea3c3b41830e3b88ecd61cf1f29efd53acdaf0a7cd4a709653f7c88d45f65769",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/attachment-density-second-moment-and-certificate-cost-source-ledger.md",
+      "identity": {
+        "bytes": 13814,
+        "LF": 103,
+        "CR": 0,
+        "git_blob": "0fab3dc6b252b59632b9f81b565a39f68ec6effb",
+        "sha256": "a9767e941db8230d62896d41d85de456520498620687b33658132d53aae5f5ed",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/freeze.json",
+      "identity": {
+        "bytes": 4019,
+        "LF": 88,
+        "CR": 0,
+        "git_blob": "d8a728140dc47f3093867bf6c3b6b4b18afeb229",
+        "sha256": "4364a7379c7d75ead05bbb6adc0f94cf913a387a4e237fd965c34442f8630aa1",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/author-acceptance-ago.json",
+      "identity": {
+        "bytes": 8231,
+        "LF": 183,
+        "CR": 0,
+        "git_blob": "cd9419373ab7cf6e9ceb5d2a6e288adfc958f919",
+        "sha256": "840a5de24f0d97a6f16f9c25fd80ddf1584ed67fa0bbb231a545faccfefe0c8b",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/author-acceptance-ad2.json",
+      "identity": {
+        "bytes": 19337,
+        "LF": 417,
+        "CR": 0,
+        "git_blob": "4fa14f7b8d2f1e3c1ad67c7d255258425e4d1301",
+        "sha256": "6af087a43a1d072b1651157c32453f43505ba967d6153990bb55d08f94cb92e4",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/next-exploration/joint-hit-cost-checkpoint.md",
+      "identity": {
+        "bytes": 13503,
+        "LF": 147,
+        "CR": 0,
+        "git_blob": "ae9d6300becb42a543de079cf6063064fe95e7c6",
+        "sha256": "63be908dee805b76681f300967112a5df7600cf14ca4223f67e1ee46ccebea07",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/next-exploration/joint-hit-cost-checkpoint-receipt.json",
+      "identity": {
+        "bytes": 19467,
+        "LF": 56,
+        "CR": 0,
+        "git_blob": "cba1e3d795677979131df563d261035e94f6473d",
+        "sha256": "d8a2e79e09d5affee6403fd650aad8f9e7420e041420d27408fa7c278404666e",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/entropy-exploration/likelihood-loss-allocation-entropy-checkpoint.md",
+      "identity": {
+        "bytes": 12580,
+        "LF": 168,
+        "CR": 0,
+        "git_blob": "5b18d6223d018312754408e066066457f21b27d9",
+        "sha256": "2bb32916bf4566e36fa9ae4cab08fdc22e87b7f8e19721c103f4f1e655b89e45",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/entropy-exploration/likelihood-loss-allocation-entropy-checkpoint-receipt.json",
+      "identity": {
+        "bytes": 18211,
+        "LF": 46,
+        "CR": 0,
+        "git_blob": "d4f93722fb74c40c0c6d762532bd06b425e8d0c1",
+        "sha256": "3cdac425f59977af5a7005cb03d210b3fa6db95ddd2748fc3c17e85fd63d69ca",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Byte/hash metadata only; no fresh body-reading claim, edit or execution."
+    }
+  ],
+  "RGT_review_temporal_guard": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/review-conditional-root-moments-and-pool-response-gates.md",
+      "identity": {
+        "bytes": 25547,
+        "LF": 187,
+        "CR": 0,
+        "git_blob": "7c75f81c664cdc19cc357e8f26db5cc37f437d23",
+        "sha256": "29ee1d3b37130513b4a55bdab57fcdb97335e8ba99b89394c19382763203dda0",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Metadata-only guard; no OPRM reception content is backfilled into RGT."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/conditional-root-moments-and-pool-response-gates-review-source-ledger.json",
+      "identity": {
+        "bytes": 55684,
+        "LF": 1277,
+        "CR": 0,
+        "git_blob": "da052d7531696a01653340a0b7a588d017052f11",
+        "sha256": "531eb3973e8aaba7b7fc0512ac7c10aafae516c2119717bbd4f785dc4550b184",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Metadata-only guard; no OPRM reception content is backfilled into RGT."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/freeze.json",
+      "identity": {
+        "bytes": 8364,
+        "LF": 204,
+        "CR": 0,
+        "git_blob": "ac374a88dc3bce1d2e7cbdb7f9d7c20b9f350386",
+        "sha256": "480d8421c8f9c94fd08e0a82e0a0fce18aa588f3120e5f96bbf29c80e965c83e",
+        "final_LF": true
+      },
+      "all_fields_unchanged": true,
+      "operation": "Metadata-only guard; no OPRM reception content is backfilled into RGT."
+    }
+  ],
+  "guard_totals": {
+    "final_review_objects": 3,
+    "author_OPRM_objects": 3,
+    "reviewer_exact_author_copies": 3,
+    "direct_source_originals": 6,
+    "reviewer_source_copies": 6,
+    "old_author_frozen_objects": 13,
+    "navigation_metadata_objects": 2,
+    "separate_RGT_review_objects": 3,
+    "all_match": true
+  }
+}

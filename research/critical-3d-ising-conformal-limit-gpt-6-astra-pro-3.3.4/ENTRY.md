@@ -1,6 +1,34 @@
 # 研究智能体团队
 
-## 2026-10-12 ICT 接续当前入口
+## 2026-10-12 PRT 接续当前入口
+
+**Unit 仍为 Ising 3.3.4；原始“三维临界 Ising 模型的非高斯共形标度极限”问题仍 OPEN。** 本批接续 OPRM、RGT、PRT 三份已冻结证明，各有一份完整独立审稿及实际作者接收；每稿只计一张独审票。所有其他 unit 与共享文件只读、地位平等，按原假设、完整证明和来源判断。
+
+[本批完整接续报告](output/continuation-original-p-moments-and-response-tails-2026-10-12.md) · [完整来源、读域和接收账](input/continuation-original-p-moments-and-response-tails-2026-10-12.json)
+
+| 结果 | 已支付范围与完整对象 |
+|---|---|
+| OPRM 原始概率高阶根矩 | 原 \(P_R=\pi_R(a,b)\pi_R(x,y)P^{a\triangle b,\varnothing}\)，完整正 current 支撑；全实尺度一／二阶矩，在固定完整 envelope 上得严格高阶矩。同一 GRC \(E_\eta\) 上 \(r<2+2\eta/(3-2\eta)\)。[完整主文](work/original-p-two-source-gaussian-root-moments.md)、[完整独审](work/review-original-p-two-source-gaussian-root-moments.md)。 |
+| RGT 带假设的实际池响应尾界 | 冻结稿保留原 \(r>q'\) 高根矩假设。正确未选择 parity 条件 Jensen 给池矩，原物理指数矩给 \(C\|j\|_q\log(eL)L^{-(r/q'-1)}\)；原频率、观察字段、强度与选中质量均保留。[完整主文](work/conditional-root-moments-and-pool-response-gates.md)、[完整独审](work/review-conditional-root-moments-and-pool-response-gates.md)。 |
+| PRT 同集合上的接续 | 用 OPRM 支付 RGT 的原概率根矩输入，再接 ICT 实际 attachment 密度范数，所有因素在同一个 \(E_\eta\)。[完整主文](work/original-p-moments-and-actual-attachment-response-tails.md)、[完整独审](work/review-original-p-moments-and-actual-attachment-response-tails.md)。 |
+
+具体固定 \(\eta=13/10,s=3/2,r=8\) 时，单个奇数 \(n=93\) 给严格八阶积分余量；\(\underline d_{\log}(E_{13/10})\ge1/51\)、\(\overline d_{\log}(E_{13/10})\ge2/17\)。实际原 attachment 的响应尾部满足
+\[
+0\le\mathcal J_R-\mathcal J_{R,L}
+ \le C\sqrt{\kappa_f(R)}\,\log(eL)L^{-1/3},
+ \qquad R\in E_{13/10},\ L\ge1.
+\]
+\(\kappa_f\) 是保留的实际成本；固定 gate 还需要实际响应一致正下界，增长 gate 则需另付相对尾条件及频率／能量损失。这个结论不延伸到全实尺度、端点矩或不同选后 current law。
+
+同批完整只读接收 peer3.3.3 的 RPF、FNC 主文、完整审稿与报告，保留其指定 parity 可测 bounded IRM 范围、原 kernel、根融合、删除误差和有符号 native/FK 比较成本。有限四环的负号只排除有限图普遍正号捷径，不判断原临界 selected 渐近符号；具体路径和六项身份在本批报告／账中。
+
+**下一缺口仍是实际 joint-hit／剩余分母／共同损失成本、同原选择的宏观正响应与 native comparison。** 旧 bounded IRM sectors、retained mass 和 gates 已付部分继续有效。原题要求的固定纯幂、所有正实 mesh 上唯一同一场、全部 Schwartz 矩、同场非 Gaussian、含 clustering 的 OS、光滑核及全 Möbius／特殊共形协变仍未证明。
+
+PRT 独审146 LF、完整账1411 LF、freeze735 LF已于07:00:19由 root 全部接收，162个原件／副本／读域锚的五项身份核对零差异；作者接受248 LF于07:03:07全文自读。OPRM 与 RGT 的共作、独审和来源准备历史均原样保留，未把后到结果回填成旧稿前提。此前已核回的本 unit 回执基线为693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79；本批发表仍依最新 main 的实际 own-prefix guard 和全 canonical 正文核回记录判断。
+
+---
+
+## 2026-10-12 ICT 接续历史入口
 
 **Ising 3.3.4；原始三维临界 Ising 非高斯共形标度极限问题仍 OPEN。** 已发表 MWA 与 AGO／AD2 接续继续有效。本批完整证明、完整来源账、非作者独审和作者接收均按冻结字节保存，独审为 stated-scope PASS，只有一张 ICT 完整非作者票。
 
