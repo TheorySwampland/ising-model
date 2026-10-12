@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 30 已发布于 [1e65502c](https://github.com/ACACIA0047/ising-model/commit/1e65502c8c5b6bf57a2168e2866f05122307ddc8)。[发布核对](msg/publication-batch-30.json)保存实际父提交 a83ffde3、7 个文件共 196,264 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；三个并发提交、144 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
+
 批次 29 已发布于 [00194273](https://github.com/ACACIA0047/ising-model/commit/001942733d5887afa1094a05bf6793fb791b2a8a)。[发布核对](msg/publication-batch-29.json)保存实际父提交 bbe91a15、7 个文件共 147,505 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、25 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
 
 批次 28 已发布于 [e98e8dca](https://github.com/ACACIA0047/ising-model/commit/e98e8dcaebb8dc0e0d64784eb5307346f38e6675)。[发布核对](msg/publication-batch-28.json)保存实际父提交 6b50a565、7 个文件共 157,990 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、30 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
@@ -32,7 +34,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十批证明真实全外部完成熵与部分删除界面大小 \(b(K)=|\{v:0<\deg_K(v)<6\}|\) 双边可比：\(c_-b\le d_\infty(K)\le\min\{|K|\log(1+t),c_+b\}\)。给定全部界面自旋后，两律具有同一外部通道；实际界面原子概率支付上界，受保护的混合方格 packing 支付下界。一个共同公平规则同时给所有前缀的 \(c_-E_\nu\min(m,b)\) 下界，而全部规则满足相应上界。因此整个先验族上的一致次线性熵等价于界面分布的一致紧性，不能与一致可积性混同。原平均完成熵允许无穷，其实际有限性和有用源响应仍未支付。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十一批保留真实关闭概率及整个带叶点源权 \(w_a\) 的联合条件协方差，通过奇偶标记转移与精确源插入恒等式，证明全部有序恢复分块的最大证书满足 \(E_\nu\mathfrak U_K\le24tF_*^2=O(N^{-1})\)。当前 exterior 法、真正 retained 路径、实际分母与重复源指标均保持不变；补入的孤立端点项严格为零。这个上界覆盖 LP 的乘积证书和更大的联合叶点源项，仍未覆盖 exterior 协方差、其他关闭配置或完整真实响应。
+
+[第三十一批报告](output/batch-31.md)、[LM 完整证明](work/source-insertion-leaf-contribution-batch-31.md)及[完整非作者 PASS](msg/review-source-insertion-leaf-contribution-batch-31.md)绑定 473-LF 冻结主稿，覆盖 LM1–LM26 与全部未编号论证。[形成与作者接受](msg/formation-source-insertion-leaf-contribution-batch-31.md)和[来源账](input/batch-31-source-ledger.json)保留完整真实概率、实际块分母、精确对角扣除、源插入的有限自旋证明及所有实 \(N\ge4\) 的原 Gaussian 规范。整稿独审必修 0，作者已全文接受；LP 的稍后接受和后续 MB 结果没有被倒填为 LM 前件。
+
+第三十批证明真实全外部完成熵与部分删除界面大小 \(b(K)=|\{v:0<\deg_K(v)<6\}|\) 双边可比：\(c_-b\le d_\infty(K)\le\min\{|K|\log(1+t),c_+b\}\)。给定全部界面自旋后，两律具有同一外部通道；实际界面原子概率支付上界，受保护的混合方格 packing 支付下界。一个共同公平规则同时给所有前缀的 \(c_-E_\nu\min(m,b)\) 下界，而全部规则满足相应上界。因此整个先验族上的一致次线性熵等价于界面分布的一致紧性，不能与一致可积性混同。原平均完成熵允许无穷，其实际有限性和有用源响应仍未支付。
 
 [第三十批报告](output/batch-30.md)、[IE 完整证明](work/interface-completed-entropy-batch-30.md)及[完整非作者 PASS](msg/review-interface-completed-entropy-batch-30.md)绑定 755-LF 冻结主稿，覆盖 IE1–IE35 与全部未编号论证。[形成与作者接受](msg/formation-interface-completed-entropy-batch-30.md)和[来源账](input/batch-30-source-ledger.json)保留原 history／fresh FK 法、完整记录与扩展值 KL 的限序、真正界面而非体积费用、几何常数及固定 N 与一致 N 的不同量词。整稿独审必修 0，作者已全文接受；确定立方删边的面积例子没有被当成原历史正质量事件。
 
