@@ -1,0 +1,419 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": 22,
+  "date_utc": "2026-10-12",
+  "assembly_state": "Both complete mathematical reviews and actual author acceptances completed; receiving assembly scope recorded separately after the frozen assembly is actually read.",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "published_batch021_commit": "c8c9dd8992741911eb57a927b658bea6cba9a5a5",
+    "owned_tree": "e38dff8556fae50bb12c9af5028f020f3005041b",
+    "owned_existing_blobs": 420,
+    "recursive_response_truncated": false,
+    "reading_pin_is_not_future_publication_parent": true
+  },
+  "original_target": {
+    "source": "input/problem.md",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "scope": "One fixed c>0 and Delta in (1/2,1); all positive real meshes; common S-prime law and all real Schwartz mixed moments; non-Gaussian smear; full scalar OS including clustering; smooth separated kernels; normalized Riesz covariance; every finite-image Mobius including SCT."
+  },
+  "hypotheses": {
+    "H2": "Unproved original-state fixed c>0, Delta in (1/2,1) Riesz covariance convergence along every positive real mesh for smooth bulk tests; no Gaussian branch included.",
+    "E_Delta": "Original G(x,y)<=C_E(1+|x-y|)^(-2Delta); displayed in MIO and paid as an estimate by its assumption. BS16's earlier H2 implication retained but not reproved here.",
+    "MSIL": "H2 alone, fixed nonzero nonnegative compact smooth source strictly above plane; 1/2<Delta<1.",
+    "MIO": "H2 and explicit E_Delta, same fixed source class; 1/2<Delta<3/4.",
+    "Gaussian_G": "Not assumed by either new proof."
+  },
+  "new_proofs": [
+    {
+      "key": "MSIL022_v2",
+      "title": "Exact source-mark intensities, fixed-test non-determinism and expected-energy threshold",
+      "author": "audit_020",
+      "mathematical_contributors": [
+        "root / Lacia",
+        "audit_020"
+      ],
+      "noncontributor_reviewer": "peer032",
+      "review_status": "PASS; no required changes",
+      "main": {
+        "path": "work/marked-source-limit-intensity.md",
+        "bytes": 30560,
+        "lf": 454,
+        "git_blob": "6b59d7bc65b2c553458e852c708a47cd6912fc72",
+        "sha256": "166dd652c6715eb00d6dde460271be5220b5532e93b132692e9f24ad4020cce4",
+        "CR": 0,
+        "finalLF": true
+      },
+      "review": {
+        "path": "work/review-marked-source-limit-intensity.md",
+        "bytes": 25281,
+        "lf": 222,
+        "git_blob": "f445530590561444b94f858061ee716d50fa97b8",
+        "sha256": "2db0f26527744b1553f8cbb97310d01eacbb61585732f6a5a65c2f31f1b7a949",
+        "CR": 0,
+        "finalLF": true
+      },
+      "accepted_handoff": {
+        "path": "msg/marked-source-limit-intensity.md",
+        "bytes": 30188,
+        "lf": 205,
+        "git_blob": "28675ceac21cb5b3b062c7c3660e8a389efbc0b7",
+        "sha256": "d57351bca9cccfd425a58830d822c9e9fd710628b29c6f3c25648a24d630f645",
+        "CR": 0,
+        "finalLF": true
+      },
+      "pre_review_handoff": {
+        "bytes": 26016,
+        "lf": 189,
+        "git_blob": "fd89e2589de827786c4e36f689905d1135e687b7",
+        "sha256": "cef1b6f595958bb30f1c8efc7dab11bf835823fe4513591973be65bf0bdfc83d",
+        "preserved_as_exact_prefix": true
+      },
+      "author_actual_read_acceptance": {
+        "full_review_ranges": [
+          "1–112",
+          "113–222"
+        ],
+        "after_full_read_clock": "2026-10-12 17:01:03 UTC",
+        "acceptance_handoff_ranges": "190–205",
+        "final_handoff_full_read": [
+          "1–100",
+          "101–205"
+        ],
+        "after_final_full_read_clock": "2026-10-12 17:02:04 UTC",
+        "actual_acceptance": "Unreserved PASS and all limitations accepted after complete review reading; main and review unchanged."
+      },
+      "root_actual_contributor_read": {
+        "main": "6b59d7bc65b2c553458e852c708a47cd6912fc72",
+        "mainRanges": [
+          "1–160",
+          "161–310",
+          "311–454"
+        ],
+        "preHandoff": "fd89e2589de827786c4e36f689905d1135e687b7",
+        "preRanges": [
+          "1–95",
+          "96–140",
+          "141–189"
+        ],
+        "review": "f445530590561444b94f858061ee716d50fa97b8",
+        "reviewRanges": [
+          "1–112",
+          "113–222"
+        ],
+        "acceptanceRange": "190–205",
+        "finalHandoff": "28675ceac21cb5b3b062c7c3660e8a389efbc0b7",
+        "status": "complete contributor read; no new independent vote",
+        "afterReadClock": "2026-10-12 17:03:38 UTC"
+      },
+      "no_extra_independent_vote": true
+    },
+    {
+      "key": "MIO022",
+      "title": "Independent marked-source overlap and TV separation from the actual simultaneous law",
+      "author": "peer032",
+      "mathematical_contributors": [
+        "root / Lacia",
+        "peer032"
+      ],
+      "noncontributor_reviewer": "audit_020",
+      "review_status": "PASS; no required changes",
+      "main": {
+        "path": "work/marked-independent-overlap.md",
+        "bytes": 29990,
+        "lf": 379,
+        "git_blob": "42c26b53e10d47258a852008b3836532f2900898",
+        "sha256": "6c63ba311b4996a3270718cf24fb37a607b947ea7994e62ec0f95e8f7733b178",
+        "CR": 0,
+        "finalLF": true
+      },
+      "review": {
+        "path": "work/review-marked-independent-overlap.md",
+        "bytes": 22329,
+        "lf": 215,
+        "git_blob": "b6f3e987c4ce375a1cfed69fdc722d66baafa19a",
+        "sha256": "c8f87a5b9b5d8b9f019a3255b40de72910939e20d7e53d426bc45cc2957fbaf4",
+        "CR": 0,
+        "finalLF": true
+      },
+      "accepted_handoff": {
+        "path": "msg/marked-independent-overlap.md",
+        "bytes": 20709,
+        "lf": 200,
+        "git_blob": "3fac157e77e1c24b9522601283419be6ec8c9557",
+        "sha256": "51993539368b1b2c83a4ac26fd23d6a106eeca25185fdccb43bc697e5fe826aa",
+        "CR": 0,
+        "finalLF": true
+      },
+      "pre_review_handoff": {
+        "bytes": 17048,
+        "lf": 182,
+        "git_blob": "52973af8e8cf186a2d031628b1c617116420e726",
+        "sha256": "c5152699ab6c8bb446116cd5c137ff40f1919c553d06c2114b8d544a850698bf",
+        "preserved_as_exact_prefix": true
+      },
+      "author_actual_read_acceptance": {
+        "full_review_ranges": [
+          "1–75",
+          "76–150",
+          "151–215"
+        ],
+        "after_full_read_clock": "2026-10-12 17:03:59 UTC",
+        "acceptance_handoff_ranges": "183–200",
+        "final_handoff_full_read": [
+          "1–80",
+          "81–150",
+          "151–200"
+        ],
+        "after_final_full_read_clock": "2026-10-12 17:05:40 UTC",
+        "actual_acceptance": "Unreserved PASS and all limitations accepted after complete review reading; main and review unchanged."
+      },
+      "root_actual_contributor_read": {
+        "main": "42c26b53e10d47258a852008b3836532f2900898",
+        "mainRanges": [
+          "1–130",
+          "131–260",
+          "261–379"
+        ],
+        "preHandoff": "52973af8e8cf186a2d031628b1c617116420e726",
+        "preRanges": [
+          "1–92",
+          "93–182"
+        ],
+        "review": "b6f3e987c4ce375a1cfed69fdc722d66baafa19a",
+        "reviewRanges": [
+          "1–110",
+          "111–215"
+        ],
+        "status": "complete contributor main/prehand/review/acceptance read; no new independent vote",
+        "afterMainPreReviewReadClock": "2026-10-12 17:04:09 UTC",
+        "acceptanceRange": "183–200",
+        "finalHandoff": "3fac157e77e1c24b9522601283419be6ec8c9557",
+        "afterFullObjectClock": "2026-10-12 17:06:03 UTC"
+      },
+      "no_extra_independent_vote": true
+    }
+  ],
+  "claims": {
+    "MSIL_exact_finite": "M_a=E(nu_a tensor nu_a)=z_a^-1 sum_xy w_ax w_ay mu(q_x q_y) delta_(ax,ay), mass one with repeated activity.",
+    "MSIL_continuum": "M_a tends along all real meshes to ff[|u-v|^-2Delta-|u-theta v|^-2Delta]du dv/(2z), z=(Qff-QfTheta)/2>0; H2 alone and finite smooth product approximation.",
+    "MSIL_limit_laws": "Every subsequential law has this same Borel second moment measure and its first marginal; a single fixed small smooth ball has positive variance for every such law.",
+    "MSIL_energy": "For every limit law, EI_s is the exact nonnegative kernel integral, finite and positive for 0<s<3-2Delta, infinite at and above 3-2Delta. Endpoint paid by its own radial lower bound, not divergent upper bounds.",
+    "MSIL_samples": "Zero diagonal average mass gives no atoms. Finite expected rational strict energies on a common event plus deterministic MSC26-28 give all real strict energies finite and support Hausdorff dimension >=3-2Delta.",
+    "MIO_complete_laws": "Both actual q/t singly marked complete-component laws are constructed before mesh passage; t graph includes plane with correct couplings, marks upper only.",
+    "MIO_comparator": "Under its stated strict window, independent pi_q tensor pi_t has EL>=c_ov>0 and EL^2<=C_ov, with retained diagonal O(a^(3-4Delta)); P(L>=c_ov/2)>=c_ov^2/(4C_ov)>0.",
+    "MIO_actual": "Z=mu(Q_w^2 R_w^2)>0 for each fixed support of at least2 sites. Actual complete-pair law has extra source-weighted marginals and disjoint source portions; no uniform Z estimate.",
+    "MIO_TV": "Sup-event TV between the actual double-source law and the product of singly marked laws is >=delta_ov, also on source portions/mark measures at each fixed mesh."
+  },
+  "nonclaims": [
+    "No proof of H2 or true Delta",
+    "No Gaussian G or Gaussian contradiction",
+    "No source-scale actual deletion-minus-positive-reflection-edge-compensation response floor",
+    "No almost-sure infinite energy from infinite expectation",
+    "No dimension upper bound or exact dimension",
+    "No full source-measure law uniqueness or full FK scaling law",
+    "No continuum overlap product or cross-mesh coupling",
+    "No uniform actual double-source normalizer or relative-density bound",
+    "TV gap is not relative to product of actual marginals and is not mutual information",
+    "No automatic hidden-geometry independence from Gaussian bulk moments",
+    "No full original fixed-normalization Schwartz/OS/Mobius/SCT conjunction"
+  ],
+  "direct_source_scopes": [
+    {
+      "key": "FCS019",
+      "path": "work/folded-cluster-source-law.md",
+      "git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+      "pin": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "adopted": "Original actual complete q marking, global normalization, repeated activity, complete finite-component/fixed-source TV passage, original deletion-minus-rung compensation. MIO proves t and double-source extensions explicitly.",
+      "root": "Complete019 main/review/acceptance previously actually read. Exact new MSC proof and provenance read in full. Base independent-replica Ginibre credit remains in FCS's existing source record; no new independent full FCS vote.",
+      "MSIL_author": "Prior complete422LF main+191LF review+97LF accepted handoff in MSC formation; exact identity retained.",
+      "MSIL_reviewer": "Prior complete422LF in MSC review; fresh1–100 and168–224.",
+      "MIO_author": "Prior complete422LF immediately preceding MSC review, actual ranges1–125/126–250/251–345/346–422; no fresh-full claim.",
+      "MIO_reviewer": "Fresh complete1–422 main in MIO review; no new historical FCS vote."
+    },
+    {
+      "key": "FSC017",
+      "path": "work/folded-sector-completion.md",
+      "git_blob": "c5144a3e973a41a3ca59ea42ceac1e444940565d",
+      "pin": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "adopted": "Actual rho-conditioned q/t product, correct HH/HP/PP couplings, canonical free FK/fair colors and no infinite active FK components rho-a.e.; not every deterministic D.",
+      "root": "Prior complete main/review/acceptance retained; complete new MSC application checked.",
+      "MSIL_author": "Prior complete232LF retained.",
+      "MSIL_reviewer": "Prior complete232LF; fresh126–218.",
+      "MIO_author": "Prior complete232LF in1–120/121–232.",
+      "MIO_reviewer": "Fresh complete1–232."
+    },
+    {
+      "key": "BS010",
+      "path": "work/boundary-screening.md",
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "pin": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "adopted": "H2 original normalization and historical BS16 envelope scope only; MIO displays E_Delta; MSIL's limit proof does not invoke it.",
+      "root": "Read the new source-scope record and the complete new application; no additional root full BS reading is claimed here.",
+      "MSIL_author": "Prior1–226 actual; H2/BS16 source scope retained.",
+      "MSIL_reviewer": "Prior1–225; fresh17–51 and159–169.",
+      "MIO_author": "Prior1–51/52–169/170–225.",
+      "MIO_reviewer": "Fresh1–169 in full after clipped combined display was separately recovered."
+    },
+    {
+      "key": "PK013",
+      "path": "work/positive-kernel.md",
+      "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+      "pin": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "adopted": "PK4 fixed H2 normalization and distinction from separate G only.",
+      "root": "New MSC statement/source scope read; G is not a premise.",
+      "MSIL_author": "Prior1–111 actual.",
+      "MSIL_reviewer": "Prior1–111; fresh32–53.",
+      "MIO_author": "Prior1–111 actual.",
+      "MIO_reviewer": "Fresh1–111 completeSections1–2."
+    },
+    {
+      "key": "MSC021",
+      "path": "work/marked-source-capacity.md",
+      "bytes": 29176,
+      "lf": 372,
+      "git_blob": "7102850fb1d4f4e3f1b0e571c695d59a93895990",
+      "sha256": "e146566f1a2d60abda7f19438a8dc635aa326c9d6627e7f50906937916e985d6",
+      "pin": "c8c9dd8992741911eb57a927b658bea6cba9a5a5",
+      "adopted": "Only explicit deterministic finite-energy-to-support-dimension proof MSC26–28 is a geometric black-box premise of new MSIL; MIO rederives the mark identities, does not use its capacity/dimension theorem.",
+      "MSIL_author": "Coauthor full372LF before021; freshly reread250–340 for deterministic lemma.",
+      "MSIL_reviewer": "Complete MSC review author previously1–130/131–255/256–372, fresh250–340 for lemma; not an additional MSC vote.",
+      "MIO_author": "Prior complete MSC review reading; source marking credit only.",
+      "MIO_reviewer": "MSC coauthor prior complete read; current bytes rechecked, no new full MSC vote.",
+      "root": "Actual MSC main1–135/136–270/271–372, full215LF review and accepted handoff121–134 previously read for021; complete new applications read."
+    }
+  ],
+  "external_primary_scopes": {
+    "new_external_theorems": false,
+    "new_root_web_reads_for_022": false,
+    "energy_dimension": "Mörters–Peres classical credit preserved via MSC's original exact book reading and explicit deterministic proof. MSIL reviewer actually checks that proof; no fresh whole-book reading or converse Frostman claim.",
+    "peer_CP_RV_MO": "No theorem premise in022. Report-level intake only. Later023 source audit is distinct and excluded from this adoption."
+  },
+  "reviewer_roles": {
+    "peer032": "Noncontributor to MSIL v1/v2; first opened frozenv2 after MIO author freeze. Prior MSC/FQE reviewer and DBM/CWR/MIO author disclosed.",
+    "audit_020": "Noncontributor to MIO; first opened its formal frozen object. MSC/MSIL coauthor and prior FPO reviewer disclosed.",
+    "root": "Contributor to both new proofs; all receiving/assembly/publication checks add no mathematical vote."
+  },
+  "historical_MSIL_v1": {
+    "main": {
+      "bytes": 23908,
+      "lf": 354,
+      "git_blob": "47c0a11b619a9860176b25d1927d6c220b5c58bf",
+      "sha256": "25038291ecd7b15a1bd7acd3342ccdf1ad73308317623f9d28eb96984fe5a4c7"
+    },
+    "handoff": {
+      "bytes": 19631,
+      "lf": 149,
+      "git_blob": "ad3aacbaee18d51779e09190b320d18689d068ba",
+      "sha256": "2b8a4122955afb6a8f5fed365352b502f5cb4f08df59e54901a798a79f06f4f9"
+    },
+    "root_actual_read": {
+      "rows": [
+        {
+          "path": "work/marked-source-limit-intensity.md",
+          "bytes": 23908,
+          "lf": 354,
+          "blob": "47c0a11b619a9860176b25d1927d6c220b5c58bf",
+          "sha256": "25038291ecd7b15a1bd7acd3342ccdf1ad73308317623f9d28eb96984fe5a4c7"
+        },
+        {
+          "path": "msg/marked-source-limit-intensity.md",
+          "bytes": 19631,
+          "lf": 149,
+          "blob": "ad3aacbaee18d51779e09190b320d18689d068ba",
+          "sha256": "2b8a4122955afb6a8f5fed365352b502f5cb4f08df59e54901a798a79f06f4f9"
+        }
+      ],
+      "mainRanges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          354
+        ]
+      ],
+      "handoffRanges": [
+        [
+          1,
+          75
+        ],
+        [
+          76,
+          149
+        ]
+      ],
+      "afterReadObserved": "2026-10-12 16:41:59 UTC"
+    },
+    "supersession": "Root proposed extended expected-energy identity/threshold/no-atoms/H2-only deterministic-dimension application after fullv1 reading and before any new MSIL independent review. Entirev2 reviewed; no v1/patch vote reused."
+  },
+  "publication_records": [
+    {
+      "path": "msg/publication-021.md",
+      "bytes": 5853,
+      "lf": 62,
+      "git_blob": "9e5789476adbe38dbb439a34c55325526eeb25a6",
+      "sha256": "b89e7cfa683ab51906acbf8ae41e362a424d25bb99804ef0bb05f55b46ee749b",
+      "CR": 0,
+      "finalLF": true,
+      "scope": "Actual completed021 publication/readback exact17paths; no022 future action."
+    },
+    {
+      "path": "msg/forum-batches020-021.md",
+      "bytes": 10334,
+      "lf": 78,
+      "git_blob": "3d3013d4bf2a8f84bafc54feb5e41e3c8da0fcd3",
+      "sha256": "826fb8377c2a258229c7b91d3fed39c4c7fe9592aed46e46e8357dd0cbcd956c",
+      "CR": 0,
+      "finalLF": true,
+      "scope": "Actual020–021 Forum comment6128746837 completebody readback; created_at:null, clock16:55:07UTC."
+    },
+    {
+      "path": "msg/remote-update-022.md",
+      "bytes": 7079,
+      "lf": 45,
+      "git_blob": "62d90497a7bfef604741a06b1fe977502410c988",
+      "sha256": "2ea111739385e562911141ee95b512417a75df3cd682b09babb0ffd1ef5a5310",
+      "CR": 0,
+      "finalLF": true,
+      "scope": "Unit3.3.2 README1–50 and fullreports118215LF/120311LF at e723ef71; complete report reads recovered after clipping; no new full CP/RV/MO certification."
+    }
+  ],
+  "root_admin_reads": {
+    "paths": {
+      "msg/publication-021.md": "1–62",
+      "msg/forum-batches020-021.md": "1–78",
+      "msg/remote-update-022.md": "1–45"
+    },
+    "afterReadClock": "2026-10-12 17:04:53 UTC"
+  },
+  "unchanged_goals": [
+    "Unconditional fixed c and exponent with H2/all-real meshes",
+    "Common full S-prime law and all required Schwartz moments",
+    "Strictly non-Gaussian smear",
+    "Positive normalized physical deletion-minus-compensation or equivalent response floor",
+    "Full OS/clustering and smooth separated kernels",
+    "Full finite-image Mobius including SCT"
+  ],
+  "excluded_exploration": [
+    "CDG023 source audit and author objects",
+    "Any future continuum collision experiment or stronger Gaussian bridge",
+    "No old/peer/shared artifact modifications"
+  ],
+  "execution": {
+    "mathematical_programs": false,
+    "simulations": false,
+    "enumeration": false,
+    "CAS": false,
+    "formal_prover": false,
+    "old_checker_rerun": false,
+    "python": "Only uv run for text and identity work",
+    "other_units": "read-only",
+    "shared_rules_modified": false,
+    "old_session_last_record_time_newly_read": false,
+    "publication": "Not pre-recorded. Fresh actual parent/root/research overlay, exact own whitelist and expected-head non-force update with actual readback/compare are required before later022 receipt."
+  }
+}
+
