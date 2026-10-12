@@ -1,0 +1,324 @@
+# Independent review of the bounded complete-record fine-count attempt
+
+Reviewer: `/root/peer_audit_b`. Author reviewed: `/root/peer_audit_a`.
+Unit: Ising 3.3.1. Review date: 2026-10-12 UTC. This is a scratch
+noncontributor review of the frozen manuscript specified below.
+
+## Verdict and scope
+
+**PASS as a bounded failed-route record. No mandatory revision found.**
+RL1--RL17 are correct with their stated original-law definitions and
+inherited complete-component construction/finiteness. The proof pays a
+same-reference numerator-record localization allowance. It does not pay
+the asymptotic fine-count KL, a positive original fourth defect, or any
+original O1--O5 obligation. Acceptance of this record must not be reported
+as a positive payment of the original research target.
+
+The author manuscript remains unchanged by this reviewer. I did not
+originate or contribute to its RL argument, its source selection, or its
+formation before the review freeze. My previous work on a separate pool
+marks route and P63 does not enter this proof. I have not participated in
+the separate P64 main-proof formation or review.
+
+## Exact reviewed identity and execution
+
+The entire author manuscript was read, including its source and scope
+sections. Its frozen identity was independently calculated and matched:
+
+| Item | Value |
+| --- | --- |
+| Local manuscript | `/workspace/scratch/feb981e0eb0a/peer_a_plane_count_record_attempt.md` |
+| Bytes / LF | 17884 / 403 |
+| SHA256 | `9e72027a687fd03160fcade4d28fac49ce0ef7ff0419e4c971909442daeef9a6` |
+| Git blob | `1e780ece9dc2679574e5e3e352047e88e305eb8c` |
+| Author peer-source manifest | `/workspace/scratch/feb981e0eb0a/peer_a_plane_kl_sources/manifest.json` |
+
+All nine operative sources listed below were read in full, not only
+searched. Each local file's actual Git blob was computed. I additionally
+fetched every source at its stated remote ref through the GitHub plugin
+and independently confirmed its remote blob against the local bytes.
+The manifest's later CC/PL ref is retained; it is not silently described
+as the initial main. Repository `AGENTS.md` was read at the initial pin;
+`AGENTS2.md` was not read.
+
+Only text inspection, source retrieval and byte/hash metadata checks were
+used. Python ran through `uv run --offline python`. No mathematical
+numerical experiment, enumeration, Monte Carlo or old checker rerun was
+performed. No author manuscript, owned canonical research file, peer file,
+repository status or Forum item was modified by this review.
+
+## 1. Original target and unnormalized measures: RL1--RL2
+
+CB1--CB2 fix the original critical free state, the original opposite
+nonnegative bulk profiles, the original plane patch and the selected
+branch. The patch is the square `Pi={0} x [-LR,LR]^2`; the count alphabet
+is finite. C1--C2 distinguish its probability reference `q` from the
+positive-contact bulk submeasure. LB20--LB22 retain the same reference
+when removing the proved low-branch family. The complement on finite
+positive-source, positive-contact supports is exactly the author's event
+`D={B(C)>epsilon_*(|C|-1)}`.
+
+RL1 respects all of these distinctions. In particular:
+
+- The bulk zero-contact sector is absent from `mu` and is not inserted
+  into `q`; the retained mass is `m<=1`.
+- Plane ordered diagonal marks remain in `Q_p`.
+- The dense condition restricts only the numerator.
+- `beta_B=q(.|B)` is a within-bin representation of the unchanged
+  original `q`; it is not a dense-conditioned or success-conditioned law.
+- All compact bins and the complete overflow bin are retained.
+
+CB17--CB20, equivalently its explicitly stated CB21, make
+`R(mu)=o(J_R)` equivalent to the existing dense-count sufficient
+condition. They do not establish that condition. The author's wording
+"remaining sufficient target" preserves this logical direction.
+
+## 2. Every-count reference floor: RL3--RL6
+
+The square plane patch has a nearest-neighbor Hamiltonian path, so a
+connected `k`-vertex prefix exists for every `1<=k<=K`. Choose one marked
+vertex twice. The ordered diagonal mark probability is `1/V_(p,H)`:
+`p_z=1` and `G_H(z,z)=1`. This factor cancels no additional source
+normalizer because the first current's source boundary is empty.
+
+Count two on each spanning-tree edge has raw weight
+`(beta_c^2/2)^(k-1)`. It has even incidence at every vertex. Setting both
+currents to zero on all remaining edges touching the set isolates that
+set as the complete marked component. Each exterior current is an
+arbitrary vacuum current. Thus the two exterior sums give exactly
+`Z_(H\S)^2/Z_H^2`, proving RL3 in the C8/LB22 convention.
+
+That convention is the spin partition function normalized by uniform
+counting probability, equivalently the vacuum-current partition sum.
+Integrating the spins in `S` therefore introduces no factor `2^|S|`.
+There are at most `6|S|` touching edges. Their exponent is at most
+`beta_c d_H(S)` pointwise, which proves RL4. Squaring the resulting
+ratio lower bound contributes `exp(-12 beta_c k)`. Also
+
+`(beta_c^2/2)^(k-1) >= exp(-k log_+(2/beta_c^2))`.
+
+This proves RL5 with the displayed `c_beta`, including `k=1`. The
+fixed-record original-state passage is the one in LB22; no infinite
+partition quotient is introduced. It is a weaker but valid extension
+of C8, not a count local limit theorem.
+
+For `k` in a nonempty bin, `q_k<=q_B<=1`. GKS gives
+`V_p>=sum_z p_z^2=K`, while the pointwise bound `|M_p|<=K` gives
+`V_p<=K^2`. Combining these facts with RL5 proves all sides of RL6.
+Every denominator used later is consequently positive on its nonempty
+count bin, and the count cross-entropy is finite at each fixed `R,L`.
+
+## 3. Successful integer records retain the bulk kernel: RL7--RL10
+
+The event `E_N` specifies a complete sourced-plus-vacuum component in
+`Lambda_N`, both of its actual internal integer currents, their caps,
+the ordered marks and the full zero edge boundary. With a collar there
+are finitely many such successful records. The cap and spatial box both
+increase with `N`. Under the adopted almost-sure finiteness of the
+original complete component, every realized finite component and all
+its finitely many internal integer counts eventually satisfy the cap.
+Thus `epsilon_N -> 0` at fixed `R,L`.
+
+This uses qualitative original-state finiteness only. It gives no
+uniform tail estimate, no bound for `N(R,L)` and no finiteness or
+uniqueness theorem for a newly chosen Gibbs state.
+
+To check RL8--RL10, condition on a fixed complete support `S`.
+LB22 has the common exterior factor
+
+`e_H(S)=Z_(H\S)^2/Z_H^2`
+
+for both source laws. For the bulk law, summing original source marks
+and internal two-current allocations gives `A_uv(S)`. Restricting
+those same allocations to the two integer caps gives `A_uv,N(S)`.
+The exterior factor and physical source normalizer cancel only in the
+conditional ratio. Hence its success kernel is precisely
+
+`1_(S subset Lambda_N) A_uv,N(S)/A_uv(S)`.
+
+This is a deterministic function of `S` computed with the *bulk*
+conditional law. It is not the conditional probability of a cap event
+under plane-source internal allocations. The distinction in RL8 is
+essential and is correctly maintained.
+
+Multiplying the capped raw activity by `e_H(S)/C_(uv,H)` and summing
+the dense, count-`k` supports proves RL9. The finite support sum can
+pass to the original free state at fixed `R,L,N` by LB22. On each
+connected support meeting the plane, `A_p(S)>0`: the same diagonal
+mark and even spanning-tree construction, or LB7, supplies a positive
+term. Therefore the original support density multiplied by the bulk
+success kernel is
+
+`1_D 1_(S subset Lambda_N) (V_p/C_uv) A_uv,N(S)/A_p(S)`.
+
+Projecting this exact subdensity onto `M=k` proves RL10. The factors
+`C_uv`, `V_p` and the exterior law all have their original meanings.
+Replacing this numerator kernel by `A_p,N/A_p`, capping the denominator
+law, or conditioning `q` on success would prove a statement about a
+different measure. None of those replacements occurs in the manuscript.
+
+## 4. Mixture identity and entropy tail: RL11--RL15
+
+The decomposition is an equality of submeasures,
+`mu=mu^N+nu^N`. For a positive-mass bin let `s_B=mu^N_B`,
+`t_B=nu^N_B`, and `m_B=s_B+t_B`. Its normalized count law is the
+mixture of the two conditional count laws with weights `s_B/m_B`
+and `t_B/m_B`. Expanding the three relative entropies to the *same*
+`beta_B` gives
+
+`m_B D(mu(.|B)||beta_B)`
+`= s_B D(mu^N(.|B)||beta_B) + t_B D(nu^N(.|B)||beta_B)`
+`  - s_B D(mu^N(.|B)||mu(.|B))`
+`  - t_B D(nu^N(.|B)||mu(.|B))`.
+
+Summing proves RL11 and RL14 with the displayed minus sign. The last
+two terms form a nonnegative Jensen--Shannon information weighted by
+`m_B`. In probability notation their full sum is
+`m I(success flag; M | bin)`. Thus
+
+`0 <= I_N <= sum_B m_B h(t_B/m_B) <= m h(epsilon_N/m) <= log 2`.
+
+The middle inequality is the concavity of binary entropy. This also
+verifies the necessary total-mass factor `m`; normalizing a bin for
+this algebra never renormalizes any submeasure in the claimed result.
+The conventions for `m=0`, zero bin mass, and `epsilon_N=0` or `m`
+make all displays well-defined.
+
+Every conditional KL is nonnegative. Dropping `R(nu^N)` gives the
+lower side of RL12. In RL15 each nonzero ratio `nu^N_k/nu^N_B` is at
+most one, so its logarithmic contribution is nonpositive. Therefore
+`R(nu^N)<=T_N`, which gives the upper side of RL12. Applying RL6
+term by term gives
+
+`T_N <= c_beta E_Quv[M; M>0,D,E_N^c] + log(V_p) epsilon_N`
+`    <= A_(R,L) epsilon_N`.
+
+Finally `K=O_L(R^2)`, so the last equality in RL13 is valid at fixed
+`L` for large selected radii. This is a weighted cross-entropy fee.
+Small failed-record probability alone has not been substituted for
+it, and no weak-limit entropy-continuity theorem is used.
+
+## 5. Fixed-radius cutoff and asymptotic order: RL16--RL17
+
+At fixed `R,L`, `A_(R,L)` and `m` are fixed finite numbers. The
+convergence `epsilon_N -> 0` makes both `T_N` and
+`m h(epsilon_N/m)` vanish. RL12 therefore proves convergence of
+`R(mu^N)` to `R(mu)` with the exact infinite-state reference `q`
+unchanged.
+
+On the stipulated branch `0<delta_R -> 0`, eventually `J_R>0` and
+`J_R -> infinity`. Taking a positive sequence `eta_R downarrow 0`,
+the fixed-radius tail convergence permits a deterministic finite
+`N(R,L)` with `A_(R,L) epsilon_N <= eta_R J_R`. For this selection,
+
+`R(mu) <= R(mu^N) + eta_R J_R`,
+`R(mu^N) <= R(mu) + log 2`.
+
+Division by `J_R` proves both directions of RL16. This argument
+does not require a quantitative record-tail rate. Precisely for that
+reason it gives no useful growth bound for `N`, and no estimate of
+the remaining successful-record entropy.
+
+RL17 is exactly `R(mu^N)` because
+`(mu^N_k/mu^N_B)/(q_k/q_B)=ell_N(k)/ell_N(B)`.
+Its density is the source-explicit RL10 density. The compact-bin
+integer fluctuations and every overflow count remain. Finiteness
+of the record alphabet at each individual `R,L,N` does not make
+this expression `o(J_R)` as these parameters grow. That unpaid
+estimate is stated accurately in the manuscript.
+
+The limiting order is also correct: first an actual finite free outer
+box at fixed `R,L,N` with complete collars, then the prescribed outer
+free-state limit; the record cutoff is removed or chosen within that
+fixed original law; the selected `R` limit comes next; `L` is sent
+to infinity last. The record cutoff is not a substitute outer Gibbs
+volume, and no choice `L=L(R)` is hidden in the proof.
+
+## 6. Source applicability and exclusions
+
+**CC.** CC1--CC4 use the original full spin-plane marginal, finite
+nonnegative upper sources and finite even plane monomials. CC6--CC7
+keep the once-counted physical plane bonds and the actual folded
+probability law. CC14--CC24 identify and estimate the original
+conditional covariance. CC25--CC32 state the additional normalized
+lower target, and CC40--CC43 explicitly retain the likelihood costs.
+None of these is a sourced-current count/dense conditioning identity.
+The author's refusal to transfer the sign to the logarithm in RL17
+is justified. This does not assert that a future such representation
+is impossible.
+
+**PL.** PL3, PL5 and PL20 control the full aggregated signed polynomial
+with a fixed lattice-diameter bound on each squarefree monomial.
+PL21--PL24 retain the same-mesh second-moment premise M0 and the
+ordinary spin variance. Their range constant depends strongly on the
+fixed range. PL25 and Section 6 explicitly exclude a general nonlinear
+macroscopic sum, growing ranges and any claim of exhausting nonlinear
+predictors. Complete integer-current records and their global contact
+counts have not been identified with this spin class. The manuscript
+correctly neither applies PL to them nor declares M0 supplied.
+
+**RG and SM.** RG1 is the endpoint-aggregated kernel, while RG5--RG6
+exclude a stronger positive gluing kernel for count-filtered compatible
+half-record selectors. The negative recordwise test does not decide
+RG1 after endpoint aggregation. The present manuscript keeps exactly
+that distinction. SM1--SM2 already display the unchanged count density;
+SM6--SM8 require a common support family; SM11--SM12 retain a paired
+cutoff to avoid an undefined separation of infinite product terms.
+RL does not silently claim that any of those open comparisons has been
+paid by its successful-record truncation.
+
+**Legacy-3 native transfer.** Equations (28)--(34) concern a first
+single sourced native current and full/deleted/mixed augmented probe
+laws. Equation (30) retains `V_i`, `V_(i,D)` and `alpha_S(K)`, while
+(31) additionally retains the even-crossing factors. These are not
+the two different bulk and plane source laws in RL. Their TV
+comparison cannot be substituted for the same-reference count-KL
+estimate. Even a new relevant TV comparison would need a cross-entropy
+fee of the kind retained in RL13.
+
+**Legacy-3 magnetic memory.** Equations (15)--(23) use
+`E_mu[exp(t.U_N)|sigma_P]/E_mu exp(t.U_N)` under the original spin-plane
+reference at classical normalization. The two-direction entropy
+argument needs positive and inverse likelihood moments. The stated
+`o(N)` window uses the additional `A_c>0` trace decoder; the earlier
+surface-dependent window is a separately specified statement. The RL
+memo accurately distinguishes these hypotheses and does not substitute
+this magnetic likelihood or its reference for RL10.
+
+## 7. Exact operative source ledger
+
+Every source below was read in full in this review, and its local and
+remote Git blob independently matched. Initial ref means
+`7ff512d8cf5a69fa91b8282a1420848d311578e8`; later ref means
+`a1652b10811853f33f8edecee321b1136deec823`.
+
+| Source and immutable link | Ref | LF | Git blob |
+| --- | --- | ---: | --- |
+| [CB: plane-count-coarse-entropy.md](https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-coarse-entropy.md) | initial | 347 | `5df5d635a87cad91d9dbedce4cf4addc964fd15b` |
+| [C: contact-count-entropy-reduction.md](https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md) | initial | 292 | `8379eadfc3330b215ed8f063ff2614a8b74eef64` |
+| [LB: low-branching-support-budget.md](https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md) | initial | 531 | `8450dac03f86b39b0cc15fcb72c76109187a8665` |
+| [SM: plane-count-source-move-audit.md](https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-source-move-audit.md) | initial | 262 | `726318d5c1977dde9c1208039eece2542eb27505` |
+| [RG: plane-count-reflection-gluing-audit.md](https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-reflection-gluing-audit.md) | initial | 253 | `916283e4beed07088c9536724978c9113acb26e7` |
+| [CC: conditional-cumulant.md](https://github.com/ACACIA0047/ising-model/blob/a1652b10811853f33f8edecee321b1136deec823/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md) | later | 475 | `0f31bc91afb452a16bf23c863f7caef3dbb7d0ac` |
+| [PL: plane-local-polynomial-response.md](https://github.com/ACACIA0047/ising-model/blob/a1652b10811853f33f8edecee321b1136deec823/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md) | later | 527 | `4cb8d1d89e65e82b48406d5a9f982c8592dd6166` |
+| [Native: native-current-transfer.md](https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-3/work/native-current-transfer.md) | initial | 512 | `802c25d69ad52e8f96f0138834cc61552ab24dbb` |
+| [Memory: plane-memory-response.md](https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md) | initial | 271 | `905c01d3645ec3197031e8f92c086b55dda5c70c` |
+
+The separate machine-readable review ledger records local paths, bytes,
+SHA256 values and these exact source refs. Reading the complete LB and
+peer bodies does not certify all their distant ancestors anew. The
+accepted dependency for RL is precisely their existing original-state
+component construction/finiteness and the stated exact source
+factorizations; the CC/PL/native/memory bodies are used here to verify
+scope exclusions. No new primary-paper theorem is adopted. The author's
+additional location-only `boundary-record.md` is not a premise and was
+not independently reviewed for this report.
+
+## Final disposition
+
+The frozen text is correct and suitable for preserving the bounded
+attempt. Its modest localization identity and every-count finite-energy
+floor are fully supported. The important unpaid factor remains the
+original-source, successful-record likelihood variation inside every
+count bin, including overflow, in RL17. No positive fine-KL payment or
+original-target progress should be inferred from this review's PASS.
