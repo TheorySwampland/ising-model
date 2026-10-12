@@ -1,0 +1,267 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 23,
+  "date_utc": "2026-10-12",
+  "purpose": "Source, proof-status, authorship and publication-scope ledger for WOV; this ledger adds no independent mathematical review vote.",
+  "original_problem": {
+    "source": "input/problem.md",
+    "status": "OPEN",
+    "scope": "Original critical zero-field nearest-neighbor three-dimensional free Ising field; fixed pure-power normalization, all real meshes, all Schwartz mixed moments, nonzero non-Gaussian limit, complete OS and finite-admissible Mobius/SCT covariance."
+  },
+  "actual_published_mathematical_input": {
+    "repository": "ACACIA0047/ising-model",
+    "commit": "70b71b85b207307ffb5df0e468de5aba52c4839e",
+    "description": "Published NCO22 checkpoint; this is the mathematical source pin, not a future batch23 commit."
+  },
+  "own_unit_baseline": {
+    "tree_sha": "dc0905667486c44f7625f9817171792beffef92c",
+    "blob_count": 369,
+    "recursive_tree_record_count": 6,
+    "truncated": false,
+    "type": "Git tree for this unit; not a commit SHA",
+    "verification": "The supplied recursive manifest has 369 blob records and six subtree records; rebuilding the top-level Git tree object reproduces the tree SHA.",
+    "top_level_tree_hash_rebuilt": "dc0905667486c44f7625f9817171792beffef92c",
+    "preservation_status": "Baseline identified. Final remote preservation is a publication check owned by root, not asserted completed here."
+  },
+  "manuscript": {
+    "path": "work/walk-obstacle-variance.md",
+    "title": "Same-source walk-obstacle variance at the alpha/R scale",
+    "author": "/root/native_route",
+    "additional_mathematical_developer": "/root",
+    "contribution_split": {
+      "root": "Supplied the fixed 2<q<3 Green fractional-moment and occupation-energy Minkowski proof.",
+      "native_route": "Reconstructed the proof and authored the full theorem, full-Gaussian transfer, matching lower bound, microscopic-intensity qualification, conditional Ising interface and endpoint-certificate calculation.",
+      "integration": "/root/stress_route prepares this ledger/report/scope after completing the sole independent frozen mathematical review."
+    },
+    "mathematical_freeze": {
+      "bytes": 25873,
+      "LF": 416,
+      "blob": "5ae6dec49b147cf1462049ae1af03a7268737484",
+      "sha256": "f329d06d7ae627ea5ffde1813741e2a441b5ac7c79343559716dbe60abe09e27"
+    },
+    "canonical_status_version": {
+      "bytes": 26717,
+      "LF": 416,
+      "blob": "90450d2990fcecccfef0a25637225051f29a0685",
+      "sha256": "958f041a6b644592b2d9a250da7192f08ca0a5133700b57f742ec983fd1a687f"
+    },
+    "independent_review_status": "PASS without mathematical revision",
+    "status_only_changes": {
+      "count": 2,
+      "exact_changes": [
+        {
+          "old": "**Complete candidate; independent review pending.**",
+          "new": "**Independently reviewed PASS without mathematical revision; complete author readback accepted.** The [sole independent report](../msg/batch23-walk-obstacle-review.md) binds the unchanged 25,873-byte / 416-LF mathematical freeze, Git blob 5ae6dec49b147cf1462049ae1af03a7268737484 and SHA256 f329d06d7ae627ea5ffde1813741e2a441b5ac7c79343559716dbe60abe09e27."
+        },
+        {
+          "old": "Independent review of the complete frozen new manuscript is pending.",
+          "new": "The sole complete independent review returned PASS without mathematical revision, and the author then personally read and accepted all 291 LF of its 28,815-byte report, Git blob 2540a5a2f2ac8adc7a8fcf0e0ec453294f4b31b4 and SHA256 3c212df375189cdbf7b3cb52bb7ffe18505082a479a8e65603e328ab7a324c69. All model, source, normalization, parameter-domain, limit-order, conditionality and source-read boundaries of that report are accepted. This author acceptance is not a second independent vote; only the two reversible publication-status statements were updated after review, with the mathematical text unchanged."
+        }
+      ],
+      "temporary_diff_identity": {
+        "bytes": 1633,
+        "sha256": "98ebe8b954f48ac6582a2d90357b5710d1363f80747d1ce036bdd3e6aa8c74d0"
+      },
+      "frozen_identity_reproduced_without_writing": true,
+      "verification_scope": "Integrator read both changes and reversed their exact new strings in memory; bytes, LF, Git blob and SHA256 all equal the reviewed mathematical freeze. No main/source/review file was modified by this integration.",
+      "author_acceptance": "Actual full read of all 291 LF completed and expressly accepted; all model, source, rate, domain, limit-order, conditionality and source-read boundaries accepted."
+    }
+  },
+  "sole_independent_review": {
+    "path": "msg/batch23-walk-obstacle-review.md",
+    "reviewer": "/root/stress_route",
+    "bytes": 28815,
+    "LF": 291,
+    "git_blob": "2540a5a2f2ac8adc7a8fcf0e0ec453294f4b31b4",
+    "sha256": "3c212df375189cdbf7b3cb52bb7ffe18505082a479a8e65603e328ab7a324c69",
+    "binds_mathematical_blob": "5ae6dec49b147cf1462049ae1af03a7268737484",
+    "verdict": "PASS",
+    "mathematical_revision_requested": false,
+    "independent_vote_count": 1,
+    "actual_main_read": "All frozen 416 LF, in ranges 1-145, 146-290, 291-416; every WOV1-31 and intervening proof step reconstructed.",
+    "report_readback": "All 291 LF personally read back; final identity rechecked.",
+    "independence_disclosure": "Reviewer had not read or contributed to WOV development before the frozen assignment. Separate prior Ising work independently reached a two-endpoint consequence of common NCO inputs. Root confirmed those messages were not used for WOV and not sent to its author; the author confirmed the already frozen WOV31 was independently derived. This overlap is disclosed, not hidden.",
+    "not_additional_votes": [
+      "Root's reconstruction or integration because root supplied part of the proof",
+      "Author's proof reconstruction",
+      "Author's actual complete review readback",
+      "This report, ledger and scope integration"
+    ]
+  },
+  "actual_author_readback": {
+    "reader": "/root/native_route",
+    "read_scope": "Entire review, 291 LF, actual slices 1-160 and 161-EOF; bytes and both hashes recomputed.",
+    "accepted": true,
+    "accepts": [
+      "Original full Gaussian and original marked-source/current laws",
+      "One jump per directed NN bond, total rate six, killed ambient diagonal six, cap and 6u convention",
+      "Upper for every real R>=1 and alpha>0",
+      "Matching lower only for 0<alpha<=R; exponential qualification for large microscopic intensity",
+      "Choose a fixed alpha first, then all sufficiently large real R; liminf comparison condition is sufficient",
+      "Endpoint statement concerns an upper certificate only",
+      "Actual Ising average comparison and amplitude assumptions remain unproved",
+      "NCO and RI reading scopes do not become a recursive ancestral review"
+    ],
+    "independent_vote": false
+  },
+  "root_role_and_reported_reads": {
+    "role": "Mathematical contributor, coordinator and publication owner; not an independent reviewer of WOV.",
+    "root_reported_complete_reads": [
+      "Frozen WOV, 416 LF",
+      "Sole independent review, 291 LF",
+      "Both exact status-only replacements"
+    ],
+    "additional_fresh_primary_read_claimed_here": false,
+    "integration_readback_scope": "Root will read the completed batch23 report, source ledger and scope before publication; this preparation record does not claim that future step already occurred."
+  },
+  "direct_operative_sources": [
+    {
+      "source": {
+        "path": "work/native-capacity-next.md",
+        "commit": "70b71b85b207307ffb5df0e468de5aba52c4839e",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md",
+        "bytes": 37756,
+        "LF": 462,
+        "git_blob": "bf5f42cc22f1237ab6aac4946ca192d583b8768f",
+        "sha256": "ee094d5b955af7ef037787af04105dec6678c8c0a32b78ce7e283c4fd2cc677a"
+      },
+      "adopted_scope": [
+        "Exact full-Gaussian source and original marked odd-edge component law",
+        "Positive-charge capacity conventions",
+        "Finite obstacle Poisson-excursion construction NCO23-27 and infinite avoidance marginal NCO6",
+        "Deterministic original free-Ising confinement and NCO7 annealed comparison, including correct limit order",
+        "Conditional NCO28-32 capacity transfer with explicit amplitude premise",
+        "NCO35 straight-segment obstruction restricted to entrywise domination; its PSD countercheck"
+      ],
+      "not_used_as_new_walk_input": [
+        "NCO deterministic completion-certificate optimizer and its VO/GO proof",
+        "Any unproved Ising killed-Green domination",
+        "Any peer theorem inferred from a commit title or search result"
+      ],
+      "author_actual_read": {
+        "reader": "/root/native_route",
+        "complete": true,
+        "LF": 462,
+        "scope": "Whole published status version, all NCO1-35 proofs, normalizations, source/limit conditions and entrywise-versus-PSD qualifications.",
+        "recursive_ancestral_audit": false
+      },
+      "reviewer_actual_read": {
+        "reader": "/root/stress_route",
+        "complete": true,
+        "LF": 462,
+        "scope": "Whole source read during batch22 integration and again in this continuation in ranges 1-160, 161-234, 235-365, 366-462. Displayed finite obstacle construction and conditional-transfer algebra reconstructed.",
+        "recursive_ancestral_audit": false
+      }
+    }
+  ],
+  "primary_sources": [
+    {
+      "author": "Alain-Sol Sznitman",
+      "title": "Vacant set of random interlacements and percolation",
+      "fixed_version": "arXiv:0704.2560v3",
+      "url": "https://arxiv.org/html/0704.2560v3",
+      "role": "Credit and convention/avoidance-law check. The needed marginal is independently constructed in NCO; no external annealed-lifetime theorem is adopted.",
+      "author_scope_carried_from_NCO": {
+        "reader": "/root/native_route",
+        "basis": "Explicitly documented personal earlier reading in NCO Section 8, not represented as a fresh whole-paper read for WOV.",
+        "read": "Introductory model and avoidance law; Section 1 definitions (1.5)-(1.9); Proposition 1.5 with proof through (1.64); normalization remarks.",
+        "not_completely_read_or_adopted": "Full trajectory-space Theorem 1.1 and later percolation proofs."
+      },
+      "reviewer_fresh_actual_scope": {
+        "reader": "/root/stress_route",
+        "read": "Introductory model and avoidance statements; Section 1 definitions (1.3)-(1.9); normalization discussion in Remark 1.4; all of Proposition 1.5 and its proof including (1.61)-(1.64).",
+        "not_completely_read": "Trajectory-space Theorem 1.1; proof of Proposition 1.3; later percolation proofs.",
+        "checked_convention": "The discrete-time occupation Green equals 6g in the rate-one-per-directed-edge convention, its capacity equals cap_g/6, and the matching classical level is 6u."
+      },
+      "local_raw_document_hash_claimed": false
+    }
+  ],
+  "inherited_input_boundaries": {
+    "source": "NCO's explicitly credited original-model interfaces retain their prior scope.",
+    "inputs": [
+      "GKS/domain monotonicity",
+      "Bulk infrared upper comparison with the fixed walk Green for positive charges",
+      "Actual full-Gaussian source inequalities",
+      "Original complete-record passage and containment",
+      "Capacity-to-fourth-deficit inequality and the retained moment conditions needed for a non-Gaussian conclusion"
+    ],
+    "fresh_recursive_read_or_review_claimed": false,
+    "standalone_walk_proof": "WOV directly proves all additional heat/Green/fractional-moment/occupation/lifetime/Gaussian-source estimates used for its walk theorem."
+  },
+  "theorem_scope": {
+    "model": "Continuous-time NN walk on Z^3, each directed bond rate one, total rate six, independent NCO obstacle marginal.",
+    "source": "w_R(x)=exp(-|x|^2/(2R^2)), unmodified full Gaussian, every real R>=1.",
+    "capacity": "Reciprocal of minimum Green energy over nonnegative probability charges on a finite set; empty-set capacity zero.",
+    "upper": "W_R(alpha/R)<=C R^5 min(1,alpha^-2), all real R>=1 and all alpha>0 (WOV6).",
+    "lower": "W_R(alpha/R)>=c R^5 min(1,alpha^-2), all real R>=1 and 0<alpha<=R only (WOV7).",
+    "key_estimates": [
+      "q=5/2 fixed, ||g(X_t)||_q<=C(1+t)^(-1/2)",
+      "Occupation trial cap_g(A_t)>=t^2/I_t",
+      "Minkowski ||I_t||_q<=C t^(3/2), with no independence of time increments",
+      "Annealed lifetime <=C u^-2 and symmetric row-sum quadratic-form bound",
+      "Full Gaussian l2 squared norm comparable to R^3; unobstructed form comparable to R^5"
+    ],
+    "microscopic_qualification": "c R^3 exp(-u/g0)<=W_R(u)<=C R^3 u^-2 exp(-u/(2g0)), all u>0; no sharp microscopic exponential asymptotic claimed.",
+    "covariance_type": "Ordinary annealed killed-walk quadratic form, not a trace and not an original Ising or OS stress covariance."
+  },
+  "conditional_ising_interface": {
+    "original_model_retained": true,
+    "unconditional_normalizer": "V_R>=c R^3 lambda_R, by the full-Gaussian midpoint identity.",
+    "assumptions": [
+      "Some fixed a>0 gives lambda_R>=a R^2 for every sufficiently large real R.",
+      "An unbounded J subset [1,infinity) has: for each fixed alpha in J, finite C_*(alpha)>0 and R_0(alpha) give E V_R(D^(alpha/R))<=C_*(alpha) W_R(alpha/R) for every real R>=R_0(alpha).",
+      "liminf as alpha->infinity along J of C_*(alpha)/alpha^2 is zero."
+    ],
+    "limit_order": "Choose one alpha first using the liminf condition; then use all sufficiently large real R above its threshold. No coupled alpha_R limit and no uniform threshold over alpha.",
+    "consequence": "NCO29 fixed contraction; then WOV29 fixed M,b,eta>0 native positive-capacity event in the original law for all real R above one threshold.",
+    "consequence_status": "Conditional only; actual Ising comparison and positive amplitude remain unproved.",
+    "sufficient_not_necessary": true
+  },
+  "endpoint_certificate": {
+    "original_model": true,
+    "statement": "A_R(u)<=P_R(u), exp(-2u/g0)<=P_R(u)<=exp(-u/g0); P_R(alpha/R)->1 for each fixed alpha>0.",
+    "diagonal_sources": "Repeated endpoints give singleton capacity 1/g0 and are retained in the normalized source-pair sum.",
+    "limitation": "A certificate tending to one does not imply a lower bound tending to one for the actual annealed Ising variance.",
+    "straight_segment_boundary": "Existing NCO entrywise failure does not refute a PSD, same-source variance or obstacle-averaged comparison."
+  },
+  "unpaid_original_targets": [
+    "WOV26/NCO29 in the actual original Ising model",
+    "A positive Coulomb-amplitude lower bound",
+    "An unconditional native positive-capacity or non-Gaussian floor",
+    "SSH29 and original signed stress SF16/CS33",
+    "Common nonzero Ward normalization",
+    "The complete fixed-pure-power, all-real-mesh, Schwartz-moment, non-Gaussian OS/Mobius scaling-limit target"
+  ],
+  "publication_scope": {
+    "preparation_state": "Reviewed mathematics and author acceptance completed; root owns actual publication operations.",
+    "planned_path_count": 9,
+    "planned_paths": [
+      "ENTRY.md",
+      "README.md",
+      "work/open-estimate.md",
+      "work/walk-obstacle-variance.md",
+      "msg/batch23-walk-obstacle-review.md",
+      "output/batch-23.md",
+      "input/batch23-source.json",
+      "msg/review-batch23-scope.md",
+      "output/publication-batch-22.json"
+    ],
+    "previous_actual_receipt": {
+      "path": "output/publication-batch-22.json",
+      "owner": "/root",
+      "scope": "Actual NCO22 publication and the Forum21-22 comment 6127158882; this is not a new batch23 Forum post."
+    },
+    "remaining_root_operations": [
+      "Refresh actual main and use its latest parent tree",
+      "Build only the intended unit paths",
+      "Non-force update with expected SHA",
+      "Preserve all 13 peer units and other out-of-scope paths with their modes and blobs",
+      "Read back actual commit/tree and unit files"
+    ],
+    "future_commit_recorded": false,
+    "remote_or_forum_write_by_integrator": false,
+    "other_candidates_adopted": false,
+    "simulations_or_enumeration_as_proof": false,
+    "priority_or_exhaustive_peer_coverage_claim": false
+  }
+}

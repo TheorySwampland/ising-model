@@ -3235,3 +3235,138 @@ G_{D_n}\preceq8\frac{1+t_c}{1-t_c}\,g_{D_n},
 \]
 
 常数与 n 无关。因此该例不排除一般 PSD、同源方差或障碍平均比较。独审 R1 要求收窄初稿的过强措辞并补入此反向边界；修订全文已独审并由原作者完整接收。下一步应直接估计 (28.4) 的原同源方差，或寻求更强随机几何机制；第 27 节实际剪切条件亦保持未付。完整原问题继续 OPEN。
+
+
+## 29. 第二十三批：同源 walk 方差的精确阶与原 Ising 比较
+
+### 29.1 原障碍、完整源及全部实尺度
+
+[WOV1–WOV31](walk-obstacle-variance.md)保留第 28 节的独立障碍律
+\(\mathbb P(\mathcal O^u\cap A=\varnothing)=e^{-u\operatorname{cap}_g(A)}\)、
+\(D^u=\mathbb Z^3\setminus\mathcal O^u\) 和每条有向 NN 边跳跃率一的 walk。
+其总率为六，有限诱导域中 \(g_D=(6I-\operatorname{Adj}_D)^{-1}\) 保留 ambient exit diagonal；
+离散时间 Green 为 \(6g\)，经典障碍强度对应 \(6u\)。
+使用原完整 \(w_R(x)=e^{-|x|^2/(2R^2)}\)，定义
+
+\[
+\mathcal W_R(u)=\mathbb E\, w_R^{\mathsf T}g_{D^u}w_R.
+\tag{29.1}
+\]
+
+删除起点时 killed kernel 的该行、列为零，等价于自动限制同一个源。
+源的两端、全部非对角和以及每个实数 \(R\ge1\) 均保留。已证
+
+\[
+\mathcal W_R(\alpha/R)\le CR^5\min\{1,\alpha^{-2}\}
+\quad(R\ge1\text{ real},\ \alpha>0),
+\tag{29.2}
+\]
+
+以及
+
+\[
+\mathcal W_R(\alpha/R)\ge cR^5\min\{1,\alpha^{-2}\}
+\quad(R\ge1\text{ real},\ 0<\alpha\le R).
+\tag{29.3}
+\]
+
+这些结论只涉及 walk covariance；未用 killed Gaussian 核替换原自由删域 Ising covariance。
+
+### 29.2 完整行和的证明机制与大强度限定
+
+固定 \(q=5/2\)，三维热核和 \(g(x)\asymp(1+|x|)^{-1}\) 给
+\(\|g(X_t)\|_q\le C(1+t)^{-1/2}\)。对有限时段 range \(A_t\) 的占据试探电荷，
+\(I_t=\int_0^t\int_0^t g(X_s-X_r)\,ds\,dr\) 满足
+\(\operatorname{cap}_g(A_t)\ge t^2/I_t\)。
+Minkowski 只用增量的分布，不假定不同增量独立，得到
+
+\[
+\|I_t\|_q\le Ct^{3/2},\qquad
+\int_0^\infty E e^{-u\operatorname{cap}_g(A_t)}\,dt\le Cu^{-2}.
+\tag{29.4}
+\]
+
+\(q<3\) 用于 Green 矩的局部可积性，\(q>2\) 用于时间尾可积性。
+精确避集律把第二式识别为 averaged killed-Green 的行和；对称性给任意有限实源
+\(|f^{\mathsf T}\mathbb E g_{D^u}f|\le Cu^{-2}\|f\|_2^2\)。
+完整 Gaussian 满足 \(\|w_R\|_2^2\asymp R^3\)，无障碍二次型为 \(\asymp R^5\)，二者合成 (29.2)。
+这是普通二次型控制，不是 trace 或原 OS stress Gram。
+
+下界取 \(L=R/\max\{1,\alpha\}\ge1\)。
+walk 在 \(cL^2\) 时段保持于半径 \(L\) 球内的概率有统一下界，
+range 容量至多 \(CL\)，且 \(uL\le1\)；在该事件上完整两端 Gaussian 权重有统一下界。
+当 \(\alpha>R\) 时此 \(L\ge1\) 机制不再适用。对所有 \(u>0\) 另有
+
+\[
+cR^3e^{-u/g(0)}
+\le\mathcal W_R(u)
+\le CR^3u^{-2}e^{-u/(2g(0))}.
+\tag{29.5}
+\]
+
+因此固定 \(R\) 下不能把 (29.3) 的多项式下界延伸到全部 \(\alpha>R\)；
+未声称精确的微观指数渐近。
+
+### 29.3 原 Ising 的充分比较仍待证明
+
+原 \(G,\lambda_R,V_R\) 及 \(V_R(D)\) 继续采用原临界自由态。
+Gaussian 中点恒等式无条件给 \(V_R\ge cR^3\lambda_R\)，但不产生
+\(\lambda_R\ge aR^2\)。WOV26–29 的充分假设是：存在 \(a>0\)，所有大实 \(R\)
+满足该幅度下界；并存在无界 \(\mathcal J\subset[1,\infty)\)，使每个固定
+\(\alpha\in\mathcal J\) 有有限 \(C_*(\alpha),R_0(\alpha)\)，对所有实
+\(R\ge R_0(\alpha)\) 成立
+
+\[
+\mathbb E V_R(D^{\alpha/R})\le C_*(\alpha)\mathcal W_R(\alpha/R),
+\qquad
+\liminf_{\substack{\alpha\to\infty\\\alpha\in\mathcal J}}
+\frac{C_*(\alpha)}{\alpha^2}=0.
+\tag{29.6}
+\]
+
+由 (29.2) 得
+\(\mathcal A_R(\alpha/R)\le(C/a)C_*(\alpha)/\alpha^2\)。
+先用 liminf 条件选定一个使右端小于一的 \(\alpha\)，再取全部充分大实 \(R\)；
+不令 \(\alpha=\alpha_R\)，也不要求 \(R_0(\alpha)\) 一致有界。
+这才支付 NCO29。原 source prior 和完整 marked odd-edge current law 下，
+NCO30–32 继而给固定 \(M,b,\eta>0\) 及实阈值 \(R_*\)，使
+
+\[
+Q_R(S\subset Q_{MR},\ c_R(S)\ge b)\ge\eta
+\quad(R\ge R_*\text{ real}).
+\tag{29.7}
+\]
+
+重复物理端点的原 marks 保留，未假定其奇边分量总是 singleton。
+常数比较、或 \(C_*(\alpha)=O(\alpha^\gamma)\) 且 \(\gamma<2\)，都足以满足这项条件；
+(29.6) 是充分而非必要条件。原平均 Ising 比较及幅度下界仍均未证，
+故 (29.7) 和经既有 capacity-to-fourth-deficit 得到的非高斯幅度仍为条件性推论。
+
+### 29.4 端点上界的明确局限与采用范围
+
+原 GKS 先作域比较再平均，只给 WOV30 的合法上界证书
+
+\[
+\mathcal A_R(u)\le\mathcal P_R(u)
+=\frac1{V_R}\sum_{x,y}w_R(x)w_R(y)G(x-y)
+e^{-u\operatorname{cap}_g(\{x,y\})}.
+\tag{29.8}
+\]
+
+二点概率电荷的最小能量给
+\(\operatorname{cap}_g(\{x,y\})=2/[g(0)+g(x-y)]\)，也包含对角 singleton。
+因此 \(e^{-2u/g(0)}\le\mathcal P_R(u)\le e^{-u/g(0)}\)，每个固定
+\(\alpha>0\) 下 \(\mathcal P_R(\alpha/R)\to1\)。
+该证书不能供给所需的固定收缩；它没有给实际 \(\mathcal A_R\) 趋于一的下界。
+第 28.4 节的直段也只排除 entrywise 比较，不排除 (29.6) 或一般 PSD 路线。
+
+本稿由 /root/native_route 和 /root 共同开发；
+唯一非贡献者 /root/stress_route 已完整重建全部 WOV1–31，全文读取固定 NCO
+并按实际所需深度核对 RI 原源，给初冻无修订 PASS。
+作者已全文读回并接受 [291 LF 独审](../msg/batch23-walk-obstacle-review.md)，
+不增加独审票，也未递归升级未读的祖先来源。
+批次入口为 [报告](../output/batch-23.md)、[来源账](../input/batch23-source.json)
+和[范围记录](../msg/review-batch23-scope.md)。
+接续需控制 retained endpoints 之间实际 Ising correlation 的内域响应，
+或寻找不依赖该幅度分支的原生几何机制；第 27 节原 signed stress、
+共同 Ward 幅度及原题完整非高斯 OS/Möbius 联合命题继续 OPEN。

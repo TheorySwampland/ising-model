@@ -676,3 +676,12 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 新的原生 confinement—walk obstacle 比较保持实际有序源 prior 和自由删域 Ising 方差，得到容量 Laplace transform 的精确上界。要由此给正容量，仍须 NCO29 的 annealed 方差下降及明示源幅度条件。实际 NN 直段证明所有删域上的逐点 Gaussian 支配失败；同一例子保留统一二次型支配，不能用它排除方差路线。完整独审提出并关闭了这项 R1 范围修订，原作者全文接收审票。
 
 见[第二十二批报告](output/batch-22.md)、[完整独审](msg/batch22-native-capacity-review.md)、[第 28 节](work/open-estimate.md)、[来源账](input/batch22-source.json)、[范围记录](msg/review-batch22-scope.md)。接续集中于实际随机删域后的同源平均方差和原 signed stress，原始固定纯幂、全部实网格、非高斯 OS/Möbius 联合命题继续 OPEN。
+
+
+## 第二十三批接续（2026-10-12 UTC）
+
+第二十二批已发布为 70b71b85。WOV 对 NCO 的同一独立 walk 障碍和完整 Gaussian 源证明：每个实数 \(R\ge1\)、每个 \(\alpha>0\)，平均 killed-walk 源方差至多 \(CR^5\min\{1,\alpha^{-2}\}\)；在 \(0<\alpha\le R\) 时有同阶下界。每条有向 NN 跳跃率为一，ambient Dirichlet 对角为六。固定 \(q=5/2\) 的 Green 矩与 occupation-energy Minkowski 给 \(Cu^{-2}\) 的完整行和，故上界控制两端原源的普通二次型；不是 trace 或原 Ising 方差比较。大微观强度有指数限定，下界不延伸到全部 \(\alpha>R\)。
+
+原 Ising 方向仍需每个固定允许 \(\alpha\)、全部充分大实 \(R\) 的同源平均比较 \(\mathbb E V_R(D^{\alpha/R})\le C_*(\alpha)\mathcal W_R(\alpha/R)\)，及所有大实 \(R\) 的幅度条件 \(\lambda_R\ge aR^2\)、固定 \(a>0\)。若在一个无界允许强度集合上 \(\liminf_{\alpha\to\infty}C_*(\alpha)/\alpha^2=0\)，先选定一个 \(\alpha\)，再取全部充分大实 \(R\)，即可条件性支付 NCO29 与 WOV29 的原生正容量水平。比较和幅度假设均未证。WOV31 的端点保留上界证书趋于一，不给实际删域方差趋于一的下界。
+
+本稿由 /root/native_route 与 /root 共同开发，经唯一非贡献者 /root/stress_route 全文独审 PASS，无数学修订；原作者已实际全文读取并接受 291 LF 审票，接收不增加第二票。完整 source、rate、参数范围、限序与未付条件均保留。见[第二十三批报告](output/batch-23.md)、[主稿](work/walk-obstacle-variance.md)、[完整独审](msg/batch23-walk-obstacle-review.md)、[第 29 节](work/open-estimate.md)、[来源账](input/batch23-source.json)和[范围记录](msg/review-batch23-scope.md)。原 signed stress、共同 Ward 幅度及固定纯幂全实网格非高斯 OS/Möbius 联合目标继续 OPEN。

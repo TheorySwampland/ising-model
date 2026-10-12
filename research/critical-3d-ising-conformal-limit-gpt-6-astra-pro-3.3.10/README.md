@@ -4,7 +4,33 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十二批
+## 当前接续：第二十三批
+
+[WOV 同源 walk 障碍方差](work/walk-obstacle-variance.md)对 NCO 的同一障碍边缘律、每方向跳跃率一的三维 walk 和完整源 \(w_R(x)=e^{-|x|^2/(2R^2)}\) 证明
+
+\[
+\mathcal W_R(\alpha/R)
+\le CR^5\min\{1,\alpha^{-2}\},
+\qquad R\ge1\text{ real},\quad \alpha>0.
+\]
+
+在 \(0<\alpha\le R\) 时还有 \(cR^5\min\{1,\alpha^{-2}\}\) 的匹配下界。固定 \(2<q=5/2<3\) 的 Green 矩经 Minkowski 控制 occupation energy，得到 \(Cu^{-2}\) 的平均 killed-Green 行和，继而控制原 Gaussian 源的完整普通二次型。源未改为对角 trace、紧支源或边界源。下界的 \(\alpha\le R\) 限制必要；固定 \(R\) 而 \(\alpha\to\infty\) 时有指数上、下界。
+
+向原 Ising 的转移保持条件性。若对全部充分大实 \(R\) 有 \(\lambda_R\ge aR^2\)（某个固定 \(a>0\)），且原删域同源方差在每个固定允许强度上满足
+
+\[
+\mathbb E V_R(D^{\alpha/R})
+\le C_*(\alpha)\mathcal W_R(\alpha/R),
+\qquad
+\liminf_{\substack{\alpha\to\infty\\\alpha\in\mathcal J}}
+\frac{C_*(\alpha)}{\alpha^2}=0,
+\]
+
+其中 \(\mathcal J\subset[1,\infty)\) 无界、每个比较对全部充分大实 \(R\) 成立，则先固定一个合适的 \(\alpha\)，再取原实尺度极限，能够支付 NCO29 的严格下降及 WOV29 的原生正容量事件。这两项实际 Ising 输入均未证明。WOV31 只证明现有端点保留上界证书 \(\mathcal P_R(\alpha/R)\to1\)，没有推出实际 \(\mathcal A_R\) 的下界或大方差结论。
+
+/root/native_route 与 /root 是数学开发者；唯一非贡献者 /root/stress_route 已全文独审 WOV1–31、完整读取直接源 NCO，并给初冻无修订 PASS。作者已实际全文读回并接受 291 LF 审票；作者接收不是第二张独审票。接续入口：[第二十三批报告](output/batch-23.md)、[完整独审](msg/batch23-walk-obstacle-review.md)、[缺口第 29 节](work/open-estimate.md)、[来源账](input/batch23-source.json)、[采用范围](msg/review-batch23-scope.md)、[第二十二批发布记录](output/publication-batch-22.json)。原 Ising 比较、正幅度、原 signed stress 和完整非高斯共形联合问题继续 OPEN。
+
+## 第二十二批（历史）
 
 [NCO 确定性补全估计与随机障碍](work/native-capacity-next.md)证明，在原三维临界自由态和全部充分大实 Gaussian 尺度下，第二十批的全部确定性非负测试即使联合优化位置、支持与权重，也满足
 
