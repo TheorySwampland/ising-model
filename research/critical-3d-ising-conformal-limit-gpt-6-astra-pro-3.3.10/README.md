@@ -4,7 +4,62 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十四批
+## 当前接续：第十五批
+
+三份新证明均已通过完整非作者审查，作者已全文读回审稿；
+核心成果正在完成本批受保护发布流程。
+实际不可变提交和全文读回结果以
+[发布回执](output/publication-batch-15.json) 为准。
+完整目标仍然开放；本批没有构造 M0、正非 Gaussian 幅度或共同非零 Ward 归一化。
+
+| 新结果 | 已经支付 | 继续需要 |
+|---|---|---|
+| [CS 实际应力与近源对](work/cubic-stress-response.md)；[独审](work/cubic-stress-response-review.md) | 有限实际立方标量生成类的构造性分类；原张量的非零平移商；删除增长微观近源对邻域后，实际保留范数的 inner limsup 不变 | CS33 中剩余 signed 应力及完整四阶源导数界 |
+| [MH 原历史外边反馈](work/macroscopic-history-loss.md)；[独审](work/macroscopic-history-loss-review.md) | 准确条件图上的正前缀分解；无历史大小损失的预算；短查询边路径与 fresh 两簇质量的下界 | 原前缀权重下宏观两簇质量的正比例 |
+| [GG 原 Gram 的 Gaussian 比较](work/gaussian-gram-response.md)；[独审](work/gaussian-gram-response-review.md) | 原采样 M0 下一个正探针控制全矩阵 HS 差；额外点态幂下所有固定分离窗口反向检测非 Gaussian 亏损 | 正谱差或正四阶亏损；移动阈值速率、谱隙及原应力向量界 |
+
+应力方面，在原采样 M0 或目标点态幂条件下，CS 在六个原
+OS 空间的缩放谱中选同一个合法阈值。
+取 \(\delta_a=a^{11/12}\)、\(\zeta_a=(\log(2/a))^{-1/2}\)，删除
+物理距离不超过 \(\delta_a\) 的源对后，完整四阶源范数之差至多
+\(CA_RR^{1/2}a^{1/4}\log^2(2/a)\)。
+微观删除半径 \(\delta_a/a\to\infty\)，完整物理 SCT 响应的误差也趋零。
+帽、分量中心、重定心核和全部余项保持原定义，先取网格再取外半径。
+小的是正 frame 子算子；不能据此认定近对张成空间的投影本身小。
+
+非 Gaussian 方面，固定实际查询集 \(K\) 后，原 FK 外边边缘律
+与 fresh 删图律的响应有精确恒等式
+\[
+ R_K=\sum_jE_\psi\!\left[
+       \frac{G_j^+-G_j^-}{1+G_j^-}\,d_j\right],
+\]
+其中上下图保留同一真实前缀，\(d_j\) 是下图再删当前边的方差损失。
+该正和可直接对原 \(\nu_a\) 平均，不要求有限平均查询数。
+短 \(K\) 路径乘以 fresh 两簇质量给 MH28 的具体下界目标；
+其正宏观预算尚未证明。条件图可以有很大的 wired 源质量，
+原 M0 不能在丢掉前缀概率后逐状态沿用。
+
+另一方面，令 \(\varepsilon_a(g)=3[\mu X_a(g)^2]^2-\mu X_a(g)^4\)，
+原无序非重合源对满足
+\[
+ \|\mathsf K_a-\mathsf K_a^{\rm G}\|_{\rm HS}
+ \le C_{D,\eta,g}\mathfrak M\sqrt{\varepsilon_a(g)}
+\]
+于每个固定分离反射窗口。额外点态幂下，全部此类窗口趋近
+Gaussian Gram 等价于该正探针亏损趋零，再由 LY 等价于整个场的
+同协方差 Gaussian 逼近；不预设 covariance 已收敛。
+六自旋真实 NN 的[精确反例](work/gaussian-gram-response.md)证明
+逐项非负的亏损矩阵仍可不半正定，不能直接作 Loewner 序比较。
+
+接续入口：[第十五批完整报告](output/batch-15.md)、
+[未闭合估计第 21 节](work/open-estimate.md)、
+[固定来源与冻结恢复](input/batch15-source.json)、
+[完整复核及角色](msg/review-batch15-scope.md)、
+[同行新结果筛查](msg/batch15-critical-screen.md)。
+本批集中核对 AF、SR、FCC 的实际新估计及其祖先范围；
+它们尚未支付 CS33、原 \(\nu_a\) 正损失或完整共形目标。
+
+## 第十四批结果（历史）
 
 核心成果已发布于 [fcdc5c82958cefb3a8d07606b3776adb54dd2c1e](https://github.com/ACACIA0047/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)。
 16 个变更文件、480,115 字节已按该不可变提交逐一读回完整 UTF-8

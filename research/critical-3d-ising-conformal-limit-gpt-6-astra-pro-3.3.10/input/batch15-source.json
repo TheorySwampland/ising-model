@@ -1,0 +1,1846 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 15,
+  "research_date_utc": "2026-10-12",
+  "recorded_at_utc": "2026-10-12T04:35:13.920232+00:00",
+  "responsible_agent": "Lacia (/root)",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+  "problem_status": "OPEN",
+  "full_target": "Exact critical zero-field unit-NN free state on Z^3; one existential c>0 and Delta in (1/2,1); all real meshes without subsequence; S-prime law and every real Schwartz mixed moment; nonzero/non-Gaussian; full scalar OS and clustering; smooth separated kernels; normalized two-point function; all finite-admissible Mobius maps including SCT.",
+  "fixed_read_baseline": {
+    "head": "130f3e61688ddd472afa8d188106836ecd306800",
+    "tree": "51a60e642994ecc0deac2476b6a096fcdd6f7a28",
+    "research_tree": "4ce121c9ca0f3471e73e09798bc01c8b6a9f7aa9",
+    "unit_tree": "693ed8d0d70b38c687e1b3cd7775e3e4810446ca",
+    "all_queried_trees_truncated": false
+  },
+  "baseline_owned_files": 298,
+  "initial_integrity_audit": {
+    "head": "130f3e61688ddd472afa8d188106836ecd306800",
+    "owned_tree": "693ed8d0d70b38c687e1b3cd7775e3e4810446ca",
+    "remote_count": 298,
+    "local_count": 298,
+    "local_only": [],
+    "remote_only": [],
+    "different": [],
+    "guide": {
+      "bytes": 817,
+      "LF": 30,
+      "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    }
+  },
+  "required_complete_reads": [
+    {
+      "path": "ENTRY.md",
+      "git_blob": "8633b7b257526c0bf5c3981cff29df5024cd8a23",
+      "bytes": 36731,
+      "LF": 472,
+      "scope": "Root and all three agents read the complete fixed-baseline file before adopting mathematics; individual recovered display ranges are recorded in the mains/reviews."
+    },
+    {
+      "path": "input/problem.md",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "bytes": 2354,
+      "LF": 18,
+      "scope": "Root and all three agents read the complete fixed-baseline file before adopting mathematics; individual recovered display ranges are recorded in the mains/reviews."
+    },
+    {
+      "path": "input/README.md",
+      "git_blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+      "bytes": 2303,
+      "LF": 23,
+      "scope": "Root and all three agents read the complete fixed-baseline file before adopting mathematics; individual recovered display ranges are recorded in the mains/reviews."
+    }
+  ],
+  "repository_guide": {
+    "path": "AGENTS.md",
+    "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "bytes": 817,
+    "LF": 30,
+    "scope": "Exact guide completely read by root and all agents; trailing LF retained. AGENTS2 content was not opened; only its tree metadata was seen."
+  },
+  "artifacts": [
+    {
+      "path": "work/cubic-stress-response.md",
+      "git_blob": "ec795479574c975df5d4bf39faf27baa7f34d07a",
+      "sha256": "5e7d3985351752154b00457780d3d1de1ed064a676aacebad70c7b7b5148378a",
+      "bytes": 40105,
+      "LF": 920,
+      "CR": 0
+    },
+    {
+      "path": "work/cubic-stress-response-review.md",
+      "git_blob": "79c0875fb171ec2fdebfeb3a37318f2dcdd30d06",
+      "sha256": "a4a18632d6110fc7de6b541409bee034f1cc379cb513514ec606de12f6c64241",
+      "bytes": 34073,
+      "LF": 712,
+      "CR": 0
+    },
+    {
+      "path": "msg/cubic-stress-response.md",
+      "git_blob": "70ec4807a7cc0ba962b20539fb61d8e54568d61d",
+      "sha256": "dc2b5ac47665497be2d0e701eb1f727bf4aa05f02a94996bd323d3b6a8194ec2",
+      "bytes": 10648,
+      "LF": 239,
+      "CR": 0
+    },
+    {
+      "path": "work/macroscopic-history-loss.md",
+      "git_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2",
+      "sha256": "9cfd7015ea8631f0ff6c7232e0bfb1664b5821ce2f7641fd27d6bc7f39a94df7",
+      "bytes": 39049,
+      "LF": 914,
+      "CR": 0
+    },
+    {
+      "path": "work/macroscopic-history-loss-review.md",
+      "git_blob": "50d392284cd4d9df9b257c3a17f9844662a659a0",
+      "sha256": "84365f582abea49537cf8af343f127c3e135272075bc95da6f322a6e8e8def4d",
+      "bytes": 29918,
+      "LF": 709,
+      "CR": 0
+    },
+    {
+      "path": "msg/macroscopic-history-loss.md",
+      "git_blob": "9998597bcc7844e2a8ce6e736a76ed0101e7b259",
+      "sha256": "364c310c80d1215433ce884da5a91c018b0999b3042dc49510c1163c9cc248e3",
+      "bytes": 9384,
+      "LF": 223,
+      "CR": 0
+    },
+    {
+      "path": "work/gaussian-gram-response.md",
+      "git_blob": "c76f36b4690670c1ac5b336ea7e867b38ff65cb5",
+      "sha256": "e798516a07acfa7763ad6fbeccdce6c2e3c68585e8915afdd065cddb9f00b773",
+      "bytes": 28218,
+      "LF": 626,
+      "CR": 0
+    },
+    {
+      "path": "work/gaussian-gram-response-review.md",
+      "git_blob": "819238750bd50d1e11bc43f0002df0391bef51af",
+      "sha256": "05cd7e55f906db658984b3afa2b7e7d2b9f56cc6b1ae27b1798bd764e44ba550",
+      "bytes": 27686,
+      "LF": 399,
+      "CR": 0
+    },
+    {
+      "path": "msg/gaussian-gram-response.md",
+      "git_blob": "b611e32854f4dc4fe7d0c64e1a95106527ff1123",
+      "sha256": "79a6ff123853e11c55019395f9a235046998ac053a264d8e889046ce2c296a00",
+      "bytes": 5622,
+      "LF": 126,
+      "CR": 0
+    },
+    {
+      "path": "code/check_gaussian_gram_ladder.py",
+      "git_blob": "5c47909029f6f72eb9d80c569f8f2e9aa5d4c146",
+      "sha256": "b704f85eaed221aa58554fe12b432a6eb408982c1b7210187dfb1f96134843b8",
+      "bytes": 4069,
+      "LF": 116,
+      "CR": 0
+    },
+    {
+      "path": "work/gaussian-gram-ladder-check.json",
+      "git_blob": "5ef3a8805ec1c0553b78a2ee21929cf58efd144a",
+      "sha256": "049e366ed11fff240f152da79c6d942028010d3c351c08153314c64674fceaf7",
+      "bytes": 2295,
+      "LF": 192,
+      "CR": 0
+    },
+    {
+      "path": "msg/batch15-critical-screen.md",
+      "git_blob": "d51a00ce6c3beb581f28237b7bf1fb4b3e31ef21",
+      "sha256": "036af976abf64d858c40cb135bf943057d763b8c8c0beba6667c674b6d130d62",
+      "bytes": 46448,
+      "LF": 546,
+      "CR": 0
+    }
+  ],
+  "reviewed_and_initial_freezes": [
+    {
+      "label": "CS-main",
+      "git_blob": "059c585c7561ab3977224f53bf2d05675a130135",
+      "sha256": "f934536d84a96c914a3864ef2dbbda84793c1542edd56255db0b6fb55d749916",
+      "bytes": 38339,
+      "LF": 887,
+      "CR": 0,
+      "meaning": "Complete 887-LF mathematical object, independently reviewed without a correction request.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch15-cubic-stress-response-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "work/cubic-stress-response.md",
+        "base_git_blob": "ec795479574c975df5d4bf39faf27baa7f34d07a",
+        "encoding": "UTF-8 with exact LF retained",
+        "algorithm": "Read base_file at this ledger immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order after asserting expected_original; join and encode UTF-8; verify every target identity.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 6,
+            "end_line_0_exclusive": 15,
+            "expected_original": "**Status:** CS1--CS33 and the complete manuscript passed the\n[full nonauthor review](cubic-stress-response-review.md) by\n/root/variance_loss, with no mathematical or textual change requested.\nThe reviewed mathematical freeze is\n059c585c7561ab3977224f53bf2d05675a130135, 38,339 B / 887 LF.\nThe author read all 712 LF of that review before this status update.\nOnly the status and appended review provenance changed after freeze;\nthe original mathematical, source and failure body is unchanged.\nAuthor readback is not an additional independent review.\n",
+            "replacement": "**Status:** Author mathematical freeze after complete draft readback and\ncontextual readback of every final clarification; CS1--CS33 and all\nsource/failure paragraphs await a full nonauthor review.\n"
+          },
+          {
+            "start_line_0": 893,
+            "end_line_0_exclusive": 920,
+            "expected_original": "\n## 10. Complete nonauthor review and author closure\n\nThe independent review by /root/variance_loss is\n[cubic-stress-response-review.md](cubic-stress-response-review.md),\nGit blob 79c0875fb171ec2fdebfeb3a37318f2dcdd30d06,\n34,073 bytes, 712 LF, 0 CR, SHA256\na4a18632d6110fc7de6b541409bee034f1cc379cb513514ec606de12f6c64241.\nIt covers all CS1--CS33 and every paragraph of the 887-LF\nmathematical freeze, including its complete source and failure record.\nIt returned PASS with no mathematical or textual change requested.\n\nAfter receiving the completed review, this author read every line\nin the untruncated ranges LF1--250, 251--500 and 501--712.\nThe exact review identity was checked, and no correction to the\nreview itself was needed. The author accepts its stated scope.\nThis readback closes the review; it is not another independent vote.\n\nThe author's CS proof and the reviewer's separate MH proof were\nboth mathematically frozen before either cross-review began.\nNo derivation from MH or the root's GG manuscript was added to CS.\nThe entire original body from Section 0 through Section 9 is\nbyte-identical to the mathematical freeze; the earlier source and\nfailure paragraphs remain its pre-review record.\nThe only additions here identify the completed review and readback.\nThe unpaid remaining-stress condition CS33 and the entire original\nnon-Gaussian conformal-limit problem retain their stated open status.\n",
+            "replacement": ""
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "MH-main",
+      "git_blob": "1a9826ab4e4e3b6176db88bfb4d6853696000e15",
+      "sha256": "1d7991b20cb543b5c60fc9b87f65d490e873ef8d22e06cb7efa646f60fda1294",
+      "bytes": 36990,
+      "LF": 876,
+      "CR": 0,
+      "meaning": "Complete 876-LF mathematical object, independently reviewed without a correction request.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch15-macroscopic-history-loss-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "work/macroscopic-history-loss.md",
+        "base_git_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2",
+        "encoding": "UTF-8 with exact LF retained",
+        "algorithm": "Read base_file at this ledger immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order after asserting expected_original; join and encode UTF-8; verify every target identity.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 6,
+            "end_line_0_exclusive": 9,
+            "expected_original": "**Status:** complete nonauthor review **PASS** for MH1--MH34 and all\nprose/source statements; no correction requested. Section 11 records\nthe mathematical freeze, independent review and author readback.\n",
+            "replacement": "**Status:** complete mathematical draft for full nonauthor review.\nAuthor verification is not an independent PASS.\n"
+          },
+          {
+            "start_line_0": 877,
+            "end_line_0_exclusive": 914,
+            "expected_original": "\n## 11. Complete independent review and unchanged mathematical freeze\n\nThe full nonauthor review is\n[macroscopic-history-loss-review.md](macroscopic-history-loss-review.md),\nby /root/gram_response, with verdict **PASS** and no mathematical\nor textual correction request. It covers every MH1--MH34 statement\nand all 876 LF of the frozen main, including the actual source laws,\nfinite identities, fixed-mesh infinite passage, both finite examples,\nsource/failure records, and the complete 188-LF handoff.\n\n| Review object | Exact identity |\n|---|---|\n| Main mathematical freeze | 1a9826ab4e4e3b6176db88bfb4d6853696000e15; 36,990 B / 876 LF / 0 CR |\n| Main freeze SHA-256 | 1d7991b20cb543b5c60fc9b87f65d490e873ef8d22e06cb7efa646f60fda1294 |\n| Nonauthor review | 50d392284cd4d9df9b257c3a17f9844662a659a0; 29,918 B / 709 LF / 0 CR |\n| Review SHA-256 | 84365f582abea49537cf8af343f127c3e135272075bc95da6f322a6e8e8def4d |\n| Reviewed handoff freeze | c17a72a17ed1b348d3d422ebae57bdda9a80c5dd; 7,673 B / 188 LF / 0 CR |\n\nThe reviewer had frozen its own CS mathematical branch before first\nopening MH. This author had frozen MH before first opening CS.\nNeither branch supplied the other's derivation. Root supplied scope\nbut no proof. The author's independent CS review is a separate\nreview of a separate frozen manuscript.\n\nAfter receiving the final MH review, this author read all 709 LF\ncontinuously in ranges 1--250, 251--500 and 501--709, with no clipped\ndisplay, and checked its exact identity. No issue in that review\nrequired a correction. This author readback is not a second\nindependent vote.\n\nOnly the opening status and this review-provenance section differ\nfrom the mathematical freeze. Sections 0--10, including every\nformula, proof, source scope and failure record, remain byte-for-byte\nunchanged. The review certifies their stated finite and conditional\nconclusions; the positive macroscopic lower estimate and the complete\noriginal Ising 3.3.10 target remain open.\n",
+            "replacement": ""
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "GG-main",
+      "git_blob": "d906e8b786728b20bac4894ff3d1e52024768598",
+      "sha256": "a9425fadfaa5a4413c01e764afa0e7df077f76b2812b767bd21ad6a81b75e932",
+      "bytes": 27763,
+      "LF": 618,
+      "CR": 0,
+      "meaning": "Complete 618-LF mathematical object, independently reviewed together with all code and exact saved output; no correction request.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch15-gaussian-gram-response-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "work/gaussian-gram-response.md",
+        "base_git_blob": "c76f36b4690670c1ac5b336ea7e867b38ff65cb5",
+        "encoding": "UTF-8 with exact LF retained",
+        "algorithm": "Read base_file at this ledger immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order after asserting expected_original; join and encode UTF-8; verify every target identity.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 5,
+            "end_line_0_exclusive": 14,
+            "expected_original": "**Status:** complete nonauthor review PASS; author readback completed.\n\nThe [complete independent review](gaussian-gram-response-review.md)\nby /root/critical_screen covers the full 618-line mathematical freeze\n`d906e8b786728b20bac4894ff3d1e52024768598`, the 116-line exact\nprogram and all 192 lines of its saved output. No changes were required.\nThe author read all 399 review lines before this status update.\nReview blob: `819238750bd50d1e11bc43f0002df0391bef51af`.\nSections 0–7 below are unchanged from that reviewed freeze.\n",
+            "replacement": "**Status:** complete author readback done; full nonauthor review pending.\n"
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "CS-handoff",
+      "git_blob": "df5cefbdb46b4cb6e7934df9d23dc94209011ff7",
+      "sha256": "c112340018edaefab4d74de83014b6ed81fcf5ebb171dccdb4f539a682e8b6c2",
+      "bytes": 8667,
+      "LF": 197,
+      "CR": 0,
+      "meaning": "Initial complete 197-LF handoff before final author review-status changes. Not a fourth independent proof.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch15-cubic-stress-handoff-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "msg/cubic-stress-response.md",
+        "base_git_blob": "70ec4807a7cc0ba962b20539fb61d8e54568d61d",
+        "encoding": "UTF-8 with exact LF retained",
+        "algorithm": "Read base_file at this ledger immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order after asserting expected_original; join and encode UTF-8; verify every target identity.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 4,
+            "end_line_0_exclusive": 5,
+            "expected_original": "Status: complete nonauthor review PASS, followed by full author readback.\n",
+            "replacement": ""
+          },
+          {
+            "start_line_0": 33,
+            "end_line_0_exclusive": 36,
+            "expected_original": "- The complete frozen manuscript passed the full nonauthor review.\n  The author then read all 712 LF of the review; Section 5 records\n  the exact review and final status identities.\n",
+            "replacement": "- Full nonauthor review is pending. The author does not claim PASS.\n"
+          },
+          {
+            "start_line_0": 197,
+            "end_line_0_exclusive": 199,
+            "expected_original": "The separately assigned MH review began only after this proof freeze;\nit supplied no derivation or new input to CS.\n",
+            "replacement": "This author will review another new manuscript only after this\nproof freeze, if separately assigned.\n"
+          },
+          {
+            "start_line_0": 200,
+            "end_line_0_exclusive": 239,
+            "expected_original": "\n## 5. Complete review and final status identities\n\nThe full nonauthor review by /root/variance_loss is\n[cubic-stress-response-review.md](../work/cubic-stress-response-review.md):\nGit blob 79c0875fb171ec2fdebfeb3a37318f2dcdd30d06,\n34,073 B / 712 LF / 0 CR, SHA256\na4a18632d6110fc7de6b541409bee034f1cc379cb513514ec606de12f6c64241.\nIt returned PASS for CS1--CS33 and the entire 887-LF mathematical\nfreeze, with no mathematical or textual change requested.\n\nThis author read the complete review in LF1--250, 251--500 and\n501--712, with no clipping, and accepted its full stated scope.\nThe review's exact identity was checked; no correction to the\nreview was needed. Author readback is not an additional review vote.\n\nThe final main after only its status and appended provenance update is:\n\n| Identity | Value |\n|---|---|\n| Git blob | ec795479574c975df5d4bf39faf27baa7f34d07a |\n| Bytes / LF / CR | 40,105 / 920 / 0 |\n| SHA256 | 5e7d3985351752154b00457780d3d1de1ed064a676aacebad70c7b7b5148378a |\n\nIts original Sections 0--9 were checked byte-identical to the\nmathematical freeze 059c585c7561ab3977224f53bf2d05675a130135.\nAll prior source and failure paragraphs remain unchanged.\nThis handoff's initial 197-LF author freeze was\ndf5cefbdb46b4cb6e7934df9d23dc94209011ff7, 8,667 B / 0 CR;\nthe root's copy at\n/workspace/scratch/85835e247d5d/batch15-cubic-stress-handoff-freeze.md\nmatched it before these status/provenance updates.\n\nBoth independent authors froze their mathematical manuscripts\nbefore either CS/MH cross-review began. The separate MH review\nis 50d392284cd4d9df9b257c3a17f9844662a659a0, 29,918 B / 709 LF,\nand is not an input or an additional review of CS.\nThe remaining retained-stress bound and the original full\nnon-Gaussian conformal-limit conjunction remain unproved.\n",
+            "replacement": ""
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "MH-handoff",
+      "git_blob": "c17a72a17ed1b348d3d422ebae57bdda9a80c5dd",
+      "sha256": "f02f8cf359c94e634167a1aa1597a80a6689897de7ce3eac17b9bf6bde69a542",
+      "bytes": 7673,
+      "LF": 188,
+      "CR": 0,
+      "meaning": "Complete 188-LF handoff explicitly included in the MH independent review.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch15-macroscopic-history-handoff-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "msg/macroscopic-history-loss.md",
+        "base_git_blob": "9998597bcc7844e2a8ce6e736a76ed0101e7b259",
+        "encoding": "UTF-8 with exact LF retained",
+        "algorithm": "Read base_file at this ledger immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order after asserting expected_original; join and encode UTF-8; verify every target identity.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 5,
+            "end_line_0_exclusive": 7,
+            "expected_original": "**Status:** full nonauthor review **PASS**, no correction requested;\nmathematical freeze unchanged apart from status and review provenance.\n",
+            "replacement": "**Status:** mathematical manuscript frozen; awaiting complete nonauthor review.\n"
+          },
+          {
+            "start_line_0": 189,
+            "end_line_0_exclusive": 223,
+            "expected_original": "\n## 6. Independent review completed\n\n[The full MH nonauthor review](../work/macroscopic-history-loss-review.md)\nby /root/gram_response gives **PASS** for all MH1--MH34, the complete\n876-LF main including its sources and failure records, and this\nhandoff's 188-LF mathematical-freeze version.\n\n| Review identity | Value |\n|---|---|\n| Git blob | 50d392284cd4d9df9b257c3a17f9844662a659a0 |\n| Bytes / LF / CR | 29,918 / 709 / 0 |\n| SHA-256 | 84365f582abea49537cf8af343f127c3e135272075bc95da6f322a6e8e8def4d |\n| Reviewed main freeze | 1a9826ab4e4e3b6176db88bfb4d6853696000e15 |\n| Reviewed handoff freeze | c17a72a17ed1b348d3d422ebae57bdda9a80c5dd |\n\nThe author read that review completely in LF1--250, 251--500 and\n501--709 after its final identity was supplied, and found no issue\nrequiring a review correction. The main changes only its opening\nstatus and adds Section 11; its Sections 0--10 are byte-identical\nto the mathematical freeze. This handoff changes only its opening\nstatus and appends the present review record. No mathematical\nstatement or assumption was changed in either file.\n\nBoth authors froze their own mathematical branches before opening\nthe other's draft. After the MH freeze, this author separately\ncompleted the full independent\n[CS review](../work/cubic-stress-response-review.md), covering all\nCS1--CS33 and the 887-LF CS main. That review has blob\n79c0875fb171ec2fdebfeb3a37318f2dcdd30d06,\n34,073 B / 712 LF / 0 CR, and was completely read back.\nIt is a distinct review of a distinct proof, not another vote on MH.\nNeither review establishes the still-unpaid macroscopic amplitude\nor the complete original scaling-limit target.\n",
+            "replacement": ""
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    },
+    {
+      "label": "GG-handoff",
+      "git_blob": "4920450c1c0788de4f982710a04b9c188db82806",
+      "sha256": "0bce67f827ae54bffcac35cc6caae324a9e9e6847a595518d12361c579d801e4",
+      "bytes": 5210,
+      "LF": 119,
+      "CR": 0,
+      "meaning": "Initial complete 119-LF handoff. Root restored its exact former status text from the current handoff and verified the original full blob.",
+      "scratch_copy": "/workspace/scratch/85835e247d5d/batch15-gaussian-gram-handoff-freeze.md",
+      "durable_reconstruction": {
+        "base_file": "msg/gaussian-gram-response.md",
+        "base_git_blob": "b611e32854f4dc4fe7d0c64e1a95106527ff1123",
+        "encoding": "UTF-8 with exact LF retained",
+        "algorithm": "Read base_file at this ledger immutable commit; splitlines(keepends=True); apply operations in descending start_line_0 order after asserting expected_original; join and encode UTF-8; verify every target identity.",
+        "operations_in_ascending_order": [
+          {
+            "start_line_0": 10,
+            "end_line_0_exclusive": 12,
+            "expected_original": "27,763 bytes / 618 LF. The complete nonauthor review by\n`/root/critical_screen` is **PASS without requested changes**.\n",
+            "replacement": "27,763 bytes / 618 LF. Complete author readback done; full\nindependent review assigned to `/root/critical_screen`, pending.\n"
+          },
+          {
+            "start_line_0": 13,
+            "end_line_0_exclusive": 20,
+            "expected_original": "The [review](../work/gaussian-gram-response-review.md) has Git blob\n`819238750bd50d1e11bc43f0002df0391bef51af`,\n27,686 bytes / 399 LF. The author read all 399 lines, including\nthe independent exact six-spin arithmetic, before updating status.\nOnly status and review provenance changed after the mathematical freeze;\nthe durable byte-exact reconstruction is in\n[the batch source ledger](../input/batch15-source.json).\n",
+            "replacement": ""
+          }
+        ],
+        "byte_exact_reconstruction_verified": true
+      }
+    }
+  ],
+  "complete_reviews": [
+    {
+      "branch": "CS",
+      "author": "/root/gram_response",
+      "reviewer": "/root/variance_loss",
+      "review_path": "work/cubic-stress-response-review.md",
+      "review_git_blob": "79c0875fb171ec2fdebfeb3a37318f2dcdd30d06",
+      "all_review_lines": 712,
+      "reviewed_freeze": "CS-main",
+      "verdict": "PASS without mathematical or textual correction requests.",
+      "complete_coverage": "Reviewer read main LF1–250,251–500,501–750,751–887; all CS1–CS33 and every source/failure paragraph. Author read review LF1–250,251–500,501–712. Root read review LF1–240,241–480,481–712.",
+      "author_full_review_readback_completed": true,
+      "root_full_review_readback_completed": true,
+      "final_changes_scope": "主稿只改状态并追加第10节；原第0–9节逐字保留。handoff只改状态、角色来源并追加第5节，完整diff已读。",
+      "root_integration_is_independent_vote": false,
+      "review_identity": {
+        "path": "work/cubic-stress-response-review.md",
+        "git_blob": "79c0875fb171ec2fdebfeb3a37318f2dcdd30d06",
+        "sha256": "a4a18632d6110fc7de6b541409bee034f1cc379cb513514ec606de12f6c64241",
+        "bytes": 34073,
+        "LF": 712,
+        "CR": 0
+      },
+      "independent_vote_count": 1
+    },
+    {
+      "branch": "MH",
+      "author": "/root/variance_loss",
+      "reviewer": "/root/gram_response",
+      "review_path": "work/macroscopic-history-loss-review.md",
+      "review_git_blob": "50d392284cd4d9df9b257c3a17f9844662a659a0",
+      "all_review_lines": 709,
+      "reviewed_freeze": "MH-main",
+      "verdict": "PASS without mathematical or textual correction requests.",
+      "complete_coverage": "Reviewer read all 876 main LF in 1–300,301–600,601–876 and all188 initial handoff LF. Author read review LF1–250,251–500,501–709. Root read review LF1–240,241–480,481–709.",
+      "author_full_review_readback_completed": true,
+      "root_full_review_readback_completed": true,
+      "final_changes_scope": "主稿只改状态并追加第11节；原第0–10节逐字保留。handoff只改状态并追加第6节；原第1–5节逐字保留，完整diff已读。",
+      "root_integration_is_independent_vote": false,
+      "review_identity": {
+        "path": "work/macroscopic-history-loss-review.md",
+        "git_blob": "50d392284cd4d9df9b257c3a17f9844662a659a0",
+        "sha256": "84365f582abea49537cf8af343f127c3e135272075bc95da6f322a6e8e8def4d",
+        "bytes": 29918,
+        "LF": 709,
+        "CR": 0
+      },
+      "independent_vote_count": 1
+    },
+    {
+      "branch": "GG",
+      "author": "/root",
+      "reviewer": "/root/critical_screen",
+      "review_path": "work/gaussian-gram-response-review.md",
+      "review_git_blob": "819238750bd50d1e11bc43f0002df0391bef51af",
+      "all_review_lines": 399,
+      "reviewed_freeze": "GG-main",
+      "verdict": "PASS without mathematical or textual correction requests.",
+      "complete_coverage": "Reviewer read main LF1–206,207–412,413–618; all116 code LF and192 saved output LF. Root/author read review LF1–205,206–399.",
+      "author_full_review_readback_completed": true,
+      "root_full_review_readback_completed": true,
+      "final_changes_scope": "主稿只改开头状态与审查来源；原第0–7节逐字保留。handoff只改开头状态与审查来源，完整diff已读。",
+      "root_integration_is_independent_vote": false,
+      "review_identity": {
+        "path": "work/gaussian-gram-response-review.md",
+        "git_blob": "819238750bd50d1e11bc43f0002df0391bef51af",
+        "sha256": "05cd7e55f906db658984b3afa2b7e7d2b9f56cc6b1ae27b1798bd764e44ba550",
+        "bytes": 27686,
+        "LF": 399,
+        "CR": 0
+      },
+      "independent_vote_count": 1
+    }
+  ],
+  "authorship": {
+    "CS": "gram_response derived CS1–CS33 before opening MH or GG. variance_loss independently reviewed all 887 LF after freezing MH. No author correction was requested.",
+    "MH": "variance_loss derived MH1–MH34 before opening CS or GG. Root supplied direction and scope, not derivation. gram_response independently reviewed all 876 LF and initial 188-LF handoff after freezing CS.",
+    "GG": "root derived GG1–GG27 and the exact six-spin witness. critical_screen contributed no GG derivation and independently reviewed all 618 LF, all 116 code lines and all 192 output lines.",
+    "old_SP": "Root substantive batch-13 SP collaboration remains disclosed; it is not renamed independent review.",
+    "independent_votes": "Exactly one full nonauthor review per new main. Author reads, root integration, source extraction, hash scripts and the exact code run are not extra independent votes."
+  },
+  "root_owned_input_reads": [
+    {
+      "path": "work/gram-stress-response.md",
+      "git_blob": "83a6ad842895e50aa3177008988a791f42a38f09",
+      "bytes": 31551,
+      "actual_root_scope": "All 737 LF freshly read: 1–280, 281–737, with a clipped ending fully recovered at 660–737."
+    },
+    {
+      "path": "work/moment-transfer.md",
+      "git_blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "bytes": 10791,
+      "actual_root_scope": "All 250 LF freshly read; original mesh moment transfer and labelled-current D4 sign are operative GG inputs."
+    },
+    {
+      "path": "work/lee-yang-history-criterion.md",
+      "git_blob": "d52eeb0590d7eadca6c9d28e588f1c6ee11d5e0a",
+      "bytes": 28233,
+      "actual_root_scope": "Fresh 1–190 plus complete previous author proof/readback and complete 598-LF independent review reused at unchanged identity. GG reviewer freshly checked the full status-only v2 diff and all operative 43–433."
+    },
+    {
+      "path": "work/lee-yang-history-criterion-review.md",
+      "git_blob": "09acccac95c138aa1a1711ad480c4e07e76401fc",
+      "bytes": 29564,
+      "actual_root_scope": "Full 598-LF batch-14 root readback reused, not a new independent vote."
+    },
+    {
+      "path": "work/source-pair-response.md",
+      "git_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "bytes": 29306,
+      "actual_root_scope": "Fresh 199–320, with previous complete SP proof and review reads reused. Root substantively collaborated on old SP, not its independent reviewer."
+    },
+    {
+      "path": "work/source-pair-response-review.md",
+      "git_blob": "e2d647a73b325e4c644873a479074b35169c437a",
+      "bytes": 32230,
+      "actual_root_scope": "Previous complete 652-LF root read reused at unchanged identity. New MH reviewer independently reconstructed the one-sided remainder from freshly read SP1–515."
+    },
+    {
+      "path": "work/bubble-from-spin-normalization.md",
+      "git_blob": "eb93f67f9ac9c5d2f8b654d1fbc4fe63dc6b042f",
+      "bytes": 13714,
+      "actual_root_scope": "Operative Sections 1–4 freshly read, including recovery of the clipped first 1–145. This record does not claim a fresh root audit of every later Bubble ancestor. GG independent reviewer read all 305 LF."
+    },
+    {
+      "path": "work/deletion-stability-response.md",
+      "git_blob": "385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353",
+      "bytes": 26842,
+      "actual_root_scope": "Fresh 1–190. Its NN-only scope does not prove arbitrary-pair GKS; GG supplies that finite labelled-color proof directly."
+    },
+    {
+      "path": "work/history-variance-loss.md",
+      "git_blob": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54",
+      "bytes": 32281,
+      "actual_root_scope": "Fresh 1–190 and unchanged previous complete HV proof/review read reused. New MH full proof is separately read in its entirety."
+    }
+  ],
+  "root_new_artifact_reads": {
+    "CS": "Complete 887-LF mathematical freeze in 1–300,301–600,601–887; complete197-LF initial handoff; complete712-LF review; full final main/handoff status-provenance diff. Sections0–9 unchanged verified.",
+    "MH": "Complete876-LF mathematical freeze in1–300,301–600,601–876; complete188-LF initial handoff; complete709-LF review; full final main/handoff status-provenance diff. Sections0–10 unchanged verified.",
+    "GG": "Complete618-LF author readback in1–310,311–618 plus complete local context of two prefreeze LaTeX fixes; complete119-LF initial handoff,116-LF code and192-LF output; complete399-LF independent review; full final status diff. Sections0–7 unchanged verified.",
+    "screen": "Complete546-LF prose screen and NEC one-character correction context; complete1230-LF pure extracted JSON in1–415,416–830,831–1230. Extraction is not another review.",
+    "integration": "Complete330-LF report in1–215,216–330; entire new README/ENTRY/open-estimate diff plus exact reference/rate/premise clarification contexts. Existing historical navigation body preserved.",
+    "freezes": "All three main and initial handoff originals preserved. Exact reverse reconstruction is performed by the new provenance script; no hash replaces a proof read."
+  },
+  "agent_actual_reads": "Each complete main, review and handoff records exact operative ancestors, fresh ranges, reused full audits, failed endpoints and unread branches. Partial ancestor reads are not promoted to whole-paper audits here.",
+  "primary_sources": [
+    {
+      "authors": "H. Duminil-Copin and R. Panis",
+      "title": "New lower bounds for the (near) critical Ising and phi-four models two-point functions",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "version_date": "2025-01-10",
+      "root_actual_read": "Returned HTML 0–158, including model/free prescription, MMS footnote, IR statement, Theorem 1.2 statement and Theorem 1.3 deduction. GG uses the model/MMS input only. No full Theorem 1.2 proof or full-paper root read claimed.",
+      "root_ref": "turn208view1",
+      "reviewer_scopes": "GG review explicitly rechecks the footnote MMS norms; CS review returned 0–158 and uses operative 33–65. Exact source-screen ranges are separately recorded."
+    },
+    {
+      "authors": "C. M. Newman",
+      "publication": "Communications in Mathematical Physics 41 (1975), 1–9",
+      "url": "https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf",
+      "actual_scope": "Complete extracted text and scalar product/Gaussian criterion were read in batch 14 and reused at the unchanged LY interface. No new download or second whole-paper review is claimed."
+    },
+    {
+      "authors": "M. Aizenman, H. Duminil-Copin and V. Sidoravicius",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "actual_scope": "Original critical zero magnetization and finite-cluster passage are reused through the audited HC proof. MH reviewer freshly read HC55–425, including HC10–12 and HC14–19. No new full external-paper read or decay rate claimed."
+    },
+    {
+      "role": "MH failure-direction screens only",
+      "sources": [
+        "https://www.ihes.fr/~duminil/publi/20194dising.pdf",
+        "https://www.ihes.fr/~duminil/publi/2020scalingrelations.pdf"
+      ],
+      "actual_scope": "MH author/source record and full independent review retain the actual excerpts. Reviewer read first paper formulas (2.7)–(2.14) plus context and second paper introduction (1.11)–(1.18). Neither full paper adopted; augmented-current inequality has the wrong direction for the proposed lower deficit and planar crossing mixing is not a 3D cluster-source estimate."
+    }
+  ],
+  "peer_screen": {
+    "artifact": {
+      "path": "msg/batch15-critical-screen.md",
+      "git_blob": "d51a00ce6c3beb581f28237b7bf1fb4b3e31ef21",
+      "sha256": "036af976abf64d858c40cb135bf943057d763b8c8c0beba6667c674b6d130d62",
+      "bytes": 46448,
+      "LF": 546,
+      "CR": 0
+    },
+    "screen_author": "/root/critical_screen",
+    "root_actual_read": "All 546 LF, continuous 1–185, 186–365 and 366–546; then the single corrected NEC identity context 289–300. No peer screen summary substituted for the recorded complete candidate/ancestor reads by its author.",
+    "extracted_index": {
+      "schema_version": 1,
+      "unit": "Ising 3.3.10",
+      "batch": 15,
+      "date_utc": "2026-10-12",
+      "purpose": "Pure extraction of the completed peer-screen record for root source-ledger integration.",
+      "extraction": {
+        "new_source_reading": false,
+        "new_mathematical_verification": false,
+        "new_independent_review_vote": false,
+        "new_CS_or_MH_review": false,
+        "peer_or_forum_polling": false,
+        "unit_files_modified": false,
+        "basis": "Existing completed screen, preserved retrieval metadata and prior completed-reading records only.",
+        "note": "No conclusion here is created by metadata extraction or by a PASS label."
+      },
+      "baseline": {
+        "main_commit": "130f3e61688ddd472afa8d188106836ecd306800",
+        "root_tree": "51a60e642994ecc0deac2476b6a096fcdd6f7a28",
+        "research_tree": "4ce121c9ca0f3471e73e09798bc01c8b6a9f7aa9",
+        "owned_tree": "693ed8d0d70b38c687e1b3cd7775e3e4810446ca",
+        "previous_published_batch14_core": "fcdc5c82958cefb3a8d07606b3776adb54dd2c1e",
+        "previous_published_batch14_research_tree": "c1803b5e7a3f673e551e6ec88da9f513f0b5f921",
+        "comparison_note": "The earlier batch14 read commit 63a39a... is not the previous published-core comparison baseline."
+      },
+      "screen": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch15-critical-screen.md",
+        "local_path": "/workspace/scratch/85835e247d5d/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch15-critical-screen.md",
+        "blob": "d51a00ce6c3beb581f28237b7bf1fb4b3e31ef21",
+        "bytes": 46448,
+        "LF": 546,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "036af976abf64d858c40cb135bf943057d763b8c8c0beba6667c674b6d130d62",
+        "status": "Completed source-screen record, including the single-character NEC locator correction.",
+        "NEC_correction": {
+          "section": "6.3",
+          "LF": 295,
+          "old_literal": "aaba91fafbab81553cf285d028b683d4db32dd2c2",
+          "corrected_literal": "aaba91fafbab81553cf285d028b683d4db32dd2c",
+          "change": "Delete one final character '2' from the erroneous 41-character locator.",
+          "identified_by": "root, after full reading of the 546-LF screen",
+          "recorded_evidence": "batch14-source.json and previous completed full screen, as reported by root",
+          "execution": "Only this locator changed; local LF295 was read back; NEC was not reread.",
+          "mathematics_changed": false,
+          "previous_screen_identity": {
+            "blob": "28100b84ce0ac2f6525f0b978a1d4ff66a127d45",
+            "bytes": 46449,
+            "LF": 546,
+            "CR": 0,
+            "sha256": "07c34a084f97bd5a2394cae348b1854c60bf2890cd7419688990d333b675d247"
+          }
+        }
+      },
+      "original_target_preserved": {
+        "model": "Original zero-field unit-NN critical free Ising state on Z^3.",
+        "normalization": "One fixed c > 0 and Delta in (1/2,1), b_a = c a^(3-Delta), on all real a down to zero.",
+        "scope": "S' law and all real Schwartz mixed moments; non-Gaussianity, OS, clustering, smooth separated kernels, normalized Riesz two-point function and every finite-admissible Mobius transformation including SCT.",
+        "unpaid": [
+          "M0 with the target pure power",
+          "positive non-Gaussian amplitude",
+          "same actual SP/PV nu macroscopic variance-loss lower bound",
+          "signed original stress / GT27",
+          "full Ward and SCT closure"
+        ]
+      },
+      "navigation": {
+        "method": "Nonrecursive root/research trees, followed only by four changed bounded peer subtrees; all tree replies reported truncated=false.",
+        "peers": [
+          {
+            "key": "classic3",
+            "path": "research/critical-3d-ising-conformal-limit-3",
+            "previous_tree": "e11a8f47d37051640521d273d6238b1ce44ac7f3",
+            "tree": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+            "previous_entries": 77,
+            "entries": 82,
+            "readme_blob": "b6f31ead42febf39954c435f840f39335c703f1b",
+            "readme_actual_LF": [
+              [
+                1,
+                50
+              ]
+            ],
+            "adoption": "navigation only; no new mathematical main/review pair adopted"
+          },
+          {
+            "key": "u333",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+            "previous_tree": "aff1fd55b3f9519fa1dd13a6b1fa75b5c3cee849",
+            "tree": "767770f307091563892500d5c1f4d8d5a0048e4e",
+            "previous_entries": 11326,
+            "entries": 11801,
+            "readme_blob": "e0aff7d6fa5494d3b7dea662fa5b7603b58fbce5",
+            "readme_actual_LF": [
+              [
+                1,
+                90
+              ]
+            ],
+            "changed_leaves": 429,
+            "new_work_pairs": [
+              "FCC",
+              "MCE"
+            ],
+            "note": "MPC was unchanged since the previous published batch14 core."
+          },
+          {
+            "key": "u337",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+            "previous_tree": "64be9426de70f020347ce52de34104570dd235ef",
+            "tree": "cd0503bd4c44f5460d1f4fff02863dcae1e29b6c",
+            "previous_entries": 299,
+            "entries": 318,
+            "readme_blob": "3137dc7e346784f6044859e34748f540a14fc762",
+            "readme_actual_LF": [
+              [
+                1,
+                50
+              ]
+            ],
+            "changed_leaves": 20,
+            "candidates": [
+              "AF",
+              "HG",
+              "PK"
+            ]
+          },
+          {
+            "key": "u338",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+            "previous_tree": "d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8",
+            "tree": "28cb5a2efde7b7161f16f92f53348fc163accca3",
+            "previous_entries": 296,
+            "entries": 320,
+            "readme_blob": "45f65dab245789a636341bf18fc0f7ffab13f40c",
+            "readme_actual_LF": [
+              [
+                1,
+                48
+              ]
+            ],
+            "changed_leaves": 25,
+            "candidates": [
+              "SR",
+              "information",
+              "geometry",
+              "thermal-observation"
+            ]
+          }
+        ],
+        "readme_role": "Candidate selection only; clipped visible prefixes were recovered to the recorded actual ranges.",
+        "other_peers": "Unchanged trees were not rescreened."
+      },
+      "sources": {
+        "AF": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md",
+          "blob": "68b3d2b25ca79d05ca621799108ea1ebcde2562a",
+          "bytes": 33454,
+          "LF": 562,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "AFR": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md",
+          "blob": "686cda4f3811d3c9ab79c10855bbc93c0e49050a",
+          "bytes": 29901,
+          "LF": 352,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "SR": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md",
+          "blob": "fd01985a27519c316b13a74247adcda4ba8fd0cc",
+          "bytes": 29815,
+          "LF": 794,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "SRR": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spectral-response-batch-14.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spectral-response-batch-14.md",
+          "blob": "0e9edd7d95d7b54f27cebfa3e28b0e77cd019393",
+          "bytes": 10309,
+          "LF": 81,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "FCC": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-certificate-decay-and-four-component-pool-response.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-certificate-decay-and-four-component-pool-response.md",
+          "blob": "09b9d37763014f644685a5c5b5d214c4178e4ace",
+          "bytes": 25935,
+          "LF": 301,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "FCCR": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-augmentation-certificate-decay-and-four-component-pool-response.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-augmentation-certificate-decay-and-four-component-pool-response.md",
+          "blob": "e0103cafbfcab3ac5bc6c0bc3004c6a4ea050ba8",
+          "bytes": 30618,
+          "LF": 288,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "NSC": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md",
+          "blob": "7db1748327847662e001bc7c4babf0a05b32af74",
+          "bytes": 18598,
+          "LF": 353,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "FSR": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md",
+          "blob": "10cb494297a353f959492e22c11b132fc10c4330",
+          "bytes": 6573,
+          "LF": 124,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "NOM": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md",
+          "blob": "d8858772a223bf7af54f63be08e167327b2c9697",
+          "bytes": 11715,
+          "LF": 267,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "FWRR": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response-review.md",
+          "blob": "3763daf2032f02e1246153c59d6ccecb490828e5",
+          "bytes": 5082,
+          "LF": 59,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "MPC": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/mpc-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/mpc-main.md",
+          "blob": "9944565c63581cc78e7e9cae5fb3650603d08706",
+          "bytes": 35224,
+          "LF": 390,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "MPCR": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/complete-review/retained-own-evidence/mpc-review/complete-independent-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/complete-review/retained-own-evidence/mpc-review/complete-independent-review.md",
+          "blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e",
+          "bytes": 31209,
+          "LF": 298,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "CFK-MAIN": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/cfk-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/cfk-main.md",
+          "blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+          "bytes": 26387,
+          "LF": 350,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "CFK-REVIEW": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/cfk-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/cfk-review.md",
+          "blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+          "bytes": 21413,
+          "LF": 211,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "TFK": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "11f4cb071a9f4fc96087f31676fd34b64c152979",
+          "path": "research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md",
+          "blob": "8dfdf81a30e2053922c3c384df079fff39ef6fc7",
+          "bytes": 21538,
+          "LF": 365,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "TFKR": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "11f4cb071a9f4fc96087f31676fd34b64c152979",
+          "path": "research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md",
+          "blob": "a5b5cfe2dcd8c5deba50066b1b211aa9e52355dd",
+          "bytes": 25066,
+          "LF": 163,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "CMS-MAIN": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/cms-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/cms-main.md",
+          "blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed",
+          "bytes": 22534,
+          "LF": 233,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "CMS-REVIEW": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/cms-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/cms-review.md",
+          "blob": "1c36a6318d4cf39d91bd36fb48ebcbc53fd76ef8",
+          "bytes": 34316,
+          "LF": 207,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "SSG-MAIN": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/ssg-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/ssg-main.md",
+          "blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+          "bytes": 38355,
+          "LF": 421,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "SSG-REVIEW": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/ssg-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/ssg-review.md",
+          "blob": "73f402f612cca607eded085a40a31e9600db883c",
+          "bytes": 41439,
+          "LF": 261,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "SG-MAIN": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/sg-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/sg-main.md",
+          "blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+          "bytes": 9815,
+          "LF": 202,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "SG-REVIEW": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/sg-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/sg-review.md",
+          "blob": "22771a99697143861cf82558d14db4f56ecc305f",
+          "bytes": 8468,
+          "LF": 164,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "GM-MAIN": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/gm-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/gm-main.md",
+          "blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+          "bytes": 15140,
+          "LF": 201,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "GM-REVIEW": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/gm-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/fcc/author/sources/gm-review.md",
+          "blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+          "bytes": 18212,
+          "LF": 114,
+          "CR": 0,
+          "final_LF": true,
+          "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+        },
+        "NEC": {
+          "repository": "ACACIA0047/ising-model",
+          "read_ref": "prior batch 14 complete reading; exact content identified by blob",
+          "path": "research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md",
+          "blob": "aaba91fafbab81553cf285d028b683d4db32dd2c",
+          "bytes": 20999,
+          "LF": 536,
+          "CR": 0,
+          "reading": "complete in batch 14; not freshly reread in batch 15; SR rederives the operative Gram core"
+        }
+      },
+      "candidate_pairs": [
+        {
+          "id": "AF",
+          "peer": "u337",
+          "new_since_previous_published_batch14": true,
+          "main": {
+            "repository": "ACACIA0047/ising-model",
+            "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md",
+            "blob": "68b3d2b25ca79d05ca621799108ea1ebcde2562a",
+            "bytes": 33454,
+            "LF": 562,
+            "CR": 0,
+            "final_LF": true,
+            "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+          },
+          "review": {
+            "repository": "ACACIA0047/ising-model",
+            "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md",
+            "blob": "686cda4f3811d3c9ab79c10855bbc93c0e49050a",
+            "bytes": 29901,
+            "LF": 352,
+            "CR": 0,
+            "final_LF": true,
+            "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+          },
+          "main_sha256": "3e1be65dc6acc609bc10bf390eb23d3f30021eff47010ab1b9e4cfcd94ce16d2",
+          "complete_read_blocks_LF": {
+            "main": [
+              [
+                1,
+                200
+              ],
+              [
+                201,
+                400
+              ],
+              [
+                401,
+                562
+              ]
+            ],
+            "review": [
+              [
+                1,
+                175
+              ],
+              [
+                176,
+                352
+              ]
+            ]
+          },
+          "adopted_claims": [
+            "Finite three-pin nonlinear projection: ||N||^2 = Gamma_R^2 / v with the actual eight pin modes and v > 0.",
+            "Repeated-label and posterior denominators are retained; raw U and linear-residual R have different coincidence terms.",
+            "Fixed finite Gaussian observations use replica density phi L1 L2 / p, and p^(r-1) for r replicas.",
+            "Conditional on AF4 H2, positive fixed bulk/three-plane sources have the stated four-point-deficit versus three-pin residual-energy equivalence with controlled error.",
+            "AF35 fixed-dimensional Hermite expansion has first nonlinear term t^3 ||Gamma||_F^2 / 6 and remainder C M^2 (t L^2)^4."
+          ],
+          "adopted_operative_ancestors": [],
+          "internal_proof_inputs": [
+            "Finite actual pin full support and projection algebra, checked in AF itself.",
+            "AF20 complete finite allocation-fiber four-source switching, including collisions.",
+            "AF4 is an explicitly unpaid pointwise H2 hypothesis, not an ancestor theorem adopted as a fact."
+          ],
+          "original_model_and_normalizer_limits": [
+            "Original critical zero-field NN state and preselected finite pins.",
+            "Positive-source inequalities require nonnegative bulk f and nonzero nonnegative disjoint plane sources.",
+            "No replacement of the actual pin probability denominator by independent fair pins.",
+            "No identification of these plane-source laws with SP/PV nu.",
+            "Fixed-K large-signal limit is not a growing-K uniform statement."
+          ],
+          "not_adopted": [
+            {
+              "scope": "AP infinite-aperture projection composition",
+              "reason": "AP main and independent review were not read by this branch."
+            },
+            {
+              "scope": "BS / H2 plus Gaussian G composition quoted by AFR",
+              "reason": "BS operative upstream main/review were not read; no new Gaussian exclusion was adopted."
+            },
+            {
+              "scope": "Positive macroscopic four-point amplitude or full-plane nonlinear-energy lower bound",
+              "reason": "Neither the H2 premise nor positive liminf is paid; three-pin subspaces are not an orthogonal frame."
+            },
+            {
+              "scope": "Growing-support noise remainder",
+              "reason": "For k pins L^2=k and macroscopic U the relative cost includes a^(-2 Delta) t k^4."
+            },
+            {
+              "scope": "Signed Ward or same-SP-nu positive variance loss",
+              "reason": "No such estimate is proved in the adopted scope."
+            }
+          ],
+          "review_history": "AFR required correction of the AF34 zero-denominator case; the read current version retains nonzero test directions and the stated disjoint-support conditions. This is not a zero-revision history."
+        },
+        {
+          "id": "SR",
+          "peer": "u338",
+          "new_since_previous_published_batch14": true,
+          "main": {
+            "repository": "ACACIA0047/ising-model",
+            "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md",
+            "blob": "fd01985a27519c316b13a74247adcda4ba8fd0cc",
+            "bytes": 29815,
+            "LF": 794,
+            "CR": 0,
+            "final_LF": true,
+            "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+          },
+          "review": {
+            "repository": "ACACIA0047/ising-model",
+            "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spectral-response-batch-14.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spectral-response-batch-14.md",
+            "blob": "0e9edd7d95d7b54f27cebfa3e28b0e77cd019393",
+            "bytes": 10309,
+            "LF": 81,
+            "CR": 0,
+            "final_LF": true,
+            "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+          },
+          "main_sha256": "8340e57cc6974816b80c019f1321c4cd0b0d92a4efc10bdbbfb38b63bbc0895c",
+          "complete_read_blocks_LF": {
+            "main": [
+              [
+                1,
+                200
+              ],
+              [
+                201,
+                400
+              ],
+              [
+                401,
+                600
+              ],
+              [
+                601,
+                794
+              ]
+            ],
+            "review": [
+              [
+                1,
+                81
+              ]
+            ]
+          },
+          "adopted_claims": [
+            "Unconditional-on-Ac original-model bound (p'')^2 <= C(1 + chi'/chi), strictly below beta_c.",
+            "For arbitrary finite real NN single-bond coefficients, Var(sum b_e epsilon_e) <= C sqrt(1 + chi'/chi) sum b_e^2.",
+            "The corresponding continuous three-direction energy Fourier matrix has the same spectral upper bound.",
+            "Integral p''^2 is bounded by interval length plus log susceptibility ratio.",
+            "Finite first-entry contraction, IR/MMS and chi divergence yield the rough upper bound chi(beta) <= C(beta_c-beta)^(-2), a logarithmic endpoint budget, and weighted integrability for every positive temperature exponent."
+          ],
+          "adopted_operative_ancestors": [
+            {
+              "source_ids": [
+                "FSR",
+                "NOM",
+                "FWRR"
+              ],
+              "adopted_scope": "Complete finite first-entry inequality with both entering-edge endpoints, and same-beta original susceptibility contraction; compact strictly subcritical domination justifies limits and derivatives.",
+              "not_adopted_scope": [
+                "NOM conditional p>1 global mass/localization claims and other unused ancestry"
+              ]
+            },
+            {
+              "source_ids": [
+                "NEC"
+              ],
+              "adopted_scope": "Previously fully read marked-edge Gram and ratio-dispersion mechanism; SR rederives the operative core.",
+              "not_adopted_scope": [
+                "No fresh full NEC rereading in batch15",
+                "No positive-Ac chain imported"
+              ]
+            },
+            {
+              "source_ids": [
+                "NSC"
+              ],
+              "adopted_scope": "Complete scope crosscheck of finite matrix comparison and its restrictions.",
+              "not_adopted_scope": [
+                "No critical infinite-matrix bounded inverse",
+                "No unconditional import of local-cooling/native Ac results"
+              ]
+            }
+          ],
+          "primary_source_ids": [
+            "DSS",
+            "BJ2012",
+            "BG2009",
+            "DCP"
+          ],
+          "original_model_and_normalizer_limits": [
+            "Original homogeneous zero-field unit-NN model on a compact interval [beta_*, beta_c), beta_* > 0.",
+            "Unoriented NN bonds counted once through three positive coordinate directions.",
+            "p is per-site log partition with no extra beta division.",
+            "chi' = sum_i A_i and p'' = sum_i B_i retain the stated orientation factors.",
+            "Marked Gram comparison retains the correlation-ratio term.",
+            "The spectral theorem concerns only real linear combinations of NN single-bond energies."
+          ],
+          "not_adopted": [
+            {
+              "scope": "Q^0 shared-endpoint Hessian or next-nearest-neighbor spin products",
+              "reason": "SR16-17 do not state this coverage."
+            },
+            {
+              "scope": "Pointwise beta_c spectral bound or finite unweighted endpoint integral",
+              "reason": "The coefficient may diverge; only logarithmic/weighted temperature budgets were proved."
+            },
+            {
+              "scope": "Exact susceptibility exponent",
+              "reason": "The exponent 2 occurs only in a rough upper bound."
+            },
+            {
+              "scope": "SR Section 6 positive-Ac branch as an unconditional critical theorem",
+              "reason": "Its Ac/native-spectral-rate operative ancestors were not freshly fully read; window constraints and N^(-1)+D_N^(1/4) remain."
+            },
+            {
+              "scope": "Signed GT27, M0 or original SP/PV-nu positive loss",
+              "reason": "No new estimate paying these premises was found."
+            }
+          ],
+          "review_history": "The read complete review covers current v2 with 794 LF, including the endpoint additions beyond the earlier 681-LF draft."
+        },
+        {
+          "id": "FCC",
+          "peer": "u333",
+          "new_since_previous_published_batch14": true,
+          "main": {
+            "repository": "ACACIA0047/ising-model",
+            "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-certificate-decay-and-four-component-pool-response.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-certificate-decay-and-four-component-pool-response.md",
+            "blob": "09b9d37763014f644685a5c5b5d214c4178e4ace",
+            "bytes": 25935,
+            "LF": 301,
+            "CR": 0,
+            "final_LF": true,
+            "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+          },
+          "review": {
+            "repository": "ACACIA0047/ising-model",
+            "read_ref": "130f3e61688ddd472afa8d188106836ecd306800",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-augmentation-certificate-decay-and-four-component-pool-response.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/130f3e61688ddd472afa8d188106836ecd306800/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-augmentation-certificate-decay-and-four-component-pool-response.md",
+            "blob": "e0103cafbfcab3ac5bc6c0bc3004c6a4ea050ba8",
+            "bytes": 30618,
+            "LF": 288,
+            "CR": 0,
+            "final_LF": true,
+            "reading": "complete mathematical text; complete review where applicable; adopted scope is separately limited below"
+          },
+          "main_sha256": "87df3bba44528c8fd59e8b8869d4f9fbc03f65b89ef89d8d695c7d22407d0a1e",
+          "complete_read_blocks_LF": {
+            "main": [
+              [
+                1,
+                160
+              ],
+              [
+                161,
+                301
+              ]
+            ],
+            "review": [
+              [
+                1,
+                150
+              ],
+              [
+                151,
+                288
+              ]
+            ]
+          },
+          "adopted_claims": [
+            "For raw component square mass C and augmented mass A, the complete explicit CMS lower certificate satisfies 0 <= L <= 8 C A - 3 C^2 <= 8 C A.",
+            "On all real Gaussian source scales R, fixed 0 <= j <= B gives E[j L]/V^2 <= 8 B e_R -> 0 without a Binder-zero premise.",
+            "The nonnegative four-distinct-raw-component remainder satisfies 0 <= T_N(w,v)-R_N(w,v) <= 10 C A for 0 <= v <= w.",
+            "For the actual record-measurable pool v=w 1_E, kappa-r_4 is nonnegative and at most 10 B e_R.",
+            "The legal pool Gaussian statistic yields the displayed energy lower bound with denominator m+6Bk+3sqrt(3)Bk^2, and the bounded sine response with its sixth-moment error."
+          ],
+          "adopted_operative_ancestors": [
+            {
+              "source_ids": [
+                "MPC",
+                "MPCR"
+              ],
+              "adopted_scope": "Original double-source raw-component decay E(C/V)->0 and E(C/V)^2->0; bounded fourth moment and all-real Gaussian-scale passage.",
+              "not_adopted_scope": [
+                "MPC was already published before batch15; its decay is not counted as new",
+                "No arbitrary growing selection-density B_R conclusion"
+              ]
+            },
+            {
+              "source_ids": [
+                "CFK-MAIN",
+                "CFK-REVIEW"
+              ],
+              "adopted_scope": "Actual current-FK completion, one source normalizer, physical density h_w, L2 bound and fixed-source infinite-volume current passage.",
+              "not_adopted_scope": [
+                "No fresh residual-graph K_H replacement",
+                "No full infinite-configuration TV claim"
+              ]
+            },
+            {
+              "source_ids": [
+                "TFK",
+                "TFKR"
+              ],
+              "adopted_scope": "Integrated color-marginal finite energy, no infinite colored cluster, fixed-root complete typed-cluster TV and required nonlocal current-event transfer.",
+              "not_adopted_scope": [
+                "Unneeded four-mark/sparsity conclusions whose further operative ancestry was not chased",
+                "No support-growing uniform exit or adaptive-stopping continuity"
+              ]
+            },
+            {
+              "source_ids": [
+                "CMS-MAIN",
+                "CMS-REVIEW"
+              ],
+              "adopted_scope": "Entire explicit certificate and finite moment bounds; reread justified by FCC's new bound on that whole certificate.",
+              "not_adopted_scope": [
+                "Unrevisited IH/OC/LH/NPF ordinary-bubble/loss chains are not new SP-nu theorems"
+              ]
+            },
+            {
+              "source_ids": [
+                "SSG-MAIN",
+                "SSG-REVIEW"
+              ],
+              "adopted_scope": "Actual completed-history/physical-observation definitions, natural source density and Gaussian comparison lower V >= c_G lambda W.",
+              "not_adopted_scope": [
+                "Hard microscopic or unselected-response statements do not become macroscopic nu loss"
+              ]
+            },
+            {
+              "source_ids": [
+                "SG-MAIN",
+                "SG-REVIEW"
+              ],
+              "adopted_scope": "Weak chi_N >= c N^(4/3) with its actual proof.",
+              "not_adopted_scope": [
+                "Stronger strict susceptibility refinement discussed in the review; its corresponding main was not read"
+              ]
+            },
+            {
+              "source_ids": [
+                "GM-MAIN",
+                "GM-REVIEW"
+              ],
+              "adopted_scope": "GM5 elementary Fourier upper F_y <= F_0=lambda for Gaussian positive-definite w.",
+              "not_adopted_scope": [
+                "IIC conclusions requiring AR/CT ancestry not chased",
+                "No full adoption of CT/AR from their citation alone"
+              ]
+            }
+          ],
+          "primary_source_ids": [
+            "DCP",
+            "BK"
+          ],
+          "original_model_and_normalizer_limits": [
+            "Original ordered generating prior pi_w(a,b)=w_a w_b G_ab / V and an independent ordered target with the same pi_w.",
+            "Generating current sectors are (a triangle b, empty); all collisions and empty toggles retained.",
+            "Actual completed record contains marks, all queried integer answers and F_beta; pool is A_beta union V(F_beta).",
+            "Physical completion restores N=z1+z2+m1+m2 and uses K_G(N).",
+            "Selection weight j is precolor/current measurable and bounded by fixed B; a general j remains in both Bayes numerator and denominator.",
+            "Original V_R, lambda_R and full positive Gaussian weights retained; no pure-power field normalization is inferred.",
+            "Fixed source and roots: outer volume limit, then cluster radius; fixed R: source cutoff removal; then all real R to infinity.",
+            "Small-alpha statements keep their alpha or alpha^2 normalization; zero-mass sectors are treated separately."
+          ],
+          "not_adopted": [
+            {
+              "scope": "Positive actual pool four-component mass r_4",
+              "reason": "Identified as an explicit unpaid target; no lower bound was proved."
+            },
+            {
+              "scope": "Vanishing full conditional energy from vanishing L",
+              "reason": "L is a lower certificate; its decay cannot upper-bound the full quantity."
+            },
+            {
+              "scope": "Bulk positive remainder implies pool positive remainder",
+              "reason": "Only R_pool <= R_bulk is available; the inequality cannot be reversed."
+            },
+            {
+              "scope": "QAC conditional bulk positivity as a new established critical premise",
+              "reason": "The QAC full operative ancestry was not freshly read; the stated Binder-zero branch remains conditional."
+            },
+            {
+              "scope": "Auxiliary LH hit means required source components lie in the pool",
+              "reason": "No such implication is given."
+            },
+            {
+              "scope": "A new original SP/PV-nu positive loss or non-Gaussian amplitude",
+              "reason": "No proof preserving all original queries, q, law and variance denominator was found."
+            },
+            {
+              "scope": "Signed source extension of positive Gaussian moment arguments",
+              "reason": "Nonnegative source expansions are essential."
+            }
+          ]
+        }
+      ],
+      "ancestor_complete_read_blocks_LF": {
+        "NSC": [
+          [
+            1,
+            353
+          ]
+        ],
+        "FSR": [
+          [
+            1,
+            124
+          ]
+        ],
+        "NOM": [
+          [
+            1,
+            267
+          ]
+        ],
+        "FWRR": [
+          [
+            1,
+            59
+          ]
+        ],
+        "MPC": [
+          [
+            1,
+            195
+          ],
+          [
+            196,
+            390
+          ]
+        ],
+        "MPCR": [
+          [
+            1,
+            155
+          ],
+          [
+            156,
+            298
+          ]
+        ],
+        "CFK-MAIN": [
+          [
+            1,
+            155
+          ],
+          [
+            156,
+            350
+          ]
+        ],
+        "CFK-REVIEW": [
+          [
+            1,
+            211
+          ]
+        ],
+        "TFK": [
+          [
+            1,
+            145
+          ],
+          [
+            146,
+            365
+          ]
+        ],
+        "TFKR": [
+          [
+            1,
+            163
+          ]
+        ],
+        "CMS-MAIN": [
+          [
+            1,
+            233
+          ]
+        ],
+        "CMS-REVIEW": [
+          [
+            1,
+            105
+          ],
+          [
+            106,
+            207
+          ]
+        ],
+        "SSG-MAIN": [
+          [
+            1,
+            165
+          ],
+          [
+            166,
+            332
+          ],
+          [
+            333,
+            402
+          ],
+          [
+            403,
+            421
+          ]
+        ],
+        "SSG-REVIEW": [
+          [
+            1,
+            130
+          ],
+          [
+            131,
+            261
+          ]
+        ],
+        "SG-MAIN": [
+          [
+            1,
+            202
+          ]
+        ],
+        "SG-REVIEW": [
+          [
+            1,
+            164
+          ]
+        ],
+        "GM-MAIN": [
+          [
+            1,
+            100
+          ],
+          [
+            101,
+            201
+          ]
+        ],
+        "GM-REVIEW": [
+          [
+            1,
+            114
+          ]
+        ]
+      },
+      "reading_recovery_notes": [
+        "TFKR initially clipped lines 145-151 were recovered completely.",
+        "The table's full reading does not mean all conditional branches and all further ancestors were adopted.",
+        "Initial successful fetched source files were already preserved when a TextEncoder metadata counter failed; UTF-8 byte counting was repaired without redownloading all manuscripts."
+      ],
+      "primary_sources": [
+        {
+          "id": "DSS",
+          "url": "https://arxiv.org/pdf/2107.09243v3",
+          "version": "2107.09243v3, 2022-03-28",
+          "PDF_pages": 13,
+          "retrieval_total_lines": 1215,
+          "actual_retrieval_line_ranges": [
+            [
+              0,
+              250
+            ],
+            [
+              890,
+              941
+            ]
+          ],
+          "complete_paper_read": false,
+          "recovery": "Clipped 110-250 in the first display was recovered.",
+          "adopted": "Corollary 1.3 and complete proof: arbitrary real external-field covariance is at most its zero-field value; finite analytic Hessian gives marked Q PSD including collisions.",
+          "not_adopted": "No monotonicity along lambda times a signed field; Remark 1.4 excludes that extra conclusion. No whole-paper proof audit."
+        },
+        {
+          "id": "BJ2012",
+          "url": "https://arxiv.org/pdf/1205.3385",
+          "version": "PDF header 1205.3385v2, 2013-01-08",
+          "PDF_pages": 42,
+          "retrieval_total_lines": 4123,
+          "actual_retrieval_line_ranges": [
+            [
+              0,
+              245
+            ],
+            [
+              2850,
+              3220
+            ]
+          ],
+          "complete_paper_read": false,
+          "adopted": "Lemma 3.1, finite U4 switching, and complete first-entry proof (64)-(68); both entering-edge endpoints retained.",
+          "not_adopted": "Whole torus/global theorem scope is not automatically arbitrary finite-graph scope; BG2009 supplies the checked general local domain."
+        },
+        {
+          "id": "BG2009",
+          "url": "https://arxiv.org/pdf/0901.0328",
+          "version": "PDF header 0901.0328v2, 2009-06-24",
+          "PDF_pages": 52,
+          "retrieval_total_lines": 4382,
+          "actual_retrieval_line_ranges": [
+            [
+              30,
+              65
+            ],
+            [
+              450,
+              696
+            ],
+            [
+              729,
+              952
+            ],
+            [
+              1290,
+              1454
+            ],
+            [
+              2976,
+              3107
+            ],
+            [
+              3215,
+              3580
+            ]
+          ],
+          "complete_paper_read": false,
+          "adopted": "General finite graphs/deleted-interval domains with bounded nonnegative variable lambda, delta, gamma; representation setup; complete Lemma 3.3 factorization proof; general Section 4 scope and directed endpoint count (5.10).",
+          "gaps_not_read": [
+            [
+              3108,
+              3214
+            ]
+          ],
+          "not_adopted": "Full Section 4 switching proof and full paper were not read. The requested 729-1000 output actually ended at 952, so 953-1000 is not claimed."
+        },
+        {
+          "id": "DCP",
+          "url": "https://arxiv.org/html/2404.05700v2",
+          "version": "2404.05700v2, 2025-01-10",
+          "retrieval_total_lines": 696,
+          "actual_retrieval_line_ranges": [
+            [
+              39,
+              142
+            ]
+          ],
+          "complete_paper_read": false,
+          "recovery": "Initial clipped 52-62 recovered; continuous 39-142 complete.",
+          "adopted": "Original free NN model, critical susceptibility definition, norm convention, MMS/IR, sharp-length definition, Theorem 1.2 statement and Theorem 1.3 statement plus complete derivation (1.14)-(1.19).",
+          "not_adopted": "Full reflected-current proof of Theorem 1.2, full paper and new phi4/higher-dimensional conclusions were not read/adopted in this screen.",
+          "note": "Later GG-review targeted rereading is outside this peer-screen extraction and is not counted as new peer-screen coverage."
+        },
+        {
+          "id": "BK",
+          "url": "https://sites.math.northwestern.edu/~auffing/papers/BurtonKeane.pdf",
+          "version": "Burton-Keane primary PDF",
+          "PDF_pages": 6,
+          "retrieval_total_lines": 167,
+          "actual_retrieval_line_ranges": [
+            [
+              0,
+              98
+            ],
+            [
+              99,
+              166
+            ]
+          ],
+          "complete_extracted_text_read": true,
+          "complete_visual_mathematical_audit": false,
+          "adopted": "Finite-energy definition and Theorem 2 stationary scope, bond extension, no additional ergodicity premise; used with TFK's separately checked concrete finite-energy construction.",
+          "not_adopted": "OCR omits some displayed formulas; complete extracted-text reading is not a full page-by-page visual verification."
+        },
+        {
+          "id": "KS",
+          "url": "https://arxiv.org/pdf/2501.06592",
+          "version": "Recovered unversioned PDF header 2025-09-01; the failed v2 URL is not itself a read version identity.",
+          "PDF_pages": 34,
+          "retrieval_total_lines": 5415,
+          "actual_retrieval_line_ranges": null,
+          "actual_scope": "Header and Lemma 4.1 navigation excerpts only.",
+          "complete_paper_read": false,
+          "operative_adoption": false,
+          "not_adopted": "Complete (4.15)-(4.19) proof not read; no global torus/critical bubble notation imported."
+        }
+      ],
+      "primary_failed_endpoints": [
+        {
+          "url": "https://arxiv.org/pdf/1205.3385v2",
+          "result": "DisabledError",
+          "paper_text_read": false,
+          "recovery": "Unversioned PDF recovered; actual header confirmed v2."
+        },
+        {
+          "url": "https://arxiv.org/abs/1205.3385v2",
+          "result": "DisabledError",
+          "paper_text_read": false,
+          "recovery": "Unversioned PDF recovered; actual header confirmed v2."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2501.06592v2",
+          "result": "DisabledError",
+          "paper_text_read": false,
+          "recovery": "Unversioned PDF recovered; only header/Lemma 4.1 navigation excerpts read."
+        },
+        {
+          "url": "https://arxiv.org/pdf/0901.0328v2",
+          "result": "DisabledError",
+          "paper_text_read": false,
+          "recovery": "Unversioned PDF recovered; actual header confirmed v2."
+        },
+        {
+          "url": "https://www.statslab.cam.ac.uk/~grg/papers/qimfinalUS.pdf",
+          "result": "502 Bad Gateway",
+          "paper_text_read": false,
+          "recovery": "BG2009 arXiv PDF used at the separately recorded actual ranges."
+        }
+      ],
+      "other_not_adopted_candidates": [
+        {
+          "candidate": "classic3 five new work manuscripts",
+          "scope": "README/tree only",
+          "reason": "No paired independent-review file found in bounded tree; mathematical bodies not fully read/adopted."
+        },
+        {
+          "candidate": "MCE",
+          "scope": "README/tree only",
+          "reason": "High moments, tails and growing-density costs not fully reviewed."
+        },
+        {
+          "candidate": "HG",
+          "scope": "README/tree only",
+          "reason": "H2 conditional sparse planar-hole capacity is not actual contiguous-SP-nu loss."
+        },
+        {
+          "candidate": "PK",
+          "scope": "README/tree only",
+          "reason": "H2 plus Gaussian G remains a conditional plane experiment."
+        },
+        {
+          "candidate": "u338 information/geometry/thermal-observation",
+          "scope": "README/tree only",
+          "reason": "No positive original-nu macro loss inferred from noise-comparison or cooling-escape titles."
+        }
+      ],
+      "final_scope": {
+        "genuine_new_paid": "SR strict-subcritical spectral/temperature estimates; FCC critical disappearance of the complete explicit CMS lower certificate; AF exact finite and explicitly H2-conditional interfaces.",
+        "no_new_critical_positive_premise": true,
+        "keep_original_experiment": [
+          "all actual queries",
+          "both integer current answers",
+          "original q",
+          "original source normalizers",
+          "original variance denominator",
+          "fixed-source/outer-volume/growing-scale limit order",
+          "signed stress distinction"
+        ],
+        "independent_vote_note": "This JSON is only a source-index extraction, not a new mathematical review or an additional PASS."
+      }
+    },
+    "adoption_boundary": "AF, SR and FCC are verified external navigation/auxiliary results only. No new premise in CS, MH or GG depends on them. The original signed retained-stress estimate and original-nu positive loss remain unpaid.",
+    "DSS_matricization": "SR fixed-two-mark matrix in the other two indices differs from GG pair-by-pair flattening. Its PSD statement does not contradict the actual six-spin indefinite GG deficit and cannot be transferred as Loewner domination."
+  },
+  "paid_results": [
+    "CS1–CS33: constructive finite scalar-template classification with true component centers and no uniqueness assumption; nonzero original translation coinvariant; positive close-pair frame trace; buffered arbitrary-cut comparison; actual common six-spectrum gap and a^(1/4)log^2 error in complete source norms at the selected cutoff; full signed physical source reconstruction with mesh-first limits.",
+    "MH1–MH34: exact fixed-K outside density, actual upper-prefix Doob/Bayes identity with coefficient DeltaG/(1+Gminus), positive no-history-size response budget, two independent conditional FK samples and t^L short-K-path mass certificate; fixed-mesh infinite-state positive series then original-history Tonelli; exact rare wired-prefix obstruction.",
+    "GG1–GG27: dimension-independent HS comparison controlled by one everywhere-positive Schwartz fourth deficit under same-sampled M0 and MMS; exact unordered off-diagonal half-compression of the Gaussian tensor lift; buffered spectral counts; six-spin NN failure of deficit PSD; under separate GT10, all fixed separated reflection windows detect the one-probe/whole-field Gaussian approximation."
+  ],
+  "unpaid_results": [
+    "No M0 construction or fixed effective c,Delta; no covariance limit, full-real-mesh unique nonzero S-prime field or all-Schwartz moment-limit construction.",
+    "No positive original weighted macroscopic fragmentation, outside response, short-query-path/two-cluster mass budget, fixed-window discrepancy or fourth deficit.",
+    "No remaining signed stress vector/CS33 bound, moving-cut comparison without its stated rate and gap, common nonzero Ward amplitude, compact Ward or scalar trace/Weyl matching.",
+    "No full scalar OS/clustering, smooth separated kernels, normalized two-point limit or all finite-admissible Mobius/SCT closure.",
+    "No orientation-multiplet extension of the individual scalar theorem, growing/divided/nonlocal counterterm theorem, fixed macroscopic pair separation after CS deletion, six-distant-cap converse for GG, or statewise M0 transfer to wired prefixes."
+  ],
+  "verification_policy": "New mathematical derivations received one complete independent nonauthor review each. Only the new six-spin witness checker was run once to save the exact artifact; no old checker, simulation or optional repeated finite-size test was run. Hash, full-diff, reconstruction, link and tree checks verify concrete provenance/publication risks.",
+  "exact_checker": {
+    "program": {
+      "path": "code/check_gaussian_gram_ladder.py",
+      "git_blob": "5c47909029f6f72eb9d80c569f8f2e9aa5d4c146",
+      "sha256": "b704f85eaed221aa58554fe12b432a6eb408982c1b7210187dfb1f96134843b8",
+      "bytes": 4069,
+      "LF": 116,
+      "CR": 0
+    },
+    "saved_output": {
+      "path": "work/gaussian-gram-ladder-check.json",
+      "git_blob": "5ef3a8805ec1c0553b78a2ee21929cf58efd144a",
+      "sha256": "049e366ed11fff240f152da79c6d942028010d3c351c08153314c64674fceaf7",
+      "bytes": 2295,
+      "LF": 192,
+      "CR": 0
+    },
+    "performed": "Actual 128 high-temperature subgraphs and 64 spin configurations, exact fractions/integer weights, all 64 parity correlations agree; integer partition 9344.",
+    "independent_review": "critical_screen read all code/output and independently computed five cycle-coset numerators and the -400/5329 witness without running the code again.",
+    "scope": "Finite free 2-by-3 NN ladder at tanh(beta)=1/2, embedded in Z^3. Not evidence about beta_c or a scaling limit."
+  },
+  "resolved_changes": [
+    "No mathematical or textual corrections were requested against any of the three final mathematical freezes. Earlier author clarifications are disclosed in the handoffs before freezing.",
+    "All later main/handoff changes are status/provenance only, verified by full diffs. Six exact initial/reviewed main and handoff objects can be reconstructed from this durable source ledger.",
+    "Root corrected integration-only CS19 to CS24 for the buffered-cut reference and rewrote the GG rate as a sufficient, not necessary, condition; no frozen theorem changed.",
+    "Screen initial NEC blob had one extra trailing character. The historical batch-14 identity supplied the exact 40-character correction; no old NEC theorem was re-adopted."
+  ],
+  "failure_record": [
+    "GG first four-cycle attempt needed added ordered diagonal Gaussian variables, hence did not refute domination in the actual GT basis; discarded and replaced by the exact six-spin unordered-pair witness.",
+    "GG positivity is entrywise only; spectral dimension and Gaussian approximation do not control the original stress vector. A fixed positive Schwartz minimum is not uniform as the SCT radius grows. Without GT10, contact/tie concentration has no paid converse.",
+    "CS tiny positive close-pair frame does not imply a tiny range projection; a preselected sharp cutoff can jump. The actual spectral gap is selected, not assumed. Bare IR lacks the uniform frame budget.",
+    "MH large conditioned wired source masses cannot use unconditioned M0 statewise. Actual upper prefix probabilities remain. The S/V completion law and negative variance correction cannot be omitted; augmented-current and planar screens give no missing lower bound.",
+    "One GG combined status patch failed on literal escaped backticks; both target files were checked unchanged before the exact corrected patch. A later scratch handoff-reconstruction call had a JavaScript parse error before execution; corrected quoting succeeded and all three original blobs matched.",
+    "Root primary fetch of arXiv HTML 2112.04248v2 returned DisabledError; not adopted. Search leads not fully read supplied no new premise. One guessed local field-transport filename was absent; rg located actual files without adopting the missing one.",
+    "Combined source output clipping was recovered for every operative root/agent claimed range. Exact partial-read exclusions and agent-specific rejected patches are retained in the full mains/reviews/screen. No failed endpoint was treated as proof."
+  ],
+  "forum": {
+    "last_readme_git_blob": "793a55b5dc387c9eea16e2fb21ff6326303dfcfe",
+    "readme_scope": "Full README read in batch 14; no new forum session this batch.",
+    "last_own_post": "https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6116985206",
+    "status": "No batch-15 poll or post planned. The previous own result post was recent; continuation does not depend on replies."
+  },
+  "prepublication_remote_observation": {
+    "observed_at_utc": "2026-10-12 04:29:05 UTC",
+    "head": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+    "root_tree": "7ad88eb173a164507091d0a05707b294b0e7f8b9",
+    "research_tree": "bdd0134cad2112a1ddd2808c795084ce0c630a52",
+    "owned_tree": "693ed8d0d70b38c687e1b3cd7775e3e4810446ca",
+    "owned_files": 298,
+    "owned_unchanged_since_baseline": true,
+    "all_queried_trees_truncated": false,
+    "scope": "A fixed prepublication observation, not a claim that main will remain here. Refresh again before guarded publication. Concurrent peer mathematics is preserved without being adopted unread."
+  },
+  "publication": {
+    "status_at_core_freeze": "PENDING; no unperformed push or readback claimed.",
+    "receipt": "output/publication-batch-15.json",
+    "policy": "Latest main parent; expected-head guarded non-force update; only owned prefix; complete immutable UTF-8 readback of each changed file and all-owned tree comparison; preserve shared/peer and local concurrent work."
+  }
+}

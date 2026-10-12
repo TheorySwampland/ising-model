@@ -2439,3 +2439,201 @@ M0、固定 \(c>0,\Delta\in(1/2,1)\)、全实网格唯一非零极限、
 Ward 幅度、scalar trace/Weyl 与所有有限 Möbius 协变仍未闭合。
 新 Gaussian 传递保留全部 Schwartz 测试，但不冒充一般目标场的
 存在证明或应力 Ward 估计。
+
+## 21. 第十五批：剩余应力空间、原前缀质量与非 Gaussian 谱差
+
+本节以[第十五批完整报告](../output/batch-15.md)、
+[三份完整独审及身份](../msg/review-batch15-scope.md)和
+[实际来源账](../input/batch15-source.json)为准。固定读取基线
+130f3e61688ddd472afa8d188106836ecd306800。
+新结论只按其明示的 M0、点态幂与几何条件使用。
+
+### 21.1 标量生成类已经构造性分类，原应力仍在类外
+
+[CS1–CS12](cubic-stress-response.md)处理实际随机多项式，
+不要求最初的系数表示唯一。对各自在中心余类上按立方标量变换
+的有限 even 记录，若有限平移组合确为无迹二阶张量，
+48 元群平均及对角去迹能构造零总和、零一阶矩的等价模板。
+真实分量中心的整数锚点位移保留，故合格的固定有界表示进入
+上一批 RG 的消失类。原模板本身未必满足这些矩条件。
+
+原张量的平移商含
+\[
+ -\frac{\beta_c}{2}
+ \left(e_{2e_i}-\frac13\sum_k e_{2e_k}\right),\qquad
+ \frac{\beta_c}{2}(e_{e_i-e_j}-e_{e_i+e_j}),
+ \tag{21.1}
+\]
+二者非零。有限能量保证实际几乎处处多项式恒等式也是形式
+Walsh 恒等式，所以该商真能排除有限标量生成类中的精确表示。
+它不提供 OS 范数下界或 Ward 幅度，也不排除增长支撑、发散
+系数或具有方向标签的多重态。后者需从真实模型另立估计。
+
+### 21.2 近源对 frame 可以删去，整个近对张成空间未必小
+
+在每个原合法反射帽，令
+\[
+ \mathsf F_a=\sum_e|B_e\rangle\langle B_e|,\qquad
+ \mathsf E_{a,\delta}=\sum_{a\|u-v\|\le\delta}
+                         |B_{\{u,v\}}\rangle\langle B_{\{u,v\}}|.
+\]
+CS 在实际 OS 空间内证明
+\[
+ \mathsf E_{a,\delta}\succeq0,\qquad
+ \operatorname{tr}\mathsf E_{a,\delta}
+ \le C(b_a^2a^{-6}g_{a,R})^2(\delta+a)^3.
+ \tag{21.2}
+\]
+仅凭 frame trace 小不能令其 range projection 小。对预先给定的
+sharp cut 只有 CS24 的缓冲阈值比较；同阈值的比较须实际选隙。
+
+令 \(h_a=a\zeta_a^2\)，对六帽缩放 frame 的实际谱，在
+\([h_a,2h_a]\) 共同选最大空隙中点。各 OS 空间彼此分开，
+只合并有限 eigenvalue 数值。统一 trace 上界 \(L_0\) 给
+距每个谱至少 \(h_a^2/[2(L_0+h_a)]\) 的间隙。Sylvester 计算
+与原四阶源范数给
+\[
+ |\mathcal N^\gamma_{\rm full}-\mathcal N^\gamma_{\rm far}|
+ \le C(\delta+a)^3a^{-5/2}\zeta_a^{-4}R^{1/2}A_R.
+ \tag{21.3}
+\]
+取 \(\delta_a=a^{11/12}\) 与
+\(\zeta_a=(\log(2/a))^{-1/2}\)，右端为
+\(CR^{1/2}A_Ra^{1/4}\log^2(2/a)\)。
+完整源族保留 \(\limsup_a\sup_{\mathcal K}\)，可得每个固定
+\(R\) 下原范数与剩余范数同一 inner limsup，包括无穷值。
+
+CS31 同时在物理 Fourier 重建中控制近对与小谱部分：
+\[
+ Cw_RR^{1/2}A_R
+       [\,\zeta_a+a^{-1/2}(\delta_a+a)^3\,]\longrightarrow0
+ \quad(a\downarrow0,\ R\text{ 固定}).
+ \tag{21.4}
+\]
+采样 M0 取 \(w_R=1\)，额外 GT10 取 \(w_R=R^{-2\Delta}\)。
+不把 mask 当作 OS 收缩；其实际 masked source 范数另有证明。
+所有六帽、四阶源导数、实际分量中心、SK30 的两项核、
+修正及连续 stencil、完整余项保留。
+
+**当前应力主目标：** 对 CS33 的同一剩余 retained 范数证明
+统一 \(C|p|R^\kappa\) 界，其中 \(\kappa<2\Delta\)，或直接
+证明 (21.4) 留下的完整 signed 物理壳响应消失。
+选隙并未界住原应力向量；剩余物理 pair separation 仍趋零。
+后续仍需共同非零应力归一化、compact Ward 和 trace/Weyl 匹配。
+
+### 21.3 原外边前缀有精确正预算，不能丢掉条件概率
+
+[MH6–MH16](macroscopic-history-loss.md)固定全部查询集 \(K\)，
+包括零查询，区分 original outside marginal \(\psi\) 和
+fresh deletion law \(\varphi^-\)。其密度 \(D_K/\varphi^-D_K\)
+用于固定 \(K\) 的无限态识别；粗界 \((1+t)^{|K|}\) 不作为
+原历史平均的代价。
+
+观察外边的真实前缀中，开边识别端点并聚合源权，闭边删除；
+其余实际耦合、parallel edges 和 loops 均保留。若当前边的
+上下相关为 \(G_j^\pm\)，下图再删该边的方差损失为 \(d_j\)，
+则
+\[
+ R_K=\sum_jE_\psi
+       \left[\frac{G_j^+-G_j^-}{1+G_j^-}d_j\right],
+ \qquad
+ \frac12Q_K^{\rm out}\le R_K\le\frac{Q_K^{\rm out}}{1+t},
+ \qquad Q_K^{\rm out}\le2V.
+ \tag{21.5}
+\]
+\(t=\tanh\beta_c\)。这是期望增量非负，不是每个 realized
+martingale 增量非负。先在固定网格及固定 \(K\) 的无限态内
+完成有界 martingale，再 Tonelli 积分原 \(\nu_a\)；
+不要求 \(E_{\nu_a}|K_H|<\infty\)。
+
+fresh 下方条件图中，两个不同端点簇的源质量乘积期望记为
+\(\alpha_j\)。上方独立条件样本的外边商图中，两个端点簇
+可经至多 \(L\) 条查询边相连的概率记为 \(\chi_{j,L}\)。
+MH21 给
+\[
+ R_K\ge\frac{t^{L+1}}{1+t}
+            \sum_jE_\psi[\chi_{j,L}\alpha_j].
+ \tag{21.6}
+\]
+仅强制一条所选短路径，避免强制全 \(K\) 的指数代价。
+两个 fresh 样本的条件图不同，不能拼成一个无偏原配置事件。
+
+若两簇各带至少 \(s\sqrt V\) 的源质量，对原 \(\nu_a\)
+积分后的 MH28 预算满足
+\[
+ \frac{\mathcal R_a}{V_a}
+ \ge\frac{t^{L+1}s^2}{1+t}\mathcal T_{a,L,s},\qquad
+ \mathcal T_{a,L,s}\le\frac{1+t}{t^{L+1}s^2}.
+ \tag{21.7}
+\]
+\(\mathcal T\) 是按时刻求和的条件概率乘积，不能称作单个事件概率。
+完整 SP 正余项又给
+\[
+ 1-\frac{\mu X_a(g)^4}{3V_a^2}
+ \ge\frac{\mathcal F_a}{V_a}
+               +\frac{\mathcal Q_a^{\rm out}}{2V_a}.
+ \tag{21.8}
+\]
+这些量的整体归一化幅度相消，但正宏观下界仍须在原模型证明。
+
+**当前质量主目标：** 找到固定 \(L,s>0\) 使
+\(\liminf_a\mathcal T_{a,L,s}>0\)，或直接证明 (21.6) 的原加权
+总和与 \(V_a\) 同阶。MH 的 NN 大环反例显示，一个罕见 wired
+前缀可把原 \(O(N^{-1})\) 单边损失变成 \(O(N)\)；
+准确前缀概率使其加权贡献仍小。原 M0 不能逐状态迁移过去。
+另一种完成律的 \(S/V\) 偏置与 \(\operatorname{Var}_{FK}S/V\)
+修正继续有效，不能用完成增益代替真实损失。
+
+### 21.4 全部固定分离 Gram 窗口检测正亏损，尚不控制应力向量
+
+[GG13](gaussian-gram-response.md)在原 sampled M0 与 MMS 下给
+\[
+ \|\mathsf K_a-\mathsf K_a^{\rm G}\|_{\rm op}
+ \le\|\mathsf K_a-\mathsf K_a^{\rm G}\|_{\rm HS}
+ \le C_{D,\eta,g}\mathfrak M\sqrt{\varepsilon_a(g)}.
+ \tag{21.9}
+\]
+所有源对仍为原无序、distinct pairs，Gaussian covariance
+始终是原二点函数。逐元亏损为 \(s_a^2D_4\ge0\)；最大项
+\(O(a^6)\) 与总和上界 \(Ca^{-6}\varepsilon_a(g)\) 抵消，
+所以没有随矩阵维数发散的额外因子。
+
+若另有 GT10 的目标纯幂和点态界，GG26 用可积 Wick majorant、
+坐标中位面与有限窗口列表证明反向预算。因此单正探针亏损趋零，
+等价于所有固定有正 gap 的坐标反射窗口的 operator / HS 差趋零，
+再由 LY 等价于全部固定源及整个弱 Hilbert 场律的 Gaussian 逼近。
+只有六个 distant SCT caps 的比较不足以反推这一结论。
+
+正 \(\varepsilon\) 给一个固定有限窗口列表的最大谱差正下界，
+只保证其中一个固定窗口在一个 subsequence 上保持该下界。
+反过来，正固定窗口 HS 差由 GG14 给正实际第四亏损。
+**两种初始正下界目前都未取得。**
+
+若用 GG13 支付原 cutoff \(a\zeta_a^2\) 处的误差，一个明确的
+充分速率条件是 \(\varepsilon_a(g)=o(a^2\zeta_a^4)\)；
+同阈值 sharp projector 另需实际谱隙。原 stress coupling vector
+从未被该矩阵比较控制。六自旋真实 NN 例子还给
+\[
+ (1,-3,1)(\mathsf K^{\rm G}-\mathsf K)(1,-3,1)^T
+ =-\frac{400}{5329}<0,
+ \tag{21.10}
+\]
+因此不能把逐元亏损正性直接升级成半正定序。
+同行 SR 的 fixed-marked-pair PSD 使用另一种指标排列，
+不与该例矛盾，也没有填上原 signed vector 的空缺。
+
+### 21.5 采用边界与完整原题
+
+本批完整筛查 AF、SR、FCC 新主稿及独审，并追查实际 operative
+祖先。AF 的 H2 正三源接口仍有未证前提；SR 的新谱界只及
+严格亚临界的 NN 单键实线性组合；FCC 的完整显式下界证书
+消失不等于原删图损失消失，四 raw components 的池余项仍待下界。
+这些结果没有改变 (21.4)、(21.7) 或 (21.9) 的原律和量词。
+
+下一批优先把资源投入 CS33 的剩余真实 signed 应力及原条件
+质量实验，避免再次用没有新输入的有限标量反项、单微观桥、
+小 rank 或无隙矩阵投影来替代所需估计。
+M0、固定有效 \(c,\Delta\)、全实网格唯一非零场、正非 Gaussian
+幅度、完整 scalar OS/clustering、光滑分离核、归一化二点核、
+共同非零 Ward 幅度、trace/Weyl 以及全部有限可容许 Möbius /
+特殊共形协变仍未闭合。
