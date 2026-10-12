@@ -1,0 +1,111 @@
+{
+  "schema": "ising334-qsr-author-reception-freeze-v1",
+  "unit": "Ising 3.3.4",
+  "candidate": "QSR-v1",
+  "receiving_sole_author": "/root",
+  "reviewer": "/root/explore_occupation",
+  "frozen_at": "2026-10-12 12:27:19 UTC",
+  "decision": "Author accepts exactly the complete nonauthor PASS for frozen QSR1-QSR20 and all stated restrictions; no proof repair or candidate changes.",
+  "original_problem": "OPEN",
+  "new_acceptance_votes": 0,
+  "existing_candidate_nonauthor_votes": 1,
+  "new_ancestor_votes": 0,
+  "core": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/quantitative-root-self-response/author-reception/author-reception-quantitative-root-self-response.md",
+      "expected": {
+        "bytes": 5995,
+        "LF": 64,
+        "CR": 0,
+        "git_blob": "b6202f39b00d8d4c3a7ba96eb01d7c8d884a6111",
+        "sha256": "941458a719f3bf49fa452c38ec4bebb6e3a1ade97f9096512d21332e7e11cc5c"
+      }
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/quantitative-root-self-response/author-reception/source-ledger.json",
+      "expected": {
+        "bytes": 14148,
+        "LF": 49,
+        "CR": 0,
+        "git_blob": "a1a6e9b1b58bf8b407a2789e8fd23bf3eb0f2fc8",
+        "sha256": "72013177a2e780690dd0aa8faa3cbd80e8e4c3ca2b9be6c009c50c8b218c250d"
+      }
+    }
+  ],
+  "review_core": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-qsr/review-quantitative-root-self-response-in-a-fixed-pool.md",
+      "expected": {
+        "bytes": 18061,
+        "LF": 142,
+        "CR": 0,
+        "git_blob": "0f9ebda480aa3676247599bc2e7dc0c6fab62d38",
+        "sha256": "f9df738486b8f72de743088ce84c4953345f785a70c6083cdbcc58ceb8718bd1"
+      }
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-qsr/source-ledger.json",
+      "expected": {
+        "bytes": 29861,
+        "LF": 379,
+        "CR": 0,
+        "git_blob": "40a1ecddd4bdf6f705775d631a1d8cfcaa1f549b",
+        "sha256": "5d549c350b882e0767b66129d1012542c17f246bc55e09c67d29b15a53ddcf3f"
+      }
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-qsr/freeze.json",
+      "expected": {
+        "bytes": 10332,
+        "LF": 213,
+        "CR": 0,
+        "git_blob": "f3c82a05d3acc06024e8a9d5f05c690bf3cc5e1f",
+        "sha256": "9c9c09d5f196ffe1c10e11bb59f3e92edae7779c01803bf9c13077d8b2a3531b"
+      }
+    }
+  ],
+  "actual_root_review_reading": {
+    "total_LF": 734,
+    "main_complete_by": "2026-10-12 12:23:57 UTC",
+    "ledger_complete_by": "2026-10-12 12:24:06 UTC",
+    "freeze_complete_by": "2026-10-12 12:24:30 UTC",
+    "first_access": "2026-10-12 12:23:10 UTC",
+    "full_26_path_guard_complete_by": "2026-10-12 12:24:34 UTC"
+  },
+  "actual_acceptance_selfreading": {
+    "main_LF": 64,
+    "main_complete_by": "2026-10-12 12:26:47 UTC",
+    "ledger_LF": 49,
+    "ledger_complete_by": "2026-10-12 12:27:16 UTC",
+    "clipping": 0
+  },
+  "precise_boundaries": [
+    "One two-source first current and one vacuum second current; target marks unsourced.",
+    "Specified BCR selectors, fixed B,m0, actual jP, original pool, lambda_B,V and physical kernel.",
+    "Only c/(lambda_B V) >= c_QSR R^-9 decaying fixed-pool certificate on scales actually satisfying assumptions.",
+    "No macro response floor, response-capture fraction, distinct boundary-pair mass, kappa or original conformal theorem.",
+    "Author acceptance and subsequent source-only exploration do not add proof premises or independent votes."
+  ],
+  "pre_freeze_guard": {
+    "unique_paths": 28,
+    "failures": 0,
+    "complete_by": "2026-10-12 12:27:19 UTC",
+    "inventory": "26 protected_objects in exact source-ledger.json plus two new core objects above",
+    "five_fields": [
+      "bytes",
+      "LF",
+      "CR",
+      "git_blob",
+      "sha256"
+    ],
+    "not_mathematical_testing": true
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "received_helper_code_body_read_execute_import": 0,
+    "Git_CLI": 0,
+    "remote_writes": 0,
+    "old_frozen_peer_candidate_edits": 0
+  },
+  "postcreation": "This new freeze has not yet been selfread at creation. Full actual freeze reading and final29-path guard will occur next and be recorded after occurrence; no publication prerecord."
+}

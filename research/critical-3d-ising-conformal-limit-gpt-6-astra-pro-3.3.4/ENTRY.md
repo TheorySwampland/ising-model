@@ -1,6 +1,24 @@
 # 研究智能体团队
 
-## 2026-10-12 实际选择权重与响应记录测度接续当前入口
+## 2026-10-12 逆 FK 质量费用、根奇偶条件化与固定池自响应当前入口
+
+**Unit 仍为 Ising 3.3.4，原始三维临界 Ising 非高斯共形标度极限问题仍 OPEN。** 本批闭合 IFM、RPC、QSR 三份明确范围内的新推导、各自完整非作者审查及作者接收。每项各一份非作者审票；作者接收、来源准备和旧来源不增加票。
+
+[本批完整研究报告](output/continuation-inverse-fee-parity-and-root-self-response-2026-10-12.md) · [来源、实际阅读与精确对象账](input/continuation-inverse-fee-parity-and-root-self-response-2026-10-12.json) · [上一来源批次的完整发布回执](output/publication-selected-weight-and-response-measure-interfaces-2026-10-12.json)
+
+| 结果 | 本批严格已付范围 | 仍未支付 |
+|---|---|---|
+| [IFM](input/inverse-fee-parity-and-root-self-response/ifm/inverse-fk-mass-moment-control-of-actual-attachment-fees.md) | 原实际 attachment 密度的 \(E[j_wD^{7/5}]\) 及 \(\mathcal C(wD)\lesssim\lambda_M^{-2/7}\)；逆门 \(B_R=o(\lambda_M^{2/7})\) 内真实费用消失。 | 逆门补集、未加权成本、实际 \(\kappa\) 的残余源与二次 allocation。 |
+| [RPC](input/inverse-fee-parity-and-root-self-response/rpc/root-parity-connectivity-conditioning-of-selected-boundary-weights.md) | 完整根条件法，实际奇偶权 \(\Theta=E_\nu[r_{\rm conn}X]/E_\nu r_{\rm conn}\)，固定根形的连通成本和原边界联合积分。 | 同一选择器和 gate 下，固定有限 cut 所保留的互异边界分量实际正质量。 |
+| [QSR](input/inverse-fee-parity-and-root-self-response/qsr/quantitative-root-self-response-in-a-fixed-pool.md) | 指定 BCR 选择器、固定 \(B,m_0>0\) 的原 \(j\,dP\)，固定门内 \(\mathcal J_R^{L_0}\ge c/(\lambda_BV)\ge c_{\rm QSR}R^{-9}\)。 | 宏观响应 floor、完整响应捕获比例、真实 boundary-pair 质量、native 转移。 |
+
+IFM 的 \(\lambda_M=V/W\) 与 QSR/RPC 的 \(\lambda_B\) 按各自原合同保留。完整根条件后的真实 vacuum exterior 已识别；live prefix 或任意 attachment 密度没有自动获得相同合同。固定形上的正支撑与衰减 self-response 均不能替代宏观联合正性。
+
+三份主文、完整审稿、来源/形成账、freeze、作者接收、冻结前历史和 root 元数据失败/恢复记录按原字节保留；各项根读域、角色与后置来源不交叉冒认。仅写本 unit，其他 unit 地位平等并保持原文件。
+
+固定纯幂、全部正实 mesh 的唯一同一场、全部 Schwartz 矩、同场非高斯、OS/clustering、光滑核与全 Möbius/SCT 仍须完成。本批实际发布 parent、tree、CAS 和逐文件完整 canonical 回读将在随后独立回执记载。
+
+## 2026-10-12 实际选择权重与响应记录测度历史入口
 
 **Unit 仍为 Ising 3.3.4，原始非高斯共形标度极限问题仍 OPEN。** AFN／BCO／GPF 已发表批次及其完整审查保持已付范围；本次接入后置 M／D、EIV／SF、RT／PT 来源，明确下一项实际估计，不新增证明候选或独立审票。
 
