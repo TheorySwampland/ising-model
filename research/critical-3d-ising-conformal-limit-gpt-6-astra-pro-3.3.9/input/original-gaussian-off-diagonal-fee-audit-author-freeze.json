@@ -1,0 +1,151 @@
+{
+  "artifact": "Original Gaussian off-diagonal Gram fee source audit",
+  "version": "SFA-author-v1",
+  "unit": "Ising 3.3.9",
+  "sole_mathematical_author": "/root/repeated_sector_bounds",
+  "main_freeze_time_utc": "2026-10-12 12:57:23 UTC",
+  "main": {
+    "path": "/workspace/scratch/8adc72944d9b/original-gaussian-off-diagonal-fee-audit.md",
+    "bytes": 23621,
+    "LF": 270,
+    "CR": 0,
+    "sha256": "c80a7edbc71ff23f2fadeacf72546227b8bfadd87963360db1c8fbc8203634bc",
+    "git_blob": "9a55d0a7f9c0c13547586f58da9035cadf48fa1a"
+  },
+  "complete_actual_author_readback": "Entire 270-LF manuscript read in consecutive 1-165 and 166-270 portions. Three final prefreeze clarifications were read in exact context: trace terminology, SFA7 TeX spacing, and the positive-integer H-condition range. The full theorem and proof content was read.",
+  "complete_review_votes_at_freeze": 0,
+  "scope": [
+    "Original fixed critical free nearest-neighbor Ising state on Z^3 and all real Gaussian radii R>=1.",
+    "Actual original lambda_R=F_R(0) and q_R=w_R/lambda_R; V_R/W_{2,R} is only comparable, not identified as the same rate.",
+    "SFA1-SFA14 deterministic covariance and fee statements; no new observation/current law or infinite observation limit.",
+    "Exact Gaussian convolution and removed onsite term; S_off comparable to R^3 B_R/lambda_R^2.",
+    "Uniform fee equivalent to an unpaid original same-scale bubble upper; full trace divided by off-diagonal fee tends to one using established bubble divergence.",
+    "Read all-scale bounds yield only o(R^(4/3)); the explicitly declared NB common H/SQ envelope yields only O(1+log R).",
+    "Uniform fee would imply stronger susceptibility growth, including the necessary primary-bubble consequence; that lower bound is not asserted unconditionally.",
+    "Neither actual S_off divergence nor actual S_off boundedness nor a true joint L counterexample is proved.",
+    "Original all-real-Schwartz non-Gaussian conformal problem remains open."
+  ],
+  "sources": [
+    {
+      "path": "/workspace/scratch/8adc72944d9b/peer_off_diagonal_reference/susceptibility-bound.md",
+      "bytes": 9815,
+      "LF": 202,
+      "CR": 0,
+      "sha256": "8d2b8321f90f1905d38bf985f73ece95c7eceff0cd23596d1ff2683139648ecf",
+      "git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "fixed_ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "actual_reading": "Complete main; exact baseline susceptibility input.",
+      "new_review_vote": false
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/peer_off_diagonal_reference/susceptibility-growth-refinement.md",
+      "bytes": 6506,
+      "LF": 162,
+      "CR": 0,
+      "sha256": "2067e547a26e054abc41b6d012f55eefd3288b7fd3d45e988b224ecb6e41181b",
+      "git_blob": "291f4e8547cb2201c2b0be9a8de993ea032d4d8b",
+      "fixed_ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "actual_reading": "Complete main; strict all-scale chi/N^(4/3) divergence, no rate or higher power.",
+      "new_review_vote": false
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/peer_off_diagonal_reference/all-scale-bubble-queue-count.md",
+      "bytes": 19161,
+      "LF": 203,
+      "CR": 0,
+      "sha256": "f223ae27120642f56ead402695c55eba03f3fa99ca54efa16c87c3b241f1e349",
+      "git_blob": "bac3238c92d70f00185aec0ae8cc0ab3437396b5",
+      "fixed_ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "actual_reading": "Complete canonical main; deterministic BQC5-6, BQC10, qualitative BQC13 used.",
+      "new_review_vote": false
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/peer_off_diagonal_reference/review-all-scale-bubble-queue-count.md",
+      "bytes": 31196,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "f573670bec1c69d34bdc0e2dfb1b3fc08c7b5a0c8e108ac5fc21af64267341a4",
+      "git_blob": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+      "fixed_ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "actual_reading": "Complete canonical review including final binding appendix; historical shorter prefix distinguished.",
+      "new_review_vote": false
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/peer_off_diagonal_reference/native-mean-bubble-bridge.md",
+      "bytes": 12758,
+      "LF": 307,
+      "CR": 0,
+      "sha256": "2666e3efcc6ec5f020ce95a26d53697ad1b32e8e24cfdd303c2f047d97a932d3",
+      "git_blob": "f0797b11651fb04ea370486565a62f087bd3ea19",
+      "fixed_ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "actual_reading": "Complete main only; NB12 is retained as the explicit common H/SQ envelope and NB13 shell proof is reproduced; no whole independent NB review read.",
+      "new_review_vote": false
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/infrared-source-reconstruction.md",
+      "bytes": 10156,
+      "LF": 206,
+      "CR": 0,
+      "sha256": "e9f4b0cb0af2ae5f489d5f1ab383aef46960e107ee4f9c1b3d872fb217a2ccad",
+      "git_blob": "74be3e4f0ebe1d3653678ce21c3c92c391a4ee83",
+      "actual_reading": "Complete own-unit main; original critical free sliding and Gaussian smoothing scope, printed-source bookkeeping caveat retained.",
+      "new_review_vote": false
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/intake-04.md",
+      "bytes": 15517,
+      "LF": 86,
+      "CR": 0,
+      "sha256": "2119a95967dea1040122fc5166ca5f5c2463592d4f1992cfe65a50081b2a6eca",
+      "git_blob": "6b08162617b402aa98e671355f91bc4fc323bbd9",
+      "actual_reading": "Complete own-unit intake; earlier rejection of unsupported n^(3/2) and same-scale bubble upper inferences.",
+      "new_review_vote": false
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-scale.md",
+      "bytes": 9647,
+      "LF": 216,
+      "CR": 0,
+      "sha256": "9bae62b5c869115732bcb8f5a3746b87d127b05913b95d12783b03a1cf0fa818",
+      "git_blob": "2840ecb199fa9f0b4e8c5d84b4e55bf4c5f85095",
+      "actual_reading": "Complete own-unit main; original critical state and susceptibility input scope.",
+      "new_review_vote": false
+    }
+  ],
+  "primary_source": {
+    "url": "https://arxiv.org/html/2404.05700v2",
+    "version_date": "2025-01-10",
+    "actual_reading": "Model/free-state setup; MMS and pointwise infrared premise; Theorem 1.3 with displayed derivation assuming the main reflected-current theorem; conditional Theorem 1.5 and proof; Theorem 1.8 and proof; Remark 1.9 equation (1.42).",
+    "not_newly_fully_audited": "The complete reflected-current proof and phi-four appendix.",
+    "new_review_vote": false
+  },
+  "prior_ogm": {
+    "main": {
+      "path": "/workspace/scratch/8adc72944d9b/off-diagonal-gram-mass-payment.md",
+      "bytes": 33458,
+      "LF": 470,
+      "CR": 0,
+      "sha256": "010fbe8794ed4482507d10467ee5faf95a454bd8a61b2f6954ecf5236b098172",
+      "git_blob": "83b12715ebba64c18abbe823cb5ba09babc3a01c"
+    },
+    "author_freeze": {
+      "path": "/workspace/scratch/8adc72944d9b/off-diagonal-gram-mass-payment-author-freeze.json",
+      "bytes": 13422,
+      "LF": 273,
+      "CR": 0,
+      "sha256": "200e99248aee3b004aa482081dd78f9842e0eedd05964a8e6af690f49553eeb1",
+      "git_blob": "755854128820bfee433f90d61c475c7f7e138bcd"
+    },
+    "role": "Own separately frozen author candidate. Designated OGM review is a distinct pending act at SFA writing; not an independent SFA premise vote.",
+    "unchanged": true
+  },
+  "source_status_limitations": [
+    "No separate complete BQC author acceptance located/read; canonical full main and final full review were read. No invented three-object chain.",
+    "No complete independent NB review or full H/SQ ancestor re-audit; SFA13 explicitly retains the required envelope hypothesis.",
+    "Bounded source check, not a repository-wide or literature-wide absence/priority claim.",
+    "No CTP, QTM, CJN, HM all-order or EH all-order claim is used."
+  ],
+  "formation_roles": "Root assigned the fee audit and received conclusions; root did not supply convolution, criterion, trace-ratio or necessary-condition proof steps. This agent authored them. No designated nonauthor helped form this manuscript.",
+  "tools_scope": "Read-only source retrieval, text search, scratch writing and exact byte/hash checks. No numerical or symbolic mathematics program, simulation, current enumeration, exponent fit or quadrature.",
+  "mutations": "Only this new scratch audit and its new freeze record were written; existing frozen objects, peer units, repository snapshots, remote refs and Forum were unchanged."
+}

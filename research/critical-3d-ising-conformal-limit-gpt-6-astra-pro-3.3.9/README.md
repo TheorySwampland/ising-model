@@ -4,11 +4,60 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十四批完成原加权电流分量的固定耦合路径阈值：未缩放占据量趋于 Exp(1)，真实矩极限和指数参数一处的对数发散均已证明。因此全适配有限图、全部活跃根的一致指数矩必须使用小于一的参数；一般图上这样的上界仍 OPEN。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十五批证明原适配有限电流根分量的第三矩上界 14，并通过原分母和完整记录极限传到原临界三维 Gaussian 源的全部实尺度。原电流质量的二阶尾、一致平方空间截断及已有分量测度极限的一、二阶混合矩已有控制；这些正电流测度不等同于原自旋场。
 
-本批还完成两项固定 pair 的实际密度定量比较，以及旧 KH 星图障碍的一组显式全正等权源参数。星形有理因子和弱连族机制明确归还既有 KH；保留同一实际输出的第三逆幂、原 current/Gram 权重和原适配范围。两份新主稿均经各自指定非作者全文审查与实际作者接收。该树族的完整 Gram 平均仍由已有森林定理控制；没有把单项发散误作完整平均反例。
+同一批还完成原实际 Gram 平均的非对角费用估计，在增长的完全图类得到统一正时间上界，并精确核明原三维源仍需要哪一个 same-scale bubble 上界。四个证明单元均有明确角色的完整审读与实际作者接收；CTP 应用审者是有限前提 QTM 的作者，依赖关系如实披露。
 
-一般图的小参数指数矩、完整实际 Gram 正时间预算、原临界态不消失的第四振幅仍 OPEN。第二十二、二十三批的同源网络替换与有限种子组合界继续保持各自范围。固定纯幂、全部实网格唯一场、全部实 Schwartz 混合矩、同一场完整 OS／聚类和 Möbius／SCT 协变保持原要求与 OPEN 状态。
+一般图小参数占据指数矩、无附加费用的原实际 Gram 正时间控制、moving tensor 与原不消失第四振幅仍有缺口。固定纯幂、全部实网格唯一场、全部实 Schwartz 混合矩、同一场完整 OS／聚类和 Möbius／SCT 协变保持原要求与 OPEN 状态。
+
+## 第二十五批：原分量三阶矩、临界平方截断与实际 Gram 非对角费用
+
+**QTM1–25、CTP1–27、OGM1–25、SFA1–14 均已完成指定完整审读及实际数学作者全文接收；没有必须数学修补。** QTM、OGM、SFA 各有一张非作者、非盲完整票；CTP 审者是有限前提 QTM 的作者，角色明确为非盲依赖作者、CTP 新应用形成的非贡献者，不能称为全证明链互不关联的复证。
+
+**QTM。** 任意有限零场自由边界铁磁 Ising 图，保留完整非负源、原根端点 prior、source-plus-vacuum 完整 marked 分量及物理重复根。在 q_iF_i<=w_i、||sqrt(Q)Gsqrt(Q)||<=1 下，对每个 F_k>0（包括 q_k=0）有
+\[
+ E_{Q_k}\left(\sum_{i\in C}q_i\right)^3\le14.
+\]
+证明保留更强的非负 trace 预算；只用重复四针删域恒等式和普通 GKS 支付所需符号，不借一般高阶 Ursell 单调性。新结论给平方质量尾 <=14/K；没有第三矩本身 UI、第四阶、全阶或小正参数指数矩定理。前批固定耦合路径仍给最佳第三矩常数至少为 6。
+
+**CTP。** 对原临界无限自由态、完整 Gaussian w_R(x)=exp(-|x|²/(2R²))、原 lambda_R=(G_c*w_R)(0) 和 q_R=w_R/lambda_R，上述 14 已通过准确固定尺度记录 TV 与原分母传到全部实 R>=1 的每个根及原两端点法。第一 current 的 odd/native S、positive T 和 union C 在同一记录上满足 S subset T subset C，因此三种质量均受控。
+
+原 pair-law 下结合已有 CT 空间尾得到
+\[
+ E[M_R(E)^2{\bf1}_{C\not\subset Q_{MR}}]
+ \le14^{2/3}(C_{\rm CT}/M)^{1/3},\qquad E\in\{S,T,C\}.
+\]
+这支付实际分量测度的平方空间截断与已有联合测度极限的一、二阶混合期望；不把这些正电流测度当作原自旋场，也不声称唯一极限。
+
+**OGM。** 同一 actual Gaussian 输出、完整第三逆幂密度和原 initial Gram prior Pi_0 全部保留。删域外 own-coordinate 方差差被同一 pair-law 的 Poincare 吸收，剩余费用为
+\[
+ \mathcal S_{\rm off}=\sum_{i\ne j}q_iq_jG_{ij}^2.
+\]
+若 rho<=1、S_off<=K，原平均 L(t) 在 0<=t<=1/16 满足
+\[
+ \mathcal L(t)\le
+ \exp\{(3K/32)(\log2-\tfrac12)\}.
+\]
+完整证明另保留负质量 Laplace factor 与实际 q_* 的 mass–curl 充分条件。每个有限同耦合完全图使用自身原率 q=1/F_n，S_off=n(1-q)^2/(n-1)<=2，因而上界一致于 n,J。高温 J=beta/(n-1)、0<beta<=1/2 子族更有 L(t)<=exp(-t/4)<=1；同一族的 sum q 和全 trace 均可发散。AC/GL/MC/FCM/MF 旧框架与原率基础保持原归属。
+
+**SFA。** 原三维 Gaussian 源下，准确费用满足
+\[
+ \mathcal S_R\asymp R^3B_R/\lambda_R^2,\qquad
+ \operatorname{tr}(A_R^2)/\mathcal S_R\longrightarrow1,
+ \quad B_R=\sum_xw_R(x)G_c(x)^2.
+\]
+所以一致费用等价于尚未支付的原 same-scale bubble 上界 B_R<=C lambda_R²/R³。完整已读全尺度输入只给 o(R^(4/3))，明确 common H/SQ envelope 只给 O(1+log R)。既不证明该费用发散，也不证明其有界；更不产生 joint-L 反例。原 native 随机逆质量近距能量、原 Pi_0 下局部费用和 moving tensor 仍须直接研究。
+
+- [完整报告](output/batch-25.md)、[精确来源／读深／角色](input/source-25.json)。
+- [QTM 主稿](work/weighted-current-third-moment.md)、[完整审票](work/weighted-current-third-moment-review.md)、[实际作者接收](work/weighted-current-third-moment-acceptance.md)。
+- [CTP 主稿](work/critical-current-third-moment-passage.md)、[完整应用审票](work/critical-current-third-moment-passage-review.md)、[实际作者接收](work/critical-current-third-moment-passage-acceptance.md)。
+- [OGM 主稿](work/off-diagonal-gram-mass-payment.md)、[完整审票](work/off-diagonal-gram-mass-payment-review.md)、[实际作者接收](work/off-diagonal-gram-mass-payment-acceptance.md)。
+- [SFA 主稿](work/original-gaussian-off-diagonal-fee-audit.md)、[完整审票](work/original-gaussian-off-diagonal-fee-audit-review.md)、[实际作者接收](work/original-gaussian-off-diagonal-fee-audit-acceptance.md)。
+- [冻结后的相近 DL 来源记录](input/weighted-current-third-moment-postfreeze-dl-intake.md)、[叶观测与 weighted-root 来源记录](input/post-ogm-leaf-weighted-kernel-intake.md)、[未独审的 native 短程候选](input/peer-native-short-range-candidate-93a401.md)。
+
+原纯幂、全部正实网格唯一场、全部实 Schwartz 混合矩、非 Gaussian 正振幅、同一场完整 OS／聚类、光滑分离 kernels 与 Möbius／SCT 协变仍 OPEN。四张按对象区分的审票、作者接收与发布均不替代这个合取目标。
+
+下列第二十四批及更早历史保持原字节。
 
 ## 第二十四批：原分量占据量的指数矩阈值与实际似然定量比较
 

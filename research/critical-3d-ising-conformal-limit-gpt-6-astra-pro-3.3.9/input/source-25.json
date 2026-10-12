@@ -1,0 +1,741 @@
+{
+  "unit": "Ising 3.3.9",
+  "batch": 25,
+  "research_date_utc": "2026-10-12",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "original_target": "Unchanged exact critical free zero-field nearest-neighbor Z3 Ising state. One fixed c>0 and pure-power Delta_sigma in (1/2,1); full convergence through every real positive mesh a down to0, without subsequences, in S-prime; all real Schwartz mixed moments; same real non-Gaussian field; full scalar OS including clustering, smooth separated kernels, canonical pure-power S2 and all finite-image Mobius/SCT covariance. OPEN, neither proved nor refuted.",
+  "previous_publication_commit": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+  "previous_unit_tree": "2f9b13357ab2f3c8d3ad6e410cb9b2494d54fe1d",
+  "previous_unit_blob_count": 350,
+  "previous_publication_receipt_path": "input/batch24-publication-receipt.json",
+  "read_only_source_cuts": {
+    "native_candidate": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+    "FE_ID_CT_operative_objects": "19160e9dede421565ba20ad4490b228bbfda5ea0",
+    "SFA_original_state_source_audit": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+    "early_batch25_structure": "98f37b05873e97ff457be2a0fc96af92c1b45ddc",
+    "postfreeze_peer_and_preparation_structure": "33001d7c06465afb1673ad18b630f437c10499d0",
+    "fresh_actual_publication_parent": "Recorded separately in the later actual publication receipt; no hypothetical ref success asserted here."
+  },
+  "AGENTS_full_read_unchanged_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+  "AGENTS2_contents_read": false,
+  "roles": {
+    "QTM_author": "/root/source_split_review; sole new mathematical author",
+    "QTM_reviewer": "/root Lacia; complete postfreeze nonauthor nonblind review; no formation proof steps supplied",
+    "QTM_reception": "Actual author personally read all240LF of the exact final review, wrote and read all84LF acceptance",
+    "CTP_author": "/root Lacia; sole author of the new original-critical passage/application",
+    "CTP_reviewer": "/root/source_split_review; nonblind dependency author of finite QTM, noncontributor to CTP formation. One full application review, not independent of the entire proof chain and zero new QTM votes.",
+    "CTP_reception": "Actual author root personally read entire241LF final review, wrote and read entire104LF acceptance; no repairs.",
+    "OGM_author": "/root/repeated_sector_bounds; sole mathematical author",
+    "OGM_reviewer": "/root/overlap_subdivision_review; one complete nonauthor nonblind postfreeze review, no formation proof steps supplied",
+    "OGM_reception": "Actual author personally read all494LF final review, wrote and read entire126LF acceptance; designated reviewer and root then fully read acceptance.",
+    "SFA_author": "/root/repeated_sector_bounds; sole author of the deterministic original-state fee audit",
+    "SFA_reviewer": "/root Lacia; one complete nonauthor nonblind postfreeze review, no formation convolution/criterion/ratio/necessity steps supplied",
+    "SFA_reception": "Actual author personally read entire177LF review, wrote and read entire69LF acceptance; root fully read acceptance.",
+    "root_OGM_role": "Problem/scope assignment and postfreeze adoption reading of main470,freeze273,review494,acceptance126; not an additional OGM reviewer.",
+    "root_packaging_role": "Report,index,source ledger,exact copies and repository publication; no new mathematical vote.",
+    "new_reviews": {
+      "QTM": 1,
+      "CTP_application": 1,
+      "OGM": 1,
+      "SFA": 1
+    },
+    "extra_reviews_from_reception_intake_hashes_or_publication": 0,
+    "relationship": "Four distinct reviewed objects with disclosed shared sources and dependency; not four independent full proof chains."
+  },
+  "formal_objects": {
+    "work/weighted-current-third-moment.md": {
+      "bytes": 29924,
+      "LF": 446,
+      "CR": 0,
+      "sha256": "37cdc5f14a86a0e1ad866f43e321bb73a9e2dc68534e111660db81b21c93052c",
+      "git_blob": "d2c2d13b9574f837e7350e869320bfdd1e511b44"
+    },
+    "work/weighted-current-third-moment-review.md": {
+      "bytes": 18723,
+      "LF": 240,
+      "CR": 0,
+      "sha256": "0fbc12e303b1ac567ef94f9cf36a4e5c40fa6360bcaabd99c4b47dde4e253db3",
+      "git_blob": "d250e1d21f5105cfa13088205fc750c2783a40de"
+    },
+    "work/weighted-current-third-moment-acceptance.md": {
+      "bytes": 9883,
+      "LF": 84,
+      "CR": 0,
+      "sha256": "8c2e3f4750837e65a84919e0e502462bf4071e2f50bf70eac4fe88acadedeee3",
+      "git_blob": "4ed7b59f5d5b1e4e9725e43ba892fb92c4e6be71"
+    },
+    "work/critical-current-third-moment-passage.md": {
+      "bytes": 17672,
+      "LF": 284,
+      "CR": 0,
+      "sha256": "04af458defc2b5617151e3a6425c202f9cac869e217f7baa35e7f855fe139f61",
+      "git_blob": "777f43875e22fcaa91243c75addf1f2bedbebcb4"
+    },
+    "work/critical-current-third-moment-passage-review.md": {
+      "bytes": 26677,
+      "LF": 241,
+      "CR": 0,
+      "sha256": "8a2470b794795b3532b36d8d8b0e23670b580cf43c1957b50e1dd77f8b301b8f",
+      "git_blob": "51f0f6a18b555a9df55043ab71d9eb386b888e7c"
+    },
+    "work/critical-current-third-moment-passage-acceptance.md": {
+      "bytes": 9886,
+      "LF": 104,
+      "CR": 0,
+      "sha256": "a1de204ad8994a23c7dcc11285e5754867176998c43c885364f4f952f5164d73",
+      "git_blob": "98b1be9cef967c016fdba4319bc8ee05de0ab6c9"
+    },
+    "work/off-diagonal-gram-mass-payment.md": {
+      "bytes": 33458,
+      "LF": 470,
+      "CR": 0,
+      "sha256": "010fbe8794ed4482507d10467ee5faf95a454bd8a61b2f6954ecf5236b098172",
+      "git_blob": "83b12715ebba64c18abbe823cb5ba09babc3a01c"
+    },
+    "work/off-diagonal-gram-mass-payment-review.md": {
+      "bytes": 43249,
+      "LF": 494,
+      "CR": 0,
+      "sha256": "13491a264687177bf5b298c9ab5ace681e8db7d13b2ceda53697c86ade48805d",
+      "git_blob": "c93ac695535a7690f18f32748facfd0d11d1b71f"
+    },
+    "work/off-diagonal-gram-mass-payment-acceptance.md": {
+      "bytes": 12656,
+      "LF": 126,
+      "CR": 0,
+      "sha256": "f4403b9e648a136ce2a065f7a082b9033df8d539dd74d51b3dc017f7b72aa67c",
+      "git_blob": "a9c1c6e22255ab6a4a83eaf793974d04d9c771c1"
+    },
+    "work/original-gaussian-off-diagonal-fee-audit.md": {
+      "bytes": 23621,
+      "LF": 270,
+      "CR": 0,
+      "sha256": "c80a7edbc71ff23f2fadeacf72546227b8bfadd87963360db1c8fbc8203634bc",
+      "git_blob": "9a55d0a7f9c0c13547586f58da9035cadf48fa1a"
+    },
+    "work/original-gaussian-off-diagonal-fee-audit-review.md": {
+      "bytes": 18407,
+      "LF": 177,
+      "CR": 0,
+      "sha256": "8debfc68c04e827913914558e3c99cfc1bf3795e57eb176fb36a22094e0e035e",
+      "git_blob": "4729c3c9df2ae06a2673d77f4935daa593fe76dd"
+    },
+    "work/original-gaussian-off-diagonal-fee-audit-acceptance.md": {
+      "bytes": 8282,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "c5ae84f3d66c4ea47534fdd97abd1e6569a289157c1c244222558958c8dd0b28",
+      "git_blob": "e9017accf774b227bef2f589468a009902aa93f4"
+    }
+  },
+  "author_freezes": {
+    "input/weighted-current-third-moment-author-freeze.json": {
+      "bytes": 9120,
+      "LF": 166,
+      "CR": 0,
+      "sha256": "45e4117ed706ed1a5b7eab777db59929481b5cb31d8a55626ff9c0abcf2800de",
+      "git_blob": "7c097fdb17801b8f475dbbe68586c9654bc9f690"
+    },
+    "input/critical-current-third-moment-passage-author-freeze.json": {
+      "bytes": 7288,
+      "LF": 158,
+      "CR": 0,
+      "sha256": "fde41487a41726746455b80ee53acf5471a1a8275034e602943549f5a83bfcb7",
+      "git_blob": "d6c6416dde518f8a8520145dfb5cfb14743a16b9"
+    },
+    "input/off-diagonal-gram-mass-payment-author-freeze.json": {
+      "bytes": 13422,
+      "LF": 273,
+      "CR": 0,
+      "sha256": "200e99248aee3b004aa482081dd78f9842e0eedd05964a8e6af690f49553eeb1",
+      "git_blob": "755854128820bfee433f90d61c475c7f7e138bcd"
+    },
+    "input/original-gaussian-off-diagonal-fee-audit-author-freeze.json": {
+      "bytes": 8722,
+      "LF": 151,
+      "CR": 0,
+      "sha256": "866a103cd054c34e4ee38fa831bda6dd07eb636699de58bbc7629af64ef3688c",
+      "git_blob": "a23178c05742dab26d849562ca336f664aba64c7"
+    }
+  },
+  "root_actual_reading": {
+    "QTM": "Entire446LF main and166LF freeze read after freeze; complete240LF own designated analytic review; actual84LF author acceptance fully read. All exact bytes checked.",
+    "CTP": "Entire284LF own main and158LF freeze read before freeze; entire241LF final designated application review personally read without truncation and actually accepted; own104LF acceptance fully read.",
+    "OGM": "Entire main470 in consecutive1-240,241-470; entire freeze273; entire designated final review494 in1-250,251-494; entire actual author acceptance126. Root is adoption reader,zero extra vote.",
+    "SFA": "Entire main270 andfreeze151, complete own177LF analytic review, actual69LF author acceptance; whole hashes match.",
+    "FE_ID_CT": "Root fullFE215 andID260. CT only1-145 of243, coveringCT1-9 complete operative proof; laterplane sections not read. Their full separate reviews/receptions not newly read.",
+    "NSR": "Current main499, complete review420, scope100,source175 personally fullread. Current main differs from historical40300B raw; absent historicalblob not newly obtained or byte-inverse-certified by root.",
+    "OE": "Entire occupied-energy-and-native-prediction-interface240LF personally read; no wholesale ancestor audit follows.",
+    "AC_FCM_GL_MC": "AC-v2 main431, complete review383 and actual reception83; FCM main499, complete review286 and actual reception60; GLmain330 and MCmain408 fully read. Some older ancestor/review scopes remain narrower.",
+    "MF_NR": "Not newly fullread by root. OGM author and designated reviewer fully read respective305LF and175LF mains with exact adoption/credit scope; their reading is not transferred to root.",
+    "SFA_sources": "Fullbaseline202,strict-refinement162,BQCmain203,BQCfinal-review239,NBmain307,ownIR206,intake04all86,magnetic-scale216. Initially truncated BQC review was fully recovered by complete1-130,131-239 reads.",
+    "BQC_NB_limits": "No separate complete BQC author acceptance located/read; no new whole NB independent review or full H/SQ ancestor reading. Conditional NB12 envelope is retained; no fabricated acceptance chain.",
+    "native_candidate": "Entire245LF peer-native-short-range-candidate-93a401.md read; unreviewed author candidate, zero adoption votes; NE7 is unpaid and is not a premise.",
+    "DL_postfreeze": "Root full74LF author intake; its author fullDLmain440/report129,DLreview548 metadata-only. Root did not newly read those two full DL originals.",
+    "OGM_postfreeze": "Root full exact final post-ogm-leaf-weighted-kernel-intake.md. Detailed source depths, reviewer/reception bodies and exact maps belong to its named author; do not become root whole-source reads.",
+    "report_index": "Entire final report and index drafts personally read before this one-time packaging; exact checked identities retained.",
+    "structure": "14 research-unit direct subtree identities and root/shared tree entries checked, untruncated. 11commits/273returnedchangedpaths compare is metadata; no273-proof semantic-reading claim."
+  },
+  "QTM_result": {
+    "law": "Original root k endpoint massw_xG_kx/F_k, complete sourced-plus-vacuum integer component, repeated physical root retained. EveryF_k>0 includingq_k=0.",
+    "assumptions": "Finitefreezero-fieldferromagnetic graph,fullw>=0,q>=0,q_iF_i<=w_i,fullA=sqrtQGsqrtQ operatornorm<=1,source-freeblocks not erased.",
+    "root_vector": "f_i=sqrt(q_i)F_i;v_i=sqrt(q_i)G_ki with unweighted root;Theta=v^TA^2f<=F_k.",
+    "new_bound": "E_Qk[S_C^3+4S_Ctau_C+4trB_C^3+(S_C/2)T_C+2U_C]<=14Theta/F_k<=14.",
+    "sign_mechanism": "Only repeated-pin D(a,b,j,j)=2(A_ajA_bj-barA_ajbarA_bj)>=0, ordinaryGKS and fixedmatchingfourthbound. B_C entrywise nonnegative, not assertedPSD. No generalCJN monotonicity.",
+    "constants": "Positive double-Laplacian left coefficients4,16,16,2,8 and contracted source/root fees16+16+8+16=56; divide4F_k.",
+    "UI": "E[S^2 1_{S>K}]<=14/K and allp<3 tails<=14K^(p-3);2<=p<=3 interpolation2^(3-p)14^(p-2).",
+    "prior_credit": "RP exact root current identity and cancellation; GM/HM differentiation framework; DG/CR first and second moments retained. WPT requires best third moment constant>=6;14 not asserted sharp.",
+    "limits": "No third-orderUI,fourth/all-order theorem,smallpositiveMGF,Gramtilt transfer or original non-Gaussianamplitude."
+  },
+  "CTP_result": {
+    "original_parameters": "G_c exact criticalfreeZ3;w_R=e^(-|x|²/(2R²));lambda_R=(G_cw_R)(0);q_R=w_R/lambda_R;V_R=w_R^TG_cw_R;allrealR>=1.",
+    "finite_passage": "Restrictw,q tofreeH butretaininfinite lambda_R. FiniteGKS+Gaussianpotentialmax paysadaptation and weightedSchur. FixedR,k FE/ID completecoloredinteger-recordTV andF_H(k)->F_R(k)>0;mass<=sumw_R/lambda_R atfixedR paysallfirst3moments withoutscaleUI assumption.",
+    "original_pair_mixture": "rho_R(k)=w_R(k)F_R(k)/V_R givesexactorderedpairlaww_R(k)w_R(a)G_c(k,a)/V_R;Tonelli retainseveryrootbound.",
+    "new_unconditional_original_state": "E_QRk M_R(C)^3<=14 for everyrealR>=1 andeveryk;E_QR M_R(C)^3<=14;first2oldbounds1,2.",
+    "same_record": "NativefirstoddS,firstpositiveT,fullunionC satisfySsubsetTsubsetC;physicalrepeatedroot andmarked singleton retained. Three laws notidentified.",
+    "spatial": "Onlyoriginalpairlaw CT9 escape<=C_CT/M forR>=R0,M>=4;finite(V_R,H/V_R)probability preserved before fixedscaleTV limit. No arbitrary-far-root escapeclaim.",
+    "new_tail": "E[M_E^p 1_{CescapesQ_MR}]<=14^(p/3)(C_CT/M)^(1-p/3),p<3. p2 gives M^-1/3.",
+    "measure_consequence": "Actualpositivecomponentmeasures have square spatialcutoff bounds;anyalreadyjointnarrowlimit transfersallboundedcontinuoustest first/secondmixedexpectations viaL^1.5UI. Vagueversion usescontinuouscutoffs/oldnarrowtightness. Limitmass3<=14 byFatou,notthirdmomentconvergence.",
+    "limits": "No spinfieldidentification,uniqueallrealRlimit,positiveBinder,inversenativeenergy,MGF or movingtensor."
+  },
+  "OGM_result": {
+    "same_law": "OneactualGaussianoutput andoriginalPi0. N_CD=e^(-t(M_C+M_D))integral(p_C0)^2(p_D0)^2/p^3;overlapmasscountedtwice;every normalizedpairnu use restoresN_CD.",
+    "hypotheses": "Finitefullsourceadaptation and fullobserveroperatorrho<=1;Soff=sum_i!=j A_ij² explicit. No B_C PSD claim.",
+    "new_absorption": "OutsideC owncoordinate derivative=- (m_i+m_Ci)d_Ci;Poincare absorbs4q_i E d_i². InsideC q_i² paid byrhoM_C. E_nu||d_C||²<=a_tM_C+b_tSoff, a=t rho/(1-4t rho),b=t/(1-8t rho),8t rho<1.",
+    "original_average": "L<=exp(Phi_rho(t)Soff) E_Pi0exp(-Psi_rho(t)(M_C+M_D))<=exp(PhiSoff);Phi=3[-8rho t-log(1-8rho t)]/(32rho²),Psi=7t/4+3log(1-4rho t)/(16rho)>0.",
+    "class_bound": "rho<=1,Soff<=K implies for0<=t<=1/16 L<=exp[(3K/32)(log2-1/2)]. K dependence remains.",
+    "MC": "ExactoldFCMbalances/projection giveRcurl<=-(1-4a)M+8bSoffL. Actualq_*=minactiveq and4tSoff(1-4trho)<=q_*(1-8trho)² implyMC9<=0 andL<=exp(-q_*t/2). No uniformq_* fromfinitepositivity.",
+    "complete_graph": "EveryfiniteK_n allfiniteuniformJ>=0 withownoriginalq=1/F_n hasrho1,Soff=n/(n-1)(1-q)²<=2. HighT J=beta/(n-1),0<beta<=1/2 hasq>=1-beta,Soff<=2beta²,MC9 andL<=exp(-t/4)on0..1/16. Samefamilytotalrateandfulltrace diverge.",
+    "credit": "AC density,DSS/FKGcaps,parity,Poincare;GL/MCactualgeneratorandmasscurl;FCMprojection/balances/q_*criterion;MForiginalrates/symmetry/pathfoundations;NRdistinctfirst-scorepayment;KH/APMexistingpairobstructions.",
+    "limits": "No original3DuniformSoff,infiniteobservationpassage,unconditionalgeneralgraphabsoluteL,actualmovingtensorbound or originalpositivefourthamplitude. PathSoffdivergeswhileoldforestL<=1,sofeeissufficientnotnecessary."
+  },
+  "SFA_result": {
+    "exact_source": "OriginalfixedpositivecriticalcouplingZ3 andallrealR>=1,lambda=F_R(0),q=w_R/lambda. W2 is3DsquaredGaussianmass,notBQCplaneW2. V/W2 onlycomparable,notidenticalrate.",
+    "criterion": "ExactGaussianconvolution:Soﬀ_R=lambda^-2sum_z!=0 e^-|z|²/(4R²)Theta_R(z/2)G(z)²;Theta~R³. GaussianwidthandfixedpositiveadjacentG giveSoﬀ_R~R³B_R/lambda²,so uniformfeeiffB_R<=C lambda²/R³.",
+    "trace": "trA_R²=Soﬀ_R+W2_R/lambda²;originalbubbledivergence givestrA_R²/Soﬀ_R->1.",
+    "paid_allscale": "Fullreadbaseline/strictgrowth+IR yieldsSoﬀ<=CR⁴/lambda²=o(R^(4/3));B_R/lambda_R->0 givesonlyo(R³/lambda).",
+    "conditional_common_scales": "OnlydisplayedNB12commonH/SQenvelope yieldsO(1+logR). No arbitrarysequenceorallscaleHclaim.",
+    "necessary_only": "Ifuniformfeewerepaid,lambda_R/R^(3/2)->infinity;primaryB_R>=c sqrt(logR) impliesconditionallambda_R>=cR^(3/2)(logR)^(1/4). Notunconditionalsusceptibilityresult.",
+    "limits": "Neitherfeeactualdivergencenorboundednessproved;noLcounterexample,nornewrandomlaworlimitinterchange. BQC/NBpriorconvolution/widthcreditretained."
+  },
+  "archived_intakes": {
+    "input/peer-native-short-range-candidate-93a401.md": {
+      "bytes": 18593,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "2b6b537ee415d1536a70785e9e009005139de9e8ed43b485783a37ae49e80d00",
+      "git_blob": "75d39f5daf4901c0fd90d7eeca48bb3f86bc4605"
+    },
+    "input/weighted-current-third-moment-postfreeze-dl-intake.md": {
+      "bytes": 9269,
+      "LF": 74,
+      "CR": 0,
+      "sha256": "9e5e73b719f5208fe99dac3dda8c7d97143d65c58a50932688909f0aaaa97fee",
+      "git_blob": "d5d027526402277bfb65559c7bd8de4005e2749b"
+    },
+    "input/post-ogm-leaf-weighted-kernel-intake.md": {
+      "bytes": 16075,
+      "LF": 106,
+      "CR": 0,
+      "sha256": "380535cf7d21decef57c1582a7c4210e32ff38977701f14cf026dcc8b60d79e4",
+      "git_blob": "2475e6b9a99838e0cb4515ff4bdc52c9150bd5f0"
+    }
+  },
+  "intake_status": {
+    "native_NE": "Frozenauthorcandidate245LF;rootfullreadbutzeroformalreview/adoptionvotes. Originalevent inverse|S|² shortdistanceorderedonsiteenergy condition NE7 remains unpaid. Not a premise of four adopted proofs.",
+    "DL": "Postfreeze sourcecomparison only,zeroextra votes;shared originalratio/fourthjet/repeatedslots openlycredited,different deletionvariance/fourthdeficit loss and endpoint contracts distinguished. QTMfreeze precedes authorsfirstreadingDL,not claim ofpriorityoverDLformation.",
+    "leaf_weighted_kernel": "Separate postOGM/SFA firstcontact. Exactmanuscripts,review/reception and readingdepth innamedintake. No retroactiveformation premise or extra reviewvote."
+  },
+  "external_primary_reading": {
+    "DSS": {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "root": "Finite model,Theorem1.1,Corollary1.3,mixed-field warning and complete displayed Cor1.3 deduction directly reopened during batch25. No whole-paper induction or all-cumulant theorem audit.",
+      "use": "Arbitrary real-field finite covariance maximum only, with ordinaryFKG and zero-fielddomainGKS kept separate."
+    },
+    "ADC": {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "root": "Theorem5.6 statement/scope and nearby critical setup directly reopened after CTP authorfreeze;fullownIR206 supplies the complete actual reconstruction with exactGaussianfactors,safecutoff,andcriticalfreelimit.",
+      "not_claimed": "No new whole primarypaper proof audit;postfreeze confirmation not backfilled into CTP freeze."
+    },
+    "DCP": {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "root": "Free-state setup,Theorem1.3 and complete displayed deduction frommainreflectiontheorem,conditionalTheorem1.5 proof,Theorem1.8 complete displayed proof,Remark1.9dimension3 quantitativelowerbound.",
+      "not_claimed": "No new whole reflected-currentTheorem1.2 proof orphi-fourappendixaudit. Conditionaletaexistencenotassumed."
+    },
+    "CJN": "No general high-order Ursell monotonicity used by any of QTM/CTP/OGM/SFA. Unfinished all-order source-risk exploration not adopted or globally adjudicated here."
+  },
+  "root_exact_source_ids": {
+    "FE": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+    "ID": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3",
+    "CT": "2b6493be12992cd915ec327625fee959b443fab1",
+    "NSR_current": "9c8cc1e49bb6b2d27d25e730c8225e567921865b",
+    "NSR_complete_review": "613a684cac8687883b5c3f3e448aa4c054345a80",
+    "NSR_scope": "ac070ae69b7efc55fb8e892d0681343621e1b0fc",
+    "NSR_source": "ff6f4be1dfca8c92eededa037c66bc99e27aac1f",
+    "OE": "bf4bbfe71cf89deeeff27189ce5060a77aa0820f",
+    "RP": "016dbf0d0bddadbda6910aa0f24852657732f497",
+    "GM": "3a623935503eca062a0d958073babdc5ca7c5ee9",
+    "HM": "e49e6d0194262ef4b723a353cd68af2b90aeeeb9",
+    "AC_v2": "2f6aa32af5e703565a1f52d4289a52457f8b2341",
+    "AC_review": "a453caf9a53d56d981ca1da9a1005de1452bff70",
+    "AC_reception": "941fb644d6680ec526319a6736db97b8ffab1989",
+    "FCM": "c5699e20b860b65556ef1c549832879bf32ce3d7",
+    "FCM_review": "a7006ae0f300c85d4da7a8f21b5c6ef330fc3d29",
+    "FCM_reception": "6b0ab46f1c218899e2ac7e7e46def368682b7c5c",
+    "GL": "3fbd1217a482f7cbcdcbcf95e5a30b98ee68906b",
+    "MC": "e821fff6a3d7b041b8aca91b6af6fc36631125f3",
+    "baseline": "4e52753101323f8d104c95965d2e9829aebdff97",
+    "strict_refinement": "291f4e8547cb2201c2b0be9a8de993ea032d4d8b",
+    "BQC": "bac3238c92d70f00185aec0ae8cc0ab3437396b5",
+    "BQC_review": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+    "NB": "f0797b11651fb04ea370486565a62f087bd3ea19",
+    "IR": "74be3e4f0ebe1d3653678ce21c3c92c391a4ee83"
+  },
+  "program_scope": {
+    "root": "No mathematics program,simulation,enumeration,quadrature,CAS or old checker executed for batch25 proofs/reviews. Analytic reconstructions are in full reviews.",
+    "other_roles": "Each author/reviewer actualmethod history retained in exactmain/freeze/review/reception;historicalprograms frompreviousbatches not rerun or newly certified.",
+    "administrative": "Pythononlyviauv run --no-project python for exactUTF8/hash/manifest/link and filecopychecks. These are not mathematical verification and no blanket programban is invented."
+  },
+  "structural_preflight": {
+    "unit": "Ising 3.3.9",
+    "read_only_cut": "33001d7c06465afb1673ad18b630f437c10499d0",
+    "commit": {
+      "sha": "33001d7c06465afb1673ad18b630f437c10499d0",
+      "node_id": "C_kwDOUxwH_toAKDMzMDAxZDdjMDY0NjVhZmIxNjczYWQxOGI2MzBmNDM3YzEwNDk5ZDA",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/33001d7c06465afb1673ad18b630f437c10499d0",
+      "html_url": "https://github.com/ACACIA0047/ising-model/commit/33001d7c06465afb1673ad18b630f437c10499d0",
+      "author": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-12T13:03:58Z"
+      },
+      "committer": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-12T13:03:58Z"
+      },
+      "tree": {
+        "sha": "7055c0991eee027cdae9a9c14d0229105bd741c8",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7055c0991eee027cdae9a9c14d0229105bd741c8"
+      },
+      "message": "Ising 3.3.2 batch 113: actual event and Laplace weighting obstruct deletion-kernel positivity",
+      "parents": [
+        {
+          "sha": "6d6ea09d057b3b1418e4d7be1442cea269163f74",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/6d6ea09d057b3b1418e4d7be1442cea269163f74",
+          "html_url": "https://github.com/ACACIA0047/ising-model/commit/6d6ea09d057b3b1418e4d7be1442cea269163f74"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "root": {
+      "sha": "7055c0991eee027cdae9a9c14d0229105bd741c8",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7055c0991eee027cdae9a9c14d0229105bd741c8",
+      "tree": [
+        {
+          "path": ".gitignore",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+          "size": 47,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+        },
+        {
+          "path": "AGENTS.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+          "size": 817,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+        },
+        {
+          "path": "AGENTS2.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+          "size": 427,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+        },
+        {
+          "path": "research",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2d814aa30872a1f66870511d1f40294067efcc7b",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2d814aa30872a1f66870511d1f40294067efcc7b"
+        },
+        {
+          "path": "sidecar",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+        },
+        {
+          "path": "template",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+        },
+        {
+          "path": "workflow",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+        }
+      ],
+      "truncated": false
+    },
+    "research": {
+      "sha": "2d814aa30872a1f66870511d1f40294067efcc7b",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2d814aa30872a1f66870511d1f40294067efcc7b",
+      "tree": [
+        {
+          "path": ".gitkeep",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "size": 1,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-defect",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "f01e2787521a482b4f4a629bf6de6cde9031422f",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f01e2787521a482b4f4a629bf6de6cde9031422f"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "ac939a1a0c7af9e35c853d84421306efe16638e2",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/ac939a1a0c7af9e35c853d84421306efe16638e2"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "91423fa75da9d77a9ddd1e447036cfdca943ab3f",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/91423fa75da9d77a9ddd1e447036cfdca943ab3f"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "cd3be2a5aad09e0c782546a73d8f8a9c9b9a53f3",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/cd3be2a5aad09e0c782546a73d8f8a9c9b9a53f3"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "95b4e6001cd2b5e26ef1d4da6953ddd90a7c2d54",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/95b4e6001cd2b5e26ef1d4da6953ddd90a7c2d54"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "4eb2ad998e6fc96d702507a7b704c21368913006",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/4eb2ad998e6fc96d702507a7b704c21368913006"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b1f06e0e27d17d958ede7993356122f1b10a198"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "a300d713ab28a95c2f1bd246fc0c784f4e76081e",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/a300d713ab28a95c2f1bd246fc0c784f4e76081e"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2f9b13357ab2f3c8d3ad6e410cb9b2494d54fe1d",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2f9b13357ab2f3c8d3ad6e410cb9b2494d54fe1d"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "e5e7a2085ddde1d3e3f26e5047b91c0233ff9b4a",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e5e7a2085ddde1d3e3f26e5047b91c0233ff9b4a"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+        }
+      ],
+      "truncated": false
+    },
+    "compare": {
+      "base": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "head": "33001d7c06465afb1673ad18b630f437c10499d0",
+      "ahead_by": 11,
+      "behind_by": 0,
+      "total_commits": 11,
+      "returned_files": 273,
+      "own_returned_paths": []
+    },
+    "scope": "Root/research direct trees untruncated; own exact subtree unchanged from published batch24; compare metadata only, no 273-file semantic read claim. Fresh publication parent may be later and is independently checked."
+  },
+  "frozen_packaging_inputs": {
+    "batch25-report-draft.md": {
+      "bytes": 22016,
+      "LF": 315,
+      "CR": 0,
+      "sha256": "8f9b9eae254d8bfffea46f664e9bcc33874b8dd88b1e61c939b26b56c1083659",
+      "git_blob": "c29bbf89826d4359e0df3ad36c7915852e483cf9"
+    },
+    "batch25-index-draft.md": {
+      "bytes": 4634,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "bb5790b23ddc936907859510fb6da6f0d370e6504051f9c66a993b7f86592e64",
+      "git_blob": "a75bc8eb682e5736319202d66fb38835d76fa3ac"
+    }
+  },
+  "final_checked_identity_record": {
+    "status": "four_complete_reviews_and_actual_authors_received_root_full_read",
+    "checked_at_utc": "2026-10-12T13:25:17.773737+00:00",
+    "new_reviews": {
+      "QTM": 1,
+      "CTP_application": 1,
+      "OGM": 1,
+      "SFA": 1
+    },
+    "CTP_dependency_author_nonblind_role_preserved": true,
+    "root_report_index_full_read": true,
+    "root_both_postfreeze_intakes_full_read": true,
+    "report_reading": "Root personally read complete report; truncated combined return recovered at286-end, final changed296-end reread. Entire index read before and after final link edit; exact final bytes retained. No source reading is transferred from agents.",
+    "objects": {
+      "weighted-current-third-moment.md": {
+        "bytes": 29924,
+        "LF": 446,
+        "CR": 0,
+        "sha256": "37cdc5f14a86a0e1ad866f43e321bb73a9e2dc68534e111660db81b21c93052c",
+        "git_blob": "d2c2d13b9574f837e7350e869320bfdd1e511b44"
+      },
+      "weighted-current-third-moment-author-freeze.json": {
+        "bytes": 9120,
+        "LF": 166,
+        "CR": 0,
+        "sha256": "45e4117ed706ed1a5b7eab777db59929481b5cb31d8a55626ff9c0abcf2800de",
+        "git_blob": "7c097fdb17801b8f475dbbe68586c9654bc9f690"
+      },
+      "weighted-current-third-moment-review.md": {
+        "bytes": 18723,
+        "LF": 240,
+        "CR": 0,
+        "sha256": "0fbc12e303b1ac567ef94f9cf36a4e5c40fa6360bcaabd99c4b47dde4e253db3",
+        "git_blob": "d250e1d21f5105cfa13088205fc750c2783a40de"
+      },
+      "weighted-current-third-moment-acceptance.md": {
+        "bytes": 9883,
+        "LF": 84,
+        "CR": 0,
+        "sha256": "8c2e3f4750837e65a84919e0e502462bf4071e2f50bf70eac4fe88acadedeee3",
+        "git_blob": "4ed7b59f5d5b1e4e9725e43ba892fb92c4e6be71"
+      },
+      "critical-current-third-moment-passage.md": {
+        "bytes": 17672,
+        "LF": 284,
+        "CR": 0,
+        "sha256": "04af458defc2b5617151e3a6425c202f9cac869e217f7baa35e7f855fe139f61",
+        "git_blob": "777f43875e22fcaa91243c75addf1f2bedbebcb4"
+      },
+      "critical-current-third-moment-passage-author-freeze.json": {
+        "bytes": 7288,
+        "LF": 158,
+        "CR": 0,
+        "sha256": "fde41487a41726746455b80ee53acf5471a1a8275034e602943549f5a83bfcb7",
+        "git_blob": "d6c6416dde518f8a8520145dfb5cfb14743a16b9"
+      },
+      "critical-current-third-moment-passage-review.md": {
+        "bytes": 26677,
+        "LF": 241,
+        "CR": 0,
+        "sha256": "8a2470b794795b3532b36d8d8b0e23670b580cf43c1957b50e1dd77f8b301b8f",
+        "git_blob": "51f0f6a18b555a9df55043ab71d9eb386b888e7c"
+      },
+      "critical-current-third-moment-passage-acceptance.md": {
+        "bytes": 9886,
+        "LF": 104,
+        "CR": 0,
+        "sha256": "a1de204ad8994a23c7dcc11285e5754867176998c43c885364f4f952f5164d73",
+        "git_blob": "98b1be9cef967c016fdba4319bc8ee05de0ab6c9"
+      },
+      "off-diagonal-gram-mass-payment.md": {
+        "bytes": 33458,
+        "LF": 470,
+        "CR": 0,
+        "sha256": "010fbe8794ed4482507d10467ee5faf95a454bd8a61b2f6954ecf5236b098172",
+        "git_blob": "83b12715ebba64c18abbe823cb5ba09babc3a01c"
+      },
+      "off-diagonal-gram-mass-payment-author-freeze.json": {
+        "bytes": 13422,
+        "LF": 273,
+        "CR": 0,
+        "sha256": "200e99248aee3b004aa482081dd78f9842e0eedd05964a8e6af690f49553eeb1",
+        "git_blob": "755854128820bfee433f90d61c475c7f7e138bcd"
+      },
+      "off-diagonal-gram-mass-payment-review.md": {
+        "bytes": 43249,
+        "LF": 494,
+        "CR": 0,
+        "sha256": "13491a264687177bf5b298c9ab5ace681e8db7d13b2ceda53697c86ade48805d",
+        "git_blob": "c93ac695535a7690f18f32748facfd0d11d1b71f"
+      },
+      "off-diagonal-gram-mass-payment-acceptance.md": {
+        "bytes": 12656,
+        "LF": 126,
+        "CR": 0,
+        "sha256": "f4403b9e648a136ce2a065f7a082b9033df8d539dd74d51b3dc017f7b72aa67c",
+        "git_blob": "a9c1c6e22255ab6a4a83eaf793974d04d9c771c1"
+      },
+      "original-gaussian-off-diagonal-fee-audit.md": {
+        "bytes": 23621,
+        "LF": 270,
+        "CR": 0,
+        "sha256": "c80a7edbc71ff23f2fadeacf72546227b8bfadd87963360db1c8fbc8203634bc",
+        "git_blob": "9a55d0a7f9c0c13547586f58da9035cadf48fa1a"
+      },
+      "original-gaussian-off-diagonal-fee-audit-author-freeze.json": {
+        "bytes": 8722,
+        "LF": 151,
+        "CR": 0,
+        "sha256": "866a103cd054c34e4ee38fa831bda6dd07eb636699de58bbc7629af64ef3688c",
+        "git_blob": "a23178c05742dab26d849562ca336f664aba64c7"
+      },
+      "original-gaussian-off-diagonal-fee-audit-review.md": {
+        "bytes": 18407,
+        "LF": 177,
+        "CR": 0,
+        "sha256": "8debfc68c04e827913914558e3c99cfc1bf3795e57eb176fb36a22094e0e035e",
+        "git_blob": "4729c3c9df2ae06a2673d77f4935daa593fe76dd"
+      },
+      "original-gaussian-off-diagonal-fee-audit-acceptance.md": {
+        "bytes": 8282,
+        "LF": 69,
+        "CR": 0,
+        "sha256": "c5ae84f3d66c4ea47534fdd97abd1e6569a289157c1c244222558958c8dd0b28",
+        "git_blob": "e9017accf774b227bef2f589468a009902aa93f4"
+      },
+      "peer-native-short-range-candidate-93a401.md": {
+        "bytes": 18593,
+        "LF": 245,
+        "CR": 0,
+        "sha256": "2b6b537ee415d1536a70785e9e009005139de9e8ed43b485783a37ae49e80d00",
+        "git_blob": "75d39f5daf4901c0fd90d7eeca48bb3f86bc4605"
+      },
+      "weighted-current-third-moment-postfreeze-dl-intake.md": {
+        "bytes": 9269,
+        "LF": 74,
+        "CR": 0,
+        "sha256": "9e5e73b719f5208fe99dac3dda8c7d97143d65c58a50932688909f0aaaa97fee",
+        "git_blob": "d5d027526402277bfb65559c7bd8de4005e2749b"
+      },
+      "post-ogm-leaf-weighted-kernel-intake.md": {
+        "bytes": 16075,
+        "LF": 106,
+        "CR": 0,
+        "sha256": "380535cf7d21decef57c1582a7c4210e32ff38977701f14cf026dcc8b60d79e4",
+        "git_blob": "2475e6b9a99838e0cb4515ff4bdc52c9150bd5f0"
+      },
+      "batch24-receipt.json": {
+        "bytes": 1059,
+        "LF": 25,
+        "CR": 0,
+        "sha256": "58df576414e07720588e513fcef45eeea4586eb318bc500f57fb29f54a64d56b",
+        "git_blob": "0c5bc73f4eca8b84de5c3165fbbeb69fa950e840"
+      },
+      "batch25-report-draft.md": {
+        "bytes": 22016,
+        "LF": 315,
+        "CR": 0,
+        "sha256": "8f9b9eae254d8bfffea46f664e9bcc33874b8dd88b1e61c939b26b56c1083659",
+        "git_blob": "c29bbf89826d4359e0df3ad36c7915852e483cf9"
+      },
+      "batch25-index-draft.md": {
+        "bytes": 4634,
+        "LF": 46,
+        "CR": 0,
+        "sha256": "bb5790b23ddc936907859510fb6da6f0d370e6504051f9c66a993b7f86592e64",
+        "git_blob": "a75bc8eb682e5736319202d66fb38835d76fa3ac"
+      },
+      "batch25-structural-preflight.json": {
+        "bytes": 9217,
+        "LF": 221,
+        "CR": 0,
+        "sha256": "f407ba4c30401c59f0101751da5ceb9aa8bdaa5d919f0a54ea8df65c76a52f03",
+        "git_blob": "b7d6520fbe795d55cd62ecc2e1eca9c92896b46a"
+      }
+    }
+  },
+  "publication_paths": [
+    "README.md",
+    "work/weighted-current-third-moment.md",
+    "work/weighted-current-third-moment-review.md",
+    "work/weighted-current-third-moment-acceptance.md",
+    "work/critical-current-third-moment-passage.md",
+    "work/critical-current-third-moment-passage-review.md",
+    "work/critical-current-third-moment-passage-acceptance.md",
+    "work/off-diagonal-gram-mass-payment.md",
+    "work/off-diagonal-gram-mass-payment-review.md",
+    "work/off-diagonal-gram-mass-payment-acceptance.md",
+    "work/original-gaussian-off-diagonal-fee-audit.md",
+    "work/original-gaussian-off-diagonal-fee-audit-review.md",
+    "work/original-gaussian-off-diagonal-fee-audit-acceptance.md",
+    "input/weighted-current-third-moment-author-freeze.json",
+    "input/critical-current-third-moment-passage-author-freeze.json",
+    "input/off-diagonal-gram-mass-payment-author-freeze.json",
+    "input/original-gaussian-off-diagonal-fee-audit-author-freeze.json",
+    "input/peer-native-short-range-candidate-93a401.md",
+    "input/weighted-current-third-moment-postfreeze-dl-intake.md",
+    "input/post-ogm-leaf-weighted-kernel-intake.md",
+    "input/batch24-publication-receipt.json",
+    "input/source-25.json",
+    "output/batch-25.md"
+  ],
+  "publication_contract": "23paths only insideownunit;372totalblobs;349previousnonREADME blobs byte-exact;entireREADME24-and-earlierhistory unchanged. Freshparent+allroot/researchsiblings preserved,expected-headnonforceupdate and exactrefreadback. Actualreceipt onlyafter success.",
+  "peer_policy": "Allunits equalbyhypotheses/proofs/sources;siblings/sharedfilesreadonly. Sourcecrosschecks are not blanketadoption.",
+  "forum": "No new Forum object pre-certified by this source. A substantive24-25 summary may be posted only after actual25publication under standing user authorization and retained README workflow."
+}
