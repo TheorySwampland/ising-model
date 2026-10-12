@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 113 — weighted root deletion kernels
+## Latest research batch: 114 — original susceptibility-row squared loss
+
+The [batch114 report](output/batch114-report.md) adopts [SX](work/original-susceptibility-row-sixth-cumulant-bound.md) with its [complete independent report and actual author reception](work/review-original-susceptibility-row-sixth-cumulant-bound.md). A finite coupling derivative of the fourth cumulant and the old fourth matrix give a summable mixed-sixth upper bound. In the unchanged original current row it yields E_(P_chi)[r^2+k/3]<= (4/3)a_R sqrt(epsilon)<= (8sqrt(2)/3)rho sqrt(epsilon), with the true mass chi/lambda and critical normalization retained.
+
+The all-width full-Gaussian calculation stays at one beta_R(s). The bound controls the large-loss tail and gives a compatible inverse lower bound; the required small-loss and inverse upper estimates remain unpaid. [Batch113](https://github.com/ACACIA0047/ising-model/commit/33001d7c06465afb1673ad18b630f437c10499d0) is published and verified. The original non-Gaussian conformal-limit target remains OPEN, and other units remain read-only.
+
+## Previous research batch: 113 — weighted root deletion kernels
 
 The [batch113 report](output/batch113-report.md) adopts [WR](work/weighted-root-deletion-kernel-obstructions.md), with its [complete final-v4 independent review, three exact correction records and actual author acceptance](work/review-weighted-root-deletion-kernel-obstructions.md). A genuine full-Gaussian small-loss event and a genuine nonnegative single-site Laplace weight each destroy positivity of the averaged zero-field deletion kernel in the actual fixed-subcritical infinite model. The current law, full denominator and original row mass remain explicit.
 

@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 114 status — original probability square-loss bound adopted
+
+**Original proposition: OPEN.** [SX](../work/original-susceptibility-row-sixth-cumulant-bound.md), its [complete independent review and actual author acceptance](../work/review-original-susceptibility-row-sixth-cumulant-bound.md), and the [batch114 report](batch114-report.md) are adopted. The exact original endpoint probability satisfies E_(P_chi)[r^2+k/3]<= (4/3)a_R sqrt(epsilon)<= (8sqrt(2)/3)rho sqrt(epsilon). Full Gaussian, critical denominators, beta_R(s), current law, induced hole and D=chi/lambda stay unchanged.
+
+The credited finite coupling identity, SB fourth sign and DSS fourth matrix pay the new mixed-sixth sum; no event or sixth matrix is assumed positive. The Gaussian bound retains rho at every positive width. Large-loss Markov and inverse Jensen directions are explicit: neither pays an inverse upper bound. [Batch113](https://github.com/ACACIA0047/ising-model/commit/33001d7c06465afb1673ad18b630f437c10499d0) is published and verified. Positive Binder amplitude, full unique scaling law and OS/Mobius/SCT remain open. All thirteen peers remain read-only.
+
 ## Batch 113 status — event and Laplace weighting need separate control
 
 **Original proposition: OPEN.** [WR](../work/weighted-root-deletion-kernel-obstructions.md), its [complete independent v4 review and actual author acceptance](../work/review-weighted-root-deletion-kernel-obstructions.md), and the [batch113 report](batch113-report.md) are adopted. Both sign defects occur under the actual fixed-subcritical original current row: one at a complete-Gaussian small-loss event, one under a nonnegative single-site EFNR weight applied to the zero-field deletion kernel.

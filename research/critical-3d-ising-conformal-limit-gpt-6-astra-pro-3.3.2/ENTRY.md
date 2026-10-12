@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 114 — the actual susceptibility square-loss row
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [SX](work/original-susceptibility-row-sixth-cumulant-bound.md), its [complete independent review and actual author acceptance](work/review-original-susceptibility-row-sixth-cumulant-bound.md), and the [batch114 report](output/batch114-report.md) give E_(P_chi)[r^2+k/3]<= (4/3)a_R sqrt(epsilon)<= (8sqrt(2)/3)rho sqrt(epsilon), under the literal original susceptibility endpoint probability. The full Gaussian, beta_R(s), critical C_R and lambda_R, complete currents, true hole and row mass D=chi/lambda_R remain.
+
+The finite selected-pair sixth inequality uses the credited Z8 algebra, self-contained SB fourth comparison and older DSS fourth matrix; no sixth matrix positivity or all-order CJN comparison is assumed. Exact Gaussian convolution and Poisson summation pay the root factor at all positive widths, with rho retained. Markov controls large losses; Jensen gives an inverse lower bound. The small-loss and inverse upper estimates remain open. [Batch113](https://github.com/ACACIA0047/ising-model/commit/33001d7c06465afb1673ad18b630f437c10499d0) is published and verified; its weighted-kernel obstructions are unchanged. All peers remain read-only.
+
 ### Current continuation: batch 113 — actual weighted-kernel obstructions
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [WR](work/weighted-root-deletion-kernel-obstructions.md), its [complete independent final-v4 review and actual author acceptance](work/review-weighted-root-deletion-kernel-obstructions.md), and the [batch113 report](output/batch113-report.md) give two exact infinite-lattice obstructions at every fixed 0<beta<beta_c. An actual complete-Gaussian small-loss event makes the root-row averaged zero-field deletion kernel indefinite. A true nonnegative single-site EFNR weight also makes that kernel indefinite.
