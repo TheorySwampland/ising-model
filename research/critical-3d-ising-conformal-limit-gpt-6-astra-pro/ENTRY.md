@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P71 report](output/continuation-p71-original-core-entropy-and-fifth-moment-prediction-2026-10-12.md), [P71 route record](work/p71-original-core-entropy-and-fifth-moment-prediction.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P70](output/continuation-p70-original-leaf-flux-and-fifth-moment-control-2026-10-12.md) and previous batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P72 report](output/continuation-p72-original-weighted-attachment-and-core-information-2026-10-12.md), [P72 route record](work/p72-original-weighted-attachment-and-core-information.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P71](output/continuation-p71-original-core-entropy-and-fifth-moment-prediction-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P72: actual attachment localization and original core information
+
+[QOL](work/actual-attachment-fees-and-query-origin-spread.md) pays the original attachment fee on arbitrary sample-dependent origin sets of bounded cardinality, and on conditionally nearby origins from the same actual record. For the actual P60.28 remainder it pays the near-generating-source contribution under the stated cap, logarithmic box and strict exponent window. The far-origin remainder, positive mass and positive physical energy remain unpaid.
+
+[CEW](work/rare-dense-cores-and-conditional-count-information.md) gives a genuine dense two-core conditional information obstruction with actual source/exterior factors. Its original unconditioned sector is exponentially rare, and its same-q numerator entropy and removal cost are paid. This leaves the typical-core signed information gap in PS16 open. [PTF](work/positive-time-deletion-fee-attempt.md) is a complete reviewed failed positive-time transport: old zero-time fees are credited, while T0, the original pair law, two components, same-output p^-3 and the additional inverse-Gram/signed tensor remain unpaid.
+
+The three complete noncontributor reviews and actual author acceptances are preserved in the [formation record](output/continuation-p72-original-weighted-attachment-and-core-information-2026-10-12.json). The [GT/FSP intake](work/p72-growing-tail-and-folded-source-intake.md) credits exactly two bounded inputs and adds no theorem or review vote. Frozen histories remain byte-identical; the formation record also preserves actual P71 publication and Forum receipts. Continue actual far-origin fees, original positive response or the sole weighted core-information challenger. All O1-O5 remain open.
 
 ## P71: original core entropy and fifth-moment prediction
 
