@@ -4475,3 +4475,75 @@ MCD 与 (38.1) 给递减包络 \(\Phi_R(v)=\min\{1,K_0R^q/(1+v^{2/3})\}\)，另�
 先取所有实 \(R\to\infty\)，再依次 \(\varepsilon\downarrow0\)、\(\delta\downarrow0\)、\(T\uparrow\infty\)。\(q<4/3\) 支付 \(3q/2<r<b<2\)；未证明端点命题为假。\(V_R\ge a_0R^5\) 只是特例，也仍是额外假设。
 
 这个结论排除的是上述量词下的特定平均 raw 证书策略；真实保留协方差损失、ORM 响应测度及当前图上的完整逐边恢复贡献均没有得到衰减上界。它没有证明原生加权容量、幅度、宏观非高斯性或原场极限。本批已取得 /root/batch25_integration 的唯一完整非贡献者 scoped PASS，无数学 R1；两位形成作者 /root 与 /root/batch24_integration 已分别实际全文接收并接受全部范围。本导航及作者接收均不增加独审票。 形成共同作者为 /root 与 /root/batch24_integration；唯一完整非贡献者审稿人是 /root/batch25_integration。见[第三十二批报告](../output/batch-32.md)、[完整独审](../msg/batch32-random-window-matching-review.md)、[来源账](../input/batch32-source.json)、[采用范围](../msg/review-batch32-scope.md)及真实[第三十一批发布记录](../output/publication-batch-31.json)。原题继续 OPEN。
+
+
+## 39. 第三十三批：实际单源交叠事件已转移，平均净补偿和原 native 响应仍待比较
+
+### 39.1 完整几何上准确的概率密度
+
+[AMT 主稿](actual-mark-event-transfer.md)保留原临界物理折叠 \(q=(\sigma-\theta\sigma)/2\)、\(r=(\sigma+\theta\sigma)/2\)。在完整几何 \(\omega=(D,\eta^q,\eta^t)\) 上，q 的半空间边、t 的半空间及至平面边取 \(2\beta_c\)，t 平面内部边取原 \(\beta_c\)，各计一次。固定有限源 \(w\ge0\) 至少有两个正权点；\(M_q,M_t\) 是同一源在各 sector 完整分量上的质量平方和。实际单源与同时双源 lift 的归一化分别为 \(z_q=EM_q\)、\(Z=EM_qM_t>0\)，另记 \(z_t=EM_t\)。
+
+\[
+\frac{dP_{qt}^{\,q}}{dP_q}(\omega,C)
+=X=\frac{z_qM_t}{Z}
+=\frac{M_t}{(1-\delta)z_t},
+\qquad \delta=1-\frac{Z}{z_qz_t}\in[0,1).
+\tag{39.1}
+\]
+
+X 可为零；未宣称反方向绝对连续。有限 allocation 的准确配分函数权满足 FKG；\(E(Q^2\mid D)\) 随 D 增，而 \(E(R^{2m}\mid D)\) 随 D 减，\(m=1,2\)。条件独立性、opposite FKG 与固定源 free-volume passage 给 \(EQ^2R^{2m}\le z_qER^{2m}\)。条件公平颜色的 Jensen 和非负物理 R 源四阶 Wick 界于是给
+
+\[
+E_{\mathbb B}M_qM_t^2
+\le EQ^2R^4\le z_qER^4\le3z_qz_t^2,
+\qquad E_qX=1,\qquad E_qX^2\le\frac3{(1-\delta)^2}.
+\tag{39.2}
+\]
+
+没有对有符号物理 Q 源使用非负源 Wick 界。双源事件 E 的同几何存在型投影 \(B_E\) 是正质量完整 t 分量上的可数并，因而 Borel；求和 t 标记后用 Cauchy–Schwarz 得
+
+\[
+P_q(B_E)\ge\frac{(1-\delta)^2}{3}P_{qt}(E)^2.
+\tag{39.3}
+\]
+
+这是对非恒定边缘偏置的实际支付；通常 \(B_E\) 不只依赖 C，所以不能条件于它后仍无代价使用仅按 C 条件化的 FCS exterior law。
+
+### 39.2 条件慢平滑交叠，保留全部实数 mesh
+
+本段仅在额外未证 H2 与混合平方 \(\delta_a\to0\) 下，固定 \(c>0\)、\(1/2<\Delta<3/4\)、非零 \(f\ge0\) 且 \(\operatorname{supp}f\Subset\{x_1>0\}\)。源为 \(ca^{3-\Delta}f(ax)\)。这不是为原题选择或证明了 c、Delta。AMJ 提供实际同时 lift 的 (2,2) 矩测度极限 \(k_-\otimes k_+\)，其中
+
+\[
+z_\pm=\tfrac12[Q(f,f)\pm Q(f,\theta f)],\qquad
+k_\pm(u,v)=\frac{f(u)f(v)}{2z_\pm}
+\bigl(|u-v|^{-2\Delta}\pm|u-\theta v|^{-2\Delta}\bigr).
+\tag{39.4}
+\]
+
+H2 已包括 c，不另添 \(c^2\)。令 \(m_\pm(u)=\int k_\pm(u,v)\,dv\)，\(\ell=\int m_-m_+>0\)、\(b_0=\iint k_-k_+\ge\ell^2\)。\(4\Delta<3\) 支付所需 L2 可积性。对所标分量的归一化源测度，用平滑核定义实际交叠 Y；先在每个固定平滑尺度用有界连续矩测试，再选择一个足够慢的确定性 \(\epsilon(a)\downarrow0\)、\(\epsilon(a)/a\to\infty\)，使所有实 a 下的一、二阶矩分别趋于 \(\ell,b_0\)。二阶概率界与 (39.3) 给
+
+\[
+\liminf_{a\downarrow0}P_{qt,a}\{Y_{a,\epsilon(a)}\ge\ell/2\}
+\ge\frac{\ell^2}{4b_0},\qquad
+\liminf_{a\downarrow0}P_{q,a}(B_a)
+\ge\frac{\ell^4}{48b_0^2}>0.
+\tag{39.5}
+\]
+
+有限 mesh 的 q/t 源支持互斥；平滑尺度小于格距时 Y 恒零。存在型慢尺度不推出给定幂尺度、任意移动尺度或最近邻接触，也不识别整个联合几何 law 为独立 law。
+
+### 39.3 合法有限净补偿反例与剩余正响应
+
+主稿 AMT24 的十顶点最近邻反射对称诱导图，是一条八环加一对反射叶点。选 q 完整分量 \(C=\{c\}\)，平面观测 \(W=(\sigma_i+\sigma_j)^2\)。叶点精确积分只给常数，所以未补偿删除损失 \(d_W(C)=0\)。实际 FCS exterior 另加正 rung；四个二度点消元给 \(\kappa=\operatorname{arctanh}(\tanh^2\beta)>0\) 及
+
+\[
+G_h=\frac{\cosh(4\kappa)-1}{\cosh(4\kappa)+1+2e^{-2h}},
+\qquad c_W(C)=2(G_\beta-G_0)>0.
+\tag{39.6}
+\]
+
+标记事件在真实有限物理/FK law 下有正概率。故每个 \(\beta>0\) 的此有限例满足 \(d_W(C)-c_W(C)<0\)，但它不是原无限平均响应或原题的反例。
+
+实际 FCS 路线需要的仍是原单 q 源 law 下 \(E_{\pi_q}(d_W-c_W)\) 的归一化正下界（AMT30）；原 Gaussian odd-current / ordinary 或 fractional 独立障碍路线则还需把 (39.5) 接到真实 \(\mathcal I_R/V_R\) 的比较（AMT32）。两套源、分量、耦合图与法不同，未被事件转移统一。连续交叠只控制 \(s<3-4\Delta<1\) 的能量，不支付 ordinary 1-capacity 或 fractional \(2\Delta>1\) 的成本；高阶能量期望发散也不证明 a.s. 发散或 capacity 为零。
+
+本批唯一完整非贡献者独审由 /root 完成，scoped PASS、无数学 R1；唯一形成作者 /root/native_response_continuation 已实际全文接收 195 LF 审票及 254 LF handoff，接受全部范围。作者接收与本导航增加零张独审票。 见[第三十三批报告](../output/batch-33.md)、[完整独审](../msg/batch33-actual-mark-event-transfer-review.md)、[来源账](../input/batch33-source.json)、[采用范围](../msg/review-batch33-scope.md)和真实[第 32 批回执](../output/publication-batch-32.json)。原题的固定纯幂全 mesh 场与 Schwartz 混合矩、非高斯、完整 OS/clustering、光滑分离核、完整 Möbius/SCT 继续 OPEN。

@@ -774,3 +774,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 新增证明支付了实际障碍的概率成本：小窗命中概率小；中窗借助显式薄壳容量连续性，排除只有很少访问点的正迹；大窗以同一边缘律的嵌套限制和递减包络控制。薄壳估计由普通游走坐标的二、四阶矩与整数距离层迭代推出；实际有限 out-flux Poisson 轨迹先作 good-hit thinning，固定窗口后才传递其二进制避集律，不虚构整个轨迹空间极限。
 
 这排除的是附加幅度假设下，这个特定 raw 最小 matching 下证书的确定性居中球/立方体选径策略。没有证明幅度假设、随机或自适应选窗结论、真实保留损失的上界、宏观响应下界或原共形场极限。见[第三十二批报告](output/batch-32.md)、[完整独审](msg/batch32-random-window-matching-review.md)、[缺口第 38 节](work/open-estimate.md)、[来源账](input/batch32-source.json)、[采用范围](msg/review-batch32-scope.md)及真实[第三十一批发布记录](output/publication-batch-31.json)。本批已取得 /root/batch25_integration 的唯一完整非贡献者 scoped PASS，无数学 R1；两位形成作者 /root 与 /root/batch24_integration 已分别实际全文接收并接受全部范围。本导航及作者接收均不增加独审票。 原题继续 OPEN。
+
+
+## 第三十三批接续（2026-10-12 UTC）
+
+[AMT 实际单源事件转移与反射补偿](work/actual-mark-event-transfer.md)在原物理 q/t 折叠的完整几何上，明确双源实验投影到 q 单源实验的非恒定密度 \(X=z_qM_t/Z\)，其中 \(\delta=1-Z/(z_qz_t)\in[0,1)\)。固定有限非负源至少有两个正权点时，证明 \(E_qX^2\le3/(1-\delta)^2\)，从而双源事件 \(E\) 的同几何存在型投影 \(B_E\) 满足 \(P_q(B_E)\ge(1-\delta)^2P_{qt}(E)^2/3\)。这保留完整分量与全部源归一化。
+
+在额外未证的固定纯幂二点 H2、\(1/2<\Delta<3/4\) 和混合平方因子化 \(\delta_a\to0\) 下，AMJ 的四标记矩与慢平滑构造给全部实数 mesh 的单源正交叠概率下界 \(\liminf P_{q,a}(B_a)\ge\ell^4/(48b_0^2)>0\)。只证明存在充分慢的确定性平滑尺度，未得到给定幂尺度或最近邻接触。有限十顶点原最近邻诱导图则解析给出 \(d_W(C)=0<c_W(C)\)，所以逐个完整标记簇的删除损失减正反射补偿并非恒非负。
+
+事件转移没有证明正确单源 law 下的平均净响应正下界，也没有把半空间 q-FK 源 law 变成原 Gaussian odd-current law。AMT30 的平均净补偿接口与 AMT32 的原 native 响应比较仍未支付；有限例不是原无限平均响应或原题的反例。见[第三十三批报告](output/batch-33.md)、[完整独审](msg/batch33-actual-mark-event-transfer-review.md)、[缺口第 39 节](work/open-estimate.md)、[来源账](input/batch33-source.json)、[采用范围](msg/review-batch33-scope.md)和真实[第 32 批发布记录](output/publication-batch-32.json)。本批唯一完整非贡献者独审由 /root 完成，scoped PASS、无数学 R1；唯一形成作者 /root/native_response_continuation 已实际全文接收 195 LF 审票及 254 LF handoff，接受全部范围。作者接收与本导航增加零张独审票。 原题继续 OPEN。

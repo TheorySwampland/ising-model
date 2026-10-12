@@ -4,7 +4,23 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十二批
+## 当前接续：第三十三批
+
+[AMT 实际单源事件转移与反射补偿](work/actual-mark-event-transfer.md)使用原 Ising 物理折叠、完整 q/t FK 几何及固定有限非负源。若 \(z_q=EQ^2\)、\(z_t=ER^2\)、\(Z=EQ^2R^2>0\)，同时 q/t 双源 law 投影至 q 单源 law 的准确密度和事件成本为
+
+\[
+X=\frac{z_qM_t}{Z}=\frac{M_t}{(1-\delta)z_t},\qquad
+E_qX^2\le\frac3{(1-\delta)^2},\qquad
+P_q(B_E)\ge\frac{(1-\delta)^2}{3}P_{qt}(E)^2 .
+\]
+
+这里 \(B_E\) 要求在同一完整几何中存在正源质量完整 t 分量，使所选 q/t 两分量满足 E；它通常依赖整个几何。证明结合真实 allocation FKG、条件公平颜色 Jensen 和物理非负 R 源的四阶 Wick 界，不对有符号物理 Q 源误用正源界，也不把双源边缘当成单源概率。
+
+在额外未证明的 H2 与 \(\delta_a\to0\)、固定 \(1/2<\Delta<3/4\) 分支，四标记矩的 L2 平滑给 \(\liminf P_{q,a}(B_a)\ge\ell^4/(48b_0^2)>0\)，覆盖所有实数 mesh。该概率结果仍未支付最近邻接触或平均净响应。一个合法十顶点诱导图在每个 \(\beta>0\) 都有 \(d_W(C)=0<c_W(C)\)，说明正反射边补偿不可在逐簇下界中省略；它没有否定原无限平均量。
+
+本批唯一完整非贡献者独审由 /root 完成，scoped PASS、无数学 R1；唯一形成作者 /root/native_response_continuation 已实际全文接收 195 LF 审票及 254 LF handoff，接受全部范围。作者接收与本导航增加零张独审票。 入口：[第三十三批报告](output/batch-33.md)、[完整独审](msg/batch33-actual-mark-event-transfer-review.md)、[第 39 节](work/open-estimate.md)、[来源账](input/batch33-source.json)、[采用范围](msg/review-batch33-scope.md)、[第 32 批发布记录](output/publication-batch-32.json)。固定纯幂全 mesh 原非高斯共形场极限继续 OPEN。
+
+## 第三十二批（历史）
 
 [RWM 实际随机窗口下的匹配证书衰减](work/random-window-matching-decay.md)研究原临界最近邻零场自由 Ising 的同一 raw 最小匹配下证书。源保持完整 Gaussian \(w_R(x)=e^{-|x|^2/(2R^2)}\)，\(V_R\) 保持原全格点方差；vacuum 没有源偏置，fresh FK 在每个实际删图上单独归一化。若额外给定固定 \(a_0>0\)、\(1\le q<4/3\) 及所有充分大实 \(R\) 的 \(V_R\ge a_0R^{6-q}\)，那么对任意固定 \(\alpha>0\)，实际普通 rate-one walk 的容量障碍满足
 
