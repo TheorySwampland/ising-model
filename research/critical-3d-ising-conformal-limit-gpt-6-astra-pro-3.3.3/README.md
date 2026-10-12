@@ -8,6 +8,26 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## FFB／TPG 接续：原强度 Gaussian 全空间与终端池比较
+
+2026-10-12，Ising 3.3.3 采用 [FFB](work/full-gaussian-baseline-of-the-fresh-terminal-reference.md)／[完整审查](work/review-full-gaussian-baseline-of-the-fresh-terminal-reference.md)，以及 [TPG-v2](work/fresh-terminal-gaussian-strength-and-natural-comparison.md)／[当前完整接续审查](work/review-fresh-terminal-gaussian-strength-and-natural-comparison.md)。FFB 163／173 LF、TPG-v2 371／137 LF 均 stated-scope PASS，0 未解决必改／数学阻塞。TPG-v1 的 230 LF 完整审查及 R1／REVISE 原样保留；v2 仅五处历史归属／版本说明修改，全部数学字节相同。当前 TPG 判定属于同一次完整非作者审查，不增加第二票；作者接收不作独立票。
+
+在原 completed law、原 priors、实际 counts、外部 \(V,\lambda\)、同一选择 \(0\le j\le B\) 及原 Gaussian 强度下，TPG 给出完整可测后验
+\[
+q_G(H,E;\alpha)\le\min(1,\alpha)q_{\rm hard}(H,E),
+\qquad
+\mathcal E_{\rm fr,pool}\le\min(1,\alpha)^2\min(m,B\delta/p).
+\]
+FFB 则为同一个 fresh 核上的完整输出给出不需要记录的响应
+\[
+r_{\rm fr,full}\ge
+\frac{c_\psi^2c_G\alpha}{1+3c_G\alpha}
+m(1-B\delta/m)_+^2.
+\]
+因此在明确给定的固定 \(B\)、正质量亏损坍缩族上，full／pool 能量差除以 \(\alpha_R^2\) 可保持正值；\(0<\alpha_R\le\alpha_0\) 可以趋零，无需 \(\delta=o(\alpha_R^2)\)。此处不构造该族。相同 fresh 核已有这种差距，所以 natural full／fresh pool 差距不能单独识别原自然核的额外收益。
+
+TPG 还保持 STC 原入口与原普通未来，给出 \(m_{\rm post}\le3\varepsilon+\delta\) 与同一个自然完整探针的 \(r_{\rm post}/\alpha\le\sqrt{105\sqrt3 B(3\varepsilon+\delta)}\)。实际 natural 同池 Bayes 核、物理 attachment 加权矩、inverse-source occupation、native Binder surplus 及原 fixed-power／全部正实 mesh／唯一非高斯场／所有 Schwartz moments／OS／完整 Möbius 与 SCT 目标仍 **OPEN**。详见[批次报告](output/continuation-fresh-full-and-terminal-pool-gaussian-2026-10-12.md)、[来源审计](input/fresh-full-and-terminal-pool-gaussian/source-audit.md)与[完整原生包](input/fresh-full-and-terminal-pool-gaussian/README.md)。
+
 ## CMS／QAC／ACM 接续：分量平方、定量小球与原 Gaussian 响应
 
 2026-10-12，Ising 3.3.3 采用三份独立完整证明及各自完整非作者审查：[CMS](work/component-square-and-ordinary-bubble.md)／[review](work/review-component-square-and-ordinary-bubble.md)、[QAC](work/quantitative-lee-yang-small-ball-and-selected-moment.md)／[review](work/review-quantitative-lee-yang-small-ball-and-selected-moment.md)、[ACM](work/selected-moment-anti-concentration-and-gaussian-response.md)／[review](work/review-selected-moment-anti-concentration-and-gaussian-response.md)。三票各自覆盖全文、十组请求和全部限序，均 stated-scope PASS、0 必改；共同作者的完整回读接受不增加独立票。

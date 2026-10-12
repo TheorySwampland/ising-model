@@ -1,0 +1,199 @@
+{
+  "workspace": "/workspace/scratch/028fc82c1e64",
+  "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+  "batch": "FFB/TPG original-strength full and terminal-pool Gaussian comparison",
+  "generated_directory": "oct11-root-continuation/ftb-generated",
+  "output_directory": "oct12-ftb-publication-v1",
+  "fixed_research_commit": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+  "current_preparation_note": "Current research sources retain their actor-specific fixed commits; CQA receipt base de7cd1853ba38e16b0d4d706cc9a07f9995b4a26; observed current parent 045d9444479a54e11356834dc8fe7e98b03fbe9f preserves own tree 23258aef69b6900a45ece02b9af2738cbc532ef0. Actual publish/readback remains pending.",
+  "roles_and_adoption": {
+    "FFB_author": "root",
+    "TPG_authors": [
+      "selected_spin_route",
+      "root"
+    ],
+    "current_complete_nonauthor_reviewer": "source_response_route",
+    "review": "FFB PASS and TPG-v2 current continuing PASS within stated scope; 0 mandatory/blocker",
+    "TPG_v1_history": "REVISE provenance only preserved",
+    "current_complete_nonauthor_reviews": {
+      "FFB": 1,
+      "TPG": 1
+    },
+    "additional_vote_from_v2": 0,
+    "root": "Coauthor/reviser, actual complete reader and publisher; no additional vote",
+    "new_ancestor_votes": 0
+  },
+  "frozen_groups": [
+    {
+      "source_directory": "oct11-root-continuation/fresh-full-baseline",
+      "freeze": "candidate-freeze.json",
+      "expected_sha256": "555dd8643458c01cf8d030c91035a7ea63fe7e80a8a938516c0a8a9d9a2c4520",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/author/ffb",
+      "role": "FFB root author"
+    },
+    {
+      "source_directory": "oct11-source-response-route/fresh-gaussian-review-preparation",
+      "freeze": "preparation-freeze.json",
+      "expected_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/review/source-preparation",
+      "role": "Independent pre-FFB/TPG old-source preparation"
+    },
+    {
+      "source_directory": "oct11-source-response-route/ffb-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "0795809f95576b460351b2ec520e7d9bef9f24ec7f0a6571f92595f578493789",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/review/ffb",
+      "role": "Complete FFB independent review"
+    },
+    {
+      "source_directory": "oct11-selected-spin-route/next-native-comparison",
+      "freeze": "tpg-freeze.json",
+      "expected_sha256": "63b894da36d746e8d6fee4589d86957e8a43ab823ee51ae43bdac33ff580c8d2",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/author/tpg-v1",
+      "role": "Immutable complete TPG-v1 author object with historical R1"
+    },
+    {
+      "source_directory": "oct11-source-response-route/tpg-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "473ac5eb3da549d9382c490585c26ee69694ca131d2673f06693617742641351",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/review/tpg-v1",
+      "role": "Complete TPG-v1 review REVISE provenance only, one historical R1"
+    },
+    {
+      "source_directory": "oct11-root-continuation/tpg-attribution-v2",
+      "freeze": "tpg-v2-freeze.json",
+      "expected_sha256": "ef8cd8ab2d18a14924d069eaea98ff06f92ab84a274672665b66e0ed517e4608",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/author/tpg-v2",
+      "role": "Complete attribution-corrected TPG-v2 author object; all mathematics unchanged"
+    },
+    {
+      "source_directory": "oct11-selected-spin-route/next-terminal-natural-observation/ffb-review-acceptance",
+      "freeze": "acceptance-freeze.json",
+      "expected_sha256": "cec75589ddefa218649ad377ff41a6ee4d67c67bc553a13393950a24723c863d",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/selected-ffb-acceptance",
+      "role": "Selected full FFB review and incorporation acceptance, no new vote"
+    },
+    {
+      "source_directory": "oct11-selected-spin-route/tpg-v2-author-acceptance",
+      "freeze": "acceptance-freeze.json",
+      "expected_sha256": "5d94d19d05107449ab9577b60193ad1a3370de721427c5cca0d2c61cf274c4b9",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/selected-tpg-v2-author-acceptance",
+      "role": "Selected complete TPG-v1 review and attribution-corrected v2 author acceptance, before v2 final verdict"
+    },
+    {
+      "source_directory": "oct11-source-response-route/tpg-v2-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "9b53b3dcbda3429137dc77ae10c0ed2d0128f4b347886edf9f5f41ec54cc2ddb",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/review/tpg-v2",
+      "role": "Current complete continuing nonauthor TPG-v2 review; same review, no additional independent vote"
+    },
+    {
+      "source_directory": "oct11-selected-spin-route/tpg-v2-post-verdict-acceptance",
+      "freeze": "post-verdict-acceptance-freeze.json",
+      "expected_sha256": "e8f5ce05d19777b7091fccb65fa62f2791d465d55084fda36d2214eb6d4eb0c9",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/selected-tpg-v2-post-verdict-acceptance",
+      "role": "Selected actual complete current TPG-v2 review reading and post-verdict coauthor acceptance; no additional vote"
+    }
+  ],
+  "extra_files": [
+    {
+      "source": "oct11-root-continuation/fresh-full-baseline/full-gaussian-baseline-of-the-fresh-terminal-reference.md",
+      "destination": "work/full-gaussian-baseline-of-the-fresh-terminal-reference.md",
+      "role": "FFB exact canonical main"
+    },
+    {
+      "source": "oct11-source-response-route/ffb-review/complete-independent-review.md",
+      "destination": "work/review-full-gaussian-baseline-of-the-fresh-terminal-reference.md",
+      "role": "FFB exact complete independent review"
+    },
+    {
+      "source": "oct11-root-continuation/tpg-attribution-v2/fresh-terminal-gaussian-strength-and-natural-comparison.md",
+      "destination": "work/fresh-terminal-gaussian-strength-and-natural-comparison.md",
+      "role": "TPG exact current v2 canonical main"
+    },
+    {
+      "source": "oct11-source-response-route/tpg-v2-review/complete-continuing-review.md",
+      "destination": "work/review-fresh-terminal-gaussian-strength-and-natural-comparison.md",
+      "role": "TPG exact current complete continuing independent review, no second vote"
+    },
+    {
+      "source": "oct11-root-continuation/fresh-comparison-output-report.md",
+      "destination": "output/continuation-fresh-full-and-terminal-pool-gaussian-2026-10-12.md",
+      "role": "Current root adopted mathematical report"
+    },
+    {
+      "source": "oct11-root-continuation/ftb-source-audit.md",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/source-audit.md",
+      "role": "Actual source and role audit"
+    },
+    {
+      "source": "oct11-root-continuation/ftb-package-readme.md",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/README.md",
+      "role": "Complete native package entry"
+    },
+    {
+      "source": "oct11-root-continuation/ffb-root-author-acceptance.md",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/ffb-root-author-acceptance.md",
+      "role": "Root actual full FFB author acceptance"
+    },
+    {
+      "source": "oct11-root-continuation/tpg-v2-root-author-acceptance.md",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/tpg-v2-root-author-acceptance.md",
+      "role": "Root actual complete continuing TPG-v2 coauthor acceptance"
+    },
+    {
+      "source": "oct11-root-continuation/ftb-root-verification.json",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/root-verification.json",
+      "role": "Actual native-byte, reading and concurrency evidence"
+    },
+    {
+      "source": "oct11-root-continuation/cqa-receipt-publication-observation.json",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/cqa-receipt-publication-observation.json",
+      "role": "Actual prior CQA receipt commit and readback observation"
+    },
+    {
+      "source": "oct11-root-continuation/prepare_additive_batch.py",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/prepare_additive_batch.py",
+      "role": "Root-owned metadata source mapping helper"
+    },
+    {
+      "source": "oct11-root-continuation/assemble_batch.py",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/assemble_batch.py",
+      "role": "Root-owned metadata immutable assembly helper"
+    },
+    {
+      "source": "oct11-root-continuation/metadata_support.py",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/metadata_support.py",
+      "role": "Root-owned byte verification and bounded export helper"
+    },
+    {
+      "source": "oct11-root-continuation/ftb-publication-seed.json",
+      "destination": "input/fresh-full-and-terminal-pool-gaussian/root/publication-seed.json",
+      "role": "Exact declared publication seed"
+    }
+  ],
+  "navigation": [
+    {
+      "destination": "ENTRY.md",
+      "anchor": "CMS／QAC／ACM 接续采用",
+      "insertion": "FFB／TPG 接续采用 [fresh 全空间基线](work/full-gaussian-baseline-of-the-fresh-terminal-reference.md)与[原強度终端池上界](work/fresh-terminal-gaussian-strength-and-natural-comparison.md)。FFB 163／173 LF 当前完整审查 PASS；TPG-v2 371／137 LF 为同一次完整审查的当前 PASS，v1 230 LF 的归属 R1／REVISE 历史保留，五处归属／版本行修订之外数学不变，不增加第二票。fresh 单份完整 Gaussian 后验满足 \\(q_G\\le\\min(1,\\alpha)q_{\\rm hard}\\)，两份实际完成能量 \\(\\mathcal E_{\\rm fr,pool}\\le\\min(1,\\alpha)^2\\min(m,B\\delta/p)\\)。FFB 的同 fresh 核全空间下界说明 full／pool 差距本身不识别原自然核收益；STC post 原响应满足 \\(r_{\\rm post}/\\alpha\\le\\sqrt{105\\sqrt3 B(3\\varepsilon+\\delta)}\\)。实际自然同池、原物理权重与 fixed-power／全实 mesh 共形目标仍 OPEN。见[批次报告](output/continuation-fresh-full-and-terminal-pool-gaussian-2026-10-12.md)、[来源审计](input/fresh-full-and-terminal-pool-gaussian/source-audit.md)及[完整原生包](input/fresh-full-and-terminal-pool-gaussian/README.md)。\n\n",
+      "baseline_source": "oct12-cqa-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "expected_baseline_blob": "3f6bfd177196135934d2befba7ac5ceafe3b2629"
+    },
+    {
+      "destination": "README.md",
+      "anchor": "## CMS／QAC／ACM 接续：分量平方、定量小球与原 Gaussian 响应",
+      "insertion": "## FFB／TPG 接续：原强度 Gaussian 全空间与终端池比较\n\n2026-10-12，Ising 3.3.3 采用 [FFB](work/full-gaussian-baseline-of-the-fresh-terminal-reference.md)／[完整审查](work/review-full-gaussian-baseline-of-the-fresh-terminal-reference.md)，以及 [TPG-v2](work/fresh-terminal-gaussian-strength-and-natural-comparison.md)／[当前完整接续审查](work/review-fresh-terminal-gaussian-strength-and-natural-comparison.md)。FFB 163／173 LF、TPG-v2 371／137 LF 均 stated-scope PASS，0 未解决必改／数学阻塞。TPG-v1 的 230 LF 完整审查及 R1／REVISE 原样保留；v2 仅五处历史归属／版本说明修改，全部数学字节相同。当前 TPG 判定属于同一次完整非作者审查，不增加第二票；作者接收不作独立票。\n\n在原 completed law、原 priors、实际 counts、外部 \\(V,\\lambda\\)、同一选择 \\(0\\le j\\le B\\) 及原 Gaussian 强度下，TPG 给出完整可测后验\n\\[\nq_G(H,E;\\alpha)\\le\\min(1,\\alpha)q_{\\rm hard}(H,E),\n\\qquad\n\\mathcal E_{\\rm fr,pool}\\le\\min(1,\\alpha)^2\\min(m,B\\delta/p).\n\\]\nFFB 则为同一个 fresh 核上的完整输出给出不需要记录的响应\n\\[\nr_{\\rm fr,full}\\ge\n\\frac{c_\\psi^2c_G\\alpha}{1+3c_G\\alpha}\nm(1-B\\delta/m)_+^2.\n\\]\n因此在明确给定的固定 \\(B\\)、正质量亏损坍缩族上，full／pool 能量差除以 \\(\\alpha_R^2\\) 可保持正值；\\(0<\\alpha_R\\le\\alpha_0\\) 可以趋零，无需 \\(\\delta=o(\\alpha_R^2)\\)。此处不构造该族。相同 fresh 核已有这种差距，所以 natural full／fresh pool 差距不能单独识别原自然核的额外收益。\n\nTPG 还保持 STC 原入口与原普通未来，给出 \\(m_{\\rm post}\\le3\\varepsilon+\\delta\\) 与同一个自然完整探针的 \\(r_{\\rm post}/\\alpha\\le\\sqrt{105\\sqrt3 B(3\\varepsilon+\\delta)}\\)。实际 natural 同池 Bayes 核、物理 attachment 加权矩、inverse-source occupation、native Binder surplus 及原 fixed-power／全部正实 mesh／唯一非高斯场／所有 Schwartz moments／OS／完整 Möbius 与 SCT 目标仍 **OPEN**。详见[批次报告](output/continuation-fresh-full-and-terminal-pool-gaussian-2026-10-12.md)、[来源审计](input/fresh-full-and-terminal-pool-gaussian/source-audit.md)与[完整原生包](input/fresh-full-and-terminal-pool-gaussian/README.md)。\n\n",
+      "baseline_source": "oct12-cqa-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "expected_baseline_blob": "8b4bc47a9fe603c62f1ea0453dfdd4fb0bbff8f6"
+    },
+    {
+      "destination": "output/status.md",
+      "anchor": "## CMS／QAC／ACM 接续：分量平方、定量小球与原 Gaussian 响应",
+      "insertion": "## FFB／TPG 接续：原强度 Gaussian 全空间与终端池比较\n\n2026-10-12，Ising 3.3.3 采用 [FFB](../work/full-gaussian-baseline-of-the-fresh-terminal-reference.md)／[完整审查](../work/review-full-gaussian-baseline-of-the-fresh-terminal-reference.md)，以及 [TPG-v2](../work/fresh-terminal-gaussian-strength-and-natural-comparison.md)／[当前完整接续审查](../work/review-fresh-terminal-gaussian-strength-and-natural-comparison.md)。FFB 163／173 LF、TPG-v2 371／137 LF 均 stated-scope PASS，0 未解决必改／数学阻塞。TPG-v1 的 230 LF 完整审查及 R1／REVISE 原样保留；v2 仅五处历史归属／版本说明修改，全部数学字节相同。当前 TPG 判定属于同一次完整非作者审查，不增加第二票；作者接收不作独立票。\n\n在原 completed law、原 priors、实际 counts、外部 \\(V,\\lambda\\)、同一选择 \\(0\\le j\\le B\\) 及原 Gaussian 强度下，TPG 给出完整可测后验\n\\[\nq_G(H,E;\\alpha)\\le\\min(1,\\alpha)q_{\\rm hard}(H,E),\n\\qquad\n\\mathcal E_{\\rm fr,pool}\\le\\min(1,\\alpha)^2\\min(m,B\\delta/p).\n\\]\nFFB 则为同一个 fresh 核上的完整输出给出不需要记录的响应\n\\[\nr_{\\rm fr,full}\\ge\n\\frac{c_\\psi^2c_G\\alpha}{1+3c_G\\alpha}\nm(1-B\\delta/m)_+^2.\n\\]\n因此在明确给定的固定 \\(B\\)、正质量亏损坍缩族上，full／pool 能量差除以 \\(\\alpha_R^2\\) 可保持正值；\\(0<\\alpha_R\\le\\alpha_0\\) 可以趋零，无需 \\(\\delta=o(\\alpha_R^2)\\)。此处不构造该族。相同 fresh 核已有这种差距，所以 natural full／fresh pool 差距不能单独识别原自然核的额外收益。\n\nTPG 还保持 STC 原入口与原普通未来，给出 \\(m_{\\rm post}\\le3\\varepsilon+\\delta\\) 与同一个自然完整探针的 \\(r_{\\rm post}/\\alpha\\le\\sqrt{105\\sqrt3 B(3\\varepsilon+\\delta)}\\)。实际 natural 同池 Bayes 核、物理 attachment 加权矩、inverse-source occupation、native Binder surplus 及原 fixed-power／全部正实 mesh／唯一非高斯场／所有 Schwartz moments／OS／完整 Möbius 与 SCT 目标仍 **OPEN**。详见[批次报告](continuation-fresh-full-and-terminal-pool-gaussian-2026-10-12.md)、[来源审计](../input/fresh-full-and-terminal-pool-gaussian/source-audit.md)与[完整原生包](../input/fresh-full-and-terminal-pool-gaussian/README.md)。\n\n",
+      "baseline_source": "oct12-cqa-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "expected_baseline_blob": "a4eb4008c6060efaa64910ddadee80d1dda52e52"
+    }
+  ],
+  "remote_source_manifest": "input/fresh-full-and-terminal-pool-gaussian/source-manifest.json"
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "TPG actual independent primary source reading; metadata and short scope only",
+  "reviewer": "/root/source_response_route",
+  "recorded_at_utc": "2026-10-12T00:29:02.040610+00:00",
+  "DSS": {
+    "url": "https://arxiv.org/html/2107.09243v3",
+    "own_direct_read_preparation": "../fresh-gaussian-review-preparation/primary-reading.json",
+    "prior_tool_refs": [
+      "turn324view0",
+      "turn325view0"
+    ],
+    "actual_scope": "Finite setup LF48-52, Theorem1.1 LF62-66, Cor1.3 LF73-78, Remarks1.2/1.4, both Section3 Cor1.3 proofs LF263-286. No full-paper or entire-induction read claimed.",
+    "use": "For each finite ferromagnet and real signed field, covariance entries are bounded above by the zero-field two-point function. FKG supplies nonnegativity separately. No Loewner ordering or signed-source extension."
+  },
+  "Newman": {
+    "author": "Charles M. Newman",
+    "title": "Inequalities for Ising Models and Field Theories which Obey the Lee-Yang Theorem",
+    "publication": "Communications in Mathematical Physics 41 (1975), 1-9",
+    "doi": "10.1007/BF01608542",
+    "canonical_url": "https://link.springer.com/article/10.1007/BF01608542",
+    "primary_scan_url": "https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf",
+    "direct_web_refs": [
+      "turn335view0",
+      "turn335view1"
+    ],
+    "publisher_scope": "Canonical author/title/volume/pages/DOI checked directly.",
+    "parsed_return": "PDF renderer returned LF0-246; adopted scalar reading is LF0-150, independently resolved against the rendered original printed pages1-3.",
+    "screenshot_calls": "Two web calls requested P0/P1/P2 and then P1. Both returned only text placeholders, no image content; refs turn336view0/1/2 and turn337view0 are not credited as visual reading.",
+    "actual_visual_reading": "Direct curl GET saved an original 10-page scan temporarily; pdfinfo and pdftoppm rendered printed pages1-3. tools.view_image actually displayed all three pages. Complete Theorem1, type-L definition, Proposition2 with proof, and Theorems3-5 with proofs were visually read. No full nine-page-paper or pages4-9 proof read claimed.",
+    "adopted_contract": "A nonnegative weighted zero-field ferromagnetic Ising scalar belongs to the even imaginary-zero product class, with a nonnegative quadratic exponential factor and positive summable quadratic product coefficients. Logarithmic coefficients and coefficientwise Gaussian moment bounds apply. The TPG/QAC finite-band and selected-measure calculations are separately checked analytic deductions.",
+    "temporary_inspection_identities": [
+      {
+        "name": "newman-01.png",
+        "bytes": 186167,
+        "sha256": "95cc44e130fd41063dc81e7d58fb68aa937076c83929f00dbb0a25b5b305b8fa"
+      },
+      {
+        "name": "newman-02.png",
+        "bytes": 170732,
+        "sha256": "a0f97c0edcfcb5d00285995c3739333452e0089a2ca14f83543094521278ec4f"
+      },
+      {
+        "name": "newman-03.png",
+        "bytes": 139576,
+        "sha256": "f244acc224dcc7283d25119f888731ec0f5571a8d78299a8717af5c6bba493bd"
+      },
+      {
+        "name": "newman.pdf",
+        "bytes": 801471,
+        "sha256": "77ed5e9256c4d096388b6b57805e1bc0bafffee4a721f2748b0b69853625a78e"
+      }
+    ],
+    "no_primary_assets_in_review_package": true
+  },
+  "PDF_skill": "Read-only primary inspection. No create/edit marker, no PDF authoring. Temporary inspection files are removed after this scope record is written.",
+  "no_primary_fulltext_quotes": true,
+  "no_mathematical_programs": true,
+  "received_helpers_executed": 0
+}

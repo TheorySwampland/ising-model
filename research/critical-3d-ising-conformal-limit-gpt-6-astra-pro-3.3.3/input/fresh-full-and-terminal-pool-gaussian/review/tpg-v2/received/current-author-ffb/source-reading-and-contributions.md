@@ -1,0 +1,31 @@
+# FFB-v1: actual source reading, contributions and execution
+
+Unit: Ising 3.3.3. Root wrote this new companion after selected_spin_route supplied the distinct current fresh terminal-pool Gaussian upper-bound route. The new work remains inside isolated `oct11-*` directories; the earlier shared checkout and every other unit are read-only. The original problem remains OPEN.
+
+## Source use actually performed
+
+- NPF main `terminal-full-pool-contact-and-prediction.md`, fixed old repository ref `10ca00b79a25321da9d5e850f9a72963e11e7dde`, own-unit `work/` path: root displayed and read all 136 LF in this continuation for this companion. Git blob `7e4f05c563318ef147954c1c366c64bcb58b18b4`; SHA256 `6bd74cfdea820388ae47e4822346a0d948c1b13e556978dd0e6e6955fa3ff23f`. The actual separate NPF5 loss inequality is used; the padded terminal-pool cost is not substituted into it.
+- Its complete old review `review-terminal-full-pool-contact-and-prediction.md`: root displayed and read all 67 LF in the same operation. Git blob `5fc9cdcc1061b263021d7a2d7e56924454aefda3`; SHA256 `756f7c5944f4c235a54f58d426ab51eaea380d30fcbf323edae4eafc2b6d23f1`. Reading the main and its existing review does not re-review every ancestor and does not manufacture an additional old vote.
+- SSG-v1 main `selected-physical-spins-and-gaussian-observations.md`: root had already read all 421 LF, its complete request and author roles in this continuation. SHA256 `0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a`, Git blob `b2be1b6e26c1d06df062bf8b198a75efac35821f`. The original source convolution, exact legal full Gaussian statistic, bounded scalar test and elementary moment calculations are adopted with their stated hypotheses.
+- SSG complete current nonauthor review by source_response_route: root had already read all 261 LF, actual coverage and execution records before the SSG publication. SHA256 `3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088`, Git blob `73f402f612cca607eded085a40a31e9600db883c`. Its exact main and review were subsequently published at `79dfcf8843d8d1345d60f5653e709226ab219dbc`, with all 124 declared paths completely read back by root; the actual receipt was published separately at `4d43a8bbf067214188a4239f43b350e72fff2e39`. These are root's actual prior operations, not an independent FFB review.
+- SSG author contribution ledger (36 LF) and post-preparation disclosure (50 LF) were actually read in full earlier by root. Their exact copies are retained so the SSG authorship and old-source scope are not inferred from a PASS label.
+
+The exact six copied bodies and their source paths are recorded in `source-manifest.json`. These are repository/current-author files, not copied third-party primary papers. All copied bytes are checked against explicitly named digests. Copied metadata integrity and semantic reading are different claims. Source provenance is preserved without claiming a recursive complete proof audit.
+
+## Current mathematical contributions and contacts
+
+selected_spin_route first supplied a separate derivation of a fresh terminal-pool Gaussian prediction upper bound using the old DSS field comparison and Gaussian-filter route. Root then derived the complete fresh full-observation baseline FFB3–13: conditional fresh moment identities, the sharper sixth-degree ceiling, original full-channel response, and the hidden-record prediction-energy lower bound. The observation-range interpretation is a current root proof contribution. This companion does not adopt the unfinished pool upper bound and does not rely on its verdict.
+
+Root communicated the FFB derivation to selected_spin_route before this companion froze. That agent analytically checked the conditional moments, weighted Cauchy, Jensen, constants and absence of a padding factor, and proposed adoption into a joint TPG candidate with explicit root credit. It was a current coauthor check, not an independent vote. Formal delivery of this complete companion, its frozen request and source records is subsequent to the freeze. No new formula or full FFB body was sent to the designated fresh-Gaussian reviewer before its independent old-source preparation was complete.
+
+Root displayed and read the complete 163-LF FFB main without truncation, then analytically checked every numbered formula and unnumbered limit/conclusion. In particular the full observation omits beta, while independence is used only conditional on beta; the energy Cauchy retains r^2/m; FFB13 follows from m>=b/2 and B delta<=b/4. This is author verification, not a nonauthor review. No candidate formula was changed after this full reading.
+
+The whole FFB candidate requires a current complete nonauthor review. The developing TPG's authors are root and selected_spin_route if the companion is incorporated. source_response_route's old SSG review is an adopted source relationship and must be disclosed in a new review; it is not already a vote on FFB or TPG. No review outcome is prescribed here.
+
+## Unused nearby research and execution boundary
+
+Root read specified setup/Corollary 1.3 passages and its two proofs from the official Ding–Song–Sun HTML while discussing the separate pool route. Root also looked up the Camia–Jiang–Newman Ursell-monotonicity theorem. Neither primary result is imported into FFB1–13. No entire primary paper was read or copied for this packet, and no raw paper, scan or image is archived here. No scalar Gaussian-limit assumption, Newman product or anti-concentration theorem is an FFB premise.
+
+All mathematics is analytic. No mathematical program, simulation, enumeration, numerical integration or received author/reviewer checker was run. `freeze_ffb.py` is newly written root metadata code: it checks exact UTF-8 bytes and named digests, copies six source bodies, creates metadata and freezes this packet. It does not evaluate any displayed inequality. It is not an independent test of the mathematics.
+
+Root read the applicable AGENTS body previously in this continuation; no AGENTS2 or Forum body was opened. No person-directed external message was sent. No other unit or existing frozen packet is modified. The publication destination, when reviewed, is the existing Ising 3.3.3 unit only. The freezing operation does not assert a completed publication or a future readback.

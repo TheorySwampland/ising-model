@@ -1,0 +1,295 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "FFB/TPG original-strength full and terminal-pool Gaussian comparison",
+  "original_problem": "OPEN",
+  "root_role": "FFB author, TPG coauthor and attribution-only reviser; author acceptance, no new independent review vote",
+  "actual_frozen_groups": [
+    {
+      "group": {
+        "source_directory": "oct11-root-continuation/fresh-full-baseline",
+        "freeze": "candidate-freeze.json",
+        "expected_sha256": "555dd8643458c01cf8d030c91035a7ea63fe7e80a8a938516c0a8a9d9a2c4520",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/author/ffb",
+        "role": "FFB root author"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/fresh-full-baseline/candidate-freeze.json",
+        "freeze": {
+          "bytes": 3466,
+          "LF": 106,
+          "CR": 0,
+          "sha256": "555dd8643458c01cf8d030c91035a7ea63fe7e80a8a938516c0a8a9d9a2c4520",
+          "git_blob": "8a3b1feef5e3c9c1d3fec05186553cef8efed9cc"
+        },
+        "checked_files": 12,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-source-response-route/fresh-gaussian-review-preparation",
+        "freeze": "preparation-freeze.json",
+        "expected_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/review/source-preparation",
+        "role": "Independent pre-FFB/TPG old-source preparation"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/preparation-freeze.json",
+        "freeze": {
+          "bytes": 5388,
+          "LF": 156,
+          "CR": 0,
+          "sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278",
+          "git_blob": "c5ce6ff280bfc492fb0ebd8848aa674766552a9a"
+        },
+        "checked_files": 15,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-source-response-route/ffb-review",
+        "freeze": "review-freeze.json",
+        "expected_sha256": "0795809f95576b460351b2ec520e7d9bef9f24ec7f0a6571f92595f578493789",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/review/ffb",
+        "role": "Complete FFB independent review"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ffb-review/review-freeze.json",
+        "freeze": {
+          "bytes": 6501,
+          "LF": 193,
+          "CR": 0,
+          "sha256": "0795809f95576b460351b2ec520e7d9bef9f24ec7f0a6571f92595f578493789",
+          "git_blob": "6833060241d3c832b7e4634096e63c5bc3d940e1"
+        },
+        "checked_files": 21,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-selected-spin-route/next-native-comparison",
+        "freeze": "tpg-freeze.json",
+        "expected_sha256": "63b894da36d746e8d6fee4589d86957e8a43ab823ee51ae43bdac33ff580c8d2",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/author/tpg-v1",
+        "role": "Immutable complete TPG-v1 author object with historical R1"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-native-comparison/tpg-freeze.json",
+        "freeze": {
+          "bytes": 51922,
+          "LF": 1304,
+          "CR": 0,
+          "sha256": "63b894da36d746e8d6fee4589d86957e8a43ab823ee51ae43bdac33ff580c8d2",
+          "git_blob": "db10e0e70ec9c4e69f1d47c2e0575736df722f48"
+        },
+        "checked_files": 38,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-source-response-route/tpg-review",
+        "freeze": "review-freeze.json",
+        "expected_sha256": "473ac5eb3da549d9382c490585c26ee69694ca131d2673f06693617742641351",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/review/tpg-v1",
+        "role": "Complete TPG-v1 review REVISE provenance only, one historical R1"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/tpg-review/review-freeze.json",
+        "freeze": {
+          "bytes": 18730,
+          "LF": 538,
+          "CR": 0,
+          "sha256": "473ac5eb3da549d9382c490585c26ee69694ca131d2673f06693617742641351",
+          "git_blob": "88cd69000b956440e1c8ec4e8bbbb0ba638454d5"
+        },
+        "checked_files": 63,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-root-continuation/tpg-attribution-v2",
+        "freeze": "tpg-v2-freeze.json",
+        "expected_sha256": "ef8cd8ab2d18a14924d069eaea98ff06f92ab84a274672665b66e0ed517e4608",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/author/tpg-v2",
+        "role": "Complete attribution-corrected TPG-v2 author object; all mathematics unchanged"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/tpg-attribution-v2/tpg-v2-freeze.json",
+        "freeze": {
+          "bytes": 13943,
+          "LF": 416,
+          "CR": 0,
+          "sha256": "ef8cd8ab2d18a14924d069eaea98ff06f92ab84a274672665b66e0ed517e4608",
+          "git_blob": "de8776403540fe2b6efb14ca6e8b8beb7f1449d0"
+        },
+        "checked_files": 50,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-selected-spin-route/next-terminal-natural-observation/ffb-review-acceptance",
+        "freeze": "acceptance-freeze.json",
+        "expected_sha256": "cec75589ddefa218649ad377ff41a6ee4d67c67bc553a13393950a24723c863d",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/root/selected-ffb-acceptance",
+        "role": "Selected full FFB review and incorporation acceptance, no new vote"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-terminal-natural-observation/ffb-review-acceptance/acceptance-freeze.json",
+        "freeze": {
+          "bytes": 14126,
+          "LF": 324,
+          "CR": 0,
+          "sha256": "cec75589ddefa218649ad377ff41a6ee4d67c67bc553a13393950a24723c863d",
+          "git_blob": "aea901193813df3bd3a0e83b7f94980497f7ab64"
+        },
+        "checked_files": 2,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-selected-spin-route/tpg-v2-author-acceptance",
+        "freeze": "acceptance-freeze.json",
+        "expected_sha256": "5d94d19d05107449ab9577b60193ad1a3370de721427c5cca0d2c61cf274c4b9",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/root/selected-tpg-v2-author-acceptance",
+        "role": "Selected complete TPG-v1 review and attribution-corrected v2 author acceptance, before v2 final verdict"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/tpg-v2-author-acceptance/acceptance-freeze.json",
+        "freeze": {
+          "bytes": 1271,
+          "LF": 36,
+          "CR": 0,
+          "sha256": "5d94d19d05107449ab9577b60193ad1a3370de721427c5cca0d2c61cf274c4b9",
+          "git_blob": "28bbb92977f7a12e6df21c17874d96f199647761"
+        },
+        "checked_files": 3,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-source-response-route/tpg-v2-review",
+        "freeze": "review-freeze.json",
+        "expected_sha256": "9b53b3dcbda3429137dc77ae10c0ed2d0128f4b347886edf9f5f41ec54cc2ddb",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/review/tpg-v2",
+        "role": "Current complete continuing nonauthor TPG-v2 review; same review, no additional independent vote"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/tpg-v2-review/review-freeze.json",
+        "freeze": {
+          "bytes": 17257,
+          "LF": 498,
+          "CR": 0,
+          "sha256": "9b53b3dcbda3429137dc77ae10c0ed2d0128f4b347886edf9f5f41ec54cc2ddb",
+          "git_blob": "70e7c0f344d23b6f01b8671b74316cd85de7bf56"
+        },
+        "checked_files": 58,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-selected-spin-route/tpg-v2-post-verdict-acceptance",
+        "freeze": "post-verdict-acceptance-freeze.json",
+        "expected_sha256": "e8f5ce05d19777b7091fccb65fa62f2791d465d55084fda36d2214eb6d4eb0c9",
+        "destination": "input/fresh-full-and-terminal-pool-gaussian/root/selected-tpg-v2-post-verdict-acceptance",
+        "role": "Selected actual complete current TPG-v2 review reading and post-verdict coauthor acceptance; no additional vote"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/tpg-v2-post-verdict-acceptance/post-verdict-acceptance-freeze.json",
+        "freeze": {
+          "bytes": 1377,
+          "LF": 37,
+          "CR": 0,
+          "sha256": "e8f5ce05d19777b7091fccb65fa62f2791d465d55084fda36d2214eb6d4eb0c9",
+          "git_blob": "37051e9f27eea3def76b0d2d4ebaea98ff935118"
+        },
+        "checked_files": 3,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    }
+  ],
+  "native_bound_count": 265,
+  "native_manifest_count": 10,
+  "all_native_mismatches": 0,
+  "root_complete_reading": {
+    "FFB": {
+      "main_LF": 163,
+      "review_LF": 173,
+      "coverage_LF": 415,
+      "execution_LF": 61,
+      "request_LF": 25,
+      "ledger_LF": 31
+    },
+    "TPG_v1": {
+      "main_LF": 371,
+      "review_LF": 230,
+      "coverage_LF": 1430,
+      "execution_LF": 92,
+      "source_reuse_LF": 290,
+      "primary_scope_LF": 59,
+      "request_LF": 28,
+      "ledger_LF": 88
+    },
+    "TPG_v2": {
+      "main_LF": 371,
+      "ledger_LF": 88,
+      "review_LF": 137,
+      "coverage_LF": 1457,
+      "execution_LF": 48,
+      "final_integrity_LF": 283,
+      "correction_and_exact_diff_and_request": "complete"
+    },
+    "selected_acceptance_LF": {
+      "FFB": 13,
+      "TPG_before_final_review": 15,
+      "TPG_post_verdict": 15
+    }
+  },
+  "current_review": {
+    "FFB": "PASS within stated scope, 0 mandatory/blocker",
+    "TPG_v2": "PASS within stated scope, R1 resolved, 0 mandatory/mathematical correction/blocker",
+    "TPG_v1_history": "REVISE provenance only unchanged",
+    "independent_reviewers": {
+      "FFB": 1,
+      "TPG": 1
+    },
+    "additional_TPG_vote_from_v2": 0,
+    "author_acceptances_add_votes": 0
+  },
+  "reading_repairs": [
+    "A combined coverage display was clipped; both stored initial windows were separately displayed in full and remaining windows read in full.",
+    "The first current-review hash invocation used unsupported flags and exited before reading; positional rerun verified all 58 files.",
+    "A guessed post-verdict freeze basename was absent; rg inventory supplied the actual post-verdict-acceptance-freeze.json, then all 3 bound members were verified."
+  ],
+  "preparation_metadata_corrections": [
+    "An in-memory group 0 expected digest typo was corrected from actual verified freeze before seed creation.",
+    "An in-memory group 8 source_directory was normalized to workspace-relative before seed creation; no prepared package used the absolute version."
+  ],
+  "concurrency": {
+    "remote_head": "7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6",
+    "own_unchanged": true,
+    "local_process_inventory_attempt": "ps returned fatal library error, lookup self; no process state established",
+    "old_backend_completely_stopped": "UNKNOWN",
+    "old_checkout_access": "none",
+    "isolated_own_work_only": true
+  },
+  "metadata_execution": "Only root-owned metadata/assembly helpers through uv; received helpers not executed; no mathematical program",
+  "publication": "Pending actual fresh-root preservation checks and nonforce expected-parent update; no success pre-recorded"
+}

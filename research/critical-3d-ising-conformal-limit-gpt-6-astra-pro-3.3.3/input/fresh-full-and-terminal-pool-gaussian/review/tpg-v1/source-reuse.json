@@ -1,0 +1,290 @@
+{
+  "kind": "TPG own exact source-reading reuse",
+  "reviewer": "/root/source_response_route",
+  "checked_at_utc": "2026-10-12T00:29:02.038647+00:00",
+  "prior_packages_verified": [
+    {
+      "label": "original preparation",
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/preparation-freeze.json",
+      "bytes": 9055,
+      "LF": 267,
+      "CR": 0,
+      "sha256": "9a500ec0c3605f82747002ab804fbe3b9da241c80d605922bfed131dd14412fc",
+      "git_blob": "f5d8bf321e7212b8b413ee57f8c56ef7c13cb6aa",
+      "bound_files_unchanged": 32
+    },
+    {
+      "label": "SSG preparation",
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review-preparation/preparation-freeze.json",
+      "bytes": 7840,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "32e648002bc31e9b394ca5d24044cd7f9bce3bb5c9d6cfef5eef5d4c6ece4bb6",
+      "git_blob": "1e2215162e911168255087bd902a51b74a8b6c9f",
+      "bound_files_unchanged": 27
+    },
+    {
+      "label": "SSG own review",
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review/review-freeze.json",
+      "bytes": 14520,
+      "LF": 415,
+      "CR": 0,
+      "sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d",
+      "git_blob": "c35b1c14d0b7f1d01b255a6af18e7bc1d8644f25",
+      "bound_files_unchanged": 45
+    },
+    {
+      "label": "CMS own review",
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/cms-review/review-freeze.json",
+      "bytes": 8454,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b",
+      "git_blob": "6077a8160536fd7c3cd2fc4af2834a85547f0046",
+      "bound_files_unchanged": 22
+    },
+    {
+      "label": "fresh Gaussian preparation",
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/preparation-freeze.json",
+      "bytes": 5388,
+      "LF": 156,
+      "CR": 0,
+      "sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278",
+      "git_blob": "c5ce6ff280bfc492fb0ebd8848aa674766552a9a",
+      "bound_files_unchanged": 15
+    },
+    {
+      "label": "FFB own review",
+      "manifest": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ffb-review/review-freeze.json",
+      "bytes": 6501,
+      "LF": 193,
+      "CR": 0,
+      "sha256": "0795809f95576b460351b2ec520e7d9bef9f24ec7f0a6571f92595f578493789",
+      "git_blob": "6833060241d3c832b7e4634096e63c5bc3d940e1",
+      "bound_files_unchanged": 21
+    }
+  ],
+  "candidate_fixed_sources": [
+    {
+      "candidate_path": "received/sources/AGENTS.md",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/source/AGENTS.md",
+          "package": "original preparation",
+          "manifest_sha256": "9a500ec0c3605f82747002ab804fbe3b9da241c80d605922bfed131dd14412fc"
+        },
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review/received/sources/AGENTS.md",
+          "package": "SSG own review",
+          "manifest_sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/own-problem.md",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/source/input/problem.md",
+          "package": "original preparation",
+          "manifest_sha256": "9a500ec0c3605f82747002ab804fbe3b9da241c80d605922bfed131dd14412fc"
+        },
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review/received/sources/input/problem.md",
+          "package": "SSG own review",
+          "manifest_sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/peer334-entry.md",
+      "bytes": 33482,
+      "LF": 177,
+      "CR": 0,
+      "sha256": "bac0f8eb6c2aa4f7033c886d4c016e4251d241546277e4f02c02c3d29d52838a",
+      "git_blob": "64e9f8b3ee59fea9373208d07da30df7037e6394",
+      "prior_exact_copies": [],
+      "actual_semantic_scope": "New complete 177-LF package navigation reading; author navigation-only scope is not enlarged. No linked mathematical bodies or Forum body are thereby read."
+    },
+    {
+      "candidate_path": "received/sources/physical-pre-entrance-nonsplit-residual.md",
+      "bytes": 19347,
+      "LF": 267,
+      "CR": 0,
+      "sha256": "2dada5037e853a0cdb59c6cfe2f1bcc03e771062864702a1f7172d7a79119d41",
+      "git_blob": "aa8c353479eb324970afc8022382b43ea2414db7",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/source/peer334/physical-pre-entrance-nonsplit-residual.md",
+          "package": "fresh Gaussian preparation",
+          "manifest_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/review-physical-pre-entrance-nonsplit-residual.md",
+      "bytes": 14542,
+      "LF": 94,
+      "CR": 0,
+      "sha256": "3ab40f607f5aa869f085d1aea69be6db85f98148a46d04334dfe291da12bb84a",
+      "git_blob": "c0fc6f9ce3ac0b9937d4f8c9654b7714b6a5111e",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/source/peer334/review-physical-pre-entrance-nonsplit-residual.md",
+          "package": "fresh Gaussian preparation",
+          "manifest_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/physical-attachment-low-response-tail.md",
+      "bytes": 21236,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "8f8a8ba16e64301b062923948e88c7c07dbe83e3201d30278b0f3eb4d54e0950",
+      "git_blob": "867a18d6099462fb058657fa3318938945fdf689",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/source/peer334/physical-attachment-low-response-tail.md",
+          "package": "fresh Gaussian preparation",
+          "manifest_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/review-physical-attachment-low-response-tail.md",
+      "bytes": 18617,
+      "LF": 102,
+      "CR": 0,
+      "sha256": "adbf61d37fa1f9eea1cf33bab75c72ccceb6eb9d79865cf99bbf1aa4965c2177",
+      "git_blob": "fc77e04b50b4293fb8734377a285bb6b492178ab",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/source/peer334/review-physical-attachment-low-response-tail.md",
+          "package": "fresh Gaussian preparation",
+          "manifest_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/stopped-current-response-tail.md",
+      "bytes": 14228,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "6e3d5e7a57e5eee758fa9a05174bf05462516623148c5ab2eea349e0eeabf0a9",
+      "git_blob": "e0089cf4ffd526cbdac6583c4e20f5c6c637312d",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/source/peer334/stopped-current-response-tail.md",
+          "package": "fresh Gaussian preparation",
+          "manifest_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/review-stopped-current-response-tail.md",
+      "bytes": 16758,
+      "LF": 97,
+      "CR": 0,
+      "sha256": "652f6f2f35eaf22955e84d6206224ca4b56048dfdccfc8663f2b4c67f074b233",
+      "git_blob": "7464f8f34e86c1e6a5603af9f4fdf3b6baca239f",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/source/peer334/review-stopped-current-response-tail.md",
+          "package": "fresh Gaussian preparation",
+          "manifest_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/gaussian-detection-repair.md",
+      "bytes": 12247,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d",
+      "git_blob": "c8033128742b87b2667aa6690c7bfe916492bdbe",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/cms-review/received/old-sources/gaussian-detection-repair.md",
+          "package": "CMS own review",
+          "manifest_sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b"
+        }
+      ],
+      "actual_semantic_scope": "Own prior CMS review fully read these 174/224-LF bodies as unused package context. Current adoption of the scalar contract is post-preparation through QAC, with independent Newman access; no inherited primary read or scalar review vote."
+    },
+    {
+      "candidate_path": "received/sources/review-gaussian-detection-repair.md",
+      "bytes": 13269,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "d8d5cae7615f01f3a8cbde5439f68a73464de476b97ac1881d5498857505b6ad",
+      "git_blob": "a7e079101125c811a99444452979824f955c9ec1",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/cms-review/received/old-sources/review-gaussian-detection-repair.md",
+          "package": "CMS own review",
+          "manifest_sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b"
+        }
+      ],
+      "actual_semantic_scope": "Own prior CMS review fully read these 174/224-LF bodies as unused package context. Current adoption of the scalar contract is post-preparation through QAC, with independent Newman access; no inherited primary read or scalar review vote."
+    },
+    {
+      "candidate_path": "received/sources/complete-posterior-energy-comparison.md",
+      "bytes": 21303,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "ee00c3530866211d24d21f0fe1d6e171da652ffd55a2de3757cb57a841fcedea",
+      "git_blob": "473ae7988c6debac984b1eced2f4721bf2a90513",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review-preparation/source/work/complete-posterior-energy-comparison.md",
+          "package": "SSG preparation",
+          "manifest_sha256": "32e648002bc31e9b394ca5d24044cd7f9bce3bb5c9d6cfef5eef5d4c6ece4bb6"
+        },
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review/received/post-preparation-sources/complete-posterior-energy-comparison.md",
+          "package": "SSG own review",
+          "manifest_sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    },
+    {
+      "candidate_path": "received/sources/review-complete-posterior-tools.md",
+      "bytes": 18583,
+      "LF": 256,
+      "CR": 0,
+      "sha256": "a252ac09a2cef5b379a35bbe7545c509b7752e9791998b2d292e3915036763d0",
+      "git_blob": "8a738eee32fcb9ff222c5bcdda3535ba98cbe932",
+      "prior_exact_copies": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/fresh-gaussian-review-preparation/source/peer334/review-complete-posterior-tools.md",
+          "package": "fresh Gaussian preparation",
+          "manifest_sha256": "59ed36055d0f0bf13361e1ed20e77d477c0347f7d19eac921948c95bdc697278"
+        }
+      ],
+      "actual_semantic_scope": "Reuses this actor's own complete semantic reading in the identified prior preparation/review, after exact byte match. Selected current rereads are recorded separately in coverage."
+    }
+  ],
+  "current_repository_leaf_evidence": "source-cache-leaf-evidence.json",
+  "FFB_reuse": "All 12 FFB bound bodies plus its manifest were fully read during the immediately preceding complete FFB review. Identical TPG embedded copies reuse that actual reading; the TPG combined inequalities were checked anew.",
+  "SSG_reuse": "Own full SSG 421-LF nonauthor review and frozen role records are retained. Root coordinator in SSG is not reclassified by current TPG/QAC coauthorship.",
+  "new_math_or_received_helper_execution": 0
+}
