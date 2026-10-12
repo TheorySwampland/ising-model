@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第五十三批，2026-10-12
+## 当前接续记录：第五十四批，2026-10-12
+
+[报告](output/batch-54.md) · [采用核对](work/review-batch-54.md) · [来源](input/batch54-source.json) · [第53批实际收据](input/batch53-publication-receipt.json)。checkpoint 已合并，unit 仍为 Ising 3.3.5；原三维临界非高斯共形全题继续 OPEN。
+
+[OM](work/original-current-all-occupation-moments.md)在有限零场原完整 source-plus-vacuum Qk、Fk>0及qF≤w下给全部n≥1：E_Qk M^n≤2^(1−n)d_(n−1) Hn,k/Fk≤2^(1−n)d_(n−1)，d_m为sech⁴的有符号2m阶零点导数。前五项1、2、14、188、4016；旧OC3第三阶10更强，保持采用10。第五阶4016另有只用CJN k=2范围的重复标签证明。
+
+得到η<π/√2的平方根指数矩与所有固定正幂的一致可积性。[AM59采用附注](work/om-am59-premise-adoption.md)支付全阶内部前提；[完整独审](work/review-original-current-all-occupation-moments.md)1张PASS、[真实作者接收](work/original-current-all-occupation-moments-author-acceptance.md)已完成。采用OM28必须带r≥2；n=1单独由RP8零阶等式处理。作者与本批采用均0新增数学票。
+
+原Π联合矩与实际共同p⁻³/移动Hessian继续分别审查；不由裸Q矩上界替换倾斜law或支付正时间预算。无一般线性指数矩上界，无完整原题完成声明。
+
+## 历史接续记录：第五十三批，2026-10-12
 
 [报告](output/batch-53.md) · [采用核对](work/review-batch-53.md) · [来源](input/batch53-source.json) · [第52批实际收据](input/batch52-publication-receipt.json)。checkpoint 合并已完成；完整三维非高斯共形全题继续 OPEN，unit 仍为 Ising 3.3.5。
 

@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第五十四批：原根组件全阶占据矩与平方根指数尾（2026-10-12）
+
+[报告](output/batch-54.md) · [采用核对](work/review-batch-54.md) · [来源](input/batch54-source.json)。完整三维非高斯共形全题 OPEN。
+
+- [OM](work/original-current-all-occupation-moments.md)：原完整source/rates、qF≤w、Fk>0，全部n阶矩≤2^(1−n)d_(n−1)。前五项1、2、14、188、4016；原OC3的第三阶10继续优先。
+- η<π/√2时 cosh(η√M) 的期望≤1+tan²(η/√2)/3−(4/3)log cos(η/√2)，故所有固定正幂一致可积。未得到一般线性指数矩。
+- [内部前提附注](work/om-am59-premise-adoption.md)与[新完整独审](work/review-original-current-all-occupation-moments.md)重建AM59非循环归纳。[作者接收](work/original-current-all-occupation-moments-author-acceptance.md)明确OM28仅r≥2；新OM数学独审1票，采用0新票。
+- [第53批实际收据](input/batch53-publication-receipt.json)记录7abdd9ed与14件398628B逐字回读。原Π倾斜、共同输出和移动张量正时间界仍待各自证明。
+
 ### 第五十三批：原组件第四质量矩与三阶一致可积（2026-10-12）
 
 [报告](output/batch-53.md) · [采用核对](work/review-batch-53.md) · [来源](input/batch53-source.json)。原三维非高斯共形全题仍 OPEN。
