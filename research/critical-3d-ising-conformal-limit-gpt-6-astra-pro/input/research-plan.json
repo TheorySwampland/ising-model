@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "Same-final-field non-Gaussianity remains open. Committed P60 pays balanced target-free first-current splits but retains the actual weighted light-component/large-connector remainder. P61 pays an already overlapping response tail. P62 pays a full nonlinear original-pool upper interface and actual no-hit energy difference; it proves no positive pool energy, Binder floor, variance floor or complete physical attachment/nonattachment payment. Scale-family, source-normalizer and actual observer distinctions remain."
+      "gap": "No original fixed-power non-Gaussian limiting field or scale-uniform Binder floor. P62 pays the full nonlinear pool upper and actual no-hit energy error; P63 pays bounded-selection physical u2 and an all-sites Gaussian probe only. A positive actual random-pool response on the same completed family, the exact weighted P60 connector remainder, and the needed original geometric complete-variance input remain unpaid."
     },
     {
       "id": "O4",
@@ -761,6 +761,46 @@
         "work/review-p62-original-pool-optimal-prediction.md"
       ],
       "note": "Exact original positive-deficit schedule, family and ordinary completion; not a new selector or coarser observer."
+    },
+    {
+      "id": "P63_WEIGHTED_LEE_YANG_PRODUCT",
+      "status": "established_input",
+      "statement": "Ordinary nonnegative-source zero-field pair-ferromagnetic Lee-Yang property and normalized paired-zero product with b>=0, b+sum a=1/2 and sum a^2=delta/6; the repaired scalar transform bound and its fixed summable-source passage.",
+      "evidence": [
+        "input/sources/selected-physical-anti-concentration-adoption.json",
+        "work/selected-physical-anti-concentration.md",
+        "work/review-p63-selected-physical-anti-concentration.md"
+      ],
+      "note": "Only the exact adopted product/transform passages and primary Newman-Wu scope. No faulty literal ADC repeated-label hierarchy, endpoint multiscale theorem or scalar posterior asymptotic."
+    },
+    {
+      "id": "P63_ORIGINAL_PHYSICAL_DENSITY_L2",
+      "status": "established_input",
+      "statement": "Exact original SSG/WPV physical output h_w against the independent reference pair, ||h_w||2<=sqrt(2-delta), and actual selected density g=h_w E_P[j|physical]<=B h_w.",
+      "requires": [
+        "ISING_WICK_HIERARCHY"
+      ],
+      "evidence": [
+        "input/sources/selected-physical-anti-concentration-adoption.json",
+        "work/selected-physical-anti-concentration.md",
+        "work/review-p63-selected-physical-anti-concentration.md"
+      ],
+      "note": "The original marked-current law and kernel remain. Target/current factors are retained inside the selected conditional mean; no full-integer density replacement or selected replica independence."
+    },
+    {
+      "id": "P63_SSG_COMPLETE_GAUSSIAN_PROBE",
+      "status": "established_input",
+      "statement": "SSG25-32 actual pre-color selected full-site Gaussian tanh probe, sixth-moment ceilings and original homogeneous critical Gaussian V>=c_G W lambda comparison.",
+      "requires": [
+        "P63_ORIGINAL_PHYSICAL_DENSITY_L2",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "evidence": [
+        "input/sources/selected-physical-anti-concentration-adoption.json",
+        "work/selected-physical-anti-concentration.md",
+        "work/review-p63-selected-physical-anti-concentration.md"
+      ],
+      "note": "The observed Gaussian field includes every original site. Finite/deleted graphs retain their actual A/V denominator; no original-pool lower transfer."
     }
   ],
   "claims": [
@@ -5673,24 +5713,65 @@
         "work/review-p62-original-pool-optimal-prediction.md"
       ],
       "note": "OPP23–26: h=jchi-jmin has mass epsilon<=delta; 0<=E_jchi-E_jmin=E[h a(O)^2]<=16 epsilon[log^2(2B/epsilon)+2log(2B/epsilon)+2], uniformly in the same intensity. Uses E_original exp(|U|/4)<=2 and full-mark observer measurability. Positive hit mass supplies no positive response."
+    },
+    {
+      "id": "ORIGINAL_SELECTED_PHYSICAL_ANTI_CONCENTRATION",
+      "title": "Bounded original physical selection has a finite-defect second-moment floor",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "P63_WEIGHTED_LEE_YANG_PRODUCT",
+        "P63_ORIGINAL_PHYSICAL_DENSITY_L2"
+      ],
+      "proofs": [
+        "work/selected-physical-anti-concentration.md",
+        "work/review-p63-selected-physical-anti-concentration.md"
+      ],
+      "note": "SAC1-14: P_mu(|X|<=r)<=2 sqrt(2pi) max(r,(delta/6)^(1/4)); fixed B,m>=m0 gives u2>=c_* when delta<=6r_*^4, r_*=m0^2/(32 sqrt(2pi)B^2), c_*=m0 r_*^4/2. Same original variance/source and actual physical density. Does not establish the collapse family, positive mass or pool prediction."
+    },
+    {
+      "id": "ORIGINAL_COMPLETE_GAUSSIAN_SELECTED_RESPONSE_FLOOR",
+      "title": "Paid selected u2 yields the existing all-site Gaussian response floor",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_SELECTED_PHYSICAL_ANTI_CONCENTRATION",
+        "P63_SSG_COMPLETE_GAUSSIAN_PROBE"
+      ],
+      "proofs": [
+        "work/selected-physical-anti-concentration.md",
+        "work/review-p63-selected-physical-anti-concentration.md"
+      ],
+      "note": "SAC15-19: for original pre-color j and 0<alpha<=alpha0, complete Gaussian-only tanh response>=k_* alpha and unnormalized energy>=k_*^2 alpha^2/B. Homogeneous infinite critical Gaussian source only. Full-site observer differs from actual beta,Y_E; no contradiction with P62 and no Binder/non-Gaussian field conclusion."
     }
   ],
-  "coverage": "P62: exact full nonlinear original Gaussian-pool prediction upper bound from the same source-biased physical joint, with finite L_E and critical sqrt(2)/p_D pool norm; actual full-mark chi/minimum-hit optimal-energy difference paid by O_B(delta log^2(1/delta)). Committed P53–P61 archive restored to navigation; P61/MGC overlap credited. Positive original pool response, weighted light-first-current/large-connector remainder and every O1–O5 obligation remain open.",
+  "coverage": "P63: actual physical-source L2 density and Lee-Yang Fejer anti-concentration pay selected u2 at fixed B and positive retained mass on the same sufficiently small-defect family. This pays the existing all-site SSG Gaussian probe lower response and energy, not the actual random pool. P62 full-pool upper and no-hit energy payment remain published; read-only GCV intake excludes a geometry-free variance-collapse shortcut. P60 weighted connector fee, positive actual pool response and all O1-O5 remain open.",
   "review_date": "2026-10-12",
   "records": [
+    {
+      "title": "P63 selected physical anti-concentration",
+      "proof": "work/selected-physical-anti-concentration.md",
+      "source": "input/sources/selected-physical-anti-concentration-adoption.json",
+      "scope": "P63: actual physical-source L2 density and Lee-Yang Fejer anti-concentration pay selected u2 at fixed B and positive retained mass on the same sufficiently small-defect family. This pays the existing all-site SSG Gaussian probe lower response and energy, not the actual random pool. P62 full-pool upper and no-hit energy payment remain published; read-only GCV intake excludes a geometry-free variance-collapse shortcut. P60 weighted connector fee, positive actual pool response and all O1-O5 remain open.",
+      "evidence_status": "written derivation prepared for publication; complete independent noncontributor SAC1-SAC19 review by peer_audit_a, accepted after one finite-graph scope sentence clarification. Root and peer_audit_b are authors. Exact initial/final identities and original source ledger remain preserved."
+    },
     {
       "title": "P62 original-pool optimal prediction",
       "proof": "work/original-pool-optimal-prediction.md",
       "source": "input/sources/original-pool-optimal-prediction.json",
       "scope": "P62: exact full nonlinear original Gaussian-pool prediction upper bound from the same source-biased physical joint, with finite L_E and critical sqrt(2)/p_D pool norm; actual full-mark chi/minimum-hit optimal-energy difference paid by O_B(delta log^2(1/delta)). Committed P53–P61 archive restored to navigation; P61/MGC overlap credited. Positive original pool response, weighted light-first-current/large-connector remainder and every O1–O5 obligation remain open.",
-      "evidence_status": "written derivation prepared for publication; complete independent noncontributor review of frozen proof/source by peer_audit_c, limited to stated theorems and dependency scope. Root and peer_audit_b are authors; peer_audit_a source/calibration work is not an independent vote."
+      "evidence_status": "published written derivation; commit a8c380a54e1517f16fcecca474034cf72039540e; complete independent noncontributor review of frozen proof/source by peer_audit_c, limited to stated theorems and dependency scope. Root and peer_audit_b are authors; peer_audit_a source/calibration work is not an independent vote."
     },
     {
       "title": "P62 all-unit intake and restored continuation",
       "proof": "work/continuation-audit-p62-2026-10-12.md",
       "source": "input/sources/continuation-audit-p62-2026-10-12.json",
       "scope": "Read-only audit of all 14 units at pinned main, report-level three-commit refresh, original O1–O5 map and exact P60 failed light-component deduction. No whole-history proof certification.",
-      "evidence_status": "written derivation prepared for publication; evidence and route audit, not a new mathematical certification."
+      "evidence_status": "published written derivation; commit a8c380a54e1517f16fcecca474034cf72039540e; evidence and route audit, not a new mathematical certification."
     },
     {
       "title": "Committed P53–P61 continuation archive",
@@ -6724,11 +6805,14 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Continue the same original actual-h stopped source-response route. P62 controls the entire optimal nonlinear pool predictor when the original even variance plus Binder deficit collapses, and pays the actual chi/minimum-hit unscaled energy difference. The remaining useful step is a positive actual pool-energy/response lower on the same family or payment of P60 exact weighted light-first-current/large-connector tail with all source/current factors. A bounded next test asks whether old Lee–Yang scalar Gaussianization and the exact L2 physical source density pay selected U^2 and a full-space Gaussian signal; that would still need a separate bridge to the random observed pool. Do not infer that bridge from an information enlargement, replace the original law, add a third route, or count a peer result as new.",
+    "next": "Continue the same original actual-h stopped source-response route. P62 upper-bounds the whole nonlinear pool energy under joint complete-variance/Binder collapse and pays the actual chi/minimum-hit energy difference. P63 now pays selected U^2 and the existing all-sites Gaussian signal on the stated fixed-B, positive-mass small-defect family; the missing comparison is to the actual (beta,Y_E) observer. Pursue a positive actual marks/queried-block pool response with the exact selection and source density, or pay P60 weighted light-first-current/large-connector remainder. GCV shows scalar Gaussianity cannot by itself eliminate complete colored-FK variance on general ferromagnets. No information-enlargement lower shortcut, law replacement or third route.",
     "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
   "warnings": [
+    "P63 SAC14 is an actual selected physical second-moment floor under fixed B, m>=m0 and sufficiently small original deficit. It is not a lower bound on any conditional-prediction energy without a legal observation test.",
+    "P63 SAC18-19 uses all original Gaussian sites and SSG31 homogeneous critical source comparison. Do not apply its c_G constant to arbitrary finite/deleted graphs or move its lower bound to the actual random stopped pool by data processing.",
+    "GCV at 7b476ee is a read-only finite Curie-Weiss obstruction: Gaussian/Binder collapse and smaller coloring-only variance collapse can coexist with complete colored-FK variance tending to one. It is not a Z3 counterexample or a selected-pool response theorem.",
     "P62: latent complete currents/q/FK components are revealed only for an upper bound. Conditional independent first signs follow the full pre-spin kernel. The actual observer and two Gaussian channels are unchanged; the original rho source bias and finite L_E remain. No positive actual response or even-variance floor follows.",
     "P62: the no-hit energy identity uses the existing full-mark observer and actual IRM/RPF observer-measurable chi/minimum-hit densities. It is not stated for a coarser observer or arbitrary hidden-current selections. Alpha^2-rescaled and mass-normalized consequences retain their separate costs.",
     "P62 continuity: remote 76ceb465 saved P53–P61 in the two existing output archives while formal navigation stayed P51. Exact histories are preserved; materialization and checker results add no proof votes. All 14 units remain equal-status; every other unit is read-only.",
@@ -7498,15 +7582,37 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md",
-  "continuation_sources": "input/sources/original-pool-optimal-prediction.json",
-  "continuation_publication": "output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md",
-  "continuation_publication_record": "output/continuation-p62-original-pool-optimal-prediction-2026-10-12.json",
+  "continuation_report": "output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md",
+  "continuation_sources": "input/sources/selected-physical-anti-concentration-adoption.json",
+  "continuation_publication": "output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md",
+  "continuation_publication_record": "output/continuation-p63-selected-physical-anti-concentration-2026-10-12.json",
   "archived_continuation": {
     "manuscript": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
     "serialized_record": "output/ns-path-retention-and-projected-attachment-2026-10-09.json",
     "scope": "Committed P53–P61 exact author/reviewer archives and historical adoption/publication records; no new wholesale proof certification or P52 adoption.",
     "last_own_commit_before_p62": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
     "navigation_restored_from": "P51"
+  },
+  "previous_batch_publication": {
+    "batch": "P62",
+    "commit": "a8c380a54e1517f16fcecca474034cf72039540e",
+    "parent": "7b476ee708ba60f6637c3b07f6bf511dece5908b",
+    "committed_utc": "2026-10-12T10:22:15Z",
+    "changed_own_files": 14,
+    "other_unit_trees_unchanged": 13,
+    "shared_paths_unchanged": true,
+    "uploaded_blobs_matched": 14,
+    "consistency": "PASS; unchanged checker, 1444 indexed files, 1014 source pins and 3495 local links",
+    "report": "output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md"
+  },
+  "recent_read_only_intake": {
+    "commit": "7b476ee708ba60f6637c3b07f6bf511dece5908b",
+    "unit": "Ising 3.3.3",
+    "proof_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md",
+    "proof_git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
+    "report_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md",
+    "report_git_blob": "2f8d12209c52ca1ae64d971fbdb94c6394552627",
+    "reading": "Root directly read the complete 236-LF proof and 119-LF report. peer_audit_c read both, the complete independent review and source application, and the sole new primary random-graph theorem and proof. This is a read-only intake, not an additional independent vote on that package or a new proof premise for P63.",
+    "scope": "Finite complete graphs with J_n=(1-epsilon_n)/n, epsilon_n->0, n epsilon_n^2->infinity and n epsilon_n^3->0: Binder and coloring-only variance collapse while complete colored-FK variance tends to one. Excludes a geometry-free shortcut. It supplies neither original fixed-coupling Z3 comparison nor actual selected pool response. Its padding tanh(J_n)^2 tends to zero."
   }
 }

@@ -2,11 +2,21 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P62 report](output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md) and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). The [committed P53–P61 archive](output/ns-path-retention-and-projected-attachment-2026-10-09.md) preserves the actual continuation beyond the former P51 navigation. The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P63 report](output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md) and [published P62 report](output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md) and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). The [committed P53–P61 archive](output/ns-path-retention-and-projected-attachment-2026-10-09.md) preserves the actual continuation beyond the former P51 navigation. The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P63: selected physical anti-concentration and the full Gaussian probe
+
+[SAC](work/selected-physical-anti-concentration.md), its [frozen source](input/sources/selected-physical-anti-concentration.json) and [source adoption](input/sources/selected-physical-anti-concentration-adoption.json) have a [complete independent review](work/review-p63-selected-physical-anti-concentration.md). Root and peer_audit_b authored the argument; peer_audit_a independently reconstructed SAC1-SAC19. One sentence narrowed the finite-graph extension to Sections 1-3; every formula remained unchanged. All O1-O5 remain open.
+
+The exact actual physical output density has L2 norm at most sqrt(2), and bounded actual selection has density g<=B h_w relative to the original independent reference pair. The Lee-Yang paired product and an explicit Fejer small-ball bound therefore pay E_P[j U^2]>=c_*(B,m0)>0 whenever the original deficit is sufficiently small and m>=m0. This holds on the same stipulated family; it constructs neither that family nor its positive mass.
+
+Inserting this payment into SSG's existing full Gaussian tanh probe yields response>=k_* alpha and unnormalized full-field energy>=k_*^2 alpha^2/B. The probe reads every original Gaussian site. It is not established in the actual random pool observer beta,Y_E, so its lower bound cannot be combined with P62's pool upper bound into a contradiction.
+
+Read-only GCV intake at peer3.3.3 commit 7b476ee further shows that scalar Gaussian/Binder collapse can coexist with maximal complete colored-FK variance on finite changing-coupling complete graphs. It supplies no fixed-geometry Z3 theorem. Continue the original selected pool response or exact P60 connector fee; fixed-L original-plane fine-count KL remains the sole challenger.
 
 ## P62: original-pool optimal prediction and actual no-hit energy
 

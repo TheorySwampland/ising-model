@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1444 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1450 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (313)
+## Derivation and working note (314)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
@@ -276,6 +276,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/schur-pinning-capacity.md](work/schur-pinning-capacity.md)
 * [work/screened-deletion-response.md](work/screened-deletion-response.md)
 * [work/selected-bubble-source-scales.md](work/selected-bubble-source-scales.md)
+* [work/selected-physical-anti-concentration.md](work/selected-physical-anti-concentration.md)
 * [work/selected-plane-nonlinearity-bound.md](work/selected-plane-nonlinearity-bound.md)
 * [work/separator-contact-signature.md](work/separator-contact-signature.md)
 * [work/sequential-occupation-and-contact.md](work/sequential-occupation-and-contact.md)
@@ -753,7 +754,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (160)
+## Proof review (161)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -875,6 +876,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p50-through-allocation-and-signed-gap.md](work/review-p50-through-allocation-and-signed-gap.md)
 * [work/review-p51-path-retention-and-projected-attachment.md](work/review-p51-path-retention-and-projected-attachment.md)
 * [work/review-p62-original-pool-optimal-prediction.md](work/review-p62-original-pool-optimal-prediction.md)
+* [work/review-p63-selected-physical-anti-concentration.md](work/review-p63-selected-physical-anti-concentration.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -956,7 +958,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (245)
+## Result and check report (247)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -996,6 +998,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/contact-transport-checks.json](output/contact-transport-checks.json)
 * [output/continuation-p62-original-pool-optimal-prediction-2026-10-12.json](output/continuation-p62-original-pool-optimal-prediction-2026-10-12.json)
 * [output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md](output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md)
+* [output/continuation-p63-selected-physical-anti-concentration-2026-10-12.json](output/continuation-p63-selected-physical-anti-concentration-2026-10-12.json)
+* [output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md](output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1204,7 +1208,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (270)
+## Source record (272)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
@@ -1442,6 +1446,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/schur-pinning-capacity.json](input/sources/schur-pinning-capacity.json)
 * [input/sources/screened-deletion-response.json](input/sources/screened-deletion-response.json)
 * [input/sources/selected-bubble-scales.json](input/sources/selected-bubble-scales.json)
+* [input/sources/selected-physical-anti-concentration-adoption.json](input/sources/selected-physical-anti-concentration-adoption.json)
+* [input/sources/selected-physical-anti-concentration.json](input/sources/selected-physical-anti-concentration.json)
 * [input/sources/selected-plane-nonlinearity-bound.json](input/sources/selected-plane-nonlinearity-bound.json)
 * [input/sources/separator-contact-signature.json](input/sources/separator-contact-signature.json)
 * [input/sources/sequential-source-packing.json](input/sources/sequential-source-packing.json)
