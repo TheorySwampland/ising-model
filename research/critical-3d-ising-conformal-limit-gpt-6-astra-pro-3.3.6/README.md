@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-sixth batch](output/batch-36.md) pays original root and pool moments at every real Gaussian radius, applies them to a fixed sublinear hidden-selection class, and proves arbitrary-strength finite wheel/grid compensation. GRM, ATR and AW each have one complete nonauthor PASS and actual author reception. The original non-Gaussian conformal-limit target remains **OPEN**.
+
+[GRM1–18](work/batch36-all-real-moments/all-real-original-root-and-pool-moments.md) pass credited finite root moments through actual original fixed-path witnesses and genuine unselected padding. All powers and square-root exponential pool tails are uniform over real R>=1. Mixed moments with xi to a fixed power theta<1 are paid; theta=1 is not. [Whole review](msg/batch36-all-real-moments/independent-review.md).
+
+[ATR1–31](work/batch36-all-real-response/all-real-thinned-original-pool-response.md) pay all-real weak-dose errors, the full nonlinear prediction ceiling and visible-pool tails for actual j<=B xi^theta. They retain the hidden posterior and provide exact discarded costs; fixed clipping preserves a separately supplied mass/response floor on its existing corridor. No positive floor is constructed. [Whole review](msg/batch36-all-real-response/independent-review.md).
+
+[AW1–36](work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md) prove the complete eight-strength five-site certificate and its twelve-strength nine-site grid transfer through true original marginals. The exact whole-law positive-covariance criterion retains all original mean and determinant conditions. No arbitrary exterior or selected macroscopic conclusion is added. [Whole review](msg/batch36-arbitrary-wheel/independent-review.md).
+
+The [source map](input/batch36-source-map.md), [paged exact-body archive](input/batch36-source-bodies.json), [formation](input/batch36-review-and-formation.json), [bounded peer intake](input/batch36-peer-intake/intake-report.md) and [B35 publication receipt](msg/publication-batch35.json) retain exact versions and real review history. Continue toward a positive response in the same original weighted family. The separate matrix-to-scalar and wheel-embedding candidates are not adopted premises of B36.
+
+### Retained thirty-fifth-batch interface
+
 The [thirty-fifth batch](output/batch-35.md) establishes the same-corridor whole-pool prediction bound, the actual weak-dose conditional matrix and a finite wheel compensation theorem with its nine-site planar-grid transfer. JP and WD each have one complete nonauthor PASS with no required changes. NW v2 has one continuing complete nonauthor PASS after one required prose correction; v1 retains its revision-required history. All writing-author and root receptions are complete. The original non-Gaussian conformal-limit problem remains **OPEN**.
 
 [JP1–22](work/batch35-joint-pool/fixed-corridor-whole-pool-prediction.md) pay the original entire-pool nonlinear prediction and bounded-test upper bounds for uncapped j<=xi on one fixed corridor, with exact visible-gate splittings and fixed-order tails. No positive response is supplied. [Complete review](msg/batch35-joint-pool/independent-review.md).

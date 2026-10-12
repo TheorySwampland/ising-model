@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| All-real original root and pool moments | Every real Gaussian radius, all fixed powers and square-root exponential tails; full original likelihood powers theta<1, with genuine unselected padding and fixed-witness limiting passage. | [GRM1–18](../work/batch36-all-real-moments/all-real-original-root-and-pool-moments.md), [whole review](../msg/batch36-all-real-moments/independent-review.md) |
+| All-real response and hidden clipping | Actual j<=B xi^theta for fixed theta<1: uniform weak-dose coefficients/errors, whole nonlinear prediction upper and visible-pool tails. Exact perspective losses pay fixed clipping of a supplied positive corridor family. | [ATR1–31](../work/batch36-all-real-response/all-real-thinned-original-pool-response.md), [whole review](../msg/batch36-all-real-response/independent-review.md) |
+| Arbitrary-strength wheel/grid compensation | All eight finite nonnegative native wheel strengths and all twelve original nine-site grid strengths, explicit four-corner certificate, true original elimination and exact whole-law strictness. | [AW1–36](../work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md), [whole review](../msg/batch36-arbitrary-wheel/independent-review.md) |
 | Same-corridor whole-pool prediction | Optimal nonlinear original-observer energy and every bounded-test ceiling for uncapped j<=xi, with hidden-density domination and visible-pool tails; no positive response floor. | [JP1–22](../work/batch35-joint-pool/fixed-corridor-whole-pool-prediction.md), [whole review](../msg/batch35-joint-pool/independent-review.md) |
 | Actual weak-dose matrix | Exact hidden-selection conditional matrix, uniform polynomial errors, lawful bounded quadratic sign test, scalar/record/orthogonal decomposition and conditional positive-liminf equivalences. | [WD1–30](../work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md), [whole review](../msg/batch35-whole-pool-weak-dose/independent-review.md) |
 | Finite wheel and planar-grid compensation | Three independent native parameters, genuine four-atom posterior and strictness; exact original degree-two completely positive transfer to the nine-site grid. NW v2 resolves one required prose correction, with one continuing review. | [NW1–28 v2](../work/batch35-wheel-compensation/three-parameter-wheel-native-compensation.md), [whole continuing review](../msg/batch35-wheel-compensation/independent-review-v2.md) |
@@ -152,7 +155,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 35
+## Next estimate after batch 36
+
+Establish a positive macroscopic matrix or response lower limit in the same original weighted experiment. GRM removes the all-real moment gap for fixed sublinear likelihood powers; ATR retains the exact hidden posterior, pays its weak-dose and nonlinear upper bounds, and identifies the discarded cost for clipping a supplied corridor family. Neither creates a positive response or pays the full all-real theta=1 endpoint. AW pays arbitrary finite wheel/grid covariance, with the source/selection and exterior passage still separate. The next matrix-to-scalar and weighted embedding candidates require their own whole reviews. Fixed exponent, pure amplitude, full-real-mesh uniqueness and complete OS/Möbius closure remain open. [B36 report](batch-36.md), [source map](../input/batch36-source-map.md), [formation](../input/batch36-review-and-formation.json).
+
+### Historical next estimate after batch 35
 
 Prove a strictly positive lower limit of the actual original-family conditional matrix mass, retaining its required mass floor. WD makes that equivalent to the scaled energy and bounded quadratic response in a fixed corridor, and separates the scalar contribution from the orthogonal remainder. JP supplies the entire-pool upper constraint; neither theorem constructs a positive family. Separate all-real root/pool moment work and arbitrary-strength wheel work require their own complete adoption. The fixed exponent, pure amplitude, full-real-mesh uniqueness and complete OS/Möbius package remain open. [B35 report](batch-35.md), [source map](../input/batch35-source-map.md), [formation](../input/batch35-review-and-formation.json).
 

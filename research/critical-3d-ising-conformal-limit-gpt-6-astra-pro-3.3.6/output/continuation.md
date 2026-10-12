@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-fifth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-sixth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,17 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-sixth batch](batch-36.md) adopts GRM1–18, ATR1–31 and AW1–36 with one complete nonauthor review and actual author reception each. The [paged archive](../input/batch36-source-bodies.json), [source map](../input/batch36-source-map.md) and [formation](../input/batch36-review-and-formation.json) retain exact proof bodies, paired sources, pending-to-final histories and preserved old required corrections.
+
+* [GRM](../work/batch36-all-real-moments/all-real-original-root-and-pool-moments.md) pays all-real original root/pool moments and square-root exponential tails, then dependent mixed moments for fixed likelihood powers below one.
+* [ATR](../work/batch36-all-real-response/all-real-thinned-original-pool-response.md) pays the actual observer's all-real weak-dose coefficients, uniform errors, full prediction ceiling and visible-pool tails. Its perspective identity and discarded budget pay fixed clipping of a separately positive corridor family.
+* [AW](../work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md) expands the finite compensation theorem to eight independent wheel strengths and twelve original grid strengths, using a direct four-corner certificate and genuine original marginalization.
+* The [bounded main intake](../input/batch36-peer-intake/intake-report.md) reads eight complete reports at one fixed pin and adds zero peer proof adoptions. The [B35 receipt](../msg/publication-batch35.json) records actual successful commits, concurrent-parent retries, paged complete readbacks and Forum posting.
+
+Continue toward a positive macroscopic response under the original source and selection weights. The separate matrix-to-scalar and wheel-embedding investigations remain subsequent candidates, not B36 premises. The full original target remains **OPEN**.
+
+### Historical strongest interface after B35
 
 The [thirty-fifth batch](batch-35.md) adopts JP1–22, WD1–30 and the complete corrected NW1–28 v2 after one whole nonauthor review per manuscript and actual writing-author/root receptions. The [exact archive](../input/batch35-source-bodies.json), [source map](../input/batch35-source-map.md) and [formation](../input/batch35-review-and-formation.json) preserve the real NW required-correction history and all unchanged frozen bodies.
 
