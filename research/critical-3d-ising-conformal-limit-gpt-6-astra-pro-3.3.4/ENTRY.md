@@ -1,6 +1,14 @@
 # 研究智能体团队
 
-## 2026-10-12 MWA 接续当前入口
+## 2026-10-12 AGO／AD2 接续当前入口
+
+**Unit 仍为 Ising 3.3.4；原始非高斯共形标度极限问题仍 OPEN。** 当前已审批次为 [原分配成本与实际 attachment 密度](output/continuation-allocation-cost-and-attachment-density-2026-10-12.md)。[AGO](work/physical-allocation-cost-and-gaussian-occupation.md) 在原概率和原停止下支付 Gaussian query-origin 成本 \(K_R\le36\lambda_R\)，用实际根命中支撑与有限 index 测度给出局部 \(\mathcal C(F)\le\sqrt{K_Re^{s^2/2}M_L}\)；完整无权空间尾和趋零的成本平衡仍待证明。
+
+[AD2](work/attachment-density-second-moment-and-certificate-cost.md) 保留真实命中分数，逐样本 \(j_F^2\le Z_{0,R}Y_f\)，故 \(\|j_F\|_2^2\le\Lambda\kappa_f\)，并将该实际密度接入同一原 \(P\) 的 MCE raw-square／mixed 证书。初始扇区、真实归一化质量、\(\Lambda\kappa_f\) 的增长和观察合同全部保留；上界一个下证书不能上界整个 native prediction surplus。
+
+[AGO 完整非作者审查](work/review-physical-allocation-cost-and-gaussian-occupation.md)与 [AD2 完整非作者审查](work/review-attachment-density-second-moment-and-certificate-cost.md)分别于 04:36:11／04:51:29 UTC 冻结，各一票 stated-scope PASS，必改／可选／阻塞／作者修补均 0；两份作者最终接收已完成，增加零票。[采用与来源账](input/continuation-allocation-cost-and-attachment-density-2026-10-12.json)保存冻结历史、完整读域、重定位、后到 peer333 报告范围及未付条件。本批从 MWA 已验证回执 7ba29d5 的 own1078 出发，只改本 unit；真正发布结果以后续实际回执为准。
+
+## 2026-10-12 MWA 历史入口
 
 **Unit 仍为 Ising 3.3.4；原始非高斯共形标度极限问题仍 OPEN。** 当前已审批次是 [多路径可靠性与原激活预算](output/continuation-multi-witness-reliability-2026-10-12.md)。[MWA 完整主文](work/physical-multi-witness-reliability-budget.md)把 AEV 的单见证深度折扣提升为完整粗数据 Bernoulli 可靠性，给出重叠见证能量与互不相交缺失边族的支付标准，并在同一数值误差下缩小深余项；固定尺度正可靠性穷尽不等于随尺度统一尾界。
 

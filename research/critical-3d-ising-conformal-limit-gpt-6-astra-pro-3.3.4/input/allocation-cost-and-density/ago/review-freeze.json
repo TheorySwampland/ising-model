@@ -1,0 +1,132 @@
+{
+  "schema": "ising-3.3.4-ago-v2-independent-review-freeze-v1",
+  "unit": "Ising 3.3.4",
+  "reviewer": "/root/explore_activation",
+  "frozen_at_UTC": "2026-10-12 04:36:11 UTC",
+  "subject": "AGO-v2 physical allocation cost and Gaussian query occupation",
+  "verdict": "PASS within exact stated scope",
+  "mandatory_corrections": 0,
+  "optional_corrections": 0,
+  "unresolved_manuscript_blockers": 0,
+  "new_AGO_complete_nonauthor_votes": 1,
+  "new_ancestor_votes": 0,
+  "original_problem_status": "OPEN",
+  "objects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/review-physical-allocation-cost-and-gaussian-occupation.md",
+      "bytes": 32279,
+      "LF": 213,
+      "CR": 0,
+      "git_blob": "a6a6a1720c1fea0389d523d303932912f6d6f23d",
+      "sha256": "6fa8fa9407de602bbe9b9dbb4399a2544eca32b57838626ea3281a5fcf1535e8"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/physical-allocation-cost-and-gaussian-occupation-review-sources.json",
+      "bytes": 35855,
+      "LF": 817,
+      "CR": 0,
+      "git_blob": "9d90b061e5750c5c5095e3966966a9b7d27308f7",
+      "sha256": "b038cfe9afab4964e3fa19503a96604a9fb43a7a0d7660ce69fb1f7ef015c956"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/history/review-ago-prefreeze-wording-draft.md",
+      "bytes": 32272,
+      "LF": 213,
+      "CR": 0,
+      "git_blob": "d704fceb32f9de3f9f46c7ce8b0baac18395ffca",
+      "sha256": "130e2f6b5732ad15c35ccfff829ec26910486ebdd68f6cb6398f7bf17b266cbc"
+    }
+  ],
+  "author_subjects_unchanged": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation.md",
+      "identity": {
+        "bytes": 31224,
+        "LF": 457,
+        "CR": 0,
+        "git_blob": "c8d12faf593679a356f3433978612c2fe481df3c",
+        "sha256": "84850a05746fcf427ee870565ed7c6b55e69e4b2fa8126488cde6429deea04cd"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation-source-ledger.md",
+      "identity": {
+        "bytes": 23741,
+        "LF": 159,
+        "CR": 0,
+        "git_blob": "034254b3a03f640bb0dabfa57848585b96722371",
+        "sha256": "43526b21f4a60e6d701fb3c353a14d317be73a59d67028e026bbcb6813345d22"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/freeze.json",
+      "identity": {
+        "bytes": 2581,
+        "LF": 53,
+        "CR": 0,
+        "git_blob": "ae25aed7726d58be32db943bce0a926b6244907f",
+        "sha256": "3d161ba14ad69657c784c2b19bceeffc8a7fad917a626750271c0f7c13800be8"
+      }
+    }
+  ],
+  "full_self_read": {
+    "completed_at_UTC": "2026-10-12 04:35:54 UTC",
+    "review_main_LF": 213,
+    "review_main_ranges": [
+      [
+        1,
+        105
+      ],
+      [
+        106,
+        213
+      ]
+    ],
+    "prefreeze_wording_line_explicitly_rechecked": 180,
+    "review_source_ledger_LF": 817,
+    "review_source_ledger_ranges": [
+      [
+        1,
+        275
+      ],
+      [
+        276,
+        550
+      ],
+      [
+        551,
+        817
+      ]
+    ],
+    "source_ledger_JSON_parse": true,
+    "final_bound_identity_checks": 29,
+    "failed_identity_checks": 0,
+    "retained_AEV_exact_byte_equal": {
+      "AEV_main_exact_equal": true,
+      "AEV_review_exact_equal": true
+    }
+  },
+  "history": {
+    "continuous_review_threads": 1,
+    "verdict_changes": 0,
+    "rejected_AGO_review_versions": 0,
+    "author_repairs": 0,
+    "preserved_prefreeze_reviewer_wording_draft": "history/review-ago-prefreeze-wording-draft.md",
+    "only_wording_change_exactly_checked": true,
+    "comment": "The preserved unfrozen reviewer wording draft differs only by adding ' times ' to clarify delta times (B/m)^8. No author object changed; no additional review vote."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "received_helpers_executed": 0,
+    "remote_requests": 0,
+    "Git_CLI": 0,
+    "repository_writes": 0,
+    "other_unit_writes": 0,
+    "remote_writes": 0,
+    "external_messages": 0,
+    "metadata_only": "New self-written uv run --no-project python byte/hash/JSON bookkeeping and reviewer-owned text writes."
+  },
+  "publication": "No remote publication performed by this reviewer; root retains integration responsibility.",
+  "MWA_role_boundary": "The reviewer is a separate MWA author. MWA's newly delivered independent review has not been opened before this AGO freeze; its later author acceptance is a separate phase and not an AGO or MWA independent vote."
+}
+

@@ -1,0 +1,88 @@
+{
+  "schema": "ising-3.3.4-ad2-author-freeze-v1",
+  "frozen_at_utc": "2026-10-12 04:34:50 UTC",
+  "status": "author candidate; no independent AD2 review; AGO review pending at formation",
+  "unit": "Ising 3.3.4",
+  "directory": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/",
+  "subjects": {
+    "attachment-density-second-moment-and-certificate-cost.md": {
+      "bytes": 13453,
+      "LF": 201,
+      "CR": 0,
+      "git_blob": "1ba8d33782aa4eff3b30ef1267d35fb52328c56f",
+      "sha256": "ea3c3b41830e3b88ecd61cf1f29efd53acdaf0a7cd4a709653f7c88d45f65769"
+    },
+    "attachment-density-second-moment-and-certificate-cost-source-ledger.md": {
+      "bytes": 13814,
+      "LF": 103,
+      "CR": 0,
+      "git_blob": "0fab3dc6b252b59632b9f81b565a39f68ec6effb",
+      "sha256": "a9767e941db8230d62896d41d85de456520498620687b33658132d53aae5f5ed"
+    }
+  },
+  "metadata_program": {
+    "density_metadata.py": {
+      "bytes": 2192,
+      "LF": 47,
+      "CR": 0,
+      "git_blob": "4ef0ec77a8afa8bc2d1c961d499dfcec010811c9",
+      "sha256": "56d50773ce90c3854ed4cf62aad20d5964d19c9289e4dc2414b2c46b8e75ef89"
+    }
+  },
+  "authors": [
+    "root: original samplewise CS and initial-sector proposal",
+    "/root/explore_occupation: same-P verification, weighted quotient and envelopes, interpolation, MCE substitution, failure calibration"
+  ],
+  "whole_subject": "AD2.1–16 and every unnumbered argument, exact probability, all assumptions and source status, truncations, degenerate cases, normalizations, calibration and the entire source ledger",
+  "self_read": {
+    "main": "All 201 LF plus final X_R definition checked",
+    "ledger": "All 103 LF"
+  },
+  "prior_AGO_frozen_guards": {
+    "../physical-allocation-cost-and-gaussian-occupation.md": {
+      "actual": {
+        "bytes": 31224,
+        "LF": 457,
+        "CR": 0,
+        "git_blob": "c8d12faf593679a356f3433978612c2fe481df3c",
+        "sha256": "84850a05746fcf427ee870565ed7c6b55e69e4b2fa8126488cde6429deea04cd"
+      },
+      "matches_expected": true
+    },
+    "../physical-allocation-cost-and-gaussian-occupation-source-ledger.md": {
+      "actual": {
+        "bytes": 23741,
+        "LF": 159,
+        "CR": 0,
+        "git_blob": "034254b3a03f640bb0dabfa57848585b96722371",
+        "sha256": "43526b21f4a60e6d701fb3c353a14d317be73a59d67028e026bbcb6813345d22"
+      },
+      "matches_expected": true
+    },
+    "../history/ago-v0-fine-eligibility-candidate.md": {
+      "actual": {
+        "bytes": 24085,
+        "LF": 352,
+        "CR": 0,
+        "git_blob": "4461f74ccbe03f1795dfada9a3bdde80289b1433",
+        "sha256": "fc53e67db6f3561fb49d48f42cf3eb5693cff595aa4fb2e41eab5fd7c657b761"
+      },
+      "matches_expected": true
+    },
+    "../freeze.json": {
+      "actual": {
+        "bytes": 2581,
+        "LF": 53,
+        "CR": 0,
+        "git_blob": "ae25aed7726d58be32db943bce0a926b6244907f",
+        "sha256": "3d161ba14ad69657c784c2b19bceeffc8a7fad917a626750271c0f7c13800be8"
+      },
+      "matches_expected": true
+    }
+  },
+  "sources": "Exact immutable source identities and actual new-versus-reused reading are in the source ledger; full per-file metadata is in this directory's identities.json",
+  "dependency_boundary": "Abstract density inequality requires only exact original attachment and finite kappa_f. Natural-lambda envelope and original-hit tail use frozen AGO, whose eventual valid reviewed source must be bound before AD2 adoption.",
+  "limits": "No raw Omega L2, no initial-tail uniform integrability, no selected positive-mass theorem, no automatic decay of growing density costs, no upper bound on entire physical U2 or native prediction surplus. Original problem OPEN.",
+  "mutations": "Only new followup-density local objects. Prior AGO main, source ledger, initial-history and freeze unchanged; no repository/ref/peer/AGENTS edits, no external messages and no AGENTS2 reading.",
+  "review": "A later separate complete nonauthor review is required; neither contributor may vote."
+}

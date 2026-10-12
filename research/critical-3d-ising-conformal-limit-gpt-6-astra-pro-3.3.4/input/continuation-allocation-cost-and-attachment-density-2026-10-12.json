@@ -1,0 +1,814 @@
+{
+  "schema": "ising-3.3.4-ago-ad2-continuation-adoption-v1",
+  "unit": "Ising 3.3.4",
+  "date_UTC": "2026-10-12",
+  "original_problem_status": "OPEN; neither proved nor refuted",
+  "objective": "Critical free zero-field unit nearest-neighbor Z3 Ising, fixed c>0 and Delta in (1/2,1), all positive real mesh a down to zero, unique real S-prime law and all real Schwartz mixed moments, non-Gaussian, scalar OS including clustering, smooth separated kernels, normalized two-point and full finite-admissible Mobius including SCT.",
+  "repository": "ACACIA0047/ising-model",
+  "only_write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+  "all_units_equal": true,
+  "other_units": "Read-only; priority and adoption follow exact hypotheses, proofs, sources and received review roles, not unit number.",
+  "continuity": {
+    "initial_readonly_ref": "daa9de820bce9fc90b2a2e055a5bd7ec77c19199",
+    "previous_MWA_actual_verified_state": {
+      "commit": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+      "parent": "070dcdf05c3784093e896738009e50a0c6670f56",
+      "root_tree": "5b2eb75a610c44e21274c4b19e8c31b4c12bc215",
+      "own_tree": "bc56f77db01be44f5e700bad8918e2f0fbe1a62f",
+      "own_leaves": 1078,
+      "full_raw_equal": true,
+      "identity": {
+        "bytes": 17617,
+        "LF": 411,
+        "CR": 0,
+        "git_blob": "5b74f89e29554af02768e1ffd504c8dea923fbdc",
+        "sha256": "7dedd46e86efe847b00a2cedda8a62c9a921e7c30abd76c2b1b913142216538f"
+      },
+      "ref_observed": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+      "verified_at_utc": "2026-10-12 04:47:39 UTC"
+    },
+    "own_baseline_local_tree": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-mwa/receipt-candidate-tree.json",
+    "current_readonly_observation": {
+      "observed_at_utc": "2026-10-12 05:00:02 UTC",
+      "ref": "40fb5e264b34821eef1c6ff3fc630fa392466b93",
+      "root_tree": "3ad05c30ff920e97eacc4bfb18ca0992f41f7ecd",
+      "own_tree": "bc56f77db01be44f5e700bad8918e2f0fbe1a62f",
+      "own_leaves": 1078,
+      "own_unchanged": true,
+      "peer_leaf_differences_since_receipt": 171,
+      "changed_unit": "Ising 3.3.3"
+    },
+    "readonly_guard": {
+      "initial_tree": "5b2eb75a610c44e21274c4b19e8c31b4c12bc215",
+      "parent_tree": "3ad05c30ff920e97eacc4bfb18ca0992f41f7ecd",
+      "child_tree": "3ad05c30ff920e97eacc4bfb18ca0992f41f7ecd",
+      "own_baseline_leaves": 1078,
+      "own_parent_leaves": 1078,
+      "own_parent_unchanged": true,
+      "selected_paths": [],
+      "other_unit_changes_since_intake": 171,
+      "all_parent_unselected_leaves_preserved": true,
+      "tree_verification": {
+        "initial": {
+          "root_tree": "5b2eb75a610c44e21274c4b19e8c31b4c12bc215",
+          "entries": 19741,
+          "leaves": 17886,
+          "directories_checked": 1856,
+          "failures": []
+        },
+        "parent": {
+          "root_tree": "3ad05c30ff920e97eacc4bfb18ca0992f41f7ecd",
+          "entries": 19922,
+          "leaves": 18054,
+          "directories_checked": 1869,
+          "failures": []
+        },
+        "child": {
+          "root_tree": "3ad05c30ff920e97eacc4bfb18ca0992f41f7ecd",
+          "entries": 19922,
+          "leaves": 18054,
+          "directories_checked": 1869,
+          "failures": []
+        }
+      },
+      "failures": []
+    },
+    "old_session_unpublished_results_assumed": false
+  },
+  "adjudication": {
+    "AGO": {
+      "authors": [
+        "/root/explore_occupation",
+        "/root"
+      ],
+      "author_freeze_UTC": "2026-10-12 04:19:58 UTC",
+      "nonauthor_reviewer": "/root/explore_activation",
+      "analytical_PASS_UTC": "2026-10-12 04:29:42 UTC",
+      "final_review_freeze_UTC": "2026-10-12 04:36:11 UTC",
+      "verdict": "PASS within exact stated scope",
+      "mandatory": 0,
+      "optional": 0,
+      "manuscript_blockers": 0,
+      "author_repairs": 0,
+      "new_complete_votes": 1,
+      "new_ancestor_votes": 0,
+      "author_acceptance_assembled_UTC": "2026-10-12 04:52:31 UTC",
+      "root_role": "Coauthor formation and integration; no independent vote",
+      "scope": "Original allocation-cost Gaussian query budget, actual hit support, finite-index measure cutoff and square-root bounds with original scales and costs retained."
+    },
+    "AD2": {
+      "authors": [
+        "/root/explore_occupation",
+        "/root"
+      ],
+      "author_freeze_UTC": "2026-10-12 04:34:50 UTC",
+      "nonauthor_reviewer": "/root/frontier_review",
+      "review_start_UTC": "2026-10-12 04:37:18 UTC",
+      "analytical_PASS_UTC": "2026-10-12 04:43:44 UTC",
+      "final_review_freeze_UTC": "2026-10-12 04:51:29 UTC",
+      "verdict": "PASS within exact stated scope",
+      "mandatory": 0,
+      "optional": 0,
+      "manuscript_blockers": 0,
+      "author_repairs": 0,
+      "new_complete_votes": 1,
+      "new_ancestor_votes": 0,
+      "author_acceptance_assembled_UTC": "2026-10-12 04:57:48 UTC",
+      "root_role": "Proof contributor and integration; no independent vote",
+      "scope": "Hit-retaining original-P completion density weighted second moment, initial sectors and true mass interpolation; exact-law MCE raw-square/mixed certificate costs."
+    },
+    "chronology": "The AGO analytical PASS preceded AD2 author freeze, whereas its formal review freeze and actual final author reception followed. The unchanged AD2 pending/unreceived-final-review history is not backfilled.",
+    "no_vote_transfer": "Two distinct complete independent votes, one per current manuscript. Authors, root integrations, source readings, metadata checks, publication and future ICT exploration add zero votes. No ancestor gains a new vote.",
+    "role_boundary": "Activation authored MWA but did not form AGO; its AGO review froze before it opened MWA final review for author acceptance. Frontier audited peers and reviewed MWA but did not form AD2; it received AD2 only after freeze."
+  },
+  "root_current_complete_reads": {
+    "AGO_v2_main": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          335
+        ],
+        [
+          336,
+          457
+        ]
+      ],
+      "role": "root coformation and integration, not independent review"
+    },
+    "AGO_v2_sources": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          83
+        ],
+        [
+          84,
+          159
+        ]
+      ],
+      "scope": "Author provenance ledger, not independent review"
+    },
+    "AGO_author_freeze": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          53
+        ]
+      ]
+    },
+    "AGO_review": {
+      "ranges": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          213
+        ]
+      ],
+      "complete": true,
+      "role": "root coauthor integration, zero independent votes"
+    },
+    "AGO_review_sources": {
+      "ranges": [
+        [
+          1,
+          290
+        ],
+        [
+          291,
+          565
+        ],
+        [
+          566,
+          817
+        ]
+      ],
+      "complete": true,
+      "scope": "Full independent review ledger; root coauthor integration, no independent vote"
+    },
+    "AGO_review_freeze": {
+      "ranges": [
+        [
+          1,
+          132
+        ]
+      ],
+      "complete": true
+    },
+    "AGO_author_acceptance": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          183
+        ]
+      ],
+      "role": "Author acceptance metadata; no new review vote"
+    },
+    "AD2_v1_main": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          201
+        ]
+      ],
+      "role": "root proof contributor, zero independent votes"
+    },
+    "AD2_v1_sources": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "role": "root coauthor reads exact author ledger"
+    },
+    "AD2_author_freeze": {
+      "ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "complete": true
+    },
+    "AD2_review": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          140
+        ],
+        [
+          141,
+          272
+        ]
+      ],
+      "role": "root coauthor integration, zero independent votes"
+    },
+    "AD2_review_sources": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          630
+        ],
+        [
+          631,
+          860
+        ],
+        [
+          861,
+          1090
+        ]
+      ],
+      "role": "root coauthor integration; zero independent or ancestor votes"
+    },
+    "AD2_review_freeze": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          190
+        ]
+      ]
+    },
+    "AD2_author_acceptance": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          417
+        ]
+      ],
+      "role": "Author acceptance metadata; no independent or ancestor votes"
+    },
+    "MCE_main": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          307
+        ]
+      ],
+      "scope": "Direct full peer source read; not a new ancestor review"
+    },
+    "MCE_review": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          231
+        ]
+      ],
+      "role": "Full existing review read; no new ancestor vote"
+    }
+  },
+  "root_retained_current_turn_reads": {
+    "AEV_main": [
+      [
+        1,
+        301
+      ]
+    ],
+    "CCL_main": [
+      [
+        1,
+        205
+      ]
+    ],
+    "CCL_review": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          39
+        ],
+        [
+          40,
+          120
+        ]
+      ],
+      "display_recovery": "Prior combined display truncated within CCL review; LF40–120 reread separately to cover the affected middle."
+    },
+    "LC_v2_local": [
+      [
+        1,
+        197
+      ]
+    ],
+    "LC_review_local": {
+      "ranges": [
+        [
+          1,
+          108
+        ]
+      ],
+      "identity_matches_current_tree": true
+    },
+    "OQ_main": [
+      [
+        1,
+        192
+      ]
+    ],
+    "OQ_review": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          165
+        ],
+        [
+          55,
+          115
+        ]
+      ],
+      "display_recovery": "The earlier combined main+review display omitted 322 tokens; LF55–115 was separately reprinted and read at 2026-10-12 04:13:10 UTC to recover the affected sections 4–6."
+    }
+  },
+  "direct_MCE_source_identity_checks": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/sources/MCE.md",
+      "identity": {
+        "bytes": 19265,
+        "LF": 307,
+        "CR": 0,
+        "git_blob": "a9f7d7894a63cdb9e1a93a2b29c556be119ec767",
+        "sha256": "04728bad8bc36dcbaed97a38f002a5a3137fdd429533d7f0724e6d2595e99daa"
+      },
+      "fixed_remote_tree_matches": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/mce/author/current-certificate-exponential-tail-and-density-cost.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/mce/complete-review/received/current-certificate-exponential-tail-and-density-cost.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-certificate-exponential-tail-and-density-cost.md"
+      ],
+      "all_named_leaves_still_match_current_parent": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/sources/MCE_review.md",
+      "identity": {
+        "bytes": 23834,
+        "LF": 231,
+        "CR": 0,
+        "git_blob": "10c714f1f6b975afe0f944a4a0ae547eaa3cea5e",
+        "sha256": "e4866e41c39f4e4042069c724117bf01864f9fcb55a8b0eeb6bd591e15e452d8"
+      },
+      "fixed_remote_tree_matches": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/moments-and-four-component-response/mce/complete-review/complete-independent-review.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-current-certificate-exponential-tail-and-density-cost.md"
+      ],
+      "all_named_leaves_still_match_current_parent": true
+    }
+  ],
+  "late_peer_report_only": {
+    "ref": "40fb5e264b34821eef1c6ff3fc630fa392466b93",
+    "report": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-pool-response-mass-gate-2026-10-12.md",
+      "identity": {
+        "bytes": 10762,
+        "LF": 124,
+        "CR": 0,
+        "git_blob": "2decc0bed3c9fb3cf828c6555f7b501a464a5ed4",
+        "sha256": "9fa79465729023343ecb634f02f2bc55608c4ef19dfb7c7d93cb70d891cc1880"
+      },
+      "reading": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            124
+          ]
+        ]
+      }
+    },
+    "ENTRY": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "identity": {
+        "bytes": 174825,
+        "LF": 438,
+        "CR": 0,
+        "git_blob": "4512f6f2e501d1b33678bc793ec7bdb4f2fef3fd",
+        "sha256": "da397c3f6d873b8a9eb51263a5200a5bbe5371c8d69102fbbd8fc59dbf468fe2"
+      },
+      "reading": {
+        "complete": false,
+        "ranges": [
+          [
+            1,
+            20
+          ]
+        ]
+      }
+    },
+    "mathematical_body_or_review_read": false,
+    "adoption": "Navigation and scope correction only. MGC report pays bounded-j large-pool response tail and fixed-q mixed-pool costs; do not redescribe these generic source results as new. AD2 provides its actual hit-retaining density norm. Its q<=2 does not alone supply the q>2 extension claimed for J tails. No positive J or native comparison obtained.",
+    "peer3310_batch15": "Separate agent full-intake task in progress; not a root direct read or extra vote for this batch."
+  },
+  "source_reading_noninheritance": "Every actor's actual direct, retained, report-only and identity-only domains remain in that actor's full ledger. Reading those ledgers does not transfer other actors' semantic source reading. Root did not newly read external primary papers or the deeper MPC/CFK/SSG/MCE ancestors.",
+  "source_priority": "AEV/CCL/LC/OQ own and peer source constructions retain their attribution. MCE all-order/exponential raw-current moment and d_R rate are existing source results. New exact actual density and support/cost combinations alone are adopted here. Original fixed-record-scale xi moment results are not relabeled as wholly unknown; their application is a separate followup.",
+  "frozen_relocation_map": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-allocation-cost-and-gaussian-occupation.md",
+      "expected": {
+        "bytes": 31224,
+        "LF": 457,
+        "CR": 0,
+        "git_blob": "c8d12faf593679a356f3433978612c2fe481df3c",
+        "sha256": "84850a05746fcf427ee870565ed7c6b55e69e4b2fa8126488cde6429deea04cd"
+      },
+      "root_reading": "complete457LF",
+      "role": "AGO coauthor frozen main"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation-source-ledger.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-allocation-cost-and-gaussian-occupation-source-ledger.md",
+      "expected": {
+        "bytes": 23741,
+        "LF": 159,
+        "CR": 0,
+        "git_blob": "034254b3a03f640bb0dabfa57848585b96722371",
+        "sha256": "43526b21f4a60e6d701fb3c353a14d317be73a59d67028e026bbcb6813345d22"
+      },
+      "root_reading": "complete159LF",
+      "role": "AGO author complete provenance"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/freeze.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ago/author-freeze.json",
+      "expected": {
+        "bytes": 2581,
+        "LF": 53,
+        "CR": 0,
+        "git_blob": "ae25aed7726d58be32db943bce0a926b6244907f",
+        "sha256": "3d161ba14ad69657c784c2b19bceeffc8a7fad917a626750271c0f7c13800be8"
+      },
+      "root_reading": "complete53LF",
+      "role": "Historical author freeze, state not rewritten"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/history/ago-v0-fine-eligibility-candidate.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ago/history/ago-v0-fine-eligibility-candidate.md",
+      "expected": {
+        "bytes": 24085,
+        "LF": 352,
+        "CR": 0,
+        "git_blob": "4461f74ccbe03f1795dfada9a3bdde80289b1433",
+        "sha256": "fc53e67db6f3561fb49d48f42cf3eb5693cff595aa4fb2e41eab5fd7c657b761"
+      },
+      "root_reading": "identity-only; not new root semantic read",
+      "role": "Pre-support author development history, no rejected independent vote"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/review-physical-allocation-cost-and-gaussian-occupation.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-allocation-cost-and-gaussian-occupation.md",
+      "expected": {
+        "bytes": 32279,
+        "LF": 213,
+        "CR": 0,
+        "git_blob": "a6a6a1720c1fea0389d523d303932912f6d6f23d",
+        "sha256": "6fa8fa9407de602bbe9b9dbb4399a2544eca32b57838626ea3281a5fcf1535e8"
+      },
+      "root_reading": "complete213LF",
+      "role": "AGO one complete nonauthor review"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/physical-allocation-cost-and-gaussian-occupation-review-sources.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-allocation-cost-and-gaussian-occupation-review-sources.json",
+      "expected": {
+        "bytes": 35855,
+        "LF": 817,
+        "CR": 0,
+        "git_blob": "9d90b061e5750c5c5095e3966966a9b7d27308f7",
+        "sha256": "b038cfe9afab4964e3fa19503a96604a9fb43a7a0d7660ce69fb1f7ef015c956"
+      },
+      "root_reading": "complete817LF",
+      "role": "AGO one complete nonauthor review"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/history/review-ago-prefreeze-wording-draft.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ago/history/review-ago-prefreeze-wording-draft.md",
+      "expected": {
+        "bytes": 32272,
+        "LF": 213,
+        "CR": 0,
+        "git_blob": "d704fceb32f9de3f9f46c7ce8b0baac18395ffca",
+        "sha256": "130e2f6b5732ad15c35ccfff829ec26910486ebdd68f6cb6398f7bf17b266cbc"
+      },
+      "root_reading": "identity-only; not root semantic read",
+      "role": "Unfrozen reviewer wording history; not author repair or new vote"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/freeze.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ago/review-freeze.json",
+      "expected": {
+        "bytes": 4683,
+        "LF": 132,
+        "CR": 0,
+        "git_blob": "d689fb55a7d21130a4cdad2c903f5dd47086114d",
+        "sha256": "0cab9df309eeae5f31a8cc285c268b1781cc98b2c3c36af7c4416e3160def725"
+      },
+      "root_reading": "complete132LF",
+      "role": "AGO independent review freeze"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/author-acceptance-ago.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ago/author-acceptance.json",
+      "expected": {
+        "bytes": 8231,
+        "LF": 183,
+        "CR": 0,
+        "git_blob": "cd9419373ab7cf6e9ceb5d2a6e288adfc958f919",
+        "sha256": "840a5de24f0d97a6f16f9c25fd80ddf1584ed67fa0bbb231a545faccfefe0c8b"
+      },
+      "root_reading": "complete183LF",
+      "role": "Author reception, zero additional votes"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/attachment-density-second-moment-and-certificate-cost.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/attachment-density-second-moment-and-certificate-cost.md",
+      "expected": {
+        "bytes": 13453,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "1ba8d33782aa4eff3b30ef1267d35fb52328c56f",
+        "sha256": "ea3c3b41830e3b88ecd61cf1f29efd53acdaf0a7cd4a709653f7c88d45f65769"
+      },
+      "root_reading": "complete201LF",
+      "role": "AD2 coauthor frozen main"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/attachment-density-second-moment-and-certificate-cost-source-ledger.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/attachment-density-second-moment-and-certificate-cost-source-ledger.md",
+      "expected": {
+        "bytes": 13814,
+        "LF": 103,
+        "CR": 0,
+        "git_blob": "0fab3dc6b252b59632b9f81b565a39f68ec6effb",
+        "sha256": "a9767e941db8230d62896d41d85de456520498620687b33658132d53aae5f5ed"
+      },
+      "root_reading": "complete103LF",
+      "role": "AD2 author complete provenance"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/freeze.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ad2/author-freeze.json",
+      "expected": {
+        "bytes": 4019,
+        "LF": 88,
+        "CR": 0,
+        "git_blob": "d8a728140dc47f3093867bf6c3b6b4b18afeb229",
+        "sha256": "4364a7379c7d75ead05bbb6adc0f94cf913a387a4e237fd965c34442f8630aa1"
+      },
+      "root_reading": "complete88LF",
+      "role": "Historical author freeze, state not rewritten"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/review-attachment-density-second-moment-and-certificate-cost.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-attachment-density-second-moment-and-certificate-cost.md",
+      "expected": {
+        "bytes": 24627,
+        "LF": 272,
+        "CR": 0,
+        "git_blob": "fbeb83e16da84ed4801829473f532dfc41d96145",
+        "sha256": "447407e3e4301c79ac78471e1c3e83c81c27f1a41b9e6d300fb711b9635cbc32"
+      },
+      "root_reading": "complete272LF",
+      "role": "AD2 one complete nonauthor review"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/attachment-density-second-moment-and-certificate-cost-review-sources.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/attachment-density-second-moment-and-certificate-cost-review-sources.json",
+      "expected": {
+        "bytes": 42345,
+        "LF": 1090,
+        "CR": 0,
+        "git_blob": "083558f1e51ba2f63dd4c2cf029853020785ddf6",
+        "sha256": "098efa9c3b6b1b1e5719b70a16ca2b9346cdd65b1a7b43cea4246dfe6e67b8e2"
+      },
+      "root_reading": "complete1090LF",
+      "role": "AD2 one complete nonauthor review"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/history/review-ad2-prefreeze-locator-draft.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ad2/history/review-ad2-prefreeze-locator-draft.md",
+      "expected": {
+        "bytes": 24543,
+        "LF": 272,
+        "CR": 0,
+        "git_blob": "fc587b899dc2b727d2f010c7a668817cf15b7819",
+        "sha256": "ba3260a237d3da3e1a92ea43888cac52f10ea617ddc491742e3d906d0a22a4b4"
+      },
+      "root_reading": "identity-only; not root semantic reading",
+      "role": "Unfrozen reviewer history, no author repair"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/history/review-ad2-prefreeze-source-ledger.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ad2/history/review-ad2-prefreeze-source-ledger.json",
+      "expected": {
+        "bytes": 40026,
+        "LF": 1040,
+        "CR": 0,
+        "git_blob": "5712f60976f4e22e5a72872004edc90afd5672fd",
+        "sha256": "3b74e485ecc7bcd86f4513ddab6c3cf515cbea4c71ee3bfb069590da850e49bf"
+      },
+      "root_reading": "identity-only; not root semantic reading",
+      "role": "Unfrozen reviewer history, no author repair"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/initial-identities.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ad2/review-metadata/initial-identities.json",
+      "expected": {
+        "bytes": 2130,
+        "LF": 45,
+        "CR": 0,
+        "git_blob": "516c47c6a085d370a666975d2beae3cd5560617f",
+        "sha256": "72dbdfae6368d5e4adb3ebaca39563a6cc11ee75b3fe5df3aafd0a41a455bead"
+      },
+      "root_reading": "identity-only; not root semantic reading",
+      "role": "Reviewer frozen metadata"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/direct-dependency-identities-initial.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ad2/review-metadata/direct-dependency-identities-initial.json",
+      "expected": {
+        "bytes": 4039,
+        "LF": 106,
+        "CR": 0,
+        "git_blob": "bd499ff87662c73fb6142f0a93cabc231e37c3a2",
+        "sha256": "bca393bf5c5118fc780c1cc4f6357f21092c40a5c86c6c3eb8c4956783690c3b"
+      },
+      "root_reading": "identity-only; not root semantic reading",
+      "role": "Reviewer frozen metadata"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/canonical-leaf-and-retained-source-checks.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ad2/review-metadata/canonical-leaf-and-retained-source-checks.json",
+      "expected": {
+        "bytes": 9895,
+        "LF": 218,
+        "CR": 0,
+        "git_blob": "78cc118281f06cd94eec52ec27b7f3b207fe6ddf",
+        "sha256": "949fa28a816ed7cb719ec251c243675bf77d129ebaa304537d71e9c54204908e"
+      },
+      "root_reading": "identity-only; not root semantic reading",
+      "role": "Reviewer frozen metadata"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/freeze.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ad2/review-freeze.json",
+      "expected": {
+        "bytes": 7634,
+        "LF": 190,
+        "CR": 0,
+        "git_blob": "b6c6f207935b681fe6138acbcf5855abeb41ef21",
+        "sha256": "e41575c1cac0fbb07eae8508f3177b015909c96edaa726c9382ef916e3650b4e"
+      },
+      "root_reading": "complete190LF",
+      "role": "AD2 independent review freeze"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/author-acceptance-ad2.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/allocation-cost-and-density/ad2/author-acceptance.json",
+      "expected": {
+        "bytes": 19337,
+        "LF": 417,
+        "CR": 0,
+        "git_blob": "4fa14f7b8d2f1e3c1ad67c7d255258425e4d1301",
+        "sha256": "6af087a43a1d072b1651157c32453f43505ba967d6153990bb55d08f94cb92e4"
+      },
+      "root_reading": "complete417LF",
+      "role": "Author reception, zero additional votes"
+    }
+  ],
+  "preservation": {
+    "all_21_selected_frozen_payloads": "To be matched against their exact five-identity records before staging; no editing of existing freeze, author manuscript, review, history or acceptance.",
+    "local_paths_in_frozen_text": "Preserved as historical locators. This map gives current repository locations; referenced remote-source bodies retain canonical source identities, not new authorship.",
+    "not_copied_or_executed": "Received metadata helper code and duplicate received copies/source caches. Complete source ledgers preserve their provenance. Three AD2 bound internal metadata records are copied under review-metadata without claiming semantic rereading.",
+    "own_ENTRY": "Prepend current section and rename only the prior current MWA marker to historical; preserve all other previous ENTRY bytes.",
+    "history": [
+      "AGO pre-support author development candidate, no independent rejection",
+      "AGO reviewer unfrozen wording draft, one seven-byte clarification, no author repair",
+      "AD2 reviewer unfrozen locator/Markdown/integral wording draft and its prefreeze source ledger, same continuous vote"
+    ],
+    "future_work": "Initial-mass/crossed-ratio followup and next cost exploration are not covered or adopted by either vote."
+  },
+  "paid_scope": [
+    "Every real R>=1: separate original C/K/E Gaussian allocation-cost bounds K_R<=36 lambda_R; no Lambda cap in K_R, no unweighted-space claim.",
+    "Actual same-N1 source-to-B_L hit implies original full root component hits B_L; finite index-measure mass at most M_L.",
+    "Whole low-allocation-cost attachment <=H M_L, and local score bound <=sqrt(K_R exp(s^2/2) M_L); ordinary correction used once only for bounded score.",
+    "Actual pre-color j_F obeys samplewise j_F^2<=Z0 Y_f and E(j_F^2/Z0)<=kappa_f, hence L2 cost Lambda kappa_f; zeros and finite kappa handled.",
+    "Initial sectors and true positive-mass normalization; fixed 1<=q<=2 interpolation.",
+    "Matching original-P MCE costs for raw square and mixed certificate, including constants, small/zero/large d branches and conditional MPC rate."
+  ],
+  "unpaid_scope": [
+    "Uniform initial-tail payment beyond exact available record-scale source contracts.",
+    "Positive retained mass and control of every true normalization denominator.",
+    "Growth balance of lambda_R, Lambda kappa_f, spatial envelope and d_R sufficient to force the displayed bounds to vanish.",
+    "Whole-space query-origin escape and raw CCL Omega higher moments.",
+    "Original physical remainder domination at correct normalization; CMS lower certificates cannot bound the whole selected U squared.",
+    "Deep low-reliability/source-fee coverage, fixed-positive-mass response and native prediction surplus.",
+    "Every still-unproved original pure-power/all-mesh/full-field/mixed-moment/non-Gaussian/OS-clustering/smooth-kernel/Mobius-SCT condition."
+  ],
+  "execution": {
+    "mathematical_programs": 0,
+    "numerical_experiments": 0,
+    "simulations": 0,
+    "enumerations": 0,
+    "CAS_or_formal_checkers": 0,
+    "received_helpers_executed_or_imported": 0,
+    "Git_CLI": 0,
+    "other_unit_mutations": 0,
+    "external_messages": 0,
+    "root_metadata_only": "Self-authored text, JSON, path, bytes/LF/CR, Git-object hashes, source/tree equality and publication bookkeeping via uv run --no-project python.",
+    "local_assembly_incident": {
+      "stage": "Before storing mappings, writing generated publication files or any remote mutation",
+      "issue": "Missing temporary store alias for an already available AGO review freeze identity caused fail-closed assembly exception.",
+      "recovery": "Use exact independently hashed identity from existing R12_AGO_AD2_root_exact_identities.AGO_review_freeze; no byte, proof, verdict or remote changes.",
+      "received_helper_execution": 0
+    },
+    "previous_MWA_history": "Already preserved in MWA source/adoption/publication records, not relabeled as fresh incidents here.",
+    "reviewer_incidents": "Preserved in exact frozen ledgers: AGO own wording history; AD2 two fully recovered display clips and five unfrozen wording replacements. Root does not relabel those as its own actions.",
+    "unrecovered_reading_gaps_claimed_complete": 0
+  },
+  "publication": {
+    "status": "Prepared after full author review reception; research commit and receipt success not yet asserted.",
+    "protocol": "Fresh current-parent/own-baseline guard; all hashes and exact selected own-only tree delta; nonforce expected-parent CAS; canonical whole UTF-8 readback and all five identities; separate actual receipt.",
+    "root_generated_deliverables": [
+      "output/continuation-allocation-cost-and-attachment-density-2026-10-12.md",
+      "input/continuation-allocation-cost-and-attachment-density-2026-10-12.json",
+      "ENTRY.md"
+    ]
+  }
+}
