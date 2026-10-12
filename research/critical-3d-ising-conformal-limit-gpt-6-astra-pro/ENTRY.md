@@ -2,11 +2,21 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P68 report](output/continuation-p68-original-plane-localization-and-finite-density-response-2026-10-12.md), [P68 route record](work/p68-original-plane-localization-and-finite-density-response.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). The published [P67](output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md) and preceding batches retain their exact scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P69 report](output/continuation-p69-original-pool-moments-and-five-edge-contraction-2026-10-12.md), [P69 route record](work/p69-original-pool-moments-and-five-edge-contraction.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). The published [P68](output/continuation-p68-original-plane-localization-and-finite-density-response-2026-10-12.md) and preceding batches retain their exact scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P69: original pool moments and five-edge contraction
+
+[CPE](work/all-real-original-pool-energy-from-current-third-moments.md) transfers the credited original critical third current moment through genuine unselected padding and pays quadratic whole-pool prediction for fixed q>3. [LAC](work/whole-pool-prediction-at-linear-observation-cost.md) uses the credited original fourth moment for the actual uncut L2 attachment density, giving linear-strength energy and gate-tail bounds with the true square-root allocation cost. The quadratic endpoint, positive actual mass and full-space cost remain unpaid.
+
+[SV](work/ordinary-spin-potentials-on-the-actual-current-support.md) represents source activity by ordinary spins on the actual occupied-edge graph and proves that its potential majorant has at least linear cost on the retained original sector. It supplies no lower bound on true fine-count KL. The PS16 count/bin cancellation remains the sole original-plane challenger.
+
+[FEC](work/five-edge-rooted-cumulant-contraction.md) uses the direct specified-reference sixth-cumulant bound to close the connected five-edge contraction and its finite fourth-Laplacian expectation budget 73368. The complete left side is a signed jet; a fifth current moment and infinite-state passage do not follow.
+
+Four exact complete separate reviews and actual author acceptances, source scopes, the nonblocking LAC locator note and actual P68 publication/Forum receipts are preserved in the [formation record](output/continuation-p69-original-pool-moments-and-five-edge-contraction-2026-10-12.json). Root reception adds no independent vote. Continue actual quadratic-density fees, original count/bin cancellation and the complete higher-jet left side. All O1-O5 remain open.
 
 ## P68: original plane localization and actual finite-density response
 
