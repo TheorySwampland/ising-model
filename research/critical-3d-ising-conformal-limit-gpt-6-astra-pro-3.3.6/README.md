@@ -8,6 +8,16 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-sixth batch](output/batch-26.md) adopts three complete manuscripts with separate full nonauthor PASS reviews. [BT](work/batch26-ordinary-blue-logarithmic-tail.md) proves an actual ordinary disagreement-blue arm bound of order \(1/\sqrt{\log R}\) and a fully specified outer radius for every desired boundary probability. It uses stationarity, the credited integrated marginal finite-energy inequality and the actual off-diagonal infrared comparison; no strong FKG or ergodicity is assumed.
+
+[EG](work/batch26-entropy-spatial-reveal.md) strengthens the original Gaussian-source reveal error to \(4(A-A_L)/C^{3/2}\le8b\sqrt{\log(3/(4b^2))}\), with an improved weighted escape cost of order \(p\log(1/p)\). Combining it with BT gives an explicit, potentially enormous radius and an \(o(q_R)\) error on the complete prior field grid. Existing FC/MR inputs then yield relative recovery of the actual deficit. The observation values remain actual infinite-state conditional expectations; no positive deficit floor is supplied.
+
+[SF](work/batch26-blue-fkg-boundary.md) proves strict failure of blue-edge strong FKG on every positive-coupling four-vertex free path. Its negative middle-closed conditional covariance does not determine strong FKG of the infinite critical blue marginal. The [formation record](input/batch26-intake.md) and [BT](msg/batch26-review-blue-tail.md), [EG](msg/batch26-review-entropy-reveal.md), [SF](msg/batch26-review-blue-fkg-boundary.md) full reviews preserve all exact law, source and role boundaries.
+
+The original positive nonlinear amount, fixed-power full-mesh field law, complete OS/clustering package and full Möbius covariance remain open. Follow-up work rechecks the stronger existing finite-free variance/deficit interfaces before extending any actual finite-volume distribution comparison. Every previous mathematical body remains unchanged.
+
+### Retained twenty-fifth-batch interface
+
 The [twenty-fifth batch](output/batch-25.md) adopts the complete [GS source-domain reveal](work/batch25-gaussian-domain-reveal.md) and [RH spatial reflected hierarchy](work/batch25-spatial-reflected-hierarchy.md), each with a separate full nonauthor PASS review and unchanged frozen text.
 
 GS retains the actual original critical Gaussian-source state. The full conditional sectors, original-variance magnetic event transfer and weighted actual blue-cluster comparison give a spatial response residual at most \(2\sqrt2(15e/8)^{1/4}\), with an explicit Gaussian tail and a specified ordinary zero-field blue-boundary probability. Two integrations give an original-normalizer finite-observation fourth-deficit certificate. The stated grid recovers the actual deficit relatively at sufficiently large finite radii; no useful radius growth or positive deficit amount is obtained.

@@ -1,0 +1,73 @@
+{
+  "date_utc": "2026-10-12",
+  "authors": {
+    "root": "proposed path joint probabilities and conditional covariance",
+    "/root/conformal_os_bridge": "independent coauthor derivation from free-path increments and exact all-rest conditional reversal"
+  },
+  "review_role": "author source audit, not independent review",
+  "repository_sources": [
+    {
+      "label": "CN",
+      "local_path": "sources/defect-colored-cluster-nonpercolation.md",
+      "repository": "ACACIA0047/ising-model",
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md",
+      "commit": "7b44c29b46a354d43618455c941938bae1c41501",
+      "git_blob": "8dfdf81a30e2053922c3c384df079fff39ef6fc7",
+      "bytes": 21538,
+      "lf_count": 365,
+      "sha256": "37607e4829cf3427c6b5b3669fb5bc6fb4081ebdefd1dc0b509365ea787ed256",
+      "computed_git_blob": "8dfdf81a30e2053922c3c384df079fff39ef6fc7",
+      "direct_immutable_refetch_equal": true,
+      "read_scope": "Complete text; actual free color kernel and marginal/full-law finite-energy boundary for CN; complete review/provenance for CNR. No later source-law or exploration theorem adopted by SF.",
+      "source_copy_provenance": "Exact canonical byte copy from immediately preceding direct immutable BT source fetch; entire text read by this author."
+    },
+    {
+      "label": "CNR",
+      "local_path": "sources/defect-colored-cluster-nonpercolation-review.md",
+      "repository": "ACACIA0047/ising-model",
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md",
+      "commit": "7b44c29b46a354d43618455c941938bae1c41501",
+      "git_blob": "a5b5cfe2dcd8c5deba50066b1b211aa9e52355dd",
+      "bytes": 25066,
+      "lf_count": 163,
+      "sha256": "081685e7c69e9cf64175e918c6c87df9edbee76d0587aff698b105d47707d02a",
+      "computed_git_blob": "a5b5cfe2dcd8c5deba50066b1b211aa9e52355dd",
+      "direct_immutable_refetch_equal": true,
+      "read_scope": "Complete text; actual free color kernel and marginal/full-law finite-energy boundary for CN; complete review/provenance for CNR. No later source-law or exploration theorem adopted by SF.",
+      "source_copy_provenance": "Exact canonical byte copy from immediately preceding direct immutable BT source fetch; entire text read by this author."
+    }
+  ],
+  "historical_CN_review_correspondence": {
+    "current_CN_sha256": "37607e4829cf3427c6b5b3669fb5bc6fb4081ebdefd1dc0b509365ea787ed256",
+    "reviewed_prior_CN_sha256": "f4d581055bf50ebf9e6cffd30df5bebbb82c72992f5d46bd0ef4c7ec0998a565",
+    "sole_later_scope_addition_bytes": 663,
+    "later_scope_paragraph_prefix": "The subsequent [positive exploration theorem]",
+    "later_scope_paragraph_sha256_including_following_blank_line": "ee876c704f69cf68627f74108b74a08dc73f690013bc41ba5a724d8bf7fc4c63",
+    "exact_in_memory_removal_matches_reviewed_prior": true,
+    "source_files_modified": false,
+    "later_exploration_theorem_adopted": false
+  },
+  "prior_BT": {
+    "path": "blue-tail-rate-investigation/ordinary-blue-logarithmic-tail.md",
+    "bytes": 19871,
+    "lf_count": 241,
+    "sha256": "e320d08e110992ae4f3181288720d123a201039844df764c65c4e13e72d35ed0",
+    "read_scope": "Entire frozen body read as its author, deduplication and strong-FKG hypothesis boundary only; not a mathematical premise of SF1-7."
+  },
+  "primary": {
+    "title": "A quantitative Burton-Keane estimate under strong FKG condition",
+    "authors": [
+      "Hugo Duminil-Copin",
+      "Dmitry Ioffe",
+      "Yvan Velenik"
+    ],
+    "url": "https://www.ihes.fr/~duminil/publi/quantitative%20BK.pdf",
+    "read_scope": "Direct PDF text renderer lines 0-500: (1.1), (1.2), the stated lattice-condition equivalence, two-cluster definition, Theorem 1.2 and opening Section 2. Not the entire 18-page paper.",
+    "adopted_scope": "Only exact all-other-edge conditional monotonicity (1.2); no quantitative theorem or auxiliary-field result applied."
+  },
+  "law_scope": "Finite free induced cubic P4, two independent ordinary zero-field NN Ising replicas at every finite beta>0, q-blue kernel p=1-exp(-4 beta).",
+  "infinite_critical_strong_FKG_decided": false,
+  "mathematical_programs_or_finite_enumeration": false,
+  "python_scope": "uv run --no-project; source bytes and hashes only",
+  "repository_or_forum_mutations": false
+}

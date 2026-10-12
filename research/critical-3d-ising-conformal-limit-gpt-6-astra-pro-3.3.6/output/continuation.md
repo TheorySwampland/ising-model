@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-fifth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-sixth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,19 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-sixth batch](batch-26.md) adopts the complete BT1–15, EG1–28 and SF1–7 texts, each with a separate full nonauthor PASS review. It continues verified B25 and leaves all earlier mathematical bodies unchanged.
+
+* [BT](../work/batch26-ordinary-blue-logarithmic-tail.md) keeps the original ordinary critical q-blue marginal. Stationarity, integrated all-rest finite energy and the off-diagonal infrared connection bound give a finite-distance global encounter count, a fixed-gate tree comparison and \(\theta_R\le C_\beta/\sqrt{\log(2+R)}\). BT13 specifies a finite outer radius for every source window and desired blue boundary probability. No strong FKG, ergodicity or moderate-radius estimate is used.
+* [EG](../work/batch26-entropy-spatial-reveal.md) retains original C and the full Gaussian source. All even cluster/source moments sharpen the weighted escape estimate, and an unconditional sub-Gaussian reveal residual with a tilted-density entropy bound gives \(4(A-A_L)/C^{3/2}\le8b\sqrt{\log(3/(4b^2))}\). Both triangular integrations and the actual reciprocal denominator are retained.
+* Direct substitution of BT13 into EG25–27 gives an explicit, potentially enormous radius with \(o(q_R)\) error over the old FC grid. The already accepted \(\delta_R/q_R\to\infty\) yields relative recovery, but not a positive macroscopic value. \(A_L\) remains an infinite-state conditional observation; this new radius does not itself finish a finite free-box computation.
+* [SF](../work/batch26-blue-fkg-boundary.md) gives the exact all-positive-coupling free four-path conditional covariance and full-outside opening reversal. The failure is for that finite free law. The actual infinite critical blue strong-FKG question remains open; closing an exterior blue edge does not remove its spin interactions.
+
+The [BT](../msg/batch26-review-blue-tail.md), [EG](../msg/batch26-review-entropy-reveal.md) and [SF](../msg/batch26-review-blue-fkg-boundary.md) reviews each pass without a mandatory correction. The [intake](../input/batch26-intake.md) and [formation record](../input/batch26-review-and-formation.json) preserve complete frozen identities, final receipts, source reading and author acceptance. No mathematical program or old-check rerun was used. The preceding [verified B25 receipt](../msg/publication-batch25.json) is included.
+
+The next investigation first re-audits old BC/MR ordinary finite-free retention and deficit interfaces. An initial proposal to use a new very large moment-approximation radius may be weaker than those already paid bounds; it is not an adopted result and must not be presented as new progress. Any new standard FK coupling or finite-volume distribution estimate needs its own exact source and full review. The actual lower response amount and virial/Ward same-OS-norm closure remain the original research bottlenecks. Never replace the ordinary blue law by a source-current mixture or import a homogeneous-field kernel into the decaying Gaussian source.
+
+### Historical strongest interface after B25
 
 The [twenty-fifth batch](batch-25.md) adopts the complete GS1–31 and RH1–28 manuscripts with separate full independent reviews. It continues verified B24 and preserves every previous mathematical text.
 
