@@ -1,0 +1,182 @@
+{
+  "actor": "/root/main_frontier_audit",
+  "stage": "new personal primary-source reading before new candidate handoff",
+  "title": "Component sizes of the random graph outside the scaling window",
+  "authors": [
+    "Asaf Nachmias",
+    "Yuval Peres"
+  ],
+  "arxiv_id": "math/0610466",
+  "primary_URL": "https://arxiv.org/pdf/math/0610466",
+  "abstract_URL": "https://arxiv.org/abs/math/0610466",
+  "source_tool": "mcp__codex_apps__search_service_web_run",
+  "requests": [
+    {
+      "command": "open",
+      "url": "https://arxiv.org/pdf/math/0610466",
+      "ref": "turn366view0",
+      "result": "PDF parsed text returned",
+      "reported_pages": 14,
+      "total_parsed_lines": 1005,
+      "personally_read_returned_ranges": [
+        [
+          0,
+          561
+        ]
+      ]
+    },
+    {
+      "command": "open",
+      "url": "https://arxiv.org/abs/math/0610466",
+      "ref": "turn366view1",
+      "result": "HTML source registered; body first fully displayed in the subsequent open"
+    },
+    {
+      "command": "open",
+      "url": "https://arxiv.org/pdf/math/0610466v2",
+      "ref": "turn366view2",
+      "result": "Internal Error; no paper body returned",
+      "not_called_DisabledError": "That label belongs to the supplying author's locator, not this actual tool result."
+    },
+    {
+      "command": "open",
+      "url": "https://arxiv.org/html/math/0610466v2",
+      "ref": "turn366view3",
+      "result": "Internal Error; no paper body returned"
+    },
+    {
+      "command": "open",
+      "ref_requested": "turn366view0",
+      "requested_lineno": 550,
+      "ref": "turn367view0",
+      "personally_read_returned_ranges": [
+        [
+          394,
+          876
+        ]
+      ]
+    },
+    {
+      "command": "open",
+      "ref_requested": "turn366view1",
+      "requested_lineno": 0,
+      "ref": "turn367view1",
+      "personally_read_returned_ranges": [
+        [
+          0,
+          154
+        ]
+      ],
+      "result": "complete 155-line abstract/version-history page read"
+    },
+    {
+      "command": "open",
+      "ref_requested": "turn366view0",
+      "requested_lineno": 860,
+      "ref": "turn368view0",
+      "personally_read_returned_ranges": [
+        [
+          394,
+          397
+        ],
+        [
+          408,
+          1004
+        ]
+      ],
+      "result": "paper remainder through actual EOF read; earlier displays already cover the omitted 398–407"
+    },
+    {
+      "command": "screenshot",
+      "ref_requested": "turn366view0",
+      "pageno": 7,
+      "ref": "turn369view0",
+      "result": "text placeholder only; no image content block"
+    },
+    {
+      "command": "screenshot",
+      "ref_requested": "turn366view0",
+      "pageno": 11,
+      "ref": "turn369view1",
+      "result": "text placeholder only; no image content block"
+    }
+  ],
+  "tool_call_count": 4,
+  "open_operation_count": 7,
+  "screenshot_operation_count": 2,
+  "versioned_open_body_failures": 2,
+  "actual_image_content_blocks": 0,
+  "displayed_PDF_internal_identifier": "arXiv:math/0610466v2 [math.PR] 11 Jan 2007",
+  "separate_PDF_displayed_date": "September 17, 2018",
+  "independently_read_abstract_version_history": {
+    "v1": "16 Oct 2006 02:07:50 UTC",
+    "v2": "11 Jan 2007 01:57:45 UTC",
+    "commented_page_count": 13
+  },
+  "actual_parser_page_count": 14,
+  "version_scope": "Internal v2 label and abstract history actually observed; the successful PDF URL was unversioned. No successful version-pinned PDF/HTML GET, no explanation of the distinct displayed PDF date or page-count difference is inferred.",
+  "personal_PDF_text_read_union": [
+    [
+      0,
+      1004
+    ]
+  ],
+  "personal_primary_sections_read": {
+    "statement_and_setup": [
+      [
+        0,
+        123
+      ]
+    ],
+    "exploration_section_2": [
+      [
+        124,
+        213
+      ]
+    ],
+    "section_3_with_Theorem_1_proof": [
+      [
+        214,
+        560
+      ]
+    ],
+    "section_4_setup": [
+      [
+        561,
+        562
+      ]
+    ],
+    "Lemma_6_statement_and_complete_proof": [
+      [
+        563,
+        656
+      ]
+    ],
+    "Lemma_7_statement_and_complete_proof": [
+      [
+        657,
+        695
+      ]
+    ],
+    "Theorem_2_complete_proof": [
+      [
+        696,
+        961
+      ]
+    ],
+    "final_remark_acknowledgments_and_references": [
+      [
+        962,
+        1004
+      ]
+    ]
+  },
+  "completed_before_observed_clock": "2026-10-12 08:49:04 UTC",
+  "visual_reading_claimed": false,
+  "local_original_PDF_hash": null,
+  "original_PDF_or_images_or_whole_parsed_body_archived": false,
+  "archive_scope": "Only this provenance and this actor's concise source-contract understanding are written locally; no whole primary paper or page images.",
+  "older_author_or_parent_reading_inherited": false,
+  "later_candidate_equations_or_proof_received": false,
+  "deeper_bibliographic_source_reading": "Paper references and the stated Proposition 5 were read as part of the returned paper; their original books/articles were not newly acquired or claimed as personally read."
+}

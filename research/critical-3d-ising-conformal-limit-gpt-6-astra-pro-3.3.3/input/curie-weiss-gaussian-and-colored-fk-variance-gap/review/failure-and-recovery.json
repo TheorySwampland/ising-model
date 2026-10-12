@@ -1,0 +1,44 @@
+{
+  "actor": "/root/main_frontier_audit",
+  "recorded_utc": "2026-10-12T09:37:29.979618+00:00",
+  "phase": "after complete mathematical review, during actual self-authored metadata readback",
+  "command_failures": 0,
+  "display_clippings": 1,
+  "missing_objects": 0,
+  "identity_differences_at_intake": 0,
+  "incident": {
+    "artifact": "source-and-object-coverage.json",
+    "operation": "structured all-field output of candidate object records 26-50",
+    "tool_chunk": "f417bb",
+    "visible_truncated_tokens": 888,
+    "affected_records_inclusive": [
+      36,
+      40
+    ],
+    "initial_event_utc": "not separately captured; after mathematical review and before recorded recovery",
+    "complete_initial_scopes": "All non-object fields and records 1-25 were complete in chunk 45dff0; records 26-35 and 41-50 were complete in chunk f417bb."
+  },
+  "recovery": {
+    "operation": "isolated complete all-field display and actual reading of records 36-40",
+    "utc": "2026-10-12T09:36:44.498372+00:00",
+    "tool_chunk": "67b2e1",
+    "returned_tokens": 1321,
+    "exit_code": 0,
+    "display_clipping": false,
+    "actual_complete_field_reading": true
+  },
+  "result": "Complete all-field structured reading now covers all source/object records and header/tail fields; not a raw 1082-LF sequential display claim.",
+  "candidate_proof_repair": false,
+  "candidate_or_old_frozen_bytes_changed": false,
+  "author_execution_events_relabelled_as_reviewer": false,
+  "self_report_precision_edits": [
+    "IRM Latin spelling",
+    "primary returned-paper internal-version referent",
+    "positive primary parameter tending to zero notation",
+    "GCV14 own coverage explicitly uses H=(M_+^2+M_-^2)/V and its conditional mean",
+    "zero-clipping statements updated to actual one recovered self-metadata display incident"
+  ],
+  "mathematical_programs": false,
+  "received_helper_execution_import_source": false,
+  "remote_writes": false
+}

@@ -1,0 +1,482 @@
+{
+  "kind": "GCV whole-candidate formula, unnumbered-body and request coverage",
+  "reviewer": "/root/main_frontier_audit",
+  "created_utc": "2026-10-12T09:28:49.755192+00:00",
+  "main_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/curie-weiss-gaussian-field-and-colored-variance-gap.md",
+  "main_sha256": "92dbc0c1068422b86f88f540e52ef34f979054deddf0e798526b896ec59272b2",
+  "complete_main_LF": 236,
+  "formula_count": 22,
+  "formula_records": [
+    {
+      "formula": "GCV1",
+      "main_LF_range": [
+        10,
+        14
+      ],
+      "complete_display": "\\[\n \\varepsilon_n\\longrightarrow0,\\qquad n\\varepsilon_n^2\\longrightarrow\\infty,\n \\qquad n\\varepsilon_n^3\\longrightarrow0 .\n \\tag{GCV1}\n\\]",
+      "checked_subject": "Finite regime and explicit admissible sequence",
+      "independent_check": "The three limits are compatible; b is strictly between zero and one for the stated n. The graph/couplings/source family is finite and changing. The physical epsilon and the conditional random-graph excess are different parameters.",
+      "review_sections": "2, 6",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV2",
+      "main_LF_range": [
+        16,
+        21
+      ],
+      "complete_display": "\\[\n M_n/\\sqrt{V_n}\\Rightarrow N(0,1)\\text{ with every fixed moment},\\qquad\n \\delta_n\\to0,\\qquad \\operatorname{Var}_{\\mu_n}m_n\\to0,\n \\qquad \\upsilon_n:=\\operatorname{Var}_{\\mathcal B_n}\\rho_n\\to1 .\n \\tag{GCV2}\n\\]",
+      "checked_subject": "Full announced result",
+      "independent_check": "All four limits follow from the direct Gaussian proof, the common-density domain argument and the two-component fourth-mass saturation. Every fixed moment is justified separately. No critical-Z3 or selected-response conclusion is added.",
+      "review_sections": "4–9",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV3",
+      "main_LF_range": [
+        29,
+        33
+      ],
+      "complete_display": "\\[\n \\delta=\\frac{3V^2-\\langle M_w^4\\rangle}{2V^2},\\qquad\n \\pi(a,b)=\\frac{w_aw_bG_{ab}}V .\n \\tag{GCV3}\n\\]",
+      "checked_subject": "Deficit and both complete priors",
+      "independent_check": "The factor 2 in delta and actual finite V are retained. Ordered pi sums to one, repeated labels remain, and the second independent target prior is integrated only in the stated unselected marginal.",
+      "review_sections": "2",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV4",
+      "main_LF_range": [
+        39,
+        44
+      ],
+      "complete_display": "\\[\n P_{\\mathcal B}(e\\in\\Omega\\mid\\sigma^1,\\sigma^2)\n =(1-e^{-4J_e})\\,\n 1_{\\{\\sigma^1_u=\\sigma^1_v,\\ \\sigma^2_u=\\sigma^2_v\\}} .\n \\tag{GCV4}\n\\]",
+      "checked_subject": "Conditional base edges",
+      "independent_check": "The actual CFK Edwards–Sokal extension conditional on both replicas gives independent edges within each physical type at 1-exp(-4J). It is not the original augmentation coin 1-exp(-2J), and is not asserted under source bias.",
+      "review_sections": "2",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV5",
+      "main_LF_range": [
+        48,
+        55
+      ],
+      "complete_display": "\\[\n \\overline P_{q,\\Omega}=\\rho\\,\\mathcal B,\\qquad\n \\overline P_q=m\\,\\mu,\\quad m=E_{\\mathcal B}[H\\mid q]=E_{\\mathcal B}[\\rho\\mid q],\n \\qquad\n \\overline P_{\\sigma^1,\\sigma^2}=h_w\\eta,\\quad\n h_w=E_{\\mathcal B}[\\rho\\mid\\sigma^1,\\sigma^2].\n \\tag{GCV5}\n\\]",
+      "checked_subject": "Exact hidden-source output laws",
+      "independent_check": "Fixed-pair source correlation cancels with the actual generating prior. rho, m and h are output-field conditional projections on their stated base measures, not densities on the whole integer record. General h is not H.",
+      "review_sections": "2",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV6",
+      "main_LF_range": [
+        61,
+        67
+      ],
+      "complete_display": "\\[\n E\\rho=Em=EH=1,\\qquad\n EH^2=2-\\delta,\\qquad\n 0\\le\\operatorname{Var}m\\le\\upsilon\\le1-\\delta,\n \\qquad E\\rho^k\\le k!,\\quad Em^k\\le k!\\quad(k\\in\\mathbb N,\\ k\\ge1).\n \\tag{GCV6}\n\\]",
+      "checked_subject": "Full-field factorial moments",
+      "independent_check": "Both conditional replica second moments equal the same component-square sum; unconditional physical replicas are independent. Conditional Jensen/Wick therefore gives EH2=2-delta, the full variance chain and k!, including k=1 and (-1)!!=1.",
+      "review_sections": "3",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV7",
+      "main_LF_range": [
+        69,
+        74
+      ],
+      "complete_display": "\\[\n \\frac{\\langle M_w^4\\rangle}{V^2}=3E\\rho^2-2ET_4,\\qquad\n ET_4=\\frac32\\upsilon+\\delta\\le\\frac32-\\frac\\delta2,\n \\qquad E(H-\\rho)^2=1-\\delta-\\upsilon .\n \\tag{GCV7}\n\\]",
+      "checked_subject": "Fourth-sign identity and projection residual",
+      "independent_check": "Repeated-component terms in the three pairings are corrected by subtracting two fourth masses. Exact deficit substitution gives ET4=3upsilon/2+delta. E(Hrho)=Erho2 gives the residual and the finite upper bound.",
+      "review_sections": "3",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV8",
+      "main_LF_range": [
+        80,
+        85
+      ],
+      "complete_display": "\\[\n e^{bM^2/(2n)}\n =\\sqrt{\\frac{n}{2\\pi b}}\\int_{\\mathbb R}\n       e^{-ny^2/(2b)+yM}\\,dy .\n \\tag{GCV8}\n\\]",
+      "checked_subject": "Exact Gaussian integral",
+      "independent_check": "The complete-graph interaction is b M2/(2n)-b/2. Completing the square verifies the prefactor. The introduced Y disintegrates the same physical law rather than changing currents.",
+      "review_sections": "4",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV9",
+      "main_LF_range": [
+        89,
+        95
+      ],
+      "complete_display": "\\[\n -\\frac{z^2}{2}\n +n\\left[\\log\\cosh\\!\\left(z\\sqrt{\\frac b{n\\varepsilon}}\\right)\n          -\\frac{bz^2}{2n\\varepsilon}\\right]\n \\le-\\frac{z^2}{2} .\n \\tag{GCV9}\n\\]",
+      "checked_subject": "Latent normalization and all moments",
+      "independent_check": "The change of variable gives the displayed exponent exactly. log cosh <= u2/2 dominates the density; the fixed-z remainder tends to zero from n epsilon2 -> infinity. The normalizer stays positive and all polynomial moments are dominated.",
+      "review_sections": "4",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV10",
+      "main_LF_range": [
+        99,
+        106
+      ],
+      "complete_display": "\\[\n \\left\\|\\sqrt{\\frac\\varepsilon n}(M-n\\tanh Y)\\right\\|_p\n       \\le C_p\\sqrt\\varepsilon,\\qquad\n \\left\\|\\sqrt{n\\varepsilon}(\\tanh Y-Y)\\right\\|_p\n       \\le\\frac{C_p}{n\\varepsilon},\\qquad\n \\sqrt{n\\varepsilon}\\,Y=\\sqrt b\\,Z .\n \\tag{GCV10}\n\\]",
+      "checked_subject": "Both Lp approximation errors",
+      "independent_check": "Conditional centered-spin log-mgf curvature <=1 gives Cp sqrt(n). Integrating tanh2<=y2 gives the cubic difference. The two normalized errors are Cp sqrt(epsilon) and Cp/(n epsilon); both vanish under the stated first two conditions.",
+      "review_sections": "4",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV11",
+      "main_LF_range": [
+        108,
+        113
+      ],
+      "complete_display": "\\[\n V_n\\sim n/\\varepsilon_n,\\qquad\n \\langle M_n^4\\rangle\\sim3(n/\\varepsilon_n)^2,\n \\qquad \\delta_n\\longrightarrow0 .\n \\tag{GCV11}\n\\]",
+      "checked_subject": "Actual V, fourth moment and deficit",
+      "independent_check": "Moment convergence at orders two/four gives V~n/epsilon and fourth moment~3(n/epsilon)^2, hence delta->0 and replacement by the true sqrt(V). The proof works for arbitrary deterministic admissible subsequences.",
+      "review_sections": "4",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV12",
+      "main_LF_range": [
+        119,
+        125
+      ],
+      "complete_display": "\\[\n E Q_n^2=n+n(n-1)g_n^2\n         =n+\\frac{(V_n-n)^2}{n(n-1)},\\qquad\n \\frac{Q_n}{n\\varepsilon_n}\\longrightarrow0\\text{ in }L^2,\n \\qquad \\frac{Q_n}{\\sqrt{n/\\varepsilon_n}}\\longrightarrow0\\text{ in }L^2.\n \\tag{GCV12}\n\\]",
+      "checked_subject": "Overlap second moment and scales",
+      "independent_check": "The n diagonal terms are kept. Off-diagonal correlation is (V-n)/(n(n-1)); replica independence squares it. Both stated squared scale estimates vanish with the first two limits.",
+      "review_sections": "5",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV13",
+      "main_LF_range": [
+        129,
+        134
+      ],
+      "complete_display": "\\[\n n_\\pm=(n\\pm Q_n)/2,\\qquad\n b_\\pm=2b_nn_\\pm/n=b_n(1\\pm Q_n/n),\\qquad\n \\varepsilon_\\pm=1-b_\\pm=\\varepsilon_n\\mp b_nQ_n/n .\n \\tag{GCV13}\n\\]",
+      "checked_subject": "Conditional q-domain parameters",
+      "independent_check": "The doubled interaction only lives on equal-q edges. Domain sizes and effective b,epsilon have the exact factors of two and signs. Rare supercritical and empty domains are not assumed subcritical.",
+      "review_sections": "5",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV14",
+      "main_LF_range": [
+        136,
+        139
+      ],
+      "complete_display": "\\[\n m_n(q)=\\frac{V(n_+,b_+)+V(n_-,b_-)}{V_n}.\n \\tag{GCV14}\n\\]",
+      "checked_subject": "Common-density formula and convergence",
+      "independent_check": "H=(M_+^2+M_-^2)/V removes the domain cross term exactly; its conditional mean is the sum of the two domain variances divided by original V. The deterministic good event permits uniform sequential Gaussian approximation; Em^3<=6 pays the exceptional set and L2 convergence.",
+      "review_sections": "5",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV15",
+      "main_LF_range": [
+        147,
+        150
+      ],
+      "complete_display": "\\[\n N_{st}=\\frac{n+sM_1+tM_2+stQ_n}{4}\n \\tag{GCV15}\n\\]",
+      "checked_subject": "Four actual physical type counts",
+      "independent_check": "The indicator expansion gives n+sM1+tM2+stQ divided by four, with original unweighted replica magnetizations. Their induced graphs follow from GCV4 and are disjoint independent-edge graphs conditional on the full spins.",
+      "review_sections": "6",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV16",
+      "main_LF_range": [
+        152,
+        158
+      ],
+      "complete_display": "\\[\n \\kappa_{st}:=N_{st}p_n-1\n =-\\varepsilon_n+\\frac{b_n}{n}(sM_1+tM_2+stQ_n)+O(n^{-1}),\n \\qquad \\frac{\\kappa_{st}}{a_n}\n       =sZ_{1,n}+tZ_{2,n}+o_P(1).\n \\tag{GCV16}\n\\]",
+      "checked_subject": "Uniform excess expansion",
+      "independent_check": "N<=n makes the Bernoulli expansion error O(1/n) uniform. Epsilon/a=sqrt(n epsilon^3), Q/(na) and 1/(na) vanish. Tight normalized magnetizations also remove the b-1 coefficient error.",
+      "review_sections": "6",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV17",
+      "main_LF_range": [
+        162,
+        166
+      ],
+      "complete_display": "\\[\n N_{st}\\kappa_{st}^3\\ \\ge\\ c_\\eta n a_n^3\n       =\\frac{c_\\eta}{\\sqrt{n\\varepsilon_n^3}}\\longrightarrow\\infty .\n \\tag{GCV17}\n\\]",
+      "checked_subject": "Primary admissibility under compact restrictions",
+      "independent_check": "Away from the two zero lines the positive excess is bounded below by c_eta a, sizes are n/4 asymptotically, and N kappa^3 >= c_eta/sqrt(n epsilon^3) -> infinity. Kappa->0 and positive. This is the primary's parameter, not epsilon.",
+      "review_sections": "6",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV18",
+      "main_LF_range": [
+        168,
+        172
+      ],
+      "complete_display": "\\[\n (1-o(1))\\,\\frac{|M_1+M_2|}{2},\\qquad\n (1-o(1))\\,\\frac{|M_1-M_2|}{2},\n \\tag{GCV18}\n\\]",
+      "checked_subject": "Two distinct genuine large components",
+      "independent_check": "One opposite type per q-color is positive-excess. The primary is uniform by contradiction along deterministic admissible sizes/excesses. Its 2N kappa converts to half the absolute magnetization sum/difference. Distinct colors ensure distinct components.",
+      "review_sections": "6",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV19",
+      "main_LF_range": [
+        176,
+        181
+      ],
+      "complete_display": "\\[\n \\liminf_n ET_{4,n}\n \\ge\\frac1{16}E[(Z_1+Z_2)^4+(Z_1-Z_2)^4]\n =\\frac{24}{16}=\\frac32 .\n \\tag{GCV19}\n\\]",
+      "checked_subject": "Positive truncation and exact saturation",
+      "independent_check": "With cutoff/tolerance fixed, the bounded truncated conditional failures vanish. The factor is 1/16 after original V normalization. Independent Gaussian sum/difference fourth moments total 24. Remove cutoffs only after n limit and combine with the exact finite upper identity, without a remainder-cluster moment theorem.",
+      "review_sections": "7",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV20",
+      "main_LF_range": [
+        187,
+        193
+      ],
+      "complete_display": "\\[\n E(H_n-\\rho_n)^2\\to0,\\qquad\n E\\operatorname{Var}(\\rho_n\\mid q)\n       =\\upsilon_n-\\operatorname{Var}m_n\\to1,\n \\qquad E_{\\eta_n}(h_n-H_n)^2\\le E(H_n-\\rho_n)^2\\to0 .\n \\tag{GCV20}\n\\]",
+      "checked_subject": "Projection limits and nonnested fields",
+      "independent_check": "The residual equality and conditional variance decomposition are exact. h-H=E[rho-H | physical spins] is valid although the physical and full colored fields are not nested. Conditional Jensen pays the physical L2 gap.",
+      "review_sections": "8",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV21",
+      "main_LF_range": [
+        197,
+        205
+      ],
+      "complete_display": "\\[\n \\begin{array}{c|c|c}\n \\text{output and reference}&\\chi^2&\\text{total variation}\\\\ \\hline\n m_n\\mu_n\\text{ versus }\\mu_n&\\operatorname{Var}m_n\\to0&\\to0\\\\\n \\rho_n\\mathcal B_n\\text{ versus }\\mathcal B_n&\\upsilon_n\\to1&\\to e^{-1}\\\\\n h_n\\eta_n\\text{ versus }\\eta_n&\\operatorname{Var}h_n\\to1&\\to e^{-1}\n \\end{array}\n \\tag{GCV21}\n\\]",
+      "checked_subject": "Three distances and source-biased pair limit",
+      "independent_check": "Densities have mean one; chi-square is the listed variance. Weak convergence plus uniform next moments pays absolute deviations and higher moments; TV is half L1 and the exponential absolute deviation is 2/e. Physical source weak convergence uses bounded tests, the h-H L1 gap and quadratic-weight UI.",
+      "review_sections": "8",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    },
+    {
+      "formula": "GCV22",
+      "main_LF_range": [
+        213,
+        219
+      ],
+      "complete_display": "\\[\n (1-r_n)^2V_n\\le V_n^w\\le V_n,\\qquad\n (1-r_n)^2\\rho_n\\le\\rho_n^w\\le(1-r_n)^{-2}\\rho_n,\n \\qquad\n \\|H_n^w-H_n\\|_2+\\|m_n^w-m_n\\|_2=O(r_n).\n \\tag{GCV22}\n\\]",
+      "checked_subject": "Flat nonnegative source and exact Gaussian restriction",
+      "independent_check": "Nonnegative correlations and componentwise masses give both ratio bounds. The nonnegative difference source has variance <=r^2 V, so Wick controls the square differences in L2 and higher fixed moments. The r=0 case is exact. Gaussian minimum and R=L^2 substitution are correct, with both new priors/normalizers retained.",
+      "review_sections": "9",
+      "status": "verified within stated scope",
+      "mandatory_issue": null
+    }
+  ],
+  "complete_contiguous_body_groups": [
+    {
+      "main_LF_range": [
+        1,
+        24
+      ],
+      "subject": "Title, result, common regime, fixed moments and finite/original-model boundary",
+      "checked_unnumbered_arguments": "The promised result and all qualifications match the later proofs; no universal original critical statement is inferred.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        25,
+        56
+      ],
+      "subject": "Exact two priors, original integers, base kernel and output laws",
+      "checked_unnumbered_arguments": "All unnumbered law identifications, repeated-label and zero-source cases, two edge parameters and h-versus-H distinction were checked.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        57,
+        75
+      ],
+      "subject": "Both replica budgets and four-sign proof",
+      "checked_unnumbered_arguments": "Full-field rather than coarse-field conditioning is verified before Jensen. Pairing multiplicities and the projection remainder are exact.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        76,
+        114
+      ],
+      "subject": "Auxiliary Gaussian proof and deterministic sequential formulation",
+      "checked_unnumbered_arguments": "Hamiltonian constant, latent normalization, dominance, all fixed moments, log-mgf bound, tanh inequality and vanishing errors were checked.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        115,
+        140
+      ],
+      "subject": "Overlap scales and common-density convergence",
+      "checked_unnumbered_arguments": "Every diagonal, random-domain normalization, rare-domain exclusion, deterministic-subsequence uniformity and UI step was checked.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        141,
+        173
+      ],
+      "subject": "Primary scope and true conditional random graphs",
+      "checked_unnumbered_arguments": "The exact four-type construction, compact restrictions, deterministic uniformity, two colors and lower-component estimates were checked using the personally prepared primary.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        174,
+        182
+      ],
+      "subject": "Nonnegative fourth-mass integration and saturation",
+      "checked_unnumbered_arguments": "Limit/tolerance/cutoff order, weak-limit justification, Gaussian constants and the finite upper identity complete the moment argument.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        183,
+        208
+      ],
+      "subject": "Conditional gap, source densities, all moments, chi-square, TV and universal obstruction",
+      "checked_unnumbered_arguments": "All unnumbered exponential/source-pair arguments and the claimed universal comparisons were checked; no chosen latent/source law or wrong disintegration is used.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        209,
+        222
+      ],
+      "subject": "Uniform flatness and finite exact Gaussian example",
+      "checked_unnumbered_arguments": "Difference-source Wick estimates, higher even orders, zero r, actual normalization/priors and finite embedding boundary were checked.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        223,
+        230
+      ],
+      "subject": "Research consequence and unpaid original interfaces",
+      "checked_unnumbered_arguments": "WPV is motivation, EIV discussion and four-mark exploration are context. No selected J, native surplus, critical fixed-sector limit or all-real radius claim is imported.",
+      "status": "verified or explicitly context-only within stated scope"
+    },
+    {
+      "main_LF_range": [
+        231,
+        236
+      ],
+      "subject": "Contribution, source status, analytic execution and original OPEN status",
+      "checked_unnumbered_arguments": "Attribution distinguishes existing kernel/budgets, classical integral, primary theorem and selected new application. Bounded deduplication is not global novelty.",
+      "status": "verified or explicitly context-only within stated scope"
+    }
+  ],
+  "body_group_count": 11,
+  "body_union": "1–236 with no gaps or overlaps",
+  "complete_request_count": 10,
+  "request_records": [
+    {
+      "request": 1,
+      "request_LF": 5,
+      "complete_request": "1. **Exact model and quantifiers.** Check the finite complete graph, positive couplings and parameter regime in GCV1, its explicit sequence, the original finite normalization and both full independent ordered priors, repeated physical marks, actual sourced-plus-vacuum factorial currents, and the distinction from the prescribed critical nearest-neighbor Z³ all-real-radius problem.",
+      "independent_response": "Complete finite model, changing couplings, full priors, all repeats and original critical quantifier exclusions are covered in review sections 1–2 and 10.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 2,
+      "request_LF": 7,
+      "complete_request": "2. **Unchanged graphical joint.** Check GCV3–5 against complete CFK/CCS/SSG sources and their reviews. Verify both different edge parameters, the base Edwards–Sokal disintegration conditional on complete physical spins, independence within the four types, all retained components and marks, the hidden-source outputs, and why the physical density is h rather than H at a general finite graph.",
+      "independent_response": "Exact CFK/CCS/SSG graphical laws were independently matched and analytically checked in sections 2–3; no h=H identity is assumed.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 3,
+      "request_LF": 9,
+      "complete_request": "3. **Fields and old moment budgets.** Verify the precise sigma fields and both replica symmetries in GCV6–7, the factorial moment ceilings, every repeated-index term in the four-sign expansion, the exact T4 identity and projection remainder, and the credited BFV/CCS status. Do not accept the needed upper ceiling just because a source has a PASS label.",
+      "independent_response": "Full-field replica symmetry, k! moments, diagonal/sign-pair multiplicities and exact residual are checked in section 3 from proofs, not old verdict labels.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 4,
+      "request_LF": 11,
+      "complete_request": "4. **Direct physical Gaussian limit.** Check all of GCV8–11, including the constant in the auxiliary Gaussian integral, the latent normalization, pointwise and dominated limits, all fixed absolute moments, the centered-spin log-mgf bound, both Lp errors and their vanishing conditions. Check the deterministic sequential formulation used later.",
+      "independent_response": "All Gaussian-integral constants, absolute moments, centered-spin and tanh errors, and deterministic sequential quantifiers are checked in section 4.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 5,
+      "request_LF": 13,
+      "complete_request": "5. **Smaller common field.** Check the exact overlap second moment, its diagonal terms and both scales in GCV12; the two domain parameters and normalization in GCV13–14; the high-probability event; uniformity by a violating deterministic subsequence; and uniform integrability. Empty and rare supercritical domains must not be included in an unjustified subcritical approximation.",
+      "independent_response": "Exact overlap, both scales, domain parameters, uniform good-set application, rare domains and UI are checked in section 5.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 6,
+      "request_LF": 15,
+      "complete_request": "6. **Primary and conditional random graphs.** Independently read the actual primary theorem and complete required proof, with its recorded version-access limitation. Verify GCV15–17, all four type counts, actual edge probabilities, error scales, compact exclusions and excess-size conditions. Explain the sequential argument for conditional uniformity and why no critical-window theorem or snippet is substituted.",
+      "independent_response": "The independently prepared complete primary proof is reused exactly. Conditional type laws and every excess assumption, with uniform sequential application, are checked in section 6.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 7,
+      "request_LF": 17,
+      "complete_request": "7. **Fourth-mass saturation.** Check both distinct q-colored components in GCV18, the factor one-half in their sizes and one-sixteenth in GCV19, the original V normalization, order of cutoff/tolerance/limit passages, the Gaussian fourth moments and the old finite upper identity. There is no adopted remainder-component moment theorem.",
+      "independent_response": "Two genuine distinct q-colored components, all numerical factors, old normalization, positive cutoffs and saturation are checked in section 7.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 8,
+      "request_LF": 19,
+      "complete_request": "8. **Actual source output.** Verify every projection, law, moment, chi-square and total-variation assertion in GCV20–21 and all surrounding unnumbered arguments, including the exponential limit and physical source-biased magnetization-pair limit. Keep source, base and coloring-only disintegrations distinct; confirm that no new latent joint or completed selector is chosen.",
+      "independent_response": "Each projection, density, exponential law, fixed moment, chi-square/TV and physical source-pair consequence is checked in section 8; no completed selector is constructed.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 9,
+      "request_LF": 21,
+      "complete_request": "9. **Exact Gaussian restriction and original boundary.** Verify GCV22 and its higher-moment extension, the nonnegative difference-source estimate, zero-error case, exact source priors and normalizers on the embedded complete graphs. Check each explicit exclusion concerning full critical Gaussian support, all-real R, j, mass/density costs, p, alpha, native prediction and the original theorem.",
+      "independent_response": "GCV22, all fixed-moment and r=0 cases, exact Gaussian restrictions, genuine priors and all original-model nonconclusions are checked in sections 9–10.",
+      "status": "complete within stated scope"
+    },
+    {
+      "request": 10,
+      "request_LF": 23,
+      "complete_request": "10. **Whole-candidate scope and provenance.** Read every remaining line, all source identities and claimed read domains, the bounded deduplication, formation chronology, author contributions, failed/recovered operations and freeze metadata. Check the universal comparisons actually refuted and the model-specific step still unpaid. Return a complete coverage map and a scoped verdict with every mandatory issue, blocker or unresolved objection, including attribution or execution issues; do not preassign PASS.",
+      "independent_response": "Full main/provenance/execution/new metadata and all 50 object scopes are accounted for. Source and author-side histories are not inherited checks. No mandatory issue, blocker, unresolved objection or repair was found.",
+      "status": "complete within stated scope"
+    }
+  ],
+  "candidate_repairs": [],
+  "mandatory_issues": [],
+  "blockers": [],
+  "unresolved_mathematical_objections": [],
+  "verdict": "PASS within stated scope",
+  "independent_GCV_votes": 1,
+  "not_a_vote_for_ancestors": true,
+  "original_problem": "OPEN",
+  "execution_boundary": "Formula/range parsing and JSON writing are document metadata only; all mathematical checks were analytic; no received helper or math program executed."
+}

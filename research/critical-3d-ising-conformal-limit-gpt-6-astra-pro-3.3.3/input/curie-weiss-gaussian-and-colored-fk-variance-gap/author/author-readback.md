@@ -1,0 +1,11 @@
+# GCV-v1 final author readback
+
+Actor: /root/selected_spin_route, proof author and no independent reviewer. Before freeze I actually read the complete final 236-LF main in LF1–130 and 131–236, then reread LF27–79 after the last explicit nonnegative-weight, repeated-source-set and integer-moment clarifications. Every GCV1–22 display and every unnumbered proof and limit paragraph was included.
+
+I also completely read the final request23, source/role ledger55, execution29, primary record17, pure old-source locator227 and opening record. Source-identities.json was read in full, including its ten copies, four investigated-context rows, six freeze identities and all other fields. The new packet-source-verification.json346 and self-written gcv_packet_metadata.py219 were each completely displayed and read; prepare_gcv_sources.py was likewise completely read. No received helper was executed or imported.
+
+The final analytic check covered both original priors and repeats, exact base versus source conditioning, both edge parameters, Gaussian-integral moment errors, overlap scales and rare domains, conditional random-graph uniformity, positive fourth-mass truncation, source-output projections and exact restricted-Gaussian stability. The primary theorem is the only new external adopted input, with its successful body reading and inaccessible versioned URLs disclosed. No mathematical program was used.
+
+Fresh source metadata at 08:41:41.058628 UTC checked 22 direct old members, ten exact source copies and six old freeze identities with zero differences. This does not inherit a traversal of old descendants. The separate final freeze and post-freeze check will bind the actual current bytes and exact file set; no future successful check is asserted as already executed here.
+
+The new EIV independent review is formally offered but still unopened at this readback. Its eventual actual author acceptance will be later and separate. GCV has zero independent verdicts/votes; root supplied coordination and scope requests, not new GCV proofs. All previous freezes remain unchanged. The finite calibration supplies no original critical fixed-mass J payment or solution of the prescribed Z³ problem, which remains OPEN.

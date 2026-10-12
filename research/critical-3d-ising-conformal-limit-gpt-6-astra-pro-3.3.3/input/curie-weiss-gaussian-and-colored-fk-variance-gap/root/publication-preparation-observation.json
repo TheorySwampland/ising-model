@@ -1,0 +1,334 @@
+{
+  "schema": "ising-3.3.3.GCV-publication-preparation.v1",
+  "actor": "/root",
+  "observed_record_utc": "2026-10-12 10:07:15 UTC",
+  "original_problem": "OPEN",
+  "actual_main_observed": "f1c2534a665ed02c2f17a0fa83840830832c4842",
+  "actual_commit": {
+    "sha": "f1c2534a665ed02c2f17a0fa83840830832c4842",
+    "node_id": "C_kwDOUxwH_toAKGYxYzI1MzRhNjY1ZWQwMmMyZjE3YTBmYTgzODQwODMwODMyYzQ4NDI",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f1c2534a665ed02c2f17a0fa83840830832c4842",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/f1c2534a665ed02c2f17a0fa83840830832c4842",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T09:48:49Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T09:48:49Z"
+    },
+    "tree": {
+      "sha": "179560afd7daf994ee794d18de85e3775fa3c909",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/179560afd7daf994ee794d18de85e3775fa3c909"
+    },
+    "message": "research(ising-3.3.9): reduce first-zero cones to vertex blocks and certify star tensors\n\nRecord exact normalized and raw residuals under single-vertex sums, prove the converse block necessity, and identify leaf strictness failures without weakening the nonnegative cone. Adopt the all-order nonuniform star tensor formula with complete nonauthor review. Archive bounded counterexample scouting as exploratory code only. Preserve original-source attribution, all sibling units, and the unresolved original 3D conformal-limit target.",
+    "parents": [
+      {
+        "sha": "2c2a32be776f7cb38c61e952ee1667ad3d2983d3",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/2c2a32be776f7cb38c61e952ee1667ad3d2983d3",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/2c2a32be776f7cb38c61e952ee1667ad3d2983d3"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "actual_root_tree": {
+    "sha": "179560afd7daf994ee794d18de85e3775fa3c909",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/179560afd7daf994ee794d18de85e3775fa3c909",
+    "tree": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+        "size": 47,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+      },
+      {
+        "path": "AGENTS.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "size": 817,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      {
+        "path": "AGENTS2.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+        "size": 427,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+      },
+      {
+        "path": "research",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "cad25f5301471d82d302a4f9728b35674e6d2ebf",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/cad25f5301471d82d302a4f9728b35674e6d2ebf"
+      },
+      {
+        "path": "sidecar",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+      },
+      {
+        "path": "template",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+      },
+      {
+        "path": "workflow",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+      }
+    ],
+    "truncated": false
+  },
+  "actual_research_tree": {
+    "sha": "cad25f5301471d82d302a4f9728b35674e6d2ebf",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/cad25f5301471d82d302a4f9728b35674e6d2ebf",
+    "tree": [
+      {
+        "path": ".gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+        "size": 1,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-defect",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d4247ed9b18560f4fd4a34fd3cf2b23430ff89d1",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/d4247ed9b18560f4fd4a34fd3cf2b23430ff89d1"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "294b460e6a93031f77fc8ca1508c8cf018e17438",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/294b460e6a93031f77fc8ca1508c8cf018e17438"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "67be4c50ebab24889c0404aa76f9ae039113a916",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/67be4c50ebab24889c0404aa76f9ae039113a916"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4d0d797f51d19873a49f1d5af8d90f6ed4d26c5f",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/4d0d797f51d19873a49f1d5af8d90f6ed4d26c5f"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "88597f8aadb82b6b0b7b7705ccb8c33ed5402eeb",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/88597f8aadb82b6b0b7b7705ccb8c33ed5402eeb"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "56788e2da11e48cdd9c1a7aff5082cdfd5cefcbd",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/56788e2da11e48cdd9c1a7aff5082cdfd5cefcbd"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b1f06e0e27d17d958ede7993356122f1b10a198"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "39d8dde8c0c45767bc361b6d91bea4460611abc6",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/39d8dde8c0c45767bc361b6d91bea4460611abc6"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "645d81108f0f998a827483b65b0f25fb221164fe",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/645d81108f0f998a827483b65b0f25fb221164fe"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e87d672b6c6998c41b15c3ebee9b829207fc0b84",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e87d672b6c6998c41b15c3ebee9b829207fc0b84"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+      }
+    ],
+    "truncated": false
+  },
+  "actual_own_top": {
+    "sha": "67be4c50ebab24889c0404aa76f9ae039113a916",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/67be4c50ebab24889c0404aa76f9ae039113a916",
+    "tree": [
+      {
+        "path": "ENTRY.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "924cd33a3af6a82d0a8d4f661042ef41c4d6d095",
+        "size": 177828,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/924cd33a3af6a82d0a8d4f661042ef41c4d6d095"
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a34c65c43d17e53c1557a78a8321bf3844447edc",
+        "size": 437538,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a34c65c43d17e53c1557a78a8321bf3844447edc"
+      },
+      {
+        "path": "checks",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2ca334b9afb673698582fcdbff2b88e9ad9eae1a",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2ca334b9afb673698582fcdbff2b88e9ad9eae1a"
+      },
+      {
+        "path": "code",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "23d8780a438e9691f66eb42d79ae54610d40794a",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/23d8780a438e9691f66eb42d79ae54610d40794a"
+      },
+      {
+        "path": "input",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b0f702d158df0fa69968a60b0f3e20f714ed4d22",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/b0f702d158df0fa69968a60b0f3e20f714ed4d22"
+      },
+      {
+        "path": "output",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0fdb6cfcf05793bcc88e68606669db23f3404dcf",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/0fdb6cfcf05793bcc88e68606669db23f3404dcf"
+      },
+      {
+        "path": "work",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b48cc30083c3e37542e039cb76342b914d1ab167",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/b48cc30083c3e37542e039cb76342b914d1ab167"
+      }
+    ],
+    "truncated": false
+  },
+  "own_subtree_unchanged_from_EIV_receipt": true,
+  "own_tree": "67be4c50ebab24889c0404aa76f9ae039113a916",
+  "prior_actual_receipt_commit": "a51e6fad474fc39ee548ba45a898b6b56bd3ee87",
+  "prior_complete_own_blob_leaves": 12093,
+  "prior_complete_own_tree_entries": 13926,
+  "owned_map_method": "Actual f1c2534a main commit, root179560 and research cad25 returned; exact own67be matches fully verified EIV receipt a51e6 complete derived tree of12093 blob leaves/13926 entries. All32 nominated old paths match that current complete owned map. No fresh full recursive own-tree GET or backend-stop inference.",
+  "old_external_exact_original_paths_checked": 32,
+  "new_external_identity_only_copy": "QPF author freeze a210bdc2d80133cb01efb1fef5857eacedae5593; current GCV chronology only, no child math adopted",
+  "concurrency": {
+    "current_tree_agents": [
+      "/root",
+      "/root/main_frontier_audit",
+      "/root/selected_spin_route",
+      "/root/source_response_route"
+    ],
+    "actual_all_running_last_inventory": true,
+    "old_background_fully_stopped": "UNKNOWN",
+    "unconfirmed_oct8_restart_new_work_assumed": false,
+    "old_checkout_modified": false,
+    "process_inventory_attempt": {
+      "command": "ps -eo pid,ppid,stat,comm,etime",
+      "exit_code": 1,
+      "output": "fatal library error, lookup self",
+      "conclusion": "No process inventory obtained. Old remote/backend execution state remains UNKNOWN. Published own subtree checked unchanged; isolated author/root areas do not touch old checkout."
+    }
+  },
+  "scope": {
+    "unit": "Ising 3.3.3",
+    "peer_units_equal_and_read_only": 13,
+    "peer_mathematics_adopted_from_new_commit_titles": false,
+    "new_proof_author": "/root/selected_spin_route",
+    "complete_nonauthor_reviewer": "/root/main_frontier_audit",
+    "root_new_proof_or_votes": 0
+  },
+  "current_staging_preparation_incidents": {
+    "navigation_failure": {
+      "command": "rg --files oct11-root-continuation plb-tools oct12-eiv-publication-v1",
+      "exit_code": 2,
+      "cause": "incorrect top-level plb-tools locator",
+      "recovery": "exact oct11-root-continuation/plb-tools files read successfully",
+      "scope": "navigation only"
+    },
+    "metadata_display": [
+      {
+        "kind": "metadata clipping",
+        "original_tokens": 9033,
+        "budget": 7300,
+        "scope": "all-candidate-map metadata projection",
+        "recovery": "full615-LF JSON retrieved without displaying its large repeated identity body, parsed; every33 original-to-destination relation displayed completely in compact projection and32 old leaves independently checked. No fresh fullhuman sequential615-line claim."
+      }
+    ],
+    "process_failure_scope": "read-only process inventory unavailable; no stopped-state inference",
+    "mutations_so_far": 0
+  },
+  "publication_contract": {
+    "fresh_actual_parent_before_tree_and_commit": true,
+    "nonforce_expected_sha": true,
+    "only_own_additions_and_three_reversible_navigation_insertions": true,
+    "all_other_old_owned_blobs_and_all_peer_trees_preserved": true,
+    "full_UTF8_fixed_commit_and_returned_blob_check_after_actual_publish": true,
+    "success_not_yet_recorded": true
+  }
+}

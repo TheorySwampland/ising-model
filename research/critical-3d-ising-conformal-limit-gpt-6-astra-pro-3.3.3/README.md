@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## GCV 接续：高斯磁化与完整着色 FK 方差缺口
+
+已完整接收GCV236 LF、22式、全证明、完整独审及作者接受。真实两原先验和自然kernel保持；有限完全图的高斯磁化、消失重叠方差与趋于1的完整着色方差并存，含指定源输出距离与有限Gaussian限制源稳定性。原最近邻三维几何及真实选中正响应仍待证明。单票PASS、0数学异议或候选修补；精确时序说明独立保留，原题OPEN。[报告](output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md) · [完整包](input/curie-weiss-gaussian-and-colored-fk-variance-gap/index.md)。
+
 ## EIV 接续：偶重叠方差与完整原四标记成本
 
 已完整接收EIV324 LF、26式及全部证明的独审与作者接受。原偶测试的平方成本等于完整四标记似然平方矩；全部实尺度有空间成本下界，同一H族有匹配上界及对数方差下界。同一尺度族上一致成本等价于原bubble比率有界，后者和真实选中正响应仍未支付。单票PASS，0必改/阻塞/未决/修补；原题OPEN。[报告](output/continuation-even-overlap-variance-and-original-four-mark-cost-2026-10-12.md) · [完整包](input/even-overlap-variance-and-original-four-mark-cost/index.md)。
