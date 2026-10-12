@@ -1,0 +1,243 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 21,
+  "date_utc": "2026-10-12",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/",
+  "original_problem_status": "OPEN. The exact critical free zero-field unit-nearest-neighbor Ising model on Z3 still has no proof here of a fixed c>0 and Delta_sigma in (1/2,1), a unique field law for every positive real mesh tending to zero, all real Schwartz mixed moments, non-Gaussianity, complete OS including clustering, smooth separated kernels with the normalized two-point function, and all finite-image Mobius/SCT covariance. No exact-model negation is proved.",
+  "original_problem": {
+    "path": "input/problem.md",
+    "bytes": 2354,
+    "LF": 18,
+    "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "role": "Original conjunction read completely by the author and root in this continuation; the finite-scale outside-response floor does not replace it."
+  },
+  "actors": {
+    "mathematical_author": "/root/linear_response",
+    "independent_reviewer_and_report_writer": "/root / Lacia",
+    "ledger_writer": "/root/linear_response",
+    "formation_and_independence": "The author formed the actual first-eligible one-query atom times one-edge covariance route before reporting it. Root selected this direction and required exact original laws, all-real constants, deduplication and the full PT/RT composition, but supplied or repaired no OF proof step. Root is an author of the PB antecedent, not of OF. This is one complete nonauthor OF review; ancestor reuse, author acceptance, report and ledger add no review vote.",
+    "unit_equality": "All units retain equal standing. Each adopted statement is judged by its precise hypotheses, proof and disclosed source scope. Peer units and root/shared files remain read-only."
+  },
+  "proof_packet": {
+    "label": "OF1-OF39",
+    "main": {
+      "path": "work/one-edge-response-floor-batch-21.md",
+      "bytes": 28115,
+      "LF": 655,
+      "sha256": "ba138b4f7ca0ffa543b5cd10d4d264656eb657a4d2d84fa5795bc2e19e84c0c0",
+      "git_blob": "a211bf9dd3bc9fa177686c0e5469c1515aeb6ffa"
+    },
+    "author_complete_read": "All 652 LF of the written main were read in one unclipped display. Three prefreeze clarifications were then read in their full patch: ordered pair included in the history record; positive twice-stopped denominator before normalization; almost every fixed seed and positive conditional marked-prefix mass. The final 655-LF main has no post-review changes.",
+    "review": {
+      "path": "msg/review-one-edge-response-floor-batch-21.md",
+      "bytes": 14475,
+      "LF": 256,
+      "sha256": "d0042a21fc864ad5375567acd82d895e668f9ec61fe0f6925bce9c17c852aafa",
+      "git_blob": "de74b8ae20faf2325da93c169d1273c4a839ea13"
+    },
+    "reviewer_complete_read": "Root read all frozen main LF1-330 and LF331-655 in complete consecutive displays, and all 155 LF of the historical author handoff. The review covers every OF1-OF39 equation, unnumbered argument, model, source, infinite limit, seed average, original probability factor and both stopping rules.",
+    "verdict": "PASS; mandatory changes 0; one complete independent nonauthor review; no proof repair or post-review main edit.",
+    "historical_handoff": {
+      "path_at_read": "msg/formation-one-edge-response-batch-21.md",
+      "bytes": 10386,
+      "LF": 155,
+      "sha256": "2300f90fbe2f4c0bbcaef5bf1b5e52b928142edf0fa39eaea493b0aea05c36a5",
+      "git_blob": "8d9fe392f9234e69e2fc469d4263fd9b8dd0691f",
+      "scope": "Exact initial 155-LF object read by the reviewer before the acceptance existed. Rechecked as the unchanged first 155 LF of the final formation; the later receipt is not retroactively attributed to that initial read."
+    },
+    "final_formation_and_acceptance": {
+      "path": "msg/formation-one-edge-response-batch-21.md",
+      "bytes": 12195,
+      "LF": 191,
+      "sha256": "0e6d5feacc432e328c60c131985f063691d7e298d76585eb4e771e74235af0a0",
+      "git_blob": "fb6dbb94783c79172fb407b021f4ff283bbee40c"
+    },
+    "author_acceptance": "The author read the entire 256-LF / 14,475-byte review in one unclipped display, accepted all its checks and restricted conclusion, and freshly verified the unchanged main. Section 6 appends the acceptance. Root later read all of Section 6 and verified the historical prefix identity. There is no unresolved requested correction.",
+    "historical_headers": "The main and initial formation retain their formation-time pending wording. The complete review and final formation Section 6 record the later PASS and acceptance without changing the proof object.",
+    "paid_results": [
+      "For the original ordered source-pair/history law nu(x,y,h)=w_x w_y G(x,y) pi_(x to y)(h)/V, y(x) is the first eligible neighbor in the original empty-prefix directed-neighbor order. Its one odd query immediately reaches the target, K={e_x}, and nu(x,y(x),h_x)=t w_x w_y/[V(1+t G^{e_x}(x,y))]. Every other original history still retains its zero queries. Different ordered records are disjoint even if their undirected edges coincide.",
+      "For the actual clipped outside marginal versus fresh one-edge deletion, D_e=1+t I_e and R_e=t Cov_{phi^e}(S^e,I_e)/(1+t g_e). FK association retains the two ordered endpoint source terms. The three-edge detour and five closed edges yield R_e >= 2t^4(1-p)^5 w_u w_v/(1+t), hence actual-history averaged R >= c_beta sum_x(w_x w_y(x))^2/V, c_beta=2t^5(1-p)^5/(1+t)^2.",
+      "For the original Gaussian g_N=exp(-|x|^2/N^2), w_N=g_N/A_N and V_N=1 at every real N>=4, the explicit central box gives R_N >= c_beta exp(-11/8) N^3/(64 A_N^4). The adopted full original critical density and an explicit Poisson/radial integral give A_N^2<=C_A N^5 and c_* N^(-7)<=R_N<=1, with fixed c_*>0.",
+      "PT gives actual first-cut loss at most min{1,sqrt(2)(R+4)exp(-R/4)}. Dividing by the proved positive denominator gives vanishing relative loss for exactly R=C log N, C>28. R_N(alpha)=56 log N+8 log[8 sqrt(2)/(alpha c_*)] gives retained response at least (1-alpha)R_N>0 for every real N>=4.",
+      "The full marked-stage density is q_j/R_N with respect to the original nu_N times independent seed law rho times original phi_c times counting measure. The first stopped law is exactly this full law conditioned on the retained marked-stage event; its sup-event total variation loss equals the lost response fraction.",
+      "RT with u_delta=2 log(4/delta) pays the cumulative-response second cutoff. The twice-stopped law retains at least (1-alpha)(1-delta)R_N, has total variation at most alpha+delta-alpha delta from the full law, and has pathwise retained response at most (1+u_delta)R_N(alpha), including the last crossing increment.",
+      "There is one global response normalizer after all original source/history, seed and FK averages. Each actual upper prefix product and original prior factor is retained. For almost every fixed seed and each positive conditional marked-prefix mass, the unseen FK completion is the original conditional law; this does not identify transitions of the whole tilted process with the unweighted process."
+    ],
+    "limit_scope": "First fix finite edge/history data and a nonnegative summable source, use the bounded fixed-edge density in free critical boxes, then remove source tails using its fixed finite total mass. Gaussian N is fixed before choosing thresholds. Only afterward use Tonelli over the original atoms and averages. No moving history/source/box interchange or unproved nu moment of |K| enters.",
+    "unpaid_results": [
+      "The N^(-7) floor tends to zero. No positive macroscopic liminf, scale-independent fixed R, spatial tightness or macroscopic non-Gaussian evidence follows.",
+      "A_N is the actual variance normalization. A fixed pure-power asymptotic with the same constant required by the original problem remains unproved.",
+      "The actual history-averaged entropy in B20 is not made bounded, and the unrestricted all-early-response linear budget is not proved by OF.",
+      "The all-real-mesh unique field, all Schwartz mixed moments, non-Gaussianity, complete OS/clustering, smooth separated kernels and finite-image Mobius/SCT conjunction remain open."
+    ]
+  },
+  "peer_direct_sources": [
+    {
+      "label": "SP",
+      "unit": "Ising 3.3.10",
+      "pin": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md",
+      "git_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md",
+      "author_read": "LF1-220, including complete Sections 0-2 and SP1-SP6; Sections 1-2 reread for the exact first-query atom. No new full SP-main or SP-review read.",
+      "reviewer_read": "Fresh LF1-220, complete Sections 0-2 and SP1-SP6 with the next opening. No new full SP-main or SP-review read.",
+      "adopted": "Original neighbor order, all zero queries, source-pair kernel, proper completion and SP5 bounded fixed-history critical identity. Proper completion is a stated inherited input, not a uniform moving-pair rate."
+    },
+    {
+      "label": "MH",
+      "unit": "Ising 3.3.10",
+      "pin": "e2b23524f92a8807ac1993f75d6ca8f174e81fa8",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md",
+      "git_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md",
+      "author_read": "Complete 914-LF main. Initial LF1-182 were followed by the remainder; a clipped Section 8-9 interval was recovered by a separate continuous LF651-805 read.",
+      "reviewer_read": "Fresh complete 914-LF main in continuous LF1-340, LF341-650 and LF651-end displays. The existing full MH review is retained only as recorded in that main and was not newly read.",
+      "adopted": "Clipped original outside marginal versus genuine fresh deletion, restored-edge density and completed response, fixed finite deletion/source/fair-scan passages and original pair average. Deterministic cycle calibrations do not supply an original-history mass."
+    }
+  ],
+  "own_direct_sources": [
+    {
+      "path": "work/prefix-variance-localization-batch-16.md",
+      "bytes": 23260,
+      "LF": 512,
+      "sha256": "a54e7c34033bad2cbbf87592c8181e51eff45b2119477cfa78703b653c84d621",
+      "git_blob": "ebd2bd6e8fd74cff5d9c2991fd34e123d0f57072",
+      "label": "PT16",
+      "author_read": "Complete 512 LF read for B21; the earlier B20 LF150-275-only read is not substituted for this full read.",
+      "reviewer_read": "Complete 512 LF previously read during this continuation. Root retains its existing complete review and does not claim a new PT review vote.",
+      "adopted": "Original upper filtration, inclusive complete future response, uniform first cutoff, original history/seed average and fixed-source/fair-scan/infinite scope."
+    },
+    {
+      "path": "work/response-weighted-tightness-batch-17.md",
+      "bytes": 24794,
+      "LF": 618,
+      "sha256": "dfcb8f91cc7256f49278dc768179271b1a2ff846cd72c2d42dbbcd9ec2251552",
+      "git_blob": "041e6702be9a20609b6c8041cd173303c37f5da3",
+      "label": "RT17",
+      "author_read": "Complete 618 LF read in one unclipped display for B21.",
+      "reviewer_read": "Complete 618 LF and the corresponding complete independent review previously read during this continuation; application in OF30-OF39 checked step by step.",
+      "adopted": "Actual q, retained-first-moment bound, one global marked-law normalizer, cumulative-response stopping and the last crossing increment."
+    },
+    {
+      "path": "work/pinned-prefix-budget-batch-18.md",
+      "bytes": 32492,
+      "LF": 746,
+      "sha256": "715b95740a00417f86cb901890d257c51479cde511dc091d480289149e3c9406",
+      "git_blob": "90601621a72a9435522d2fb255ba101c73c89f33",
+      "label": "PB18",
+      "author_read": "Complete 746 LF previously read; Gaussian Section 6 and its passage reread for B21, including LF415-605.",
+      "reviewer_read": "Complete 746 LF and full nonauthor review previously read; fresh LF410-580 during the OF audit. Root is a PB coauthor, so this is not an independent PB recertification.",
+      "adopted": "PB25 source interface, PB26 full original spectral density with no omitted zero atom, PB27 Gaussian Poisson formula and the all-real Gaussian estimate."
+    },
+    {
+      "path": "work/information-response-batch-14.md",
+      "bytes": 39008,
+      "LF": 981,
+      "sha256": "1e3bc655c785cf8dce80cbfa59a1766107e28afd77699c08e61441f1a22b1d72",
+      "git_blob": "69b5a5f906a88ad84532d915b7d74522332c8b13",
+      "label": "NI14",
+      "author_read": "Complete Section 8, LF767-874, read. No fresh full 981-LF NI read claimed.",
+      "reviewer_read": "No new full NI read; the actual author scope is adopted from the full formation. The needed Gaussian estimate is rederived in OF.",
+      "adopted": "Original Gaussian/source-history interface NI55-NI60 and prior A_N^2<=C N^5 statement NI56; no entropy theorem imported."
+    },
+    {
+      "path": "work/edge-response-obstruction-batch-15.md",
+      "bytes": 17583,
+      "LF": 376,
+      "sha256": "eb200da721a319a4195ddd176f72db913e97110b028730d2803de1817f063c3d",
+      "git_blob": "b2285c43a7fa24a670aac51db2a3fc90dd300401",
+      "label": "ER15",
+      "author_read": "Complete 376-LF main read after the own-work deduplication search.",
+      "reviewer_read": "No new full ER read claimed. Its excluded endpoint-field product is not used as a lower-bound premise.",
+      "adopted": "Scope and deduplication only: local-leaf obstruction to an unrestricted full endpoint-field product. OF uses local endpoint coefficients, not that failed product."
+    }
+  ],
+  "retained_ancestor_review_records": [
+    {
+      "path": "msg/review-prefix-variance-localization-batch-16.md",
+      "bytes": 18486,
+      "LF": 380,
+      "sha256": "07a21139a824291c7b8d38bf38dfbe4c8adeb40bbbb8228f2645cfad15587f0c",
+      "git_blob": "57cc7c34f1e96e3abbd315398d183d1a215fc2f5",
+      "label": "PT complete prior review",
+      "author_read": "No new complete reading of this review is claimed; the author directly read the full PT main.",
+      "reviewer_read": "Root reports previous complete reading in this continuation, not a new vote.",
+      "role": "Retained antecedent evidence only."
+    },
+    {
+      "path": "msg/review-response-weighted-tightness-batch-17.md",
+      "bytes": 21379,
+      "LF": 435,
+      "sha256": "4519dc81da6b2fd447f04436c8a93f0e066a306698c995b83c9b9e9b21974486",
+      "git_blob": "25c2f19c071883ed7ab803f76b80c14f9e3baf46",
+      "label": "RT complete prior review",
+      "author_read": "No new complete reading of this review is claimed; the author directly read the full RT main.",
+      "reviewer_read": "Root previously read the full RT main and corresponding complete review.",
+      "role": "Retained antecedent evidence only."
+    },
+    {
+      "path": "msg/review-pinned-prefix-budget-batch-18.md",
+      "bytes": 24453,
+      "LF": 477,
+      "sha256": "a6ef50bf2d47cbd108d242024f3897509118a49fbc5a10943516fd294bf53766",
+      "git_blob": "d76bb404546af5ab469fad98cb97e3ca756232e1",
+      "label": "PB complete prior review",
+      "author_read": "No new complete reading of this review is claimed; the author directly read the full PB main.",
+      "reviewer_read": "Root previously read all 477 LF and accepted the nonauthor review while retaining its own PB-author role.",
+      "role": "Retained antecedent evidence only; no new PB review vote."
+    }
+  ],
+  "adopted_classical_and_ancestor_scope": {
+    "critical_spectrum": "The full original critical covariance density obeys rho_c(k)<=C_IR/E(k) on the Brillouin zone with no omitted zero-momentum atom. This is the explicit PB26 input with HC ancestry. Neither OF author nor reviewer newly read the full HC manuscript or a complete primary infrared proof in B21.",
+    "critical_completion": "Critical finite-cluster/proper-completion and fixed-history passages enter through the actually read SP/MH/PT statements with their stated primary ancestry. This ledger does not create a new primary theorem audit.",
+    "elementary_FK_inputs": "Finite q=2 ferromagnetic association and the one-edge conditional probabilities t and p are adopted classical inputs. The one-edge restored factor, exact source/history cancellation, local finite-energy bounds, Gaussian counting/Poisson upper calculation and marked-measure algebra are actually derived in OF.",
+    "deduplication": "The author searched all existing own work files for one-edge, single-edge, one-query, first-eligible, strictly-positive, polynomial-floor and original outside-response expressions, then read the relevant texts as listed. This is not a claim to have freshly read every own work file or surveyed the entire literature."
+  },
+  "report": {
+    "path": "output/batch-21.md",
+    "bytes": 8564,
+    "LF": 192,
+    "sha256": "aee7c5ed65fecc071b8d716d815894a8469c6590cab28f97b7936fd189ce76d8",
+    "git_blob": "b6d0ce76266f5f3e5f241c902708d03be62ca7a2",
+    "writer": "/root / Lacia",
+    "root_read": "Root first read the entire 192-LF report draft, then read the complete one-line precision patch stating that A_N has no proved fixed pure-power asymptotic with the same original constant. These reads cover all final content; a second whole-report read after the patch is not claimed.",
+    "ledger_writer_read": "The complete final 192-LF report was read in one unclipped display before this ledger was written.",
+    "additional_independent_votes": 0
+  },
+  "previous_publication_baseline": {
+    "path": "msg/publication-batch-20.json",
+    "bytes": 7551,
+    "LF": 162,
+    "sha256": "333f388da79286a9dc828ac831d89c0f6b9a12bb50b774c1de0aa58670839be1",
+    "git_blob": "d47cc7f2d84925ea62bc0395be1c5070f30b2614",
+    "commit": "5f203d389d004a3b26ee9062661041b128a9c924",
+    "actual_parent": "ab244cb6ed6e2973e39ef1ef81c6ca700219ac1c",
+    "manifest_files": 10,
+    "manifest_bytes": 171286,
+    "manifest_LF": 2372,
+    "verified_scope": "The receipt records ten exact immutable full-text and Git-blob readbacks, all thirteen peer unit trees unchanged, three concurrent ancestor commits with all 34 changed paths accounted for, no compare-file cap and no lease failure.",
+    "root_read": "Complete 162-LF receipt read by root.",
+    "ledger_writer_read": "Complete 162-LF receipt read in one unclipped display. This writer binds its actual local bytes but does not repeat remote publication verification or assert a current remote head.",
+    "relationship": "B20 is the preceding published mathematical batch. Its entropy budget is a separate result, not an OF proof premise."
+  },
+  "execution_and_mutation_scope": {
+    "new_mathematical_programs": 0,
+    "mathematical_program_invocations": 0,
+    "old_diagnostic_reruns": 0,
+    "formal_provers": 0,
+    "B20_diagnostic_accounting": "B20 remains one floating-point diagnostic program executed twice on the same 500 seeded models, first with a roundoff-sensitive ratio display and then with its corrected display filter. It was not rerun by any B21 author, reviewer, report or ledger work, and none of its output proves OF.",
+    "metadata_only": "All Python calls use uv run. They calculate document bytes, LF/control bytes, SHA256, Git blob, equation labels and JSON bindings. No diagnostic import, model enumeration, symbolic proof calculation or theorem checker is executed.",
+    "source_access": "The author and reviewer made successful readonly pinned GitHub plugin source fetches as disclosed in their formation/review. No cache reset or connection change was needed. This ledger operation uses local own-unit files and performs no new connector operation.",
+    "ledger_write_scope": "Only input/batch-21-source-ledger.json is added by this ledger task. Frozen mains, reviews, formations, reports, diagnostics, README, root/shared files and peer files are unchanged; no remote reference, commit or forum item is changed by this writer.",
+    "later_work": "B22, B23 and B24 are separate later research/review objects. None is an antecedent, missing proof step, execution count or new result of frozen OF."
+  },
+  "identity_and_publication_scope": {
+    "own_objects": "Every current own-unit object with path/bytes/LF/sha256/git_blob is freshly computed from actual UTF-8 bytes and the Git blob header. The historical 155-LF formation is checked as an exact prefix, not misrepresented as the current full file.",
+    "peer_objects": "Peer identities are the actual pinned GitHub returned objects already read within the disclosed author and reviewer scopes. Commit, full path and returned Git blob identify them; no new peer-content retrieval or expanded read scope is asserted in this ledger.",
+    "reading_boundary": "Computing an object identity is not a new proof reading. Author and reviewer scopes are separately preserved from their full formation and review, with the final report and preceding receipt read directly for this ledger.",
+    "self_and_README": "No recursive self-hash is inserted. Root will bind the final ledger and updated README in the actual publication manifest; the changing README is not a self-contained mathematical source binding here.",
+    "publication_pending": "Root handles the natural B21 publication using the freshly read actual remote-main parent, explicit own-unit manifest and expected-sha nonforced ref update, followed by immutable text/blob and external-tree verification. This ledger predeclares no B21 parent, tree, commit, ref success or complete concurrent-path count."
+  }
+}
