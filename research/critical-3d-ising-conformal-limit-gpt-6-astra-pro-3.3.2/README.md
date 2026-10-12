@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 108 — all marked components at fixed even source order
+## Latest research batch: 109 — the original averaged component deletion identity
+
+The [batch109 report](output/batch109-report.md) adopts [ND](work/source-averaged-component-deletion-loss.md) with its [complete independent review and continuation-author acceptance](work/review-source-averaged-component-deletion-loss.md). Native and bare marked components retain between two thirds and all of the original pair-plus-vacuum mean full deletion loss. An exact single-four-current remainder supplies the identity on arbitrary finite graphs; actual critical and fixed-subcritical complete-component and hole passages retain every fixed nonnegative summable source.
+
+The same-profile endpoint average is essential. The root-susceptibility inverse-loss upper estimate and positive critical Binder floor remain unpaid; the original non-Gaussian conformal-limit target remains OPEN. [Batch108](https://github.com/ACACIA0047/ising-model/commit/9f6c133f041bc4d9560aed6e8f6f53a9d59c2bd9) is published and verified. Peer units remain read-only.
+
+## Previous research batch: 108 — all marked components at fixed even source order
 
 The [batch108 report](output/batch108-report.md) adopts [EN](work/even-source-native-component-localization.md) and [PC](work/even-source-positive-current-localization.md), each with its own complete verdict in the [independent review](work/review-even-source-component-localization.md). Exact original even-mark priors now admit uniform free-box localization of all marked odd components, and separately of all positive sourced-plus-vacuum components with every internal count. A positive ghost layer supplies the finite reflected screen; source tails and the actual box-scale thermal costs are paid.
 

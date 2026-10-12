@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 109 status — exact same-profile native and bare deletion means
+
+**Original proposition: OPEN.** [ND](../work/source-averaged-component-deletion-loss.md), its [complete independent review and actual author acceptance](../work/review-source-averaged-component-deletion-loss.md), and the [batch109 report](batch109-report.md) are adopted. The original source-weighted pair experiment has B_rho=(K+R_rho)/(3V) for native and bare components, hence (2/3) delta V <= B_nat <= B_bare <= B_union=delta V. The single-four-current remainders are genuine connection probabilities; fixed-source critical and subcritical full-component and hole passages are proved separately.
+
+The actual LNR rooted row keeps the unbounded endpoint density and receives only a Holder lower requirement here. A positive normalized loss floor, inverse-loss upper estimate, fixed exponent/amplitude, full-law uniqueness and complete conformal hierarchy remain open. [Batch108](https://github.com/ACACIA0047/ising-model/commit/9f6c133f041bc4d9560aed6e8f6f53a9d59c2bd9) is published and verified.
+
 ## Batch 108 status — even-source native and full positive marked records
 
 **Original proposition: OPEN.** [EN](../work/even-source-native-component-localization.md), [PC](../work/even-source-positive-current-localization.md) and their [separate complete independent reviews](../work/review-even-source-component-localization.md) are adopted in the [batch108 report](batch108-report.md). For each fixed 2m original marks, all marked odd components and, separately, the complete positive sourced-plus-vacuum record have exact free-box TV equal to exit probability. The ghost coefficient layer, true source moment, local integer-count tightness, full-source tails and upper-coupling box schedule are explicitly paid.

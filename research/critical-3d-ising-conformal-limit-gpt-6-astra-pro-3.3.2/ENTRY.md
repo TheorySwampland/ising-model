@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 109 — exact original source-averaged full deletion
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch109 report](output/batch109-report.md) adopts [ND](work/source-averaged-component-deletion-loss.md) and its [complete independent review with actual continuation-author acceptance](work/review-source-averaged-component-deletion-loss.md). Under the unchanged same-profile pair prior, native and bare mean full induced-hole losses equal (K+R_rho)/(3V), with an actual single-four-current connection remainder. Each retains at least two thirds of the known union mean K/(2V). The finite factorization, repeated slots, critical complete-component and hole passages, and full summable source tails are paid.
+
+The root-susceptibility inverse row still has its unbounded endpoint density; the additional Holder statement is lower-directed. No positive Binder floor or full conformal target is inferred. [Batch108](https://github.com/ACACIA0047/ising-model/commit/9f6c133f041bc4d9560aed6e8f6f53a9d59c2bd9) is published and verified. Other units remain read-only.
+
 ### Current continuation: batch 108 — complete localization for every fixed even source order
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch108 report](output/batch108-report.md) adopts [EN](work/even-source-native-component-localization.md), [PC](work/even-source-positive-current-localization.md) and their [separate complete independent verdicts](work/review-even-source-component-localization.md). A finite reflected-ghost coefficient layer localizes all components carrying any of 2m original marks. PC additionally retains the actual positive sourced-plus-vacuum union and every internal integer count. Each result keeps the true even-moment mark prior, repeated marks, disconnected unions and full Schwartz source tails.
