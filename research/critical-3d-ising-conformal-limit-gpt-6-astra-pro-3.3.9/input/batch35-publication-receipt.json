@@ -1,0 +1,792 @@
+{
+  "unit": "Ising 3.3.9",
+  "batch": 35,
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "commit": "757b0787ce5b943835913dc1c9f4800e13d64ad9",
+  "parent": "cf09d8c9e46da446d1a0f46d942821e50f7dd16e",
+  "commit_time": "2026-10-12T23:08:33Z",
+  "actual_ref_and_commit_readback_clock": "2026-10-12 23:08:44 UTC",
+  "ref_update_exact_time_known": false,
+  "ref_update": {
+    "expected_sha": "cf09d8c9e46da446d1a0f46d942821e50f7dd16e",
+    "force": false,
+    "success": true
+  },
+  "root_tree": "a734579a4bdbfe6c5fe25b12de6235f927a4f942",
+  "research_tree": "748a07109f2470453ab0845574995acee04838a7",
+  "own_tree": "c6e23f8dee5418777b5da4a681926435e534126a",
+  "actual_ref_exact_match": true,
+  "actual_parent_exact_match": true,
+  "actual_commit_tree_exact_match": true,
+  "own_recursive_readback": {
+    "truncated": false,
+    "entries": 716,
+    "blobs": 694,
+    "directories": 22,
+    "all_local_tuple_matches": 694
+  },
+  "compare": {
+    "ahead_by": 1,
+    "behind_by": 0,
+    "files": 59,
+    "added": 58,
+    "modified": 1,
+    "deleted": 0,
+    "all_paths_exact_manifest": true,
+    "outside_unit_changes": 0
+  },
+  "preservation": {
+    "other_unit_trees": 13,
+    "all_peer_tree_identity_mode_type_preserved": true,
+    "all_root_shared_preserved": true,
+    "research_shared_preserved": true,
+    "old_own_non_README_exact": 635,
+    "old_readme_history_from": "第三十四批",
+    "math_objects_changed": 0,
+    "format": "56 exact raw copies; no mathematical edits or original-link changes."
+  },
+  "review": {
+    "new_whole_nonauthor_nonblind_votes": 4,
+    "actual_author_receptions": 4,
+    "root_adoption_new_votes": 0,
+    "adopted_BGL_existing_whole_vote": 1,
+    "new_ancestor_votes": 0
+  },
+  "original_problem": "OPEN, neither proved nor refuted",
+  "source_mapping": {
+    "paths": 158,
+    "validated": true,
+    "identity_guards": 160,
+    "semantic_reading_is_separate": true
+  },
+  "remote_operations": {
+    "created_blobs": 59,
+    "all_blob_sha_match": true,
+    "own_tree_created": true,
+    "research_tree_created": true,
+    "root_tree_created": true,
+    "commits_created": 1,
+    "lease_updates": 1,
+    "failures": 0,
+    "cache_clear": "No exposed API; no clear action claimed. Actual fresh fixed/ref GETs used."
+  },
+  "changed_objects": [
+    {
+      "path": "README.md",
+      "bytes": 147826,
+      "LF": 1674,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "77053a01c698dedbf261313fdb6222a25c38afcfaed22a09d44674859f0300ec",
+      "git_blob": "5c3a9112498b2ddd170e23aeb67d45ac3cd8acc6"
+    },
+    {
+      "path": "work/forest-original-current-linear-exponential-window.md",
+      "bytes": 36711,
+      "LF": 462,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "7cd0184b7bd343c527f51f13edf2039f52e6a8596c7dac6f148300443bc8abb6",
+      "git_blob": "507e3526152d4d089ecf52e35f446c1b74ea094e"
+    },
+    {
+      "path": "work/forest-original-current-linear-exponential-window-author-freeze.json",
+      "bytes": 32979,
+      "LF": 187,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "8d582cae86b2687adf1a22918f4b74fa655e3d5424c0499b4da04806e241572c",
+      "git_blob": "eac1ba49eb72530e16f067535a8668357c7795bd"
+    },
+    {
+      "path": "work/forest-original-current-linear-exponential-window-full-review.md",
+      "bytes": 17406,
+      "LF": 166,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "df36b5b4cc66cf9567817a8b399af6bda4ea6262a2da2198e923cbd4dd0ddca1",
+      "git_blob": "7ff98748f38fade43fffd4169fbb21cf9e8c08c3"
+    },
+    {
+      "path": "work/forest-original-current-linear-exponential-window-review-delivery.json",
+      "bytes": 27393,
+      "LF": 193,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "d9b5825146608c0900ba038c1bd5a400586b15f99f9cb3dff8db9117021ca8c6",
+      "git_blob": "3ada67dd3efecf0b811743255da4342d264bec34"
+    },
+    {
+      "path": "work/forest-original-current-linear-exponential-window-author-acceptance.md",
+      "bytes": 11525,
+      "LF": 88,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "650b4c8acf6518807fd6176c82fc705f84a48b28b86668b07f93eff438bb8e7b",
+      "git_blob": "6f2b88b43ea8eca3032f4845a0a2170b69f6fc79"
+    },
+    {
+      "path": "input/forest-original-current-linear-exponential-window-root-adoption.md",
+      "bytes": 7888,
+      "LF": 89,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "1ed6f4aa1927b09f1dedb4b856cc1282daa655b9a65cdb9048593a2ed590fbb9",
+      "git_blob": "9ad2daa3aebfdac9c8dcf5a8ab3a2612b00d8a7b"
+    },
+    {
+      "path": "work/conditional-component-score-covariance-checkpoint.md",
+      "bytes": 15804,
+      "LF": 167,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "953c8684bd39ff6920e70a949bdf672a2fa509a0859545fe51d5b270a84e354c",
+      "git_blob": "0b1750136ea4bbabbe5b8f0e58846d481158d70e"
+    },
+    {
+      "path": "work/conditional-component-score-covariance-author-freeze.json",
+      "bytes": 20155,
+      "LF": 128,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "92360542c1d2f81d044f821d37a1aa2b4b4c0c964c125deee6edaa1463aaf3bc",
+      "git_blob": "4da195bd42fa0b6fb4d86fc57b61af692bb7f2d4"
+    },
+    {
+      "path": "work/conditional-component-score-covariance-full-review.md",
+      "bytes": 15997,
+      "LF": 205,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "1b6b3ef0c163dce79775059cea14c59475be902585823ee7f6dc11379f18e092",
+      "git_blob": "07f9ffe750c609bdb6b497db591ae7638cb61e14"
+    },
+    {
+      "path": "work/conditional-component-score-covariance-review-delivery.json",
+      "bytes": 16178,
+      "LF": 58,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "d800f38227efede8a5acdc4848eb6e3181503d7f7f8e6acac43c6a74587dc26e",
+      "git_blob": "8403a5d31c05038a253207ba960017e0a5f71abe"
+    },
+    {
+      "path": "work/conditional-component-score-covariance-author-acceptance.md",
+      "bytes": 9738,
+      "LF": 82,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "743928905d787d2a18fe4e581dbf46e4fa7790980e25e36dbb5d72b86a731507",
+      "git_blob": "3e15bbfdb445df52bc54aa515d12ad7e10783f64"
+    },
+    {
+      "path": "input/conditional-component-score-covariance-root-adoption.md",
+      "bytes": 8103,
+      "LF": 101,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "fe23d4ebde8928a3d32994d56c54f5685b99556fce643941003a715bca5cdf3c",
+      "git_blob": "6c212cc4b9dc5c663cec29d25f278ca0221475c2"
+    },
+    {
+      "path": "work/bounded-cycle-original-current-linear-exponential-window.md",
+      "bytes": 24616,
+      "LF": 318,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c6c0036d66bcc80f31f910acd46aab504629055299ebfdfe049d732ac6912e31",
+      "git_blob": "7425e3bb040930d69d97ebfc7dad6b3cae9b416a"
+    },
+    {
+      "path": "work/bounded-cycle-original-current-linear-exponential-window-author-freeze.json",
+      "bytes": 37935,
+      "LF": 321,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "fd236bd3bd777ecf96d2e013b470b193f3e3c3902a9a0b3a8943956ae9fee83f",
+      "git_blob": "9177aa092978c83ec091bbd05427a23c26b69b40"
+    },
+    {
+      "path": "work/bounded-cycle-original-current-linear-exponential-window-full-review.md",
+      "bytes": 12921,
+      "LF": 134,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "68987cbee12b9afb61031db066e9b8055b7c80646b55a8936f31e3c8435265e2",
+      "git_blob": "9e181621d6758efb2e667cf0acc6f54510ccecbc"
+    },
+    {
+      "path": "work/bounded-cycle-original-current-linear-exponential-window-review-delivery.json",
+      "bytes": 29873,
+      "LF": 105,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "1b892ffe33ddf88c19da9af73507f57e1758e9d6902d938fd6febbff4daaa169",
+      "git_blob": "ca4eb03d0f7f193dd5f7ea6483b353e37048dff6"
+    },
+    {
+      "path": "work/bounded-cycle-original-current-linear-exponential-window-author-acceptance.md",
+      "bytes": 9012,
+      "LF": 79,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "9d5d7fd2e1bd183250d82c4132425833278a0e38f235dc13a85cb92237fcbd22",
+      "git_blob": "ac7e930d31458ba1026a35bcf9dc184b11481e56"
+    },
+    {
+      "path": "input/bounded-cycle-original-current-linear-exponential-window-root-adoption.md",
+      "bytes": 6492,
+      "LF": 63,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "b02f86f6a8eb6a88930ee785f8de5a9a8c8ab0763de7d3f7897431c4ef49deb6",
+      "git_blob": "c293b43ba676494f9fc8fc8e93bb619280791a15"
+    },
+    {
+      "path": "work/original-gram-matrix-variance-obstruction.md",
+      "bytes": 16580,
+      "LF": 217,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4d45ae27e98d81c29fcae835a59d1ce30f3d928bd658c8a65b79fbdf36eb8edc",
+      "git_blob": "73656390dea9d14e1d26602c48349028d65d2fc8"
+    },
+    {
+      "path": "work/original-gram-matrix-variance-obstruction-author-freeze.json",
+      "bytes": 40570,
+      "LF": 251,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "442a6dfd59f16065f9dae03edea4a1f60cfe31dc7c1f91a1dfd8174a31709e64",
+      "git_blob": "bd5237e7b6fbbd8f912d62121a6c47d15211696d"
+    },
+    {
+      "path": "work/original-gram-matrix-variance-obstruction-full-review.md",
+      "bytes": 24184,
+      "LF": 265,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "a7360432c4e5094c77ca3be6d6345bbf21477c107d092f0d152f5d4b245b166e",
+      "git_blob": "ff0e22ee87e06570243b34d79aeb97a9d0c0d1c4"
+    },
+    {
+      "path": "work/original-gram-matrix-variance-obstruction-review-delivery.json",
+      "bytes": 45276,
+      "LF": 279,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "beb78c5335b92d480629e1bcee060a85f147b107011c568284bab9effa34825e",
+      "git_blob": "3972bbdc0990d708045dbe84c948a915a7cb02b3"
+    },
+    {
+      "path": "work/original-gram-matrix-variance-obstruction-author-acceptance.md",
+      "bytes": 6902,
+      "LF": 77,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "898a8bb171d8da8d0b0f78ffc8f8b0f13cae90cf37334df2ed93aaee02b6b974",
+      "git_blob": "f7b6be318568e01cd2a580668f0162a3d46de2f1"
+    },
+    {
+      "path": "input/original-gram-matrix-variance-obstruction-root-adoption.md",
+      "bytes": 3098,
+      "LF": 31,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "89cea0e7183fa19ca8eb6a1c165549bc08d988cf27cd5ff36c8f739966d5762b",
+      "git_blob": "fdc4d64469fd319c463ee826b35aff1a0a396fe5"
+    },
+    {
+      "path": "work/forest-original-occupation-checkpoint.md",
+      "bytes": 8395,
+      "LF": 81,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "46f5d379b52a9b5e2af18dc44b5a247ab2844c16a08ee330d2284357808cb4b7",
+      "git_blob": "f2504d28a436889a24f620655889a6ce30bc78aa"
+    },
+    {
+      "path": "work/forest-original-gram-exponential-checkpoint.md",
+      "bytes": 7018,
+      "LF": 107,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "9358d64aab0feadcace8d9b91ac7329699b6944dd8d2ecff124e4bbcf8f01ac2",
+      "git_blob": "ed0f6f79c0e9b7c8a077f9a9be27f8a98b9bc76a"
+    },
+    {
+      "path": "work/bounded-cycle-original-current-exponential-checkpoint.md",
+      "bytes": 11617,
+      "LF": 145,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "35c686d4b69d81b310fc4e93b5852e7ef0c063c7076c355d3defe8b353bc51e1",
+      "git_blob": "13694aa3a222972bd0cb2e0a7f3fbb77d412c6ba"
+    },
+    {
+      "path": "work/native-near-window-joint-conditioning-checkpoint.md",
+      "bytes": 12825,
+      "LF": 163,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "32f108f28c063cea03c04eb05ac158ef73985ec800c962cb9d4ed07c86262182",
+      "git_blob": "c4332c69ce4877d2231157908e2dee120925b893"
+    },
+    {
+      "path": "work/native-near-window-joint-conditioning-checkpoint-author-freeze.json",
+      "bytes": 15162,
+      "LF": 48,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "0932b7d83831d2d0e51c7ce1711436bf0adb638b14d97dc2bfdf902d81d33a52",
+      "git_blob": "4c9fc528dae52ac800ded4e91a9a7f95b01f579d"
+    },
+    {
+      "path": "work/post-ccs-bgl-actual-acceptance-intake.md",
+      "bytes": 8928,
+      "LF": 73,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "061daebc2b7cab9f1d429e5faff73c09ef7d494b7673ea20b00373abf7deded7",
+      "git_blob": "df86f1da54e9a951a8238c2133b58f30431ae5b0"
+    },
+    {
+      "path": "input/post-ccs-bgl-actual-acceptance-source-verification.json",
+      "bytes": 5263,
+      "LF": 68,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "e05d4c925a0849a947e6dac640eec81fb123466f9d09e6cdda3b43ff26a51767",
+      "git_blob": "dc649ffcc94505471e1e2f56558c647a75f0d8f9"
+    },
+    {
+      "path": "input/post-ccs-bgl-root-adoption-ff3f2b2.md",
+      "bytes": 7244,
+      "LF": 72,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "bea4dab4a45520605f9282b409d97f436f0c55ee79ee03f2637ca1c15e84e1f7",
+      "git_blob": "ce42544719b67234f1375461de27bde220f5d229"
+    },
+    {
+      "path": "input/post-ccs-bgl-root-verification-ff3f2b2.json",
+      "bytes": 7503,
+      "LF": 208,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "919b92829fc92a706789b13aac32b5a4429466cc473b85093d4b4b60423a046e",
+      "git_blob": "7f232be4485f58aed819fec60d70aa6fd5508304"
+    },
+    {
+      "path": "input/batch34-publication-receipt.json",
+      "bytes": 18057,
+      "LF": 469,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "82307a9805a932c10fabd4939313c572fe9a1811b50ccdc86f7378d9f0e20f41",
+      "git_blob": "89fa2a8fe061054b40f37b569e7e34ca759e7921"
+    },
+    {
+      "path": "input/batch34-publication-verification.json",
+      "bytes": 599,
+      "LF": 21,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "a3096590b49939babe078b62f6ad0f56b588d1b60985e4f3b0889d9f42372fc2",
+      "git_blob": "774a1c283ed01a4f708bafcccd78222601c3ee85"
+    },
+    {
+      "path": "input/forum-batch34.md",
+      "bytes": 5497,
+      "LF": 45,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "0a3dd1ce8e865f024f0a50a08037bdf3932f26863f26c2408dea75b51ba6702e",
+      "git_blob": "76304b6a473d6cbf3b06991fbbd2099b3013a422"
+    },
+    {
+      "path": "input/forum-batch34-receipt.json",
+      "bytes": 567,
+      "LF": 17,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "d32659d8b5a880e15f9c226d98169dd39bcf99c863939d7d9b9228133d12dd0e",
+      "git_blob": "b73ff4edc3518e3bfd396c78a69216fc4bc8232d"
+    },
+    {
+      "path": "input/batch35-navigation-cf09.json",
+      "bytes": 9479,
+      "LF": 223,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "6619951b6630d3caf82d06efe6eba01e68e434f748ee98014d7079e0ed76208f",
+      "git_blob": "bd7d708894c19c97efa33064c466be5084f9d09b"
+    },
+    {
+      "path": "input/received/batch35/e620b1115298729995e3925d11b134232ae3e690-source-identities.json.txt",
+      "bytes": 18888,
+      "LF": 489,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f16129afba6b40a8fe9cf9b6c630b7164584b9019a7e823ddf57cf2871784b48",
+      "git_blob": "e620b1115298729995e3925d11b134232ae3e690"
+    },
+    {
+      "path": "input/received/batch35/bb8fcbd3c8812a6b6d9c7017de70287c9cb321d1-source-identities.json.txt",
+      "bytes": 26952,
+      "LF": 732,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "e4385de3c2cad506ab60ba1ee2685356aa09f74cc5766d33ca635e8e9d83a1f3",
+      "git_blob": "bb8fcbd3c8812a6b6d9c7017de70287c9cb321d1"
+    },
+    {
+      "path": "input/received/batch35/69c513289e96d23a1b7ca27691fbcdb6c95a22af-review-gram-likelihood-forest-payment.md.txt",
+      "bytes": 18790,
+      "LF": 157,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "268ac7956f7f3a964b688adfd06d6f922f0ff2e573cf03de9f9413e923c1cb7a",
+      "git_blob": "69c513289e96d23a1b7ca27691fbcdb6c95a22af"
+    },
+    {
+      "path": "input/received/batch35/d57c59a75bd25a7cafaad877de2eec5f21ea85ad-tree-path-source-payment.md.txt",
+      "bytes": 19896,
+      "LF": 398,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "571617eafbd08c80750dae1428377a02019879ca523df2a1b1682f8cea313d8e",
+      "git_blob": "d57c59a75bd25a7cafaad877de2eec5f21ea85ad"
+    },
+    {
+      "path": "input/received/batch35/3f4efc6588e650fe86d9045d9a61c4f114cc09f0-actual-magnitude-leaf-bridge.md.txt",
+      "bytes": 28662,
+      "LF": 493,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "b4400e54db9bed08ecfa766231e6488c273d8264ae899311c7a035834e33d169",
+      "git_blob": "3f4efc6588e650fe86d9045d9a61c4f114cc09f0"
+    },
+    {
+      "path": "input/received/batch35/d5297b8af1d29678f74aa3f7d76c14fdbf9846ad-review-actual-magnitude-leaf-bridge.md.txt",
+      "bytes": 32903,
+      "LF": 297,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "ad49bd29128c0070c8503e32da5e28fd0f1272ffbfb34557450d5cd1373d48f0",
+      "git_blob": "d5297b8af1d29678f74aa3f7d76c14fdbf9846ad"
+    },
+    {
+      "path": "input/received/batch35/cde7a61ce498c955576af8161b2184b99620b412-batch46-alb-author-acceptance.md.txt",
+      "bytes": 10434,
+      "LF": 58,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "32a808246e34e52f23d325a8c6c74bd8968b1512e8504643a619835cde6b98cd",
+      "git_blob": "cde7a61ce498c955576af8161b2184b99620b412"
+    },
+    {
+      "path": "input/received/batch35/9e89dd7c81c5cdc5384a6658eaf08d8d86b242f5-peerbase-bgl-main.md.txt",
+      "bytes": 22913,
+      "LF": 307,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "ea5c633ec0df7a03d10d1a2bddff76c182542aa49c7727650ba63447a97d87a5",
+      "git_blob": "9e89dd7c81c5cdc5384a6658eaf08d8d86b242f5"
+    },
+    {
+      "path": "input/received/batch35/cc62f51418989ef9d03606a8a8bbfae7fd684719-peerbase-bgl-review.md.txt",
+      "bytes": 20620,
+      "LF": 101,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c3267c52ae993329b21d9805bc458283835f72d7538d0f1ec416069c689408f6",
+      "git_blob": "cc62f51418989ef9d03606a8a8bbfae7fd684719"
+    },
+    {
+      "path": "input/received/batch35/8d50d6e3578ab350278fa930588abf60bf374ca3-peerbase-p74-report.md.txt",
+      "bytes": 7540,
+      "LF": 47,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "85f74b5248d66880017e15f0945b23c15f731e7de823baad4c226a1b95390226",
+      "git_blob": "8d50d6e3578ab350278fa930588abf60bf374ca3"
+    },
+    {
+      "path": "input/received/batch35/c1fd37d90b9feac7ca2ea1d80d3bede0eb4dd488-peerbase-p74-route.md.txt",
+      "bytes": 14007,
+      "LF": 153,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "fa53465a41e7bf87b575ceb5d7e6c95318567d0092b5615cedf9c760b0128aec",
+      "git_blob": "c1fd37d90b9feac7ca2ea1d80d3bede0eb4dd488"
+    },
+    {
+      "path": "input/received/batch35/ec9163cb2a2863d9f61f79bc034c14acaa52fc2a-unicycle-source-reduction.md.txt",
+      "bytes": 33153,
+      "LF": 539,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "35ac48ddedff2823f9ac56579ea2d7c6efe814e50c12ac4f713d5336872ebdd8",
+      "git_blob": "ec9163cb2a2863d9f61f79bc034c14acaa52fc2a"
+    },
+    {
+      "path": "input/received/batch35/5e727a7ea227eeb02f504330fa60a2f86199462d-batch34-source-archive-mapping-draft.json.txt",
+      "bytes": 94436,
+      "LF": 286,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "904c5f148f0fd07a66148466b45b78d9cbd48b9120bd912603dfb4e77c35c251",
+      "git_blob": "5e727a7ea227eeb02f504330fa60a2f86199462d"
+    },
+    {
+      "path": "input/received/batch35/91a26c553c5465874725c268c453240110fa4ac1-peerbase-bgl-source-ledger.json.txt",
+      "bytes": 47968,
+      "LF": 797,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "50a0b7f2c2e16a2e42592e6d1862eff9949d12c156e4614d7c29a854370d244b",
+      "git_blob": "91a26c553c5465874725c268c453240110fa4ac1"
+    },
+    {
+      "path": "input/received/batch35/c259dd8c920d000d0aeeede2be231b7ad572cea5-peerbase-bgl-adoption-carrier.json.txt",
+      "bytes": 35301,
+      "LF": 691,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "08859ea364039be43863941b51b0be367524a9060d82b8214d0e0fb217a9347a",
+      "git_blob": "c259dd8c920d000d0aeeede2be231b7ad572cea5"
+    },
+    {
+      "path": "input/received/batch35/2988e56261d9842e10a9587e3feca802dc429f87-peerbase-bgl-original-review.md.txt",
+      "bytes": 19619,
+      "LF": 101,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "d733b0fc8fdabc6f7381466985b7f9b27c7a0190be04e02ed5336c2d0f5d3a35",
+      "git_blob": "2988e56261d9842e10a9587e3feca802dc429f87"
+    },
+    {
+      "path": "input/received/batch35/56b6538b34e83aedb082cef674f9922055866003-peerbase-bgl-actual-author-acceptance.json.txt",
+      "bytes": 7980,
+      "LF": 186,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "e72c21bda964f6f974552e536a363e8fc2b5487b8c4dcaf47d65f1da0f66a528",
+      "git_blob": "56b6538b34e83aedb082cef674f9922055866003"
+    },
+    {
+      "path": "input/received/batch35/25cd8a4a6aacd0406b6ad85aa3beaffab5cd1bb0-peerbase-p74-source-navigation.json.txt",
+      "bytes": 52639,
+      "LF": 907,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c1eab6f37bcf422d82aa5ff8d3a81c0e45655778af3f253f5a6bd4e83706d65b",
+      "git_blob": "25cd8a4a6aacd0406b6ad85aa3beaffab5cd1bb0"
+    },
+    {
+      "path": "output/batch-35.md",
+      "bytes": 12598,
+      "LF": 142,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "384ec584c828329382cdf610f5280616ab135f11813d62bcaeaa241bebb6ec45",
+      "git_blob": "bfee7550018022cf0b3af033c09886fd11ec236d"
+    },
+    {
+      "path": "input/source-35.json",
+      "bytes": 195843,
+      "LF": 4394,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f3ee7603a2ef59a20dd3b55cb2d95c1e3d22912d9ca0a415f198ca4adc516ffb",
+      "git_blob": "7145cc5c039c28fe3ed3975a6d55c13f5dc71ae8"
+    }
+  ],
+  "other_units_and_research_shared": [
+    {
+      "path": ".gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-defect",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a0feee274f9646776b825b758df8f075841ca08b"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d2743cccdcbbd35429b9ec424acf666d48a5ee38"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6fa9e40dc425361962049c15ac406a1e915ed4af"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2f73dc59d0f145fc4750c5a1d969a674c600eec7"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b5dd6e3de38363e52e7c2b2627586a56376b52bb"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "563bf8f723405a6aded51610ade35fed9206f649"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7503f0f67f04d8a384a9c866fe37e8cbf01af1ab"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "40cdd0f9c92269b88ad7ce801191e75636ef397e"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bff933277e4e3b0b9b337b035d2bdd43a6b7d273"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+    }
+  ],
+  "root_shared": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "path": "AGENTS2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+    },
+    {
+      "path": "sidecar",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+    },
+    {
+      "path": "template",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+    },
+    {
+      "path": "workflow",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3"
+    }
+  ],
+  "source_depth": "Four root adoptions and BGL exact source adoption delimit personal readings. 4394-line source35 and tree tuples were structurally verified, not claimed as new whole mathematical source reading. PLM/NRK forming reviews not opened or incorporated.",
+  "computation": "Only self-written uv Python text/JSON/hash administration. No mathematical program, CAS, simulation or checker."
+}

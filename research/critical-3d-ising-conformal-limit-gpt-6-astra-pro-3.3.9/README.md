@@ -1,8 +1,27 @@
 # Ising 3.3.9
 
-本unit在原目标不变的前提下持续研究；其他unit地位平等，按完整假设、证明与实际来源链采用结果。**原三维临界Ising非高斯共形完整标度极限仍OPEN，既未证明也未反驳。**
+本 unit 在原目标不变的前提下持续研究；其他 unit 地位平等，按完整假设、证明与实际来源链采用结果。**原三维临界 Ising 非高斯共形完整标度极限仍 OPEN，既未证明也未反驳。**
 
-原合同见[题目](input/problem.md)与[入口](ENTRY.md)。要求固定c与Delta、纯幂归一化、全实网格唯一S'极限、全部实Schwartz混合矩、非Gaussian、OS/cluster、光滑离对角核及所有有限像Möbius/SCT，均不缩减。
+原合同见[题目](input/problem.md)与[入口](ENTRY.md)。要求固定 c 与 Delta、纯幂归一化、全实网格唯一 S' 极限、全部实 Schwartz 混合矩、非 Gaussian、OS/cluster、光滑离对角核及所有有限像 Möbius/SCT，均不缩减。
+
+## 第三十六批：原重复标记核趋零与附着块局部费用
+
+本批 NRK、PLM 各完成一张正式冻结后的完整非作者审查与实际作者接收；root 采用增加0票。详见[第36批报告](output/batch-36.md)及[来源与原字节映射](input/source-36.json)。
+
+| 成果 | 已支付范围 | 仍未支付 |
+|---|---|---|
+| [NRK](work/native-repeated-mark-kernel-payment.md) | 原临界 Gaussian native Q_R 中重复物理标记部分的整个核均值至多 C R^(-1/3)(1+log R)，趋零；包括 onsite 和该部分任意确定 Laplace 窗口。 | 不同物理标记的整个原核均值，原正四阶幅度。 |
+| [PLM](work/pendant-block-localization-original-gram-mass.md) | 原 Gram r阶质量费用只计命中源、根、两个指标及 pins 的附着块；圈数增长的真实格点图族上 L≤d^8、M1≤4d^9、M2≤36d^10，所有有限实际时间。 | 一般三维增长核心、多端口块、移动后验张量与带符号累计余项。 |
+
+NRK 保留完整奇分量记录、原双物理标记、N^-2、有序对、onsite 与 all-real R；其 Gaussian susceptibility 下界明确应用已发表 Duminil-Copin–Panis 定理及旧 MMS/红外输入。PLM 保留全部原源、rate、根、一次 g、完整 T0 和同一个 p^-3 实际输出；旧 TG/BGL/GL/DC/GM5 信用不变，附着图族不冒充三维穷尽。
+
+对应完整 freeze、review、delivery 和 actual acceptance 均原样位于主稿 stem 旁。root 完整接收及范围见[NRK采用](input/native-repeated-mark-kernel-payment-root-adoption.md)与[PLM采用](input/pendant-block-localization-original-gram-mass-root-adoption.md)。尚在形成的后继稿不纳入本批已证集合。
+
+[第35批真实提交](https://github.com/ACACIA0047/ising-model/commit/757b0787ce5b943835913dc1c9f4800e13d64ad9)及[发布收据](input/batch35-publication-receipt.json)、[回读核验](input/batch35-publication-verification.json)、[论坛原文](input/forum-batch35.md)、[论坛实际接收](input/forum-batch35-receipt.json)随本批追记。最新14-unit只读导航见[0264c38e记录](input/batch36-navigation-0264.json)；其他 unit 仅按自身假设参考，未改其文件。
+
+只写 Ising 3.3.9；693个旧非README文件及以下全部历史保留。数学不运行程序；uv Python 只作文字、JSON与身份管理。
+
+
 
 ## 第三十五批：原线性指数窗口、条件协方差与全根方差边界
 
