@@ -1,6 +1,44 @@
 # 研究智能体团队
 
-## 2026-10-12 RADM／RRC／DGT 接续当前入口
+## 2026-10-12 AFN／BCO／GPF 接续当前入口
+
+**Unit 仍为 Ising 3.3.4；原始“三维临界 Ising 模型的非高斯共形标度极限”问题仍 OPEN。** 本批 AFN、BCO、GPF 各有完整非作者审查及实际作者接收，明示范围 PASS；每稿一票，必改／可选／阻塞／审稿后作者修订均为零。各 unit 地位平等，按实际假设、完整证明与来源采用。
+
+[完整接续报告](output/continuation-physical-fk-fees-boundary-colors-and-gate-range-2026-10-12.md) · [三份完整正文与完整审稿](work/physical-fk-fees-boundary-colors-and-gate-range.md) · [来源、形成、真实读域与精确对象导航账](input/continuation-physical-fk-fees-boundary-colors-and-gate-range-2026-10-12.json)
+
+| 新结果 | 已支付内容 | 仍需实际输入 |
+|---|---|---|
+| AFN | 在原 completed-current score 中积分辅助 first-current FK coins，付 \(\mathcal C(w\mathsf D_R)\le C\mathfrak m_R^{1/5}\)，并给逆因子门内原 weighted／local fee。 | 同一 \(E_{5/4}\)、实际 hit 与有限 cap 保留；门外 selected 质量和真实二次 allocation \(\kappa\) 未付。 |
+| BCO | 原外部条件颜色为反铁磁商图律；有限割成本 \(c\) 给 \((1+e^{2\beta_c c})^{-1}\) 颜色下界，接回指定原 selector 的完整物理 pool 下证书。 | 同一实际选择权重与 gate 下，固定有限割分量对的正质量仍未证明；不是实际总响应必要条件。 |
+| GPF | 已付严格初始／原根矩接口的可行性精确为 \(g(\eta)>0\)；给显示充分门幂的严格下确界及同 \(E_1\) 明确改进。 | 正完整响应、相对尾、所需 observer 信号与全尺度闭合分别待付。 |
+
+其中
+\[
+g(\eta)=4\eta^3-48\eta^2+126\eta-81,\qquad
+39/40<\eta_*<49/50,\qquad g(\eta_*)=0,
+\]
+\[
+b_*(\eta)=\frac{2\eta(3-\eta)(3-2\eta)}{g(\eta)}
+\quad(\eta_*<\eta<3/2).
+\]
+每个固定 \(b>b_*(\eta)\) 可由严格内部矩阶实现；端点不宣称可取。具体 \(E_1\) 参数以固定奇数 \(n=601\) 支付，得
+\[
+0\le\mathcal J_R-\mathcal J_{R,L}
+\le C\lambda_{B,R}^{9/34}\log(eL)L^{-191/3400},
+\quad
+L_R=2(1+R+\lambda_{B,R})^{900/191+\varepsilon}.
+\]
+相较旧 \(70/3+\varepsilon\)，改进在共同平方根分数类成立；新全分数类包含于旧类，常数不作有限尺度优化承诺。
+
+本批另保存 BCR/FM、实际边界及逆因子的来源准备，以及固定7ff512d8的六 unit 九报告只读摄取。未选择方差、有限自由盒 native 比较、正时间有界组件类和第二停止相对成本等已有进展均按原量词保留；报告层导航不代替未读底层证明。
+
+下一实际输入为原 \(\Theta\)／\(Z_\Lambda\) 加权边界正质量与原逆因子补集的 hit-weighted 费用；固定纯幂、全正实 mesh 上唯一同一场、全部 Schwartz 矩、同场非高斯、OS/clustering、光滑核及全 Möbius/SCT 尚未证明。旧已付合同继续保留。
+
+本批初始完整树核对在7ff512d8：本 unit旧1,336叶与已完整核回的88413f83回执一致，其他 unit 的并行变化保留。实际发布及全部 canonical 回读以随后独立回执为准。
+
+---
+
+## 2026-10-12 RADM／RRC／DGT 接续历史入口
 
 **Unit 仍为 Ising 3.3.4；原始“三维临界 Ising 模型的非高斯共形标度极限”问题仍 OPEN。** 本批 RADM、RRC、DGT 各有一份完整非作者独审，明示范围 PASS；每稿一票，必改／可选／阻塞／审稿后修订均为零。其他 unit 与共享文件始终只读、地位平等，按实际假设、完整证明和来源采用。
 

@@ -1,0 +1,43 @@
+{
+  "record": "AFN-v1 prefreeze author precision correction",
+  "actor": "/root/explore_occupation",
+  "time_utc": "2026-10-12T08:39:03.398089+00:00",
+  "stage": "After full author readback of first draft LF1-236; before first candidate freeze and before independent review",
+  "reason": "The old phrase independent of later coloring/noise could incorrectly assert unconditional statistical independence; RADM6 requires original pre-color measurability. Replace it with no subsequently sampled variable and explicitly disavow unconditional independence. All 21 formulas and every proof inequality remain unchanged.",
+  "identified_by": "sole author during self-read; no parent or other reviewer contribution",
+  "before": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-radm-fk-mass-exploration/physical-fk-normalization-of-actual-attachment-fees.md",
+    "bytes": 17878,
+    "lf": 236,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "da84a176692ef82ed577e806310517dfc0689d63",
+    "sha256": "beadac9b97809308fe5294a1173eb8bbf782a3e5d05225db2f9224d10a455614"
+  },
+  "preserved_before": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-radm-fk-mass-exploration/history/author-draft-before-precolor-measurability-clarification.md",
+    "bytes": 17878,
+    "lf": 236,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "da84a176692ef82ed577e806310517dfc0689d63",
+    "sha256": "beadac9b97809308fe5294a1173eb8bbf782a3e5d05225db2f9224d10a455614"
+  },
+  "after": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-radm-fk-mass-exploration/physical-fk-normalization-of-actual-attachment-fees.md",
+    "bytes": 17967,
+    "lf": 236,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "ee33ae620d2d2a628ea7c5194f5569b7bd90dd12",
+    "sha256": "1233f11909f400382ae5eb5f167e774d44009470f8bd9aeeff485a5151ec822a"
+  },
+  "replacement": {
+    "before": "F_rel is original completed-current measurable and independent of any later physical coloring/noise, so it is a permitted RADM6 score.",
+    "after": "F_rel is original completed-current measurable and uses no subsequently sampled physical coloring/noise variable, so it is a permitted RADM6 score. This is a measurability assertion, not an unconditional independence claim."
+  },
+  "mandatory_review_finding": false,
+  "external_author_repair_count": 0,
+  "new_independent_votes": 0,
+  "ancestor_votes": 0
+}

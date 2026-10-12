@@ -1,0 +1,131 @@
+{
+  "kind": "Post-freeze full-self-read and final identity receipt; no modification of three frozen core artifacts",
+  "owner": "/root/frontier_review",
+  "completed_UTC": "2026-10-12T09:02:06.856287+00:00",
+  "frozen_UTC": "2026-10-12T09:00:40.698301+00:00",
+  "core_artifacts": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/bcr-fm-source-preparation/source-only-bcr-fm-contracts.md",
+      "identity": {
+        "bytes": 22691,
+        "LF": 151,
+        "CR": 0,
+        "git_blob": "ca7afda01b94c6694b3da9461067361fc3cbfd72",
+        "sha256": "35b467a5e4a2ee650a95a3ab44b48dfc7335eb6bb0a6a05e26f68c31734fc25f"
+      },
+      "full_self_read": {
+        "ranges_inclusive": [
+          [
+            1,
+            76
+          ],
+          [
+            77,
+            151
+          ]
+        ],
+        "complete_by_observed_UTC": "2026-10-12 08:52:40 UTC",
+        "changes_after_full_self_read": 0
+      }
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/bcr-fm-source-preparation/source-ledger.json",
+      "identity": {
+        "bytes": 83193,
+        "LF": 1486,
+        "CR": 0,
+        "git_blob": "8d80013a730c843457d2ffb61ff84fb6cb83e66b",
+        "sha256": "6fa5c25ba706e9e2448e12f3692c38dea82842f7e3b8159c25c151a02c0abbcb"
+      },
+      "full_self_read": {
+        "ranges_inclusive": [
+          [
+            1,
+            190
+          ],
+          [
+            191,
+            380
+          ],
+          [
+            381,
+            570
+          ],
+          [
+            571,
+            760
+          ],
+          [
+            761,
+            950
+          ],
+          [
+            951,
+            1140
+          ],
+          [
+            1141,
+            1330
+          ],
+          [
+            1331,
+            1486
+          ]
+        ],
+        "complete_by_observed_UTC": "2026-10-12 08:59:24 UTC",
+        "changes_after_full_self_read": 0
+      }
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/bcr-fm-source-preparation/freeze.json",
+      "identity": {
+        "bytes": 26670,
+        "LF": 595,
+        "CR": 0,
+        "git_blob": "d0827e3a823c034f324d498a0965947864656c9f",
+        "sha256": "f3c88d6c3075efb1322f9b6c691aaccf1230bded1d8d9ed959e340bc0ca5d029"
+      },
+      "full_self_read": {
+        "ranges_inclusive": [
+          [
+            1,
+            200
+          ],
+          [
+            201,
+            400
+          ],
+          [
+            401,
+            595
+          ]
+        ],
+        "complete_by_observed_UTC": "2026-10-12 09:01:30 UTC",
+        "changes_after_full_self_read": 0
+      }
+    }
+  ],
+  "guard": {
+    "unique_paths_including_freeze": 34,
+    "failures": 0,
+    "all_five_fields_matched": true,
+    "all_33_bound_paths_plus_exact_freeze_checked": true
+  },
+  "administrative_typo_clarification": {
+    "location": "freeze.json bound_objects final ledger role string only",
+    "literal": "fully self-read09th source-only phase at08:59:24UTC",
+    "clarification": "The stray word 09th is a typographical artifact and makes no ordinal-stage-count claim. The actual complete ledger self-read is1486LF at2026-10-12 08:59:24UTC, exactly as final_artifacts/full_self_read and ledger state. No source, proof, identity, read scope, timestamp or vote changes.",
+    "frozen_bytes_preserved": true
+  },
+  "actual_stage_scope": {
+    "source_only": true,
+    "direct_complete_bodies": 13,
+    "distinct_source_LF": 2883,
+    "new_candidate_contact": false,
+    "new_candidate_formation": false,
+    "new_candidate_votes": 0,
+    "new_ancestor_votes": 0
+  },
+  "execution": "Own UV byte/path/JSON/hash/time only.0received-helper-body/execute/import,0mathprogram/CAS/enumeration/simulation,0GitCLI/remote_write/source_or_candidate_change.",
+  "reception": "No parent full reception or adoption is pre-recorded. Three frozen core artifacts and this later factual receipt are now available; personal underlying source read domain is not inherited."
+}

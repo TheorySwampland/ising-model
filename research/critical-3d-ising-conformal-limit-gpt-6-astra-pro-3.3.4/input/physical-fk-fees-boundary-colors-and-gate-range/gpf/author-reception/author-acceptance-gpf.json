@@ -1,0 +1,274 @@
+{
+  "schema": "ising-3.3.4.GPF-v1.author-acceptance",
+  "unit": "Ising 3.3.4",
+  "actor": "/root",
+  "role": "Sole GPF author; receiver of complete nonauthor review",
+  "accepted_at_actual_UTC": "2026-10-12 09:53:00 UTC",
+  "disposition": {
+    "verdict": "Accept PASS strictly for exact frozen GPF1-GPF15 and all unnumbered stated-scope arguments",
+    "mandatory": [],
+    "optional": [],
+    "blockers": [],
+    "author_repairs": [],
+    "new_GPF_nonauthor_votes": 1,
+    "new_votes_from_this_author_reception": 0,
+    "new_ancestor_votes": 0,
+    "original_problem": "OPEN"
+  },
+  "candidate": [
+    {
+      "id": "GPF-main",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/gate-parameter-frontier/strict-gate-parameter-range-and-growth-costs.md",
+      "identity": {
+        "bytes": 17193,
+        "LF": 245,
+        "CR": 0,
+        "git_blob": "977d32b197b52517a8266335878e7eda7f5fd928",
+        "sha256": "0803aeb0ac459a645e4fdc0de689b62d58172763cf115e1a6e5685fb0a4a9200"
+      }
+    },
+    {
+      "id": "GPF-author-ledger",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/gate-parameter-frontier/source-ledger.json",
+      "identity": {
+        "bytes": 34168,
+        "LF": 653,
+        "CR": 0,
+        "git_blob": "fb515408bf7aa838bf3a88416f42f6587cfcaab0",
+        "sha256": "3c47d4e8c2526deb84986e8873011fb383e15eef68f4119382212b1d3fb2762a"
+      }
+    },
+    {
+      "id": "GPF-author-freeze",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/gate-parameter-frontier/freeze.json",
+      "identity": {
+        "bytes": 12221,
+        "LF": 279,
+        "CR": 0,
+        "git_blob": "429a555ee1a7a35ed82f75cc4a0e99cb1d35ad76",
+        "sha256": "1e9ed94c991cf7bd661ed0bec7dfbb780b0add5c9bb01a90495bfdc6cca91d1b"
+      }
+    }
+  ],
+  "complete_review": [
+    {
+      "id": "report",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-gpf/review-strict-gate-parameter-range-and-growth-costs.md",
+      "identity": {
+        "bytes": 24652,
+        "LF": 207,
+        "CR": 0,
+        "git_blob": "069acf7c3785dfbbbe9a74482bab6d3297a4d384",
+        "sha256": "fad95b05f5b540daa5873e76a6dfd1f9467e24f7dcd175b665bffc257a6a327e"
+      }
+    },
+    {
+      "id": "ledger",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-gpf/source-ledger.json",
+      "identity": {
+        "bytes": 68105,
+        "LF": 1464,
+        "CR": 0,
+        "git_blob": "534883ca24cf28fbee788faa4cf4e1d846f3d17e",
+        "sha256": "92a0ff258c8a189aab9769c429db12e94cf84ad8404bb0d640a89d7a4b9c2b39"
+      }
+    },
+    {
+      "id": "freeze",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-gpf/freeze.json",
+      "identity": {
+        "bytes": 24932,
+        "LF": 683,
+        "CR": 0,
+        "git_blob": "54489590942df3a3ee2c63e2c30df0defaa2d948",
+        "sha256": "0ed4f25d15c20ffdfa546a6a76bab52ecd846e54da8649dff931f757b4b57028"
+      }
+    }
+  ],
+  "root_actual_reception": {
+    "first_access": {
+      "current_time": "2026-10-12 09:44:16 UTC"
+    },
+    "report": {
+      "LF": 207,
+      "ranges": [
+        [
+          1,
+          105
+        ],
+        [
+          106,
+          207
+        ]
+      ],
+      "complete_by": "2026-10-12 09:45:08 UTC"
+    },
+    "ledger": {
+      "ranges": [
+        [
+          1,
+          360
+        ],
+        [
+          361,
+          730
+        ],
+        [
+          731,
+          1060
+        ],
+        [
+          1061,
+          1464
+        ]
+      ],
+      "complete_by": "2026-10-12 09:51:39 UTC",
+      "LF": 1464,
+      "scope": "Actual complete root personal reception of review ledger, with gap-free bounded displays. Other actor reading remains attributed, never inherited."
+    },
+    "freeze": {
+      "ranges": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          480
+        ],
+        [
+          481,
+          683
+        ]
+      ],
+      "LF": 683,
+      "complete_by": "2026-10-12 09:52:06 UTC",
+      "scope": "All lines personally read in three bounded displays; chronology attributed to reviewer; root adds no independent vote."
+    },
+    "scope": "All 207 report LF, all 1464 ledger LF and all 683 freeze LF personally read. This receives reviewer evidence but inherits no underlying reading by another actor.",
+    "guard": {
+      "objects": 37,
+      "failures": 0,
+      "checked_by": {
+        "current_time": "2026-10-12 09:52:09 UTC"
+      },
+      "spec": "/workspace/scratch/8e5a123ef71e/resumption-20261012/gate-parameter-frontier/root-review-reception-identity-spec.json",
+      "result": "/workspace/scratch/8e5a123ef71e/resumption-20261012/gate-parameter-frontier/root-review-reception-identity-check.json",
+      "scope": "Fresh root five-item byte/LF/CR/Git-blob/SHA256 guard of deduplicated original 16-object author handoff, all review-freeze bound objects, and all three final review objects."
+    }
+  },
+  "root_own_prior_reading": {
+    "candidate_main": {
+      "ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          245
+        ]
+      ],
+      "complete_by": "2026-10-12 09:22:51 UTC",
+      "identity": {
+        "bytes": 17193,
+        "LF": 245,
+        "CR": 0,
+        "git_blob": "977d32b197b52517a8266335878e7eda7f5fd928",
+        "sha256": "0803aeb0ac459a645e4fdc0de689b62d58172763cf115e1a6e5685fb0a4a9200"
+      },
+      "scope": "Final complete main, all GPF1-15 and all unnumbered arguments; two prefreeze author clarifications then a complete reread."
+    },
+    "candidate_ledger": {
+      "ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          440
+        ],
+        [
+          441,
+          653
+        ]
+      ],
+      "complete_by": "2026-10-12 09:25:28 UTC",
+      "scope": "Complete final653-LF source/formation/identity/role ledger, including all preserved rejected metadata and display recovery history; no missing display."
+    },
+    "candidate_freeze": {
+      "ranges": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          279
+        ]
+      ],
+      "complete_by": "2026-10-12 09:25:57 UTC",
+      "scope": "Complete final author freeze279LF, after actual freeze09:25:31 and before formal reviewer handoff.",
+      "identity": {
+        "bytes": 12221,
+        "LF": 279,
+        "CR": 0,
+        "git_blob": "429a555ee1a7a35ed82f75cc4a0e99cb1d35ad76",
+        "sha256": "1e9ed94c991cf7bd661ed0bec7dfbb780b0add5c9bb01a90495bfdc6cca91d1b"
+      }
+    },
+    "source_scope": "Root's own complete six DGT/OPRM/GRC main/review bodies, 1491 LF, freshly reread before author freeze as recorded in exact source ledger. DGT author ledger 262 LF was also freshly reread. Older other provenance keeps its own earlier personal reading scope, not a new reread here.",
+    "formation_scope": "Exact private hand-derivation history, two prefreeze main clarity changes, one ledger clock clarification and all preserved rejected metadata/display-recovery events remain unchanged in author ledger/freeze. No postfreeze candidate changes."
+  },
+  "reviewer_history_attributed": {
+    "actor": "/root/frontier_review",
+    "first_preaccess_actual_UTC": "2026-10-12 09:26:42 UTC",
+    "candidate_original_copy_identity_UTC": "2026-10-12T09:28:54.599526+00:00",
+    "analytic_complete_UTC": "2026-10-12 09:32:58 UTC",
+    "report_full_self_read_UTC": "2026-10-12T09:37:40.352731+00:00",
+    "ledger_full_self_read_UTC": "2026-10-12 09:41:40 UTC",
+    "freeze_UTC": "2026-10-12T09:42:40.552905+00:00",
+    "freeze_full_self_read_complete_by_UTC": "2026-10-12 09:43:19 UTC",
+    "final_37_object_guard_UTC": "2026-10-12T09:43:19.824638+00:00",
+    "guard_failures": 0,
+    "scope": "Reviewer's reported/written actual history, not retroactive root witnessing. Prior OPRM/DGT reviewer roles disclosed; zero candidate formation contribution and no prefreeze GPF proof access.",
+    "recovery": "One own metadata dict-versus-list TypeError, recovered before final review; no math repairs, source/body elisions, identity mismatches or unresolved faults."
+  },
+  "accepted_mathematical_scope": [
+    "Same original two ordered pair priors and sourced-plus-vacuum law P, full Gaussian weights, actual NS/proper stop/finite cap/hit/normalizers/physical kernel; no new observer latent.",
+    "Exact compatibility of the already-paid strict E_eta initial/root moment interface iff g(eta)>0, where g=4 eta^3-48 eta^2+126 eta-81 and its unique root eta_* lies strictly between39/40 and49/50.",
+    "The unattained infimum b_*=2 eta(3-eta)(3-2eta)/g(eta) belongs only to the displayed sufficient fixed-parameter calculation. Every fixed b>b_* is realized by a fixed strict tuple. No claim of necessary true-tail growth or optimality across methods.",
+    "On the same E1 family, fixed s299/200, r_d=r_g399/100, q34/25 give alpha9/34, gamma191/3400, sufficient power900/191+epsilon. Fixed odd moment n601 pays the strict root order. Comparison with old70/3 is on the common square-root score class; the new whole score class is smaller.",
+    "Correct lower/upper logarithmic-density contracts and record inclusion; no whole real-scale replacement.",
+    "GPF15 retains the independent actual positive response a_R, relative tail/a_R, original physical channel intensity, frequency and actual mass denominator. Absolute tail convergence alone does not pay any of these inputs."
+  ],
+  "remaining_original_inputs": [
+    "Actual positive selected or full-pool attachment response on the same scales and the required relative tail retention.",
+    "Actual kappa/hit/source/inverse-normalizer estimates, Gaussian-weighted query-origin escape, and fixed-cut positive weighted boundary-pair mass.",
+    "Native-versus-physical comparison and closure from record scale families to all positive real meshes.",
+    "Fixed c>0 and Delta_sigma in(1/2,1), unique real tempered field without subsequences, all real Schwartz mixed moments, same-field non-Gaussianity, scalar OS including clustering, smooth separated kernels, normalized two-point function and every finite-admissible Mobius/SCT covariance."
+  ],
+  "independence_and_authorship": {
+    "GPF_sole_author": "/root",
+    "GPF_nonauthor_reviewer": "/root/frontier_review",
+    "root_acceptance_adds_independent_vote": false,
+    "AFN_BCO_candidates_are_not_GPF_proof_inputs": true,
+    "all_units_equal_standing": true,
+    "judgment_by": "Exact assumptions, proof and sources"
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "CAS": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "formal_checkers": 0,
+    "received_helper_body_reads": 0,
+    "received_helper_executions": 0,
+    "Git_CLI": 0,
+    "remote_writes_in_this_reception": 0,
+    "source_or_candidate_frozen_edits": 0,
+    "allowed": "Self-authored text/JSON/path/byte/hash administration and written reasoning"
+  },
+  "finalization": "This author-acceptance object is written only after the above complete review reception and necessary guard. Its own later full self-read and final byte guard will be recorded after occurring in the root publication ledger. No remote publication is preclaimed."
+}
