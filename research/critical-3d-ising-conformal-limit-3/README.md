@@ -2,7 +2,15 @@
 
 研究对象是 [ENTRY](ENTRY.md) 和 [固定题面](input/problem.md) 指定的完整联合命题。**命题仍未证明，也未被严格否定；研究目标保持不变。**
 
-2026-10-12 第十三批将自由半空间的像比较加强为对所有有符号源成立的矩阵不等式，并把自由 Gaussian tangent 写成 Dirichlet 场加一个独立的局部平方可积修正。实际弱界面稳定窗口、自适应外环与完整探针律也得到进一步控制。**修正尚未证明消失，\(A_c\) 的符号与完整联合命题仍未解决。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+2026-10-12 第十四批得到正振幅分支的原能量方差 \(o(N^4)\)，并证明固定 \(t/N^2\) 局部冷却下完整无限自旋律的双向相对熵与 TV 均趋零。均匀冷却窗口和热长度也有了依赖原第四亏损的定量改进；整个平面的影响能量与原自由边界接缝响应得到控制。**\(A_c\) 的符号、自由体修正和完整联合命题仍未解决。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+
+* [原能量与局部曲率](work/native-energy-curvature.md)：固定标记边的 Gram 分散控制原能量方差；准确负指数预算将其升级为完整自旋律的局部冷却稳定。局部偶插入的正第四残差相对二次响应趋零，负残差和真实交叉尺度仍未控制。
+* [热窗口的亏损速率](work/native-spectral-rate.md)：在 \(A_c>0\) 上，\((\beta_c-\beta)N^2\sqrt{\delta_N}\to0\) 保留均匀场和完整 native 记录；实际 \(\chi_\beta\)、质量、谱概率与端点长度获得由 \(\delta_{(\beta_c-\beta)^{-1/2}}\) 控制的速率。
+* [整张平面的影响与记忆](work/plane-memory-response.md)：原二点梯度界支付远处尾部，将平面预测子的影响平方和趋零推广到整个平面，并覆盖有界 Lipschitz 体观测。真实平面热浴在明确增长时间窗保留完整磁似然，含双向信息误差。
+* [薄边界与原接缝](work/free-interior-response.md)：任意夹在相距 \(o(N)\) 的自由半空间之间的临界支配图保留体磁实验。删去再恢复一维边界接缝，支付整段固定耦合的非负响应，并得到原自由态的有限磁强度接缝预算；二维界面仍未支付。
+* [完整体观测的随机后验](work/bulk-observation-response.md)：固定小强度的全体微观 Gaussian 记录在共同白噪声参照下有 \(L^2\) 似然极限，保留 det2 的完整归一化。有限原体源的随机后验在平均 Wasserstein 距离中收敛，随机条件 covariance 也趋于确定的 Gaussian resolvent。
+
+第十三批的自由体修正、弱界面和自适应外环：
 
 * [自由体修正](work/boundary-bulk-response.md)：有符号像比较的余项等于非负的原界面响应积分；正振幅分支的每个自由 Gaussian tangent 都是 Dirichlet 场加独立 \(L^2_{\mathrm{loc}}\) Gaussian 修正。原平面预测子的紧 patch 翻转能量也趋零；内部调和性仍未证明。
 * [实际弱界面传播](work/free-boundary-propagation.md)：立方体在 \(g_N\sqrt{N\chi_\partial(CN)}\to0\)、反射半空间在 \(g_N\chi_\partial(CN)\to0\) 时保留原自由体磁实验，包含准确 normalizer 与参数无关的双向重建。窗口允许 \(Ng_N\to\infty\)，尚未达到固定原耦合。
