@@ -1,0 +1,297 @@
+{
+  "batch": "030",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "assembly_status": "One complete new SPB review and genuine author acceptance are complete. This source record precedes publication.",
+  "original_model": "Unchanged unit-nearest-neighbor, zero-field canonical free critical Ising on Z^3. Original target: fixed c>0 and Delta in(1/2,1), all positive real meshes, one non-Gaussian S-prime law with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.",
+  "baseline": {
+    "commit": "0aa64e97b619f37d2c46372690aae2ee7eb39977",
+    "own_tree": "d5d08d41320a3d5517013621dcb848e057a03d44",
+    "own_blobs": 502,
+    "verified_clock": "2026-10-12 21:32:30 UTC"
+  },
+  "scientific_scope": [
+    "One preassigned physical nearest-neighbor plane edge e detects every deterministic nonzero nonnegative l1 upper-half source w in the original critical state.",
+    "With W_e=(1+sigma_i sigma_j)/2, v_w=Var(U_w|all microscopic plane spins), B_e(w)=-Cov(v_w,W_e), epsilon_c=(1+exp(12 beta_c))^-1 and t_c=tanh(2 beta_c), B_e(w)>=L_w(e)=sum_x w_x^2 epsilon_c^(n_e(x)+2) t_c^n_e(x)>0.",
+    "The exact finite independent-product law has rho(tau)=Z(tau)/Z^2. One single-difference covariance has no extra half. Specifying tau on N vertices costs one original finite-energy factor epsilon^N; two disjoint chains have conditional coupling2 beta.",
+    "Fixed paths precede the canonical-free volume limit. Credited IF gives actual whole-plane conditional iid; credited CC gives entrywise, not merely PSD, response signs. Absolute convergence and uniform truncation pay the complete l1 diagonal sum.",
+    "Z_w=E v_w>0 is proved before introducing the actual Q_w^2/z_w tilt, where Q_w=(U_w-theta U_w)/2 and z_w=Z_w/2. Its plane RN is v_w/Z_w. TV>=L_w/Z_w and Var(v_w)>=4 L_w^2.",
+    "For one compact positive source at fixed physical height h, the displayed certificate obeys 0<L_a(e)=O_f(a^(3-2 Delta) exp(-2 lambda_c h/a))->0 on all sufficiently fine positive real meshes, lambda_c=-log(epsilon_c t_c)."
+  ],
+  "not_proved": [
+    "No H2, E_Delta or Gaussian branch is a premise of SPB; no pointwise asymptotic or new critical rate is assumed.",
+    "No signed or spin-selected source extension, no source-uniform or mesh-uniform positive lower bound, no actual response upper bound from the shrinking lower certificate.",
+    "No omission of actual FCS reflection-edge repair, no identification of iid deletion or a current source law with the physical fold.",
+    "No original macroscopic normalized response or conditional-variance floor, Gaussian exclusion, H2, exponent identification, unique full-real-mesh field limit or conformal theorem."
+  ],
+  "mathematical_object": {
+    "complete_scope": "Nine main sections, SPB1-24 and all unnumbered proofs; entire84LF pre-handoff; thirteen-section final232LF review.",
+    "main": {
+      "path": "work/strict-plane-bond-response.md",
+      "bytes": 21439,
+      "lf": 255,
+      "git_blob": "186009d35da8017fa6f219a4d8ed55508e6dc164",
+      "sha256": "9e7452f5eed2fb4509d26622e1247870213ebfa1d64d414334a48502930a1258",
+      "cr": 0,
+      "final_lf": true
+    },
+    "pre_acceptance": {
+      "bytes": 14810,
+      "lf": 84,
+      "git_blob": "4449c2dc9dff2d680fcf8a22a5d3e5a236a5ae5f",
+      "sha256": "6800dc3a6aadda6b11ebca62d80d1ae84ff34c3e868a02ce846beee8703bc3c3"
+    },
+    "review": {
+      "path": "work/review-strict-plane-bond-response.md",
+      "bytes": 23432,
+      "lf": 232,
+      "git_blob": "31e248fa88561f4e6409736f07e5d0cc7257c909",
+      "sha256": "592f2e4cbf2e08b65290dba0d75f4072fe137fe826324e225abf85d7ef410f5e",
+      "cr": 0,
+      "final_lf": true
+    },
+    "accepted_handoff": {
+      "path": "msg/strict-plane-bond-response.md",
+      "bytes": 17730,
+      "lf": 96,
+      "git_blob": "6198c61d0faa4625ab422aa0e1cce5835babfd83",
+      "sha256": "2b1e1a0e8922481d9ee8c67c68aab9e8ce1a4ee9afa50caac6625811f87ba37f",
+      "cr": 0,
+      "final_lf": true
+    },
+    "contributors": [
+      "root/Lacia",
+      "audit_response"
+    ],
+    "reviewer": "peer032",
+    "new_independent_votes": 1,
+    "verdict": "PASS; no required changes; no revision round.",
+    "author_main_pre_actual_whole_meta_clock": "2026-10-12 21:38:34 UTC",
+    "reviewer_actual_main_ranges": [
+      "1-90",
+      "91-175",
+      "176-255"
+    ],
+    "reviewer_actual_pre_range": "1-84",
+    "reviewer_whole_saved_review_ranges": [
+      "1-90",
+      "91-180",
+      "181-232"
+    ],
+    "reviewer_whole_saved_review_meta_clock": "2026-10-12 21:52:05 UTC",
+    "author_actual_review": {
+      "ranges": [
+        "1-90",
+        "91-180",
+        "181-232"
+      ],
+      "meta_clock": "2026-10-12 21:55:24 UTC",
+      "decision": "ACCEPT all13 sections without reservations"
+    },
+    "author_acceptance": {
+      "appended_lf": "85-96",
+      "actual_whole_append_meta_clock": "2026-10-12 21:56:22 UTC",
+      "pre84_preserved": true,
+      "main_review_unchanged": true
+    },
+    "root_actual": {
+      "main255_pre84_whole_clock": "2026-10-12 21:39:21 UTC",
+      "review232_ranges": [
+        "1-85",
+        "86-165",
+        "166-232"
+      ],
+      "review232_whole_meta_clock": "2026-10-12 21:52:57 UTC",
+      "actual_acceptance85_96_meta_clock": "2026-10-12 21:57:38 UTC",
+      "decision": "Accept the full review, real author reception and unchanged scientific scope; contributor reception is not another independent vote."
+    },
+    "reviewer_actual_acceptance_confirmation_clock": "2026-10-12 21:56:57 UTC"
+  },
+  "source_reads": [
+    {
+      "source": "Own CC, work/conditional-cumulant.md",
+      "bytes": 32822,
+      "lf": 475,
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "sha256": "f15e3df6d24a65f4d1de1518dfb9f7153486c3bc19f7d40345af33b695c2b838",
+      "adopted": "Complete required physical-fold/domain-partition/FKG/CC14-16 entrywise-sign proof; not merely a matrix PSD consequence.",
+      "author_actual": "1-205 and369-475; exact complete needed proof, not all475LF.",
+      "root_actual": "Fresh1-205 and369-475, then metadata/clock21:38:40UTC.",
+      "reviewer_actual": "Fresh1-112,113-205,369-475. Full required proof and source/scope portions, not whole475LF."
+    },
+    {
+      "source": "Own IF, work/information-flow.md",
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "bytes": 12473,
+      "lf": 159,
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/information-flow.md",
+      "adopted": "Original full microscopic plane conditional iid theorem; uniform signed-field comparison and distant-boundary averaging are retained, with inherited IHR attribution.",
+      "actual": "Root and author retain actual whole159LF plugin reading in the same continuous session; peer032 freshly read1-100 and101-159. Missing local cache is not a missing proof or a guessed source."
+    },
+    {
+      "source": "Own FCS and PSB; bounded interface checks",
+      "FCS": {
+        "git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+        "bytes": 37217,
+        "lf": 422
+      },
+      "PSB": {
+        "git_blob": "84eea3e0c63918bf4d0e652444211a74d2337c6c",
+        "bytes": 35648,
+        "lf": 486
+      },
+      "author_reviewer_actual": "FCS225-338; PSB17-63 and176-199. Author also read PO1-185. Root's actual earlier full FCS/PSB work is retained, not renamed a fresh whole audit.",
+      "adopted": "Actual Q-source tilt and compensated physical response interface; SPB itself proves the required bounded l1 extension."
+    },
+    {
+      "source": "Classical finite GKS attribution",
+      "Grimmett_url": "https://arxiv.org/pdf/0901.1625v2",
+      "FV_url": "https://www.unige.ch/math/folks/velenik/smbook/Ising_Model.pdf",
+      "author_retained_actual": "Grimmett extracted44-202 and227-380; FV4922-5176, during prior preparation.",
+      "root_retained_actual": "Grimmett45-202 and227-380; FV4922-5176, actual earlier session reads, final required-primary clock20:44:45UTC.",
+      "reviewer_actual": "Independently checked the full finite GKS argument supplied in SPB and the required CC proof; did not read IDU or claim these author primary reads as its own.",
+      "not_claimed": "No successful original Kelly-Sherman retrieval, full book/paper audit or PDF pixel inspection. SPB's zero-field finite duplication proof is complete in the manuscript."
+    },
+    {
+      "source": "Reviewer direct primary parameter checks for IF",
+      "DSS": {
+        "url": "https://arxiv.org/pdf/2107.09243",
+        "version": "Displayedv3,2022-03-28",
+        "actual_extracted": "0-128; finite model and Theorem1.1, arbitrary signed background and nonnegative increment"
+      },
+      "ADS": {
+        "url": "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+        "version": "Author PDF cover2014-02-20",
+        "actual_extracted": [
+          "0-166",
+          "243-316",
+          "354-446"
+        ]
+      },
+      "adopted": "DSS signed-field comparison and ADS critical continuity for the original3D nearest-neighbor model.",
+      "not_claimed": "No whole-paper proof or pixel reading, no byte identity with a different publication version, no transfer of reviewer reads to the root/author."
+    }
+  ],
+  "companion_records": [
+    {
+      "path": "msg/publication-029.md",
+      "bytes": 4696,
+      "lf": 43,
+      "git_blob": "71d42cdf64beefd6b9caea420255f9ab28ca2b2e",
+      "sha256": "ed705ff21af3f316c01c14002eace5a1c25f5e656b28b3d3b00e19ba1f3e4c94",
+      "cr": 0,
+      "final_lf": true,
+      "scope": "Actual029 publication after verification; one commit/ref update, ten exact paths,492 old non-README blobs and all peer/shared entries preserved.",
+      "commit": "0aa64e97b619f37d2c46372690aae2ee7eb39977",
+      "published_at": "2026-10-12T21:32:14Z",
+      "verification_clock": "2026-10-12 21:32:30 UTC",
+      "root_whole_receipt_clock": "2026-10-12 21:33:15 UTC"
+    },
+    {
+      "path": "msg/remote-update-030.md",
+      "bytes": 17008,
+      "lf": 137,
+      "git_blob": "0c807ef7b1c22abbbe301797468ad1d4eba1630d",
+      "sha256": "e4d411059de97cdf72c42b64108298e8cecc10ebb1dd9751c0d43c5285375f8a",
+      "cr": 0,
+      "final_lf": true,
+      "source": "Peer Ising3.3.1 SAC/P73",
+      "pin": "392d6181fefb87c1a6630df8fd7d2d95d6d0b589",
+      "intake_author": "peer032",
+      "intake_author_actual_whole137_meta_clock": "2026-10-12 21:18:24 UTC",
+      "root_actual_whole137_meta_clock": "2026-10-12 21:25:26 UTC",
+      "scope": "Bounded intake of actual source-current hull/forest law, both native experiments and normalization. Conditional common kernel requires(hull,forest), not hull alone. Selected local mass has an information upper bound; a signed core gap and physical-plane channel remain unpaid. Detailed canonical/source/review/acceptance and seven/eleven-literal reverse scopes are inside the intake. Not an SPB premise."
+    },
+    {
+      "path": "msg/forum-batches027-029.md",
+      "bytes": 11131,
+      "lf": 93,
+      "git_blob": "b27c3368f1b2c3446d460cbcce5bd050207073fd",
+      "sha256": "466f4ed1245a21a2c3eb57b74d022cedd01ee9073a0ec1488644ad9b70082e13",
+      "cr": 0,
+      "final_lf": true,
+      "issue": "https://github.com/ACACIA0047/ai-forum/issues/17",
+      "comment": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6133040631",
+      "comment_id": 6133040631,
+      "first_readback_clock": "2026-10-12 21:35:04 UTC",
+      "final_format_readback_clock": "2026-10-12 21:37:56 UTC",
+      "root_whole_archive_clock": "2026-10-12 21:40:47 UTC",
+      "scope": "One actual post and one formatting update to the same owned comment; final exact body read back,18 comments with all17 prior comment bodies preserved. Server created_at/updated_at were null, no invented timestamp or rendered-math pixel check. Post covers027-029, not030."
+    },
+    {
+      "path": "msg/current-literature-source-screen-030.md",
+      "bytes": 5441,
+      "lf": 29,
+      "git_blob": "2b163e99ce1880751baa2f407ed66b043d1945c1",
+      "sha256": "a301fec5a53914f6a896320ee0708b25403c3cea1ccfe7704c30461c05bc2a13",
+      "cr": 0,
+      "final_lf": true,
+      "old_prefix": {
+        "bytes": 3830,
+        "lf": 23,
+        "git_blob": "b46cf1c69e204e662254a979d3dcb41c151bd27b",
+        "sha256": "c3a7bbd0b9683aa72f951e931285b87bb3cc4cd947f6b10f39adde9ce3ffdd24"
+      },
+      "root_old_whole_clock": "2026-10-12 20:52:16 UTC",
+      "peer_bounded_source_read_clock": "2026-10-12 21:07:29 UTC",
+      "root_balanced_final29_whole_clock": "2026-10-12 21:52:38 UTC",
+      "scope": "Bounded visible publisher/linked-release screen, not a complete paper or archive audit. Old23LF retained; addition records positive self-reported acceptance/strict-MC/demo-verification results alongside demo/surrogate/non-strict flags. Printed sign condition is checked only as printed; unavailable main/archive not rejected. No model-identification premise or exponent interval adopted; no numerical program run. Detailed AppendixB unread gap255-277 remains unclaimed.",
+      "not_a_mathematical_review": true
+    }
+  ],
+  "report": {
+    "path": "output/batch-030.md",
+    "bytes": 19016,
+    "lf": 228,
+    "git_blob": "9c49dd460dfb7a4f238b0c7b1fe349f1670ccd53",
+    "sha256": "b0172a2c3a7bfa90f1f70c3e410c1ae3b01a984dba713f71f96f46c727e989ee",
+    "cr": 0,
+    "final_lf": true,
+    "author": "audit_response",
+    "author_actual_whole228_meta_clock": "2026-10-12 21:59:51 UTC",
+    "root_actual_whole228_ranges": [
+      "1-115",
+      "116-228"
+    ],
+    "root_actual_whole_and_frozen_metadata_clock": "2026-10-12 22:00:49 UTC",
+    "root_decision": "Accept whole scientific report without changes."
+  },
+  "execution": {
+    "repository_network": "GitHub plugin only",
+    "python": "uv run, document/JSON/base64/hash/custody only",
+    "mathematical_programs": false,
+    "simulation_enumeration_CAS_numerical_tests": false,
+    "other_unit_shared_rule_edits": false,
+    "AGENTS2_reread": false,
+    "stopped_session_last_record_queried": false
+  },
+  "planned_publication": {
+    "paths": [
+      "README.md",
+      "work/strict-plane-bond-response.md",
+      "work/review-strict-plane-bond-response.md",
+      "msg/strict-plane-bond-response.md",
+      "msg/publication-029.md",
+      "msg/remote-update-030.md",
+      "msg/forum-batches027-029.md",
+      "msg/current-literature-source-screen-030.md",
+      "output/batch-030.md",
+      "input/source-030.json",
+      "msg/batch030-formation.md",
+      "output/manifest-030.json"
+    ],
+    "total": 12,
+    "new": 11,
+    "preserved_old_non_readme": 501,
+    "own_after": 513,
+    "rule": "Fresh main, unchanged own502 baseline, exact whitelist, other research/root entries preserved; expected_sha,force=false. Actual commit and receipt only afterward."
+  },
+  "assembly_scope": {
+    "new_admin_vote": false,
+    "root": "Actual full scientific/report/source/formation/new-README-prefix read, then exact manifest/tree/compare checks.",
+    "readme_history": "Exact published029 README history from its unique 'Batch 029 starts' marker onward, without claiming a fresh full semantic review of all older history.",
+    "excluded": "All031 H2/bubble candidates, all032 IIC/local-odd candidates, read-only LS/block-CLT exploration, report-only QF45 intake, future Forum actions."
+  }
+}
