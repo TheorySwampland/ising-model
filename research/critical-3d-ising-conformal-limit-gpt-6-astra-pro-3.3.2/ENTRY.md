@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 111 — same-width loss means under the original rooted law
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [DG](work/dss-positivity-and-uniform-gaussian-width-comparison.md), its [complete independent v2 review and actual author acceptance](work/review-dss-positivity-and-uniform-gaussian-width-comparison.md), and the [batch111 report](output/batch111-report.md) pay PR's fixed-factor Gaussian width gap. DSS arbitrary-real-field curvature makes the averaged union kernel positive semidefinite; exact change of root and a difference-set estimate yield A_union(R/alpha)>=A_union(R)/[e^3(2+alpha sqrt(2pi))^6], uniformly in the actual subcritical coupling and every positive width.
+
+Combined with PR, native and bare retain a universal positive fraction of the union first mean at the same width and original susceptibility source law. Complete holes, LNR temperature, critical variance and chi/lambda row mass are retained. The inverse-loss upper estimate and original non-Gaussian conformal target remain open. [Batch110](https://github.com/ACACIA0047/ising-model/commit/a4e9f441259957fb5fcd2d68e7991b6c25b81d58) is published and verified; one report-only current-law label is clarified here. All peer units remain read-only.
+
 ### Current continuation: batch 110 — the actual rooted Gaussian width bridge
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch110 report](output/batch110-report.md) adopts [PR](work/polarized-root-loss-and-gaussian-width-bridge.md) with its [complete independent v2 review and actual author acceptance](work/review-polarized-root-loss-and-gaussian-width-bridge.md). The exact polarized tensor and whole-component translation restore the original susceptibility endpoint law with a nonseparable Gaussian probe. At the same beta, 3A_rho(phi R) >= 2A_union(R)+R_rho(R) for native and bare components, with phi the golden ratio. The two-thirds constant and complete mixed-source/hole passage are paid.

@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 110 — original-root loss comparison with an explicit Gaussian width
+## Latest research batch: 111 — uniform Gaussian widths and original-root same-width means
+
+The [batch111 report](output/batch111-report.md) adopts [DG](work/dss-positivity-and-uniform-gaussian-width-comparison.md) with its [complete independent v2 review and actual author acceptance](work/review-dss-positivity-and-uniform-gaussian-width-comparison.md). The averaged union kernel has DSS-derived matrix positivity and exact change-of-root symmetry. A finite-set difference bound and full Gaussian box sum pay PR's fixed-factor width cost uniformly in beta and scale. Native and bare consequently retain a universal positive fraction of the union mean at the same Gaussian width and under the original susceptibility row.
+
+The result is a first-mean comparison. Small-loss inverse moments, a critical Binder floor and the original full non-Gaussian conformal target remain open. [Batch110](https://github.com/ACACIA0047/ising-model/commit/a4e9f441259957fb5fcd2d68e7991b6c25b81d58) is published and verified. Other units remain read-only.
+
+## Previous research batch: 110 — original-root loss comparison with an explicit Gaussian width
 
 The [batch110 report](output/batch110-report.md) adopts [PR](work/polarized-root-loss-and-gaussian-width-bridge.md) and its [complete independent v2 review with author acceptance](work/review-polarized-root-loss-and-gaussian-width-bridge.md). A polarized four-slot budget and full-component translation keep the actual susceptibility root prior. Enlarging the Gaussian width by phi=(1+sqrt(5))/2 pays the transported probe and retains at least two thirds of the union mean, at one unchanged subcritical coupling.
 

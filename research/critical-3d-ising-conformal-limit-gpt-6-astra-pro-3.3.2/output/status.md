@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 111 status — uniform width comparison and same-width original-root means
+
+**Original proposition: OPEN.** [DG](../work/dss-positivity-and-uniform-gaussian-width-comparison.md), its [complete independent v2 review and actual author acceptance](../work/review-dss-positivity-and-uniform-gaussian-width-comparison.md), and the [batch111 report](batch111-report.md) are adopted. For all actual 0<beta<beta_c, R>0 and alpha>=1, A_union(R/alpha)>=c_3(alpha)A_union(R), with c_3(alpha)=1/[e^3(2+alpha sqrt(2pi))^6]. The proof uses named DSS covariance domination, finite curvature, absolute chi passage, exact anchored symmetry, a difference-set lemma and full Gaussian boxes.
+
+PR now yields A_rho(R)>=2c_3(phi)A_union(R)/3+R_rho(R/phi)/3 for native and bare at the same beta and original root law. The single-four-source remainder and all LNR normalizers are retained. The sharp two-thirds same-width constant, original inverse-loss upper bound, positive critical Binder floor and full conformal target remain unpaid. [Batch110](https://github.com/ACACIA0047/ising-model/commit/a4e9f441259957fb5fcd2d68e7991b6c25b81d58) is published and verified.
+
 ## Batch 110 status — the same-beta rooted Gaussian component-loss bridge
 
 **Original proposition: OPEN.** [PR](../work/polarized-root-loss-and-gaussian-width-bridge.md), its [complete independent v2 review and actual author acceptance](../work/review-polarized-root-loss-and-gaussian-width-bridge.md), and the [batch110 report](batch110-report.md) are adopted. Pair exchange and translation give the exact original-root loss budget A_rho+2B_rho=2A_union+R_rho and transport B_rho to the original susceptibility row. The Gaussian quadratic form yields 3A_rho(phi R)>=2A_union(R)+R_rho(R), with all laws and true holes at the same beta.

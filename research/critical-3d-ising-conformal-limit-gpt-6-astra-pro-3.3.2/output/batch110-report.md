@@ -28,7 +28,7 @@ With phi = (1+sqrt(5))/2, the theorem is
        \qquad\rho=\mathrm{nat,bare}.}
 \]
 
-The nonnegative remainder is a single-four-current all-marks-connected weight under the genuine polarized fourth prior. Thus the enlarged native or bare Gaussian mean retains at least two thirds of the smaller union mean. Both sides keep the same beta, chi and original endpoint law. The theorem is valid for every fixed positive R and every strictly subcritical beta; it assumes no scaling exponent or continuum limit.
+The nonnegative remainder is a single-four-source-current all-marks-connected weight under the genuine polarized fourth prior. Thus the enlarged native or bare Gaussian mean retains at least two thirds of the smaller union mean. Both sides keep the same beta, chi and original endpoint law. The theorem is valid for every fixed positive R and every strictly subcritical beta; it assumes no scaling exponent or continuum limit.
 
 ## 2. How polarization restores the source law
 
