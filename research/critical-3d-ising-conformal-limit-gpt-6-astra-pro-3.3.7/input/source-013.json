@@ -1,0 +1,502 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "013",
+  "date_utc": "2026-10-12",
+  "state": "Frozen research synthesis; actual publication objects belong to the later separate receipt.",
+  "complete_original_target": "OPEN: original unit-coupling zero-field critical free infinite NN Z3 Ising; fixed c>0 and Delta in (1/2,1); all real a to zero without subsequence; strong S-prime law and all real Schwartz mixed moments; non-Gaussianity; full scalar OS including clustering; smooth separated kernels; exact Riesz S2; all finite-image Mobius including SCT.",
+  "hypotheses": {
+    "H2": "Unproved full-real-mesh normalized Riesz bulk covariance limit for all real compact smooth tests.",
+    "G": "Additional unproved branch: all fixed finite Schwartz bulk vectors have centered Gaussian law limits with covariance Q.",
+    "scope": "HG exact comparison and AF finite-pin identities do not require H2; explicit scale claims do. PK application requires H2 plus G. None solves or disproves the complete original target."
+  },
+  "intake": {
+    "main": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+    "root_tree": "ef81c7e4920e739dc398b034775ff62b3e6e2c19",
+    "research_tree": "497e4fb2dfd1477bbea4b3e5863860627f3caa46",
+    "own_tree": "64be9426de70f020347ce52de34104570dd235ef",
+    "own_leaf_count": 294,
+    "own_tree_truncated": false,
+    "local_matched": 294,
+    "local_modified_at_intake": [],
+    "local_missing_at_intake": [],
+    "full_inputs_read_local_and_remote": [
+      {
+        "path": "AGENTS.md",
+        "bytes": 817,
+        "LF": 30,
+        "CR": 0,
+        "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+        "blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/ENTRY.md",
+        "bytes": 5979,
+        "LF": 67,
+        "CR": 0,
+        "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+        "blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/problem.md",
+        "bytes": 2354,
+        "LF": 18,
+        "CR": 0,
+        "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+        "blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/README.md",
+        "bytes": 1567,
+        "LF": 19,
+        "CR": 0,
+        "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+        "blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+      }
+    ]
+  },
+  "local_shared_guide_preserved": {
+    "path": "AGENTS.md",
+    "bytes": 998,
+    "LF": 31,
+    "CR": 0,
+    "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+    "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+    "reason": "Pre-existing local change in a read-only shared file. Full local and remote versions read and compatible; not overwritten, not selected for publication.",
+    "remote_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+  },
+  "proof_review_packets": [
+    {
+      "packet": "hole-geometry",
+      "author": "/root/hole_geometry013",
+      "author_version": "v1",
+      "reviewer": "/root/positive_kernel013",
+      "disposition": "PASS",
+      "review_scope": "Complete ten sections, HG1-HG40, full author handoff; no proof-formation contribution by reviewer.",
+      "required_repairs": 0,
+      "execution_description_repairs": 0,
+      "source_note": "Two normalization inconsistencies in the original Lebowitz pages are recorded by the reviewer; they are not errors copied into HG and require no HG manuscript repair.",
+      "frozen_sha256": {
+        "work/hole-geometry.md": "4452d2e3cd8227e2710da07b0c9ab3cbaf0420c76fed14cb8b06525fa496df01",
+        "msg/hole-geometry.md": "2e4d9f1495de94aab42b66009e1f8274db2276e7e17bcac5d4e9e16841b941e5",
+        "work/review-hole-geometry.md": "ca86d6764cead71cf102e0d7d3cd73d02e34d04c3e1df7668f9c940ab76fd82f",
+        "msg/review-hole-geometry.md": "5137411daeb14abf8931272f41058b8a514c5fb5b140d59a0cab686b796d4fd5"
+      },
+      "files": [
+        {
+          "path": "work/hole-geometry.md",
+          "bytes": 31811,
+          "LF": 483,
+          "CR": 0,
+          "sha256": "4452d2e3cd8227e2710da07b0c9ab3cbaf0420c76fed14cb8b06525fa496df01",
+          "git_blob": "ed8563b115039922e829d9720488f083c2011530"
+        },
+        {
+          "path": "msg/hole-geometry.md",
+          "bytes": 12629,
+          "LF": 147,
+          "CR": 0,
+          "sha256": "2e4d9f1495de94aab42b66009e1f8274db2276e7e17bcac5d4e9e16841b941e5",
+          "git_blob": "fb152cca244fc7b7323b99593bcb0af3eeb7f735"
+        },
+        {
+          "path": "work/review-hole-geometry.md",
+          "bytes": 22723,
+          "LF": 294,
+          "CR": 0,
+          "sha256": "ca86d6764cead71cf102e0d7d3cd73d02e34d04c3e1df7668f9c940ab76fd82f",
+          "git_blob": "0344a88b4c78f76284793eca94f249e3fd50108e"
+        },
+        {
+          "path": "msg/review-hole-geometry.md",
+          "bytes": 15268,
+          "LF": 164,
+          "CR": 0,
+          "sha256": "5137411daeb14abf8931272f41058b8a514c5fb5b140d59a0cab686b796d4fd5",
+          "git_blob": "0ef988bb20f7b8073573925e1f3361702e155ea1"
+        }
+      ]
+    },
+    {
+      "packet": "aperture-four-source",
+      "author": "/root/four_source013",
+      "author_version": "v2",
+      "reviewer": "/root/hole_geometry013",
+      "disposition": "PASS",
+      "review_scope": "Complete final v2 AF1-AF40, all ten sections and final author handoff. Reviewer independently reconstructed v1 from the one-sentence inverse patch, then read complete v2. Root's BS Section 7 Theorem BS4 plus AF17 composition is separately checked in review Section 10; no new ancestor vote.",
+      "required_repairs": 1,
+      "execution_description_repairs": 0,
+      "repair": "AF34's divided lower bound now assumes all three probes are nonzero, in addition to disjoint support; AF5 retains arbitrary probes. This avoids 0/0 and ensures denominator at least the product of their squared norms. Exactly one manuscript sentence changed; the handoff records complete v1 identities and the exact patch.",
+      "previous_author_versions": [
+        {
+          "version": "v1",
+          "main": {
+            "bytes": 33442,
+            "LF": 562,
+            "CR": 0,
+            "sha256": "6f9611954a9771d23222903925283d85f32ab8feb765515f1c524c4e43556bdb",
+            "git_blob": "2e1dc4b2689b28671d6bd1063194b88535b51058"
+          },
+          "handoff": {
+            "bytes": 10936,
+            "LF": 122,
+            "CR": 0,
+            "sha256": "791a259e8ebe7205269e998c4707114a0fc71c456e1ef4b86699a2b4e254a660",
+            "git_blob": "8b79a9bce458cdb248959cae65a926ab36793488"
+          },
+          "status": "Required zero-probe domain repair identified before any final PASS; not the final publication version."
+        }
+      ],
+      "frozen_sha256": {
+        "work/aperture-four-source.md": "3e1be65dc6acc609bc10bf390eb23d3f30021eff47010ab1b9e4cfcd94ce16d2",
+        "msg/aperture-four-source.md": "03095bca829fe3df6b4903de294eacaddfc577f2e3224606fe0f74010489c18a",
+        "work/review-aperture-four-source.md": "a3f9e55c682605d23f50614de0357170d2c3e6962529f3fe8869886fbb0467c2",
+        "msg/review-aperture-four-source.md": "2ac03f8673b55e2bfc0a4f7716b9efbfc2402c037571245d41b09fe43502045e"
+      },
+      "files": [
+        {
+          "path": "work/aperture-four-source.md",
+          "bytes": 33454,
+          "LF": 562,
+          "CR": 0,
+          "sha256": "3e1be65dc6acc609bc10bf390eb23d3f30021eff47010ab1b9e4cfcd94ce16d2",
+          "git_blob": "68b3d2b25ca79d05ca621799108ea1ebcde2562a"
+        },
+        {
+          "path": "msg/aperture-four-source.md",
+          "bytes": 12785,
+          "LF": 144,
+          "CR": 0,
+          "sha256": "03095bca829fe3df6b4903de294eacaddfc577f2e3224606fe0f74010489c18a",
+          "git_blob": "bccb071dff9c8f2db9ecb2dd5d0994d1250485a2"
+        },
+        {
+          "path": "work/review-aperture-four-source.md",
+          "bytes": 29901,
+          "LF": 352,
+          "CR": 0,
+          "sha256": "a3f9e55c682605d23f50614de0357170d2c3e6962529f3fe8869886fbb0467c2",
+          "git_blob": "686cda4f3811d3c9ab79c10855bbc93c0e49050a"
+        },
+        {
+          "path": "msg/review-aperture-four-source.md",
+          "bytes": 9224,
+          "LF": 115,
+          "CR": 0,
+          "sha256": "2ac03f8673b55e2bfc0a4f7716b9efbfc2402c037571245d41b09fe43502045e",
+          "git_blob": "246134a5131a3ab75fdc694a70b91e3ac2c7695f"
+        }
+      ]
+    },
+    {
+      "packet": "positive-kernel",
+      "author": "/root/positive_kernel013",
+      "author_version": "v1",
+      "reviewer": "/root",
+      "disposition": "PASS",
+      "review_scope": "All thirteen sections, PK1-PK50 and PK-A through PK-F, complete handoff; independent full ZZ source check. Root's earlier fixed-trace scope question supplied no formula or proof, as disclosed in the review.",
+      "required_repairs": 0,
+      "execution_description_repairs": 0,
+      "frozen_sha256": {
+        "work/positive-kernel.md": "19dbc0d738cb83221d864d0d72de4a7b1bb6dbddd0719b392ffcd09feb962548",
+        "msg/positive-kernel.md": "8dba24c630fadf19809406198f635025e9e4f890bbce941b5740ac7717510800",
+        "work/review-positive-kernel.md": "7c4f71e26eb8f168ba4ef52dad9b94a09379b5a0b415b80953d54b1e4fe3c5db",
+        "msg/review-positive-kernel.md": "36a5290b674554fdc48c1c630937cb2a9cd45a242a81a9d4fd808c46a709e517"
+      },
+      "files": [
+        {
+          "path": "work/positive-kernel.md",
+          "bytes": 35888,
+          "LF": 605,
+          "CR": 0,
+          "sha256": "19dbc0d738cb83221d864d0d72de4a7b1bb6dbddd0719b392ffcd09feb962548",
+          "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828"
+        },
+        {
+          "path": "msg/positive-kernel.md",
+          "bytes": 19566,
+          "LF": 236,
+          "CR": 0,
+          "sha256": "8dba24c630fadf19809406198f635025e9e4f890bbce941b5740ac7717510800",
+          "git_blob": "7a947e722dc3e755f18fa3c3b28b17a445163168"
+        },
+        {
+          "path": "work/review-positive-kernel.md",
+          "bytes": 12288,
+          "LF": 100,
+          "CR": 0,
+          "sha256": "7c4f71e26eb8f168ba4ef52dad9b94a09379b5a0b415b80953d54b1e4fe3c5db",
+          "git_blob": "4df3db5d1e7ee2f6c1031aeff8b23b70ea9bfb45"
+        },
+        {
+          "path": "msg/review-positive-kernel.md",
+          "bytes": 4081,
+          "LF": 38,
+          "CR": 0,
+          "sha256": "36a5290b674554fdc48c1c630937cb2a9cd45a242a81a9d4fd808c46a709e517",
+          "git_blob": "c1025eba890892628f8a320efa23c95be0a51be5"
+        }
+      ]
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "ZZ",
+      "authors": "Y. Zheng; Q. Zhou",
+      "title": "Gaussian rigidity for infinite exchangeable sequences",
+      "version": "arXiv:2606.25976v1; submitted 2026-06-24",
+      "primary_url": "https://arxiv.org/html/2606.25976v1",
+      "metadata_url": "https://arxiv.org/abs/2606.25976",
+      "adoption": "General scalar Gaussian directing-measure rigidity from a Gaussian conditional-iid pair; critical Hardy double domination and Cramer decomposition are credited to the source. Original Ising random-kernel tightness, all-real-mesh transfer, likelihood process and finite-source experiment are in PK.",
+      "actual_readers": {
+        "positive_kernel013": "Complete official HTML extraction: all four sections, all intermediate proofs and references; formula alttext preserved.",
+        "root": "Independently found official abstract in search and read the same complete formula-preserving official HTML extraction, all four sections and references.",
+        "batch013_audit": "Local source identity check only; not a new full external-paper mathematical review."
+      },
+      "reading_copies": [
+        {
+          "local_reading_copy": "/tmp/ising337-positive-kernel-zheng-zhou.html",
+          "bytes": 241770,
+          "sha256": "4851bd6bf4a87909034fdbba5d47db30ccca002f3a607920d2b63233ddba7900",
+          "git_blob": "443dfb497da98d26ac7fa348c6a18065e661a15f"
+        },
+        {
+          "local_reading_copy": "/tmp/ising337-positive-kernel-zheng-zhou.txt",
+          "bytes": 25723,
+          "sha256": "596683cf2f6f5ca04c7913cd5d658e28b0da3d19ec67a66d31fc23c50ef73847",
+          "git_blob": "73cf7181d152baf091d7b91b9768e2dfd562e72a"
+        }
+      ],
+      "access_boundary": "web open of official abstract/HTML returned DisabledError; author ordinary curl of official HTML succeeded. Missing bs4 during initial extraction was replaced by a standard-library parser; no dependency installation. Search aggregates were not a proof source."
+    },
+    {
+      "id": "Hardy",
+      "author": "G. H. Hardy",
+      "title": "A theorem concerning Fourier transforms",
+      "publication": "J. London Math. Soc. s1-8 (1933), 227-231",
+      "primary_url": "https://doi.org/10.1112/jlms/s1-8.3.227",
+      "adoption": "Critical matched Gaussian uncertainty theorem. Exact normalization checked in ZZ Theorem 2.1 and Fernandez-Bertolin-Vega arXiv:2507.08370v1, Section 1 Theorem 2 and Remark 1.",
+      "normalization_crosscheck": {
+        "authors": "A. Fernandez-Bertolin; L. Vega",
+        "title": "A theorem concerning Fourier transforms: A survey",
+        "primary_url": "https://arxiv.org/html/2507.08370v1",
+        "actual_scope": "Root read Section 1 Theorem 2 and Remark 1 for the exact critical statement; not a complete survey review."
+      },
+      "actual_readers": {
+        "positive_kernel013": "Original bibliographic identity; exact used statement fully read in ZZ, not a new original Hardy proof audit.",
+        "root": "Publisher record and complete returned five-page PDF OCR, 141 renderer lines; damaged formula OCR checked against the cited exact statements."
+      },
+      "access_boundary": "Screenshot requests for first three pages returned text placeholders only; direct Wiley download HTTP 403. Root did not see actual Hardy page images or claim a clean original-proof transcription."
+    },
+    {
+      "id": "Cramer",
+      "author": "H. Cramer",
+      "title": "Uber eine Eigenschaft der normalen Verteilungsfunktion",
+      "publication": "Mathematische Zeitschrift 41 (1936), 405-414",
+      "primary_url": "https://doi.org/10.1007/BF01180430",
+      "adoption": "Used iid-difference Gaussian decomposition special case; general historical attribution retained.",
+      "actual_readers": {
+        "positive_kernel013": "Bibliographic identity; special case and degeneracies read in ZZ Proposition 3.3.",
+        "root": "Publisher metadata and GDZ viewer shell, not the complete historical proof. The exact iid-difference special case independently proved in review-positive-kernel Section 4 via entire mgf, zero-free logarithm and Cauchy coefficient bounds."
+      },
+      "access_boundary": "Publisher content was not a full accessible proof; no claim of full 1936-paper review."
+    },
+    {
+      "id": "GHS-Lebowitz",
+      "author": "J. L. Lebowitz",
+      "title": "GHS and other Inequalities",
+      "publication": "Communications in Mathematical Physics 35 (1974), 87-92",
+      "primary_url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "adoption": "Nonpositive three-spin cumulant in nonnegative fields; GHS attribution remains Griffiths-Hurst-Sherman. Used for positive-hole magnetization submodularity only.",
+      "actual_readers": {
+        "hole_geometry013": "Complete returned renderer LF0-201; actual local images of printed pp.87-91, including (1.8), (2.3), (2.5a) and proof through (2.17).",
+        "positive_kernel013": "Independently complete renderer and actual same five page images during HG review.",
+        "root": "Complete HG manuscript and review/source logs; no new root image inspection of this paper.",
+        "batch013_audit": "Local original PDF identity check only."
+      },
+      "reading_copies": [
+        {
+          "local_reading_copy": "/tmp/hg013-lebowitz-ghs.pdf",
+          "bytes": 545349,
+          "sha256": "6a2d4be706b72c7c1a040b27ce95fbc3e65c4fa05cc975909d61801f36e51e20",
+          "git_blob": "71843beba8ed45474f6dd0e95bd4e986db7acb78"
+        }
+      ],
+      "source_correction_note": "HG reviewer recorded original-page normalization inconsistencies in (2.1) and (2.10). Reading with (1.3), (2.6) and the explicit conditional expectation description restores the intended probability normalization. HG does not reproduce the inconsistent formulas; no HG repair required."
+    },
+    {
+      "id": "DSS",
+      "authors": "J. Ding; J. Song; R. Sun",
+      "title": "A New Correlation Inequality for Ising Models with External Fields",
+      "version": "arXiv:2107.09243v3, 2022-03-28",
+      "primary_url": "https://arxiv.org/pdf/2107.09243",
+      "adoption": "Removal of arbitrary signed common field while retaining the nonnegative plus/minus increment, including infinite pin increments. HG independently supplies actual conditional-law and infinite-hole limits through reviewed AP.",
+      "actual_readers": {
+        "hole_geometry013": "Model, Theorem 1.1, Corollary 1.3, Remarks 1.2/1.4, renderer through LF195; complete theorem proof adopted through already reviewed AP/SI.",
+        "positive_kernel013": "New complete main Section 2 double induction, Lemma 2.1 and Section 3 proofs of Corollary 1.3, alongside model/statement; combined displayed coverage LF0-1106, not all references/appendices.",
+        "root": "No new full DSS proof reading in this batch; used complete HG review and inherited certified interfaces."
+      },
+      "access_boundary": "Reviewer has no new local PDF download, so no invented local PDF byte identity. Any incomplete combined output was supplemented as recorded in review handoff."
+    },
+    {
+      "id": "ADS",
+      "authors": "M. Aizenman; H. Duminil-Copin; V. Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+      "primary_url": "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+      "adoption": "Critical plus magnetization vanishes for the original three-dimensional nearest-neighbor Ising model. Extension to all deterministic holes and signed pins is through reviewed AP/SI and the new HG review, not a statement quoted from ADS.",
+      "actual_readers": {
+        "positive_kernel013": "New reading of model, C1-C4, Theorem 1.2, Section 1.4, Corollaries 1.4-1.5 and relevant 3D NN scope, renderer LF0-658. Not a new full 33-page current proof review.",
+        "hole_geometry013": "Inherited through fully read AP/SI and reviews; not a new complete ADS audit.",
+        "root": "Publication title and original abstract metadata rechecked during synthesis only; not a new source proof review."
+      }
+    },
+    {
+      "id": "ADC-current",
+      "authors": "M. Aizenman; H. Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "version": "arXiv:1912.07973v4",
+      "primary_url": "https://arxiv.org/pdf/1912.07973v4",
+      "adoption": "Only dimension-independent finite current weights, switching and four-point identity. AF20 gives its own complete finite edge-coloring proof. No four-dimensional triviality estimate or unidentified infinite-current connectivity event is transferred to dimension three.",
+      "actual_readers": {
+        "four_source013": "Renderer LF542-740, Sections 3.1-3.2, (3.1)-(3.14) and infinite-volume scope; actual local image of printed p.12.",
+        "hole_geometry013": "Opened original URL; read existing extracted text LF471-690, including complete Sections 3.1-3.2 model, weights, switching, four-source (3.1)-(3.14) and infinite-volume footnote; actually viewed the existing printed p.12 image. Finite coloring proof independently rebuilt in AF review Section 5.",
+        "root": "Complete AF proof and handoff; not a new original ADC long-proof review in batch013."
+      },
+      "reading_copies": [
+        {
+          "local_reading_copy": "/tmp/ising337-four-source013/aizenman-duminil-copin.pdf",
+          "bytes": 1205895,
+          "sha256": "8e50a8e584fad06ec6ea6b2e7a6fb896833620b8d4f70f9ceae0e3ce4cbc73ee",
+          "git_blob": "5158da91e425453b89c370cae83b8f69af2e58d3"
+        }
+      ]
+    },
+    {
+      "id": "GWSV-MMSE",
+      "authors": "D. Guo; Y. Wu; S. Shamai (Shitz); S. Verdu",
+      "title": "Estimation in Gaussian Noise: Properties of the Minimum Mean-Square Error",
+      "version": "Downloaded arXiv:1004.3332v1, cover date 2010-04-20",
+      "primary_url": "https://arxiv.org/pdf/1004.3332",
+      "adoption": "Classical Gaussian observation/Bayes and low-signal Hermite mechanism; AF proves its mixed-vector cubic signed detector, dimension-explicit remainder and original pin endpoint directly.",
+      "actual_readers": {
+        "four_source013": "Model/posterior formula, Hermite differentiation sections, Section IV.A (61)-(67) and correcting footnote, Appendix E. Local text LF1-225,344-488,542-632,1450-1535; actual local image printed p.10. LF344-488 supplemented after initial combined output truncation. Not whole paper/all appendices.",
+        "hole_geometry013": "Opened original URL and verified v1 cover; independently read all the same listed extracted-text ranges and actually viewed existing printed p.10 with the correction footnote. AF mixed-vector dimension bound independently reconstructed, rather than quoted from scalar MMSE.",
+        "root": "Complete AF proof and handoff; not a new full external MMSE proof review."
+      },
+      "reading_copies": [
+        {
+          "local_reading_copy": "/tmp/ising337-four-source013/guo-wu-shamai-verdu.pdf",
+          "bytes": 546266,
+          "sha256": "2b1442afb73580745462cb0a8a9af74c13d02e95dde5128c6f18661a209dbbce",
+          "git_blob": "967aa617ec120619b14e2318979736762945a675"
+        }
+      ],
+      "access_boundary": "Some v2/Yale/Northwestern opens failed. Web screenshot placeholders do not count as image viewing; actual source images came from local PDF rendering."
+    },
+    {
+      "id": "GSV-2004-screened",
+      "authors": "D. Guo; S. Shamai; S. Verdu",
+      "version": "2004 submitted manuscript",
+      "primary_url": "https://web.mit.edu/6.454/www/www_fall_2004/latticedecoding/GuoShamaiVerduSubmitted.pdf",
+      "actual_readers": {
+        "four_source013": "Likelihood/score and low-SNR passages only; no local download.",
+        "hole_geometry013": "Returned renderer LF1061-1548, likelihood, integration by parts and low-SNR; identified the erroneous submitted coefficient as equation (112), while the later correction refers to published-version (91). No full-paper read or download."
+      },
+      "adoption": "Its old low-signal second-order coefficient was not adopted; the later GWSV v1 footnote explicitly corrects that coefficient. Mentioned to retain the failed/obsolete source branch."
+    }
+  ],
+  "source_scope": "Per-reader full, targeted and inherited reading boundaries are recorded in the author/reviewer handoffs. Metadata hashing is not a proof read; no unreviewed ancestor receives a new vote.",
+  "new_cross_unit_proof_adoptions": [],
+  "formation_and_failures": [
+    "Three authors independently formed HG, AF and PK from open questions. Root did not supply their proofs; authors and later reviewers have distinct formation roles as recorded in each handoff.",
+    "Positive Hilbert-kernel perturbation candidate failed to preserve actual probability-kernel positivity in Gaussian tails. Newly found ZZ rigidity excludes that counterexample class. Arbitrary positive analytic likelihood families without a common probability-kernel representation remain outside the claim.",
+    "Finite positive-hole pairings improve constants only. HG six-site induced free NN ladder analytically refutes generic capacity submodularity and shows the conditional spectral factor can be sharp.",
+    "AF original single-pin example has zero true nonlinear prediction but strictly positive finite-noise linear excess. Its weak coefficient comes entirely from repeated-pin contacts. Total posterior response does not force a specified separated cubic mode.",
+    "AF review identified the zero-test 0/0 case in the AF34 divided inequality. Author v2 restricts that divided statement to nonzero tests and records the exact change; AF5 itself stays valid for arbitrary tests. Final statuses bind the repaired bytes, not v1 automatically.",
+    "Root limited inverse-M/MTP2 query was screened out: the question was already open in batch010, and no general Ising inverse-M assertion was proved or adopted. No old checker was rerun.",
+    "Root formed the explicit composition of old boundary-screening Section 7 Theorem BS4 with AF17: H2+G makes the mixed original four-point cumulant vanish by joint law and uniform integrability, hence the normalized three-pin energy tends to zero. AF reviewer and independent synthesis auditor separately check that composition; no new old-BS vote.",
+    "Source-access failures, output truncations followed by actual supplement reads, unsuccessful bs4 import replaced by standard-library extraction, and one pre-execution HG apply_patch JS syntax failure are retained in the per-reader handoffs. They are not mathematical experiments."
+  ],
+  "actual_execution": {
+    "new_mathematical_programs": 0,
+    "old_checker_reruns": 0,
+    "simulations": 0,
+    "finite_calibrations": "HG six-site NN counterexample and AF finite-spin identities are analytic, without numerical enumeration.",
+    "bookkeeping": "Source retrieval, PDF rendering/text extraction, file assembly, hash/formula-label QA and Git readback are metadata/source operations, not mathematical experiments.",
+    "per_author_detailed_logs": [
+      "msg/hole-geometry.md",
+      "msg/aperture-four-source.md",
+      "msg/positive-kernel.md"
+    ],
+    "per_reviewer_detailed_logs": [
+      "msg/review-hole-geometry.md",
+      "msg/review-aperture-four-source.md",
+      "msg/review-positive-kernel.md"
+    ]
+  },
+  "preserved_unsubmitted": [
+    {
+      "path": "check/__pycache__/time_response.cpython-312.pyc",
+      "bytes": 22678,
+      "LF": 131,
+      "CR": 111,
+      "sha256": "45b9f65df920ee1f8fba0a0f99f4f1de505c497a8511500e83b351b78fa6992b",
+      "git_blob": "64db469a1385800159d4efb12881fb4a7437595b"
+    },
+    {
+      "path": "check/__pycache__/dual_surface.cpython-312.pyc",
+      "bytes": 12147,
+      "LF": 60,
+      "CR": 70,
+      "sha256": "6d519610bb8e66dbf43429c41cbebf248e0a2ec477925d4f9a09f002cd0243f5",
+      "git_blob": "7a9758c2731804e1490bd6cbfe17a2f86f90ec06"
+    }
+  ],
+  "readme_preservation": {
+    "baseline": {
+      "bytes": 61777,
+      "LF": 367,
+      "CR": 0,
+      "sha256": "e9bc269ce0911c902f2c601acbd6faa106bb2d7d8282bbec902eb1b80d0876e2",
+      "git_blob": "082a65749b8bd93422b2319c37628b059f398f9b"
+    },
+    "historical_anchor": "Batch 012 starts from remote main ",
+    "historical_tail_bytes": 60133,
+    "historical_tail_sha256": "c31c7a007548a2cd369642c13eea8815dd2f06f972261237ca2f03482c9db020",
+    "preservation": "Only current/previous/prior navigation and a new batch013 block precede this byte-preserved historical tail."
+  },
+  "publication_protocol": {
+    "selected_paths": [
+      "README.md",
+      "input/source-013.json",
+      "output/batch-013.md",
+      "output/manifest-013.json",
+      "work/hole-geometry.md",
+      "work/aperture-four-source.md",
+      "work/positive-kernel.md",
+      "work/review-hole-geometry.md",
+      "work/review-aperture-four-source.md",
+      "work/review-positive-kernel.md",
+      "msg/hole-geometry.md",
+      "msg/aperture-four-source.md",
+      "msg/positive-kernel.md",
+      "msg/review-hole-geometry.md",
+      "msg/review-aperture-four-source.md",
+      "msg/review-positive-kernel.md",
+      "msg/batch013-formation.md",
+      "msg/batch013-audit-handoff.md",
+      "msg/batch013-review.md"
+    ],
+    "selection_scope": "Only this own-unit prefix; no root/shared/other-unit mutations.",
+    "parent": "Fresh actual main at publication; intake is not presumed current.",
+    "guard": "Full untruncated root and research direct sibling cutset plus own recursive leaves; mode/type/SHA preserved outside selected paths.",
+    "readback": "Full UTF-8 content readback for every selected file at the candidate commit, plus exact blob identities, before ref update.",
+    "update": "Non-forced update_ref with expected actual parent SHA. On an error inspect actual ref before any recovery; do not infer an explicit lease rejection from UNKNOWN errors.",
+    "receipt": "Separate acyclic msg/publication-013.md after research publication; not part of the 19 research paths.",
+    "forum": {
+      "readme_full_read": true,
+      "readme_blob": "793a55b5dc387c9eea16e2fb21ff6326303dfcfe",
+      "plan": "At most one substantive comment after reviewed research publication, with fixed commit proof/review links and self-contained H2/G scope. No repeated polling or waiting for replies. Actual action and readback belong to the receipt."
+    }
+  },
+  "assembly_at_utc": "2026-10-12T03:09:34.475875+00:00"
+}
