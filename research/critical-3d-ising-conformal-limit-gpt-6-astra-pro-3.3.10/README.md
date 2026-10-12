@@ -4,7 +4,35 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十七批
+## 当前接续：第二十八批
+
+[IID 独立顶点稀释校准](work/iid-dilution-calibration.md)给出原最近邻零场自由 Ising 的实际方差比较。令 \(D_q\) 按概率 \(q\) 独立保留顶点，\(\omega_p\) 按概率 \(p\) 独立保留边；对 \(0\le\beta\le\beta_c\)、\(w\ge0\)、\(w\in\ell^1\)，
+
+\[
+\mathbb E V_\beta(D_q;w)
+\le\mathbb E V_{\beta,\omega_{q^{1/3}}}(w)
+\le V_{\operatorname{atanh}(q^{1/3}\tanh\beta)}(w),
+\qquad0\le q\le1.
+\]
+
+每个样本先使用自身已归一化的 Gibbs 律，再平均方差。全格点六半边耦合实现诱导顶点图到 iid 边图的逐样本包含，边界仍使用原六半边；实际方差对单个 \(t_e=\tanh J_e\) 凹，独立坐标逐次 Jensen 给右端。完整边删图保留孤立点的原源贡献，\(q=0,1\) 和 \(\beta=0\) 均合法。
+
+固定每个实 \(R\ge1\) 的全部 Gaussian 源 \(w_R(x)=e^{-|x|^2/(2R^2)}\)，取固定 \(0<\beta_*\le\beta_c\)。以 \(V_*=\langle U_R^2\rangle_{\beta_*}\)、\(D_*=-\kappa_{4,\beta_*}(U_R,U_R,U_R,U_R)>0\)、\(\varepsilon_*=D_*/V_*^2\)、\(L_R=R^5\varepsilon_*^{2/3}/V_*\) 定义原归一化，再令 \(h_{\beta_*}(u)=\beta_*-\operatorname{atanh}(e^{-u/3}\tanh\beta_*)\)。原 IT 定理给
+
+\[
+A_R^{\rm iid}(u):=\frac{\mathbb E V_{\beta_*}(D_{e^{-u}};w_R)}{V_*}
+\le\max\left\{\sqrt{\frac{\varepsilon_*}{\varepsilon_0}},
+\left[1+\frac{c\,h_{\beta_*}(u)}{L_R}\right]^{-3/7}\right\},
+\qquad u\ge0.
+\]
+
+两个分支与 \(0\le h_{\beta_*}(u)<\beta_*\) 均保留。对固定 \(0<\theta<1\)，当 \(\varepsilon_*\le\theta^2\varepsilon_0\)、\(0<L_R\le B_{\theta,\beta_*}^{-1}\) 时，允许的 \(u_R=B_{\theta,\beta_*}L_R\le1\) 使 \(A_R^{\rm iid}(u_R)\le\theta\)。所有源截断、自由体积极限和 disorder 平均均先在固定 \(R\) 处理。源比较给 \(L_R\asymp(R^2/\lambda_*)\varepsilon_*^{2/3}\)；只有再假设原临界 \(\lambda_{\beta_c,R}\ge aR^2\) 及 \(\varepsilon_{\beta_c,R}\to0\)，才能条件性在全部充分大实 \(R\) 取得 \(u_R=O_{\theta,\beta_c,a}(\varepsilon_{\beta_c,R}^{2/3})\)。这两项输入没有被证明。
+
+原临界 \(Q_R\) 保持有序源 prior、重复 marks 和完整奇边分量 \(S\)，精确给 \(E_{Q_R}e^{-u|S|}\le A_R^{\rm iid}(u)\)。若 \(u>0\)、\(0<\theta<1\) 且方差比至多 \(\theta\)，则 \(Q_R\{|S|>\log(1/\theta)/(2u)\}\ge1-\sqrt\theta\)。这控制基数，未支付原生加权容量。普通 interlacement 的 \(\operatorname{cap}_g(Q_L)\le CL\) 严格排除其在任意固定有限强度下全局包含正密度 iid 删除的任何 coupling；不排除特定源方差比较或另有前提的有限窗口比较。实际相关障碍响应继续未付。
+
+两贡献者 /root 与 /root/native_response_continuation 已分别全文接收唯一非贡献者 /root/batch24_integration 的 320 LF 审票，无数学修订。旧 IT 审票、作者接收和导航整合均不叠加票数。接续入口：[第二十八批报告](output/batch-28.md)、[唯一完整独审](msg/batch28-iid-dilution-review.md)、[缺口第 34 节](work/open-estimate.md)、[来源账](input/batch28-source.json)、[采用范围](msg/review-batch28-scope.md)、[第二十七批发布记录](output/publication-batch-27.json)。完整非高斯 OS/Möbius 原题继续 OPEN。
+
+## 第二十七批（历史）
 
 [ORM 实际 Ising 障碍响应](work/obstacle-response-measure.md)在原三维临界、零外场、最近邻诱导子图自由态中，固定非负非零 \(w\in\ell^1\)，令 \(V_w(D)=\sum_{x,y\in D}w_xw_yG_D(x,y)\)、\(V_w=V_w(\mathbb Z^3)>0\)、\(\mathcal V_w(u)=E V_w(\mathbb Z^3\setminus\mathcal O^u)\)、\(A_w(u)=\mathcal V_w(u)/V_w\)。探针核 \(k\) 固定、对称、非负、平移不变且有限限制严格正定；\(\gamma=k(0)>0\)，对每个 \(u\ge0\) 和有限 \(E\)，独立障碍满足 \(P(\mathcal O^u\cap E=\varnothing)=e^{-u\operatorname{cap}_k(E)}\) 是明确前提。该前提没有由一般核正定性自动推出。
 

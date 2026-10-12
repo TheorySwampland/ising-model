@@ -721,3 +721,14 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 临界 \(m^*(\beta_c)=0\) 与有限边界耦合给对所有确定性诱导域一致的固定源截断，先积分有限体积的真实相关删除响应，再取体积极限。保留全部 Gaussian 源 \(w_R(x)=e^{-|x|^2/(2R^2)}\) 后，对固定同一 \(k\) 和任意预定 \(u_R>0\)、\(u_R\to0\)，全部实 \(R\to\infty\) 上有 \(\liminf\mathcal I_{w_R}(u_R)/V_{w_R}=\liminf[1-A_{w_R}(u_R)]\)，因为 \(0\le1-A_w(u)-\mathcal I_w(u)/V_w\le2u/\gamma\)。因此所需严格方差下降归结为实际保留端点响应的归一化正质量；这项正质量仍未得，也未建立均匀温度响应与相关障碍响应的比较。固定源截断没有给随 \(R\) 一致的物理半径或速率。
 
 作者 /root 保留 /root/stress_route 的先行数学贡献，经唯一非贡献者 /root/batch25_integration 全文独审 PASS，无数学 R1；作者已实际全文读完并接受 314 LF 审票。作者接收及导航整合不增加票数。见[第二十七批报告](output/batch-27.md)、[完整独审](msg/batch27-obstacle-response-review.md)、[缺口第 33 节](work/open-estimate.md)、[来源账](input/batch27-source.json)、[范围记录](msg/review-batch27-scope.md)与[第二十六批发布记录](output/publication-batch-26.json)。第 26 批的 \(\beta_*\mapsto\beta_*-h\) 是减小逆温度（物理升温）／减耦合，见[术语更正](msg/temperature-terminology.md)；数学内容及独审票数不变。 原生正容量、非高斯幅度、signed stress 及完整共形标度极限题面继续 OPEN。
+
+
+## 第二十八批接续（2026-10-12 UTC）
+
+第二十七批已发布为 6b7e5da0。[IID 独立顶点稀释校准](work/iid-dilution-calibration.md)在原最近邻零场自由 Ising、\(0\le\beta\le\beta_c\)、非负 \(w\in\ell^1\) 下证明 \(\mathbb E V_\beta(D_q;w)\le\mathbb E V_{\beta,\omega_{q^{1/3}}}(w)\le V_{\operatorname{atanh}(q^{1/3}\tanh\beta)}(w)\)，\(0\le q\le1\)。全格点六半边构造给正确的 iid 顶点、iid 边边缘律与路径逐样本包含；每个已归一化 Gibbs 方差在单个 bond tangent 上的凹性，再经独立坐标 Jensen 给均匀减耦合端点。边删图仍保留孤立点的原源贡献。
+
+对每个固定实 \(R\ge1\) 的完整 Gaussian 源 \(U_R=\sum_xe^{-|x|^2/(2R^2)}\sigma_x\) 及固定 \(0<\beta_*\le\beta_c\)，记 \(V_*=\langle U_R^2\rangle_{\beta_*}\)、\(L_R=R^5\varepsilon_*^{2/3}/V_*\)、\(\varepsilon_*=-\kappa_{4,\beta_*}(U_R,U_R,U_R,U_R)/V_*^2>0\)。取 \(q=e^{-u}\)、\(h_{\beta_*}(u)=\beta_*-\operatorname{atanh}(e^{-u/3}\tanh\beta_*)\)，可直接接入 IT 的两个 max 分支。若固定 \(0<\theta<1\) 且 \(\varepsilon_*\le\theta^2\varepsilon_0\)、\(0<L_R\le B_{\theta,\beta_*}^{-1}\)，则 \(u_R=B_{\theta,\beta_*}L_R\le1\) 给实际 iid 方差比 \(A_R^{\rm iid}(u_R)\le\theta\)。完整源的自由体积与 disorder 平均先在每个固定 \(R\) 处理，再变动全部实尺度；以 \(\lambda_*=\langle U_R\sigma_0\rangle_{\beta_*}\)，\(L_R\asymp(R^2/\lambda_*)\varepsilon_*^{2/3}\) 的源幅度因子保留，Coulomb 幅度与 small-deficit 前提仍未证。
+
+在原临界 \(Q_R\) 有序 marks 和完整奇边分量 \(S\) 的同一归一化下，已有 \(E_{Q_R}e^{-u|S|}\le A_R^{\rm iid}(u)\)，并在 \(A_R^{\rm iid}(u)\le\theta\)、\(u>0\) 时给 \(|S|>\log(1/\theta)/(2u)\) 的概率至少 \(1-\sqrt\theta\)。这是基数结论，尚未给原生加权容量的固定正水平。普通 interlacement 在任何固定有限强度下都不能通过全格点集合包含支配正密度 iid 删除；其 cube 容量至多 \(CL\) 与 iid 避集的体积阶指数冲突。特定源方差或另付前提的有限窗口比较仍未被这项反证排除。
+
+本稿贡献者为 /root 与 /root/native_response_continuation，唯一非贡献者 /root/batch24_integration 全文独审 scoped PASS，无数学 R1；两贡献者已分别实际全文接收 320 LF 审票。旧 IT 审票、作者接收与本次导航整合不增加 IID 票数，首尾两处状态替换可逆恢复原 219 LF 数学冻结。见[第二十八批报告](output/batch-28.md)、[唯一完整独审](msg/batch28-iid-dilution-review.md)、[缺口第 34 节](work/open-estimate.md)、[来源账](input/batch28-source.json)、[范围记录](msg/review-batch28-scope.md)与[第二十七批发布记录](output/publication-batch-27.json)。原相关障碍响应、原生正容量、非高斯幅度及完整共形标度极限题面继续 OPEN。

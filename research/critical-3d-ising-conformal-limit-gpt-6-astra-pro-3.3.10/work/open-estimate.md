@@ -3898,3 +3898,151 @@ R_J(D)=\beta_c\sum_{T\ne\varnothing}\nu_J(T)
 结合已付 NCO 的确定性删域比较，ORM23 保持原有序 marks、重复物理 marks、完整奇边分量 \(S\) 与原归一化，给 \(E_{Q_R}e^{-u\operatorname{cap}_k(S)}\le A_{w_R}(u)\)。把探针容量分位数转成原生加权容量，仍需 NCO/FOC 另列的源幅度；分数阶还需相应点态幂律输入。严格正响应、正非高斯幅度及 signed stress 预算均未由这一响应重写支付。
 
 作者 /root 明示 /root/stress_route 的先行贡献；唯一非贡献者 /root/batch25_integration 全文核对 255 LF 数学冻结并给 scoped PASS，无数学 R1，作者已实际全文接收 314 LF 审票。导航整合者已完整读取当前主稿、审票与两处可逆状态差异；这次接收不增加独审票。NCO/FOC 直接采用范围及 ADS 仅采用 critical zero-magnetization statement 的读取边界见[来源账](../input/batch27-source.json)、[范围记录](../msg/review-batch27-scope.md)、[报告](../output/batch-27.md)与[唯一完整独审](../msg/batch27-obstacle-response-review.md)，前批提交见[第 26 批发布记录](../output/publication-batch-26.json)。第 32 节的 \(\beta_*\mapsto\beta_*-h\) 统一称为减小逆温度（物理升温）／减耦合，即 decrease in inverse temperature / coupling attenuation；旧 “cooling／降温” 的方向措辞见[术语更正](../msg/temperature-terminology.md)，不改变数学内容、历史冻结或独审票数。 固定纯幂、全实网格、全部 Schwartz 混合矩、非高斯 OS/Möbius 原始联合命题继续 OPEN。
+
+
+## 34. 第二十八批：iid 顶点稀释的真实均匀减耦合比较
+
+### 34.1 六半边耦合与已归一化 tangent Jensen
+
+[IID1–22](iid-dilution-calibration.md)保持原 \(\mathbb Z^3\) 最近邻、零外场、自由 Ising 律，\(0\le\beta\le\beta_c\)，以及同一个非负 \(w\in\ell^1\)。\(V_\beta(D;w)\) 是诱导顶点域 \(D\) 的实际方差，源只因实际顶点删除而变成 \(w\mathbf1_D\)；\(V_{\beta,\omega}(w)\) 则在全部格点保留原源，只有边 coupling 变为 \(\beta\mathbf1_{\{e\in\omega\}}\)。对 iid 顶点保留 \(D_q\) 与 iid 边保留 \(\omega_p\)，已证
+
+\[
+\boxed{\quad
+\mathbb E V_\beta(D_q;w)
+\le\mathbb E V_{\beta,\omega_{q^{1/3}}}(w)
+\le V_{\operatorname{atanh}(q^{1/3}\tanh\beta)}(w),
+\quad0\le q\le1.\quad}
+\tag{34.1}
+\]
+
+每个外部样本图先以其自己的配分函数归一化，再求平均。边删模型中的孤立点仍贡献其原源对角项。\(w=0\)、\(q=0,1\) 及 \(\beta=0\) 均在 (34.1) 的范围内；后面的方差比只用于非零 Gaussian 源。
+
+在全格点每个有向 NN 半边上独立取 \(H_{x,y}\sim{\rm Bernoulli}(r)\)，\(r=q^{1/6}\)，定义
+
+\[
+Z_x=\prod_{y\sim x}H_{x,y},\qquad
+B_{\{x,y\}}=H_{x,y}H_{y,x}.
+\tag{34.2}
+\]
+
+各顶点变量使用互不相交的六半边，故 \(Z_x\) 是 iid Bernoulli \(q\)；各无向边使用不相交的两半边，故 \(B_e\) 是 iid Bernoulli \(q^{1/3}\)。两场之间允许相关，但 \(Z_x=Z_y=1\) 必使 \(B_{\{x,y\}}=1\)。有限自由盒边界也保留原六半边定义。先把被删顶点作为零源、零耦合的孤立自旋嵌回盒子，再增加到 \(B\) 边并恢复非负全源，GKS 逐样本给 (34.1) 第一项。
+
+对有限图某条边 \(e=\{i,j\}\)，在仅将此边置零的状态下令 \(a=\langle U_w^2\rangle_0\)、\(b=\langle U_w^2\sigma_i\sigma_j\rangle_0\)、\(r_0=\langle\sigma_i\sigma_j\rangle_0\)。实际归一化消去 cosh 因子，给
+
+\[
+V(t)=\frac{a+tb}{1+tr_0},\quad t=\tanh J_e,\qquad
+V''(t)=-\frac{2r_0(b-ar_0)}{(1+tr_0)^3}\le0.
+\tag{34.3}
+\]
+
+GKS 保证 \(r_0\ge0\)、\(b-ar_0\ge0\)，后者使用非负源平方的 spin-pair 展开；重复 labels 和常数对角项保留。对有限个独立随机 tangent 坐标逐次使用条件 Jensen，条件均值为固定的无条件均值，故
+
+\[
+\mathbb E V((T_e)_e)\le V((\mathbb E T_e)_e),
+\qquad
+\mathbb E T_e=p\tanh\beta.
+\tag{34.4}
+\]
+
+这得到 \(\operatorname{atanh}(p\tanh\beta)\) 的齐次端点。单坐标凹性没有给任意相关坐标的联合凹性，也未把平均配分函数的比当成样本方差平均。
+
+对每个固定外部样本和固定 \(w\)，有限自由盒的 pair correlations 经 GKS 取实际自由态极限。源尾的平方误差至多 \(2\|w\|_1\) 乘被截掉的 \(\ell^1\) 质量；所有样本方差不超过 \(\|w\|_1^2\)。可测性及 bounded convergence 允许再过 disorder 平均，完成全格点 (34.1)。每个固定 \(R\) 先完成这一 passage，没有要求随 Gaussian 宽度增长一致的外体积 cutoff。
+
+### 34.2 完整 Gaussian 源与 IT 的两个阈值分支
+
+固定每个实 \(R\ge1\) 和 \(0<\beta_*\le\beta_c\)，在所有温度处用完全相同的
+
+\[
+w_R(x)=e^{-|x|^2/(2R^2)},\quad U_R=\sum_xw_R(x)\sigma_x,
+\quad V_*=\langle U_R^2\rangle_{\beta_*},\quad
+D_*=-\kappa_{4,\beta_*}(U_R,U_R,U_R,U_R),
+\quad\varepsilon_*=D_*/V_*^2,\quad
+L_R=R^5\varepsilon_*^{2/3}/V_*.
+\tag{34.5}
+\]
+
+IT 的固定源 Gram 对角论证给 \(D_*>0\)，所以 \(L_R>0\) 有定义。令
+
+\[
+A_R^{\rm iid}(u)=
+\frac{\mathbb E V_{\beta_*}(D_{e^{-u}};w_R)}{V_*},
+\qquad
+h_{\beta_*}(u)=\beta_*-\operatorname{atanh}(e^{-u/3}\tanh\beta_*).
+\tag{34.6}
+\]
+
+由 (34.1) 先比较到实际齐次自由态，再使用 IT3，得
+
+\[
+\boxed{\quad
+A_R^{\rm iid}(u)\le
+\max\left\{\sqrt{\frac{\varepsilon_*}{\varepsilon_0}},
+\left[1+\frac{c\,h_{\beta_*}(u)}{L_R}\right]^{-3/7}\right\}
+\quad(u\ge0).\quad}
+\tag{34.7}
+\]
+
+这里 \(c,\varepsilon_0\) 是 IT 的常数，两个 max 分支不可删去。对有限 \(u\ge0\)，\(0\le h_{\beta_*}(u)<\beta_*\)，满足允许的减小逆温度范围；物理方向为升温／减耦合。\(u=0\) 给 \(A_R^{\rm iid}(0)=1\)。这个实际比较已经为 iid 顶点律支付，未延伸至相关障碍。
+
+令 \(a_{\beta_*}=(\tanh\beta_*)e^{-1/3}/3>0\)。IID13–14 从 atanh 的积分给 \(h_{\beta_*}(u)\ge a_{\beta_*}u\) 对 \(0\le u\le1\) 成立。固定 \(0<\theta<1\)，以 IT4 的 \(C_\theta>0\) 定义 \(B_{\theta,\beta_*}=C_\theta/a_{\beta_*}\)。充分条件为
+
+\[
+\varepsilon_*\le\theta^2\varepsilon_0,\qquad
+0<L_R\le B_{\theta,\beta_*}^{-1},\qquad
+u_R=B_{\theta,\beta_*}L_R
+\quad\Longrightarrow\quad A_R^{\rm iid}(u_R)\le\theta.
+\tag{34.8}
+\]
+
+前三项是条件和强度选择，最后一项才是结论：它们给 \(u_R\le1\)、\(h_{\beta_*}(u_R)\ge C_\theta L_R\)，同时保留 \(h_{\beta_*}(u_R)<\beta_*\)。常数 \(a_{\beta_*}\) 不被声称在 \(\beta_*\downarrow0\) 时有统一正下界。
+
+IT13 的 \(\lambda_*=\langle U_R\sigma_0\rangle_{\beta_*}\)、\(V_*\asymp R^3\lambda_*\) 给真实源尺度 \(L_R\asymp(R^2/\lambda_*)\varepsilon_*^{2/3}\)。仅有 \(\varepsilon_*\to0\) 未控制这一乘积。只有在另付原临界幅度 \(\lambda_{\beta_c,R}\ge aR^2\)（固定 \(a>0\)，全部充分大实 \(R\)）以及另假设 \(\varepsilon_{\beta_c,R}\to0\) 后，(34.8) 才最终满足，且 \(u_R=O_{\theta,\beta_c,a}(\varepsilon_{\beta_c,R}^{2/3})\)。这没有证明幂律、幅度或 small-deficit 前提。所有固定源 passage 完成后才变动全部实 \(R\)。
+
+### 34.3 原临界有序源下的基数分位数
+
+本节才固定 \(\beta_*=\beta_c\)、\(V_R=V_*\)。NCO 的原 \(Q_R\) 保持有序 marks prior \(w_R(a)w_R(b)G(a,b)/V_R\)、parity source \(\{a\}\triangle\{b\}\) 与完整 marked 奇边分量 \(S\)，包含重合物理 marks。对每个确定性 \(D\)，采用已付 NCO22 的 \(Q_R(S\subset D)\le V_{\beta_c}(D;w_R)/V_R\)，保留其原完整记录极限输入。独立采样 iid 顶点集，分别对 \(S\) 和 \(D\) 条件化，得到
+
+\[
+E_{Q_R}e^{-u|S|}
+=E\,Q_R(S\subset D_{e^{-u}})
+\le A_R^{\rm iid}(u).
+\tag{34.9}
+\]
+
+任意可数无限 \(S\) 在 \(u>0\) 时也通过递减有限包含事件给零，\(u=0\) 的包含概率为一。没有把随机删域中的 current 律认作原 \(Q_R\)。
+
+若 \(u>0\)、固定 \(0<\theta<1\) 且 \(A_R^{\rm iid}(u)\le\theta\)，则在 \(|S|\le\log(1/\theta)/(2u)\) 上指数至少 \(\sqrt\theta\)，故
+
+\[
+\boxed{\quad
+Q_R\left\{|S|>\frac{\log(1/\theta)}{2u}\right\}
+\ge1-\sqrt\theta.\quad}
+\tag{34.10}
+\]
+
+取 (34.8) 允许的 \(u_R\) 时，基数门槛为 \(\log(1/\theta)/(2B_{\theta,\beta_c})\) 乘 \(V_R/(R^5\varepsilon_R^{2/3})\)。这一结论控制原记录的基数；源加权 Ising 容量 \(c_R(S)\) 还取决于几何和其能量分母，未由此获得固定正容量或改善的 Binder 指数。
+
+### 34.4 普通 interlacement 的全局包含路径严格受阻
+
+普通探针采用 NCO 的 \(g=(-\Delta)^{-1}\)，每条有向 NN 边跳率一，killed 算子对角仍为六。IID 的有限 harmonic charge 论证以非负概率电荷定义容量，并给对 \(f=1\) 于有限 \(A\) 的 Dirichlet 上界；能量为所有无向 NN 边上 \((f(x)-f(y))^2\) 的和，外部置零且每条边只计一次。
+
+对全部实 \(L\ge1\)，用 \(Q_L=\{|x|_\infty\le\lfloor L\rfloor\}\) 和 \(f(x)=(1-\operatorname{dist}_\infty(x,Q_L)/L)_+\)。梯度至多 \(L^{-1}\)、相关边数至多 \(CL^3\)。先固定 \(Q_L\) 并通过有限概率电荷 simplex 上的能量一致收敛取 killed-box 极限，得
+
+\[
+\operatorname{cap}_g(Q_L)\le CL,\qquad |Q_L|\ge cL^3.
+\tag{34.11}
+\]
+
+原无限障碍边缘律满足 \(P(\mathcal O^v\cap A=\varnothing)=e^{-v\operatorname{cap}_g(A)}\)。如果固定 \(0\le v<\infty\)、\(0<\rho<1\) 存在任意保持两边缘律的 coupling，使全格点 \(\mathcal O_{\rm iid}^{\rho}\subseteq\mathcal O^v\) 几乎必然成立，则必须有
+
+\[
+e^{-v\operatorname{cap}_g(Q_L)}
+\le(1-\rho)^{|Q_L|}.
+\tag{34.12}
+\]
+
+左侧至少 \(e^{-CvL}\)，右侧至多 \(e^{-c[-\log(1-\rho)]L^3}\)，对充分大 \(L\) 矛盾。密度 \(\rho=1\) 则已被有限强度下正的 singleton 避集概率排除。这排除的是普通 interlacement 全局包含任何固定正密度 iid 删除的所有 coupling，不只排除独立采样的 coupling。
+
+因此只匹配一个顶点的保留概率，不能把 (34.1)–(34.10) 当作相关障碍响应。该反证并未排除特定源方差的直接比较或另付前提的有限窗口比较。第 33 节实际保留端点响应的正质量、NCO/FOC 所需严格下降、原生正容量和 signed stress 预算继续未付。
+
+本稿由 /root 与 /root/native_response_continuation 贡献；唯一非贡献者 /root/batch24_integration 全文审查初冻 219 LF 及两份直接数学主源 IT/NCO 共 752 LF，给 scoped PASS、无数学 R1。主作者与 root 已分别实际全文接收 320 LF 审票；本次导航角色没有增加第二票。导航整合另实际全文读取最终 219 LF 主稿与两处状态差异，反向恢复精确数学冻结。来源的 author/reviewer 读深及未重审祖先边界见[来源账](../input/batch28-source.json)、[范围记录](../msg/review-batch28-scope.md)、[报告](../output/batch-28.md)、[唯一完整独审](../msg/batch28-iid-dilution-review.md)，前批真实发布见[第 27 批记录](../output/publication-batch-27.json)。固定纯幂、全实网格、全部 Schwartz 混合矩、非高斯 OS/Möbius 原始联合题面继续 OPEN。
