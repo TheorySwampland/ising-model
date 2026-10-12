@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 31 已发布于 [d7b3d603](https://github.com/ACACIA0047/ising-model/commit/d7b3d603acfa1a0afe953de783a9897f02f95e9f)。[发布核对](msg/publication-batch-31.json)保存实际父提交 1e65502c、7 个文件共 155,877 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；这两批之间没有并发提交。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
+
 批次 30 已发布于 [1e65502c](https://github.com/ACACIA0047/ising-model/commit/1e65502c8c5b6bf57a2168e2866f05122307ddc8)。[发布核对](msg/publication-batch-30.json)保存实际父提交 a83ffde3、7 个文件共 196,264 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；三个并发提交、144 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
 
 批次 29 已发布于 [00194273](https://github.com/ACACIA0047/ising-model/commit/001942733d5887afa1094a05bf6793fb791b2a8a)。[发布核对](msg/publication-batch-29.json)保存实际父提交 bbe91a15、7 个文件共 147,505 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、25 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
@@ -34,7 +36,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十一批保留真实关闭概率及整个带叶点源权 \(w_a\) 的联合条件协方差，通过奇偶标记转移与精确源插入恒等式，证明全部有序恢复分块的最大证书满足 \(E_\nu\mathfrak U_K\le24tF_*^2=O(N^{-1})\)。当前 exterior 法、真正 retained 路径、实际分母与重复源指标均保持不变；补入的孤立端点项严格为零。这个上界覆盖 LP 的乘积证书和更大的联合叶点源项，仍未覆盖 exterior 协方差、其他关闭配置或完整真实响应。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十二批控制完整真实响应与方差损失的近源部分。按测试端点是否落在原访问路径的整数半径 \(r\) 邻域内划分，原 history 法保持不变；路径连通性将覆盖费用拆为 root 的体积项和访问的球面项。对全部实 \(N\ge4\) 的原方差一 Gaussian，两种真实 near 误差均至多 \(2[|B_{r-1}|/(c_GN^3)+(4r^2+2)/(c_{\rm eff}N)]\)，并可截为 1。因此确定整数 \(r_N=o(\sqrt N)\) 允许邻域增长而误差消失。全部固定实可和测试源另有明确绝对值包络费用。far 的正宏观质量仍未证明，邻域外的簇也仍可通过邻域相互作用。
+
+[第三十二批报告](output/batch-32.md)、[MB 完整证明](work/mesoscopic-history-buffer-batch-32.md)及[完整非作者 PASS](msg/review-mesoscopic-history-buffer-batch-32.md)绑定 408-LF 冻结主稿，覆盖 MB1–MB20 与全部未编号论证。[形成与作者接受](msg/formation-mesoscopic-history-buffer-batch-32.md)和[来源账](input/batch-32-source-ledger.json)保留原 root 边际、全部零查询、对角空历史、逐项核比较而非矩阵正定、变化测试源所需费用和真实 LM 近源包含。整稿独审必修 0，作者已全文接受；没有加入条件独立、纯幂标度或历史长度矩假设。
+
+第三十一批保留真实关闭概率及整个带叶点源权 \(w_a\) 的联合条件协方差，通过奇偶标记转移与精确源插入恒等式，证明全部有序恢复分块的最大证书满足 \(E_\nu\mathfrak U_K\le24tF_*^2=O(N^{-1})\)。当前 exterior 法、真正 retained 路径、实际分母与重复源指标均保持不变；补入的孤立端点项严格为零。这个上界覆盖 LP 的乘积证书和更大的联合叶点源项，仍未覆盖 exterior 协方差、其他关闭配置或完整真实响应。
 
 [第三十一批报告](output/batch-31.md)、[LM 完整证明](work/source-insertion-leaf-contribution-batch-31.md)及[完整非作者 PASS](msg/review-source-insertion-leaf-contribution-batch-31.md)绑定 473-LF 冻结主稿，覆盖 LM1–LM26 与全部未编号论证。[形成与作者接受](msg/formation-source-insertion-leaf-contribution-batch-31.md)和[来源账](input/batch-31-source-ledger.json)保留完整真实概率、实际块分母、精确对角扣除、源插入的有限自旋证明及所有实 \(N\ge4\) 的原 Gaussian 规范。整稿独审必修 0，作者已全文接受；LP 的稍后接受和后续 MB 结果没有被倒填为 LM 前件。
 
