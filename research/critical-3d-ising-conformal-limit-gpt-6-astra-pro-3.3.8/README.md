@@ -1,10 +1,16 @@
 # Ising 3.3.8
 
+批次 17 已发布于 [d7713db9](https://github.com/ACACIA0047/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb)。[发布核对](msg/publication-batch-17.json)保存实际父提交 `80e29699`、9 个文件共 162,620 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十六批之后的七个并发提交、299 个外部路径均作为祖先保留。[合并论坛回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6121283892)同步已发表的 PT／CM／RT 及原题缺口，正文已精确回读。
+
 批次 16 已发布于 [ca654c91](https://github.com/ACACIA0047/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501)。[发布核对](msg/publication-batch-16.json)保存实际父提交 `caa91ce1`、16 个文件共 212,369 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十五批之后的两个并发提交、16 个外部路径均作为祖先保留。
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十七批控制原 source-history 与独立普通 FK 样本下的随机总响应：`||T||_p<=p||S||_p`。方差截断后的矩保留实际首阶响应因子，因此可按累计响应再作一次真实前缀停止，以任意给定的相对误差保留响应质量，并在对应响应概率之间得到同样的总变差界；无需已保留响应的统一正下界。第一次方差截断仍只给原方差规范下的绝对成本。原历史的正宏观反馈、临界谱形状、有符号幅度原函数、固定纯幂、全序列场律、非高斯性及完整 OS／Möbius 仍未证明。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十八批用正自旋 pin 与 fully wired 比较给出实际 FK 前缀的显式代价：`B_j<=V+4j²F_max²`。以真正删边图的 `V_K` 为起点先望远镜，再估计，得到原 upper law 下前 `m` 次 outside 查询的平均响应至多 `4m²F_max²`。原临界 Gaussian 源在每个实 `N>=4` 有精确 `n_eff=A_N²/Gamma_N²>=cN³/Gamma_N>=c'N`，给出捕获宏观响应的必要查询深度。正宏观反馈本身、临界谱形状、有符号幅度原函数、固定纯幂、全序列场律、非高斯性及完整 OS／Möbius 仍未证明。
+
+[第十八批报告](output/batch-18.md)区分原条件方差、真正 lower 基线、原 history/seed/FK 法和研究用 Gaussian 规范。[PB 完整证明](work/pinned-prefix-budget-batch-18.md)及[完整非作者 PASS](msg/review-pinned-prefix-budget-batch-18.md)绑定同一冻结主稿；root 与 audit_scale 的共同作者身份、独审和中断后的真实接收由[形成记录](msg/formation-and-acceptance-batch-18.md)及[账本](input/batch-18-source-ledger.json)明确保存。最新并发推进按[只读导航](msg/concurrent-navigation-batch-18.md)的固定来源范围摄取，不回填为 PB 前件。
+
+第十七批已证明原随机总响应 `||T||_p<=p||S||_p`，以及方差截断后保留首阶响应因子的矩界。第二次累计响应停止有任意指定的相对质量误差与响应概率间 TV 界，即使已保留响应趋于零仍成立；第一次方差截断仍只有原方差规范下的绝对成本。
 
 [第十七批报告](output/batch-17.md)明确真实 marked/prefix/history/seed 法则、两个截断及其不同的误差规范。[RT 完整证明](work/response-weighted-tightness-batch-17.md)有绑定最终 618-LF 正文的完整非作者 PASS；[形成记录](msg/formation-and-acceptance-batch-17.md)保留作者交审后仅增加 19 行 seed 归一化说明的修订闭环。来源由[账本](input/batch-17-source-ledger.json)统一绑定。
 
@@ -45,6 +51,12 @@
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
+
+1. [批次 18 报告](output/batch-18.md)：实际 FK 前缀的开边端点成本、从真正 lower 基线出发的早期响应平方预算，以及全实 Gaussian 的必要查询深度。
+2. [正 pin 与真实前缀](work/pinned-prefix-budget-batch-18.md)：PB1–PB34 全部证明；不将必要深度升级为正质量、充分深度或空间紧性。
+3. [最新并发导航](msg/concurrent-navigation-batch-18.md)：各实际概率法、bounded 选择／质量门及原题缺口；后续 P64 对同池最优预测能量上界的推进按报告读取范围单列。
+
+## 第十七批背景
 
 1. [批次 17 报告](output/batch-17.md)：随机完整响应的矩，保留首阶响应因子的指数界，真正第二次前缀停止和响应法之间的 TV 控制。
 2. [响应加权分布与截断](work/response-weighted-tightness-batch-17.md)：RT1–35 的全部证明、原概率积、零分母分支、正确 seed 平均，以及全实尺度无限源。
