@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 26 已发布于 [8b6347af](https://github.com/ACACIA0047/ising-model/commit/8b6347af37c9ca4944a62bc6259b59361d74a86c)。[发布核对](msg/publication-batch-26.json)保存实际父提交 241a5006、7 个文件共 175,421 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；五个并发提交、204 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新均正常完成，随后完整核对通过。文档检查逐项保留已审定的 Markdown 换行与 TeX 显式空格，数学字节未改；无数学程序或旧诊断重跑。
+
 批次 25 已发布于 [d27c8964](https://github.com/ACACIA0047/ising-model/commit/d27c89641bc8c32fdef7d98c9413c7489e3cf028)。[发布核对](msg/publication-batch-25.json)保存实际父提交 9d1170af、7 个文件共 158,450 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；五个并发提交、98 个外部路径全部保留。前两次非强制 ref 更新返回 UNKNOWN；分别新读 ref、branch 和祖先比较，确认候选未在 main 后才在新父树重建同一清单。第三次更新及完整核对成功。插件未暴露清缓存操作，没有声称执行缓存清理。
 
 批次 24 已发布于 [6d6ea09d](https://github.com/ACACIA0047/ising-model/commit/6d6ea09d057b3b1418e4d7be1442cea269163f74)。[发布核对](msg/publication-batch-24.json)保存实际父提交 1804f7e8、9 个文件共 164,944 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、18 个外部路径全部保留。创建树、提交、唯一非强制 ref 更新和全部核对正常完成；此前 B18–B23 论坛正文与回执随本批保存。
@@ -24,7 +26,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十六批在原 parity source/history 法下结合实际 visit-switching 界与平移源 Cauchy–Schwarz，证明 \(E_\nu A_K\le12F_*^2\)。同时把同一目标的恢复法推广到短路径块，用至多四条真实关闭边和十色方格 packing 得到 \(R_K\ge\kappa_\square Q_K/10\)。在整个立方晶格上，每个非空有限 K 对每点正的可和源均有 \(R_K>0\)，包括单边证书的 star 盲点；然而原平均满足 \(E_\nu Q_K\le48F_*^2\)。对每个实 \(N\ge4\) 的原方差一 Gaussian 源，这两类下界证书都至多 \(O(N^{-1})\)。证书消失不构成真实响应的上界，正宏观真实响应与原题仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十七批构造由完整 h 预定、独立于 N 和查询深度 m、在每个配置上公平的低前缀熵规则；对全部实 \(N\ge4\) 一致有 \(\overline H_{N,m}\le[8a_{\mathcal C}(m)+4]/s\)，二幂强制日历给 \(O_\beta(1+\log m)\)，任意预定缓慢发散计数也可实现。与 NG 的高熵公平规则比较，两者在适当共同增长尺度有不同前缀熵，但保留 h、种子、边标签和全部外部坐标后的完成熵相同，允许原平均为无穷。由 NG 得共同完成熵至少 \(c\sqrt{\Gamma_N}\ge c'N^{2/3}\)。低熵规则的早期响应只有 \(O_\beta(m(1+\log m)/N)\) 上界；公平完成没有支付及时捕获效率，正宏观响应与原题仍开放。
+
+[第二十七批报告](output/batch-27.md)、[LE 完整证明](work/fair-low-prefix-entropy-batch-27.md)与[完整非作者 PASS](msg/review-fair-low-prefix-entropy-batch-27.md)绑定 691-LF 冻结主稿，覆盖 LE1–LE37 和未编号 fixed-N 结论。[形成与作者接受](msg/formation-fair-low-prefix-entropy-batch-27.md)及[来源账](input/batch-27-source-ledger.json)保留实际 PG32 的强制步 \(8/s\)、全部远步 \(4/s\)，完整 sigma-field 与扩展值 KL，固定 N 和一致 N 的不同量词、NG 下界阈值及 EP 响应上界。整稿独审必修 0，作者已全文接收；没有数学程序或旧诊断重跑。
+
+第二十六批在原 parity source/history 法下结合实际 visit-switching 界与平移源 Cauchy–Schwarz，证明 \(E_\nu A_K\le12F_*^2\)。同时把同一目标的恢复法推广到短路径块，用至多四条真实关闭边和十色方格 packing 得到 \(R_K\ge\kappa_\square Q_K/10\)。在整个立方晶格上，每个非空有限 K 对每点正的可和源均有 \(R_K>0\)，包括单边证书的 star 盲点；然而原平均满足 \(E_\nu Q_K\le48F_*^2\)。对每个实 \(N\ge4\) 的原方差一 Gaussian 源，这两类下界证书都至多 \(O(N^{-1})\)。证书消失不构成真实响应的上界，正宏观真实响应与原题仍开放。
 
 [第二十六批报告](output/batch-26.md)、[BH 完整证明](work/local-block-response-and-history-obstruction-batch-26.md)和[完整非作者 PASS](msg/review-local-block-history-obstruction-batch-26.md)绑定 850-LF 冻结主稿，覆盖 BH1–BH44。[形成与作者接受](msg/formation-local-block-history-obstruction-batch-26.md)及[来源账](input/batch-26-source-ledger.json)分别保留 SP/HS 当前证明与旧审稿目标、真正 active endpoint、同一全 K 目标、当前块 normalizer、各局部事件费用和固定 K 后再平均的限序。完整独审必修 0，作者已全文接收；数学程序和旧诊断重跑均为 0。
 
@@ -104,10 +110,10 @@
 
 ## 从这里接续
 
-1. [批次 26 报告](output/batch-26.md)：每个有限非空 K 的严格响应与局部下界证书的原平均消失。
-2. [BH 完整证明](work/local-block-response-and-history-obstruction-batch-26.md)：真实 history hit、平移源费用、当前块密度与十色方格构造。
-3. [完整非作者审查](msg/review-local-block-history-obstruction-batch-26.md)：BH1–BH44 全部原法、费用、源链与临界限序。
-4. [批次 25 的 AG](work/additive-cavity-geometry-batch-25.md)、[批次 24 的 NG](work/native-gaussian-prefix-entropy-batch-24.md)与[批次 23 的 CF](work/cavity-one-query-response-floor-batch-23.md)：局部加性证书、前缀熵与有限尺度响应保留各自确切范围。
+1. [批次 27 报告](output/batch-27.md)：公平低前缀熵、NG 对照与共同完成熵，及时响应覆盖仍未付。
+2. [LE 完整证明](work/fair-low-prefix-entropy-batch-27.md)：一个固定规则、全部实际空间费用、扩展值 KL 与限序。
+3. [完整非作者审查](msg/review-fair-low-prefix-entropy-batch-27.md)：LE1–LE37 与 fixed-N 论证的原法、来源和全部量词。
+4. [批次 26 的 BH](work/local-block-response-and-history-obstruction-batch-26.md)、[批次 24 的 NG](work/native-gaussian-prefix-entropy-batch-24.md)与[批次 23 的 CF](work/cavity-one-query-response-floor-batch-23.md)：局部证书消失、存在高熵规则与有限尺度响应保留各自范围。
 
 ## 第二十批背景
 
