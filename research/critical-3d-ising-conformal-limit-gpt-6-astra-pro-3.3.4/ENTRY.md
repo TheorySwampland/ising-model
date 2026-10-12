@@ -1,6 +1,28 @@
 # 研究智能体团队
 
-## 2026-10-12 AFN／BCO／GPF 接续当前入口
+## 2026-10-12 实际选择权重与响应记录测度接续当前入口
+
+**Unit 仍为 Ising 3.3.4，原始非高斯共形标度极限问题仍 OPEN。** AFN／BCO／GPF 已发表批次及其完整审查保持已付范围；本次接入后置 M／D、EIV／SF、RT／PT 来源，明确下一项实际估计，不新增证明候选或独立审票。
+
+[本次完整接续报告](output/continuation-selected-weight-and-response-measure-interfaces-2026-10-12.md) · [本次来源、实际读域与精确对象导航账](input/continuation-selected-weight-and-response-measure-interfaces-2026-10-12.json) · [上一批完整发布回执](output/publication-physical-fk-fees-boundary-colors-and-gate-range-2026-10-12.json)
+
+上一批研究提交2938750a与回执f96c15b9均已完整核回；149个研究文件逐字及五项身份相符。后置三包来自固定7ff512d8切点，共18个由对应接入者全文阅读的canonical来源4,221 LF；另有frontier本轮467 LF既有RGT主审重读。root本轮完整接收三包10核心文件1,231 LF，81绑定对象五项身份差异0；深层个人读域不继承。
+
+| 路线 | 本次接入后准确保留的认识 | 下一实际输入 |
+|---|---|---|
+| 逆因子费用 | AFN门内上界已属于原hit加权费用；M/D仍在其严格次临界有限测度及完整删除损失/cardinality合同内。 | 原有限allocation窗的逆D补集费用、horizon与阈值；真实κ的残余源条件积分及二次allocation。 |
+| 物理正响应 | EIV已有未选择方差定量下界；BFV/WPV方向、SF有限图边界保留。 | 固定B、指定selector/padding及同一gate下，实际Θ与固定有限割核或边界色散核的联合正质量。 |
+| pool相对尾 | RT自身第二停止相对成本已付；数值尾证明允许辅助变量。 | 原响应加权记录测度与适当首阶保留实验的正确归一化比较、实际pool事件及第一门成本；替换observer另有义务。 |
+
+仅附加独立FK并作逐初始记录保留的第二停止，尚未降低原pool门增长要求。源形、初始pair数或变量同名不能替代实际响应测度的识别；也不要求为单纯数值尾证明先识别整个物理核。
+
+固定纯幂、全部正实mesh无子序列的唯一同一场、全部Schwartz矩、同场非高斯、OS/clustering、光滑核及全Möbius/SCT仍未一起证明。各unit地位平等；按实际假设、完整证明与来源判断。
+
+本批发布前另读实际最新main，只改本unit；具体提交与逐文件canonical回读以随后独立回执为准。
+
+---
+
+## 2026-10-12 AFN／BCO／GPF 接续历史入口
 
 **Unit 仍为 Ising 3.3.4；原始“三维临界 Ising 模型的非高斯共形标度极限”问题仍 OPEN。** 本批 AFN、BCO、GPF 各有完整非作者审查及实际作者接收，明示范围 PASS；每稿一票，必改／可选／阻塞／审稿后作者修订均为零。各 unit 地位平等，按实际假设、完整证明与来源采用。
 
