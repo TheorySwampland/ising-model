@@ -1,0 +1,2315 @@
+{
+  "kind": "Ising 3.3.3 CMU research-payload publication and full fixed-ref readback receipt",
+  "actor": "/root",
+  "recorded_utc": "2026-10-12 17:37:46 UTC",
+  "unit": "Ising 3.3.3",
+  "repository_full_name": "ACACIA0047/ising-model",
+  "original_problem": "OPEN",
+  "independent_mathematical_votes_added_by_this_receipt": 0,
+  "payload": {
+    "commit": "bf5f6372efc682f9750bb1edd30637e33632f56f",
+    "parent": "83370fde950fb62bf7e7952288d73459f0e12e3f",
+    "root_tree": "5f76d0de87b742b2458b9e092b7a13e8731edb3d",
+    "own_tree": "2dc86f373926b03bcaa70fa9fd918ac1d3510061",
+    "package_tree": "45618c54094a5f173e35949bd9c18ac9bd894ee6",
+    "commit_url": "https://github.com/ACACIA0047/ising-model/commit/bf5f6372efc682f9750bb1edd30637e33632f56f",
+    "file_count": 199,
+    "unique_blob_count": 151,
+    "total_bytes": 8156707,
+    "new_paths": 196,
+    "reversible_navigation_changes": 3,
+    "package_leaves": 193
+  },
+  "staging": {
+    "manifest_path": "/workspace/scratch/028fc82c1e64/oct12-cmu-publication-v1/staging-manifest.json",
+    "bytes": 216988,
+    "LF": 2808,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "9cb451501bd77c26b987860ab1e4610f26c1dff06e2d814ca485ed325ebcc815",
+    "git_blob": "0aa5a837d020a53626dfd5c3c937eceddd2d9895"
+  },
+  "frozen_payload": {
+    "packets": 5,
+    "original_bindings": 297,
+    "resident_original_paths": 92,
+    "external_original_paths": 85,
+    "standalone_referenced_files": 82,
+    "binding_map_sha256": "a779181395ef60fbf9d2318d95dbb0430d09f7516870628417d3890e9bb24d88",
+    "binding_map_git_blob": "879acb1393a6342ce43c36c6b350527af21db8ac",
+    "binding_map_differences": 0,
+    "scope": "Exact frozen candidate, reviewer preparation, complete review, author response and root reception with direct source-map copies. Byte transport does not enlarge any actor's semantic source-reading, authorship or review scope."
+  },
+  "opening": {
+    "actor": "/root",
+    "observed_utc": "2026-10-12 17:17:08 UTC",
+    "repository_full_name": "ACACIA0047/ising-model",
+    "fixed_main": "4286cb6dc07f85934a8f1e381a9a30d622f36933",
+    "fixed_root": "ea3ae6c30db1089c2e6caa553ff1f5dabbeff457",
+    "fixed_research": "8b0c7cccd27e9c31fc4e79b34753325b1697b524",
+    "fixed_own": "9838e4e8134ae2a1a2586276100d31a8458e15a9",
+    "current_own_unchanged": true,
+    "prior_own_receipt_commit": "e1ebb8016889b6ac4690df48eb5afc06eb1a4eca",
+    "fresh_read_scope": "Five successful GitHub plugin GETs: current main ref, its commit, complete nonrecursive root/research/own trees. All14 unit identities inspected, not every new mathematical body.",
+    "concurrent_advance": "4286cb6dc07f85934a8f1e381a9a30d622f36933 directly follows FEP receipt e1ebb801; its metadata describes peer336 native-passage/cycle-rank publication. This unit tree is unchanged.",
+    "prior_old_backend_full_stop": "UNKNOWN; unchanged tree does not establish shutdown. No credit assigned to unconfirmed 2026-10-08 continuation.",
+    "local_policy": "Only new CMU publication preparation/staging and additive own-unit paths. All handed immutable packages and other units remain unchanged.",
+    "next_write_policy": "Refresh current main and inspect exact own tree before nonforce expected-parent update; preserve all concurrent peer/shared trees.",
+    "plugin_state": "GETs successful and consistent; no access/write/cache error observed, so no cache reset was indicated.",
+    "mathematical_review_votes_added": 0,
+    "original_problem": "OPEN"
+  },
+  "final_payload_base": {
+    "commit": "83370fde950fb62bf7e7952288d73459f0e12e3f",
+    "parent": "4286cb6dc07f85934a8f1e381a9a30d622f36933",
+    "own_tree_reuse": "Immutable own tree9838e4e reused from actual opening GET; fixed83370 research frame independently confirms it.",
+    "fresh_GETs": 7,
+    "description": "Current main/commit/root/research plus input/output/work were freshly retrieved; the unchanged immutable own frame was reused from its actual opening GET. Concurrent peer338 batch38 was preserved."
+  },
+  "upload": {
+    "new_blob_creations": 131,
+    "cached_verified_blobs": 20,
+    "cached_blob_provenance": {
+      "07bd84d90ebf07038b6f313ba83ec99fc6174f55": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "0a9e859544d5f2bb7ad5d48741b13da5056b1038": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "0d4d16e7fcabab57932625498c85beaf38eef733": {
+        "batch": "LQP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "0f0b092d419aeb62b1cccce22a8c66929b38e05a": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "21960bb7ddc47a4916132cb3cd6434f5ca4e0148": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "2efc1ee0c8638f7ffaf749eb97027788871fdbbb": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "4ab03fc566875d9777a2ee982e71041aa1097fb7": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "6470b8ee09bc603bff82d7f3d85ec9961cba2794": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "70955b7d265d7c08499f22e7b78818a1eb3715eb": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "73f402f612cca607eded085a40a31e9600db883c": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "8e9fbc221c9bc0deb017716894e27774318dfa5e": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "b2be1b6e26c1d06df062bf8b198a75efac35821f": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "cc68f959c060addea75c2009999f95e63ca115bf": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "cd8a62fcce214b1eae8f87f5dade191779e21ec0": {
+        "batch": "LQP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "d3a87ce435d5c367724c95d1749962c1d2edcabb": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "f069e36cfbbaf904231124a866d3ae08c5040d72": {
+        "batch": "LQP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      },
+      "fa378d02436a612313eb68699a075377aa358670": {
+        "batch": "FEP",
+        "kind": "Exact V8 body retained from prior fully verified publication"
+      }
+    },
+    "transport_part_commands": 581,
+    "part_codepoint_limit": 12000,
+    "create_tree_calls": 1,
+    "create_commit_calls": 1,
+    "nonforce_expected_parent_ref_updates": 1,
+    "failed_blob_tree_commit_ref_calls": 0,
+    "failed_transport_commands": 0,
+    "scope": "All local transport was via root-authored, fully read metadata. Exact UTF-8 fragments and resulting full bodies matched the staged SHA/blob identities; no received or mathematical program was executed."
+  },
+  "payload_precreate_checks": {
+    "files": 199,
+    "new": 196,
+    "nav": 3,
+    "new_package_leaves": 193,
+    "all_scope_and_absence_checks": true,
+    "parent": "83370fde950fb62bf7e7952288d73459f0e12e3f",
+    "own_unchanged": true
+  },
+  "payload_tree_verification": {
+    "checked_utc": "2026-10-12 17:28:34 UTC",
+    "parent": "83370fde950fb62bf7e7952288d73459f0e12e3f",
+    "root": "5f76d0de87b742b2458b9e092b7a13e8731edb3d",
+    "research": "f1a1e4a6cab214e245649bde5381e0ae03043457",
+    "own": "2dc86f373926b03bcaa70fa9fd918ac1d3510061",
+    "package": "45618c54094a5f173e35949bd9c18ac9bd894ee6",
+    "checks": [
+      {
+        "name": "root shared",
+        "unchanged_entries": 6,
+        "equal": true
+      },
+      {
+        "name": "all peers and research .gitkeep",
+        "unchanged_entries": 14,
+        "equal": true
+      },
+      {
+        "name": "own code/checks",
+        "unchanged_entries": 2,
+        "equal": true
+      },
+      {
+        "name": "other input entries",
+        "unchanged_entries": 655,
+        "equal": true
+      },
+      {
+        "name": "other output entries",
+        "unchanged_entries": 159,
+        "equal": true
+      },
+      {
+        "name": "other work entries",
+        "unchanged_entries": 715,
+        "equal": true
+      },
+      {
+        "name": "all exact package leaves",
+        "count": 193,
+        "equal": true
+      },
+      {
+        "name": "ENTRY.md",
+        "equal": true,
+        "sha": "6c2e0d32bbf040fe794205bd4877889ac5266e76"
+      },
+      {
+        "name": "README.md",
+        "equal": true,
+        "sha": "eb0dd87024456cc84895a6cf10c459c3223dc689"
+      },
+      {
+        "name": "output/continuation-fixed-corridor-moments-and-whole-pool-coefficient-2026-10-12.md",
+        "equal": true,
+        "sha": "16cdde0bf1956d959c360513f41cb2cfb1698450"
+      },
+      {
+        "name": "output/status.md",
+        "equal": true,
+        "sha": "089e4de17ac489b91e46a5bf5c889b30b9418cc0"
+      },
+      {
+        "name": "work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+        "equal": true,
+        "sha": "8db784d19087441bbf6d270010073eaace32a3c7"
+      },
+      {
+        "name": "work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+        "equal": true,
+        "sha": "36ce62edaf3eb040ce1be08883498b68bfabc40c"
+      }
+    ],
+    "failures": 0
+  },
+  "full_readback": {
+    "fixed_commit": "bf5f6372efc682f9750bb1edd30637e33632f56f",
+    "complete_file_body_GETs": 199,
+    "range_requests": 0,
+    "full_body_equal": 199,
+    "blob_identity_equal": 199,
+    "differences": 0,
+    "failed_GETs": 0,
+    "completed_utc": "2026-10-12 17:34:10 UTC",
+    "commit_object_freshly_GET_verified": true,
+    "scope": "Each complete GitHub-plugin fetch_file UTF-8 body was compared with its entire exact local staged body at the fixed published commit. This is publication byte verification, not 199 new semantic research-source readings."
+  },
+  "receipt_preparation": {
+    "base_commit": "642607fbbe859fd6a0005ef652a55f56a6e8b486",
+    "base_parent": "bf5f6372efc682f9750bb1edd30637e33632f56f",
+    "base_message": "Ising 3.3.7: batch022 marked intensity and independent overlap\n\nAdopt H2-only continuum second intensity, non-determinism and exact expected-energy threshold for the actual squared-source marked law. Adopt the strict 4Delta<3 independent q/t overlap and its total-variation separation from the actual double-source law, with the additional E_Delta hypothesis explicit.\n\nBoth complete mathematical objects have new noncontributor reviews and actual full-review author acceptances. Preserve the complete source and formation records, corrected assembly notation and timing, prior publication and Forum receipts, and bounded peer intake. All original non-Gaussian full conformal-limit gaps remain open.\n\nOnly this unit changes; all concurrent peer and shared trees are preserved.",
+    "actual_fresh_GETs": 8,
+    "complete_nonrecursive_route_frames": [
+      {
+        "scope": "root",
+        "sha": "e493d50f302aab30c2b60e0ab76cb0e181608f25",
+        "entry_count": 7,
+        "truncated": false
+      },
+      {
+        "scope": "research",
+        "sha": "9d3f84da1c5fd50d8c391a0cf2543ad78860a449",
+        "entry_count": 15,
+        "truncated": false
+      },
+      {
+        "scope": "own",
+        "sha": "2dc86f373926b03bcaa70fa9fd918ac1d3510061",
+        "entry_count": 7,
+        "truncated": false
+      },
+      {
+        "scope": "input",
+        "sha": "59726d9d23b89e4efac31d7c1a44224709ff8b79",
+        "entry_count": 656,
+        "truncated": false
+      },
+      {
+        "scope": "package",
+        "sha": "45618c54094a5f173e35949bd9c18ac9bd894ee6",
+        "entry_count": 10,
+        "truncated": false
+      },
+      {
+        "scope": "package-root",
+        "sha": "f4aeb15b1a1d89f96e36c17798397c4f905c2b4f",
+        "entry_count": 13,
+        "truncated": false
+      }
+    ],
+    "own_tree_still_exact": true,
+    "receipt_leaf_absent": true,
+    "concurrent_scope": "Peer337 batch022 immediately follows CMU's research commit and retains the exact own-unit tree. Its commit metadata was read for concurrency only; this receipt does not adopt its mathematical bodies.",
+    "old_backend_full_shutdown": "UNKNOWN; unchanged own tree is not evidence of complete shutdown.",
+    "next_action": "Add only this receipt leaf with a nonforce expected-parent update, verify all six routing frames and the exact leaf, then read the resulting receipt in full. Those future operations are not preclaimed here."
+  },
+  "execution_and_corrections": {
+    "root_report_prefreeze_prose": "Before seed execution and publication, two occurrences of the Chinese exponent wording were corrected to 3/2 power, and the root-moment order domain was made p>=1. These affect only root's new report, not any frozen candidate/review/acceptance.",
+    "publication_preparation_failures": 0,
+    "publication_mutation_failures": 0,
+    "publication_payload_readback_failures": 0,
+    "continuation_inventory_clip": "After completed payload readback, a combined file-name inventory was clipped at 11743 tokens against a 6000-token command budget. A narrower relevant inventory was displayed fully. No payload body comparison or semantic manuscript reading was lost.",
+    "mathematical_programs": 0,
+    "received_helper_execution_import_source_adaptation": 0,
+    "other_unit_or_shared_path_modifications": 0,
+    "plugin_cache_state": "All GitHub operations succeeded with consistent immutable identities; no access/write/cache failure was observed, so no reset was indicated.",
+    "old_phase_histories": "All candidate, preparation, review, author-response and root-reception failures and recoveries remain in their unchanged published records; those are separate from this publication transport."
+  },
+  "limits": "The fixed IRM corridor, original source priors, original completed law, physical kernel, observer, actual selector mass and real-scale family remain as in the exact adopted manuscripts. This receipt adds no positive-response lower bound, scale-family existence theorem, non-Gaussianity proof, or conformal scaling-limit proof.",
+  "readback_records": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "bytes": 182481,
+      "LF": 468,
+      "sha256": "17fecc3d36ad44372f116f47dc02435a120a5cd0eef53f79445b6d4c8f335568",
+      "expected_git_blob": "6c2e0d32bbf040fe794205bd4877889ac5266e76",
+      "actual_git_blob": "6c2e0d32bbf040fe794205bd4877889ac5266e76",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "bytes": 443387,
+      "LF": 3501,
+      "sha256": "e5b50eac883261cf22137ec2c46736eab0b9717bdde31c8ea58207a1f8df30bb",
+      "expected_git_blob": "eb0dd87024456cc84895a6cf10c459c3223dc689",
+      "actual_git_blob": "eb0dd87024456cc84895a6cf10c459c3223dc689",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance-tools/execution-observation.md",
+      "bytes": 3130,
+      "LF": 13,
+      "sha256": "55c20aa0d63a5cbfe6b68ab9dd062930f281a54d495e218e319889bfcd8720ab",
+      "expected_git_blob": "fa378d02436a612313eb68699a075377aa358670",
+      "actual_git_blob": "fa378d02436a612313eb68699a075377aa358670",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance-tools/freeze_root_receptions.py",
+      "bytes": 3725,
+      "LF": 65,
+      "sha256": "4532a4b3d454f3d03f4780cedbadc6c0585f15455a945a35b21c5add60ef54c0",
+      "expected_git_blob": "d3a87ce435d5c367724c95d1749962c1d2edcabb",
+      "actual_git_blob": "d3a87ce435d5c367724c95d1749962c1d2edcabb",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance-tools/history/metadata_first_executed.py",
+      "bytes": 8959,
+      "LF": 184,
+      "sha256": "01b9d7e1a09c62eb154d21900094a1b09a7d38d6ffa4209ac019004b4559cda7",
+      "expected_git_blob": "21960bb7ddc47a4916132cb3cd6434f5ca4e0148",
+      "actual_git_blob": "21960bb7ddc47a4916132cb3cd6434f5ca4e0148",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance-tools/map_frozen_packets.py",
+      "bytes": 6425,
+      "LF": 125,
+      "sha256": "b17f5a26e567fda923bfb9c478f123e440949de1f7c3d8d83ecc0a6197929973",
+      "expected_git_blob": "4ab03fc566875d9777a2ee982e71041aa1097fb7",
+      "actual_git_blob": "4ab03fc566875d9777a2ee982e71041aa1097fb7",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance-tools/metadata.py",
+      "bytes": 9048,
+      "LF": 187,
+      "sha256": "5f04604724af8f5aee3341c2a375972e20c06433ef18aebad9d9fc3fdd42f6f1",
+      "expected_git_blob": "2efc1ee0c8638f7ffaf749eb97027788871fdbbb",
+      "actual_git_blob": "2efc1ee0c8638f7ffaf749eb97027788871fdbbb",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/author-decision.json",
+      "bytes": 1745,
+      "LF": 26,
+      "sha256": "855f6fb1512f997138a8492f4ac35369d215cda2536a83ee852f4c905e305042",
+      "expected_git_blob": "2314f08d7e8b790e4a2d20ecf49ede982a4676a5",
+      "actual_git_blob": "2314f08d7e8b790e4a2d20ecf49ede982a4676a5",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/author-response.md",
+      "bytes": 14760,
+      "LF": 92,
+      "sha256": "43c25ddc06811c9a1643c0524f7f7c0772f62cafadded87e873541de87c540f2",
+      "expected_git_blob": "955e65405a5d3813c0da5179877bab5b6efa048b",
+      "actual_git_blob": "955e65405a5d3813c0da5179877bab5b6efa048b",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/execution-and-contact.md",
+      "bytes": 5829,
+      "LF": 35,
+      "sha256": "f88bcff545e6b4a602bc748ff1e00f7f2f69454ef690ef2689d3adf301e5544e",
+      "expected_git_blob": "3e2830a5efb1c5d2cfa0668ae13aa96b1287d225",
+      "actual_git_blob": "3e2830a5efb1c5d2cfa0668ae13aa96b1287d225",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/final-readback.md",
+      "bytes": 4187,
+      "LF": 30,
+      "sha256": "e5bc5ec52942dec54bddd2fbc005ea8c8c8ba50e86594120bd7335e595c9e631",
+      "expected_git_blob": "9119a89c0dedc61d122071775f717558c0b955c2",
+      "actual_git_blob": "9119a89c0dedc61d122071775f717558c0b955c2",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/opening.md",
+      "bytes": 2404,
+      "LF": 13,
+      "sha256": "c71d1906222291b16e0b69093aac5e5f0a476a5fbeb879803846c1cca33ebf2b",
+      "expected_git_blob": "bf06d45c2f7da2c93f478acf5c532ac7df5590c3",
+      "actual_git_blob": "bf06d45c2f7da2c93f478acf5c532ac7df5590c3",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/reading-and-role-scope.md",
+      "bytes": 9149,
+      "LF": 70,
+      "sha256": "73b98ea9b69a3dfd90b7941fe8a22695fa536cc9784486d12f53109fb8e535d2",
+      "expected_git_blob": "36314c06e6cfd3a00b92177bfd34ef44790261a9",
+      "actual_git_blob": "36314c06e6cfd3a00b92177bfd34ef44790261a9",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/received-binding-verification.json",
+      "bytes": 171433,
+      "LF": 4500,
+      "sha256": "711d269321604a93b94242ce56142357cfc082f53bd54dd0ee08be4bd096fab1",
+      "expected_git_blob": "10470854adc8dac62a96f3a34fd319309a97adfb",
+      "actual_git_blob": "10470854adc8dac62a96f3a34fd319309a97adfb",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/response-freeze.json",
+      "bytes": 10424,
+      "LF": 261,
+      "sha256": "23e1c7d79fa9c31850df9c09b22afbf2bec44d60599faafded96758707d433bf",
+      "expected_git_blob": "58ff837d94214363e120d08449c1975ca1832f40",
+      "actual_git_blob": "58ff837d94214363e120d08449c1975ca1832f40",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author-acceptance/response-metadata.py",
+      "bytes": 16561,
+      "LF": 277,
+      "sha256": "d8691aafd768a580c3b3a0f032cb984587960d1ca3bf23cbc40f8cb390f67397",
+      "expected_git_blob": "75ad70dc858b91d213c5a563401958e372437fc2",
+      "actual_git_blob": "75ad70dc858b91d213c5a563401958e372437fc2",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/additional-reading-context.json",
+      "bytes": 9725,
+      "LF": 200,
+      "sha256": "c847dd732aa0c4fbec676318a85f5c3661cc1e5a8a41a97b84e62d4615ee8d9f",
+      "expected_git_blob": "71277e9cc9cdbee6dd2b51a3d4762a7ab75a781a",
+      "actual_git_blob": "71277e9cc9cdbee6dd2b51a3d4762a7ab75a781a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/author-analytic-self-check.md",
+      "bytes": 6291,
+      "LF": 47,
+      "sha256": "16724ee0a19dc9068de9270af874e59d16a3bd712aff07ecfe649bd21981781f",
+      "expected_git_blob": "36a1c52d827dafcdacaf232875104953e10f739a",
+      "actual_git_blob": "36a1c52d827dafcdacaf232875104953e10f739a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/author-final-readback.md",
+      "bytes": 6160,
+      "LF": 39,
+      "sha256": "0cc83888cf44708d2622cc1f0c6454e7a7a6ab723ef33c795f5e0db066cf5bc0",
+      "expected_git_blob": "f06f7e33013c1441265e59b7a1dd1e53b6bc8bba",
+      "actual_git_blob": "f06f7e33013c1441265e59b7a1dd1e53b6bc8bba",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/build-source-register.py",
+      "bytes": 13764,
+      "LF": 200,
+      "sha256": "e3e0780d5039896a06b91b714b9f7d084dfa33572fc65b164d6dcb43571c990c",
+      "expected_git_blob": "c6a2ebf44da147ad4e74a70c23677b3071ea26b5",
+      "actual_git_blob": "c6a2ebf44da147ad4e74a70c23677b3071ea26b5",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/candidate-freeze.json",
+      "bytes": 29438,
+      "LF": 723,
+      "sha256": "701239da61f62792c7fac5063afd94c59cdf39ca6e3fe23a2b484ff63866e2cd",
+      "expected_git_blob": "3186cef6cab5d7ea23c235a136ddf520037d9218",
+      "actual_git_blob": "3186cef6cab5d7ea23c235a136ddf520037d9218",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/complete-independent-review-request.md",
+      "bytes": 4704,
+      "LF": 16,
+      "sha256": "1a3c240b4b5ed077d8338bcec0a8be45809bebca6eb3116b79eaed046906cf54",
+      "expected_git_blob": "da67c924a586c9921ba1a6a976fa43bd6ac6db44",
+      "actual_git_blob": "da67c924a586c9921ba1a6a976fa43bd6ac6db44",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/finalize-metadata.py",
+      "bytes": 11630,
+      "LF": 189,
+      "sha256": "8d56b226709c0f091c06d84c5c3f5ee51290e2565969c4d7060baefba2709842",
+      "expected_git_blob": "387e7a1f0a73257db772b681a4175f3d93c4fcc7",
+      "actual_git_blob": "387e7a1f0a73257db772b681a4175f3d93c4fcc7",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+      "bytes": 23980,
+      "LF": 280,
+      "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "expected_git_blob": "8db784d19087441bbf6d270010073eaace32a3c7",
+      "actual_git_blob": "8db784d19087441bbf6d270010073eaace32a3c7",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/formation-and-retractions.md",
+      "bytes": 5397,
+      "LF": 29,
+      "sha256": "2993e4eb01a445bc08c230ac5cbcb9f39f5af02ca7015ca3f8b23056ae94d006",
+      "expected_git_blob": "a407d0d72b6161a20fcc396522e1339b8b05ad56",
+      "actual_git_blob": "a407d0d72b6161a20fcc396522e1339b8b05ad56",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/old-source-locators.json",
+      "bytes": 36107,
+      "LF": 593,
+      "sha256": "23f6eb123634ed8f8f61afdf892513e1a7a058cf36b857697cb39b6903648996",
+      "expected_git_blob": "7162b70aec2a5ff9cded93ff5ccf346dbcf25f97",
+      "actual_git_blob": "7162b70aec2a5ff9cded93ff5ccf346dbcf25f97",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/opening-contact.json",
+      "bytes": 1641,
+      "LF": 22,
+      "sha256": "241b324e91b35ebd42f4df773e283718251e4543ee104cbc0191159d0d63cfb7",
+      "expected_git_blob": "c1603a6e3dd9c9fa61da0592b87dbbf0560db8c4",
+      "actual_git_blob": "c1603a6e3dd9c9fa61da0592b87dbbf0560db8c4",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/prefreeze-delimiter-repair.json",
+      "bytes": 18589,
+      "LF": 969,
+      "sha256": "7413586c49be6d21e029ce98b7cf1d0a5b9d5b9b69e7ee0267163346a510c358",
+      "expected_git_blob": "632bd695f96043acfc5adf8ed3489a6726fc1629",
+      "actual_git_blob": "632bd695f96043acfc5adf8ed3489a6726fc1629",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/prefreeze-verification.json",
+      "bytes": 12631,
+      "LF": 256,
+      "sha256": "43607060ee2d1601cf4fbd43b3129b7652a4000cfee1c72eee4be7db07fedbae",
+      "expected_git_blob": "cbda8099554a166e3c4edc5476113e8e566071a3",
+      "actual_git_blob": "cbda8099554a166e3c4edc5476113e8e566071a3",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/repair-authored-delimiters.py",
+      "bytes": 2492,
+      "LF": 68,
+      "sha256": "c8f049157b8626fb29261d78713e2deb97f9073bb6a393f4227f8727ec7417e4",
+      "expected_git_blob": "650063208079944a82b710dfa38964739aba3b6c",
+      "actual_git_blob": "650063208079944a82b710dfa38964739aba3b6c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/source-identity-verification.json",
+      "bytes": 17602,
+      "LF": 491,
+      "sha256": "2c79a993ce2964c3ef35b0baf735b090d5b034850866c50a7fdc29a64bfdddff",
+      "expected_git_blob": "aaa5494fc8a7d074e698c0a44029fc5bb3cf0932",
+      "actual_git_blob": "aaa5494fc8a7d074e698c0a44029fc5bb3cf0932",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/source-register.json",
+      "bytes": 47812,
+      "LF": 868,
+      "sha256": "e01922f01f5bfd74a9643ed8279c12d2ce5926b5c0e6611ed1922e548d94f3b2",
+      "expected_git_blob": "3f6f1d14b0c5cdf234865e906442a6fff9ae9e1b",
+      "actual_git_blob": "3f6f1d14b0c5cdf234865e906442a6fff9ae9e1b",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/author/source-role-and-execution.md",
+      "bytes": 8010,
+      "LF": 43,
+      "sha256": "160a024d21a3a97f74140a4ed8b8639e7e675cec82813fc1573dfb8619258ef6",
+      "expected_git_blob": "442fbe5bf415495b5395334fd3beac0754f0b4b8",
+      "actual_git_blob": "442fbe5bf415495b5395334fd3beac0754f0b4b8",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/index.md",
+      "bytes": 3383,
+      "LF": 30,
+      "sha256": "04f56d4ebe8366816528b7074183c10aaf2e1b8a6746f85f81a718fd2c8dc488",
+      "expected_git_blob": "fbbf58abed5be13d449cd94e46a0f4729d9bb602",
+      "actual_git_blob": "fbbf58abed5be13d449cd94e46a0f4729d9bb602",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/assemble_batch.py",
+      "bytes": 6598,
+      "LF": 149,
+      "sha256": "fa4e788ee68e1e0cc39136ec395a177d194d26ad731615b9940633804d5ca34a",
+      "expected_git_blob": "cc68f959c060addea75c2009999f95e63ca115bf",
+      "actual_git_blob": "cc68f959c060addea75c2009999f95e63ca115bf",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/fep-receipt-publication-observation.json",
+      "bytes": 3533,
+      "LF": 98,
+      "sha256": "0c51945f88a4d018fdca3e67fd09b58c628bfbceb8b614c929c89b749311dc10",
+      "expected_git_blob": "b89c09741b34e06b0876d2cf077fe79c26d0b12a",
+      "actual_git_blob": "b89c09741b34e06b0876d2cf077fe79c26d0b12a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/opening-remote-observation.json",
+      "bytes": 1538,
+      "LF": 19,
+      "sha256": "4f07f0fbf2271fae98d29f99da7d8f72badd3ca32bf76363d25c4d34f243e53d",
+      "expected_git_blob": "d2a50c4d2317e43c9ec0afd67f1cb4d9d88e3cbd",
+      "actual_git_blob": "d2a50c4d2317e43c9ec0afd67f1cb4d9d88e3cbd",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/original-binding-publication-map.json",
+      "bytes": 583825,
+      "LF": 10147,
+      "sha256": "a779181395ef60fbf9d2318d95dbb0430d09f7516870628417d3890e9bb24d88",
+      "expected_git_blob": "879acb1393a6342ce43c36c6b350527af21db8ac",
+      "actual_git_blob": "879acb1393a6342ce43c36c6b350527af21db8ac",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/packet-specs.json",
+      "bytes": 1864,
+      "LF": 49,
+      "sha256": "4c096823070bd05a2161fceead4d8fb3f98cada93d489d06fcfff18a72b91c5f",
+      "expected_git_blob": "9156dc0759c308435ef369fd75fa5e549a5837ad",
+      "actual_git_blob": "9156dc0759c308435ef369fd75fa5e549a5837ad",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/prepare_additive_batch.py",
+      "bytes": 7202,
+      "LF": 153,
+      "sha256": "bd602dcb5688faef46b2609d0ef2041f0095bf1387af0da7e229c3a678e8c23e",
+      "expected_git_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e",
+      "actual_git_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/prepare_seed.py",
+      "bytes": 7855,
+      "LF": 105,
+      "sha256": "1b5afb4ff6db5bfb47dda44c7ade099b2d2163a9f89499eb569b8c0ebc5feaac",
+      "expected_git_blob": "c745fb8f8cef81afc2b4c8fd56749dbd720fcc84",
+      "actual_git_blob": "c745fb8f8cef81afc2b4c8fd56749dbd720fcc84",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/remote/commit.json",
+      "bytes": 2078,
+      "LF": 35,
+      "sha256": "5b86dd82ea27d08aba897cd387e77159d1703deb6d6caf1dd0cb4c9e282e843b",
+      "expected_git_blob": "49f6b8c3490bc911cf37faec0ff86dba3decde96",
+      "actual_git_blob": "49f6b8c3490bc911cf37faec0ff86dba3decde96",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/remote/own.json",
+      "bytes": 2059,
+      "LF": 58,
+      "sha256": "8527a7e80545110dae680b8e3d2dc3c478478ec88ec2336cfeac84c00b3901a3",
+      "expected_git_blob": "a2d3579b3762b291fdf2ab4591d31d47ce85e22e",
+      "actual_git_blob": "a2d3579b3762b291fdf2ab4591d31d47ce85e22e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/remote/ref.json",
+      "bytes": 381,
+      "LF": 10,
+      "sha256": "0bd590a3b1291666fc1e71d5a533f02abd5c53ca09c76e26844d6734290467e0",
+      "expected_git_blob": "a9951a225533752bf126e13e6b399604573a177e",
+      "actual_git_blob": "a9951a225533752bf126e13e6b399604573a177e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/remote/research.json",
+      "bytes": 4702,
+      "LF": 113,
+      "sha256": "7cd551489e0703ed2a60f2cd764fa8ca3873f2ef53b77ba2c2c0917024b4e5fc",
+      "expected_git_blob": "4f930affe7f151508b423a303d5f0787fdcaf333",
+      "actual_git_blob": "4f930affe7f151508b423a303d5f0787fdcaf333",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/publication-metadata/remote/root.json",
+      "bytes": 2089,
+      "LF": 59,
+      "sha256": "96d20063a97e9a5fba2543123c7be25db2def9f89337b70a4e388956c1184f4a",
+      "expected_git_blob": "9cb8270c351c9808d6720299d790353919708207",
+      "actual_git_blob": "9cb8270c351c9808d6720299d790353919708207",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/004c1b70fe08b1647552534102eed9aea00b1cd2-source-scope.json",
+      "bytes": 153847,
+      "LF": 3709,
+      "sha256": "86350cdd6d801f28f031b00741a5215a107dca5f99faf83733cf7e1088090538",
+      "expected_git_blob": "004c1b70fe08b1647552534102eed9aea00b1cd2",
+      "actual_git_blob": "004c1b70fe08b1647552534102eed9aea00b1cd2",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/00bb3cd45cf8e56b33bdc3c4b4de7fd14363125e-source-scope.json",
+      "bytes": 63932,
+      "LF": 1041,
+      "sha256": "b39a8eb373fed9ba6425b94bf7b58171048749766d7a2faee6efbb6410076cce",
+      "expected_git_blob": "00bb3cd45cf8e56b33bdc3c4b4de7fd14363125e",
+      "actual_git_blob": "00bb3cd45cf8e56b33bdc3c4b4de7fd14363125e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/05901bf549674124e3c360b6999380dacb183041-preparation-freeze.json",
+      "bytes": 77705,
+      "LF": 1766,
+      "sha256": "027ef3a589aea66cdaf935afc9157ce462aa746297561521c4a3f219595294b4",
+      "expected_git_blob": "05901bf549674124e3c360b6999380dacb183041",
+      "actual_git_blob": "05901bf549674124e3c360b6999380dacb183041",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/07bd84d90ebf07038b6f313ba83ec99fc6174f55-CFK-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "expected_git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "actual_git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/07bd84d90ebf07038b6f313ba83ec99fc6174f55-cfk-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "expected_git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "actual_git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0897d1d0125377d1b574869122be7a6681d13580-ifm-main.md",
+      "bytes": 21196,
+      "LF": 267,
+      "sha256": "88684faf2ef0070a1b2e15f0842ad40cacd9636f53f4e5d1fa727899daa85e70",
+      "expected_git_blob": "0897d1d0125377d1b574869122be7a6681d13580",
+      "actual_git_blob": "0897d1d0125377d1b574869122be7a6681d13580",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0a9e859544d5f2bb7ad5d48741b13da5056b1038-source-identity-and-scope.json",
+      "bytes": 78717,
+      "LF": 1812,
+      "sha256": "0885e6236cff3fddf129c7c0fe5c5787f2a87239ff483c410ff18e3aa7c33b62",
+      "expected_git_blob": "0a9e859544d5f2bb7ad5d48741b13da5056b1038",
+      "actual_git_blob": "0a9e859544d5f2bb7ad5d48741b13da5056b1038",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0d2c6d6486c281757feb0b32252304320596cfaf-07-conditional-root-moments-and-pool-response-gates.md",
+      "bytes": 21306,
+      "LF": 280,
+      "sha256": "ac63682212ec45ce40c0656e81137d99c63b23ed74c0ff624c6fb1e868d45466",
+      "expected_git_blob": "0d2c6d6486c281757feb0b32252304320596cfaf",
+      "actual_git_blob": "0d2c6d6486c281757feb0b32252304320596cfaf",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0d2c6d6486c281757feb0b32252304320596cfaf-conditional-root-moments-and-pool-response-gates.md",
+      "bytes": 21306,
+      "LF": 280,
+      "sha256": "ac63682212ec45ce40c0656e81137d99c63b23ed74c0ff624c6fb1e868d45466",
+      "expected_git_blob": "0d2c6d6486c281757feb0b32252304320596cfaf",
+      "actual_git_blob": "0d2c6d6486c281757feb0b32252304320596cfaf",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0d4d16e7fcabab57932625498c85beaf38eef733-14-ppd-review.md",
+      "bytes": 31709,
+      "LF": 197,
+      "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad",
+      "expected_git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733",
+      "actual_git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0d4d16e7fcabab57932625498c85beaf38eef733-complete-independent-review.md",
+      "bytes": 31709,
+      "LF": 197,
+      "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad",
+      "expected_git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733",
+      "actual_git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0e24bf5a671649e37ac7e7d18f29f3251c197035-bcr-main.md",
+      "bytes": 32839,
+      "LF": 365,
+      "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+      "expected_git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035",
+      "actual_git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0eee27c546f34d20fe66818bc534dd237f3349e1-IRM-review.md",
+      "bytes": 18760,
+      "LF": 95,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "expected_git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+      "actual_git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0eee27c546f34d20fe66818bc534dd237f3349e1-irm-review.md",
+      "bytes": 18760,
+      "LF": 95,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "expected_git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+      "actual_git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0f0b092d419aeb62b1cccce22a8c66929b38e05a-01-root-agents.md",
+      "bytes": 817,
+      "LF": 30,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "expected_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "actual_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0f0b092d419aeb62b1cccce22a8c66929b38e05a-agents.md",
+      "bytes": 817,
+      "LF": 30,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "expected_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "actual_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0f7878f7efa69780e82c2cfee38e330084635d5d-preparation-freeze.json",
+      "bytes": 27178,
+      "LF": 623,
+      "sha256": "ab5ff69e8967350bea00406519a261f49ae512e63822aafc650b7246916ee000",
+      "expected_git_blob": "0f7878f7efa69780e82c2cfee38e330084635d5d",
+      "actual_git_blob": "0f7878f7efa69780e82c2cfee38e330084635d5d",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/0f9ebda480aa3676247599bc2e7dc0c6fab62d38-qsr-review.md",
+      "bytes": 18061,
+      "LF": 142,
+      "sha256": "f9df738486b8f72de743088ce84c4953345f785a70c6083cdbcc58ceb8718bd1",
+      "expected_git_blob": "0f9ebda480aa3676247599bc2e7dc0c6fab62d38",
+      "actual_git_blob": "0f9ebda480aa3676247599bc2e7dc0c6fab62d38",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/153503a03c2256becb10b82c45aefc1529719384-qsr-main.md",
+      "bytes": 14738,
+      "LF": 258,
+      "sha256": "1faaa3f88ded89ef2e784d8c0c8f6b9a3b37192d7c5cad23be6bc41b376f0abe",
+      "expected_git_blob": "153503a03c2256becb10b82c45aefc1529719384",
+      "actual_git_blob": "153503a03c2256becb10b82c45aefc1529719384",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/1810b0696a21e468f41795b07cd5c2bf3c5f450d-old-source-preparation-locators.json",
+      "bytes": 15128,
+      "LF": 203,
+      "sha256": "ae6524d45e1dade075451f440bed799a76dfd960b372250ff226cba4ff96b214",
+      "expected_git_blob": "1810b0696a21e468f41795b07cd5c2bf3c5f450d",
+      "actual_git_blob": "1810b0696a21e468f41795b07cd5c2bf3c5f450d",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/1b79c56430d7e071d4f5e3ebe6fc7a102717e5ec-review-freeze.json",
+      "bytes": 20634,
+      "LF": 636,
+      "sha256": "787ac448776afc2f5b2e779edd7792481b82dccb86e0570ee657047b3b18cf32",
+      "expected_git_blob": "1b79c56430d7e071d4f5e3ebe6fc7a102717e5ec",
+      "actual_git_blob": "1b79c56430d7e071d4f5e3ebe6fc7a102717e5ec",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/1ea542ddd411fecefa076d3d544e643a68766047-01-original-p-moments-and-actual-attachment-response-tails.md",
+      "bytes": 11680,
+      "LF": 182,
+      "sha256": "1919e98460d93db4ae8de2ae95ae165bbc1578634ed6c027d675bef031734ee4",
+      "expected_git_blob": "1ea542ddd411fecefa076d3d544e643a68766047",
+      "actual_git_blob": "1ea542ddd411fecefa076d3d544e643a68766047",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/1ea542ddd411fecefa076d3d544e643a68766047-original-p-moments-and-actual-attachment-response-tails.md",
+      "bytes": 11680,
+      "LF": 182,
+      "sha256": "1919e98460d93db4ae8de2ae95ae165bbc1578634ed6c027d675bef031734ee4",
+      "expected_git_blob": "1ea542ddd411fecefa076d3d544e643a68766047",
+      "actual_git_blob": "1ea542ddd411fecefa076d3d544e643a68766047",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/24647c23035f59206271739dbd640eb139122d2c-acw-freeze.json",
+      "bytes": 15902,
+      "LF": 365,
+      "sha256": "c6f8575cba5ced19ddf761deed5008bb301172e7d39f53c99b4988262a9869e3",
+      "expected_git_blob": "24647c23035f59206271739dbd640eb139122d2c",
+      "actual_git_blob": "24647c23035f59206271739dbd640eb139122d2c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/2634cd036b5322591527a28eb75d02fd83d24a60-intake-freeze.json",
+      "bytes": 38013,
+      "LF": 916,
+      "sha256": "a54dcfee6a4690bd238cc7a990c306c06d64e20f487c7b5f108746e1f2a9a042",
+      "expected_git_blob": "2634cd036b5322591527a28eb75d02fd83d24a60",
+      "actual_git_blob": "2634cd036b5322591527a28eb75d02fd83d24a60",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/268a4775f35d1b76b5d43fd26186b14bd72ecd79-LH-review.md",
+      "bytes": 13131,
+      "LF": 83,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "expected_git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+      "actual_git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/268a4775f35d1b76b5d43fd26186b14bd72ecd79-lh-review.md",
+      "bytes": 13131,
+      "LF": 83,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "expected_git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+      "actual_git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/377d1f17d799ed7daea2db6449614bc9d71cb095-freeze.json",
+      "bytes": 21546,
+      "LF": 679,
+      "sha256": "edaa10f4b23540192a1d6827608b1ae543a0442c735762e48fcb0b8ea6ddf32c",
+      "expected_git_blob": "377d1f17d799ed7daea2db6449614bc9d71cb095",
+      "actual_git_blob": "377d1f17d799ed7daea2db6449614bc9d71cb095",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/3da4b6d80d76ca83484f86244aad6a7b19967e2d-candidate-freeze.json",
+      "bytes": 18186,
+      "LF": 423,
+      "sha256": "291e2a6740e7a19394c75d52cdd665e42bca3e0ebdcd169c3308a8069ab4db2c",
+      "expected_git_blob": "3da4b6d80d76ca83484f86244aad6a7b19967e2d",
+      "actual_git_blob": "3da4b6d80d76ca83484f86244aad6a7b19967e2d",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/41e5d8f7738f737a0c23a4773cadcfdc95efb780-02-original-p-two-source-gaussian-root-moments.md",
+      "bytes": 26121,
+      "LF": 372,
+      "sha256": "73dc4f884b1cf06153e8256afe636d809001f9d59a512c8f947e72deb2f27734",
+      "expected_git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+      "actual_git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/41e5d8f7738f737a0c23a4773cadcfdc95efb780-original-p-two-source-gaussian-root-moments.md",
+      "bytes": 26121,
+      "LF": 372,
+      "sha256": "73dc4f884b1cf06153e8256afe636d809001f9d59a512c8f947e72deb2f27734",
+      "expected_git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+      "actual_git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/46d37995caa6a9059a88efefca1fbebb5a7ba203-completed-path-growth-and-native-gaussian-response.md",
+      "bytes": 27269,
+      "LF": 316,
+      "sha256": "76b0f05bc45386a888d775fbb96f87b7978bc96efbc995ba1c65a1a4555cc6c3",
+      "expected_git_blob": "46d37995caa6a9059a88efefca1fbebb5a7ba203",
+      "actual_git_blob": "46d37995caa6a9059a88efefca1fbebb5a7ba203",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/4bf516d1d0477d1ba139defb2827d2430815a03d-04-review-original-p-two-source-gaussian-root-moments.md",
+      "bytes": 26137,
+      "LF": 211,
+      "sha256": "cea5140814dc7f05c4d160ba1130ee898548bb788ebbc84162e765482f7eefe7",
+      "expected_git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+      "actual_git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/4bf516d1d0477d1ba139defb2827d2430815a03d-review-original-p-two-source-gaussian-root-moments.md",
+      "bytes": 26137,
+      "LF": 211,
+      "sha256": "cea5140814dc7f05c4d160ba1130ee898548bb788ebbc84162e765482f7eefe7",
+      "expected_git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+      "actual_git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/56bf8b6e961c7421f5f71ea4d8a8c44d75250b81-original-problem.md",
+      "bytes": 2519,
+      "LF": 18,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "expected_git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "actual_git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/59131b495e13740332ad012a0d41c23888a6fa89-rpc-main.md",
+      "bytes": 24056,
+      "LF": 298,
+      "sha256": "d1d23cb2ae1e2c7e7c8d1115be3252e864d73061a01929f13080f409741f2b7c",
+      "expected_git_blob": "59131b495e13740332ad012a0d41c23888a6fa89",
+      "actual_git_blob": "59131b495e13740332ad012a0d41c23888a6fa89",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/63186d512945cb2057a84a26a08e1f03b3e0e62e-source-reading-coverage.json",
+      "bytes": 58331,
+      "LF": 1059,
+      "sha256": "b2eb7ccc67c9091898732fead368c9b3ae10d1fe4c6976b02949326fb449decd",
+      "expected_git_blob": "63186d512945cb2057a84a26a08e1f03b3e0e62e",
+      "actual_git_blob": "63186d512945cb2057a84a26a08e1f03b3e0e62e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/6470b8ee09bc603bff82d7f3d85ec9961cba2794-candidate-freeze.json",
+      "bytes": 29099,
+      "LF": 759,
+      "sha256": "5a265fbc88ceeb5200ae3d7eff412c4a8dc1ea898d0d7f1e73bffd6ab298ff81",
+      "expected_git_blob": "6470b8ee09bc603bff82d7f3d85ec9961cba2794",
+      "actual_git_blob": "6470b8ee09bc603bff82d7f3d85ec9961cba2794",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/70955b7d265d7c08499f22e7b78818a1eb3715eb-11-whole-pool-response-and-colored-fk-variance.md",
+      "bytes": 31245,
+      "LF": 393,
+      "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+      "expected_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "actual_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/70955b7d265d7c08499f22e7b78818a1eb3715eb-whole-pool-response-and-colored-fk-variance.md",
+      "bytes": 31245,
+      "LF": 393,
+      "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+      "expected_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "actual_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/73f402f612cca607eded085a40a31e9600db883c-20-ssg-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "expected_git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "actual_git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/73f402f612cca607eded085a40a31e9600db883c-SSG-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "expected_git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "actual_git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/74ac14844bc69e32c71e0daf62a6629df2513d21-review-freeze.json",
+      "bytes": 74906,
+      "LF": 1981,
+      "sha256": "3c33cbcd6fcaeff3c27ce2f90e5fdcd24451209feca5ae3ee77963026fdb5bfc",
+      "expected_git_blob": "74ac14844bc69e32c71e0daf62a6629df2513d21",
+      "actual_git_blob": "74ac14844bc69e32c71e0daf62a6629df2513d21",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/787d8e0c1d2ba5ccbcb3b965f32ae34116c26381-12-complete-independent-review.md",
+      "bytes": 21045,
+      "LF": 143,
+      "sha256": "d83baf8eb47b84f0b55789300fc81932d24a9726e02b97f387a904d7a090df12",
+      "expected_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "actual_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/787d8e0c1d2ba5ccbcb3b965f32ae34116c26381-complete-independent-review.md",
+      "bytes": 21045,
+      "LF": 143,
+      "sha256": "d83baf8eb47b84f0b55789300fc81932d24a9726e02b97f387a904d7a090df12",
+      "expected_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "actual_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/7c75f81c664cdc19cc357e8f26db5cc37f437d23-08-review-conditional-root-moments-and-pool-response-gates.md",
+      "bytes": 25547,
+      "LF": 187,
+      "sha256": "29ee1d3b37130513b4a55bdab57fcdb97335e8ba99b89394c19382763203dda0",
+      "expected_git_blob": "7c75f81c664cdc19cc357e8f26db5cc37f437d23",
+      "actual_git_blob": "7c75f81c664cdc19cc357e8f26db5cc37f437d23",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/7c75f81c664cdc19cc357e8f26db5cc37f437d23-review-conditional-root-moments-and-pool-response-gates.md",
+      "bytes": 25547,
+      "LF": 187,
+      "sha256": "29ee1d3b37130513b4a55bdab57fcdb97335e8ba99b89394c19382763203dda0",
+      "expected_git_blob": "7c75f81c664cdc19cc357e8f26db5cc37f437d23",
+      "actual_git_blob": "7c75f81c664cdc19cc357e8f26db5cc37f437d23",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/8a35abad160599534f412b67961ba9d708d480d0-complete-independent-review.md",
+      "bytes": 25601,
+      "LF": 200,
+      "sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+      "expected_git_blob": "8a35abad160599534f412b67961ba9d708d480d0",
+      "actual_git_blob": "8a35abad160599534f412b67961ba9d708d480d0",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/96a4483d2bf7bbd11499a5f5b7e311ff816711e0-review-freeze.json",
+      "bytes": 47138,
+      "LF": 1143,
+      "sha256": "c4c6452b1ce5f565124fcebef498855b29536934c94db4097b99a6554bdf69b8",
+      "expected_git_blob": "96a4483d2bf7bbd11499a5f5b7e311ff816711e0",
+      "actual_git_blob": "96a4483d2bf7bbd11499a5f5b7e311ff816711e0",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/97c1742522ce9f4e6980561e221de7580356b5ed-final-source-object-coverage.json",
+      "bytes": 134932,
+      "LF": 2892,
+      "sha256": "90da85e6aa6ecb73cc8b2b47b801bf17fbdd37e023041c1f5fd54983774b80fb",
+      "expected_git_blob": "97c1742522ce9f4e6980561e221de7580356b5ed",
+      "actual_git_blob": "97c1742522ce9f4e6980561e221de7580356b5ed",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/9944565c63581cc78e7e9cae5fb3650603d08706-MPC-main.md",
+      "bytes": 35224,
+      "LF": 390,
+      "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+      "expected_git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706",
+      "actual_git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/9944565c63581cc78e7e9cae5fb3650603d08706-mpc-main.md",
+      "bytes": 35224,
+      "LF": 390,
+      "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+      "expected_git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706",
+      "actual_git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/9a53fd280d1edff7269235f0dac11628ceff798f-10-review-susceptibility-growth-and-completed-clock-powers.md",
+      "bytes": 25651,
+      "LF": 137,
+      "sha256": "0249f67fbd8e8ca052bbb5099ed0ce7858f6bdd3aad60c7e53598419cb529760",
+      "expected_git_blob": "9a53fd280d1edff7269235f0dac11628ceff798f",
+      "actual_git_blob": "9a53fd280d1edff7269235f0dac11628ceff798f",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/9a53fd280d1edff7269235f0dac11628ceff798f-review-susceptibility-growth-and-completed-clock-powers.md",
+      "bytes": 25651,
+      "LF": 137,
+      "sha256": "0249f67fbd8e8ca052bbb5099ed0ce7858f6bdd3aad60c7e53598419cb529760",
+      "expected_git_blob": "9a53fd280d1edff7269235f0dac11628ceff798f",
+      "actual_git_blob": "9a53fd280d1edff7269235f0dac11628ceff798f",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/9cc552fc24ddef7e3d0d3ddf19e32f82c3d66caf-source-reading-coverage.json",
+      "bytes": 102345,
+      "LF": 1677,
+      "sha256": "8bddf1b9a605483d666829afcee787a27a9b25b10c763a0829ec6954f087ab97",
+      "expected_git_blob": "9cc552fc24ddef7e3d0d3ddf19e32f82c3d66caf",
+      "actual_git_blob": "9cc552fc24ddef7e3d0d3ddf19e32f82c3d66caf",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/a82ad117c5d20a3dd7e4aaff9365257bf3a0803e-LH-main.md",
+      "bytes": 19570,
+      "LF": 209,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "expected_git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+      "actual_git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/a82ad117c5d20a3dd7e4aaff9365257bf3a0803e-lh-main.md",
+      "bytes": 19570,
+      "LF": 209,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "expected_git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+      "actual_git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/b2be1b6e26c1d06df062bf8b198a75efac35821f-19-ssg-main.md",
+      "bytes": 38355,
+      "LF": 421,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "expected_git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "actual_git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/b2be1b6e26c1d06df062bf8b198a75efac35821f-SSG-main.md",
+      "bytes": 38355,
+      "LF": 421,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "expected_git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "actual_git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/b7aa77e26e44c34eded36427c005723c75c4e931-radm-main.md",
+      "bytes": 23288,
+      "LF": 308,
+      "sha256": "047c0d420f865495ad5214dca4aff29dc4cc859f060a3630939a3d18f5829c97",
+      "expected_git_blob": "b7aa77e26e44c34eded36427c005723c75c4e931",
+      "actual_git_blob": "b7aa77e26e44c34eded36427c005723c75c4e931",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/b7cfb1567fffc281b5cb02fdfd3ed5d54fb01404-03-review-original-p-moments-and-actual-attachment-response-tails.md",
+      "bytes": 20589,
+      "LF": 146,
+      "sha256": "594548ee649d19696e97fa03a73607bc84783a184574769f239702face1e4d16",
+      "expected_git_blob": "b7cfb1567fffc281b5cb02fdfd3ed5d54fb01404",
+      "actual_git_blob": "b7cfb1567fffc281b5cb02fdfd3ed5d54fb01404",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/b7cfb1567fffc281b5cb02fdfd3ed5d54fb01404-review-original-p-moments-and-actual-attachment-response-tails.md",
+      "bytes": 20589,
+      "LF": 146,
+      "sha256": "594548ee649d19696e97fa03a73607bc84783a184574769f239702face1e4d16",
+      "expected_git_blob": "b7cfb1567fffc281b5cb02fdfd3ed5d54fb01404",
+      "actual_git_blob": "b7cfb1567fffc281b5cb02fdfd3ed5d54fb01404",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a-CFK-main.md",
+      "bytes": 26387,
+      "LF": 350,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "expected_git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "actual_git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a-cfk-main.md",
+      "bytes": 26387,
+      "LF": 350,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "expected_git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "actual_git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/bf284df18fecfa470aa3a4590b44dc49e803f31e-MPC-review.md",
+      "bytes": 31209,
+      "LF": 298,
+      "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+      "expected_git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e",
+      "actual_git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/bf284df18fecfa470aa3a4590b44dc49e803f31e-mpc-review.md",
+      "bytes": 31209,
+      "LF": 298,
+      "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+      "expected_git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e",
+      "actual_git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/c6930e350e0840197a33d90c9634ba1ced177cd1-original-unit-pool-collisions-and-two-surviving-responses.md",
+      "bytes": 28303,
+      "LF": 310,
+      "sha256": "807c0066d1523a9f5580d90c419dcfa4d1e41aea5a575df14cefe592172f43cf",
+      "expected_git_blob": "c6930e350e0840197a33d90c9634ba1ced177cd1",
+      "actual_git_blob": "c6930e350e0840197a33d90c9634ba1ced177cd1",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/cd2c9334925db68b2392f00d050228f206eabfe0-09-susceptibility-growth-and-completed-clock-powers.md",
+      "bytes": 28323,
+      "LF": 369,
+      "sha256": "80e58ccf761745286ab9b1a9de084736aa141c9038d3133dc40624aad1c28db9",
+      "expected_git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+      "actual_git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/cd2c9334925db68b2392f00d050228f206eabfe0-susceptibility-growth-and-completed-clock-powers.md",
+      "bytes": 28323,
+      "LF": 369,
+      "sha256": "80e58ccf761745286ab9b1a9de084736aa141c9038d3133dc40624aad1c28db9",
+      "expected_git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+      "actual_git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/cd8a62fcce214b1eae8f87f5dade191779e21ec0-actual-attachment-cost-and-whole-pool-variance.md",
+      "bytes": 26087,
+      "LF": 310,
+      "sha256": "d473115c78a028e7922e7a6e0fa96a18fa5929082df3bd70a29efc7e43c44e3c",
+      "expected_git_blob": "cd8a62fcce214b1eae8f87f5dade191779e21ec0",
+      "actual_git_blob": "cd8a62fcce214b1eae8f87f5dade191779e21ec0",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/d0794f7829544124c5b63c15d0a1db3296d4ca6f-review-freeze.json",
+      "bytes": 43542,
+      "LF": 1315,
+      "sha256": "2cb148225e87af2f29c88fa95740a302700146f4fd304fb7bad3f604202199b5",
+      "expected_git_blob": "d0794f7829544124c5b63c15d0a1db3296d4ca6f",
+      "actual_git_blob": "d0794f7829544124c5b63c15d0a1db3296d4ca6f",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/d580cd4e9d07aab704d4fe8893d07441b47f60d1-bco-review.md",
+      "bytes": 22138,
+      "LF": 163,
+      "sha256": "c4ccdcf85641b0fa38ddc9fd49f5baae769efa4845ba98b548e3dbc8428bbf90",
+      "expected_git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1",
+      "actual_git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/dd631e60173a54d428b6d7d9404244fa7e6817e9-review-freeze.json",
+      "bytes": 41638,
+      "LF": 949,
+      "sha256": "8208b91d158c6b4dfcda71a30256821c061101a550699de257f1f3962c44cc3d",
+      "expected_git_blob": "dd631e60173a54d428b6d7d9404244fa7e6817e9",
+      "actual_git_blob": "dd631e60173a54d428b6d7d9404244fa7e6817e9",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/e86988b406fc453ad27b7d0ed054ed9d427b6dad-IRM-main.md",
+      "bytes": 18056,
+      "LF": 198,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "expected_git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+      "actual_git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/e86988b406fc453ad27b7d0ed054ed9d427b6dad-irm-main.md",
+      "bytes": 18056,
+      "LF": 198,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "expected_git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+      "actual_git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/ea98d154d0ff9b0dba037eff7349019bcde21235-source-reading-and-contributions.md",
+      "bytes": 14254,
+      "LF": 79,
+      "sha256": "ade2b1ce613d97c0f1361690210265e99c64c43fef7a33704e150d85040d7aae",
+      "expected_git_blob": "ea98d154d0ff9b0dba037eff7349019bcde21235",
+      "actual_git_blob": "ea98d154d0ff9b0dba037eff7349019bcde21235",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/eb69bd48d821d8b898b9794ecf67932244188051-bco-main.md",
+      "bytes": 22893,
+      "LF": 328,
+      "sha256": "2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a",
+      "expected_git_blob": "eb69bd48d821d8b898b9794ecf67932244188051",
+      "actual_git_blob": "eb69bd48d821d8b898b9794ecf67932244188051",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/ee33ae620d2d2a628ea7c5194f5569b7bd90dd12-afn-main.md",
+      "bytes": 17967,
+      "LF": 236,
+      "sha256": "1233f11909f400382ae5eb5f167e774d44009470f8bd9aeeff485a5151ec822a",
+      "expected_git_blob": "ee33ae620d2d2a628ea7c5194f5569b7bd90dd12",
+      "actual_git_blob": "ee33ae620d2d2a628ea7c5194f5569b7bd90dd12",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/f069e36cfbbaf904231124a866d3ae08c5040d72-13-ppd-main.md",
+      "bytes": 28613,
+      "LF": 296,
+      "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+      "expected_git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72",
+      "actual_git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/f069e36cfbbaf904231124a866d3ae08c5040d72-PPD-main.md",
+      "bytes": 28613,
+      "LF": 296,
+      "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+      "expected_git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72",
+      "actual_git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/f3680e0d0b93ed10293fb7de5b46c53077742c45-root-fusion-and-parity-measurable-irm-pool-response.md",
+      "bytes": 34247,
+      "LF": 294,
+      "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+      "expected_git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45",
+      "actual_git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/referenced-objects/f3680e0d0b93ed10293fb7de5b46c53077742c45-rpf-main.md",
+      "bytes": 34247,
+      "LF": 294,
+      "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+      "expected_git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45",
+      "actual_git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/author-reading-evidence-projection.json",
+      "bytes": 47936,
+      "LF": 787,
+      "sha256": "6a5e4329fcf7e25529e7c6a6d24b169b2e56d025f1f906c8dc09f885eb6cb031",
+      "expected_git_blob": "c7f51455a9f4258fb2ace57008b48e3b4712b580",
+      "actual_git_blob": "c7f51455a9f4258fb2ace57008b48e3b4712b580",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/build-review-coverage.py",
+      "bytes": 20492,
+      "LF": 244,
+      "sha256": "699df34cc5378676638af035d092d6b0d46c51bd4baf7b59039c8ccaf49bae3c",
+      "expected_git_blob": "dafefb97972c52965af26809a70bb8b84af516bd",
+      "actual_git_blob": "dafefb97972c52965af26809a70bb8b84af516bd",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/candidate-reception-verification.json",
+      "bytes": 72606,
+      "LF": 1926,
+      "sha256": "9b1eaf7e7bd15ef45c64fa22739cf271766200c5caed6b268405cd6660e4407b",
+      "expected_git_blob": "73c1be2421f68713dddb7b38b78aa1834545fe79",
+      "actual_git_blob": "73c1be2421f68713dddb7b38b78aa1834545fe79",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/complete-independent-review.md",
+      "bytes": 27398,
+      "LF": 120,
+      "sha256": "ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c",
+      "expected_git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c",
+      "actual_git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/execution-and-contact.md",
+      "bytes": 10173,
+      "LF": 56,
+      "sha256": "318a676b6839bf68071c50ef6dbfc6a6959cbe8b44bd8d06da1eda62faba66d8",
+      "expected_git_blob": "64f579c7e93417cab546e0b0a8c6601978c3f89f",
+      "actual_git_blob": "64f579c7e93417cab546e0b0a8c6601978c3f89f",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/failure-and-recovery.json",
+      "bytes": 1932,
+      "LF": 41,
+      "sha256": "04b9c4e5ef9eb5cd2fe0d553c2834c295528c372bd18842946e3f2f491f48871",
+      "expected_git_blob": "83ea23161da41efdce73a190d30875035e33dac2",
+      "actual_git_blob": "83ea23161da41efdce73a190d30875035e33dac2",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/final-readback.md",
+      "bytes": 4477,
+      "LF": 25,
+      "sha256": "b74daa630fabccf5da333b49c709862c6cfeb6148e3490002610cccb9551a34e",
+      "expected_git_blob": "54281c0d12687114a4aca3a8cc3b7b9297349bde",
+      "actual_git_blob": "54281c0d12687114a4aca3a8cc3b7b9297349bde",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/final-verification.json",
+      "bytes": 7636,
+      "LF": 208,
+      "sha256": "c6de9fc99938c8e92bc4ffe2fdc8c2b72a9de591b1c580afd726659b00c11c13",
+      "expected_git_blob": "73144c3b6320c7e17058102bce185975bf5f86bb",
+      "actual_git_blob": "73144c3b6320c7e17058102bce185975bf5f86bb",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/finalize-review-metadata.py",
+      "bytes": 13684,
+      "LF": 204,
+      "sha256": "2fda4adb108b6c636c2c397367b0fa08b035a139de5cb0df59a83e75df7633e3",
+      "expected_git_blob": "793fe78c86084d701a323f2e7b53fab76fdeba64",
+      "actual_git_blob": "793fe78c86084d701a323f2e7b53fab76fdeba64",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/formula-prose-request-coverage.json",
+      "bytes": 38082,
+      "LF": 760,
+      "sha256": "59603fcbab902d6d1563a5975f6bf26458b56ff7ec627d4204464b786685c426",
+      "expected_git_blob": "09767a66e85e98ba0502d21a2d0f48be423fcd15",
+      "actual_git_blob": "09767a66e85e98ba0502d21a2d0f48be423fcd15",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/opening.json",
+      "bytes": 1853,
+      "LF": 39,
+      "sha256": "2bf036c804d45452582a8c53608881d260518da0fb5851225ec0d4f6398f5b35",
+      "expected_git_blob": "8d021b263e40a71b02a72148a38351da3354ce42",
+      "actual_git_blob": "8d021b263e40a71b02a72148a38351da3354ce42",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/receive-candidate-metadata.py",
+      "bytes": 5246,
+      "LF": 115,
+      "sha256": "9e891927133d4fa1eba026ce7a837613d4f720e69560bb59f1855a6d11f5f5c0",
+      "expected_git_blob": "7b95d915f6e0ae19515d525cb9232e20f7d296e9",
+      "actual_git_blob": "7b95d915f6e0ae19515d525cb9232e20f7d296e9",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/additional-reading-context.json",
+      "bytes": 9725,
+      "LF": 200,
+      "sha256": "c847dd732aa0c4fbec676318a85f5c3661cc1e5a8a41a97b84e62d4615ee8d9f",
+      "expected_git_blob": "71277e9cc9cdbee6dd2b51a3d4762a7ab75a781a",
+      "actual_git_blob": "71277e9cc9cdbee6dd2b51a3d4762a7ab75a781a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/author-analytic-self-check.md",
+      "bytes": 6291,
+      "LF": 47,
+      "sha256": "16724ee0a19dc9068de9270af874e59d16a3bd712aff07ecfe649bd21981781f",
+      "expected_git_blob": "36a1c52d827dafcdacaf232875104953e10f739a",
+      "actual_git_blob": "36a1c52d827dafcdacaf232875104953e10f739a",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/author-final-readback.md",
+      "bytes": 6160,
+      "LF": 39,
+      "sha256": "0cc83888cf44708d2622cc1f0c6454e7a7a6ab723ef33c795f5e0db066cf5bc0",
+      "expected_git_blob": "f06f7e33013c1441265e59b7a1dd1e53b6bc8bba",
+      "actual_git_blob": "f06f7e33013c1441265e59b7a1dd1e53b6bc8bba",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/build-source-register.py",
+      "bytes": 13764,
+      "LF": 200,
+      "sha256": "e3e0780d5039896a06b91b714b9f7d084dfa33572fc65b164d6dcb43571c990c",
+      "expected_git_blob": "c6a2ebf44da147ad4e74a70c23677b3071ea26b5",
+      "actual_git_blob": "c6a2ebf44da147ad4e74a70c23677b3071ea26b5",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/candidate-freeze.json",
+      "bytes": 29438,
+      "LF": 723,
+      "sha256": "701239da61f62792c7fac5063afd94c59cdf39ca6e3fe23a2b484ff63866e2cd",
+      "expected_git_blob": "3186cef6cab5d7ea23c235a136ddf520037d9218",
+      "actual_git_blob": "3186cef6cab5d7ea23c235a136ddf520037d9218",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/complete-independent-review-request.md",
+      "bytes": 4704,
+      "LF": 16,
+      "sha256": "1a3c240b4b5ed077d8338bcec0a8be45809bebca6eb3116b79eaed046906cf54",
+      "expected_git_blob": "da67c924a586c9921ba1a6a976fa43bd6ac6db44",
+      "actual_git_blob": "da67c924a586c9921ba1a6a976fa43bd6ac6db44",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/finalize-metadata.py",
+      "bytes": 11630,
+      "LF": 189,
+      "sha256": "8d56b226709c0f091c06d84c5c3f5ee51290e2565969c4d7060baefba2709842",
+      "expected_git_blob": "387e7a1f0a73257db772b681a4175f3d93c4fcc7",
+      "actual_git_blob": "387e7a1f0a73257db772b681a4175f3d93c4fcc7",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+      "bytes": 23980,
+      "LF": 280,
+      "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "expected_git_blob": "8db784d19087441bbf6d270010073eaace32a3c7",
+      "actual_git_blob": "8db784d19087441bbf6d270010073eaace32a3c7",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/formation-and-retractions.md",
+      "bytes": 5397,
+      "LF": 29,
+      "sha256": "2993e4eb01a445bc08c230ac5cbcb9f39f5af02ca7015ca3f8b23056ae94d006",
+      "expected_git_blob": "a407d0d72b6161a20fcc396522e1339b8b05ad56",
+      "actual_git_blob": "a407d0d72b6161a20fcc396522e1339b8b05ad56",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/old-source-locators.json",
+      "bytes": 36107,
+      "LF": 593,
+      "sha256": "23f6eb123634ed8f8f61afdf892513e1a7a058cf36b857697cb39b6903648996",
+      "expected_git_blob": "7162b70aec2a5ff9cded93ff5ccf346dbcf25f97",
+      "actual_git_blob": "7162b70aec2a5ff9cded93ff5ccf346dbcf25f97",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/opening-contact.json",
+      "bytes": 1641,
+      "LF": 22,
+      "sha256": "241b324e91b35ebd42f4df773e283718251e4543ee104cbc0191159d0d63cfb7",
+      "expected_git_blob": "c1603a6e3dd9c9fa61da0592b87dbbf0560db8c4",
+      "actual_git_blob": "c1603a6e3dd9c9fa61da0592b87dbbf0560db8c4",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/prefreeze-delimiter-repair.json",
+      "bytes": 18589,
+      "LF": 969,
+      "sha256": "7413586c49be6d21e029ce98b7cf1d0a5b9d5b9b69e7ee0267163346a510c358",
+      "expected_git_blob": "632bd695f96043acfc5adf8ed3489a6726fc1629",
+      "actual_git_blob": "632bd695f96043acfc5adf8ed3489a6726fc1629",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/prefreeze-verification.json",
+      "bytes": 12631,
+      "LF": 256,
+      "sha256": "43607060ee2d1601cf4fbd43b3129b7652a4000cfee1c72eee4be7db07fedbae",
+      "expected_git_blob": "cbda8099554a166e3c4edc5476113e8e566071a3",
+      "actual_git_blob": "cbda8099554a166e3c4edc5476113e8e566071a3",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/repair-authored-delimiters.py",
+      "bytes": 2492,
+      "LF": 68,
+      "sha256": "c8f049157b8626fb29261d78713e2deb97f9073bb6a393f4227f8727ec7417e4",
+      "expected_git_blob": "650063208079944a82b710dfa38964739aba3b6c",
+      "actual_git_blob": "650063208079944a82b710dfa38964739aba3b6c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/source-identity-verification.json",
+      "bytes": 17602,
+      "LF": 491,
+      "sha256": "2c79a993ce2964c3ef35b0baf735b090d5b034850866c50a7fdc29a64bfdddff",
+      "expected_git_blob": "aaa5494fc8a7d074e698c0a44029fc5bb3cf0932",
+      "actual_git_blob": "aaa5494fc8a7d074e698c0a44029fc5bb3cf0932",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/source-register.json",
+      "bytes": 47812,
+      "LF": 868,
+      "sha256": "e01922f01f5bfd74a9643ed8279c12d2ce5926b5c0e6611ed1922e548d94f3b2",
+      "expected_git_blob": "3f6f1d14b0c5cdf234865e906442a6fff9ae9e1b",
+      "actual_git_blob": "3f6f1d14b0c5cdf234865e906442a6fff9ae9e1b",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/received/source-role-and-execution.md",
+      "bytes": 8010,
+      "LF": 43,
+      "sha256": "160a024d21a3a97f74140a4ed8b8639e7e675cec82813fc1573dfb8619258ef6",
+      "expected_git_blob": "442fbe5bf415495b5395334fd3beac0754f0b4b8",
+      "actual_git_blob": "442fbe5bf415495b5395334fd3beac0754f0b4b8",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/review-freeze.json",
+      "bytes": 46179,
+      "LF": 1097,
+      "sha256": "cca7bbe6b03f1b0f924f0fb2642798943381bf845e42b60b1038d95b584619d5",
+      "expected_git_blob": "e2a36705e5049e5f53493a2e4f780b241c2a48f4",
+      "actual_git_blob": "e2a36705e5049e5f53493a2e4f780b241c2a48f4",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/source-and-object-coverage.json",
+      "bytes": 122433,
+      "LF": 2415,
+      "sha256": "de0e9b8d5263c1e11954bd4a9ea62da4ac5b51e6adabdaa8b887e030fd1cb1cc",
+      "expected_git_blob": "2ab0c8c42f296da62b670551582ac0ff460c81b9",
+      "actual_git_blob": "2ab0c8c42f296da62b670551582ac0ff460c81b9",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/source-relation-verification.json",
+      "bytes": 158344,
+      "LF": 3892,
+      "sha256": "3b5ef28c650c22148a501a57e7aed2bd2314f52a876346bd1a28d864bf56c774",
+      "expected_git_blob": "a1d1984d0307d01a64026db2706e62b9b37d6cf4",
+      "actual_git_blob": "a1d1984d0307d01a64026db2706e62b9b37d6cf4",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/review/verify-source-relations.py",
+      "bytes": 11778,
+      "LF": 196,
+      "sha256": "bd2bd4206178e7a3a0ec8ff0c873586a76ea57113a76ed6b3b7a4e96c9d8e625",
+      "expected_git_blob": "9499ca7122cbf0918fd1390aac6ae005418855cf",
+      "actual_git_blob": "9499ca7122cbf0918fd1390aac6ae005418855cf",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/build_preparation_metadata.py",
+      "bytes": 19583,
+      "LF": 272,
+      "sha256": "56994b3a79aa735fce193a9a86a28cc99873fb3cc007400d6ccc641edd185d63",
+      "expected_git_blob": "d068a3e8b18f58d2130087fed9b9b183ac586839",
+      "actual_git_blob": "d068a3e8b18f58d2130087fed9b9b183ac586839",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/execution-and-contact.md",
+      "bytes": 7452,
+      "LF": 54,
+      "sha256": "e25ee0359c39cb9e8b35292735671821a8427701d54867349d0b6236335c3343",
+      "expected_git_blob": "c6140497cb29db5fcc5355f911a22e21c2a7964c",
+      "actual_git_blob": "c6140497cb29db5fcc5355f911a22e21c2a7964c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/final-readback.md",
+      "bytes": 4469,
+      "LF": 29,
+      "sha256": "dcaa9175d94ace043c0106bae88d2f2f16f7645f1084519cd32120a5761f5388",
+      "expected_git_blob": "28a0851b5fbdd3d9c723c02c16d0c0ff3e5b7ed4",
+      "actual_git_blob": "28a0851b5fbdd3d9c723c02c16d0c0ff3e5b7ed4",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/final-verification.json",
+      "bytes": 24373,
+      "LF": 733,
+      "sha256": "b7cda816d6bd51c94548a37956fe3ad47c4f6ecb0c633f9e9f7ee804399a0477",
+      "expected_git_blob": "36d0513e43c2977e0ad2ebb3f8320272e3746ab2",
+      "actual_git_blob": "36d0513e43c2977e0ad2ebb3f8320272e3746ab2",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/freeze_preparation.py",
+      "bytes": 4389,
+      "LF": 73,
+      "sha256": "610d3e24c0a31e9931813c5797ffe2ce063d63fca82489c7b000d6b7d732ff0f",
+      "expected_git_blob": "0cf6df24c4f8923dfa57d7d33a4e177c6bb48cde",
+      "actual_git_blob": "0cf6df24c4f8923dfa57d7d33a4e177c6bb48cde",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/initial-intake.json",
+      "bytes": 54642,
+      "LF": 1147,
+      "sha256": "4c5765e2c485fcc2f9dd71678d0cb21c42f8239b61aab3593554bdaf5cecf57d",
+      "expected_git_blob": "023612a5c4a85860f58bea8bd5cf950883a94f60",
+      "actual_git_blob": "023612a5c4a85860f58bea8bd5cf950883a94f60",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/new-sources/bco-main.md",
+      "bytes": 22893,
+      "LF": 328,
+      "sha256": "2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a",
+      "expected_git_blob": "eb69bd48d821d8b898b9794ecf67932244188051",
+      "actual_git_blob": "eb69bd48d821d8b898b9794ecf67932244188051",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/new-sources/bco-review.md",
+      "bytes": 22138,
+      "LF": 163,
+      "sha256": "c4ccdcf85641b0fa38ddc9fd49f5baae769efa4845ba98b548e3dbc8428bbf90",
+      "expected_git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1",
+      "actual_git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/new-sources/qsr-main.md",
+      "bytes": 14738,
+      "LF": 258,
+      "sha256": "1faaa3f88ded89ef2e784d8c0c8f6b9a3b37192d7c5cad23be6bc41b376f0abe",
+      "expected_git_blob": "153503a03c2256becb10b82c45aefc1529719384",
+      "actual_git_blob": "153503a03c2256becb10b82c45aefc1529719384",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/new-sources/qsr-review.md",
+      "bytes": 18061,
+      "LF": 142,
+      "sha256": "f9df738486b8f72de743088ce84c4953345f785a70c6083cdbcc58ceb8718bd1",
+      "expected_git_blob": "0f9ebda480aa3676247599bc2e7dc0c6fab62d38",
+      "actual_git_blob": "0f9ebda480aa3676247599bc2e7dc0c6fab62d38",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/old-source-locators.json",
+      "bytes": 36107,
+      "LF": 593,
+      "sha256": "23f6eb123634ed8f8f61afdf892513e1a7a058cf36b857697cb39b6903648996",
+      "expected_git_blob": "7162b70aec2a5ff9cded93ff5ccf346dbcf25f97",
+      "actual_git_blob": "7162b70aec2a5ff9cded93ff5ccf346dbcf25f97",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/opening.json",
+      "bytes": 1023,
+      "LF": 22,
+      "sha256": "848ef3ba0f55bdaf53cbd9fcbcd70032fb60751cefbcc85ed09411a3d1c1f7f6",
+      "expected_git_blob": "10819b9393f447b3e30402dcbcbb9b4f86cc5b25",
+      "actual_git_blob": "10819b9393f447b3e30402dcbcbb9b4f86cc5b25",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/personal-reading-projection.json",
+      "bytes": 83484,
+      "LF": 1523,
+      "sha256": "7cc5eebbfd2e22f13b02cc684cbd77c02b86f1b71f27ff799daff0ad7af5d58f",
+      "expected_git_blob": "d24f1b354e4c9ecb1a1303c628dd86ea01fd728b",
+      "actual_git_blob": "d24f1b354e4c9ecb1a1303c628dd86ea01fd728b",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/pre-readback-verification.json",
+      "bytes": 24373,
+      "LF": 733,
+      "sha256": "10dd2d5f8dcdf042bdaa6865c5a2d3a5823d734893bff6a85a239199e43fa670",
+      "expected_git_blob": "9ae3f32f16edbd417acbc8bd5d55b2f8cb087670",
+      "actual_git_blob": "9ae3f32f16edbd417acbc8bd5d55b2f8cb087670",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/preparation-freeze.json",
+      "bytes": 41950,
+      "LF": 1148,
+      "sha256": "d12a688118d874cb39c930e2750213ecc8718821952ca1fc0d814cd36c3d8235",
+      "expected_git_blob": "c4b7803e7db7d8b8d1bfa649c5904f1ba9ede01f",
+      "actual_git_blob": "c4b7803e7db7d8b8d1bfa649c5904f1ba9ede01f",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/preparation-verification.json",
+      "bytes": 14871,
+      "LF": 649,
+      "sha256": "d172f0422ded42350b5d10c873b8c6adc47cd2ceb773da5b78a7a260988d075d",
+      "expected_git_blob": "dd824777372ed0cfeb6e262fe70350f0fa00297f",
+      "actual_git_blob": "dd824777372ed0cfeb6e262fe70350f0fa00297f",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/preparation.md",
+      "bytes": 14112,
+      "LF": 105,
+      "sha256": "59d8800794ca98ed99ea87c9b8da39e5f2d47402e85381d701771263d9224cae",
+      "expected_git_blob": "ad884bc34fe12c2a06ae9d67d664fc90ce6a4031",
+      "actual_git_blob": "ad884bc34fe12c2a06ae9d67d664fc90ce6a4031",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/receive_old_source_metadata.py",
+      "bytes": 4265,
+      "LF": 73,
+      "sha256": "eb50159fe2afd9b6efdebbf9635e26483c7e78c82ab9d86377f9b065cb1a915f",
+      "expected_git_blob": "40995f5b65d7894a24f5fa930239bea4d8b734c1",
+      "actual_git_blob": "40995f5b65d7894a24f5fa930239bea4d8b734c1",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/source-scope.json",
+      "bytes": 111931,
+      "LF": 2542,
+      "sha256": "af0799c089a94196bdbf1ef0378907cab85f730280d0d356b3122c68725ed905",
+      "expected_git_blob": "4526d679ad6f26f08737bf93897cc9c3d11f6df7",
+      "actual_git_blob": "4526d679ad6f26f08737bf93897cc9c3d11f6df7",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/reviewer-preparation/verify_final_metadata.py",
+      "bytes": 5837,
+      "LF": 116,
+      "sha256": "93d92b8265f01558905413ee1ec714497198a84163f2dbd889e47b1a2527d66f",
+      "expected_git_blob": "093e8cfd12067021cb01c902c32b06886524ea4e",
+      "actual_git_blob": "093e8cfd12067021cb01c902c32b06886524ea4e",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/acceptance-reception.md",
+      "bytes": 3823,
+      "LF": 17,
+      "sha256": "486d90a86cf0e2145f55d90d13a7923cbecd6f9f95b98de0a701032147e068b7",
+      "expected_git_blob": "8ca847cbef1aec83d517df7c8d6f92bb453575e1",
+      "actual_git_blob": "8ca847cbef1aec83d517df7c8d6f92bb453575e1",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/acceptance-verification.json",
+      "bytes": 31074,
+      "LF": 899,
+      "sha256": "ee64793f205421a833fd53943b57815b64fc0bccd212b0d4ab73e1b9211cfd65",
+      "expected_git_blob": "2cc1787706aa3555ca7712386d0c275c05004cc9",
+      "actual_git_blob": "2cc1787706aa3555ca7712386d0c275c05004cc9",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/candidate-reception.md",
+      "bytes": 11567,
+      "LF": 56,
+      "sha256": "15185e456a1e0d605ce084ef838ff5d7c7634e18672d62971bf2aeb74f378afe",
+      "expected_git_blob": "b5c21d63a48eb7e63eaaa1a0e7ef30ac86a4f6e2",
+      "actual_git_blob": "b5c21d63a48eb7e63eaaa1a0e7ef30ac86a4f6e2",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/candidate-verification.json",
+      "bytes": 233232,
+      "LF": 6867,
+      "sha256": "c5389deb511fcfc2e0d66c6291056bc3648e9a580691a7150f3909e211725b94",
+      "expected_git_blob": "2e3c5fcefd95714051dda2717ca43ad3bb137a5c",
+      "actual_git_blob": "2e3c5fcefd95714051dda2717ca43ad3bb137a5c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/opening.json",
+      "bytes": 1094,
+      "LF": 20,
+      "sha256": "738ad8bfd912ad7a71c5b2fccfd3bd014d9195fb94e083cab2689ca85879c487",
+      "expected_git_blob": "48bce81a2a97d4fc8f31a0c361c477795086774d",
+      "actual_git_blob": "48bce81a2a97d4fc8f31a0c361c477795086774d",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/preparation-reception.md",
+      "bytes": 10570,
+      "LF": 57,
+      "sha256": "1bbc3af8321a7fc97eb701b29e1c60561c1dd44436e46c79ab62b050c46a84ff",
+      "expected_git_blob": "adbb734ffd721c4277343ee5b31af86f90293926",
+      "actual_git_blob": "adbb734ffd721c4277343ee5b31af86f90293926",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/preparation-verification.json",
+      "bytes": 630190,
+      "LF": 15308,
+      "sha256": "3afc0c6b8aafcca1b6a22e1d449e75d262b19645fb7414813e89f58d8f6c9aa5",
+      "expected_git_blob": "cbefffba26625470366b3b9593b8fcb415f96c60",
+      "actual_git_blob": "cbefffba26625470366b3b9593b8fcb415f96c60",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/reception-freeze.json",
+      "bytes": 5017,
+      "LF": 166,
+      "sha256": "7815395fe127bc959bde9403072e52fce8f3b78512331cbd47f373c5e95b882b",
+      "expected_git_blob": "54f5204990e377a35d64ca23645c064221689439",
+      "actual_git_blob": "54f5204990e377a35d64ca23645c064221689439",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/review-reception.md",
+      "bytes": 8901,
+      "LF": 44,
+      "sha256": "bb272ce2fc3d772e866c1d93c93820837749805a889ecc3337a6024ba14aea14",
+      "expected_git_blob": "bbc764e9f48479f3ab339395df6a175b472a65e9",
+      "actual_git_blob": "bbc764e9f48479f3ab339395df6a175b472a65e9",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/review-verification.json",
+      "bytes": 704021,
+      "LF": 15823,
+      "sha256": "1d9de83cc4fd728288ec957fff59fee7783c7252a0179317c699b33396418660",
+      "expected_git_blob": "a05ba428b3d45cdee9491e2330adc343924ac227",
+      "actual_git_blob": "a05ba428b3d45cdee9491e2330adc343924ac227",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/verify_candidate_metadata.py",
+      "bytes": 9428,
+      "LF": 197,
+      "sha256": "771ede2663945dd080776693672d30238f4194fe1d6f4829f449d45c00800a70",
+      "expected_git_blob": "2f2dc4af568890a2f971b31daaff651d888f13e1",
+      "actual_git_blob": "2f2dc4af568890a2f971b31daaff651d888f13e1",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/verify_preparation_metadata.py",
+      "bytes": 11141,
+      "LF": 171,
+      "sha256": "fe315ecb8d1f0b652efb5dddec4ed71f20429d1bad876a1d3ec4e15dc12606cc",
+      "expected_git_blob": "27e7e6899f4d7860559847c12f78db15e459221c",
+      "actual_git_blob": "27e7e6899f4d7860559847c12f78db15e459221c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/verify_review_metadata.py",
+      "bytes": 10745,
+      "LF": 182,
+      "sha256": "3d50a127146765ea118e1c7fb6bad6a73cfd0c144420c6047cfe7ad4d825454e",
+      "expected_git_blob": "10872be5eba64a7f79108da8fa248aeb7d7491a2",
+      "actual_git_blob": "10872be5eba64a7f79108da8fa248aeb7d7491a2",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/source-manifest.json",
+      "bytes": 112473,
+      "LF": 2076,
+      "sha256": "dc0bbe975c2fc14d63a1b3273be33462c80a0302df4639cab41c8bd915bbe21c",
+      "expected_git_blob": "5f64e3210b4986ca9bb35a6e1feea464b2a27a20",
+      "actual_git_blob": "5f64e3210b4986ca9bb35a6e1feea464b2a27a20",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-fixed-corridor-moments-and-whole-pool-coefficient-2026-10-12.md",
+      "bytes": 11194,
+      "LF": 122,
+      "sha256": "9e97e5c13bfb9e4391f353f55d255523ed70252ebfe2053bc185df46ce319ea0",
+      "expected_git_blob": "16cdde0bf1956d959c360513f41cb2cfb1698450",
+      "actual_git_blob": "16cdde0bf1956d959c360513f41cb2cfb1698450",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "bytes": 580143,
+      "LF": 6157,
+      "sha256": "2ddb949b01b143bba368e95cdb293a2f44700146f5e9cb1a9d729d5c2df3dfbb",
+      "expected_git_blob": "089e4de17ac489b91e46a5bf5c889b30b9418cc0",
+      "actual_git_blob": "089e4de17ac489b91e46a5bf5c889b30b9418cc0",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+      "bytes": 23980,
+      "LF": 280,
+      "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "expected_git_blob": "8db784d19087441bbf6d270010073eaace32a3c7",
+      "actual_git_blob": "8db784d19087441bbf6d270010073eaace32a3c7",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+      "bytes": 27398,
+      "LF": 120,
+      "sha256": "ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c",
+      "expected_git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c",
+      "actual_git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c",
+      "full_UTF8_body_equal": true,
+      "git_blob_equal": true
+    }
+  ]
+}
+
