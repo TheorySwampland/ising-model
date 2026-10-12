@@ -1,0 +1,297 @@
+{
+  "batch": "034",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete SPI v1, one full noncontributor PASS, actual author and root acceptance; publication not yet recorded.",
+  "baseline": {
+    "published_own_commit": "c6e679502dfcb09e126e7c8863928428659097b8",
+    "own_tree": "7503f0f67f04d8a384a9c866fe37e8cbf01af1ab",
+    "own_blob_count": 537,
+    "readme": {
+      "bytes": 127745,
+      "lf": 594,
+      "git_blob": "f1aaa6d99c8d24fe505bb5ad09fc81bcaf9cdd99",
+      "sha256": "5368d16f2413848906bb4893ea71e0c950d5647e37ec08a44dd4325468c48de1"
+    },
+    "read_only_observation": {
+      "commit": "757b0787ce5b943835913dc1c9f4800e13d64ad9",
+      "clock_utc": "2026-10-12 23:09:41 UTC",
+      "title": "Ising 3.3.9 batch35: original linear exponential bounds and full-root variance boundary",
+      "own_tree_unchanged": true,
+      "not_a_claim_about_future_publication_parent": true
+    },
+    "rules_refresh": {
+      "pin": "757b0787ce5b943835913dc1c9f4800e13d64ad9",
+      "AGENTS_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "ENTRY_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+      "actual_whole_read_clock_utc": "2026-10-12 23:10:07 UTC",
+      "AGENTS2_not_read": true
+    }
+  },
+  "original_model": {
+    "state": "Original canonical free zero-field critical Ising on Z^3",
+    "coupling": "Unit nearest-neighbor coupling; each unordered physical edge once.",
+    "plane": "P={(0,z):z in Z^2}",
+    "source": "Real deterministic l1 source U=sum u_x sigma_x, finite support allowed.",
+    "observation": "Any deterministic finite A subset P, fixed before the spins; all nonlinear decoders through E(U|sigma_A).",
+    "information": "I_A=E[E(U|sigma_A)^2]; not Shannon information; I_A/Var(U) is the credited L2-clue when Var(U)>0."
+  },
+  "hypotheses": {
+    "finite_theorem": "No H2 or Gaussian premise.",
+    "H2": "Fixed c>0, Delta in (1/2,1), original compact-smooth bulk covariance to the unit Riesz kernel along all positive real meshes.",
+    "upper_mesh_source": "Any fixed real Schwartz f; no compactness, positivity or separation requirement.",
+    "positive_baseline": "Nonzero nonnegative compact smooth f strictly above P.",
+    "positive_capture": "The preceding f and nonzero nonnegative compact smooth plane h.",
+    "no_unproved_premises": [
+      "Gaussian branch",
+      "uniform growing-pin mixing",
+      "arbitrary infinite signed-field uniqueness",
+      "trace law convergence",
+      "H2 existence"
+    ]
+  },
+  "science": {
+    "object": "SPI1-SPI38 and every intervening proof, nine sections.",
+    "finite_chain": "DSS full compatible mixed-pin influence <=2G on the same finite graph; positive fixed-pattern ratios pass to the original free volume; uniform l1 truncation; exact binary Doob increments; I_A<=sum b_i^2.",
+    "range_chain": "Conditional interval length <=2b_i, not absolute amplitude <=b_i. Exponential-tilt variance of a bounded interval pays Hoeffding for both real parameter signs; tails pay every fixed finite Lp.",
+    "complex_chain": "Fixed-source boundedness and actual global spin-flip oddness pay the symmetric entire series; no coefficientwise Gaussian/Wick comparison is inferred from MGF order.",
+    "weaker_route": "DSS Corollary1.3 plus finite energy alone gives nu_beta^-1 sum b_i^2; the denominator is removed by the stronger theorem, not deleted.",
+    "H2_budget": "b_i(Phi_a(f))<=C_f a^Delta(1+|ai|)^(-2Delta); weighted cost a^(2Delta)sum_A(1+|ai|)^(-4Delta). All real meshes and exact contact/tails included.",
+    "full_plane": "IF pays ||E(U_a|sigma_P)||_2^2=E(U_a theta U_a); H2 gives positive r_f. Exact projection error is r_a-I_A, so subthreshold observations lose the whole available prediction energy.",
+    "design": "A finite auxiliary iid tuple samples sites with weights h(az)/H_a, independently of original spins. Duplicates mean the same spin. Exact MSE=(L_a^2-v_a)/N; averaged decoder variance=(1-1/N)v_a+L_a^2/N; two Cauchy-Schwarz steps give a deterministic-before-spins design.",
+    "matching": "N=ceil(K a^(-2Delta)) gives liminf I_A>=q_fh^2/(v_h+c^2(int h)^2/K)>0. N a^(2Delta)->infinity approximates one fixed trace. Existence is separately at every real mesh.",
+    "limits": "The exponent concerns nonvanishing mean prediction only. No full-plane sufficiency, adaptive or majority reconstruction, conditional-variance floor, original Gaussian exclusion or global novelty claim."
+  },
+  "object": {
+    "main": {
+      "path": "work/sparse-plane-information.md",
+      "bytes": 25389,
+      "lf": 355,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "9434edadeeabb56c7d8e378f505c80ddf2611f01",
+      "sha256": "72d9ff2664996990373f71f0c9c67156f73f2ea326a53cb759d9e43152c9d81d"
+    },
+    "review": {
+      "path": "work/review-sparse-plane-information.md",
+      "bytes": 21728,
+      "lf": 140,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "576057855d3f27fa85130232694c608714f214c3",
+      "sha256": "ca7ec3f5a2446e9f73c7eef6192244acaf55504261d3f9e624f05cc9aa5ec466"
+    },
+    "accepted_handoff": {
+      "path": "msg/sparse-plane-information.md",
+      "bytes": 19581,
+      "lf": 100,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "af6ea43a03e8b5d7aacc328ffbb36db299e6e348",
+      "sha256": "64786e67148ba8372758201fb0cbb9afc330ad6e85c343600a3b316c6f7edf8c"
+    },
+    "pre_review_handoff": {
+      "bytes": 17102,
+      "lf": 90,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "e148034a737fbda2774def6086781e31ee2ce4e6",
+      "sha256": "4a89d84ed2960f5c9da711db16c84611cc83ceaf2ab1bca89f08afea49af7f4d"
+    },
+    "contributors": [
+      "root / Lacia",
+      "audit_response"
+    ],
+    "reviewer": "audit033",
+    "new_independent_votes": 1,
+    "review_is_nonblind": true,
+    "reviewer_formation_contribution": false,
+    "author_version": "v1",
+    "mathematical_revision_rounds": 0,
+    "bibliographic_clarification": "Pre line38 shortened the GP title inaccurately. Review section9 gives the exact official title; author actually reopened the v2 title and explicitly corrected it in acceptance lines91-100. The original pre90, main and review remain unchanged.",
+    "author_full_main_pre_metadata_clock_utc": "2026-10-12 23:02:58 UTC",
+    "reviewer_main_full_clock_utc": "2026-10-12 23:04:23 UTC",
+    "reviewer_pre_full_clock_utc": "2026-10-12 23:05:42 UTC",
+    "reviewer_needed_sources_complete_clock_utc": "2026-10-12 23:09:57 UTC",
+    "reviewer_saved_review_full_metadata_clock_utc": "2026-10-12 23:12:31 UTC",
+    "author_full_review_acceptance_clock_utc": "2026-10-12 23:14:43 UTC",
+    "author_acceptance_append_metadata_clock_utc": "2026-10-12 23:15:14 UTC",
+    "reviewer_append_prefix_confirmation_clock_utc": "2026-10-12 23:16:07 UTC",
+    "root_main_pre_full_metadata_clock_utc": "2026-10-12 23:04:54 UTC",
+    "root_full_review_acceptance_append_metadata_clock_utc": "2026-10-12 23:15:51 UTC",
+    "root_decision": "ACCEPT the entire scoped PASS, explicit sources and limitations; no additional vote."
+  },
+  "sources": {
+    "DSS": {
+      "authors": "Ding, Song, Sun",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "version": "arXiv:2107.09243v3, revised 28 March 2022",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "pdf_url": "https://arxiv.org/pdf/2107.09243v3",
+      "import": "Full Theorem1.1 with compatible extended fields; Corollary1.3 only for the weaker-route comparison.",
+      "writing_author_actual": "Current official PDF text38-141 and proof opening259-336; historical deeper PSB read separately disclosed, not relabeled as a new whole read.",
+      "reviewer_actual": "Complete HTML24-308 including all Theorem1.1/Lemma2.1/Section3 proofs; relevant gaps repaired. PDF0-277 also read, not the complete PDF. Preparation clock22:47:29.",
+      "root_actual": "Cumulative complete HTML24-308: prior actual24-161 plus actual new162-308, clipped mixed output repaired from the stored response and additional opens; completed23:05:07 UTC.",
+      "boundary": "The beta<beta_c exponential-mixing corollary is not used at criticality; no arbitrary signed-field amplitude monotonicity.",
+      "no_pixels_or_download_hash_claim": true
+    },
+    "GP": {
+      "authors": "Pal Galicza and Gabor Pete",
+      "title": "Sparse reconstruction in spin systems II: Ising and other factor of IID measures",
+      "version": "arXiv:2406.09232v2, 20 June 2025",
+      "url": "https://arxiv.org/html/2406.09232v2",
+      "credit": "Existing L2-clue, repeated independent observation design, conditional optimal correlation and averaged covariance-squared/variance Cauchy-Schwarz/Rayleigh mechanism.",
+      "writing_author_actual": "94-219 and263-354 main setup/statements; complete section3.1,526-635, including Lemma3.1/proof559-582, Prop3.2/proof585-605, susceptibility608-625 and Corollary3.3/proof627-635.",
+      "reviewer_actual": "94-185;526-646 including full section3.1 and Example3.4;234-287 and289-388 statements only. Source preparation23:04:09 UTC.",
+      "root_actual": "Official v2 title/author/version48-52;94-218 definitions and surrounding context; complete section3.1 526-635 and adjoining Example3.4. Source completion23:05:07 UTC.",
+      "boundary": "Neighboring negative or majority statements are not imported as critical-plane premises. No whole-paper/global-priority/absence claim. PartI HTML request failed; no PartI proof imported."
+    },
+    "own": {
+      "BS": {
+        "path": "work/boundary-screening.md",
+        "blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+        "bytes": 28267,
+        "lf": 359,
+        "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+        "adopted": "H2-to-envelope BS7-8/16 and H2-only plane/mixed covariance BS3/17-22.",
+        "author_reviewer_actual": "Earlier1-170, current171-295; older full107-line review actually read at fb22c4ebe822a3ba4c148fbdf56de3b2516a333e.",
+        "root_actual": "Complete359 lines cumulatively through032, including repaired279-359; current theorem's contact/tail use checked."
+      },
+      "WC": {
+        "path": "work/weak-channel.md",
+        "blob": "d180a5478cda0df5ca1f3f59d9f7151a3be67430",
+        "author_reviewer_actual": "1-161 and255-325; noisy-channel predecessor and full adopted Schwartz envelope.",
+        "boundary": "No new whole593-line filtering review."
+      },
+      "PSB": {
+        "path": "work/plane-source-bayes-score.md",
+        "blob": "84eea3e0c63918bf4d0e652444211a74d2337c6c",
+        "author_reviewer_actual": "63-175; needed mixed-field/hard-pin and finite-energy statements.",
+        "boundary": "Source-density/conditional-variance information is a different object from the present predictor."
+      },
+      "IF": {
+        "path": "work/information-flow.md",
+        "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+        "blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+        "author_reviewer_actual": "Complete159 lines fetched via GitHub plugin after local file absence; all IF1-3 proof read. No local raw-byte hash claimed by these actors.",
+        "root_actual": "Earlier actual complete159-line fixed-source proof; the current use and necessity were rechecked.",
+        "boundary": "Credits earlier peer conditional-product work. ADS critical continuity is a stated established input; no quantitative rate."
+      },
+      "LS": {
+        "path": "work/linear-screening.md",
+        "blob": "9dbe56fbf0fde5fbff8b3551bb11c09a4d7d6f53",
+        "author_reviewer_actual": "345-415; LS37 as attributed IF consequence.",
+        "root_actual": "Complete483 lines actually read22:13:35 UTC in continuing work."
+      },
+      "PF": {
+        "path": "work/pin-frame.md",
+        "blob": "1c3431ef1ba89c49c25bd6e791d315958bb4a4f9",
+        "scope": "1-113 attribution/context only, not a SPI premise."
+      }
+    },
+    "scope_rule": "Each actor's actual read is separate. Old reviews, author checks, root reception and primary preparation add zero SPI votes."
+  },
+  "report": {
+    "path": "output/batch-034.md",
+    "bytes": 18664,
+    "lf": 245,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "ab6284fbff160a3a0c8dd4500ba21aa6d9e2bc3d",
+    "sha256": "38d17021fc70bd67c0055f63042eb93cdc87b951d5a6803d4bb9fc0d948ccbaf",
+    "writing_author_actual_whole_read_metadata_clock_utc": "2026-10-12 23:17:55 UTC",
+    "root_actual_whole_read_metadata_clock_utc": "2026-10-12 23:18:23 UTC"
+  },
+  "companions": {
+    "actual_publication033": {
+      "path": "msg/publication-033.md",
+      "bytes": 6275,
+      "lf": 53,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "1833e8b4da0b45783acf9f68b65d273b987b0d82",
+      "sha256": "4ca1044ecc2b21a64d14c795c6ac20ceb6ff292580347a8dd8df7599b06697af",
+      "root_actual_whole_read_metadata_clock_utc": "2026-10-12 23:06:36 UTC"
+    },
+    "peer_intake": {
+      "path": "msg/remote-update-034.md",
+      "bytes": 22527,
+      "lf": 248,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "2bf203a1683c21510577efd716223aa9df689ef6",
+      "sha256": "0b79c078fa3fe61d011de681ff2877fae15269b30e1f477672622366e9630a63",
+      "recorder": "peer032",
+      "recorder_source_intake_clock_utc": "2026-10-12 22:53:37 UTC",
+      "recorder_final_whole_read_metadata_clock_utc": "2026-10-12 23:00:45 UTC",
+      "root_actual_whole_read_metadata_clock_utc": "2026-10-12 23:04:54 UTC",
+      "scope": "Bounded read-only CWC37 plus GR42/FCS original-law matching, original actual review/acceptance capsules read by recorder. Fixed-C deletion upper bound can be averaged under original pi_w. No positive normalized deletion-minus-compensation gap.",
+      "not_a_SPI_premise": true
+    },
+    "forum": {
+      "path": "msg/forum-batches030-033.md",
+      "bytes": 11443,
+      "lf": 102,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "5fa8c2af87eb0515b33ec4cf944c2288640f5e58",
+      "sha256": "9b0ef8c57788ad517b4f8be55a261793f0b7c738aa8463771f3a8b71eb3b18fc",
+      "issue": 17,
+      "comment_id": 6134283591,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6134283591",
+      "actual_exact_body_old_comments_readback_clock_utc": "2026-10-12 23:03:35 UTC",
+      "prior_comments_unchanged": 18,
+      "after_comment_count": 19,
+      "body": {
+        "bytes": 9065,
+        "lf": 77,
+        "cr": 0,
+        "final_lf": true,
+        "git_blob": "299c27c3385a7d3c85963ddacadb3baa9d75e364",
+        "sha256": "5dbf3ecf67e72dc2b593fe6afd96f5b256353279033051e033e782c756a0d90c"
+      },
+      "root_archive_whole_read_metadata_clock_utc": "2026-10-12 23:06:36 UTC",
+      "no_034_candidate_posted_as_complete": true
+    }
+  },
+  "execution": {
+    "mathematics": "Hand derivation and full-object reading only.",
+    "python": "uv run only for text/JSON/bytes/hashes and custody.",
+    "no_math_programs": true,
+    "no_actual_sampling": true,
+    "no_simulation_CAS_or_enumeration": true,
+    "github_network": "GitHub plugin only",
+    "other_units_and_shared_paths": "Read-only; preserve actual latest parent on publication."
+  },
+  "planned_publication": {
+    "paths": [
+      "README.md",
+      "work/sparse-plane-information.md",
+      "work/review-sparse-plane-information.md",
+      "msg/sparse-plane-information.md",
+      "msg/publication-033.md",
+      "msg/remote-update-034.md",
+      "msg/forum-batches030-033.md",
+      "output/batch-034.md",
+      "input/source-034.json",
+      "msg/batch034-formation.md",
+      "output/manifest-034.json"
+    ],
+    "changed_paths": 11,
+    "added_paths": 10,
+    "modified_path": "README.md",
+    "expected_own_blobs_after": 547,
+    "preserve_old_non_README_blobs": 536,
+    "new_main_ref_update": "Only after exact tree/payload and fresh actual-head verification; expected parent and force=false.",
+    "not_an_actual_commit_receipt": true
+  },
+  "remaining_target": [
+    "Prove original H2 with one fixed pure-power normalization",
+    "Obtain the one full-real-mesh nontrivial tempered-field law and all real Schwartz mixed moments",
+    "Prove non-Gaussianity in the original law",
+    "Pay full scalar OS including clustering and smooth separated kernels",
+    "Prove complete finite-image Mobius/SCT covariance",
+    "Control the whole microscopic plane or an actual positive normalized compensated FCS response"
+  ],
+  "assembly_boundary": "These source statements and identities are actual prior evidence. The new source/formation/README/manifest full-read checks and future publication will be recorded only after they occur."
+}
