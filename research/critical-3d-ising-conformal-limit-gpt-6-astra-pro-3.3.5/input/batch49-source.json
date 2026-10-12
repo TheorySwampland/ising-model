@@ -1,0 +1,375 @@
+{
+  "unit": "Ising 3.3.5",
+  "batch": 49,
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "commit": "d3ed66b5ab9f5fe5c5f0a5b5e4f31d2943701db2",
+    "root": "6e104353ee435919ffc07aa153f437d5fa81971d",
+    "research": "65d02b63960d57208e5d7b6a272d73f11306a264",
+    "own": "5dd01b7487670ff01cfb5a25cc59f4bc500ff2b5",
+    "entries": 730,
+    "blobs": 724,
+    "directories": 6,
+    "protected_old_non_navigation": 721
+  },
+  "original_problem": {
+    "path": "input/problem.md",
+    "canonical_git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+    "scope": "Unchanged full all-real-mesh non-Gaussian conformal scaling-limit conjunction; no canonical LF normalization uploaded."
+  },
+  "packages": [
+    {
+      "label": "LME-author-v1",
+      "author": "/root",
+      "reviewer": "/root/review_sixth_curvature",
+      "complete_independent_reviews": 1,
+      "decision": "Full independent PASS, no required revision; complete author acceptance.",
+      "review_scope": "LME1-16, all unnumbered arguments, strict actual small-time L2 limits and all target/source boundaries.",
+      "author_or_report_extra_votes": 0
+    },
+    {
+      "label": "LSN-author-v1",
+      "author": "/root",
+      "reviewer": "/root/review_leaf_norm_final",
+      "complete_independent_reviews": 1,
+      "decision": "Full independent PASS, no required revision; complete author acceptance.",
+      "review_scope": "LSN1-15 and all unnumbered identities, original component/Gram, all ordered moving blocks and uniform actual constants.",
+      "author_or_report_extra_votes": 0,
+      "interrupted_prior_review": "review_source_defect wrote a complete-looking PASS draft but two stream failures prevented confirmation of its final full readback and identity handoff. Preserved exactly as input/batch49-interrupted-lsn-review.md, not counted. The v2 reviewer independently rereads and reconstructs the frozen candidate."
+    }
+  ],
+  "adopted_scope": [
+    "LME exact three-site path, full positive finite source, qF<=w, actual rho<=1, positive original full-source component and Gram atom.",
+    "LME zero initial exterior entry becomes nonzero at arbitrarily small finite compensating fields.",
+    "For every t>0 its original actual squared moving entry is strictly positive, with strict finite-dimensional L2 t^2 limits, coefficients 47/1024 and 23/1024 in the explicit rate example.",
+    "No finite pointwise-in-entry multiplier can pay this by the identical zero initial entry; no whole-average failure follows.",
+    "LSN increasing star family, tanh J=1/2, full source w=1, original q=2/(N+3), qF<=w and rho<=1.",
+    "Complete leaf row, column and exterior moving covariance/H blocks, exact original ratio and initial Hilbert-Schmidt norm tau.",
+    "Pointwise original R^4 moving norm/tau diverges at finite N-independent field values, though the original adaptation and operator cap hold.",
+    "Same original actual output gives E delta^2<=qt and R^4<=16/9; the scalar filter fact is rederived with credit to ALB.",
+    "All N>=1 and t>=0 actual single-component norm bounds (16/9)(1+8t) tau and (16/9)(25+32t) tau."
+  ],
+  "retained_boundaries": {
+    "source": "Chosen finite full positive sources only. Neither finite path nor growing stars is identified with the original infinite critical cubic prior or its prescribed Gaussian w_R.",
+    "actual": "One original zero-field sample and one full actual output; correlated physical spins retained; exact original R_C^4 throughout.",
+    "matrix": "All ordered entries and deleted zero extensions; initial B is not asserted PSD. Delta_C is a moving covariance difference, distinct from scaling dimension Delta_sigma.",
+    "gram": "A positive original component atom is only a scope check. Single-component tau control does not remove g(C,D), inverse-Gram fees, or the complete Q mean before squaring.",
+    "geometry": "LSN pointwise obstruction uses unbounded star degree. No fixed-cubic-graph counterexample is claimed.",
+    "time": "LSN uniform constants are not sharp. t=0 is direct; no invented positive-density convention. LME positive t support and strict small-time limit are distinct proved claims.",
+    "unpaid": "General original moving-H fourth-tensor relative upper, complete current averaging, smaller B/g marked-curvature cone, MC9 and the original scaling-limit conjunction.",
+    "passages": "No new infinite-volume, complete-record, fixed-R, all-real-mesh, moment or conformal passage. Existing paid results retained under their original assumptions.",
+    "new_parallel_work": "TMC and new smaller matrix-mark research are separate candidates, not premises adopted by this batch."
+  },
+  "new_exact_copies": [
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-moving-entry-obstruction.md",
+      "path": "work/leaf-moving-entry-obstruction.md",
+      "bytes": 10129,
+      "lf": 183,
+      "sha256": "e447512be4d936250ec1c8c04caa6cf968678acf2463c08260a1ca651deee5a3",
+      "git_blob_sha1": "314addf5fa4be5761df6939b606375c6b25a9651",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-moving-entry-obstruction-source.json",
+      "path": "work/leaf-moving-entry-obstruction-source.json",
+      "bytes": 4758,
+      "lf": 67,
+      "sha256": "38cdb6fe19391e7c3e4871776fe0f88448c2fe62d4f13e60e76ed156545d1e5d",
+      "git_blob_sha1": "6d057a5e8fdbe7a4c487f6983bf6ad8d93b5f0cf",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-moving-entry-obstruction-author-freeze.json",
+      "path": "work/leaf-moving-entry-obstruction-author-freeze.json",
+      "bytes": 1667,
+      "lf": 34,
+      "sha256": "bc7bc3c594cd127e70dc654a080271b2a603309633bb2d4ee808719dd13ef56e",
+      "git_blob_sha1": "7d10712c992bcb2499ab6b10da723d64045e1e54",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/review-leaf-moving-entry-obstruction.md",
+      "path": "work/review-leaf-moving-entry-obstruction.md",
+      "bytes": 19331,
+      "lf": 230,
+      "sha256": "3ee93c4e1ea1163242d2c9bc8d1587f033f067dd0ada40c9a24de38f4e14b79c",
+      "git_blob_sha1": "322ef95284e80ce44819cb415ad0b2e06840fbd3",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-moving-entry-obstruction-author-acceptance.md",
+      "path": "work/leaf-moving-entry-obstruction-author-acceptance.md",
+      "bytes": 3672,
+      "lf": 35,
+      "sha256": "80c66686596b1d6d7880ae7915184c997686a55a2d92eaab1742d839466c13cb",
+      "git_blob_sha1": "7fd4d36e0fbc8824fe5cae50a90ef6cf899343bd",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-star-actual-norm-payment.md",
+      "path": "work/leaf-star-actual-norm-payment.md",
+      "bytes": 12468,
+      "lf": 264,
+      "sha256": "ebf6e47a651f09f078c384a8e69c1a3a9f0d1af56ef608b294d494f76bad94ba",
+      "git_blob_sha1": "2a0ccc832b690130c931801ea5670828bc644f8f",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-star-actual-norm-payment-source.json",
+      "path": "work/leaf-star-actual-norm-payment-source.json",
+      "bytes": 6178,
+      "lf": 85,
+      "sha256": "c495faf683adb50244fbdb6c4f9a277af596d00f9c6b6fd90ee1a76e52afbe46",
+      "git_blob_sha1": "019aebc0d215ed5a299ebb2a2131bca99f77e43e",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-star-actual-norm-payment-author-freeze.json",
+      "path": "work/leaf-star-actual-norm-payment-author-freeze.json",
+      "bytes": 2226,
+      "lf": 45,
+      "sha256": "8537a3e1d0257fdf9a35d05213daf29b69ba98abcef2310a41fe7d05e3289a81",
+      "git_blob_sha1": "a615889d9b415558c690809714c7e06e53d4670b",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/review-leaf-star-actual-norm-payment-v2.md",
+      "path": "work/review-leaf-star-actual-norm-payment-v2.md",
+      "bytes": 17020,
+      "lf": 242,
+      "sha256": "b382efb49055dc8515a3c37f28b54982d92f659d69f19e9c33939efc945e6226",
+      "git_blob_sha1": "c45ea047c38fdbea7aeb7df611ba03beb096dea4",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-star-actual-norm-payment-author-acceptance.md",
+      "path": "work/leaf-star-actual-norm-payment-author-acceptance.md",
+      "bytes": 4818,
+      "lf": 42,
+      "sha256": "2c1d6a64ef45f4f22fac528b3602d20a281c6e3187395c508d2efbab9d73bb6d",
+      "git_blob_sha1": "02ee069bf92af121d46a1e1bc508a27518d14e4f",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/leaf_moving_research/review-leaf-star-actual-norm-payment.md",
+      "path": "input/batch49-interrupted-lsn-review.md",
+      "bytes": 19450,
+      "lf": 304,
+      "sha256": "de5925691ce6b3e154fbf8b3ca194cb5170b7eeef9ea6e1d8e57318b90e4790c",
+      "git_blob_sha1": "6b326ee72e5f6b896b6b2c51071624e577561cf8",
+      "copied_exact": true
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/batch48/publication-receipt.json",
+      "path": "input/batch48-publication-receipt.json",
+      "bytes": 6712,
+      "lf": 182,
+      "sha256": "e5a3177c82fe9cc2a17dd7999f941c5d71cd12535dc97a5984c564408aad855a",
+      "git_blob_sha1": "621f10c6000cf98c23f84a04124dd1197d745597",
+      "copied_exact": true
+    }
+  ],
+  "root_actual_reading": {
+    "LME": "Complete final main183 LF/source67 LF/freeze34 LF and independent review230 LF actually read in continuing session; author acceptance35 LF read and four protected identities rechecked.",
+    "LSN": "Complete final main264 LF read in split ranges before freeze and again as one untruncated cat after handoff; full source85 LF/freeze45 LF actually read. Final review and acceptance are bound in reception below.",
+    "LSN_reception": {
+      "candidate": "LSN-author-v1",
+      "unit": "Ising 3.3.5",
+      "recorded_at_utc": "2026-10-12T12:43:06.306944+00:00",
+      "independent_decision": "PASS",
+      "reviewer": "/root/review_leaf_norm_final",
+      "complete_independent_reviews": 1,
+      "required_revisions": 0,
+      "root_role": "Sole author; complete final review reception and author acceptance give zero extra mathematical votes.",
+      "root_read_complete": true,
+      "root_author_acceptance_complete": true,
+      "reading": {
+        "main": "All264 LF before freeze and again in one untruncated cat",
+        "source": "All85 LF",
+        "freeze": "All45 LF",
+        "review": "All242 LF in one complete untruncated cat",
+        "acceptance": "All42 LF in one complete cat",
+        "old_interrupted_review": "All304 LF in1-100,101-260,261-330; not adopted"
+      },
+      "objects": [
+        {
+          "path": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-star-actual-norm-payment.md",
+          "bytes": 12468,
+          "lf": 264,
+          "sha256": "ebf6e47a651f09f078c384a8e69c1a3a9f0d1af56ef608b294d494f76bad94ba",
+          "git_blob_sha1": "2a0ccc832b690130c931801ea5670828bc644f8f"
+        },
+        {
+          "path": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-star-actual-norm-payment-source.json",
+          "bytes": 6178,
+          "lf": 85,
+          "sha256": "c495faf683adb50244fbdb6c4f9a277af596d00f9c6b6fd90ee1a76e52afbe46",
+          "git_blob_sha1": "019aebc0d215ed5a299ebb2a2131bca99f77e43e"
+        },
+        {
+          "path": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-star-actual-norm-payment-author-freeze.json",
+          "bytes": 2226,
+          "lf": 45,
+          "sha256": "8537a3e1d0257fdf9a35d05213daf29b69ba98abcef2310a41fe7d05e3289a81",
+          "git_blob_sha1": "a615889d9b415558c690809714c7e06e53d4670b"
+        },
+        {
+          "path": "/workspace/scratch/d781838df207/leaf_moving_research/review-leaf-star-actual-norm-payment-v2.md",
+          "bytes": 17020,
+          "lf": 242,
+          "sha256": "b382efb49055dc8515a3c37f28b54982d92f659d69f19e9c33939efc945e6226",
+          "git_blob_sha1": "c45ea047c38fdbea7aeb7df611ba03beb096dea4"
+        }
+      ],
+      "review": {
+        "path": "/workspace/scratch/d781838df207/leaf_moving_research/review-leaf-star-actual-norm-payment-v2.md",
+        "bytes": 17020,
+        "lf": 242,
+        "sha256": "b382efb49055dc8515a3c37f28b54982d92f659d69f19e9c33939efc945e6226",
+        "git_blob_sha1": "c45ea047c38fdbea7aeb7df611ba03beb096dea4"
+      },
+      "acceptance": {
+        "path": "/workspace/scratch/d781838df207/leaf_moving_research/leaf-star-actual-norm-payment-author-acceptance.md",
+        "bytes": 4818,
+        "lf": 42,
+        "sha256": "2c1d6a64ef45f4f22fac528b3602d20a281c6e3187395c508d2efbab9d73bb6d",
+        "git_blob_sha1": "02ee069bf92af121d46a1e1bc508a27518d14e4f"
+      },
+      "interrupted_history": {
+        "object": {
+          "path": "/workspace/scratch/d781838df207/leaf_moving_research/review-leaf-star-actual-norm-payment.md",
+          "bytes": 19450,
+          "lf": 304,
+          "sha256": "de5925691ce6b3e154fbf8b3ca194cb5170b7eeef9ea6e1d8e57318b90e4790c",
+          "git_blob_sha1": "6b326ee72e5f6b896b6b2c51071624e577561cf8"
+        },
+        "adopted_votes": 0,
+        "reason": "Old reviewer final full readback and identity handoff unconfirmed after two stream failures. Exact text retained; new reviewer independently reconstructed without reading the old draft."
+      },
+      "verification": {
+        "five_protected_objects_equal": true,
+        "freeze_bindings": 4,
+        "source_bindings": 3,
+        "all_equal": true,
+        "RP_terminal_LF_relation": true,
+        "ALB_exact_canonical": true,
+        "original_problem_and_AGENTS_unchanged": true
+      },
+      "original_problem_status": "OPEN"
+    },
+    "interrupted_LSN_review": "Entire304 LF actually read by root in1-100,101-260,261-330. Exact preserved text is not counted as a completed adopted review; root reading does not substitute for the failed reviewer handoff.",
+    "report": "Complete draft actually read in1-125 and126-260; final adoption status must be read after freeze.",
+    "source_navigation": "Complete frozen source and all three navigation diffs must be read before report-reception handoff.",
+    "receipt": "Actual complete batch48 receipt read. All16 changed remote raw contents were verified against local bytes at immutable published commit d3ed66b5ab9f5fe5c5f0a5b5e4f31d2943701db2.",
+    "older_inputs": "RP267 LF full read in batch45; ALB493 LF main and297 LF full review read at batch46; no new complete ancestor audit claimed.",
+    "peers": "Initial current-main14-unit survey completed earlier. New forum issue12 comment6123659882 read fully as context only; linked P64/P65 proofs not yet read and no new peer theorem adopted.",
+    "external": "No new external mathematical theorem for LME/LSN. Existing one-spin fact explicitly rederived and credited.",
+    "role": "Root is author of both candidates; root/report reception gives zero additional independent mathematical votes."
+  },
+  "old_inputs": [
+    {
+      "path": "work/root-pair-posterior-budget.md",
+      "canonical_git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "role": "Original source/current/complete ordered tensor/Gram interface; one-terminal-LF cache relation retained."
+    },
+    {
+      "path": "work/actual-magnitude-leaf-bridge.md",
+      "canonical_git_blob": "3f4efc6588e650fe86d9045d9a61c4f114cc09f0",
+      "role": "Credit for scalar original amplitude p(v)<=v, rederived directly in LSN."
+    },
+    {
+      "path": "work/marked-current-coordinate-concavity.md",
+      "canonical_git_blob": "86d0f16336222865464e8bca02c16ef1ad3c6186",
+      "role": "Previously adopted finite edge/triangle marked fixed-matrix result; contextual positioning, not a proof of moving H."
+    }
+  ],
+  "frozen_history": "Exact original main/source/freeze/review/acceptance bytes copied. Author-freeze pending wording remains historical; later complete reviews and acceptances give adoption.",
+  "computation": {
+    "mathematical_programs": false,
+    "CAS": false,
+    "numerical_scans": false,
+    "proof": "Finite analytic identities and bounded one-spin Ito calculation.",
+    "mechanical": "uv run Python for hashes, JSON, exact copying, links, diffs and tree verification."
+  },
+  "report": {
+    "path": "output/batch-49.md",
+    "bytes": 10642,
+    "lf": 198,
+    "sha256": "ceaadca7d44e794211ee2ff5b64a68bf614401f07531d6433e997d0201ef8f17",
+    "git_blob_sha1": "711f5b45ed3b36c6d66c381ef88886a06dfd884f"
+  },
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "bytes": 56112,
+        "lf": 366,
+        "sha256": "2d15ef99c4a144fd8f6219319c90d8b700ae139d8fc576580c49c097827f34cc",
+        "git_blob_sha1": "08cd5bc8376e756d9253ee0a0e5937c739edc9b4"
+      },
+      "after": {
+        "bytes": 57359,
+        "lf": 376,
+        "sha256": "d786f4aa820f999aefddeca826e04f21c0ce8407d4326dea28fe08afcc13b69b",
+        "git_blob_sha1": "d917893e92902a19eff01b8bf2199cce54ee1d81"
+      },
+      "operation": "Insert batch49; only ENTRY additionally marks previous batch48 heading historical."
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "bytes": 76797,
+        "lf": 441,
+        "sha256": "7cca4c1537ec00110a5152f791e099638831c849320b098e85b1ddad52d184be",
+        "git_blob_sha1": "15108693cce0df6920c1d42e34b90b31171ce1bd"
+      },
+      "after": {
+        "bytes": 78171,
+        "lf": 450,
+        "sha256": "cc806df27896724d43f86c25654a4e154accc61c7b5b0109a9bb3d6462b47227",
+        "git_blob_sha1": "e84a6f0cd4f292f83e9cc3cdbc214526a2acd35a"
+      },
+      "operation": "Insert batch49; only ENTRY additionally marks previous batch48 heading historical."
+    },
+    {
+      "path": "input/README.md",
+      "before": {
+        "bytes": 57970,
+        "lf": 407,
+        "sha256": "19fd37364c30b9ad1d7063e1b841015cd39e3add29ef76ebf0791c76b012b42b",
+        "git_blob_sha1": "f677ba47897bff2b42e2a3c78d5ade9f1bb4a824"
+      },
+      "after": {
+        "bytes": 60276,
+        "lf": 419,
+        "sha256": "98c5b7ffd2c6d5fc5ab8d559cc53a9f7cfeb26028b546455c5e6f9c3d512a3d3",
+        "git_blob_sha1": "07534a2fc3350f253633be0172daa271ee4986be"
+      },
+      "operation": "Insert batch49; only ENTRY additionally marks previous batch48 heading historical."
+    }
+  ],
+  "reception": {
+    "path": "work/review-batch-49.md",
+    "status": "Pending full report/source/navigation reception at exact frozen bytes; zero additional mathematical votes."
+  },
+  "publication_policy": {
+    "only_own_unit": true,
+    "other13_units_read_only": true,
+    "changed_existing_paths": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md"
+    ],
+    "final_new_files": 15,
+    "final_changed_files": 18,
+    "expected_own_entries": 745,
+    "expected_own_blobs": 739,
+    "expected_own_directories": 6,
+    "force": false,
+    "actual_latest_parent_required": true,
+    "all_changed_raw_readbacks_required": true,
+    "receipt_after_actual_success_only": true
+  }
+}

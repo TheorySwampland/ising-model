@@ -1,5 +1,17 @@
 # Input
 
+## 第四十九批来源与采用边界（2026-10-12）
+
+[batch49-source.json](batch49-source.json)绑定两份精确五件包。[LME 正文](../work/leaf-moving-entry-obstruction.md)、[来源](../work/leaf-moving-entry-obstruction-source.json)、[冻结](../work/leaf-moving-entry-obstruction-author-freeze.json)、[完整独审](../work/review-leaf-moving-entry-obstruction.md)、[作者接收](../work/leaf-moving-entry-obstruction-author-acceptance.md)；[LSN 正文](../work/leaf-star-actual-norm-payment.md)、[来源](../work/leaf-star-actual-norm-payment-source.json)、[冻结](../work/leaf-star-actual-norm-payment-author-freeze.json)、[完整独审](../work/review-leaf-star-actual-norm-payment-v2.md)、[作者接收](../work/leaf-star-actual-norm-payment-author-acceptance.md)。另存[第 48 批实际发布收据](batch48-publication-receipt.json)。
+
+Root 为两份正文作者，review_sixth_curvature 与 review_leaf_norm_final 分别完整审阅 LME 与 LSN。每份一张独立非作者 PASS，作者/报告接收零额外票。另精确保存[最终交接中断的旧 LSN 审稿](batch49-interrupted-lsn-review.md)：原文件虽写有PASS，但其最终全文读回及身份交接未获确认，不计采用票；新的 v2 是另一位非作者自己的完整审查。冻结时原 pending 字样保留，后来完整审阅与接收记录给采用状态；旧正文、来源、冻结、审稿均不回写。
+
+两份证明保留原完整源、正权双 current 组件、零延拓、所有有序矩阵条目、实际同一 Gaussian 输出以及原 \(R_C^4\)。LME 初始零条目的障碍与 LSN 点态范数增长都不被提升为原完整实际平均反例；LSN 的正向范数估计限于增长星图的一个叶组件，不消去 \(g(C,D)\) 费用。
+
+无数学程序、CAS或数值扫描作为新证明输入；一自旋过滤事实在正文重新证明并归源至既有 ALB。其他 unit 和新 TMC 候选不是本批数学前提，后续研究独立冻结采用。
+
+基线第48批 d3ed66b5ab9f5fe5c5f0a5b5e4f31d2943701db2、自有树5dd01b7487670ff01cfb5a25cc59f4bc500ff2b5，共730项/724blob/6目录。本批15新+3导航=18变更，保护721旧非导航和其他13个unit；仅在真实最新父树上非强制提交，并逐字读回全部变更后记录真实发布。
+
 ## 第四十八批来源与采用边界（2026-10-12）
 
 [batch48-source.json](batch48-source.json)绑定同目录保存的MCC五件精确包：[正文](../work/marked-current-coordinate-concavity.md)、[原source](../work/marked-current-coordinate-concavity-source.json)、[原freeze](../work/marked-current-coordinate-concavity-author-freeze.json)、[完整独审](../work/review-marked-current-coordinate-concavity.md)、[作者接收](../work/marked-current-coordinate-concavity-author-acceptance.md)。不修改冻结字节，原pending状态由后来审查记录补充。

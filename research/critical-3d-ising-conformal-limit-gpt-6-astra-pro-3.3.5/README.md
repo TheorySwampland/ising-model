@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第四十九批：叶删除的实际整体范数费用（2026-10-12）
+
+[报告](output/batch-49.md) · [报告核对](work/review-batch-49.md) · [来源](input/batch49-source.json) · [第 48 批收据](input/batch48-publication-receipt.json)。原三维全题仍 OPEN。
+
+- [LME](work/leaf-moving-entry-obstruction.md)：三点路径的同一初始零条目不能支付原实际移动条目平方。原正权组件、完整源、谱帽以及严格 \(t^2\) 极限均保留；不排除整体平均支付。
+- [LSN](work/leaf-star-actual-norm-payment.md)：增长星图逐场整体范数替换也失败，但原实际单组件范数上界为 \((16/9)(1+8t)\tau_C\) 与 \((16/9)(25+32t)\tau_C\)，不依赖 \(N\)。原速率 \(q=2/(N+3)\) 与同一实际输出的边缘费用 \(E\delta^2\le qt\) 是支付机制。
+- [LME 完整独审](work/review-leaf-moving-entry-obstruction.md)及[作者接收](work/leaf-moving-entry-obstruction-author-acceptance.md)、[LSN 完整独审](work/review-leaf-star-actual-norm-payment-v2.md)及[作者接收](work/leaf-star-actual-norm-payment-author-acceptance.md)各形成一张新数学票；原冻结件不回写。
+- 这些是有限叶组件结论。整体 \(\tau_C\) 费用不自动变成原 current Gram 的 \(g(C,D)\) 支付；完整组件均值先求和再平方、moving 第四张量、原尺度一致相对上界仍待证。
+
 ### 第四十八批：原组件坐标凹性与实际梯度费用（2026-10-12）
 
 [报告](output/batch-48.md) · [报告核对](work/review-batch-48.md) · [来源](input/batch48-source.json) · [第 47 批收据](input/batch47-publication-receipt.json)。原三维全题仍 OPEN。

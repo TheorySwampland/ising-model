@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十八批，2026-10-12
+## 当前接续记录：第四十九批，2026-10-12
+
+[报告](output/batch-49.md) · [报告核对](work/review-batch-49.md) · [来源](input/batch49-source.json) · [第 48 批真实收据](input/batch48-publication-receipt.json)。原题仍 OPEN，unit 与完整原目标不变。
+
+[LME](work/leaf-moving-entry-obstruction.md)在三点路径保留全正原源与速率，证明初始为零的删除矩阵条目，在任意正时间的原实际移动平方平均中严格为正；两个严格小时间系数给出解析证书，逐条目支付路线失败。
+
+[LSN](work/leaf-star-actual-norm-payment.md)在增长星图的同一个原正权叶组件上，证明含原似然比的点态整体范数比值随图大小发散；但实际平均满足 \(E R_C^4\|\Delta_C\|^2\le(16/9)(1+8t)\tau_C\)、\(E R_C^4\|H_C\|^2\le(16/9)(25+32t)\tau_C\)，全部 \(N\ge1,t\ge0\)，常数不随图大小增长。
+
+原速率下 \(E\delta^2\le qt\) 支付增长的矩阵响应；完整原观察和似然因子保留。两份各一张完整独立非作者审查，作者及报告接收零额外票。单组件 \(\tau_C\) 支付没有消除原 \(g(C,D)\) 费用，也未闭合完整 \(Q_k\) 平均或原 moving 第四张量；星图不是固定三维立方图。
+
+## 历史接续记录：第四十八批，2026-10-12
 
 [报告](output/batch-48.md) · [报告核对](work/review-batch-48.md) · [来源](input/batch48-source.json) · [第 47 批真实收据](input/batch47-publication-receipt.json)。原题仍 OPEN，unit 与完整原目标不变。
 
