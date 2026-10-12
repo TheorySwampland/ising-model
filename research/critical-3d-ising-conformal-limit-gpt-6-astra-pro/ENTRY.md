@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P70 report](output/continuation-p70-original-leaf-flux-and-fifth-moment-control-2026-10-12.md), [P70 route record](work/p70-original-leaf-flux-and-fifth-moment-control.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P69](output/continuation-p69-original-pool-moments-and-five-edge-contraction-2026-10-12.md) and previous batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P71 report](output/continuation-p71-original-core-entropy-and-fifth-moment-prediction-2026-10-12.md), [P71 route record](work/p71-original-core-entropy-and-fifth-moment-prediction.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P70](output/continuation-p70-original-leaf-flux-and-fifth-moment-control-2026-10-12.md) and previous batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P71: original core entropy and fifth-moment prediction
+
+[PLCE](work/original-plane-leaf-core-conditional-entropy.md) pays the original selected conditional leaf entropy by m log(C_beta/m). Its exact fine-count identity retains the signed core-information difference. [PLCT](work/original-plane-core-count-tail-and-entropy-cutoff.md) pays both original conditional count tails and the numerator-only entropy cutoff O(V_p^-2), retaining a core of size at least (M-u_R)/A. The original core/count gap o(J_R) remains unpaid; all overflow, source/exterior factors and selected mass remain.
+
+[FQE](work/fifth-current-moment-and-all-real-quadratic-prediction.md) applies the paid original fifth moment through genuine unselected padding. The whole nonlinear alpha-squared energy and gate tail hold on every real scale for fixed finite q>5/3, with actual density cost and small-s condition. The actual finite-cap interpolation is paid for 5/3<q<=2; finite query-origin budgets allow a+3b<=1. Positive mass/response, normalized fee ratios, unrestricted full-space cost and P60.28 remain open.
+
+Three complete noncontributor reviews and actual author acceptances, each actor's reading scope, the FQE nonblocking locator note, raw historical states and actual P70 publication/Forum receipts are preserved in the [formation record](output/continuation-p71-original-core-entropy-and-fifth-moment-prediction-2026-10-12.json). The [bounded weighted-fee intake](work/p71-original-weighted-fee-source-intake.md) adds no theorem or review vote. Root adoption adds no extra vote. Continue original weighted positive response/capture or the sole signed core-information challenger. All O1-O5 remain open.
 
 ## P70: original leaf flux and fifth occupation moments
 
