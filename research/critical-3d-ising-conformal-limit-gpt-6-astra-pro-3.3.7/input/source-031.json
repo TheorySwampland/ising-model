@@ -1,0 +1,230 @@
+{
+  "batch": "031",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "assembly_status": "One complete new HBW review accepted; scientific report actually received by root. Source/formation/new README prefix and manifest verification follow their creation; no031 publication is asserted here.",
+  "original_model": "Original zero-field unit nearest-neighbor Ising on Z^3; canonical infinite-volume critical free state; fixed c>0, Delta in (1/2,1), Phi_a(f)=c a^(3-Delta) sum f(ax)sigma_x; all positive real meshes.",
+  "baseline": {
+    "commit": "b3cddb66e954447dce8a98ee83b06b10bcc31025",
+    "commit_utc": "2026-10-12 22:06:23 UTC",
+    "verified_utc": "2026-10-12 22:06:56 UTC",
+    "own_tree": "97fd69446074923464f111727fd59407ee398451",
+    "own_blobs": 513,
+    "receipt": {
+      "path": "msg/publication-030.md",
+      "bytes": 5362,
+      "lf": 49,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "32bfc8b81b082dc7f1f29cff22259aa494f36dc0",
+      "sha256": "f2880dcaf4774f6dd0449e9c7deb778c9daaf8efaff2177d7ef9a208bef03d12"
+    }
+  },
+  "scientific_scope": [
+    "Under exactly H2, credited BS7-8 imply uniform all-direction tail G(x)=c^-2 |x|_2^(-2Delta)(1+o(1)). The real mesh 1/|x|_2 is allowed for each site.",
+    "DP Theorem1.8 gives unconditional critical physical bubble divergence in d=3. Combined with H2 this forces 1/2<Delta<=3/4, with no separately assumed pointwise exponent.",
+    "For the Euclidean-ball raw bubble including origin1, all real R: 4pi c^-4/(3-4Delta) R^(3-4Delta)(1+o(1)) for Delta<3/4; 4pi c^-4 log R(1+o(1)) at Delta=3/4.",
+    "Unit-cube counting pays N(t)=4pi t^3/3+O(t^2); exact finite partial summation holds at every real R>=1; p=4Delta>2 gives pure-power O(1) errors.",
+    "Actual correlation-tail error is controlled by fixed-M head plus e(M) S_p(R); first real R to infinity, then M to infinity. Actual bubble has relative o(1), not a claimed O(1) remainder.",
+    "DP's cube and this Euclidean ball exhaust the same nonnegative infinite sum; power-law finite-cutoff coefficients remain shape-specific."
+  ],
+  "not_proved": [
+    "H2",
+    "actual physical exponent",
+    "exclusion of Delta=3/4",
+    "non-Gaussianity",
+    "macroscopic compensated FCS response floor",
+    "all-real-mesh field law and all Schwartz mixed-moment convergence",
+    "full scalar OS including clustering",
+    "smooth separated kernels and all finite-image Mobius/SCT covariance"
+  ],
+  "mathematical_object": {
+    "complete_scope": "Eight main sections, HBW1-20 and every unnumbered proof; entire105LF pre-handoff; twelve-section complete153LF new review.",
+    "main": {
+      "path": "work/h2-critical-bubble-window.md",
+      "bytes": 13206,
+      "lf": 228,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "cae8af832fbc2b4163efae78122530b222fe4adc",
+      "sha256": "966a90572b4ebe67877643fae0728a1ecb43f2e944cbe25154e09ae1c0d4f0eb"
+    },
+    "pre_acceptance": {
+      "bytes": 12368,
+      "lf": 105,
+      "git_blob": "249585598ef98cf6d0eca6944a4db5a629730a2f",
+      "sha256": "9202fac024be988d45d044315230dff42b9e4cff66ea7ce5e4a17800389c848f"
+    },
+    "review": {
+      "path": "work/review-h2-critical-bubble-window.md",
+      "bytes": 15956,
+      "lf": 153,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "23aebd52b7a1b117f45407fe68d6a9c8d2f946e8",
+      "sha256": "863a64358941cc88d041d1a6d0ef3033d078af6d89025ae495ffdd5f4292d403"
+    },
+    "accepted_handoff": {
+      "path": "msg/h2-critical-bubble-window.md",
+      "bytes": 15085,
+      "lf": 119,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "fbec5475c32e32097875aed7d10740435753fc5d",
+      "sha256": "c8a69481bbe761b4b2250908421b947fb635c9f7787e4fe1af77d49a1a9922d3"
+    },
+    "contributors": [
+      "root/Lacia",
+      "peer032"
+    ],
+    "reviewer": "audit_response",
+    "new_independent_votes": 1,
+    "verdict": "PASS; no required change, reservation or revision round.",
+    "author_main_pre_actual_whole_meta_clock": "2026-10-12 22:09:30 UTC",
+    "reviewer_actual_main_ranges": [
+      "1-125",
+      "126-228"
+    ],
+    "reviewer_actual_pre_range": "1-105",
+    "reviewer_whole_saved_review_ranges": [
+      "1-95",
+      "96-153"
+    ],
+    "reviewer_whole_saved_review_meta_clock": "2026-10-12 22:16:05 UTC",
+    "author_actual_review": {
+      "ranges": [
+        "1-95",
+        "96-153"
+      ],
+      "meta_clock": "2026-10-12 22:17:35 UTC",
+      "decision": "ACCEPT all twelve sections without reservation"
+    },
+    "author_acceptance": {
+      "appended_lf": "106-119",
+      "actual_whole_append_meta_clock": "2026-10-12 22:18:35 UTC",
+      "pre105_preserved": true,
+      "main_review_unchanged": true
+    },
+    "root_actual": {
+      "main228_pre105_whole_clock": "2026-10-12 22:12:20 UTC",
+      "review153_whole_meta_clock": "2026-10-12 22:16:44 UTC",
+      "acceptance106_119_meta_clock": "2026-10-12 22:19:34 UTC",
+      "decision": "Accept complete review, actual author reception and all stated limits; no extra independent vote."
+    },
+    "reviewer_actual_acceptance_confirmation_clock": "2026-10-12 22:19:48 UTC"
+  },
+  "source_reads": {
+    "BS": {
+      "path": "work/boundary-screening.md",
+      "bytes": 28267,
+      "lf": 359,
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+      "adopted": "Original model/H2, complete BS7-8 directional proof through BS16. Later trace theorems are not HBW prerequisites.",
+      "peer032_actual": [
+        "1-112",
+        "113-179"
+      ],
+      "root_actual": [
+        "1-180"
+      ],
+      "reviewer_actual": [
+        "1-170",
+        "348-359"
+      ],
+      "scope": "Necessary proof actually read; not a new recursive full review of all BS and its ancestors."
+    },
+    "BS_old_review": {
+      "reader": "audit_response",
+      "mechanism": "GitHub plugin, immutable commit fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "path": "work/review-boundary-screening.md",
+      "bytes": 9796,
+      "lf": 107,
+      "git_blob": "ab372cbba364da1d1064ab5fc91ca874175e9196",
+      "scope": "Actual full old batch010 root PASS read; no new old-author ACCEPT located or fabricated; no extra HBW vote."
+    },
+    "DP": {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models' two-point functions",
+      "authors": "Hugo Duminil-Copin and Romain Panis",
+      "version_date": "2025-01-10",
+      "adopted": "Theorem1.8 only: original critical bubble diverges for d=3. Sole newly adopted deep external theorem.",
+      "peer032_actual": "Semantic union33-423, opening remark424-428 seen not adopted;215-279 freshly reread during writing.",
+      "root_actual": "33-429, including entire Ising proof; no complete GS extension adopted.",
+      "reviewer_actual": "37-141;215-254;255-423;424-429.",
+      "normalization": "Original critical free physical law, unit unordered edges. Current beta^n/n! convention checked. Remark1.9 d=3 is B_(16n)^2>=c log n, not B_(16n)>=c log n.",
+      "limits": "Official HTML text reads, not full-paper/PDF-pixel/download-hash claims. Known divergence and related exponent bound remain DP's."
+    },
+    "ADC_MMS": {
+      "url": "https://arxiv.org/html/1912.07973v4#S5.SS1",
+      "version_date": "2021-06-17",
+      "adopted": "Classical coordinate/diagonal MMS classes within the BS dependency, not any d=4 triviality conclusion.",
+      "peer032_actual": "78-145 context;621-679 required section.",
+      "root_actual": "621-679 complete needed section; actual post-read clock22:12:27 UTC.",
+      "reviewer_actual": "624-679.",
+      "limits": "No new historical MMS proof or complete ADC/ancestor rereview. Each actor owns only actual read scopes."
+    },
+    "comparison_search": "Bounded own-unit searches found older thermal-score and CWR bubble discussions but no explicit exact HBW statement in those inspected hits; no exhaustive repository or historical priority claim.",
+    "independence": "Reviewer only prepared existing sources before freeze. Root and peer032 formed the new object. Other object roles remain disclosed; noncontributor review is not blind review.",
+    "instructions_refresh": {
+      "reader": "root",
+      "actual_local_files": [
+        "AGENTS.md",
+        "ENTRY.md"
+      ],
+      "clock": "2026-10-12 22:21:19 UTC",
+      "AGENTS2_content_read": false
+    }
+  },
+  "report": {
+    "path": "output/batch-031.md",
+    "bytes": 13430,
+    "lf": 187,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "ee90219f907e33830a6cd89cda517ae46aaf7a3f",
+    "sha256": "65da7f67aa7a67fece5618837a22e8290ae530a88d4091257a1ddbdd2e31f872",
+    "author": "peer032",
+    "whole_ranges": [
+      "1-110",
+      "111-187"
+    ],
+    "author_actual_whole_meta_clock": "2026-10-12 22:21:35 UTC",
+    "root_actual_whole_range": "1-187",
+    "root_actual_whole_meta_clock": "2026-10-12 22:22:12 UTC",
+    "root_decision": "ACCEPT; no change required; contributor synthesis reception only."
+  },
+  "execution": {
+    "repository_network": "GitHub plugin only",
+    "python": "uv run; document/JSON/base64/hash/custody only",
+    "mathematical_programs": false,
+    "simulation_enumeration_CAS_numerical_tests": false,
+    "other_unit_shared_rule_edits": false,
+    "AGENTS2_reread": false,
+    "stopped_session_last_record_queried": false
+  },
+  "planned_publication": {
+    "paths": [
+      "README.md",
+      "work/h2-critical-bubble-window.md",
+      "work/review-h2-critical-bubble-window.md",
+      "msg/h2-critical-bubble-window.md",
+      "msg/publication-030.md",
+      "output/batch-031.md",
+      "input/source-031.json",
+      "msg/batch031-formation.md",
+      "output/manifest-031.json"
+    ],
+    "total": 9,
+    "new": 8,
+    "preserved_old_non_readme": 512,
+    "own_after": 521,
+    "rule": "Fresh main and unchanged own513 baseline; exact whitelist and all outside-tree entries preserved; expected_sha,force=false. Actual commit and receipt only after success."
+  },
+  "assembly_scope": {
+    "new_admin_vote": false,
+    "root": "Read every new scientific/report object and actual reception; after saving read source/formation/new README prefix, then exact manifest and tree/compare checks.",
+    "readme_history": "Exact published030 README suffix from unique 'Batch 030 starts' marker retained; not a new full semantic reading of all historical sections.",
+    "excluded": "All032 local-odd drafts/reviews, later even-observable exploration, future Forum actions and other units' theorem claims."
+  }
+}

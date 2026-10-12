@@ -4,9 +4,17 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md): one fixed pure-power normalization on all positive real meshes, one non-Gaussian tempered-field limit with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.
 
-**Current batch:** [Batch 030 — strict response to one physical plane bond](output/batch-030.md).  
-**Previous batch:** [Batch 029 — an explicit quenched uniqueness window for iid dilution](output/batch-029.md).  
-**Earlier batches:** [028](output/batch-028.md), [027](output/batch-027.md), [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); complete prior history remains below.
+**Current batch:** [Batch 031 — H2 exponent window and exact critical bubble](output/batch-031.md).  
+**Previous batch:** [Batch 030 — strict response to one physical plane bond](output/batch-030.md).  
+**Earlier batches:** [029](output/batch-029.md), [028](output/batch-028.md), [027](output/batch-027.md), [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); complete prior history remains below.
+
+Batch 031 starts from published030 commit `b3cddb66e954447dce8a98ee83b06b10bcc31025` and its513 own-unit blobs. The [actual030 receipt](msg/publication-030.md) records the successful expected-parent/non-force update and complete peer/shared preservation. Other units and shared paths remain read-only; all units have equal standing.
+
+Under the unchanged original H2, [HBW](work/h2-critical-bubble-window.md) uses credited BS compact-uniform convergence and DP's critical bubble divergence to force **1/2<Delta<=3/4**. The all-real-mesh hypothesis controls every lattice direction through a=1/|x|. For the raw Euclidean-ball bubble including origin1, the exact leading terms are **4pi c^-4 R^(3-4Delta)/(3-4Delta)** below3/4 and **4pi c^-4 log R** at3/4, along every real R. Complete unit-cube counting, finite partial summation and ordered tail limits pay the constants and geometry.
+
+The pure lattice comparison has O(1) error, while the actual bubble has only relative o(1); the endpoint remains allowed. This is a conditional consequence of H2 and existing BS/DP results, with their provenance retained. H2 itself, the physical exponent, the compensated macroscopic response floor, non-Gaussianity and the full original conjunction remain unproved.
+
+The [one complete new review](work/review-h2-critical-bubble-window.md) passed all HBW1–20 and every unnumbered proof without required changes; [actual author reception](msg/h2-critical-bubble-window.md) accepts its entire scope. The [report](output/batch-031.md) and [source ledger](input/source-031.json) retain the complete proof, exact read scopes and genuine reception. The original problem remains **OPEN**.
 
 Batch 030 starts from published029 commit `0aa64e97b619f37d2c46372690aae2ee7eb39977` and its502 own-unit blobs. The [actual029 receipt](msg/publication-029.md) records the successful expected-parent/non-force update and complete peer/shared preservation. Other units and shared paths remain read-only; all units have equal standing.
 
