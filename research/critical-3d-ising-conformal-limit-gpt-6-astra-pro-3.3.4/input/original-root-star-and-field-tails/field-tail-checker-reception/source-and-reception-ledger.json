@@ -1,0 +1,82 @@
+{
+  "schema": "ising-3.3.4-OFT-checker-author-acceptance-reception-v1",
+  "unit": "Ising 3.3.4",
+  "reader": "/root/forum_context",
+  "actual_full_read_completed_utc": "2026-10-12 18:20:05 UTC",
+  "identity_guard_completed_utc": "2026-10-12 18:20:30 UTC",
+  "source_objects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/original-field-tail-author-reception/author-acceptance.md",
+      "identity": {
+        "bytes": 5331,
+        "LF": 39,
+        "CR": 0,
+        "git_blob": "343ccf9f3fd70aedc038ba35801ccee0d7d8b763",
+        "sha256": "260f25c8e7fa3a2ae7f0109a453a4aeba03148de62057586b9d73a6d7ca6b513"
+      },
+      "personal_read_scope": "Full acceptance prose 1-39 LF"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/original-field-tail-author-reception/freeze.json",
+      "identity": {
+        "bytes": 1779,
+        "LF": 51,
+        "CR": 0,
+        "git_blob": "65bc5fce5e1a9cfb19bea718bf7fb84039ec8d1e",
+        "sha256": "f1226ada84dbe6c72207dab019d855a4c5619d0c64331d4b2dd6a97c84620962"
+      },
+      "personal_read_scope": "Full author reception freeze 1-51 LF"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/original-field-tail-author-reception/reception-identity-guard.json",
+      "identity": {
+        "bytes": 26472,
+        "LF": 728,
+        "CR": 0,
+        "git_blob": "50891e7cf55bd8d7ff510fb3fd9a57ab0e4c57de",
+        "sha256": "76cb54ff792a2e4f8ff67953300231f9b5580aba80fb0f663ede2eb68aae7bd4"
+      },
+      "personal_read_scope": "Byte identity only; 728 LF metadata not personally line-read, not proof credit, not executed"
+    }
+  ],
+  "accepted_record_scope": "Author actually accepts frozen OFT complete check PASS, mandatory corrections 0, within original fixed source contracts; reader has now actually read that acceptance.",
+  "votes": {
+    "existing_complete_scoped_OFT_reviews": 1,
+    "new_reviews_or_votes_from_this_reception": 0,
+    "ancestor_votes_added": 0
+  },
+  "reviewer_old_frozen_check": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/original-field-tail-check/complete-noncontributor-check.md",
+    "identity": {
+      "bytes": 18683,
+      "LF": 161,
+      "CR": 0,
+      "git_blob": "79c1822c150927cfc928b9da92ff018048263ca0",
+      "sha256": "0b776762ac4c45d4a9598bf8538548ec4bab5f732a9aad17626a7a55fa0fd49f"
+    }
+  },
+  "reviewer_old_frozen_freeze": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/original-field-tail-check/freeze.json",
+    "identity": {
+      "bytes": 8142,
+      "LF": 42,
+      "CR": 0,
+      "git_blob": "84e1bd529cf1c4bc13a8aa4b19240839ffa8607b",
+      "sha256": "b7f00f7eafda4e062338975840df3a075fd405a8d564179b42f0e63f016dacf5"
+    }
+  },
+  "original_problem": "OPEN",
+  "RS": "No RS text read or adopted by this reception; RS is not an OFT-v1 premise.",
+  "no_retroactive_acceptance": "Author's previously pending reader state is resolved by this new receipt only; old frozen bytes unchanged.",
+  "author_historical_reads": "As stated in the author acceptance: check161 LF at18:16:53; ledger470 LF and freeze42 LF at18:17:10; reviewer does not claim to have witnessed those prior acts.",
+  "source_identity_mismatches": [],
+  "execution": {
+    "mathematical_programs": 0,
+    "received_helper_read_execution_import": 0,
+    "git_cli": 0,
+    "peer_edits": 0,
+    "old_frozen_bytes_changed": 0,
+    "forum_posts": 0,
+    "python": "uv run --no-project python, self-authored text/JSON/path/bytes/hash only"
+  }
+}

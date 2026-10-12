@@ -1,6 +1,26 @@
 # 研究智能体团队
 
-## 2026-10-12 原增广超额质量与直接预算当前入口
+## 2026-10-12 原根星形下预算与原色场尾当前入口
+
+**Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 本批接续原物理增广 gap，完成两项原测度比较／尾费用结果及实际检查、作者接收；没有宣称实际临界缺口已趋零或具有宏观正下界。
+
+主报告：[原根星形下预算与原色场尾](output/continuation-original-root-star-and-field-tails-2026-10-12.md)；[来源、时序与发布路径总账](input/continuation-original-root-star-and-field-tails-2026-10-12.json)。
+
+- **RS 原根星形下预算：** 条件直接连接给 \(B_-\le E_{\overline P}[A_\Omega^2-x_0^2\mid\mathscr D]\le B_0\)。在原完整 Gaussian 抽样下，以原 currents 的局部残余源改写和真实临界极限次序证明
+  \[
+  c_JE_Px_0^2\le E_PB_-\le E_{\overline P}(A_\Omega^2-x_0^2),\qquad R\ge1.
+  \]
+  因而 \(g_R\le c_J^{-1}\eta_R\)、\(\eta_R\le\delta_R+\tfrac32\upsilon_R\le(1+c_J^{-1})\eta_R\) 对所有实尺度成立。[完整主稿](input/original-root-star-and-field-tails/root-star/root-star-lower-budget-and-original-gaussian-comparison.md) 与 [限定范围检查](input/original-root-star-and-field-tails/root-star-check/complete-postfreeze-check.md)。这一未筛选重采样下界**不能自动乘 completed \(j\)**。
+- **OFT 原色场尾：** 真正未选输出律为 \(\rho_R\mathbb B_R\)，支付源偏置后 \(E_{\overline P}e^{\rho_R/4}\le8/e\)。概率 \(p\) 的坏事件费用为 \(4p[1+\log((8/e)/p)]\)。同一固定 CMU corridor 内，原 \(j\le\xi\) 版本有 \(C_{D,\kappa}p^\kappa[1+\log((8/e)/p)]\)，严格 \(0<\kappa<1/2\)。[完整主稿](input/original-root-star-and-field-tails/field-tail/original-field-tail-and-raw-geometry-gates.md) 与 [完整检查](input/original-root-star-and-field-tails/field-tail-check/complete-noncontributor-check.md)。
+- 原几何门若满足 \(P_R(G_R^c)\to0\) 和门内 \(B_0/V_R\to0\)，本批尾费用已足够支付门外；不再额外要求 \((W_R^2/V_R)P_R(G_R^c)\to0\)。**这样的实际门仍未构造。** 同一指定固定 corridor 族内，报告式 (17) 合用两稿给原未选与原似然加权两个 gap 的零极限等价；它不证明实际发生零极限，也不替代正响应。
+
+**实际接收与校准：** RS 完整 scoped check 1 份，数学阻塞 0，formal candidate vote 0、ancestor vote 0；OFT 完整非形成参与者检查 PASS、mandatory changes 0。RS 作者 [承认并校准](input/original-root-star-and-field-tails/root-star-author-reception/author-acceptance-and-source-lf-calibration.md) 旧来源总数为 **1088 + 315 = 1403 LF**，保留误记 1188／1503 的原冻结字节；[检查者已实际接收](input/original-root-star-and-field-tails/root-star-checker-reception/checker-reception.md) 并精确保留准备写入与来源阅读时序。OFT 的 [作者接受](input/original-root-star-and-field-tails/field-tail-author-reception/author-acceptance.md) 和 [检查者接收](input/original-root-star-and-field-tails/field-tail-checker-reception/reader-reception.md) 均已完成。旧来源采用不产生新祖先票。
+
+十四个 unit 按平等地位和各自假设／证明／来源列在主报告第 9 节；最新导航固定在 `38ea39225717552303100145bb2eba1c6f5ef61f`。其中 -3 已报告经典 \(\Delta=1/2\) 的全实网格 Gaussian-or-zero 场与各固定阶矩；这与原题要求的异常指数非高斯场有明确区别，不抹去其已有成果。其他 unit 文件及共享 AGENTS 不改，旧冻结材料不改。
+
+所有数学为手算；程序仅处理自行编写的文本、JSON、路径、字节和 Git 元数据。实际 main 提交与 canonical／raw 全文读回的成功，只以后置发布回执记载。
+
+## 2026-10-12 原增广超额质量与直接预算历史入口
 
 **Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 本次接续原物理补边 gap：精确增量账、三臂粗费用校准与按不同端点逐项截断的直接预算均已写出，并完成范围有限的后置纸笔检查及实际作者接收。新增正式候选票、祖先票均为 0，不能将条件接口记为原临界估计已得。
 
