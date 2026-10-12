@@ -1,0 +1,23 @@
+# Complete independent review request: LTS-v1
+
+Please freeze your actual independent old-source preparation before receiving this entire candidate. This request is for the full manuscript, every LTS1–29 formula and every unnumbered proof, not selected lemmas or a review of the old review votes. No verdict is prespecified. The sole new-proof author is `/root/main_frontier_audit`; root supplied topic/scope coordination, not a proof. The original problem remains OPEN.
+
+1. **Original joint and source law — LTS1–5.** Check the finite loopless ferromagnetic setup, both independent original replicas, exact source normalization and diagonal ordered marks, the original coin parameter, complete components, and the three different conditioning fields. Verify the actual full-field and physical densities, factorial/fourth-moment scope and every variance projection direction.
+
+2. **Local estimator — LTS6–8.** Check arbitrary deterministic real finite-edge coefficients, all four spin-edge sign cases, conditional independence, the coefficient 4 and uniqueness within the stated three-state local class. Exclude any inference of optimality among arbitrary nonlocal statistics or data-dependent coefficients.
+
+3. **Exact likelihood and score — LTS9–12.** Derive the full-joint Radon–Nikodym density with its precise normalization and finite product. Check ineligible edges, positivity of perturbed couplings, physical/full-colored/q marginal scores, and the fixed-q conditional likelihood division. Verify that the local derivative fixes the source, and that the critical local-tilt proof requires no new perturbed current or random-domain free-state theorem.
+
+4. **Noise, covariance and full variance — LTS13–16.** Check every constant in the conditional coin variance, replica agreement probability, energy covariance and source response. Verify nonzero denominators and zero-coefficient conventions. Keep Fisher information restricted to the stated local family and the response restricted to the actual unselected colored output.
+
+5. **Conditioned gap and matrix witnesses — LTS17–20.** Check the actual all-q projection, both covariance subtractions, denominator and positive-part direction. Independently verify matrix positivity, the conditional covariance comparison, degeneracies and the optimality claim only within the stated finite deterministic linear class.
+
+6. **Physical-density transfer — LTS21–24.** Check that hη is the original hidden-mark physical marginal, not the square tilt. Prove the projection-loss identity and its exact noise factor, the two lower-bound directions and the τ=0 case. Check the signed-response qualification, factorial moment transfer and the total-variation convention and constant 32.
+
+7. **Nearest-neighbor payment — LTS25–26.** Check the original homogeneous critical model, the fixed positive coin constant, deterministic bounded coefficients, all endpoints in the spatial window, edge counting and the precise O(R³) budget. Do not infer a thermal covariance or energy-variance lower bound from bounded degree alone.
+
+8. **Quantitative family implications — LTS27–29.** Check the same unbounded real-R family, every liminf/limit, all constants, zero cases and the distinction between the full-field and stronger physical-density interfaces. Verify that the required thermal ratio and noise/energy separation are genuinely additional unproved hypotheses, not an invocation of qualitative CLT or pointwise susceptibility positivity.
+
+9. **Complete critical passage and observation scope — Sections 7–8.** Review the actual inherited complete raw/FK constructions before summable-source restoration, fixed-R boundedness and all order-of-limits claims. Check separately the direct finite-local-likelihood proof. No unrestricted connection is to be passed from cylinder convergence alone, and no growing-R tail rate is supplied by fixed-root nonpercolation. No full physical energy statistic, all-q centering, or complete colored statistic is silently supplied to the terminal Gaussian observer; j and both priors remain correlated in selected experiments.
+
+10. **Entire source, role and execution packet.** Read the complete current manuscript/request/contribution/execution records and every actual source contract needed for the proof, using your own prior complete reading only at exact identities. Check all prefrozen author clarifications, the ACW pause/resume history and distinct old reviewer/current-author roles, source-level versus primary reading, explicit metadata scope and any failures/recoveries. Do not execute/import/source a received helper. Report real required changes, blockers and limitations; do not count author self-checks, root intake or old scoped verdicts as an independent LTS vote.

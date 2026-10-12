@@ -1,0 +1,12 @@
+{
+  "actor": "/root",
+  "stage": "LTS review reception",
+  "scope": "Root metadata schema failure; no review or author bytes changed; no output verification artifact written",
+  "result": {
+    "chunk_id": "9ca74d",
+    "wall_time_seconds": 0.006601821,
+    "exit_code": 1,
+    "original_token_count": 187,
+    "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/lts-root-intake/verify-review-metadata.py\", line 160, in <module>\n    main()\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/lts-root-intake/verify-review-metadata.py\", line 110, in main\n    member_guard(x['member'])\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/lts-root-intake/verify-review-metadata.py\", line 69, in member_guard\n    rows = records(read(authority))\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/lts-root-intake/verify-review-metadata.py\", line 45, in records\n    return d['bound_files']\n           ~^^^^^^^^^^^^^^^\nKeyError: 'bound_files'\n"
+  }
+}

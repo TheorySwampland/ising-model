@@ -2,6 +2,10 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## LTS 接续：局部热得分与原始着色方差缺口
+
+完整接收LTS275 LF、29式、全部未编号证明、完整独审及作者接受。有限局部Radon–Nikodym得分、精确4Q噪声和物理投影损失均保留；确定线性类的矩阵优化不扩张到所有观察。实际近邻Q=O(R³)已证，同族正热响应与噪声比消失仍为条件。单票PASS、0候选修补；原题OPEN。[报告](continuation-local-thermal-scores-and-original-colored-variance-gap-2026-10-12.md) · [完整包](../input/local-thermal-scores-and-original-colored-variance-gap/index.md)。
+
 ## QPF 接续：原始 q 前缀反馈与完整终末池响应定位
 
 已完整接收QPF371 LF、33式、全部证明、完整独审及作者接受。原始两先验、真实整数completion、原池及物理Gaussian观察者保持；非负平均分解与两次截断给出实际B、池范数及m归一化成本。终端无穷标记不变成有限记录，正响应与native surplus仍待证明。单票PASS、0候选证明修补；原题OPEN。[报告](continuation-actual-q-prefix-feedback-and-whole-pool-localization-2026-10-12.md) · [完整包](../input/actual-q-prefix-feedback-and-whole-pool-localization/index.md)。

@@ -1,0 +1,716 @@
+{
+  "compiled_utc": "2026-10-12T11:42:28.683420+00:00",
+  "reviewer": "/root/selected_spin_route",
+  "candidate_main": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/lts-review/candidate/local-thermal-scores-and-the-original-colored-variance-gap.md",
+    "bytes": 20706,
+    "LF": 275,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27",
+    "git_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765"
+  },
+  "candidate_request": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/lts-review/candidate/complete-independent-review-request.md",
+    "bytes": 4798,
+    "LF": 23,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "c07f2a771dd01a6a697b1a2f8c540fe7f0a87212910d2a13fa9b0684475abc51",
+    "git_blob": "b7a3856fd23f35d2f1e2120306fc561cab06d147"
+  },
+  "reviewer_notes": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/lts-review/review-coverage-notes.json",
+    "bytes": 11740,
+    "LF": 77,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "cb2d7ec24dcc231b5b548f029311564cc5f5b9f1cc1693d0bfbca3a55e8ed968",
+    "git_blob": "00b6c1ca69a6d6c6370b0977ccc71c1893ffbd93"
+  },
+  "formulas": [
+    {
+      "tag": "LTS1",
+      "tag_LF": 16,
+      "display_LF": [
+        12,
+        17
+      ],
+      "exact_display": "\\[\n M_i=\\sum_z w_z\\sigma_z^i,\\quad V=E_\\mu M_w^2>0,\\quad\n \\delta=\\frac{3V^2-E_\\mu M_w^4}{2V^2},\\quad\n \\mathcal H_w=\\frac{M_1^2+M_2^2}{2V}.\n \\tag{LTS1}\n\\]",
+      "reviewer_analytic_check": "Original finite zero-field model, nonnegative nonzero source, positive V and original fourth deficit; H uses two independent original replicas with normalization 2V.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS2",
+      "tag_LF": 23,
+      "display_LF": [
+        19,
+        24
+      ],
+      "exact_display": "\\[\n p_e=1-e^{-4J_e},\\qquad\n I_e=1_{\\{\\sigma_u^1=\\sigma_v^1,\\ \\sigma_u^2=\\sigma_v^2\\}},\\qquad\n P_B(\\omega_e=1\\mid\\sigma^1,\\sigma^2)=p_eI_e.\n \\tag{LTS2}\n\\]",
+      "reviewer_analytic_check": "The original base agreement coin is 1-exp(-4J), not the current augmentation coin; eligibility requires both replica edges to agree and the coins are conditionally independent given both spins.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS3",
+      "tag_LF": 32,
+      "display_LF": [
+        28,
+        33
+      ],
+      "exact_display": "\\[\n \\rho_w=\\frac{\\sum_DW_D^2}{V}=E_B[\\mathcal H_w\\mid\\mathscr G],\\quad\n m_w=E_B[\\rho_w\\mid\\mathscr Q]=E_B[\\mathcal H_w\\mid\\mathscr Q],\\quad\n h_w=E_B[\\rho_w\\mid\\mathscr S].\n \\tag{LTS3}\n\\]",
+      "reviewer_analytic_check": "Complete-component first-spin coloring gives rho=E(H|G); Q lies in G and S, so the two towers for m hold. h=E(rho|S) is the actual physical density and is not identified with H.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS4",
+      "tag_LF": 39,
+      "display_LF": [
+        35,
+        40
+      ],
+      "exact_display": "\\[\n v=\\operatorname{Var}_B\\rho_w,\\quad\n a=\\operatorname{Var}_Bm_w,\\quad\n v_{\\rm spin}=\\operatorname{Var}_\\eta h_w.\n \\tag{LTS4}\n\\]",
+      "reviewer_analytic_check": "All three variances are under their actual base/marginal laws; the formal manuscript corrects the historical single-spin variance notation for m.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS5",
+      "tag_LF": 46,
+      "display_LF": [
+        42,
+        47
+      ],
+      "exact_display": "\\[\n E_B\\rho_w=1,\\quad E_B\\rho_w^k\\le k!\\ (k\\ge1),\\quad\n E_B\\rho_w^2\\le2-\\delta,\\quad\n 0\\le a\\le v_{\\rm spin}\\le v\\le1-\\delta\\le1.\n \\tag{LTS5}\n\\]",
+      "reviewer_analytic_check": "The paid full-field factorial budget and E H^2=2-delta give the rho ceiling; E(h|Q)=m and conditional Jensen give every projection direction. No smaller-field ceiling is lifted to a larger field.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS6",
+      "tag_LF": 61,
+      "display_LF": [
+        55,
+        62
+      ],
+      "exact_display": "\\[\n E_c(\\sigma)=\\sum_e c_e\\sigma_u\\sigma_v,\\quad\n L_c=E_c(\\sigma^1)+E_c(\\sigma^2),\\quad\n g_e=E_\\mu\\sigma_u\\sigma_v,\\quad\n \\tau_c=\\operatorname{Var}_\\mu E_c,\\quad\n D_c=\\frac{\\operatorname{Cov}_\\mu(M_w^2,E_c)}{V}.\n \\tag{LTS6}\n\\]",
+      "reviewer_analytic_check": "Finite deterministic real coefficients define a bounded local energy. Tau is its single-spin variance; D is the original covariance divided by the fixed original V.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS7",
+      "tag_LF": 67,
+      "display_LF": [
+        64,
+        68
+      ],
+      "exact_display": "\\[\n T_c=\\sum_e c_e\\left\\{\\frac{4\\omega_e}{p_e}\n                  -2\\,1_{\\{q_u=q_v\\}}\\right\\}.\n \\tag{LTS7}\n\\]",
+      "reviewer_analytic_check": "The actual three-state agreement/open estimator has values 0, -2 and 4/p-2. Looplessness and finite energy make the stated local uniqueness legitimate.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS8",
+      "tag_LF": 74,
+      "display_LF": [
+        70,
+        75
+      ],
+      "exact_display": "\\[\n 4I_e-2\\,1_{\\{q_u=q_v\\}}=s_e+t_e,\n \\qquad E_B[T_c\\mid\\mathscr S]=L_c,\n \\qquad E_BT_c=2E_\\mu E_c.\n \\tag{LTS8}\n\\]",
+      "reviewer_analytic_check": "The four sign pairs give 4I-2A=s+t; conditional coin expectation then gives L, with its original two-replica mean. No nonlocal optimum is inferred.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS9",
+      "tag_LF": 82,
+      "display_LF": [
+        79,
+        83
+      ],
+      "exact_display": "\\[\n \\mu_t(d\\sigma)=Z_c(t)^{-1}e^{tE_c(\\sigma)}\\mu(d\\sigma),\\quad\n Z_c(t)=E_\\mu e^{tE_c},\\quad p_e(t)=1-e^{-4(J_e+tc_e)}.\n \\tag{LTS9}\n\\]",
+      "reviewer_analytic_check": "A finite-support bounded tilt is normalized by the actual one-spin Z_c(t). A small two-sided t interval preserves positive couplings; the source is fixed.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS10",
+      "tag_LF": 90,
+      "display_LF": [
+        85,
+        91
+      ],
+      "exact_display": "\\[\n \\frac{dB_t}{dB}\n =Z_c(t)^{-2}\\prod_{e:\\,c_e\\ne0}\n \\exp\\{-2tc_e1_{\\{q_u=q_v\\}}\\}\n \\left\\{\\frac{e^{4(J_e+tc_e)}-1}{e^{4J_e}-1}\\right\\}^{\\omega_e}.\n \\tag{LTS10}\n\\]",
+      "reviewer_analytic_check": "Multiply the two spin tilt factors and the finite conditional Bernoulli likelihoods. The I terms cancel, the open factor is the displayed exponential ratio, and two independent spin normalizations give Z_c(t)^(-2). Ineligible edges remain closed under both laws.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS11",
+      "tag_LF": 98,
+      "display_LF": [
+        95,
+        99
+      ],
+      "exact_display": "\\[\n \\left.\\partial_t\\log\\frac{dB_t}{dB}\\right|_0\n =T_c-2E_\\mu E_c.\n \\tag{LTS11}\n\\]",
+      "reviewer_analytic_check": "The local logarithmic derivative is 4 omega/p minus 2A, and normalization subtracts twice the original energy mean. The density is G-measurable, so this is also the colored-field score.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS12",
+      "tag_LF": 105,
+      "display_LF": [
+        103,
+        106
+      ],
+      "exact_display": "\\[\n D_c=\\left.\\partial_t\\log E_{\\mu_t}M_w^2\\right|_0.\n \\tag{LTS12}\n\\]",
+      "reviewer_analytic_check": "At fixed R, w and c, bounded tilt differentiation gives Cov(M^2,E_c)/V as the derivative of log E_mu_t M^2. No moving rho normalization is differentiated.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS13",
+      "tag_LF": 115,
+      "display_LF": [
+        112,
+        116
+      ],
+      "exact_display": "\\[\n Q_c=\\sum_e c_e^2\\frac{1-p_e}{p_e}(1+g_e)^2,\n \\qquad N_c=T_c-L_c.\n \\tag{LTS13}\n\\]",
+      "reviewer_analytic_check": "Q is the deterministic conditional-coin budget with the original p and squared one-replica agreement mean; N=T-L has zero conditional physical mean.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS14",
+      "tag_LF": 122,
+      "display_LF": [
+        118,
+        123
+      ],
+      "exact_display": "\\[\n E[N_c\\mid\\mathscr S]=0,\\quad E_BN_c^2=4Q_c,\\quad\n \\operatorname{Var}_BL_c=2\\tau_c,\\quad\n \\operatorname{Var}_BT_c=2\\tau_c+4Q_c.\n \\tag{LTS14}\n\\]",
+      "reviewer_analytic_check": "Conditional variance contributes 16 c^2(1-p)I/p; replica independence supplies E I=(1+g)^2/4. Thus E N^2=4Q and Var T=2tau+4Q. Only conditional coin independence and orthogonality are used.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS15",
+      "tag_LF": 131,
+      "display_LF": [
+        127,
+        132
+      ],
+      "exact_display": "\\[\n \\operatorname{Cov}_B(\\rho_w,T_c)\n =\\operatorname{Cov}_B(\\mathcal H_w,T_c)\n =\\operatorname{Cov}_B(\\mathcal H_w,L_c)=D_c.\n \\tag{LTS15}\n\\]",
+      "reviewer_analytic_check": "T is G-measurable, H is S-measurable and E(T|S)=L. The two diagonal replica covariances contribute exactly D and the cross terms vanish.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS16",
+      "tag_LF": 136,
+      "display_LF": [
+        134,
+        137
+      ],
+      "exact_display": "\\[\n \\boxed{\\quad v\\ge\\frac{D_c^2}{2\\tau_c+4Q_c}.\\quad}\n \\tag{LTS16}\n\\]",
+      "reviewer_analytic_check": "Cauchy on B with the exact variance denominator gives the full-field witness. Nonzero c gives Q>0; the zero-coefficient quotient is assigned zero. The associated source response is unselected.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS17",
+      "tag_LF": 152,
+      "display_LF": [
+        145,
+        153
+      ],
+      "exact_display": "\\[\n \\begin{split}\n \\operatorname{Var}_B(T_c-u_c)&=2\\tau_c+4Q_c-\\operatorname{Var}_Bu_c,\\\\\n \\operatorname{Cov}_B(\\rho_w-m_w,T_c-u_c)\n &=D_c-\\operatorname{Cov}_B(m_w,u_c),\\qquad\n \\operatorname{Var}_Bu_c\\le2\\tau_c.\n \\end{split}\n \\tag{LTS17}\n\\]",
+      "reviewer_analytic_check": "Projection onto all q subtracts Var u from the score variance and exactly one Cov(m,u) from the covariance after both cross terms are combined. Var u is at most 2tau.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS18",
+      "tag_LF": 160,
+      "display_LF": [
+        155,
+        161
+      ],
+      "exact_display": "\\[\n \\boxed{\\quad v-a\\ge\n \\frac{\\{D_c-\\operatorname{Cov}_B(m_w,u_c)\\}^2}\n {2\\tau_c+4Q_c-\\operatorname{Var}_Bu_c}.\n \\quad}\n \\tag{LTS18}\n\\]",
+      "reviewer_analytic_check": "Cauchy on the Q-orthogonal residual fields gives the exact gap witness; its denominator remains at least 4Q. The covariance correction is retained.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS19",
+      "tag_LF": 167,
+      "display_LF": [
+        163,
+        168
+      ],
+      "exact_display": "\\[\n v-a\\ge\n \\frac{\\bigl(|D_c|-\\sqrt{2a\\tau_c}\\bigr)_+^2}\n {2\\tau_c+4Q_c}.\n \\tag{LTS19}\n\\]",
+      "reviewer_analytic_check": "Bound the correction by sqrt(2 a tau), use the reverse triangle inequality with absolute D and positive part, then enlarge the positive denominator. This weakens the lower bound in the correct direction.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS20",
+      "tag_LF": 175,
+      "display_LF": [
+        172,
+        176
+      ],
+      "exact_display": "\\[\n v\\ge z^{\\mathsf T}C^{-1}z,\\qquad\n v-a\\ge(z-b)^{\\mathsf T}(C-K_q)^{-1}(z-b).\n \\tag{LTS20}\n\\]",
+      "reviewer_analytic_check": "K is positive semidefinite, each r_e is positive, and conditional projection gives K_q<=2K. Both inverse matrices are therefore positive definite even if K is singular; inverse-covariance substitution is optimal only in the stated finite deterministic linear class.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS21",
+      "tag_LF": 186,
+      "display_LF": [
+        182,
+        187
+      ],
+      "exact_display": "\\[\n \\Delta_c^{\\rm spin}\n =E_{h_w\\eta}L_c-E_\\eta L_c\n =\\operatorname{Cov}_\\eta(h_w,L_c).\n \\tag{LTS21}\n\\]",
+      "reviewer_analytic_check": "The response is under the actual hidden-mark physical density h eta. Since L is S-measurable its covariance with h equals its covariance with rho.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS22",
+      "tag_LF": 194,
+      "display_LF": [
+        189,
+        195
+      ],
+      "exact_display": "\\[\n D_c-\\Delta_c^{\\rm spin}\n =\\operatorname{Cov}_B(\\rho_w-h_w,N_c),\\qquad\n \\left|D_c-\\Delta_c^{\\rm spin}\\right|\n \\le2\\sqrt{Q_c(v-v_{\\rm spin})}.\n \\tag{LTS22}\n\\]",
+      "reviewer_analytic_check": "D-Delta is Cov(rho-h,N) because N has zero S-conditional mean. Orthogonal projection gives variance v-v_spin and the exact noise variance 4Q, hence the factor 2.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS23",
+      "tag_LF": 203,
+      "display_LF": [
+        197,
+        204
+      ],
+      "exact_display": "\\[\n \\boxed{\\quad\n v_{\\rm spin}\\ge\n \\frac{\\bigl(|D_c|-2\\sqrt{Q_c(1-\\delta)}\\bigr)_+^2}{2\\tau_c}\n \\ge\\frac{\\bigl(|D_c|-2\\sqrt{Q_c}\\bigr)_+^2}{2\\tau_c}.\n \\quad}\n \\tag{LTS23}\n\\]",
+      "reviewer_analytic_check": "Use v-v_spin<=1-delta, reverse triangle and physical-field Cauchy with variance 2tau. Replacing 1-delta by 1 weakens the lower bound. Tau=0 is separately handled and no division is performed.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS24",
+      "tag_LF": 212,
+      "display_LF": [
+        208,
+        213
+      ],
+      "exact_display": "\\[\n \\|h_w\\eta-\\eta\\|_{\\rm TV}\\ge\\frac{v_{\\rm spin}^2}{32},\n \\qquad\n \\|\\rho_wB-B\\|_{\\rm TV}\\ge\\frac{v^2}{32}.\n \\tag{LTS24}\n\\]",
+      "reviewer_analytic_check": "Jensen transfers factorial ceilings to h; E(h+1)^3<=16. Cauchy on centered absolute powers and TV=half L1 give the constant 32 for both actual densities.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS25",
+      "tag_LF": 224,
+      "display_LF": [
+        219,
+        225
+      ],
+      "exact_display": "\\[\n p_*=1-e^{-4\\beta_c}\\in(0,1),\\quad\n g_*=E_{\\mu_{\\beta_c}}\\sigma_0\\sigma_{e_1},\\quad\n q_*=(1-p_*)(1+g_*)^2/p_*,\\quad\n Q_{c_R}=q_*\\sum_e c_{R,e}^2.\n \\tag{LTS25}\n\\]",
+      "reviewer_analytic_check": "Original critical lattice symmetry gives fixed p_* and g_*. Q is exactly q_* times the deterministic sum of squared edge coefficients, without changing couplings or source profile.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS26",
+      "tag_LF": 229,
+      "display_LF": [
+        227,
+        230
+      ],
+      "exact_display": "\\[\n Q_{c_R}\\le3q_*C^2(2\\lceil AR\\rceil+1)^3=O(R^3).\n \\tag{LTS26}\n\\]",
+      "reviewer_analytic_check": "All endpoints lie in the specified cube; each unoriented edge is counted once, giving at most three edges per vertex. Fixed A,C yield only the volume-order noise budget, also valid for C=0.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS27",
+      "tag_LF": 236,
+      "display_LF": [
+        234,
+        237
+      ],
+      "exact_display": "\\[\n \\liminf_R\\frac{D_{c_R}^2}{2\\tau_{c_R}+4Q_{c_R}}>0,\n \\tag{LTS27}\n\\]",
+      "reviewer_analytic_check": "A positive normalized thermal ratio on one specified real-R family is an additional hypothesis. LTS16 then gives the variance floor; under a_R->0 the normalized gap correction is at most sqrt(a_R).",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS28",
+      "tag_LF": 244,
+      "display_LF": [
+        241,
+        245
+      ],
+      "exact_display": "\\[\n \\liminf_R\\frac{|D_{c_R}|}{\\sqrt{2\\tau_{c_R}}}=d_*>0,\n \\qquad Q_{c_R}/\\tau_{c_R}\\longrightarrow0.\n \\tag{LTS28}\n\\]",
+      "reviewer_analytic_check": "Both the positive thermal ratio and Q/tau->0 are explicitly unproved hypotheses on the same family, with tau>0. Neither is supplied by degree counting or pointwise positivity.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    },
+    {
+      "tag": "LTS29",
+      "tag_LF": 251,
+      "display_LF": [
+        247,
+        252
+      ],
+      "exact_display": "\\[\n \\liminf_R v_{{\\rm spin},R}\\ge d_*^2,\\quad\n \\frac{|D_{c_R}-\\Delta_{c_R}^{\\rm spin}|}{\\sqrt{2\\tau_{c_R}}}\\longrightarrow0,\n \\quad\\liminf_R\\|h_{w_R}\\eta-\\eta\\|_{\\rm TV}\\ge d_*^4/32.\n \\tag{LTS29}\n\\]",
+      "reviewer_analytic_check": "The normalized physical-transfer error is at most sqrt(2Q/tau), so the physical variance and TV floors have constants d_*^2 and d_*^4/32. The original variance ceiling forces d_*<=1 under these hypotheses. All limits are after fixed-R identities.",
+      "status": "Analytically verified in the complete scoped review; no independent per-formula vote"
+    }
+  ],
+  "continuous_main_sections": [
+    {
+      "section": 0,
+      "main_LF": [
+        1,
+        8
+      ],
+      "heading": "# Local thermal scores and the original colored-variance gap",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Title and introduction: original problem stays open; new results are conditional local-score/noise interfaces and no independent verdict was claimed by the author."
+    },
+    {
+      "section": 1,
+      "main_LF": [
+        9,
+        51
+      ],
+      "heading": "## 1. The same base, output density and three fields",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Section1: finite model, exact base/physical marginals, complete components, three fields, every source-density/moment/projection direction, repeated marks and the unselected second-prior marginal are checked."
+    },
+    {
+      "section": 2,
+      "main_LF": [
+        52,
+        108
+      ],
+      "heading": "## 2. An exact local score and its thermal meaning",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Section2: deterministic local energy, all four sign cases and restricted uniqueness, finite tilt, full likelihood cancellation, full/physical/q/conditional scores, uniform conditional Taylor justification and fixed-source derivative are checked."
+    },
+    {
+      "section": 3,
+      "main_LF": [
+        109,
+        141
+      ],
+      "heading": "## 3. Exact local coin noise and the complete variance witness",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Section3: independent coin and replica variance factors, Fisher scope, exact thermal pairing, scalar Cauchy, denominator positivity/zero convention and the precise unselected source response are checked."
+    },
+    {
+      "section": 4,
+      "main_LF": [
+        142,
+        178
+      ],
+      "heading": "## 4. The specific gap after conditioning on all q",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Section4: all-q orthogonal covariance and variance, retained correction, reverse-triangle/denominator direction, local versus globally centered information, finite matrix positivity and restricted Rayleigh optimum are checked."
+    },
+    {
+      "section": 5,
+      "main_LF": [
+        179,
+        215
+      ],
+      "heading": "## 5. Transfer to the actual unselected physical source density",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Section5: actual physical density, projection-loss error, tau-positive and tau-zero cases, signed-response qualification, factorial transfer and both TV bounds are checked."
+    },
+    {
+      "section": 6,
+      "main_LF": [
+        216,
+        256
+      ],
+      "heading": "## 6. What the actual nearest-neighbor geometry pays",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Section6: original homogeneous critical constants, bounded deterministic spatial support, edge count, explicit unpaid thermal inputs, same-real-family implications, d_* ceiling and the sufficient super-volume energy condition are checked."
+    },
+    {
+      "section": 7,
+      "main_LF": [
+        257,
+        266
+      ],
+      "heading": "## 7. Critical construction and exact limits",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Section7: existing complete critical raw/FK law before summable source restoration, direct bounded local likelihood, fixed R before t derivative or R limits, no threshold/stop interchange and no growing-root rate claim are checked."
+    },
+    {
+      "section": 8,
+      "main_LF": [
+        267,
+        275
+      ],
+      "heading": "## 8. Credit, actual observability and the remaining gap",
+      "complete_current_text_read": true,
+      "all_unnumbered_text_included": true,
+      "reviewer_analytic_check": "Section8: source credit, standard methods, full-colored/physical versus terminal Gaussian information, replica parity, unreplaced completed j/two-prior correlations, bounded root-overlap report and remaining open problem are checked."
+    }
+  ],
+  "unnumbered_proof_checks": [
+    {
+      "section": 1,
+      "topic": "Repeated and zero-correlation ordered marks; independent second prior integrates out only for the unselected marginal.",
+      "containing_complete_section_LF": [
+        9,
+        51
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 1,
+      "topic": "G and S share Q but are not assumed nested; h is not H; full-field rather than coloring-only moment proof.",
+      "containing_complete_section_LF": [
+        9,
+        51
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 2,
+      "topic": "All four spin-edge sign cases and the three-state uniqueness claim, with finite-energy and loopless assumptions.",
+      "containing_complete_section_LF": [
+        52,
+        108
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 2,
+      "topic": "Eligible/ineligible Bernoulli likelihood cancellation, finite product and bounded positive normalizations.",
+      "containing_complete_section_LF": [
+        52,
+        108
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 2,
+      "topic": "Physical/q/fixed-q scores, common full-measure conditional derivative via uniform Taylor remainder, fixed original rho and V.",
+      "containing_complete_section_LF": [
+        52,
+        108
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 3,
+      "topic": "Conditional coin independence versus replica independence, exact 4Q noise, orthogonality rather than unconditional independence.",
+      "containing_complete_section_LF": [
+        109,
+        141
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 3,
+      "topic": "Two diagonal thermal covariance factors, source-response density and Q-positive/zero-c conventions.",
+      "containing_complete_section_LF": [
+        109,
+        141
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 4,
+      "topic": "Two covariance cross subtractions, correction bound, enlarged denominator and all-q centering information.",
+      "containing_complete_section_LF": [
+        142,
+        178
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 4,
+      "topic": "Positive definite C and C-K_q even for singular energy covariance; zero vectors and restricted linear-class optimization.",
+      "containing_complete_section_LF": [
+        142,
+        178
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 5,
+      "topic": "Physical projection residual and exact error factor; tau-zero and separately qualified signed response.",
+      "containing_complete_section_LF": [
+        179,
+        215
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 5,
+      "topic": "Third-moment bound16 and total-variation convention giving32.",
+      "containing_complete_section_LF": [
+        179,
+        215
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 6,
+      "topic": "Both endpoints inside the cube, unoriented edge count, C=0 and actual fixed-coupling O(R^3) scope.",
+      "containing_complete_section_LF": [
+        216,
+        256
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 6,
+      "topic": "One real family for every premise, normalized corrections, d_*<=1, and unproved thermal/noise separation.",
+      "containing_complete_section_LF": [
+        216,
+        256
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 7,
+      "topic": "Complete critical construction rather than local-cylinder passage, summable fixed source and direct finite local tilt.",
+      "containing_complete_section_LF": [
+        257,
+        266
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 7,
+      "topic": "No interchange of local derivative with R, caps, ordinary completion or source prior; window jumps require no continuity.",
+      "containing_complete_section_LF": [
+        257,
+        266
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 8,
+      "topic": "No supplied latent/full physical energy to original Gaussian pool; energy parity and actual completed j remain separate.",
+      "containing_complete_section_LF": [
+        267,
+        275
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    },
+    {
+      "section": 8,
+      "topic": "Standard-method credit, author versus root versus old reviewer roles, unadopted private/new bodies and no universal novelty claim.",
+      "containing_complete_section_LF": [
+        267,
+        275
+      ],
+      "locator_scope": "Containing section, not a claimed minimal paragraph range",
+      "status": "Analytically verified"
+    }
+  ],
+  "request_groups": [
+    {
+      "group": 1,
+      "request_LF": 5,
+      "verbatim_request": "**Original joint and source law — LTS1–5.** Check the finite loopless ferromagnetic setup, both independent original replicas, exact source normalization and diagonal ordered marks, the original coin parameter, complete components, and the three different conditioning fields. Verify the actual full-field and physical densities, factorial/fourth-moment scope and every variance projection direction.",
+      "reviewer_response": "Verified complete original probability, source and three-field setup, including all variance directions and diagonal marks; see report Section1.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 2,
+      "request_LF": 7,
+      "verbatim_request": "**Local estimator — LTS6–8.** Check arbitrary deterministic real finite-edge coefficients, all four spin-edge sign cases, conditional independence, the coefficient 4 and uniqueness within the stated three-state local class. Exclude any inference of optimality among arbitrary nonlocal statistics or data-dependent coefficients.",
+      "reviewer_response": "Verified arbitrary deterministic real coefficients, all sign cases and only the stated local uniqueness; see report Section2.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 3,
+      "request_LF": 9,
+      "verbatim_request": "**Exact likelihood and score — LTS9–12.** Derive the full-joint Radon–Nikodym density with its precise normalization and finite product. Check ineligible edges, positivity of perturbed couplings, physical/full-colored/q marginal scores, and the fixed-q conditional likelihood division. Verify that the local derivative fixes the source, and that the critical local-tilt proof requires no new perturbed current or random-domain free-state theorem.",
+      "reviewer_response": "Verified normalized finite likelihood, all score projections and bounded fixed-q differentiation, including direct critical use; see report Section3.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 4,
+      "request_LF": 11,
+      "verbatim_request": "**Noise, covariance and full variance — LTS13–16.** Check every constant in the conditional coin variance, replica agreement probability, energy covariance and source response. Verify nonzero denominators and zero-coefficient conventions. Keep Fisher information restricted to the stated local family and the response restricted to the actual unselected colored output.",
+      "reviewer_response": "Verified conditional noise, replica covariance constants, Fisher scope, source response and zero cases; see report Section2.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 5,
+      "request_LF": 13,
+      "verbatim_request": "**Conditioned gap and matrix witnesses — LTS17–20.** Check the actual all-q projection, both covariance subtractions, denominator and positive-part direction. Independently verify matrix positivity, the conditional covariance comparison, degeneracies and the optimality claim only within the stated finite deterministic linear class.",
+      "reviewer_response": "Verified all-q gap, both subtractions, correction direction and both finite matrix witnesses; see report Section4.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 6,
+      "request_LF": 15,
+      "verbatim_request": "**Physical-density transfer — LTS21–24.** Check that hη is the original hidden-mark physical marginal, not the square tilt. Prove the projection-loss identity and its exact noise factor, the two lower-bound directions and the τ=0 case. Check the signed-response qualification, factorial moment transfer and the total-variation convention and constant 32.",
+      "reviewer_response": "Verified actual h density, projection loss, tau=0, both lower bounds and TV constant32; see report Section5.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 7,
+      "request_LF": 17,
+      "verbatim_request": "**Nearest-neighbor payment — LTS25–26.** Check the original homogeneous critical model, the fixed positive coin constant, deterministic bounded coefficients, all endpoints in the spatial window, edge counting and the precise O(R³) budget. Do not infer a thermal covariance or energy-variance lower bound from bounded degree alone.",
+      "reviewer_response": "Verified original homogeneous critical constants and only the deterministic bounded-degree noise payment; see report Section6.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 8,
+      "request_LF": 19,
+      "verbatim_request": "**Quantitative family implications — LTS27–29.** Check the same unbounded real-R family, every liminf/limit, all constants, zero cases and the distinction between the full-field and stronger physical-density interfaces. Verify that the required thermal ratio and noise/energy separation are genuinely additional unproved hypotheses, not an invocation of qualitative CLT or pointwise susceptibility positivity.",
+      "reviewer_response": "Verified all same-family hypotheses, liminf/limit constants and unpaid thermal assumptions; see report Section6.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 9,
+      "request_LF": 21,
+      "verbatim_request": "**Complete critical passage and observation scope — Sections 7–8.** Review the actual inherited complete raw/FK constructions before summable-source restoration, fixed-R boundedness and all order-of-limits claims. Check separately the direct finite-local-likelihood proof. No unrestricted connection is to be passed from cylinder convergence alone, and no growing-R tail rate is supplied by fixed-root nonpercolation. No full physical energy statistic, all-q centering, or complete colored statistic is silently supplied to the terminal Gaussian observer; j and both priors remain correlated in selected experiments.",
+      "reviewer_response": "Verified inherited complete critical construction, separate direct local tilt, no observation or selected-j substitution; see report Section7.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    },
+    {
+      "group": 10,
+      "request_LF": 23,
+      "verbatim_request": "**Entire source, role and execution packet.** Read the complete current manuscript/request/contribution/execution records and every actual source contract needed for the proof, using your own prior complete reading only at exact identities. Check all prefrozen author clarifications, the ACW pause/resume history and distinct old reviewer/current-author roles, source-level versus primary reading, explicit metadata scope and any failures/recoveries. Do not execute/import/source a received helper. Report real required changes, blockers and limitations; do not count author self-checks, root intake or old scoped verdicts as an independent LTS vote.",
+      "reviewer_response": "Read complete main/request/roles/execution/source/formation packet and exact prior source scopes; checked original bytes, identities, histories and no inherited vote; see report Sections0 and8.",
+      "mandatory_changes": 0,
+      "blockers": 0
+    }
+  ],
+  "counts": {
+    "formulas": 29,
+    "continuous_sections": 9,
+    "unnumbered_checks": 17,
+    "requests": 10,
+    "complete_main_LF": 275
+  },
+  "original_problem": "OPEN",
+  "method": "Manual analytic notes and exact textual locators; no mathematical computation"
+}

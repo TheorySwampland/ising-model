@@ -1,0 +1,15 @@
+# LTS final author readback before immutable freeze
+
+The final mathematical manuscript was actually read through all 275 LF in contiguous displays 1–160 (`2fd738`) and 161–275 (`f769ff`), after the last author clarifications. It is 20,706 B, SHA256 `bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27`, Git blob `0f12d27ea09eae4597d030bfe1104fa65e853765`. All LTS1–29 and all unnumbered proofs, domains, limits and nonconclusions are included in the actual author check; this supplies no independent vote.
+
+The complete contribution record 58 LF (`163a05`), ten-group request 23 LF (`cb1778`), and analytic readback 24 LF (`efb32d`) were read through EOF. The execution record was read completely (`83a5bd`), and its final PGR queue/contact addition was read in the complete affected closing interval (`dc843d`); its final length is 41 LF.
+
+All 16 source records, their exact identities/current scopes/earlier own scope records, two alias comparisons, three old freeze identities, two evidence objects and every remaining field in the new 939 LF source JSON were read by complete structural projection (`6044c2`, `13be0c`). This is not a claim to have redisplayed all raw old source-evidence JSON lines or rerun their transitive packages. The pure old-source locator was read through its entire 290 LF EOF (`c1aa06`); it contains no LTS formula, proof summary or expected verdict.
+
+At 2026-10-12 10:38:37.270432 UTC, the self-written uv metadata guard actually checked 38 current direct objects, 16 source memberships plus two own evidence memberships, two actual-read alias pairs, three old freeze identities, and the separate ACW acceptance/pause relationship, with zero differences. The exact prefreeze result is 27,411 B / 606 LF, SHA256 `e984124c7fae1662de858bf0a4d7136fba7b84f88c5cf166968715c3eebf05e8`; its entire returned text was read (`21ee1f`). The later source guard does not convert old author's/reviewer's deep checks into this actor's executions.
+
+The initial 161 LF exploration note and 18 LF pause record remain exact. The opening, note, pause and resumption records preserve their original sequence and role. The separate ACW author acceptance is complete and immutable. PGR's locator was queued but not opened before this LTS freeze.
+
+Both source-search display-recovery events were completely resolved; no mathematical text or source identity was silently filled from an omitted display. No resumed command failure, unresolved source mismatch, received-helper execution/import/source, mathematical program, new primary GET, peer/remote write or old frozen write occurred.
+
+The pending final metadata write is `lts-freeze.json`, which will bind this readback together with all other actual packet objects and repeat their exact guards. Its actual SHA, timestamp, fileset and postwrite result are reported only after that write succeeds. No future independent review or parent intake is claimed here. The current author assessment concerns only the stated conditional bridge; original critical thermal lower bounds, positive selected mass/whole-pool response and the original scaling/conformal problem remain OPEN.
