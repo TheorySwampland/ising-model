@@ -1,0 +1,754 @@
+{
+  "kind": "FNC-v1 full nonauthor formula, unnumbered proof and complete-request coverage",
+  "reviewer": "/root/source_response_route",
+  "compiled_utc": "2026-10-12T05:19:08.372286+00:00",
+  "candidate_main_identity": {
+    "bytes": 33832,
+    "LF": 336,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "d2bff12c6995a2cbfd4bfb71aaed0b39a729e2b73fda8586f703a752725e601d",
+    "git_blob": "a6d3c3a6b4c901790776c1dd62453d2c7a8b19a4"
+  },
+  "actual_full_main_read_ranges": [
+    [
+      1,
+      168
+    ],
+    [
+      169,
+      336
+    ]
+  ],
+  "same_full_ranges_reread_before_final_conclusion": true,
+  "formula_count": 19,
+  "formulas": [
+    {
+      "formula": "FNC1",
+      "display_LF": [
+        20,
+        31
+      ],
+      "tag_LF": 30,
+      "subject": "原模型、两个 prior 与参数",
+      "independent_manual_check": "固定原Gaussian、V/lambda/delta及两个独立ordered priors；source只作a△b，physical repeats全留。p_D=t²,p1,p2与新coin用途分开；有限图lambda仅fixed positive comparison unit。",
+      "source_contract": "SP/IH/CFK/原problem",
+      "retained_boundary": "任意有限图不借用homogeneous Gaussian常数。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC2",
+      "display_LF": [
+        39,
+        52
+      ],
+      "tag_LF": 51,
+      "subject": "真实物理核、密度和观察",
+      "independent_manual_check": "原N/raw colors/augmentation/两physicalspins不变；实际d与LH clipped hit rate、IRM原masks在coarse parity field可测；初始sector B=K0固定，m未归一，WE=0无supported质量。",
+      "source_contract": "LH3–10, IRM12–17, RPF2, PPD",
+      "retained_boundary": "任意integer-predictable或unexposed-current selector不在coarse定理内；无observer扩展。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC3",
+      "display_LF": [
+        64,
+        72
+      ],
+      "tag_LF": 71,
+      "subject": "single-current FK边缘",
+      "independent_manual_check": "even-zero sech J加独立1-exp(-J) coin得t；cycle-space数与source-path双射给FK p1，source-event G只一次，原prior相消；隐藏marks为S/V，diagonal自动，n2和target只在此边缘积分1。",
+      "source_contract": "CFK F4及正文有限证明",
+      "retained_boundary": "原两current joint保留；不以HV单EX替换history。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC4",
+      "display_LF": [
+        78,
+        87
+      ],
+      "tag_LF": 86,
+      "subject": "actual ordinary parity条件完成",
+      "independent_manual_check": "SP在真ordinarycompletion给两residual vacua；first residual augmentation为phi_H；queried第一even magnitude和coins合成独立Ber(t)，second queriedparity不影响它。j在Hpar正atom抵消。",
+      "source_contract": "SP2–5, CFK F4, RPF2",
+      "retained_boundary": "辅助图与物理核共享n1，未声称两者条件独立；零mass不除。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC5",
+      "display_LF": [
+        93,
+        102
+      ],
+      "tag_LF": 101,
+      "subject": "full integer record条件律",
+      "independent_manual_check": "n1(e)>0全部forced，包含positive even；仅zero first-count边用独立Ber(1-exp(-J))，与fresh residual augmentation独立；原parity magnitude平均后才回到t。",
+      "source_contract": "SP factorization及独立coin构造",
+      "retained_boundary": "integer-sensitive completed weight仅用此核；t²是不同的双current union变量。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC6",
+      "display_LF": [
+        110,
+        116
+      ],
+      "tag_LF": 115,
+      "subject": "cluster sums与first-current cost单位",
+      "independent_manual_check": "S/T包含isolated vertices；A1仅平均新coins，原A_N来自真实双current物理核。两base各自fair first signs给相同V与3ES²-2ET，但graphlaws不同。",
+      "source_contract": "CFK/CCS natural base与ordinary Edwards–Sokal",
+      "retained_boundary": "reference base不是selected physical experiment替代。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC7",
+      "display_LF": [
+        122,
+        132
+      ],
+      "tag_LF": 131,
+      "subject": "同Z的exact weighted transport",
+      "independent_manual_check": "Hpar-measurable Z使E[ZSminus]=E[ZV_H]；新coins给E[ZA1]=E[ZSwide]；加减得X=C+M-L。nonnegative weights加边只合并mass，M>=0。",
+      "source_contract": "FNC4及原current-coin joint",
+      "retained_boundary": "没有把EZf换成EZ乘边缘mean；C没有符号。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC8",
+      "display_LF": [
+        143,
+        150
+      ],
+      "tag_LF": 149,
+      "subject": "删根与C+M+Q",
+      "independent_manual_check": "完整K/internal two integers/zero boundary/marks重建Z；RPF root-flip与exterior double vacuum给E[Zr]=E[Z(Y-vK)]。所有queried edges碰K，H外K=G外K，GKS加vertices/edges/source得Q>=0。",
+      "source_contract": "RPF13–16及FNC7，实际已核root-flip证明",
+      "retained_boundary": "只允许该complete-root可测权重；不作current-support FKG。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC9",
+      "display_LF": [
+        154,
+        165
+      ],
+      "tag_LF": 164,
+      "subject": "actual deficit与fixed gate",
+      "independent_manual_check": "0<=1-vK<=1,EP(1-vK)=delta；原PPD19 EPWE²/lambda²<=2/pD²与CS得sqrt2 B/pD sqrt(delta)。同gate Z<=BL直给BLdelta，取min。",
+      "source_contract": "SP8，GM原marks/外部square，PPD19",
+      "retained_boundary": "finite general graph保留exactmoments；fixedgate未必正mass或正response。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC10",
+      "display_LF": [
+        173,
+        188
+      ],
+      "tag_LF": 187,
+      "subject": "两source-biased边缘的unselected校准",
+      "independent_manual_check": "两density均mean1；EPY=EB rho²，EPA1/V=Ephi rho²。cost为var差；M0=varphi+Eell，Q0=delta-Eell，和为varB+delta。",
+      "source_contract": "CFK F7–11，FNC3/4，RPF19，SP8",
+      "retained_boundary": "Z=1只此边缘校准；不主张真实IRM Z恒1，不删selected covariance。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC11",
+      "display_LF": [
+        192,
+        200
+      ],
+      "tag_LF": 199,
+      "subject": "实际格点两FK law区别",
+      "independent_manual_check": "alternate三边path使ordinary endpoints已接，edge条件p1；colored两原replicas沿path恒定使edgeeligible，独立coin仍p2。冗余edge toggle不改S/V，故各自原sourcebias仍同规则；finiteenergy给positive A。",
+      "source_contract": "CFK local two-spin construction及FK edge rule",
+      "retained_boundary": "含actual infinite state的fixedpath条件；不是任意j-tilt结论，也不单凭此推variance sign。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC12",
+      "display_LF": [
+        210,
+        216
+      ],
+      "tag_LF": 215,
+      "subject": "C4 partition与two-point",
+      "independent_manual_check": "vacuum parity empty/full给16 cosh⁴J(1+t⁴)；相邻一/三边paths、相对两条二边paths给两correlations；p1,p2按t重写正确。",
+      "source_contract": "正文手工high-temperature expansion",
+      "retained_boundary": "C4自身free model、own V与priors。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC13",
+      "display_LF": [
+        220,
+        225
+      ],
+      "tag_LF": 224,
+      "subject": "C4 single/two-replica eligibility",
+      "independent_manual_check": "两constant configurations给a4；triple-sign indicator(1+pair sums)/4给a3；每triple含两nn与一opp；colored eligibility是independent replicas概率平方。",
+      "source_contract": "FNC12和binary-spin identity",
+      "retained_boundary": "未遗漏2⁴partition因子。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC14",
+      "display_LF": [
+        229,
+        242
+      ],
+      "tag_LF": 241,
+      "subject": "全部八个edge-event entries",
+      "independent_manual_check": "全环a4 p1⁴/ a4²p2⁴；spanningpath相应三次；adjacentpair a3p1²/ a3²p2²；path加closedfourth再乘1-p。代入全部八项吻合。",
+      "source_contract": "FNC13，independent eligible-edge coins",
+      "retained_boundary": "path已使第四边eligible，无额外cluster或conditional因子。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC15",
+      "display_LF": [
+        246,
+        257
+      ],
+      "tag_LF": 256,
+      "subject": "triple和four cluster events",
+      "independent_manual_check": "fourconn=四个disjoint path+closed与fullcycle；tripleconn=short2path并两alternate3paths，交集全为fullcycle，故P2+2P3-2P4。逐项代入两列正确。",
+      "source_contract": "FNC14及手工inclusion-exclusion",
+      "retained_boundary": "不是仅比较edge counts。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC16",
+      "display_LF": [
+        259,
+        269
+      ],
+      "tag_LF": 268,
+      "subject": "exact负因子",
+      "independent_manual_check": "通分后triple difference numerator -t⁴+2t⁵-2t⁷+t⁸=-t⁴(1-t)³(1+t)，four差为两倍；0<t<1给c>0。",
+      "source_contract": "FNC15手工代数",
+      "retained_boundary": "无数值或symbolic program。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC17",
+      "display_LF": [
+        273,
+        284
+      ],
+      "tag_LF": 283,
+      "subject": "所有重复marks与第四矩",
+      "independent_manual_check": "1/2distinct terms由相同pairconn消去；3distinct一个doubled有12orders，4distinct有24；DeltaT=-12c(W e3-4e4)-48ce4=-12cW e3。共同spin fourthmoment给DeltaS²=(2/3)DeltaT。",
+      "source_contract": "FNC16，faircluster signs fourthmoment",
+      "retained_boundary": "没有四distinct近似；source repeats全保留。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC18",
+      "display_LF": [
+        288,
+        296
+      ],
+      "tag_LF": 295,
+      "subject": "finite unselected严格负成本",
+      "independent_manual_check": "两base firstmoment同为V_square，density variance差除V_square²得-8cW e3/V_square²；至少三positiveweights保证strict<0，targetprior总质量1保留。",
+      "source_contract": "FNC10, FNC17",
+      "retained_boundary": "只否定universal finite unselected sign，不是positive-mass IRM平均反例。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    },
+    {
+      "formula": "FNC19",
+      "display_LF": [
+        300,
+        305
+      ],
+      "tag_LF": 304,
+      "subject": "原Gaussian的有限square限制",
+      "independent_manual_check": "四positions的|z|²为0,1,2,1，故给定weights准确，每real R>=1全正；仍用有限图ownV与priors。",
+      "source_contract": "FNC1及实际四个physical coordinates",
+      "retained_boundary": "J取beta_c仍不把有限图变成无限critical模型。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false,
+      "mathematical_program": false
+    }
+  ],
+  "continuous_whole_body_and_unnumbered_groups": [
+    {
+      "id": "U01",
+      "whole_body_LF": [
+        1,
+        16
+      ],
+      "subject": "Whole outcome / new-old roles / OPEN",
+      "manual_check_including_unnumbered_proofs": "Auxiliary same-experiment interface and unpaid signed cost are separated from actual J; finite calibration is expressly limited.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U02",
+      "whole_body_LF": [
+        17,
+        60
+      ],
+      "subject": "Original experiment and exact information",
+      "manual_check_including_unnumbered_proofs": "Both ordered priors, true second residual source, proper cap/guard, actual j, original K_G and Gaussian observer checked; arbitrary integer masks excluded.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U03",
+      "whole_body_LF": [
+        61,
+        78
+      ],
+      "subject": "Finite marginal normalization",
+      "manual_check_including_unnumbered_proofs": "Original integer parity weights, source path bijection, one G normalization, diagonal source and hidden-mark S/V checked.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U04",
+      "whole_body_LF": [
+        79,
+        93
+      ],
+      "subject": "Parity conditional completion",
+      "manual_check_including_unnumbered_proofs": "Actual synchronous ordinary factorization, independent even magnitudes, no sharing-of-n1 independence shortcut, same j cancellation.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U05",
+      "whole_body_LF": [
+        94,
+        106
+      ],
+      "subject": "Full integer kernel and HV boundary",
+      "manual_check_including_unnumbered_proofs": "Positive-even forced edges, zero counts with fresh 1-exp(-J) coins, different history geometry and no observer disclosure.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U06",
+      "whole_body_LF": [
+        107,
+        121
+      ],
+      "subject": "Reference graph sums and moments",
+      "manual_check_including_unnumbered_proofs": "S/T include isolated vertices; colored base two-spin equivalence and shared physical moments do not identify graph laws.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U07",
+      "whole_body_LF": [
+        122,
+        135
+      ],
+      "subject": "Weighted auxiliary remainder",
+      "manual_check_including_unnumbered_proofs": "Hpar conditioning and original Z/coin independence establish exact C+M-L; nonnegative masses establish M sign.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U08",
+      "whole_body_LF": [
+        136,
+        152
+      ],
+      "subject": "Complete-K identity and Q sign",
+      "manual_check_including_unnumbered_proofs": "Pointwise root flip, exterior true double vacuum, complete integer/zero-boundary atom, actual induced graph relation checked.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U09",
+      "whole_body_LF": [
+        153,
+        169
+      ],
+      "subject": "Budgets, gate and sufficient-only route",
+      "manual_check_including_unnumbered_proofs": "SP actual delta, GM/PPD actual pool moment, CS constants, fixed BL gate, finite arbitrary-graph limit and RPF direction.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U10",
+      "whole_body_LF": [
+        170,
+        190
+      ],
+      "subject": "Unselected calibration",
+      "manual_check_including_unnumbered_proofs": "All five equalities retain own respective S/V biased marginals, original target mass one and actual two-current history.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U11",
+      "whole_body_LF": [
+        191,
+        204
+      ],
+      "subject": "Actual local FK distinction",
+      "manual_check_including_unnumbered_proofs": "Alternate path, eligibility, conditional all-other-edge rule, positive event, source-bias invariance and no variance inference.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U12",
+      "whole_body_LF": [
+        205,
+        218
+      ],
+      "subject": "Finite square model and partition",
+      "manual_check_including_unnumbered_proofs": "Own finite V and priors, vacuum/source parities, normalization and edge parameter algebra.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U13",
+      "whole_body_LF": [
+        219,
+        227
+      ],
+      "subject": "Spin eligibility",
+      "manual_check_including_unnumbered_proofs": "Two constant configurations, triple indicator, independence of replicas and proper squares.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U14",
+      "whole_body_LF": [
+        228,
+        245
+      ],
+      "subject": "Eight edge entries",
+      "manual_check_including_unnumbered_proofs": "All event rows including the fourth closed edge checked through eligible independent coins.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U15",
+      "whole_body_LF": [
+        246,
+        258
+      ],
+      "subject": "Connectivity inclusion-exclusion",
+      "manual_check_including_unnumbered_proofs": "Four disjoint tree events plus cycle; all pairwise intersections of triple-path union exactly full cycle.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U16",
+      "whole_body_LF": [
+        259,
+        272
+      ],
+      "subject": "Factored signs",
+      "manual_check_including_unnumbered_proofs": "Both differences and exact polynomial factorization checked manually.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U17",
+      "whole_body_LF": [
+        273,
+        288
+      ],
+      "subject": "Repeated ordered marks and moment bridge",
+      "manual_check_including_unnumbered_proofs": "One/two distinct cancellation, 12/24 coefficients, e4 cancellation and common fourth moment checked.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U18",
+      "whole_body_LF": [
+        289,
+        307
+      ],
+      "subject": "Finite sign / exact profile boundary",
+      "manual_check_including_unnumbered_proofs": "Strictness iff at least three positive weights in stated range; original restricted Gaussian and actual infinite counterexample expressly separated.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U19",
+      "whole_body_LF": [
+        308,
+        315
+      ],
+      "subject": "Critical fixed-object construction",
+      "manual_check_including_unnumbered_proofs": "CFK complete root records, SP finite trace, ordinary FK finite clusters, fixed-pair bounded density and fixed-deletion positive atom; not bare cylinder connection passage.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U20",
+      "whole_body_LF": [
+        316,
+        323
+      ],
+      "subject": "Critical disintegration / full priors",
+      "manual_check_including_unnumbered_proofs": "RPF fixed-hole physical proof, actual critical thresholds, deterministic source-tail bounds, fixed-scale source/history/prior restoration and local source-bias condition.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U21",
+      "whole_body_LF": [
+        324,
+        327
+      ],
+      "subject": "All-real scale and observer",
+      "manual_check_including_unnumbered_proofs": "Every real R inequality; stipulated fixed B,pD collapse family only; no new existence or positive liminf; original Gaussian observer remains.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U22",
+      "whole_body_LF": [
+        328,
+        336
+      ],
+      "subject": "Deduplication, credit and nonconclusions",
+      "manual_check_including_unnumbered_proofs": "Exact old source allocation, sole selected new author, RPF pending formation history, no helper/math programs, no paid J/native surplus/original limit.",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    }
+  ],
+  "continuous_group_count": 22,
+  "whole_body_LF_covered": 336,
+  "request_group_count": 10,
+  "request_groups": [
+    {
+      "group": 1,
+      "title": "Fixed experiment and parameters",
+      "formulas": [
+        "FNC1",
+        "FNC2"
+      ],
+      "whole_body_groups": [
+        "U02"
+      ],
+      "independent_check": "All original law, prior, source, normalization, repeated-label, physical-kernel and noise-unit constraints preserved.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 2,
+      "title": "Real selection information",
+      "formulas": [
+        "FNC2"
+      ],
+      "whole_body_groups": [
+        "U02",
+        "U04",
+        "U05"
+      ],
+      "independent_check": "Actual IRM masks are parity measurable via integer magnitude cancellation; true live second source retained; broader selectors expressly excluded.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 3,
+      "title": "Single-current marginal and two-current completion",
+      "formulas": [
+        "FNC3",
+        "FNC4"
+      ],
+      "whole_body_groups": [
+        "U03",
+        "U04"
+      ],
+      "independent_check": "Source normalization/cycle count and actual two-current conditional factorization fully checked, not a marginal-to-joint substitution.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 4,
+      "title": "Full integer conditioning and observation",
+      "formulas": [
+        "FNC4",
+        "FNC5"
+      ],
+      "whole_body_groups": [
+        "U04",
+        "U05",
+        "U21"
+      ],
+      "independent_check": "Full versus parity laws and same-selection cancellation are distinct; auxiliary graph/latent colors never disclosed to observer.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 5,
+      "title": "Weighted transport identity",
+      "formulas": [
+        "FNC6",
+        "FNC7",
+        "FNC8"
+      ],
+      "whole_body_groups": [
+        "U06",
+        "U07",
+        "U08"
+      ],
+      "independent_check": "Same Z and shared n1 retained; complete-K RPF conditions hold; graph relation pays Q sign.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 6,
+      "title": "Budgets and unselected calibration",
+      "formulas": [
+        "FNC9",
+        "FNC10"
+      ],
+      "whole_body_groups": [
+        "U09",
+        "U10"
+      ],
+      "independent_check": "Exact SP/PPD constants and BL gate checked; both source-biased marginals remain distinct and calibration not transplanted to selection.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 7,
+      "title": "Actual lattice graph-law distinction",
+      "formulas": [
+        "FNC11"
+      ],
+      "whole_body_groups": [
+        "U11",
+        "U20"
+      ],
+      "independent_check": "Both base and source-biased rows follow from finite alternate path and independent eligible edge coin; no general j tilt or variance sign inferred.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 8,
+      "title": "Complete finite-square algebra",
+      "formulas": [
+        "FNC12",
+        "FNC13",
+        "FNC14",
+        "FNC15",
+        "FNC16",
+        "FNC17",
+        "FNC18"
+      ],
+      "whole_body_groups": [
+        "U12",
+        "U13",
+        "U14",
+        "U15",
+        "U16",
+        "U17",
+        "U18"
+      ],
+      "independent_check": "Full analytic partition, eligibility, edge table, inclusion-exclusion, factorization, repeated-mark expansion and variance sign checked without any mathematical program.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 9,
+      "title": "Profile, critical passage and all limits",
+      "formulas": [
+        "FNC19"
+      ],
+      "whole_body_groups": [
+        "U18",
+        "U19",
+        "U20",
+        "U21"
+      ],
+      "independent_check": "Exact restricted original profile with own finite priors; complete roots, fixed deletion, full source/prior restoration and all-real limit order fully checked.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 10,
+      "title": "Whole scope, credit and verdict",
+      "formulas": [],
+      "whole_body_groups": [
+        "U01",
+        "U22"
+      ],
+      "independent_check": "Entire main/package/roles processed; HV old719 boundary and RPF formation-pending plus later actual review/acceptance preserved; sole new FNC vote; original OPEN.",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    }
+  ],
+  "verdict": "PASS within stated scope",
+  "mandatory_corrections": [],
+  "blockers": [],
+  "unresolved_math_objections": [],
+  "candidate_repaired_or_modified": false,
+  "new_FNC_proof_author_contribution": false,
+  "new_FNC_complete_nonauthor_votes": 1,
+  "new_ancestor_review_votes": 0,
+  "mathematical_programs": 0,
+  "received_helper_execution": false,
+  "program_role": "Only serializes already manually derived review judgments and verifies text/LF metadata; no mathematical computation.",
+  "original_problem": "OPEN"
+}

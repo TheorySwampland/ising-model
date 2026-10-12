@@ -1,0 +1,108 @@
+{
+  "kind": "Actual FNC receipt publication observation",
+  "unit": "Ising 3.3.3",
+  "actor": "/root",
+  "main_publication_commit": "85bf7251f13083d5a2e9e1cdb3b36008f74c8020",
+  "receipt_publication_commit": "ef38f273905b35b3becb114b8d621df87d872134",
+  "receipt_parent": "d8fbc989bae28292a9ac8247126baa8c75cad594",
+  "root_tree": "4dfe5e2f33dd19981676bb80e8bbe063eb4444c2",
+  "research_tree": "9f5a1e44447d75b70b13d5896f9fb31c2d10c705",
+  "owned_tree": "64eed3db400b5c3556c259fb4c10f216b0d9a1d1",
+  "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/first-current-fk-and-native-variance-comparison/root/publication-receipt.json",
+  "identity": {
+    "bytes": 235024,
+    "LF": 4149,
+    "CR": 0,
+    "sha256": "02680b8ce420f65de818fd6c14d107f47e35fd557af3d3038cfc2ed6a5a98a9b",
+    "git_blob": "a4c1c9996c90982eda305961d0f6a6e5eb339346"
+  },
+  "CAS": {
+    "started": "2026-10-12 06:14:38 UTC",
+    "force": false,
+    "expected_sha": "d8fbc989bae28292a9ac8247126baa8c75cad594",
+    "success": true
+  },
+  "first_receipt_CAS_attempt": {
+    "started": "2026-10-12 06:13:01 UTC",
+    "expected_sha": "85bf7251f13083d5a2e9e1cdb3b36008f74c8020",
+    "sha": "12345bcc07c27642e7cea54dd1258236fea4087c",
+    "force": false,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T06:13:02Z. Please include `A11F:34BA3:4B3324A:FA0146A:6ACC7A6E` when reporting this issue.'}]"
+        }
+      ],
+      "structuredContent": {
+        "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T06:13:02Z. Please include `A11F:34BA3:4B3324A:FA0146A:6ACC7A6E` when reporting this issue.'}]",
+        "error_code": "UNKNOWN"
+      },
+      "isError": true
+    }
+  },
+  "concurrent_commit": {
+    "sha": "d8fbc989bae28292a9ac8247126baa8c75cad594",
+    "node_id": "C_kwDOUxwH_toAKGQ4ZmJjOTg5YmFlMjgyOTJhOWFjODI0NzEyNmJhYThjNzVjYWQ1OTQ",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/d8fbc989bae28292a9ac8247126baa8c75cad594",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/d8fbc989bae28292a9ac8247126baa8c75cad594",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T06:12:56Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T06:12:56Z"
+    },
+    "tree": {
+      "sha": "ab8640d42976b48cab8883233381078876feefc2",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/ab8640d42976b48cab8883233381078876feefc2"
+    },
+    "message": "research(Ising 3.3.6): sharpen finite magnetic certificates and source-loss windows\n\nProve relative fourth-deficit recovery at variance error o(sqrt(delta)), with a finite q-only field grid and uniform native-domain normalization. Give an exact fixed-coupling Ising family showing the universal order boundary. Retain the original full-normalizer source-current law to derive inverse-loss requirements, a low-loss-tail criterion, and the automatic thermal-window obstruction.\n\nIncludes the current-main fourteen-unit intake, complete nonauthor reviews, 48 exact rational calibrations, and updated continuation records. The original non-Gaussian conformal-limit problem remains open. Only Ising 3.3.6 paths are changed.",
+    "parents": [
+      {
+        "sha": "85bf7251f13083d5a2e9e1cdb3b36008f74c8020",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/85bf7251f13083d5a2e9e1cdb3b36008f74c8020",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/85bf7251f13083d5a2e9e1cdb3b36008f74c8020"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "concurrency_recovery": "Initial nonforce expected-parent update returned a GitHub GraphQL error. Fresh GET found d8fbc989 directly descending from FNC main 85bf7251; own tree unchanged, only peer336 subtree changed. The original receipt candidate 12345bcc was not in that main ancestry. Rebuilt only the one receipt path on the actual new parent, preserved all current foreign/root/owned previous paths, created ef38f273 and used a fresh nonforce expected-parent update. No permission/approval rejection occurred and no force update was used.",
+  "actual_post_ref": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main",
+    "object": {
+      "sha": "ef38f273905b35b3becb114b8d621df87d872134",
+      "type": "commit",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/ef38f273905b35b3becb114b8d621df87d872134"
+    }
+  },
+  "complete_fixed_receipt_UTF8_equal": true,
+  "tree_verification": {
+    "before_leaves": 11331,
+    "after_leaves": 11332,
+    "all_previous_paths_preserved": 11331,
+    "new_paths": 1,
+    "foreign_units": 13,
+    "shared_research_entries": 1,
+    "nonresearch_root_entries": 6,
+    "receipt_blob": "a4c1c9996c90982eda305961d0f6a6e5eb339346",
+    "differences": []
+  },
+  "verified_utc": "2026-10-12 06:14:40 UTC",
+  "old_backend_complete_stop": "UNKNOWN",
+  "new_peer336_mathematical_bodies_read": false,
+  "new_independent_votes": 0,
+  "original_problem": "OPEN",
+  "differences": []
+}

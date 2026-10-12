@@ -1,0 +1,91 @@
+{
+  "kind": "Selected HV provenance only; not a copy or semantic read of the RG bodies",
+  "current_reader": "/root/main_frontier_audit",
+  "original_acquisition": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/peer3310-batch14-intake/acquisition-record.json",
+    "bytes": 3209,
+    "LF": 99,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "ba72c834e1587b4456faf53a0d05abc927dfb0f784de31474a01a7a2ce30d4f6",
+    "git_blob": "319af35f890ed7071ca7ff84b040862ed306df26"
+  },
+  "original_intake_freeze": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/peer3310-batch14-intake/intake-freeze.json",
+    "bytes": 2385,
+    "LF": 78,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "2e7098b3b2740d7ad6fcb802f3e278d6f5c932369fc69d6e5e4ff694563a44a7",
+    "git_blob": "72f1f597e9ba48849eb62cf8afff8f153694cfc4"
+  },
+  "actual_selected_acquisition_rows": [
+    {
+      "name": "history-variance-loss.md",
+      "repository_full_name": "ACACIA0047/ising-model",
+      "ref": "fcdc5c82958cefb3a8d07606b3776adb54dd2c1e",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md",
+      "expected_tree_blob": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54",
+      "returned_sha": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54",
+      "encoding": "utf-8",
+      "full_utf8_received": true,
+      "returned_sha_matches_expected": true,
+      "actual_read_ranges": [
+        [
+          1,
+          260
+        ],
+        [
+          261,
+          520
+        ],
+        [
+          521,
+          733
+        ]
+      ]
+    },
+    {
+      "name": "history-variance-loss-review.md",
+      "repository_full_name": "ACACIA0047/ising-model",
+      "ref": "fcdc5c82958cefb3a8d07606b3776adb54dd2c1e",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss-review.md",
+      "expected_tree_blob": "2fcc1b947198bea8b30471a98b8c763f1a782139",
+      "returned_sha": "2fcc1b947198bea8b30471a98b8c763f1a782139",
+      "encoding": "utf-8",
+      "full_utf8_received": true,
+      "returned_sha_matches_expected": true,
+      "actual_read_ranges": [
+        [
+          1,
+          430
+        ]
+      ]
+    }
+  ],
+  "actual_selected_bound_rows": [
+    {
+      "path": "history-variance-loss-review.md",
+      "bytes": 18407,
+      "LF": 430,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "4217356f45681e6cd4535577621a428bf8c16fe93ae69813bd77f7f8428c8a09",
+      "git_blob": "2fcc1b947198bea8b30471a98b8c763f1a782139"
+    },
+    {
+      "path": "history-variance-loss.md",
+      "bytes": 32281,
+      "LF": 733,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "e3077972fc40fb86eafacf9a9aa56e8eb407e1a6de08e43fe6a8cad7de68ad7c",
+      "git_blob": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54"
+    }
+  ],
+  "all_seven_root_bound_files_rechecked": false,
+  "RG_files_neither_opened_nor_hashed": true,
+  "RG_indirect_metadata_contact": "Directory filenames and HV/FNC provenance text mention RG and its historical author freeze; no RG body, review, formula or mathematical result was opened/adopted.",
+  "HV_review_object_limit": "Current full main 733 LF; review targets mathematical freeze 719 LF, blob 99b0029106be4eb5947901f1f1bb2f0f85c8b51f. The 719-LF body was not acquired or independently diffed here. Current main states status/provenance-only changes.",
+  "root_acquisition_or_ancestor_reading_not_inherited": true
+}

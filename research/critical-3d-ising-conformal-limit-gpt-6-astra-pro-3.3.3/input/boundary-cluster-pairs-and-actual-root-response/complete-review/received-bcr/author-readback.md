@@ -1,0 +1,11 @@
+# BCR-v1 actual complete author readback
+
+Author: **/root/selected_spin_route**, sole new BCR proof author. I actually read the complete main, first LF1–185 and 186–365, then the entire final **365 LF** after the three pre-freeze scope clarifications. Final main: **32839 bytes**, SHA256 **42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a**, Git blob **0e24bf5a671649e37ac7e7d18f29f3251c197035**. No displayed formula changed in those clarifications.
+
+I also actually read the final complete source/role ledger **59 LF**, complete ten-group request **25 LF**, and execution record **15 LF**. Their first accompanying combined display was capped, so I read all three separately and completely before this record. I checked all BCR1–28, every unnumbered proof, the exact full-K and parity information fields, both original priors and current sectors, joint boundary colors and coins, source cancellation, all Hölder/Cauchy constants, the critical/fixed-source limit order and the observation nonconclusions analytically.
+
+My self-check retains the nonnegative exact boundary-pair expansion, the paid \(O(R^{-1/6})\) root-route remainder for the unchanged critical Gaussian profile and fixed B, and the FNC sum constraint only in its stated collapse scope. It does **not** establish positive \(\Xi_R\) or \(\mathcal J_R\), individual comparison-cost positivity, selected-\(U^2\) decay, optimal-prediction decay or native surplus. The full original problem remains **OPEN**.
+
+The self-authored uv metadata preparation verified **37 exact source copies** and **162 bound objects in six earlier freezes**, all with zero differences. Final verification/freezing repeats those byte checks and binds this complete package; the actual new freeze count and identities are printed by that command. Byte verification is not a semantic review. No mathematical program, received helper, remote write, new primary query, AGENTS2/Forum body, MGC body/review, MCE or RG body was used.
+
+This is author readback, with **zero independent BCR verdicts or new votes**. RPF-v1 and FNC-v1 reviews have not been delivered to this author at this freeze. Root received the formulas and asked scope questions but supplied no new BCR proof. All earlier frozen objects stay unchanged; later review and acceptance must be separate frozen objects.

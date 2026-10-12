@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**BCR 真实根响应与同色边界分量对接续（2026-10-12）**：完整独审及作者接受完成，一票精确范围 PASS，零必改／阻塞／修补。原根响应精确分为三项，自质量与线性交叉项误差为 O(B R^(-1/6))；剩余是真实选择权重下同色互异外部分量的边界对。正 Xi／J 仍未支付，原题 OPEN。[完整报告](output/continuation-boundary-cluster-pairs-and-actual-root-response-2026-10-12.md)与[完整证据](input/boundary-cluster-pairs-and-actual-root-response/README.md)。
+
 **FNC 第一电流 FK 与真实方差成本接续（2026-10-12）**：完整独审与作者接受已完成，一票精确范围 PASS，零必改／阻塞／修补。R=C+M+Q 保留真实选择及有符号成本，Q 误差已支付；真实四环给严格负无选择成本，不外推为临界Z³的负渐近结论。原题仍 OPEN。[完整报告](output/continuation-first-current-fk-and-native-variance-comparison-2026-10-12.md)与[完整证据包](input/first-current-fk-and-native-variance-comparison/README.md)。
 
 **RPF 原根融合与真实选择响应接续（2026-10-12）**：完整独审与作者实际接受已完成，一票精确范围 PASS，零必改／阻塞／候选修补。原根融合给 J >= p_D² R；同一 Gaussian 观察的能量比较及完整删根的 O(B sqrt(delta)) 误差已支付，真实选择协方差和正响应缺口保留。完整两 prior／全实尺度条件不变，原题仍 OPEN。[完整报告](output/continuation-root-fusion-and-selected-pool-response-2026-10-12.md)与[完整证据包](input/root-fusion-and-selected-pool-response/README.md)。
