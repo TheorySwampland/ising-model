@@ -1,0 +1,270 @@
+{
+  "batch": "035",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete FRC v1, one full noncontributor PASS, actual author and root acceptance; no publication is pre-recorded.",
+  "baseline": {
+    "published_own_commit": "0264c38e7e5305df813ed61a9260a68ca1680189",
+    "own_tree": "672ad46ec6ac9c53cedce33db1a707a01ce0fa13",
+    "own_blobs": 547,
+    "readme": {
+      "path": "README.md",
+      "bytes": 129764,
+      "lf": 602,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "ab022743703425e649c6f7b4fda63e0f0110e420",
+      "sha256": "3689a4240ec50b67e20121f24fda136a1ce45c38e3a7258cc9c719ff06bf74ce"
+    }
+  },
+  "science": {
+    "object": "Complete nine-section FRC1-FRC35 and all unnumbered proofs.",
+    "original_state": "Canonical free original unit-nearest-neighbor zero-field critical Ising on Z^3, every physical edge coefficient beta_c.",
+    "sources": "Fixed nonzero nonnegative summable upper w and plane ell; z_w=mu Q_w^2, z_ell=mu T_ell^2 remain distinct and positive.",
+    "component_prior": "Actual complete finite q-component law pi_w(C)=W_C^2 B(E_C)/z_w; all ordered marks including repeated active marks remain; no ordinary or geometric conditional prior.",
+    "physical_exterior": "H_C induced on Z^3 minus C and theta C; retained original beta_c; each finite rung (y,theta y) has h_y=beta_c times its contact count with C.",
+    "finite_normalizer": "B_Lambda(E_C)=a_C exp(-sum h) Z_LambdaC^0 (product cosh h_e) Z_C^r /Z_Lambda; no infinite partition function or cancellation against z_w.",
+    "density": "Actual full-FK baseline marginal D_K/Z_K; D_K=sum_B product_e tanh(h_e) I_boundaryB. Full-FK association is identified from ES, not inferred for an arbitrary density tilt.",
+    "saturation": "J_K intersects every feasible boundary parity event; feasibility is even parity within each deterministic baseline component. A finite common repair pays strictly positive fixed-C probability, including cavities and infeasible singleton-rung labels.",
+    "connection": "On J_K every full connection between two vertices of one deterministic baseline component already occurs in the baseline. The intact plane supplies that source condition.",
+    "upper": "0<=c_{T_ell^2}(C)<=U_C(ell)=phi_C^0(S_C|J_C)-phi_C^0(S_C)<=||ell||_1^2.",
+    "passage": "Fixed finite C and rung set; global feasibility stabilizes in sufficiently large free boxes; finite path witnesses pass parity, saturation and actual density. Bounded finite physical tilts plus original critical spin uniqueness identify the exact spin laws. Deterministic summable-source tails follow at fixed scale.",
+    "deletion": "The existing GR42 geometric infimum certificate P_C^del<=d_{T_ell^2}(C) is reproduced with the original full-NN vacuum restriction weights, actual insertion denominator, isolated deleted vertices and fresh independent deleted-FK law; the infinite ordered coupling is identified before applying its pointwise bound.",
+    "signed_average": "B_{T_ell^2}/(2 z_w z_ell)>=max{0,E_pi[P_C^del-U_C]/z_ell}. The maximum is outside the whole expectation; unfavorable C cannot be discarded.",
+    "scope": "No H2, Gaussian branch or quantitative critical rate is used. No positive normalized signed budget, mesh field limit, non-Gaussianity or conformal covariance is proved.",
+    "attribution": "CWC37 method extension to edge-specific finite rungs and original FCS application, combined with old GR42 lower certificate. No new general FK comparison or repository-wide priority claim."
+  },
+  "objects": {
+    "main": {
+      "path": "work/finite-rung-compensation.md",
+      "bytes": 32707,
+      "lf": 396,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "70c63617a5fac6b1a2dfa1668bb048a7a940129c",
+      "sha256": "7940e493e17215b7c05cbd0cf272adc0ab91c96ccf4e60b2a409e3de733468c7"
+    },
+    "review": {
+      "path": "work/review-finite-rung-compensation.md",
+      "bytes": 25164,
+      "lf": 129,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "6a466b9dd3bc92dd26189f8c5e917f0974d0218c",
+      "sha256": "bd2986c8b663ce850a81fa3ca835437df2ae5105ea2151cc204cfe2288ed794e"
+    },
+    "accepted_handoff": {
+      "path": "msg/finite-rung-compensation.md",
+      "bytes": 22515,
+      "lf": 172,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "2ae4f93618ba5f1433434dd21500896de952e553",
+      "sha256": "0d2fc34663a6da0ef74e8074fea97b58e7c426232dae731b54990453e0171a08"
+    },
+    "pre_review_handoff": {
+      "bytes": 18692,
+      "lf": 154,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "2a4d6a77442d70fc9211ddc23758a33aa9979ba6",
+      "sha256": "c2f84d619e662473b37351ff97f233c397257e2b9c8b0669ac8b8c3621b2ff95"
+    },
+    "report": {
+      "path": "output/batch-035.md",
+      "bytes": 22527,
+      "lf": 284,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "5e11e53c2700af166cd8d220520ca49c71a8b7e9",
+      "sha256": "df1ba70212171072dda89be7aab1597155a3e4cd94e8580bb5dbaf1cd381dece"
+    }
+  },
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "peer032"
+    ],
+    "reviewer": "audit033",
+    "new_complete_noncontributor_votes": 1,
+    "nonblind": true,
+    "verdict": "PASS; no required mathematical change or unresolved mathematical objection",
+    "author_version": "v1",
+    "mathematical_revision_rounds": 0,
+    "author_main_whole_meta_clock": "2026-10-12 23:17:23 UTC",
+    "author_pre_whole_meta_clock": "2026-10-12 23:22:45 UTC",
+    "reviewer_main_pre_whole_meta_clock": "2026-10-12 23:26:41 UTC",
+    "reviewer_needed_sources_complete_clock": "2026-10-12 23:29:32 UTC",
+    "reviewer_saved_review_whole_meta_clock": "2026-10-12 23:32:43 UTC",
+    "author_review_whole_meta_clock": "2026-10-12 23:33:37 UTC",
+    "author_acceptance_append_meta_clock": "2026-10-12 23:34:36 UTC",
+    "reviewer_append_prefix_confirmation_clock": "2026-10-12 23:37:39 UTC",
+    "append": "Only LF155-172; original pre154 exactly preserved; main and review unchanged.",
+    "root_main_pre_full_CWC_full_clock": "2026-10-12 23:28:42 UTC",
+    "root_review_whole_meta_acceptance_clock": "2026-10-12 23:33:14 UTC",
+    "root_actual_acceptance_append_meta_clock": "2026-10-12 23:35:03 UTC",
+    "root_decision": "ACCEPT entire scoped PASS as coauthor, zero added votes."
+  },
+  "sources": {
+    "CWC37": {
+      "pin": "9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md",
+      "blob": "771c76d6a98d8cf99730c0db1e72f7b01924a608",
+      "adopted": "Sections2-4 actual density, feasibility, saturation and same-component full increment.",
+      "writing_author": "Earlier complete455 main, complete102 report and193 review plus selected actual review/acceptance capsules; current fresh1-112 and113-225. Exact bytes and actor scopes in handoff and published remote034.",
+      "reviewer": "Complete455 in1-155/156-310/311-455 before candidate. Peer separate review/acceptance packets not reread by this actor; no remote raw-byte SHA256 claim.",
+      "root": "Cumulative actual complete455 from fixed-pin plugin body: first1-135, then136-235/236-315/316-455, completed23:28:42 UTC. This is a direct source reading distinct from the earlier intake reading.",
+      "not_imported": "Nearest-neighbor plaquette size/radius bound, ordinary interlacement prior, cavity-frequency fee or growing-obstacle theorem."
+    },
+    "GR42": {
+      "pin": "9a6b5c08e6a90e8144c29bc3f806f0af009c55d1",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md",
+      "blob": "594467da3c0b98bba33d73ddf1b7764ea56a239a",
+      "writing_author": "Actual1-100/101-190/236-364; needed GR1-10,13-17. Not whole593 or separate old review/acceptance.",
+      "reviewer": "Actual contiguous1-364, including repaired191-235, plus535-593 source/limitations. Not365-534 or complete separate old review/acceptance.",
+      "root": "Required full geometric proof and exact weights actually read in the self-contained FRC section7; no new whole-GR or peer-review read is claimed."
+    },
+    "FCS": {
+      "path": "work/folded-cluster-source-law.md",
+      "blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+      "writing_author": "Earlier actual whole422, prior intake1-287; current fresh1-153 and164-287 plus whole byte identity. No newly repeated288-422 claim.",
+      "reviewer": "Complete422 and old complete191-line review, plus actual necessary CC/FE/FSC sources below.",
+      "root": "Established own FCS source and prior completed research retained. Current complete FRC reproduction read; no fresh FCS ancestor-wide audit is asserted."
+    },
+    "FSC": {
+      "path": "work/folded-sector-completion.md",
+      "blob": "c5144a3e973a41a3ca59ea42ceac1e444940565d",
+      "writing_author": "Current complete232,1-160/161-232.",
+      "reviewer": "Current complete232,1-125/126-232. Original critical continuity remains explicit."
+    },
+    "CC": {
+      "path": "work/conditional-cumulant.md",
+      "blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "reviewer": "Actual1-210, complete adopted physical partition/domain sign and fixed-source passage. Later diagnostics not used or run."
+    },
+    "FE": {
+      "path": "work/folded-boundary-exhaustion.md",
+      "blob": "472d046e9bea742c81ca75decdf775766e6328f4",
+      "reviewer": "Actual1-195 and226-265; physical shell comparison, folded kernel and original uniqueness/product; no quantitative rate."
+    },
+    "IF": {
+      "path": "work/information-flow.md",
+      "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "reviewer": "Continuing-session actual complete159 through SPI034, with full DSS proof and explicit ADS critical continuity premise."
+    },
+    "classical_primary": {
+      "Lebowitz": {
+        "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+        "reviewer": "All returned text0-201 read; some formulas garbled. Screenshot requests returned text placeholders, no pixels. CC finite proof separately read and reconstructed; no inherited visual claim."
+      },
+      "ADS": {
+        "url": "https://arxiv.org/html/1311.1937v3",
+        "adopted": "Original NN critical plus magnetization tends to zero, hence uniqueness. No quantitative rate.",
+        "reviewer": "Earlier actual author-PDF0-322 and237-464; official-v3 statements including153-247. Statement/applicability verification, not full ADS proof."
+      },
+      "DSS": {
+        "url": "https://arxiv.org/html/2107.09243v3",
+        "reviewer": "Continuing-session actual completeHTML24-308 used by IF; not an unproved critical exponential-mixing assertion."
+      }
+    },
+    "bounded_peer333_overlap": {
+      "pin": "ebead28e961db0b0a69dd194ebc6b8de0d886b60",
+      "writing_author": "README1-24; complete report224, CQA358 andWMJ251. Exact identities and reads in pre section5; clock23:08:28 UTC.",
+      "boundary": "Only these actual objects checked. Their review/acceptance and full ancestors not read or adopted. Clipped metadata patches count as no proof reading. No matching FCS application in those read objects, not global novelty."
+    },
+    "scope_rule": "Every actor's source reading is separate; old reviews, source preparation, author checks and root receptions add zero FRC votes."
+  },
+  "execution": {
+    "mathematics": "Hand arguments only.",
+    "python": "uv run for text, JSON, bytes and hashes only; no mathematical program.",
+    "github_network": "GitHub plugin only.",
+    "other_units_and_shared_paths": "Read-only and preserved on actual-parent publication."
+  },
+  "publication034_receipt": {
+    "path": "msg/publication-034.md",
+    "bytes": 5740,
+    "lf": 53,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "cbf287d0977cbd7f2a4e95abcc6e901e9c898afa",
+    "sha256": "79bd974948783c3057ff553073c70c09281c34095db9d991b13f6d9e0cec54d3",
+    "root_actual_whole_read_meta_clock": "2026-10-12 23:30:21 UTC"
+  },
+  "remaining_target": [
+    "Original H2 with one fixed pure-power amplitude",
+    "One complete all-real-mesh tempered-field law and all real Schwartz mixed moments",
+    "Original non-Gaussianity and a positive normalized compensated response",
+    "Full scalar OS including clustering and smooth separated kernels",
+    "Complete finite-image Mobius/SCT covariance"
+  ],
+  "report_reception": {
+    "writing_author_whole_meta_clock": "2026-10-12 23:38:35 UTC",
+    "root_actual_whole_meta_clock": "2026-10-12 23:39:25 UTC",
+    "root_read_ranges": [
+      "1-150",
+      "151-284"
+    ]
+  },
+  "peer_PPS40_intake": {
+    "path": "msg/remote-update-035.md",
+    "bytes": 17605,
+    "lf": 143,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "6e23864fd20b702767d1afa1c6f47fc86f7218d8",
+    "sha256": "492c2f748bbf7ff0f1a5d08651a4b2bd578a008de4c7db7b644aeeec71e801f0",
+    "pin": "883f6137339acd35acd89308c608d950ccf146df",
+    "peer_unit": "Ising 3.3.10",
+    "writer": "peer032",
+    "writer_sources_status_reversal_complete_clock": "2026-10-12 23:39:14 UTC",
+    "writer_saved_intake_whole_meta_clock": "2026-10-12 23:42:18 UTC",
+    "root_saved_intake_whole_meta_clock": "2026-10-12 23:42:39 UTC",
+    "writer_direct_scope": "README1-75; complete PPS399, report126, review158; actual complete review-handoff365/root-accept79/author-accept128/status-delta36 capsules extracted from the source container. Exact canonical LF3/399 reversal recovers the initial reviewed 37297-B object.",
+    "root_direct_scope": "Complete own 143-LF intake plus its metadata; no root direct whole reading of the raw PPS main, review or peer acceptance capsules is claimed.",
+    "source_container_scope": "Parsed to locate exact selected records, not a whole semantic reading of the large JSON.",
+    "theorem_input": false,
+    "new_review_vote": false,
+    "continuation_status": "Proposed edge-specific coefficient extension of published PPS; not a formed or independently reviewed additional FRC theorem.",
+    "boundary": "PPS retains actual D/Z, partial random tail and deterministic family selection before fresh FK. No ordinary-obstacle prior, cavity fee or plaquette-cardinality estimate is imported into the physical FCS law.",
+    "remaining_fee": "Even an improved compensation budget must be averaged with deletion under the actual complete pi_w; the signed normalized positive floor is still unpaid."
+  },
+  "read_only_observation": {
+    "head": "0264c38e7e5305df813ed61a9260a68ca1680189",
+    "clock": "2026-10-12 23:39:48 UTC",
+    "root_tree": "03a19059001b3d0ec4aa414ffc83b4399c3abece",
+    "research_tree": "78e6fa1797e497d6bb46ea1810d1aca0ef8e2125",
+    "own_tree": "672ad46ec6ac9c53cedce33db1a707a01ce0fa13",
+    "AGENTS_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "ENTRY_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "rules_actual_whole_read_clock": "2026-10-12 23:10:07 UTC",
+    "rules_actual_whole_read_pin": "757b0787ce5b943835913dc1c9f4800e13d64ad9",
+    "boundary": "This is a completed observation, not a promise that main will remain fixed until commit. Fresh actual-parent preservation and expected_sha are still required."
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/finite-rung-compensation.md",
+      "work/review-finite-rung-compensation.md",
+      "msg/finite-rung-compensation.md",
+      "msg/publication-034.md",
+      "msg/remote-update-035.md",
+      "output/batch-035.md",
+      "input/source-035.json",
+      "msg/batch035-formation.md",
+      "output/manifest-035.json"
+    ],
+    "path_count": 10,
+    "new_paths": 9,
+    "preserved_old_non_readme": 546,
+    "own_blobs_after": 556,
+    "manifest_self_excluded": true,
+    "manifest_listed_files": 9,
+    "allowed_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/",
+    "expected_parent_required": true,
+    "force": false,
+    "outside_paths": "Every actual-parent shared/root and other research entry must be preserved byte-for-byte by its tree identity.",
+    "receipt": "Actual commit/update/readback, candidate count and final parent will be recorded only after they happen, in the following natural batch."
+  },
+  "assembly_boundary": "Source, formation and new README prefix are prepared after all six frozen companion objects and recorded receptions. This ledger does not pre-record its own whole-read check, the manifest check, publication, or completion of the original target."
+}
