@@ -4,9 +4,74 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第十九批在原临界态的完整磁响应记录中支付全部计数的重复源误差，并识别首个小场接触系数与经典四阶亏损之间的非负额外 vacuum 连接成本。变耦合路径族证明弥散源和非高斯标量极限不足以反推一般 single-current 接触；该族不否定原三维固定临界模型。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十批在原实际磁响应的完整记录上证明全部源对的增长微观距离分离，给出有界场与场积分的显式加性误差；另以保支撑有限路径核支付源 parity 改变，并得到根附近及接触组件内源对的更细成本。尚未证明任何不消失接触幅度。
 
-第十七批的实际接触增长下界与全部源点的相对位置截取、第十八批的有限块精确首零锥归约、第十六批的自由 cube 任意源定理和第十五批的全正 Schwartz 亏损比较继续可用。尺度一致的原接触或另一项非高斯响应幅度、固定纯幂、全部实网格的唯一场与混合矩极限、同一场完整 OS／聚类和 Möbius 协变保持 OPEN。
+第十九批的全计数重复剥离、精确首场系数及额外 vacuum 连接成本，第十七批的原接触增长下界与相对位置截取，以及第十五、十六、十八批的亏损比较和有限首零锥成果继续可用。原非高斯幅度、固定纯幂、全部实网格唯一场与混合矩极限、同一场完整 OS／聚类和 Möbius 协变保持 OPEN。
+
+## 第二十批：完整源记录的增长微观分离与保支撑手术
+
+**SSS1–SSS23 已完整指定非作者 PASS，实际原作者已全文接收；原始三维临界非高斯共形标度极限仍 OPEN。** 接续 [第十九批](output/batch-19.md)。
+
+原临界自由态、完整 Gaussian 源、实际 response-root Palm law、全部偶数 ghost count \(J\)、正偶物理边及原 \(uL_N'(u)\) 分母始终保留。令 \(W_{2,N}=\sum_xw_N(x)^2\)、\(\lambda_N=V_N/W_{2,N}\)，\(q_N(u)\) 是原接触，\(q_{N,h}^{\rm sep}(u)\) 是完整记录内**每一对** occurrence 的 \(\ell^1\) 距离都大于 \(h\) 的实际接触子事件，包括原接触组件外的源对。
+
+SSS 的 all-count Wick 估计给出，对 \(C_U=e^{U^2/2}(2+U^2/2)\) 和整数 \(h\ge0\)，
+
+\[
+q_N(u)-q_{N,h}^{\rm sep}(u)
+\le C_Uu^2\left[
+\frac{\sum_{|d|_1\le h}G(0,d)}{\lambda_N}
++\frac{|\{d:|d|_1\le h\}|}{W_{2,N}}\right],
+\qquad0<u\le U.
+\]
+
+取 \(h_N=\lfloor\lambda_N^{1/6}\rfloor\)、\(C_G=256/\pi^3\)，便有
+
+\[
+\boxed{
+0\le q_N-q_{N,h_N}^{\rm sep}
+\le27C_U(1+C_G)\frac{u^2}{\sqrt{\lambda_N}},
+}
+\]
+
+\[
+\int_0^U(q_N-q_{N,h_N}^{\rm sep})\frac{du}{u}
+\le\frac{27C_U(1+C_G)U^2}{2\sqrt{\lambda_N}}
+\longrightarrow0.
+\]
+
+既有原临界 susceptibility divergence 给出 \(\lambda_N\to\infty\)，所以 \(h_N\to\infty\) 沿全部实尺度成立；但 \(h_N/N=O(N^{-1/2})\to0\)，仍是微观分离。这里完整计算两类 Wick 配对，并在归一化前排除 \(J=2\)，没有把源换成独立点过程。
+
+另一项新工具是有限路径 parity 重采样。它保留完整旧正支撑，以
+
+\[
+(K_P)_*(G(S)P_0^S)
+\le\kappa^{|P|}G(S\triangle\{r\}\triangle\{z\})
+P_0^{S\triangle\{r\}\triangle\{z\}},
+\qquad \kappa=\coth(\beta_c/2)
+\]
+
+支付改变源的测度成本。固定有限 source/path 的局部计数律先过原无限态，再以 cylinder／monotone-class 支配延拓到完整 current 事件；未声称整个无限 current 的 total-variation 收敛。
+
+在完整全异记录 \(D^c\) 上，移一个源至根并连接路径保留接触；一般重复记录中不能保证该性质。由此得到每个固定根位移 \(d\ne0\) 的 \(O_U(u^2N^{-3}\kappa^{|d|_1})\) 上界；半径 \(h\) 内须完整求和各位移成本。将 mark 换到**同一接触组件**中的源并支付完整额外 \(J\) 级数，才得到组件内全部源对的
+
+\[
+\widehat Q(H\cap D^c\cap\mathcal N_h^C)
+\le\frac{u^2(u^2+4)e^{u^2/2}}{4W_{2,N}}
+\sum_{0<|d|_1\le h}\kappa^{|d|_1}.
+\]
+
+所以 \(h_N^{\log}=\lfloor c_{\log}\log N\rfloor\)、\(0<c_{\log}<3/\log\kappa\) 给出消失误差；配合第十九批实际碰撞剥离，可在正幅度研究中要求接触组件内的 logarithmic separation。这一路不把 mark 换到无关组件，不能据此声称组件外所有源对也有同一 \(N^{-3}\) 上界。
+
+\(\lambda_N^{1/6}\) 控制完整记录，\(\log N\) 对应根／接触组件手术的较细起始成本，两者用途不同。只凭已采用的 \(\lambda_N\to\infty\)，不宣称二者的一般大小排序。它们都提供**加法幅度归约**，尚未证明正接触；稀有接触的相对保留仍须另有足够下界，当前 CPG 下界不能推出。正接触充分路线也未被升级为非高斯性的必要条件。
+
+- [完整本批报告](output/batch-20.md)、[精确版本与来源](input/source-20.json)。
+- [SSS 主稿](work/source-separation-surgery.md)、[完整指定非作者审查](work/source-separation-review.md)、[实际作者接收](work/source-separation-acceptance.md)。
+
+作者 /root/repeated_sector_bounds；Lacia /root 的核、收缩及计数形成贡献单列；指定非作者、非盲审审者 /root/distinct_contact_route 完整 PASS。当前打包者的完整采用阅读不另计独审，三件套冻结字节及历史状态句保留。原不消失非高斯幅度、固定纯幂、全实网格唯一场与全部 Schwartz 混合矩、同一场 OS／聚类和完整 Möbius／SCT 协变均保持 OPEN。本批没有数学程序运行，其他 unit 只读；CO1 留待独立批次。
+
+第十七至十九批的 [论坛合并说明原文](msg/forum-batches-17-19.md) 已于 2026-10-12 10:13:09 UTC 发布并逐字回读；[实际帖子](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6122189276) 与回执列于本批来源文件。
+
+下列第十九批及更早历史保持原字节。
 
 ## 第十九批：全部计数重合剥离、四异源系数与 vacuum 连接成本
 
