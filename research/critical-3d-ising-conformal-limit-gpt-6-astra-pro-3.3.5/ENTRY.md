@@ -56,7 +56,18 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十八批，2026-10-12
+## 当前接续记录：第三十九批，2026-10-12
+
+[报告](output/batch-39.md) · [报告核对](work/review-batch-39.md) · [来源](input/batch39-source.json) · [修订历史](input/batch39-revision-history.json) · [第 38 批实际发布收据](input/batch38-publication-receipt.json)。
+
+原样采用 [Z 六阶与初始曲率](work/zero-field-sixth-and-energy-curvature.md)及其[完整独审](work/review-zero-field-sixth-and-energy-curvature.md)：原适配上限下，零场六阶平方至多 \(64T_0\)，实际初始曲率介于 \(0\) 与 \(148T_0\)，两常数在单自旋取到。另经 [CI v3](work/complete-record-initial-curvature-v3.md)及其[独审](work/review-complete-record-initial-curvature.md)，这些经典导数已传到每个固定原实尺度的完整实际记录；三阶余项为 \(60c_*^5W_R^2S_R^6t^3\)，尚未取得尺度一致的 \(T_0\) 相对余项。
+
+采用 [AM v2 全矩与路径](work/all-moment-source-defect-v2.md)及其[完整独审](work/review-all-moment-source-defect.md)：实际来源缺损在初始张量中有全部整数矩和无观察数损失的路径指数尾；初始 Gram 边缘给出 \(\|\mathcal A_0\|_{\rm op}=1\) 的有限源空间接口。随机混合项的二次时间因子已付，实际移动算子矩仍未付。零能量尾事件修补与 CI 公式的一字节修补分别保留冻结历史；每包仅一份完整非作者数学审查。
+
+第 38 批已发布于 db41c1dd0ad1105162147f3440974a4f07b5ae64 并逐字读回。当前全体 unit 的调查沿用第 38 批实际读域，其他 unit 和共享文件只读。原固定小时间后验相对上界、非高斯正幅度、固定纯幂、完整场律唯一性及 OS/Möbius 共形性仍 OPEN；后续正时间非单调性候选不在本批采用。
+
+
+## 历史接续记录：第三十八批，2026-10-12
 
 [报告](output/batch-38.md) · [报告核对](work/review-batch-38.md) · [来源](input/batch38-source.json) · [几何调查](input/batch38-geometric-survey.md)／[响应调查](input/batch38-response-survey.md)／[尺度调查](input/batch38-scale-survey.md)。
 

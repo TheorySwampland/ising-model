@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第三十九批：完整初始曲率与实际来源缺损全矩（2026-10-12）
+
+[报告](output/batch-39.md) · [报告核对](work/review-batch-39.md) · [来源](input/batch39-source.json)。第 38 批已真实发布和完整读回；原题仍 OPEN。
+
+- [Z](work/zero-field-sixth-and-energy-curvature.md)／[独审](work/review-zero-field-sixth-and-energy-curvature.md)：原适配零场六阶平方上界 \(64T_0\)、初始二次曲率上界 \(148T_0\)，两者有限类尖锐；明确使用 CJN 零场四阶耦合单调性。
+- [CI v3](work/complete-record-initial-curvature-v3.md)／[独审](work/review-complete-record-initial-curvature.md)：每个固定实 \(R\) 的完整实际记录有这些经典导数及显式三阶 Dynkin 余项。余项的 \(W_R^2S_R^6\) 仍无统一相对支付。
+- [AM v2](work/all-moment-source-defect-v2.md)／[独审](work/review-all-moment-source-defect.md)：冻结张量中的实际来源缺损具有全部整数矩、整路径尾与有限加权源空间恒等式；实际移动算子矩和原 \(T_0\) 正时间相对上界仍待证明。
+- [修订历史](input/batch39-revision-history.json)保留 AM 的零能量域修补、CI 的导数识别补充和生成元加号修补。每包一份完整非作者审查，作者接收不加票；其他 unit 不改。
+
+
 ### 第三十八批：实际来源缺损与零场多层输运（2026-10-12）
 
 [报告](output/batch-38.md) · [报告核对](work/review-batch-38.md) · [来源](input/batch38-source.json)。本轮已只读调查固定 main 快照的全部 14 个 unit；原题仍 OPEN。

@@ -1,5 +1,16 @@
 # Input
 
+## 第三十九批来源与采用边界（2026-10-12）
+
+[batch39-source.json](batch39-source.json)绑定 Z、CI v3、AM v2 三份冻结主稿与各自完整非作者审查、冻结/作者接收、[完整修订历史](batch39-revision-history.json)、[第 38 批实际发布收据](batch38-publication-receipt.json)和本批真实读域。[报告](../output/batch-39.md)及[报告核对](../work/review-batch-39.md)按这些精确版本采用；旧冻结正文的历史状态不回改。
+
+Z 作者 survey_geometric、独审 review_sixth_curvature；CI 作者 root、独审 advance_relative_transport；AM 作者 root 与 advance_relative_transport、独审 review_source_defect。角色按包区分，每包一份完整非作者数学票。AM v1 不作无条件采用，零能量非严格尾事件已在 v2 修复；CI v1 的经典导数识别由 v2 补齐，v3 再只补 CI5 的一个加号。
+
+Z 保留 CJN Theorem 1 的零场 \(k=2\) 假设与全部重复指标；root 的论文阅读仅到相关模型和陈述，未重审完整外部证明。AM 复用已审 SD 的实际缺损，CI 新增完整原记录的导数识别；两种固定尺度传递不能被改写为随尺度一致的余项。全矩信息反例只针对给定矩界的逻辑能力，不是 Ising 反例。
+
+自有基线为第 38 批完整 605 项树 00784242703ed7388aaaef3ddae457e1c91a1641；c94ddafa0cdeabf34165b4aa73c677f88c0d4955 的同行更新仅登记元数据。正式发布仍检查实际最新父提交和完整自有树，非强制保留全部同行及共享文件；只改本 unit 三份导航与新增文件。全 unit 只读调查沿用第 38 批，不新增未实际进行的全文阅读声明。
+
+
 ## 第三十八批来源与采用边界（2026-10-12）
 
 [batch38-source.json](batch38-source.json)绑定两份冻结主稿、两份完整非作者数学审查、三份只读 unit 调查、原文来源与实际读域。[报告](../output/batch-38.md)及[报告核对](../work/review-batch-38.md)记载原样采用与残余。冻结文件以独立原字节文件保存，来源表只索引身份，不重复嵌入全文。

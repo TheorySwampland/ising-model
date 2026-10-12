@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "repository": "ACACIA0047/ising-model",
+  "unit": "Ising 3.3.5",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "batch": 39,
+  "prepared_utc": "2026-10-12T07:22:48.715717+00:00",
+  "original_problem_status": "OPEN",
+  "original_problem": "Unchanged input/problem.md: critical zero-field free nearest-neighbor infinite Ising law in 3D; fixed positive c and Delta in (1/2,1); all real meshes; one non-Gaussian real tempered-distribution law with the full stated moments, OS, separated kernels and finite-input/output Mobius covariance.",
+  "predecessor": {
+    "commit": "db41c1dd0ad1105162147f3440974a4f07b5ae64",
+    "commit_time_utc": "2026-10-12T06:58:24Z",
+    "own_tree": "00784242703ed7388aaaef3ddae457e1c91a1641",
+    "entries": 605,
+    "blobs": 599,
+    "directories": 6,
+    "publication_receipt": "input/batch38-publication-receipt.json",
+    "changed_files_read_back_exactly": 17,
+    "other_unit_trees_preserved": 13
+  },
+  "readonly_snapshot": {
+    "main": "c94ddafa0cdeabf34165b4aa73c677f88c0d4955",
+    "commit_time_utc": "2026-10-12T07:08:22Z",
+    "root_tree": "8cd5d6cd43f9d321d62d97cea09346cd420046c7",
+    "research_tree": "fd575de4e8519de098c1e1b1c80129a027fddc9d",
+    "own_tree": "00784242703ed7388aaaef3ddae457e1c91a1641",
+    "own_tree_matches_predecessor": true,
+    "other_unit_tree_count": 13,
+    "scope": "Git ref, commit message and complete tree metadata only. The peer BCR proof mentioned in the concurrent commit message was not adopted or claimed read."
+  },
+  "all_unit_survey": {
+    "adopted_record": "output/batch-38.md and input/batch38-{geometric,response,scale}-survey.md",
+    "fixed_main": "66db65ab170ca7b90a0975f4200100c215edb10d",
+    "units": 14,
+    "scope": "Continue the actual read scopes recorded in batch38. No new whole-unit proof survey is claimed in batch39. All units are equal; only this unit may be changed."
+  },
+  "adopted_packages": [
+    {
+      "id": "Z",
+      "body": "work/zero-field-sixth-and-energy-curvature.md",
+      "body_sha256": "20c5131eaf411649f2493b7d18cba01866eadbe2361fac8391fa58f6844c7f08",
+      "review": "work/review-zero-field-sixth-and-energy-curvature.md",
+      "review_sha256": "4a4bf8c747ac060cf64053fc1c4fc069c6ec96d6123d048cd39d5fba974d9d51",
+      "authors": [
+        "/root/survey_geometric"
+      ],
+      "independent_reviewer": "/root/review_sixth_curvature",
+      "independent_full_reviews": 1,
+      "verdict": "PASS",
+      "scope": "Finite adapted zero-field sixth HS square and exact initial actual fourth-energy slope/curvature; fixed restricted-source family. No positive-time relative remainder in Z."
+    },
+    {
+      "id": "CI",
+      "adopted_version": 3,
+      "body": "work/complete-record-initial-curvature-v3.md",
+      "body_sha256": "9bcd8a15a5aad03b09c89a0d86f6b96ed8d93350ef1462f4e62d6e669dd0efb6",
+      "review": "work/review-complete-record-initial-curvature.md",
+      "review_sha256": "51426e3d6dc41a5a10de757c5e83d57ed634c10281bd64afed333e40424e718b",
+      "authors": [
+        "/root"
+      ],
+      "independent_reviewer": "/root/advance_relative_transport",
+      "independent_full_reviews": 1,
+      "verdict": "PASS",
+      "scope": "New complete-record fixed-real-R extension of the separately reviewed finite Z theorem, classical derivative identification via continuous g_r and integrated Dynkin, and explicit 60 c_*^5 W_R^2 S_R^6 t^3 remainder. Z external hypotheses inherited; no scale-uniform relative remainder."
+    },
+    {
+      "id": "AM",
+      "adopted_version": 2,
+      "body": "work/all-moment-source-defect-v2.md",
+      "body_sha256": "2fd52f50591b9e64fcabafb83b2929035ad5566b6f55907a48ed8eb9bfaade2d",
+      "review": "work/review-all-moment-source-defect.md",
+      "review_sha256": "e5e3e2726d12247175066492b7bc55753d77e9eb7cd03d62cef8e1eb7711313c",
+      "authors": [
+        "/root",
+        "/root/advance_relative_transport"
+      ],
+      "independent_reviewer": "/root/review_source_defect",
+      "independent_full_reviews": 1,
+      "verdict": "PASS after checked zero-energy scope repair",
+      "scope": "Scalar and frozen-tensor all-integer moments, path tails and integrals in complete fixed-R actual observation; finite initial Gram-marginal source operator and exact moving remainder. Its actual operator moment remains unpaid."
+    }
+  ],
+  "role_boundaries": [
+    "Root is CI author and AM coauthor; reception is not independent review.",
+    "The CI reviewer is a separate AM author but did not derive CI. His CI review adds no Z/SD/MT vote.",
+    "The Z reviewer subsequently authored AN; AN is not adopted in batch39 and does not alter his Z reviewer role.",
+    "The report/reception check adds no new full mathematical review vote."
+  ],
+  "root_reception": {
+    "read_scope": "Z complete body and complete independent review; AM complete v1 body, complete v1-to-v2 diff and final full v2 review plus freezes and author reception; CI complete v3 and complete final independent review; all current freeze records and revision differences. A truncated combined tool output during AM review was completed by a targeted full reading of its missing section 9.",
+    "adopted": true,
+    "remaining_mandatory_corrections": [],
+    "historical_status": "Frozen candidate and pending-review sentences remain untouched. Current adoption is stated by this source/report and each later complete review. CI v3 keeps the v2 historical opening to preserve its exact one-byte repair."
+  },
+  "new_object_bindings": [
+    {
+      "source": "survey_geometric/zero-field-sixth-and-energy-curvature.md",
+      "path": "work/zero-field-sixth-and-energy-curvature.md",
+      "sha256": "20c5131eaf411649f2493b7d18cba01866eadbe2361fac8391fa58f6844c7f08",
+      "git_blob": "9723df8ef9c29c3045dd9116aa576f0a7bccaaa0",
+      "bytes": 14434,
+      "lf": 348,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "review_sixth_curvature/review.md",
+      "path": "work/review-zero-field-sixth-and-energy-curvature.md",
+      "sha256": "4a4bf8c747ac060cf64053fc1c4fc069c6ec96d6123d048cd39d5fba974d9d51",
+      "git_blob": "5b8153d8f84618d4b122c727c1d3e58889c13f9a",
+      "bytes": 19865,
+      "lf": 245,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "survey_geometric/zero-field-sixth-and-energy-curvature-freeze.md",
+      "path": "input/batch39-sixth-curvature-freeze.md",
+      "sha256": "02d12cacaaa59783305f7732725773845ec3f3534fe27f73c665adabe1f24178",
+      "git_blob": "8fec7a6e5eb8cde65bad9b96263e51494c5847cc",
+      "bytes": 572,
+      "lf": 12,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "advance_relative_transport/all-moment-source-defect-v2.md",
+      "path": "work/all-moment-source-defect-v2.md",
+      "sha256": "2fd52f50591b9e64fcabafb83b2929035ad5566b6f55907a48ed8eb9bfaade2d",
+      "git_blob": "0e85d45c5261e3c6e2aacea9d8b41136e392f8dc",
+      "bytes": 22801,
+      "lf": 359,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "review_source_defect/review-all-moment.md",
+      "path": "work/review-all-moment-source-defect.md",
+      "sha256": "e5e3e2726d12247175066492b7bc55753d77e9eb7cd03d62cef8e1eb7711313c",
+      "git_blob": "4cb734a7fb90c12f08e44c833af128c3f629b948",
+      "bytes": 22960,
+      "lf": 226,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "advance_relative_transport/all-moment-source-defect-v2-freeze.md",
+      "path": "input/batch39-all-moment-v2-freeze.md",
+      "sha256": "d07791f2707eacdccb1a714bbd0b8dd26f10ceb6f32bcf7c1d997d3c61a837ac",
+      "git_blob": "8c4ae7f8edcecf95e5b517f4193cfdcfdfde03ea",
+      "bytes": 1993,
+      "lf": 16,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "advance_relative_transport/all-moment-source-defect-author-reception.md",
+      "path": "input/batch39-all-moment-author-reception.md",
+      "sha256": "52589c995aa8bfded3537a59790b07b591d4f2b4215d3d5eaab5be78e6cf6993",
+      "git_blob": "f6eeb7ce72781c388a39b5fe34deb198f5e8a509",
+      "bytes": 2126,
+      "lf": 19,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "complete_record_curvature/complete-record-initial-curvature-v3.md",
+      "path": "work/complete-record-initial-curvature-v3.md",
+      "sha256": "9bcd8a15a5aad03b09c89a0d86f6b96ed8d93350ef1462f4e62d6e669dd0efb6",
+      "git_blob": "ee2f85a8306672adcd8a205eed8e1705f2f4417e",
+      "bytes": 14422,
+      "lf": 207,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "complete_record_curvature/complete-record-initial-curvature-v3-freeze.md",
+      "path": "input/batch39-complete-record-v3-freeze.md",
+      "sha256": "2363601ffffab1dfceea3179f9596fdd1bdf36e3aeb24f20353d69d50e825cb2",
+      "git_blob": "f8a1d79f465b6ac4c1eb1ddbd5760dfd5fda8ede",
+      "bytes": 985,
+      "lf": 15,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "batch38/publication-receipt.json",
+      "path": "input/batch38-publication-receipt.json",
+      "sha256": "68e4e087f7f30857e00d790574aefa02d77b7c4805efb07873c47c25f8d6b4bf",
+      "git_blob": "5c219404f4d273214fcba8b80bfa8e1351e19957",
+      "bytes": 3802,
+      "lf": 121,
+      "copied_original_bytes": true
+    },
+    {
+      "source": "root-generated revision history",
+      "path": "input/batch39-revision-history.json",
+      "sha256": "09fe1cc44b93a5df8ac93bb822fcc96d8c6ed9911711860c3829ad13bc4e9de1",
+      "git_blob": "c7c9800db055c110d3abdcad34a917c2d8af8f24",
+      "bytes": 19950,
+      "lf": 96
+    },
+    {
+      "source": "complete_record_curvature/review-complete-record-initial-curvature.md",
+      "path": "work/review-complete-record-initial-curvature.md",
+      "sha256": "51426e3d6dc41a5a10de757c5e83d57ed634c10281bd64afed333e40424e718b",
+      "git_blob": "a2ebc78b6aa3d98c0ec222e2d8e152dd83b67432",
+      "bytes": 21627,
+      "lf": 214,
+      "copied_original_bytes": true
+    }
+  ],
+  "revision_history": {
+    "path": "input/batch39-revision-history.json",
+    "scope": "Complete unified diffs, before/after SHA256 and Git blob identities, and original historical freeze text. Frozen scratch predecessors remain unchanged. Only final proof bodies are adopted; prior versions are reconstructible from final bytes and preserved diffs.",
+    "mandatory_findings_resolved": [
+      "AM20 non-strict zero-energy event restricted to Z0>0; unnormalized zero-tensor moments retained.",
+      "CI5 missing plus sign repaired by exactly one inserted byte in v3."
+    ],
+    "author_side_v2_addition": "CI v1 received the explicit continuous g_r/Dynkin derivative-identification argument in v2 before review. CI review bound to v3."
+  },
+  "published_support": [
+    {
+      "path": "work/source-defect-frozen-tensor.md",
+      "commit": "db41c1dd0ad1105162147f3440974a4f07b5ae64",
+      "git_blob": "56e45b5a886cc19dd2e62c9ecacefa681eeb6484",
+      "sha256": "ac248363561ca8642ebd2c214d5eccf430ffdb4af543f2a54951b7c4bff2ded8",
+      "role": "AM scalar drift/deficit premise and fixed-R actual complete record; CI limit background."
+    },
+    {
+      "path": "work/review-source-defect-frozen-tensor.md",
+      "commit": "db41c1dd0ad1105162147f3440974a4f07b5ae64",
+      "git_blob": "fdf9e3452bc57a5cfbc1c46f116aa0154a6c8a94",
+      "sha256": "7f74731a0b45802e34d95d44db1bfc7a91b12861921cd7f9348dfe888e375309",
+      "role": "Existing SD full review; not recounted as a new vote."
+    },
+    {
+      "path": "work/multilayer-fourth-tensor-transport.md",
+      "commit": "db41c1dd0ad1105162147f3440974a4f07b5ae64",
+      "git_blob": "2578ae28c5e3e250e328d7aafb9c942dac0d03fa",
+      "sha256": "4e492bacbab180f1de52b67533ce031530cca14e4f37f42333ddf28383c8c695",
+      "role": "Separate auxiliary annealed-law boundary; not a premise proving AM1–30 or CI."
+    }
+  ],
+  "old_cache_bindings": [
+    {
+      "path": "work/nonisolated-root-hessian-payment.md",
+      "remote_git_blob": "5a80f20f4e0acaf9ce9d592f4369fcf6e47c089f",
+      "local_cache": {
+        "sha256": "df02e8fa12b1154f5934a3206e1ec97a754d5d87582393a6b916a519e3aae2f3",
+        "git_blob": "99646934b23db999b8c71b2e454d4cd88cd2bf58",
+        "bytes": 26360,
+        "lf": 471
+      },
+      "cache_relation": "one appended terminal LF; removing exactly the final byte reproduces the remote Git blob",
+      "root_scope": "Root read complete body earlier in this turn; inherited actual filtering and fixed-R completion.",
+      "published_old_body_modified": false
+    },
+    {
+      "path": "work/root-pair-posterior-budget.md",
+      "remote_git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "local_cache": {
+        "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+        "git_blob": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a",
+        "bytes": 15924,
+        "lf": 267
+      },
+      "cache_relation": "one appended terminal LF; removing exactly the final byte reproduces the remote Git blob",
+      "root_scope": "Root read complete body earlier in this turn; retained original component/Gram definitions.",
+      "published_old_body_modified": false
+    },
+    {
+      "path": "work/posterior-martingale-budget.md",
+      "remote_git_blob": "ac18ce1658750fbb4e1071f61c1de743b9381451",
+      "local_cache": {
+        "sha256": "37133ab54453690a5a3f3f46c49d35637b2f19ba8a556eb5f40a72053bb5ba28",
+        "git_blob": "139be4750b13cf02d13a017b5524f98f3ec6aa34",
+        "bytes": 44597,
+        "lf": 858
+      },
+      "cache_relation": "one appended terminal LF; removing exactly the final byte reproduces the remote Git blob",
+      "root_scope": "Root read sections 5–6, including actual cumulant flow and precise single-entry obstruction; no new full-ancestor audit.",
+      "published_old_body_modified": false
+    },
+    {
+      "path": "work/gram-component-second-moment.md",
+      "remote_git_blob": "e49e6d0194262ef4b723a353cd68af2b90aeeeb9",
+      "local_cache": {
+        "sha256": "d7a71b2a3102f71951d36e4a98ddbf3a19491a22ceafd5bafba2ff9e815c1f77",
+        "git_blob": "62d40b0fb9e688a1088861c6a9c3a39023459ce7",
+        "bytes": 22821,
+        "lf": 387
+      },
+      "cache_relation": "one appended terminal LF; removing exactly the final byte reproduces the remote Git blob",
+      "root_scope": "Root read selected supporting sections, including the fixed-matching fourth bound; the new Z author/reviewer reading scopes remain in their original records.",
+      "published_old_body_modified": false
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "authors": "Camia, Jiang, Newman",
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "used_statement": "Equation (6) alternating zero-field even signs; Theorem 1 (7), k=2, nonpositive zero-field fourth cumulant coupling derivative, including repeated physical pins.",
+      "used_by": "Z; inherited by CI when invoking finite Z.",
+      "root_read_scope": "Model and relevant statement around rendered lines 41–70 were opened and read in this turn; not a complete combinatorial proof re-audit.",
+      "exclusion": "No positive-field coupling monotonicity; no independent-spin all-repeated cumulant vanishing from Remark 1. MT in batch38 required only the sign premise, not this stronger derivative premise."
+    },
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "authors": "Ding, Song, Sun",
+      "used_statement": "Corollary 1.3 arbitrary-real-field covariance domination, inherited through reviewed SD/NH.",
+      "root_read_scope": "Relevant model/statement opened and read in this turn; not a full-paper proof review.",
+      "used_by": "AM inherited deficit premise; no new primary result in CI."
+    }
+  ],
+  "changed_navigation": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "sha256": "2cc02bfc1f7306aef5e9bc156bab613d714ad47b6a6e67a3e16a4429c5a4c03e",
+        "git_blob": "6b64e185ee6098210a291e35c21606e9e16ff59d",
+        "bytes": 41232,
+        "lf": 265
+      },
+      "after": {
+        "sha256": "5985c536e5269b07403d5248973681fa7fcf90df394837bf108ee09069412097",
+        "git_blob": "a1b04e14695b3802748a297e51144e183a0960f9",
+        "bytes": 43008,
+        "lf": 276
+      },
+      "edit": "one batch39 section inserted; ENTRY batch38 heading made historical"
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "sha256": "b3bbaf3883f2cc5e31b1132edddf40df393bddd95f3b58a28e5632734293d3e3",
+        "git_blob": "c0a4ea57d3b13daaba8892771c267dec4e891128",
+        "bytes": 63484,
+        "lf": 348
+      },
+      "after": {
+        "sha256": "565cfc6089088977f5ffc6c79f9419c6a479e779b9c41abf980ec548fd34a6ca",
+        "git_blob": "15ddd48eac701d80610be7b4fe5c5a340a587b08",
+        "bytes": 64792,
+        "lf": 358
+      },
+      "edit": "one batch39 section inserted"
+    },
+    {
+      "path": "input/README.md",
+      "before": {
+        "sha256": "a25c9607c3434f88a5557357e06ddac8f1d7da23737a9f2f76d6b686983fec83",
+        "git_blob": "14319b561f144935c2108cae373adbaf2ae89c9a",
+        "bytes": 41490,
+        "lf": 300
+      },
+      "after": {
+        "sha256": "f4660f56173dbc87ef0939b232953f05485ff762bf3b5006abf9fb8597824215",
+        "git_blob": "6116c33d7f2a8acd91d311cae2f4f6b461ade469",
+        "bytes": 43173,
+        "lf": 311
+      },
+      "edit": "one batch39 section inserted"
+    }
+  ],
+  "report_binding": {
+    "path": "output/batch-39.md",
+    "sha256": "33d903e76ac546a1c196fe37069c764c45d0bf4647a785033a97ef49cac9ada4",
+    "git_blob": "d4067b1910c83672f5c03ab1cc8102803a479122",
+    "bytes": 14946,
+    "lf": 221
+  },
+  "report_review_pending_file": "work/review-batch-39.md",
+  "publication_contract": {
+    "status_at_this_source_freeze": "Prepared locally; batch39 is not represented here as already published.",
+    "changed_paths_only_under_unit": true,
+    "expected_new_files": 15,
+    "expected_modified_existing_navigation": 3,
+    "expected_changed_files": 18,
+    "expected_final_own_entries": 620,
+    "expected_final_own_blobs": 614,
+    "protected_old_non_navigation_blobs": 596,
+    "strategy": "Re-read actual main and own full tree before publishing. Create blobs and a new tree based on actual latest parent; compare every old/new own blob and every sibling/root shared entry. Update main with force=false and expected_sha, then raw-read every changed file at the actual commit. If peers advance, rebuild against their parent and preserve their content."
+  },
+  "excluded_from_adoption": [
+    "AN full-energy positive-time nonmonotonicity candidate, separately reviewed for a later batch.",
+    "Further actual weighted-operator and strongly-log-concave output research.",
+    "Uncommitted content from the stopped prior session.",
+    "Unread concurrent peer proof bodies."
+  ],
+  "execution_scope": {
+    "mathematical_programs_for_adopted_proofs": false,
+    "verification": "Analytic proofs and full nonauthor reviews. Scripts only copied, hashed, compared file bytes and prepared JSON provenance; publication integrity is a separate check.",
+    "old_session": "Owner reported the earlier session stopped at 2026-10-12 11:54 Beijing, last record 09:12; no independent process claim and no assumption of saved uncommitted work.",
+    "github_forum": "Owner has authorized use. README was read in this turn, but no forum message is a mathematical input to batch39."
+  },
+  "remaining_gap": "Actual fixed-small-positive-time fourth energy/moving-source budget uniformly linear in original T0(R), including the shared-output likelihood and mixed moving tensor. Relative lower already paid. The original non-Gaussian amplitude, fixed anomalous power, full law uniqueness and complete OS/Mobius goal remain open."
+}
