@@ -841,3 +841,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 各阶系数是有限窗 signed add-one 积分的极限，固定阶 Taylor 余项一致为 \(O(u^{m+1})\)；代入 \(u=\alpha/R\) 覆盖全部充分大实数 R。有限空腔概率减去显式占据项后有相同结论。各阶常数可以依赖阶数，本批不证明解析性、无限 Taylor 级数收敛、无限乘积强度下绝对可积性或 Ising 响应的可微性。
 
 本批唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1。两位形成作者均已实际全文接收完整审票与交接；审查者兼任文档编辑，文档与接收均不增加票数。 见[第三十九批报告](output/batch-39.md)、[完整独审](msg/batch39-poisson-window-smoothness-review.md)、[缺口第 45 节](work/open-estimate.md)、[来源账](input/batch39-source.json)、[采用范围](msg/review-batch39-scope.md)与已核验的[第 38 批发布回执](output/publication-batch-38.json)。条件 FK 预算、正宏观响应、native 幅度及原题继续 OPEN。
+
+
+## 第四十批接续（2026-10-12 UTC）
+
+[PPS 部分奇偶饱和预算](work/partial-parity-saturation-budget.md)保留真实 FK 条件分母，只要求所选有限标签族饱和；未选标签支付显式 \((T_{\mathcal F}/d_{\mathcal F})Q(z)\) 费用。对位于同一确定性保留分量的源，取所有族与旧全开修补预算的有限最小值，得到不大于旧 P/J 预算的新上界。预算本身对全部非负可和源定义并单调；这不扩大损失比较的同分量范围。
+
+实际 ordinary 障碍与原始方差下，完整比较为 \(0\le\mathcal I_w/V_w\le1-A_w\le\mathfrak B_w+2q(u)\)，且 \(0\le\mathfrak B_w\le\mathfrak W_w\)。最小值在障碍期望内，标量 liminf 在期望后；全 Gaussian 对每个实 R 先完成固定源极限。有限四边形给出严格预算改善，但条件增量与乘上 \(Q/V\) 的系数尾仍无宏观估计。
+
+唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 见[第四十批报告](output/batch-40.md)、[完整独审](msg/batch40-partial-parity-saturation-review.md)、[缺口第 46 节](work/open-estimate.md)、[来源账](input/batch40-source.json)、[采用范围](msg/review-batch40-scope.md)与[第 39 批发布回执](output/publication-batch-39.json)。正宏观响应、native 幅度及原始非高斯共形极限继续 OPEN。

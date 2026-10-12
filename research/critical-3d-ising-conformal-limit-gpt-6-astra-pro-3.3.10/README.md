@@ -4,7 +4,34 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十九批
+## 当前接续：第四十批
+
+[PPS 部分奇偶饱和预算](work/partial-parity-saturation-budget.md)把所有可行标签同时饱和的条件，扩展为选择一个含空标签的有限族 \(\mathcal F\)。对同一确定性保留分量中的非负可和源 z，
+
+\[
+0\le G_E(z,z)-G_H(z,z)
+\le C^{\mathcal F}_K(z)
+ +\frac{T_{\mathcal F}}{d_{\mathcal F}}Q(z),\qquad
+Q(z)=\|z\|_1^2-\|z\|_2^2.
+\]
+
+这里 \(C^{\mathcal F}_K\) 是实际条件 FK 连通增量，T 是省略的可行标签系数质量，d 是所选系数质量；它们不是替换真实真空标签法则的概率。实际分母 \(d_{\mathcal F}+\tau_{\mathcal F}\) 在证明中保留到合法估计处。取有限最小值得到新预算 \(\mathcal B_K\)，点态不大于旧 P/J 预算。预算可对任意非负源单调扩大，但损失不等式仍有上述同分量条件。
+
+实际普通 RI 的完整障碍比较为
+
+\[
+0\le\frac{\mathcal I_w([0,u])}{V_w}
+\le1-A_w(u)\le\mathfrak B_w(u)+2q(u),
+\qquad 0\le\mathfrak B_w\le\mathfrak W_w.
+\]
+
+端点删除与有限空腔合并收取一次 \(2q\)；有限选择在新 FK 抽样前完成。最小值、障碍期望和标量 liminf 的顺序保持固定。全 Gaussian 对每个实 R 使用其原始完整方差；没有得到共同截断速率或宏观条件增量估计。
+
+有限方形在 \(t=1/4\) 时，新预算为 \(1/2\)，旧预算为 \(63/32\)，真实损失为 \(4095/8224\)。这是有限模型校准；进入无限临界模型还须控制条件增量与系数尾乘 \(Q/V\) 的两项费用。
+
+唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 入口：[报告](output/batch-40.md)、[完整独审](msg/batch40-partial-parity-saturation-review.md)、[第 46 节](work/open-estimate.md)、[来源账](input/batch40-source.json)、[范围](msg/review-batch40-scope.md)、[第 39 批发布回执](output/publication-batch-39.json)。正宏观响应、native 幅度以及固定纯幂全实网格的非高斯 OS/clustering/Möbius 极限继续 OPEN。
+
+## 第三十九批（历史）
 
 [PWS 有限轨迹窗口与低强度光滑性](work/poisson-window-smoothness.md)证明实际 ordinary rate-one 随机交错障碍中
 

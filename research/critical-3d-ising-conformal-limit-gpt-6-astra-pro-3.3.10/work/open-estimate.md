@@ -4962,3 +4962,77 @@ q(u)=\sum_{j=1}^m\frac{q^{(j)}(0)}{j!}u^j+\mathcal R_m(u),
 每个 q_L 整函数不使其无限窗口极限自动解析；本批没有控制阶数增长、复邻域或无限 Taylor 级数。这里的光滑性属于普通障碍的几何概率，也不证明 Ising 响应密度、条件预算导数或场的空间正则性。严格正的第一空腔系数和第38批比较是另外已记录的结果，本批的导数证明没有借用它们作为前提。
 
 本批唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1。两位形成作者均已实际全文接收完整审票与交接；审查者兼任文档编辑，文档与接收均不增加票数。 见[第三十九批报告](../output/batch-39.md)、[完整独审](../msg/batch39-poisson-window-smoothness-review.md)、[来源账](../input/batch39-source.json)、[采用范围](../msg/review-batch39-scope.md)与[第 38 批发布回执](../output/publication-batch-38.json)。条件 FK 预算、正宏观保留响应、native 方差幅度、Binder 缺口以及原固定纯幂全实网格的非高斯 OS/clustering/Möbius 极限继续 OPEN。
+
+
+## 46. 第四十批：部分奇偶饱和，条件增量和系数尾仍须估计
+
+### 46.1 真实分母与同一确定分量
+
+[PPS 主稿](partial-parity-saturation-budget.md)中，有限删除边集 K 的实际保留边 FK 边缘密度为 \(D_K/Z_K\)，真实真空标签权重为 \(t^{|B|}\phi_H(I_{\partial B})/Z_K\)。可行标签在每个确定性 H 分量都具有偶数个边界标记，包括有限分量。选族 \(\mathcal F\) 必须含空标签，并令
+
+\[
+d_{\mathcal F}=\sum_{B\in\mathcal F}t^{|B|},\quad
+T_{\mathcal F}=\sum_{B\ {\rm feasible},\,B\notin\mathcal F}t^{|B|},\quad
+\mathsf E_{\mathcal F}=\bigcap_{B\in\mathcal F}\{I_{\partial B}=1\}.
+\tag{46.1}
+\]
+
+实际有限 Edwards–Sokal 颜色插入给出两标记分子。对于处在同一确定性 H 分量的两个端点，不可行标签仍为零；在所选事件上，每个所选标签的两标记项都等于 H 连通指示。未选项有系数和上界。对角严格满足 \(N_{xx}=D_K\)，故尾项只乘非对角源质量 Q。
+
+对真正的全 FK 条件期望，分母为 \(d_{\mathcal F}+\tau_{\mathcal F}\)，其中 \(\tau_{\mathcal F}\ge0\)。保留这个分母直到使用其下界，得到
+
+\[
+0\le G_E(z,z)-G_H(z,z)
+\le C_K^{\mathcal F}(z)+\frac{T_{\mathcal F}}{d_{\mathcal F}}Q(z).
+\tag{46.2}
+\]
+
+没有用随机比值的平均替代均值比值，也没有把 \(t^{|B|}/d_K\) 当作真实真空法则。条件增量由未条件化 FK 的 association 保证非负；不假定条件化后的任意法则仍有 FKG。
+
+### 46.2 有限最小值与固定删除极限
+
+令 \(\mathcal B_K(z)\) 为所有有限族选项与旧全开修补选项的最小值。所选族全集给旧 J 选项，仅含空标签给 \((d_K-1)Q(z)\)，因此
+
+\[
+0\le\mathcal B_K(z)\le\min(C_K^P(z),C_K^J(z)).
+\tag{46.3}
+\]
+
+每个选项的核非负，故预算对全部非负可和源定义并单调；损失比较仍限于同一确定性分量。固定 K 后，有限共同修补集和有限路径见证使可行性及标记分割稳定；有限分量也逐一处理。真实柱事件恒等式先通过自由体积极限，再由有限测度唯一性扩展至全部保留边事件。条件分母在该固定 K 下有严格正界。之后才扩大到可和源，并通过有限最小值。没有构造无限饱和条件法则。
+
+### 46.3 完整 ordinary 障碍与一次源费用
+
+有限障碍 \(O'\subseteq\mathcal O^u\) 可依赖整份障碍，但必须先于新 FK 抽样选择。把源限制到删除 \(O'\) 后的无限分量，对其应用式(46.2)，再用预算的全源单调性扩大。原始二次型的精确差是
+
+\[
+G_E(w,w)-G_E(w_\infty,w_\infty)
+=2G_E(w-w_\infty,w)-G_E(w-w_\infty,w-w_\infty).
+\tag{46.4}
+\]
+
+完整空域的无限路径在部分删除后仍存在；站点平移不变性与非负源 Tonelli 因而只收取一次 \(2q(u)V_w\)。这一个费用已包含删除端点和有限空腔。论证直接重构，不依赖第38或39批。
+
+ORM 的原临界零自发磁化输入给每个固定源统一于诱导子域的协方差截断误差趋零。于是实际物理协方差先收敛，再将有限预算比较传给**障碍期望之后的标量 liminf**：
+
+\[
+0\le\frac{\mathcal I_w([0,u])}{V_w}
+\le1-A_w(u)\le\mathfrak B_w(u)+2q(u),
+\qquad 0\le\mathfrak B_w(u)\le\mathfrak W_w(u).
+\tag{46.5}
+\]
+
+有限最小值仍在期望内。这里只传递实际物理量，不声称条件事件或条件预算本身收敛。响应是无原子的 Stieltjes 累积测度，没有由此推出绝对连续性。对全 Gaussian 每个实 \(R\ge1\) 和 \(u=\alpha/R\)，都先完成固定 R 的这些极限；没有共同 \(N(R)\) 速率。
+
+### 46.4 有限严格改善与未付宏观接口
+
+有限自由四边形去掉一条边后的 H 是三边链。取该边两端源，实际损失、新预算、旧 P/J 预算分别为
+
+\[
+\frac{2t(1-t^6)}{1+t^4},\qquad
+\min\{2t,2(1-t^3)\},\qquad 2(1-t^3).
+\tag{46.6}
+\]
+
+在 \(t=1/4\)，三者为 \(4095/8224,\ 1/2,\ 63/32\)。同一例中，非空标签的系数质量为 \(1/5\)，真实真空概率为 \(1/257\)。本批以精确有限 Ising 代数校准，没有将严格改善移植成无限临界模型结论。
+
+即使省略系数比例很小，仍须乘 \(Q(z)/V_w\)；实际条件连通增量也是独立的待估费用。一个正的上预算不证明正响应。唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 见[第四十批报告](../output/batch-40.md)、[完整独审](../msg/batch40-partial-parity-saturation-review.md)、[来源账](../input/batch40-source.json)、[范围](../msg/review-batch40-scope.md)和[第 39 批发布回执](../output/publication-batch-39.json)。正宏观保留响应、native 幅度、Binder 余量及原始非高斯 OS/clustering/Möbius 极限继续 OPEN。
