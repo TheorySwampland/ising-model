@@ -1,0 +1,222 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "MPC-v1",
+  "original_problem": "OPEN",
+  "groups": [
+    {
+      "group": {
+        "source_directory": "oct11-root-continuation/mpc-transport/author",
+        "freeze": "transport-freeze.json",
+        "expected_sha256": "c418c0a81350aff64990359e176662b4e73b96269dc564a1a8abfecd09c412ef",
+        "destination": "input/mixed-source-pool-current-decay/author/transport",
+        "role": "MPC original absolute author freeze and all52 exact source bodies in an additive mapped container; no new authorship"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/mpc-transport/author/transport-freeze.json",
+        "freeze": {
+          "bytes": 17095,
+          "LF": 511,
+          "CR": 0,
+          "sha256": "c418c0a81350aff64990359e176662b4e73b96269dc564a1a8abfecd09c412ef",
+          "git_blob": "59dde57ecc313aab8ed5efbe4d39e7d1c361b3c3"
+        },
+        "checked_files": 55,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-main-frontier-audit/fresh-terminal-preparation",
+        "freeze": "freeze.json",
+        "expected_sha256": "5d26915142cd7c9870b5bffa2a6d6aaa0dde6e79760e2e728569d4717bd52608",
+        "destination": "input/mixed-source-pool-current-decay/review/preparation-fresh-terminal",
+        "role": "Original independent fresh-terminal source preparation before MPC"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/fresh-terminal-preparation/freeze.json",
+        "freeze": {
+          "bytes": 13180,
+          "LF": 354,
+          "CR": 0,
+          "sha256": "5d26915142cd7c9870b5bffa2a6d6aaa0dde6e79760e2e728569d4717bd52608",
+          "git_blob": "d48c576c6fcb7791d5b48ea9200a1814a3ec873a"
+        },
+        "checked_files": 39,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-main-frontier-audit/same-pool-physical-preparation",
+        "freeze": "freeze.json",
+        "expected_sha256": "bd075f88d568a618c6c393041740f070c30c5702c7d4623bc7c07dff624e9e82",
+        "destination": "input/mixed-source-pool-current-decay/review/preparation-same-pool",
+        "role": "Original independent same-pool source preparation before MPC"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/same-pool-physical-preparation/freeze.json",
+        "freeze": {
+          "bytes": 7024,
+          "LF": 192,
+          "CR": 0,
+          "sha256": "bd075f88d568a618c6c393041740f070c30c5702c7d4623bc7c07dff624e9e82",
+          "git_blob": "fc447bf2c543f791ac821815b6c4487e49ce2e98"
+        },
+        "checked_files": 18,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-main-frontier-audit/mpc-review",
+        "freeze": "review-freeze.json",
+        "expected_sha256": "bea7b2c8b4c64db420866855a0e7090a790c581fb583ee89dc51fa47d4374c0b",
+        "destination": "input/mixed-source-pool-current-decay/review/mpc-v1",
+        "role": "Complete actual MPC independent review, one scoped PASS"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+        "freeze": {
+          "bytes": 23979,
+          "LF": 694,
+          "CR": 0,
+          "sha256": "bea7b2c8b4c64db420866855a0e7090a790c581fb583ee89dc51fa47d4374c0b",
+          "git_blob": "c2dd5c15936cb581b3a3525bf0d05fe1a80dbfca"
+        },
+        "checked_files": 67,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-root-continuation/mpc-transport/acceptance",
+        "freeze": "transport-freeze.json",
+        "expected_sha256": "811cfd62af92e528f41e0002d5345603af8311dcf3c98a1686f9ac492ddba70d",
+        "destination": "input/mixed-source-pool-current-decay/root/author-acceptance",
+        "role": "Original complete-review author acceptance in exact mapped container; no new vote"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/mpc-transport/acceptance/transport-freeze.json",
+        "freeze": {
+          "bytes": 1824,
+          "LF": 61,
+          "CR": 0,
+          "sha256": "811cfd62af92e528f41e0002d5345603af8311dcf3c98a1686f9ac492ddba70d",
+          "git_blob": "5d200f9be9fe9dd73255d77286b0a8cdd21935c8"
+        },
+        "checked_files": 5,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-root-continuation/mpc-transport/clarification",
+        "freeze": "transport-freeze.json",
+        "expected_sha256": "889314909e816951982e5b39952ff1ec4de8842ed4266bb77c3ae9459a9b8708",
+        "destination": "input/mixed-source-pool-current-decay/root/source-clarification",
+        "role": "Original signed source locator/count clarification in exact mapped container; no proof repair or new vote"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/mpc-transport/clarification/transport-freeze.json",
+        "freeze": {
+          "bytes": 1815,
+          "LF": 61,
+          "CR": 0,
+          "sha256": "889314909e816951982e5b39952ff1ec4de8842ed4266bb77c3ae9459a9b8708",
+          "git_blob": "0a86731068219f2ac8fb0ee04211164e4a340711"
+        },
+        "checked_files": 5,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    }
+  ],
+  "group_bound_total": 189,
+  "root_actual_reading": {
+    "candidate_main_LF": 390,
+    "candidate_roles_LF": 55,
+    "candidate_request_LF": 27,
+    "complete_review_LF": 298,
+    "formula_coverage_LF": 364,
+    "source_coverage_LF": 908,
+    "source_scope_LF": 100,
+    "execution_LF": 60,
+    "fixed_get_provenance_LF": 196,
+    "pre_integrity_LF": 71,
+    "review_readback_LF": 15,
+    "author_acceptance_LF": 15,
+    "source_clarification_LF": 23,
+    "metadata_only_copy_is_not_reading": true,
+    "clipped_aggregate_recovered_by_separate_full_stored_displays": true
+  },
+  "original_absolute_binding_checks": [
+    {
+      "original_manifest": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-terminal-natural-observation/mpc-freeze.json",
+      "original_freeze": {
+        "bytes": 23509,
+        "LF": 581,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b5e847045fc7deebac854a9e8352cd2219c644747f5702ba22db4bbf7d4af192",
+        "git_blob": "4911615e137336aeff8538132aee2b420c2a7ec1"
+      },
+      "checked_files": 52,
+      "mismatches": 0,
+      "scope": "Exact declared absolute bindings only",
+      "mathematical_program": false,
+      "remote_mutation": false
+    },
+    {
+      "original_manifest": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/fcc-source-clarification/clarification-freeze.json",
+      "original_freeze": {
+        "bytes": 926,
+        "LF": 25,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c48ef3674267355b17f1a17c1f85551a77cabf75f33ee726742f3261620e54eb",
+        "git_blob": "d667a05869d1d7407c41929cecc32924cf928674"
+      },
+      "checked_files": 2,
+      "mismatches": 0,
+      "scope": "Exact declared absolute bindings only",
+      "mathematical_program": false,
+      "remote_mutation": false
+    },
+    {
+      "original_manifest": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/mpc-review-author-acceptance/acceptance-freeze.json",
+      "original_freeze": {
+        "bytes": 941,
+        "LF": 25,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "46c6b6adda0b3380cb0fa492a888dae56def742353ef076f1d6b75757f092432",
+        "git_blob": "97f4208ada67f5724ed2dd2eca2217c0a5793681"
+      },
+      "checked_files": 2,
+      "mismatches": 0,
+      "scope": "Exact declared absolute bindings only",
+      "mathematical_program": false,
+      "remote_mutation": false
+    }
+  ],
+  "transport_only_new_vote_count": 0,
+  "independent_review_count": 1,
+  "author": "/root/selected_spin_route",
+  "complete_reviewer": "/root/main_frontier_audit",
+  "root_role": "coordination, source/editorial acceptance and publication; no MPC new proof or extra independent vote",
+  "original_backend_fully_stopped": "UNKNOWN",
+  "old_local_repository_untouched": true,
+  "mathematical_program": false,
+  "received_helper_execution": false,
+  "actual_schema_failures": {
+    "relative_verifier_on_absolute_note": 2,
+    "source_changes": 0,
+    "recovery": "Inspected actual schemas; new root metadata helper checked52+2+2 with0 differences; old helper unchanged."
+  },
+  "remote_publication_status": "Pending actual latest-parent operation and every fixed full-body readback."
+}

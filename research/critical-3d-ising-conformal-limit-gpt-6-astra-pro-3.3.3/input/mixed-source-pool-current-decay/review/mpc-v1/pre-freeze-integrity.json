@@ -1,0 +1,71 @@
+{
+  "reviewer": "/root/main_frontier_audit",
+  "kind": "Actual preservation check before independent review freeze",
+  "checked_at_UTC": "2026-10-12T01:30:21.843500+00:00",
+  "candidate_freeze": {
+    "original_absolute_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-terminal-natural-observation/mpc-freeze.json",
+    "bytes": 23509,
+    "LF": 581,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "b5e847045fc7deebac854a9e8352cd2219c644747f5702ba22db4bbf7d4af192",
+    "git_blob": "4911615e137336aeff8538132aee2b420c2a7ec1",
+    "received_copy_equal": true
+  },
+  "candidate_author_bound_objects_checked": 52,
+  "candidate_received_copy_pairs_checked": 52,
+  "own_preparations_whole_bound_checked": [
+    {
+      "manifest": "fresh-terminal-preparation/freeze.json",
+      "bytes": 13180,
+      "LF": 354,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "5d26915142cd7c9870b5bffa2a6d6aaa0dde6e79760e2e728569d4717bd52608",
+      "git_blob": "d48c576c6fcb7791d5b48ea9200a1814a3ec873a",
+      "all_bound_checked": 39,
+      "mismatches": 0
+    },
+    {
+      "manifest": "same-pool-physical-preparation/freeze.json",
+      "bytes": 7024,
+      "LF": 192,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "bd075f88d568a618c6c393041740f070c30c5702c7d4623bc7c07dff624e9e82",
+      "git_blob": "fc447bf2c543f791ac821815b6c4487e49ce2e98",
+      "all_bound_checked": 18,
+      "mismatches": 0
+    }
+  ],
+  "own_preparation_bound_total": 57,
+  "other_own_manifest_identity_checks": [
+    {
+      "manifest": "antic-review/qac-review-freeze.json",
+      "bytes": 6350,
+      "LF": 180,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e",
+      "git_blob": "13b080929ff79d85658b1db277c3bb6d498dd16f",
+      "scope": "Manifest identity only in this current check; no new complete nested-bound check claimed here."
+    },
+    {
+      "manifest": "antic-review/acm-review-freeze.json",
+      "bytes": 10463,
+      "LF": 298,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "4c86c6159b78503a79c1f78834d215cd110b2c938ffb89689ac10d124a3c337b",
+      "git_blob": "df1fbc6aeba6c03763c2f9866cd2e7f75df66927",
+      "scope": "Manifest identity only in this current check; no new complete nested-bound check claimed here."
+    }
+  ],
+  "source_scope_evidence_pointers_missing": 0,
+  "mismatches": 0,
+  "mathematical_program": false,
+  "received_helpers_executed": 0,
+  "remote_writes": 0,
+  "new_review_file": "complete-independent-review.md",
+  "review_status": "Proof review complete; final full self-read and final freeze are separate later actions."
+}

@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## MPC 接续：同池混合源试验与原电流证书衰减
+
+2026-10-12：完整 MPC-v1 已获实际非作者审查 PASS within stated scope，0 必改、0 未解决阻塞、0 修补，作者已实际全文接受。保留两原 ordered prior、实际整数 N、ordinary completion、原 K_G 及原 Gaussian 强度，证明同池混合源下界和合法试验，并在全部实数 R 上给出 d_R<=C R^(-1/3)、g_R<=C B R^(-2/9)。固定 B 的 raw-current 下界证书趋零；这个方向没有给出实际物理响应、selected U² 或 optimal Gaussian prediction 的趋零上界。后续 MCE/FCC/真实池候选各自审查，原题 OPEN。
+
+[完整主稿](work/mixed-source-pool-prediction-and-current-certificate-decay.md) · [完整独审](work/review-mixed-source-pool-prediction-and-current-certificate-decay.md) · [实际接续报告](output/continuation-mixed-source-pool-current-decay-2026-10-12.md) · [全部证据包](input/mixed-source-pool-current-decay/README.md)。作者 selected_spin_route；独立审查 main_frontier_audit；root 仅协调/接收/发布、无新增证明或票。原绝对52绑定完整保留并附精确传输映射，旧 pending 记录不回写。
+
 ## FFB／TPG 接续：原强度 Gaussian 全空间与终端池比较
 
 2026-10-12，Ising 3.3.3 采用 [FFB](work/full-gaussian-baseline-of-the-fresh-terminal-reference.md)／[完整审查](work/review-full-gaussian-baseline-of-the-fresh-terminal-reference.md)，以及 [TPG-v2](work/fresh-terminal-gaussian-strength-and-natural-comparison.md)／[当前完整接续审查](work/review-fresh-terminal-gaussian-strength-and-natural-comparison.md)。FFB 163／173 LF、TPG-v2 371／137 LF 均 stated-scope PASS，0 未解决必改／数学阻塞。TPG-v1 的 230 LF 完整审查及 R1／REVISE 原样保留；v2 仅五处历史归属／版本说明修改，全部数学字节相同。当前 TPG 判定属于同一次完整非作者审查，不增加第二票；作者接收不作独立票。
