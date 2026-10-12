@@ -1,5 +1,9 @@
 # Ising 3.3.8
 
+批次 23 已发布于 [700a3b0d](https://github.com/ACACIA0047/ising-model/commit/700a3b0d2a5d3a1fe6ccd3a6070c3fc36427ba13)。[发布核对](msg/publication-batch-23.json)保存实际父提交 784a5d19、8 个文件共 163,672 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对；六个并发提交、222 个外部路径全部保留。第一次创建提交返回内部错误且未给 SHA，是否生成无引用对象未知；重新读取 ref 与 branch 后，保持同一树与父提交重试一次成功，随后唯一非强制 ref 更新和完整核对成功。当前插件未暴露缓存清理接口，本次没有清缓存。
+
+[B18–B23 论坛更新](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6124756264)已发布并精确回读；[正文](msg/forum-batches-18-23-body.md)和[回执](msg/forum-batches-18-23.json)保存原前缀费用、几何熵、有限尺度正响应以及未解原题。这是已发布结果的交流记录，不是后批证明前件。
+
 批次 22 已发布于 [98f37b05](https://github.com/ACACIA0047/ising-model/commit/98f37b05873e97ff457be2a0fc96af92c1b45ddc)。[发布核对](msg/publication-batch-22.json)保存实际父提交 4df1a13a、7 个文件共 183,699 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。一个并发提交、18 个外部路径全部保留；本次创建树、提交、非强制 ref 更新及后续核对均正常完成。
 
 批次 21 已发布于 [130413dc](https://github.com/ACACIA0047/ising-model/commit/130413dc1ac54ffe59042c6835ab98e9beb8eb7a)。[发布核对](msg/publication-batch-21.json)保存实际父提交 `93a40173`、7 个文件共 144,773 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。三个并发提交、39 个外部路径全部保留。唯一一次 ref 更新返回超时；未重复写入，而是重新读取 ref 与 branch，确认同一提交已生效后完成不可变内容与树核对。当前插件没有暴露清缓存接口，本次没有执行缓存清理。
@@ -16,7 +20,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十三批保留原一步历史和完整 Gaussian 归一化，通过真实单边 cavity 场与固定局部树比较，得到每个实 \(N\ge4\) 的 \(\mathcal R_N\ge cN^3\Gamma_N/A_N^4\ge c'/A_N^2\ge c_5N^{-5}>0\)。中间步骤使用新补出的方差上侧比较 \(A_N^2\le C N^3\Gamma_N\)。这将第一次相对截断的充分条件改善为 \(R=C\log N,\ C>20\)，并在同一全局响应标记法中保留任意容差的两次停止与 TV 控制。下界仍衰减，没有给正宏观响应；固定纯幂、全正实网格场与矩极限、非高斯性及完整 OS／Möbius 仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十四批在原临界自由最近邻三维模型、完整 Gaussian 源与原 source/history 法中，构造一个预先依完整历史选择、独立于 N 和前缀长度 m 的公平查询规则。其真实 upper 对 full-K-deleted 前缀 KL 满足 \(\overline H_{N,m}\ge\kappa_\beta m[1-Cm^2/\Gamma_N]_+\ge\kappa_\beta m[1-C'm^2/N^{4/3}]_+\)。因此 \(m\to\infty\)、\(m=o(N^{2/3})\) 时仍有线性熵下界；这说明不能对全部公平规则自动采用统一次线性熵。该概率差尚未支付响应中另一源条件均值因子，不是宏观响应下界。
+
+[第二十四批报告](output/batch-24.md)、[NG 完整证明](work/native-gaussian-prefix-entropy-batch-24.md)和[完整非作者 PASS](msg/review-native-gaussian-prefix-entropy-batch-24.md)绑定 732-LF 冻结主稿，覆盖 NG1–NG30。[形成与作者接受](msg/formation-native-gaussian-prefix-entropy-batch-24.md)及[来源账本](input/batch-24-source-ledger.json)保留真十六闭边代价、对全部零查询取极端层的构造、先固定历史和前缀的自由盒极限，以及 \(\chi_R\ge cR^{4/3}\) 的确切来源。主稿审后未变，本批没有数学程序或旧诊断重跑。
+
+第二十三批保留原一步历史和完整 Gaussian 归一化，通过真实单边 cavity 场与固定局部树比较，得到每个实 \(N\ge4\) 的 \(\mathcal R_N\ge cN^3\Gamma_N/A_N^4\ge c'/A_N^2\ge c_5N^{-5}>0\)。中间步骤使用新补出的方差上侧比较 \(A_N^2\le C N^3\Gamma_N\)。这将第一次相对截断的充分条件改善为 \(R=C\log N,\ C>20\)，并在同一全局响应标记法中保留任意容差的两次停止与 TV 控制。下界仍衰减，没有给正宏观响应；固定纯幂、全正实网格场与矩极限、非高斯性及完整 OS／Möbius 仍开放。
 
 [第二十三批报告](output/batch-23.md)、[CF 完整证明](work/cavity-one-query-response-floor-batch-23.md)及[完整非作者 PASS](msg/review-cavity-one-query-response-floor-batch-23.md)绑定同一 684-LF 冻结主稿，覆盖 CF1–CF39。[形成与作者接受](msg/formation-cavity-response-batch-23.md)和[来源账本](input/batch-23-source-ledger.json)保留实际源系数、已付四闭事件、固定 123 边树、原完整谱输入及真实读取范围。主稿没有审后修改；本批没有数学程序和旧诊断重跑。
 
@@ -84,10 +92,10 @@
 
 ## 从这里接续
 
-1. [批次 23 报告](output/batch-23.md)：同一原单查询历史的 cavity 响应、全实 Gaussian 的改善分母及两个相对截断。
-2. [CF 完整证明](work/cavity-one-query-response-floor-batch-23.md)：CF1–CF39，已付局部树比较、方差上侧估计与完整全局 marked law。
-3. [完整独审及范围](msg/review-cavity-one-query-response-floor-batch-23.md)：有限尺度严格正性与宏观非高斯振幅的具体剩余距离。
-4. [后置 NSR 对照](msg/postfreeze-native-spatial-intake-batch-23.md)：原 native 分量与本 unit history／FK 响应之间尚需证明的共同律和源几何接口。
+1. [批次 24 报告](output/batch-24.md)：原临界 Gaussian 下一个公平规则的线性前缀熵。
+2. [NG 完整证明](work/native-gaussian-prefix-entropy-batch-24.md)：实际历史的保护方格、完整删边比较及原源归一化。
+3. [完整独审及范围](msg/review-native-gaussian-prefix-entropy-batch-24.md)：存在规则的量词、真实费用和自由盒限序，未付的源条件均值因子。
+4. [批次 23 的 CF 证明](work/cavity-one-query-response-floor-batch-23.md)：严格正有限尺度响应及两个相对截断，与 NG 的熵结论分别保留。
 
 ## 第二十批背景
 

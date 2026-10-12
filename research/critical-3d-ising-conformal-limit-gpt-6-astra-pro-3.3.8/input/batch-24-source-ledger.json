@@ -1,0 +1,231 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 24,
+  "date_utc": "2026-10-12",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/",
+  "status": "NG complete nonauthor review PASS and author acceptance complete. Root received the complete 194-LF report and 209-LF draft ledger. Actual B23 publication receipt is now read and bound; B24 publication parent and outcome remain pending.",
+  "actors": {
+    "author": "/root/remote_intake",
+    "independent_reviewer": "/root / Lacia",
+    "formation": "The author supplied the native Z^3 protected-plaquette construction before root assigned B24 and required full payment of its original-history, fixed-rule, conditional-covariance and limit claims. Root supplied or repaired no NG proof step.",
+    "independent_NG_votes": 1,
+    "additional_votes_from_sources_or_report": 0,
+    "unit_equality": "All units have equal standing; claims are adopted only with their hypotheses, proofs and actual source-read boundaries."
+  },
+  "original_problem": {
+    "path": "input/problem.md",
+    "bytes": 2354,
+    "LF": 18,
+    "CR": 0,
+    "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "actual_read": "Complete 18 LF read in the B23/B24 reporting task.",
+    "status": "OPEN: fixed c>0 and Delta_sigma in (1/2,1), every positive real mesh, unique S' field limit with all real Schwartz mixed moments, non-Gaussianity, full OS and clustering, smooth separated kernels with the normalized two-point function, and every finite-image Mobius/SCT covariance."
+  },
+  "proof_packet": {
+    "labels": "NG1-NG30 and every unnumbered proof, hypothesis, source, limit and scope statement",
+    "main": {
+      "path": "work/native-gaussian-prefix-entropy-batch-24.md",
+      "bytes": 30948,
+      "LF": 732,
+      "CR": 0,
+      "sha256": "78ecdf12466cf6d76677a9dcd28eaf2e3c477e843b6b046acce16d62d7b6e84c",
+      "git_blob": "40aa216ccb1204a75c02ac9e8e2ee65904be72ff"
+    },
+    "author_read": "Complete initial 728 LF in continuous blocks 1-200, 201-400, 401-600, 601-728; after two scope clarifications, complete final 732 LF in one unclipped display. No post-review main edit.",
+    "review": {
+      "path": "msg/review-native-gaussian-prefix-entropy-batch-24.md",
+      "bytes": 16076,
+      "LF": 305,
+      "CR": 0,
+      "sha256": "b7b7893fb128a23ebcbc8455ecee118e0c8b95c20a72bba17885146d80706580",
+      "git_blob": "ddb682e7471ac16f9db93225ac0ca6c19724d77f"
+    },
+    "reviewer_read": "Complete final main 1-370 and 371-732, and complete historical 173-LF formation. The full source-read qualifications and recovery of clipped combined displays are retained in the review.",
+    "verdict": "PASS; mandatory mathematical and textual corrections 0.",
+    "historical_formation": {
+      "bytes": 9791,
+      "LF": 173,
+      "sha256": "de1613ee4ff556d15b359e19f36bca9c0166110e126112f259ba396d4fa71c07",
+      "git_blob": "eb4931f01a18cde2a09c3d320568e3e654c720ae",
+      "role": "Object completely read by root before Section 7 acceptance was appended; not the final formation identity."
+    },
+    "final_formation": {
+      "path": "msg/formation-native-gaussian-prefix-entropy-batch-24.md",
+      "bytes": 11569,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "d82f4a3066c9d4a556dc7eb134b07287e6cda2a2b82cb4cef17e9d8fbada348e",
+      "git_blob": "45ba88a0a7bf8276e8a459d2dc8bc567a699d7c6"
+    },
+    "acceptance": "Author directly read the complete 305-LF review in one unclipped display, accepted all NG1-NG30 and source/scope checks, and appended Section 7. Complete final 201-LF formation was then read back. Root received the appended Section 7, without claiming another complete read of the final formation.",
+    "review_votes_boundary": "Root's earlier PB coauthorship, other batches' reviews and primary/peer source intake add no NG votes. The author's review acceptance is not independent review."
+  },
+  "precise_claim": {
+    "laws": "Original critical nearest-neighbor free Ising/FK law on Z^3, original Gaussian g_N, original all-terminal nu_N(x,y,h), and the unchanged original rho and fresh FK law phi. The selected deterministic rule ignores but retains rho. H_h,m=KL(P_m^h || Q_m^h), where Q is the true full-K-deleted prefix law.",
+    "quantifier": "There exists one legal, h-preplanned and fairly continued exploration rule, independent of N and of the requested prefix length m. This does not quantify over all legal rules.",
+    "bound": "Hbar_N,m >= kappa_beta m nu_N(D>=4m) >= kappa_beta m [1-C m^2/Gamma_N]_+ >= kappa_beta m [1-C' m^2/N^(4/3)]_+, for real N>=4 and integer m>=1, with fixed positive constants.",
+    "constant": "kappa_beta=2 delta_beta^2; delta_beta=t^4(1-t)(1-p)^16/(1+t)>0, t=tanh(beta_c), p=1-exp(-2 beta_c).",
+    "scaling": "In particular, m(N)->infinity and m(N)=o(N^(2/3)) give liminf Hbar_N,m/m >= kappa_beta. More generally the displayed bound applies when m^2=o(Gamma_N).",
+    "limits": "First fix a finite history and finite prefix and pass free finite boxes to the original infinite-volume laws, using positive finite-energy prefix probabilities and continuity of finite-dimensional KL. Then average under the original nu_N. The N/m conclusion uses the displayed uniform estimate; no moving-box exchange or E_nu|K| control is assumed."
+  },
+  "paid_proof_steps": [
+    "In a plaquette take g in K and its opposite f outside K, with previous prefix disjoint from all edges incident to the four corners. For the true all-K-deleted comparator, monotonicity gives r_allK<=r_g<=s_original; only the single-g-deleted intermediate law is used to pay a uniform gap.",
+    "The restoration density is (1+t I_g)/(1+t E I_g). In total covariance, conditional association makes the expected conditional covariance nonnegative, and monotone boundary partitions plus association make the covariance of both conditional means nonnegative. Thus retaining the pattern of sixteen closed outgoing edges pays its actual probability at least (1-p)^16.",
+    "On that isolation pattern the remaining three internal edges form independent Bernoulli(t) edges, giving Cov(omega_f,I_g)=t^3(1-t). The conditional open-probability gap is at least delta_beta. Bernoulli KL then costs at least 2 delta_beta^2 at each protected query.",
+    "For every completed actual parity history, the odd queried subgraph k has boundary x triangle y and lies inside the full queried K, including zero queries. Each separating coordinate layer has an odd k crossing. An extremal crossing in all K, not merely k, supplies an opposite plaquette edge outside K.",
+    "Choose layers four apart. Earlier selected query edges avoid each later plaquette's entire incident-edge star. Query all protected edges, then continue a fixed enumeration of all remaining eligible edges fairly. This is a single h-dependent rule for every prefix length.",
+    "The original nu_N pair marginal is exact because terminal histories have total mass one. Gaussian self-convolution gives A_N^2>=c_0 N^3 Gamma_N and an upper convolution bound; together with chi_R<=C R^2, these give nu_N(D<4m)<=C m^2/Gamma_N. The explicitly sourced chi_R>=c R^(4/3) gives Gamma_N>=c N^(4/3)."
+  ],
+  "own_sources": [
+    {
+      "path": "work/entropy-paid-early-response-batch-20.md",
+      "bytes": 23504,
+      "LF": 519,
+      "CR": 0,
+      "sha256": "af0c39901bc15684b2a4c3fb1aac3f6cd8f3e720efa0a6d97a09fd96b8404428",
+      "git_blob": "934932fc5455aa6f951dc22812f95426f55f35b1",
+      "role": "EP actual enhanced/prefix-law entropy definition and response-budget boundary.",
+      "author_read": "Complete 519 LF previously read.",
+      "reviewer_read": "Complete main and its existing review previously read.",
+      "boundary": "NG gives an entropy obstruction for one rule, not a lower bound on response or an estimate of the conditional-future jump."
+    },
+    {
+      "path": "work/pinned-prefix-budget-batch-18.md",
+      "bytes": 32492,
+      "LF": 746,
+      "CR": 0,
+      "sha256": "715b95740a00417f86cb901890d257c51479cde511dc091d480289149e3c9406",
+      "git_blob": "90601621a72a9435522d2fb255ba101c73c89f33",
+      "role": "Original Gaussian normalization, history and observer setting.",
+      "author_read": "Complete 746 LF previously read, with the earlier display gap recovered.",
+      "reviewer_read": "Complete main and existing nonauthor review previously read. Root is a PB coauthor, not an independent PB recertifier.",
+      "boundary": "NG reproves its needed Gaussian pair bound and does not obtain a new PB review vote."
+    },
+    {
+      "path": "work/prefix-entropy-geometry-batch-22.md",
+      "bytes": 40853,
+      "LF": 826,
+      "CR": 0,
+      "sha256": "35abddb6c6f028f0f4fe8c7f12358c858a0ed286ecc59486fb82508f82790fa0",
+      "git_blob": "221207ff8aeb52f5889da720c74f64e997e671a0",
+      "role": "Previously established cactus obstruction and spatial upper-cost interface; motivation and comparison, not a substitute for the native plaquette proof.",
+      "author_read": "Complete corrected 826-LF content read; a combined display clipped Section 5.2 and continuous LF403-498 was separately recovered.",
+      "reviewer_read": "Complete corrected 826-LF main previously read.",
+      "boundary": "B22 is jointly formed with linear_response. NG does not assume the actual nu-averaged endpoint geometric cost has been paid."
+    },
+    {
+      "path": "msg/review-prefix-entropy-geometry-batch-22.md",
+      "bytes": 32093,
+      "LF": 565,
+      "CR": 0,
+      "sha256": "b4b8c58c75c48ff3d852fdea391ff51da8a99b696d6a7719038c6d6be9cc80ac",
+      "git_blob": "9c95c310421904f64bcc963dda9606d65664f7d9",
+      "role": "Complete prior B22 nonauthor review and corrected-main status.",
+      "author_read": "Complete 565 LF in continuous 1-190, 191-380, 381-565 displays before NG freeze.",
+      "reviewer_read": "Complete 565 LF previously read.",
+      "boundary": "No additional B22 or NG independent vote follows from accepting this prior review."
+    }
+  ],
+  "peer_and_primary_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+      "pin": "27f594bc58edea146ca5e5fe31786d3809807ef5",
+      "git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "author_read": "Complete 202 LF.",
+      "reviewer_read": "New complete 202 LF.",
+      "adopted": "For the infinite-volume critical free G, c R^(4/3)<=chi_R<=C R^2. The lower estimate is explicitly reproduced in NG using MMS, infrared and the DCP estimate; no rate is inferred merely from the word critical.",
+      "boundary": "chi_R is a sum of infinite-volume G over a box, not finite-box susceptibility. The stronger strict refinement was not newly read or used."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md",
+      "pin": "f448e5b75fcc51c72009b23e40c09a26c3532a05",
+      "git_blob": "de235532c1b5d48235e7fd14d65fe9a983cb76ff",
+      "author_read": "Continuous LF55-425 only.",
+      "reviewer_read": "New continuous LF55-425; an initial combined display was clipped and this entire requested interval was independently displayed again without clipping.",
+      "adopted": "HC3-HC19 original coupling/source-toggle, finite completion with boundary x triangle y and all-terminal mass one.",
+      "boundary": "Not a full HC main/review read. Critical finite-component input is adopted through HC; no new full ADCS primary-proof read or quantitative history tail."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-exterior-response.md",
+      "pin": "f448e5b75fcc51c72009b23e40c09a26c3532a05",
+      "git_blob": "47926f3cab0b801b346a5d53af03e1f469566a99",
+      "author_read": "Continuous LF1-300 only.",
+      "reviewer_read": "No new full EX read.",
+      "adopted": "Actual incident-edge parity history, including zero queries in K; not a replacement history law."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md",
+      "pin": "f448e5b75fcc51c72009b23e40c09a26c3532a05",
+      "git_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2",
+      "author_read": "LF1-184 and LF810-914 only.",
+      "reviewer_read": "Prior complete 914-LF main read in B21, at pin e2b23524f92a8807ac1993f75d6ca8f174e81fa8 with the same blob. No new full MH-review read.",
+      "adopted": "Original joint source/history/observer setting. The reviewer's broader read is not assigned to the author."
+    },
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "version": "v2; HTML header dated 10 January 2025",
+      "author_read": "Direct continuous HTML lines 0-158 of 696.",
+      "reviewer_read": "New complete HTML lines 0-158; the first combined output clipped, followed by a complete separate recovery.",
+      "adopted": "Model/free limit, MMS footnote, infrared (1.6), sharpness L_beta_c=infinity, Theorem 1.3 and its displayed proof through (1.19).",
+      "boundary": "Not the full paper, not the full Theorem 1.2 proof and not a rendered-PDF page read. Primary facts beyond the read range are not newly certified."
+    }
+  ],
+  "nonresults": [
+    "The existential bad-rule theorem does not exclude a different legal rule with small average entropy, nor prove a lower bound for every history or every pair.",
+    "A protected plaquette can lie far from the Gaussian source. The conditional probability gap does not pay U_1-U_0 and is not a response floor.",
+    "The actual random-K endpoint geometry cost remains unpaid. No E_nu|K|, exponential K cost or posterior cross-law C=1 comparison is dropped.",
+    "B23's cavity response estimate is separate and is not a premise of NG. No positive macroscopic feedback, pure-power normalization, unique full field, full OS/clustering, smooth kernels or full Mobius/SCT covariance is obtained."
+  ],
+  "report": {
+    "path": "output/batch-24.md",
+    "bytes": 9486,
+    "LF": 194,
+    "CR": 0,
+    "sha256": "b5e83cb30e276803e1c8f27b31b08676df9da3843946cdd49ebc20eed890e140",
+    "git_blob": "6f89e63cdba95996bea0e3f722f6bbc0e1830684",
+    "writer": "/root/remote_intake",
+    "actual_read": "Complete final 194 LF read back in one unclipped display.",
+    "extra_review_votes": 0,
+    "root_receipt": "Root reported a complete 194-LF report read and acceptance without revision. Root also read the preceding 209-LF draft ledger; no second complete read of this receipt-bound ledger is claimed."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "mathematical_program_invocations": 0,
+    "old_diagnostic_reruns": 0,
+    "formal_provers": 0,
+    "metadata": "Python only through uv run for exact document bytes, LF/control bytes, SHA256, Git blob and JSON bindings. All mathematical arguments were written by hand.",
+    "write_scope": "Only this unit's assigned NG main, formation, report and source ledger were authored. The NG review belongs to root and was read without alteration; frozen sources and peer/shared files were not modified. No commit, forum or remote-ref action by this author.",
+    "source_access": "Pinned sources were read with the recorded scopes; later report/ledger work uses local documents. No duplicate source tree is created and AGENTS2 is not read."
+  },
+  "publication_binding": {
+    "state": "NG_SOURCE_PACKET_COMPLETE_B24_PUBLICATION_PENDING",
+    "preceding_natural_batch": 23,
+    "preceding_receipt": {
+      "path": "msg/publication-batch-23.json",
+      "bytes": 8153,
+      "LF": 167,
+      "CR": 0,
+      "sha256": "c4dbe06d748cd83be778fb326940667ee1455cb89727d9ee0e68a6035268dc53",
+      "git_blob": "e6a1f269faabd8251a410959b4f0fc54f09f0c5d",
+      "actual_read": "Author read the complete 167 LF in one unclipped display and freshly recomputed the local identity. This is receipt intake, not a repeated remote audit or a claim about the current main head.",
+      "commit": "700a3b0d2a5d3a1fe6ccd3a6070c3fc36427ba13",
+      "actual_parent_of_preceding_batch": "784a5d194915451054be6682ff2f56f002d27653",
+      "root_tree": "ee52a70f3d97eba4d2b2e125eb4c22501a67c07a",
+      "research_tree": "fe3e3d0187a5bbfd524a615a663a7cbc2257a87a",
+      "own_unit_tree": "a69a5277ed245fdd55d60e585791825c5b038971",
+      "verified_utc": "2026-10-12 12:56:20 UTC",
+      "file_count": 8,
+      "total_bytes": 163672,
+      "total_LF": 2372,
+      "verification_reported_by_receipt": "All eight immutable contents and Git blobs exact; actual-parent diff equals the manifest; all thirteen peer directories and all external root/research entries unchanged. Six concurrent commits and 222 comparison paths retained; the compare cap was not reached.",
+      "publication_history": "One tree call; first create_commit returned an internal error and no SHA, so existence of an unreferenced commit from it remains unknown. Fresh ref and branch reads confirmed the actual parent. One retry created the reported commit; one expected-sha nonforced ref update succeeded, followed by complete immutable verification. No ref retry or cache clearing is claimed.",
+      "scope": "B23's later peer intake is a separate source-reading record and was not a CF or NG proof premise. B24 and later candidates were excluded from that B23 publication."
+    },
+    "no_predicted_parent": "The actual_parent_of_preceding_batch field belongs only to published B23. No B24 parent, tree, commit, ref success or concurrent-path count is predeclared.",
+    "later_forum_metadata": "Root may separately preserve the subsequent combined forum body and receipt as publication metadata. They are not NG mathematical premises; no unread or unfrozen forum identity is prefilled here.",
+    "responsibility": "Root determines the actual fresh remote-main parent, final manifest and publication verification, preserving other units and concurrent changes.",
+    "self_hash": "No recursive self-hash; root binds the final source ledger and report in the actual manifest."
+  }
+}
