@@ -1,0 +1,188 @@
+{
+  "schema": "ising-3.3.5.author-source-record.v1",
+  "unit": "Ising 3.3.5",
+  "development": 61,
+  "title": "An exact Hermite residual, a labelled current defect, and a density-denominator boundary",
+  "author": "/root/higher_energy_oct12",
+  "root_role": "Root selected the positive-time Hermite/connected-cancellation question, discussed the resulting identities and counterexample on the author side, and supplies separate author intake. Root's contribution is not a nonauthor review vote.",
+  "author_freeze_utc": "2026-10-12 02:24:55 UTC",
+  "author_status": "Complete hand derivation and complete new manuscript reread. Zero complete nonauthor review votes at this author freeze.",
+  "original_goal_status": "OPEN",
+  "manuscript": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary.md",
+    "bytes": 26714,
+    "LF": 437,
+    "CR": 0,
+    "sha256": "136fbcb5ce09bab0b42296bf0416d0f064cf4bf3face8058cac69ea85d74fc86",
+    "git_blob_sha": "5428bfe495f9e05bf663654bfd8f2c0efc33c55f",
+    "read_method": "Local newly written UTF-8; complete author read without output truncation; text identity computed with uv run python.",
+    "read_ranges": [
+      "1-210",
+      "211-437"
+    ],
+    "complete_body_read": true
+  },
+  "direct_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "bytes": 44596,
+      "LF": 857,
+      "CR": 0,
+      "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+      "git_blob_sha": "ac18ce1658750fbb4e1071f61c1de743b9381451",
+      "read_method": "Local text; text identity recomputed. Relevant paragraphs deliberately reread for Development 61.",
+      "new_read_ranges_for_61": [
+        "1-190",
+        "290-380",
+        "label search for PM17, terminal source and resolvent"
+      ],
+      "full_body_newly_read": false,
+      "adopted_role": "PM1-10 original fixed-time observation, exact optimal terminal predictor and nonlinear residual; PM17 identifies Z_T as X_{T,0} in the full original cube through T=1 by finite continuity. Those elementary interfaces are reproduced in HV1-7.",
+      "excluded_scope": "PM16/20-22 historical analytic conversion stack is not newly certified or used as a theorem to bound the new Hermite norm."
+    }
+  ],
+  "context_reads": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "bytes": 15923,
+      "LF": 266,
+      "CR": 0,
+      "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+      "git_blob_sha": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "read_method": "Complete local body read during the immediately preceding positive-time exploration; text identity recomputed.",
+      "read_ranges": [
+        "complete 266 LF"
+      ],
+      "full_body_read": true,
+      "adopted_as_proof_input": false,
+      "role": "RP1-5 retains the original common actual density and original Gram-biased Pi0 distinction. No estimate of RP5, comparison with another current law, or Jensen replacement is adopted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-mass-relative-propagation.md",
+      "bytes": 28000,
+      "LF": 404,
+      "CR": 0,
+      "sha256": "3a8e978d8b30230420e7df557880e588be49189640b1b1e2c7ab9f05279523fb",
+      "git_blob_sha": "2eee0da9310d5cfbf6e2e97ec4a24cca905ec3ae",
+      "read_method": "Bounded local body read during the immediately preceding exploration; text identity recomputed.",
+      "read_ranges": [
+        "1-230"
+      ],
+      "full_body_read": false,
+      "adopted_as_proof_input": false,
+      "role": "Context on existing root-mass propagation and its remaining Hessian/Gram scope. No RM estimate is used in HV1-31."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/relative-sixth-flow.md",
+      "bytes": 31833,
+      "LF": 557,
+      "CR": 0,
+      "sha256": "08ba85963c12c0bcf07974a28bbf650505e23aaa1d2b35c7e076c24acbce60ff",
+      "git_blob_sha": "b045304a1872f17a0fdf30e9b1d95fa0909b80e4",
+      "read_method": "Complete amended body read in this agent's separate preceding nonauthor review of Development 58; identity recomputed for this source record.",
+      "read_ranges": [
+        "1-220",
+        "221-440",
+        "441-557"
+      ],
+      "full_body_read": true,
+      "adopted_as_proof_input": false,
+      "role": "RF39 specifies the remaining original positive-time eighth fee. It is a target, not a premise or proved conclusion of Development 61."
+    }
+  ],
+  "self_contained_hand_proofs": [
+    {
+      "labels": "HV1-5",
+      "claim": "Original Gaussian observation and optimal predictor; source-active Schur cap; source-free observations retained; grouped resolvent for T<1 and finite continuity at T=1; Z_T is exactly PM X_{T,0}, with all unobserved source coefficients."
+    },
+    {
+      "labels": "HV6-7",
+      "claim": "Actual normalized density p_T=phi d_T, positive d_T, exact numerator r_T and original residual N=integral phi r_T^2/d_T."
+    },
+    {
+      "labels": "HV8-12",
+      "claim": "Hermite tensor generating function, ordered-slot orthogonality k!, creation/annihilation recurrence, and complete fixed-finite-graph absolute L2 convergence. Moment norms bounded by ||U|| infinity times Q^(k/2); multiplied-series estimate at most 2(2k+1)||b||^2||M||^2 T^k/k!. No Hermite completeness or observation-time Taylor convergence premise."
+    },
+    {
+      "labels": "HV13-16",
+      "claim": "Creation and annihilation terms combine into the raw-moment Stein defect of Z_T; E[Z_T s]=b_T cancels degree one; parity removes even degrees; exact Gaussian Parseval sum with denominator still retained in the actual response."
+    },
+    {
+      "labels": "HV17-20",
+      "claim": "Normalized finite current expansion and fixed-total-current labelled-edge color-path involution; full-source current plus vacuum; repeated x=i occurrence uses empty path; raw defect equals minus the nonnegative K_x-1 weighted sum; no division by a zero current mass."
+    },
+    {
+      "labels": "HV21",
+      "claim": "The k=3 defect is the physical fourth cumulant, so the original source cube pays its Gaussian-Hermite degree-three mass by T^3 T0/6. Higher degrees and the actual denominator remain unpaid."
+    },
+    {
+      "labels": "HV22-28",
+      "claim": "Independent-spin family with every source coefficient and rate positive, w0=q0=1 and wi=qi=N^(-1/3); direct adaptation, rho=1 and T0=4(1+N^(-2/3)); exact density/numerator product; parity orthogonality; nonzero root numerator; unweighted Gaussian norm diverges relative to T0."
+    },
+    {
+      "labels": "HV29-31",
+      "claim": "Same actual density exactly cancels independent background factors; actual energy splits as n_bin(T)+N epsilon^2 n_bin(T epsilon); elementary tanh remainder and sixth Gaussian moment yield n_bin(a)<=188 a^3/9, hence actual N<=47 T^3 T0/9 in this finite family."
+    }
+  ],
+  "scope_and_holds": {
+    "finite_experiment": "Fixed finite graph, finite original rates and full finite source; all ordered observation indices and physical repetitions.",
+    "Hermite_identity_time_domain": "Every fixed finite T>=0. Coefficients depend on T through Z_T.",
+    "source_cube_and_nonpositive_defect_domain": "Under q_i F_i<=w_i, Z_T has nonnegative physical coefficients for 0<=T<=1. Physical current defect identity itself holds for every nonnegative deterministic source and every odd order.",
+    "convergence_scope": "Finite-graph L2(phi) convergence only. Q=sum q_i is kept finite and may enter the convergence majorant; no uniform observation-dimension or R limit claimed.",
+    "counterexample_domain": "Finite independent ferromagnetic models with all components source-active and q_iF_i<=w_i; fixed 0<T<=1.",
+    "counterexample_rejects": "A graph-uniform bound integral phi r_T^2 <= C(T) T0 after deleting d_T from the actual residual norm.",
+    "counterexample_does_not_reject": [
+      "The original three-dimensional critical state",
+      "The prescribed Gaussian w_R and original q_R",
+      "RF39",
+      "RP5",
+      "A connected expansion that cancels vacuum factors first",
+      "A direct estimate under the same actual density",
+      "A same-original-Pi0 estimate"
+    ],
+    "witness_selection_payment": "OPEN. Marking three extra pins does not remove the remaining current's possible contribution to root connectivity.",
+    "connected_denominator_cancellation": "OPEN beyond the explicit independent-spin factorization.",
+    "positive_time_eighth_relative_fee": "OPEN",
+    "original_moving_Hessian_Gram_fee": "OPEN",
+    "original_conformal_goal": "OPEN",
+    "constants_optimality": "No sharpness claim for the sufficient Hermite convergence bound or 188/9 and 47/9 binary-response constants.",
+    "other_current_law_substitution": false,
+    "all_order_cumulant_sign_premise": false,
+    "development_57_input": false,
+    "development_59_input": false,
+    "new_external_primary_theorem_adopted": false,
+    "external_primary_fresh_full_review_claim": false
+  },
+  "permissions_and_process": {
+    "authorized_author_paths": [
+      "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary.md",
+      "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary-source.json"
+    ],
+    "new_paths_checked_absent": true,
+    "author_only_own_paths_written": true,
+    "old_frozen_or_reviewed_file_writes": false,
+    "other_unit_writes": false,
+    "root_guide_or_human_STATUS_writes": false,
+    "AGENTS2_body_read": false,
+    "Git_mutations_by_this_author": false,
+    "mathematics": "All formulas, tensor symmetrizations, current multiplicities, moments, inequalities, and limits done by hand.",
+    "mathematical_programs_run": false,
+    "code_scope": [
+      "text search/read/write",
+      "UTF-8",
+      "JSON serialization/parsing",
+      "path existence",
+      "line endings/counts",
+      "SHA256",
+      "Git-blob SHA1 of text"
+    ],
+    "python_execution": "uv run python only, for text identity metadata.",
+    "author_revision_status": "Complete first written mathematical version reread; no pre-freeze change to the displayed HV formulas.",
+    "review_votes": "Zero complete nonauthor review votes at this author freeze. Root discussion and author checks are not independent votes."
+  },
+  "concurrency_scope": {
+    "basis": "Root authorized these unique new paths after checking they did not exist. This author also checked both paths absent before writing. Root owns any remote or Git publication.",
+    "old_session_backend_stopped": "UNKNOWN",
+    "complete_old_unpublished_recovery": "UNKNOWN"
+  }
+}
