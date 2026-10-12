@@ -4,7 +4,30 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十七批
+## 当前接续：第三十八批
+
+[FCR 有限空腔系数与真实损失的合并费用](work/finite-cavity-first-order.md)继续使用原临界 NN Ising 和实际 ordinary rate-one 容量障碍。令 \(q(u)=1-\theta(u)\)、\(\gamma=g(0,0)\)，其中 \(\theta(u)\) 是原点属于无限空域的概率。低强度时
+
+\[
+q(u)=\kappa u+O(u^{3/2}),\qquad
+q(u)-(1-e^{-u/\gamma})=\kappa_{\rm fin}u+O(u^{3/2}),
+\quad \kappa_{\rm fin}>0.
+\]
+
+\(\kappa=6\theta_0'(0)\) 来自标准强度 \(6u\) 的既有 Sznitman 定量 C1 估计。新增证明把它识别为实际单轨迹使原点占据或落入有限空域的有限强度，并证明避开原点的有限空腔部分严格为正。固定窗口系数具有有限容量公式及伸展指数截断误差；不声称执行了枚举。
+
+对任意确定非零非负可和源 w，\(V_w\) 始终是原全图方差。CWC37 的同一个条件预算满足更紧的上比较
+
+\[
+0\le\frac{\mathcal I_w(u)}{V_w}\le1-A_w(u)
+\le\mathcal W_w(u)+2q(u).
+\]
+
+这里把直接删去的源与有限腔内的源合并后只收费一次。条件预算仍对两个实际 FK 条件增量先逐点取 min，再作障碍期望，最后取固定源的截断 liminf。对完整 Gaussian、每个实数 R 和 \(u_R=\alpha/R\)，显式费用是 \(12\theta_0'(0)\alpha/R+O_\alpha(R^{-3/2})\)；没有附加 Ising 方差幅度假设。
+
+本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收完整审票及交接；形成、接收与整合不增加独审票。 入口：[第三十八批报告](output/batch-38.md)、[完整独审](msg/batch38-finite-cavity-first-order-review.md)、[第 44 节](work/open-estimate.md)、[来源账](input/batch38-source.json)、[采用范围](msg/review-batch38-scope.md)、[第 37 批发布回执](output/publication-batch-37.json)。正有限空腔系数没有支付正宏观 Ising 响应；条件预算、native 幅度及原非高斯 OS/Möbius 标度极限继续 OPEN。
+
+## 第三十七批（历史）
 
 [CWC 条件接线—空腔比较](work/conditional-wiring-cavity-bound.md)在原三维临界 NN Ising 与实际 ordinary rate-one 容量障碍下成立。令 w 是任意确定非零非负可和源，\(V_w=G_E(w,w)\)，\(O_N=\mathcal O^u\cap Q_N\)，\(z_N=w\mathbf1_{O_N^c}\)。主结论为
 

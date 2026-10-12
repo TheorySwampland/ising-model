@@ -4805,3 +4805,82 @@ E_N(w)=2W\sum_{x\notin Q_N}w_x+
 现在，若某确定源族的 \(\mathcal W_{w_R}(u_R)\to0\)，式(43.6)强制真实损失与归一化累计响应退零。反向推论只到“正真实损失要求正条件预算”；预算正性本身不支付正损失。局部 P(K) 支撑仍不限制完整 FK 簇的源质量或条件影响，有限能量也未给 uniform 条件概率。因此宏观条件预算、实际正响应、native capacity 振幅和非高斯 Binder 缺口仍待新估计。
 
 本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收审票及交接；形成、来源采用和接收各自归属，不叠加独审票。 见[第三十七批报告](../output/batch-37.md)、[完整独审](../msg/batch37-conditional-wiring-cavity-review.md)、[来源账](../input/batch37-source.json)、[采用范围](../msg/review-batch37-scope.md)与[第 36 批发布回执](../output/publication-batch-36.json)。原固定纯幂、全实网格场与 Schwartz 混合矩、非高斯、完整 OS/clustering 和 Möbius/SCT 问题继续 OPEN。
+
+
+## 44. 第三十八批：空腔费用已有精确一阶结构，条件预算仍待控制
+
+### 44.1 实际轨迹归一化和低强度系数
+
+[FCR 主稿](finite-cavity-first-order.md)固定普通 directed-rate-one 最近邻 walk：\(g=G_{\rm SRW}/6\)、\(\nu_g=6\nu_{\rm SRW}\)，native 强度 u 对应标准强度 \(6u\)。记
+
+\[
+q(u)=P(0\text{ 不属于无限空域}),\quad
+p_{\rm occ}(u)=1-e^{-u/\gamma},\quad f(u)=q(u)-p_{\rm occ}(u).
+\tag{44.1}
+\]
+
+DRS 的既有小强度定理给出统一的空域远距离有限簇尾界及大盒命中无限空域分量的界。先在一个固定低强度无标记轨迹云中找到最近的无限空域，再利用独立强度标记清空连接路径所在的随机有限盒。半径与轨迹计数可以相关；dyadic Cauchy–Schwarz、容量和 Poisson 二阶矩直接控制所需轨迹数的期望，从而得到 \(q(u)=O(u)\)。
+
+标准强度下 Sznitman 既有式(39)的定量差商余项给
+
+\[
+q(u)=\kappa u+O(u^{3/2}),\quad
+\kappa=6\theta_0'(0),\qquad
+f(u)=\kappa_{\rm fin}u+O(u^{3/2}),\quad
+\kappa_{\rm fin}=\kappa-\gamma^{-1}.
+\tag{44.2}
+\]
+
+这条余项使用原文的定量估计；仅有 C1 标签本身不够推出该误差率。本批不声称 C∞、解析性或临界强度处正则性。
+
+### 44.2 正有限腔系数与有限容量表达
+
+令 \(\mathcal D_\infty\) 是单条实际双边轨迹使原点占据、或使原点在其补集中只连到有限分量的事件。原点到盒内边界的单轨迹失败事件 \(\mathcal D_L\) 随 L 增大到该事件。固定盒的有限 Poisson 分解给一轨迹主项和 \(O(u^2\operatorname{cap}_g(Q_L)^2)\) 误差。结合低强度有限簇尾界，按指定次序先固定 L、再用随 u 增长的对数窗口，得到
+
+\[
+\kappa=\nu_g(\mathcal D_\infty)<\infty,\qquad
+\kappa_{\rm fin}=\nu_g(\mathcal D_\infty\cap\{0\notin {\rm range}\}).
+\tag{44.3}
+\]
+
+有限强度不是由无限测度上的形式求导推出。为证明严格正性，构造真实轨迹访问全部六个邻点而避开原点：singleton 入口律的正电荷、反向条件游走和正向穿孔格点绕行、两端的瞬态逃逸均逐项支付。其正有限强度为 \(\rho>0\)，于是
+
+\[
+f(u)\ge e^{-u/\gamma}(1-e^{-\rho u}),\qquad
+\kappa_{\rm fin}\ge\rho>0.
+\tag{44.4}
+\]
+
+设 \(\kappa_L=\nu_g(\mathcal D_L)\)。式(44.2)的余项、有限窗口 Poisson 误差和统一有限簇尾界给全部整数 L 的 \(0\le\kappa-\kappa_L\le C e^{-cL^\eta}\)。每个 \(\kappa_L\) 是有限盒的精确 trace 强度之和，trace 强度由有限集合容量包含排除得到。该表达是证明性公式，没有执行枚举，也没有无限交错求和交换。
+
+### 44.3 原 Ising 方差的一次合并收费
+
+固定有限顶点障碍 \(O'\)，令 \(w_\infty\) 是源在唯一无限确定保留分量上的限制，\(b=w-w_\infty\)。b 同时包含删除顶点和有限保留空腔。原 full covariance 的非负性和 CWC37 的同分量比较给
+
+\[
+V_w-G_H(z,z)
+\le \min(C^P_K(z),C^J_K(z))
+   +2G_E(b,w)-G_E(b,b)
+\le \min(C^P_K(z),C^J_K(z))+2G_E(b,w).
+\tag{44.5}
+\]
+
+对任意在 fresh FK 试验前选定的有限 \(O'\subseteq\mathcal O^u\)，完整空域的无限路径仍是保留域路径，因此每个源点收费的概率至多 q(u)。确定非负源的 Tonelli 求和给 \(E[2G_E(b,w)]\le2q(u)V_w\)。费用按原全图协方差计，没有再为占据源加收 \(2p_{\rm occ}(u)\)。
+
+ORM 的全诱导域统一固定源近似仅用于实际物理协方差的截断传递；它不定义无限全开条件法则。对于同一个 CWC37 预算，
+
+\[
+0\le\frac{\mathcal I_w(u)}{V_w}\le1-A_w(u)
+\le\mathcal W_w(u)+2q(u).
+\tag{44.6}
+\]
+
+每个固定 w,u 先取 N 极限；条件增量的逐点 min 留在障碍期望内，其后才取 liminf。没有条件预算的 N 单调性、期望与 liminf 交换或同步截断 N(R) 的速率。
+
+### 44.4 对宏观路线的作用和未付接口
+
+对完整 Gaussian \(w_R\)、\(u_R=\alpha/R\)，所有实数 \(R\to\infty\) 的显式费用为
+\(2q(u_R)=12\theta_0'(0)\alpha/R+O_\alpha(R^{-3/2})\)。
+这是控制真实损失上界中的消失误差。正有限腔系数不推出正 retained Ising 响应；条件预算 \(\mathcal W_{w_R}(u_R)\) 仍未获得规模一致估计。native 振幅、Binder 正下界、固定纯幂与完整场极限均未支付。
+
+本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收完整审票及交接；形成、接收与整合不增加独审票。 见[第三十八批报告](../output/batch-38.md)、[完整独审](../msg/batch38-finite-cavity-first-order-review.md)、[来源账](../input/batch38-source.json)、[采用范围](../msg/review-batch38-scope.md)与[第 37 批发布回执](../output/publication-batch-37.json)。固定纯幂、全实网格场与全部 Schwartz 混合矩、非高斯、完整 OS/clustering 和 Möbius/SCT 原问题继续 OPEN。

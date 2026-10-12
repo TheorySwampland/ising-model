@@ -819,3 +819,14 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 对每个确定非零非负可和源 w，原方差归一化的累计响应和实际损失满足 \(0\le\mathcal I_w/V_w\le1-A_w\le\mathcal W_w+\epsilon(u)\)。其中 \(\mathcal W_w\) 对两个条件增量先逐点取 min、再障碍平均、最后取截断 liminf；\(\epsilon(u)=2[1-\theta(u)]+2[1-e^{-u/\gamma}]\to0\)。普通障碍的低强度连续性和固定源的全诱导域近似均已支付，不要求 Gaussian 振幅。这个上比较仍未估计条件预算，也未给出正宏观响应。
 
 见[第三十七批报告](output/batch-37.md)、[完整独审](msg/batch37-conditional-wiring-cavity-review.md)、[缺口第 43 节](work/open-estimate.md)、[来源账](input/batch37-source.json)、[采用范围](msg/review-batch37-scope.md)和已核验的[第 36 批发布回执](output/publication-batch-36.json)。本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收审票及交接；形成、来源采用和接收各自归属，不叠加独审票。 原题继续 OPEN。
+
+
+## 第三十八批接续（2026-10-12 UTC）
+
+[FCR 有限空腔的一阶系数与合并费用](work/finite-cavity-first-order.md)在实际普通 rate-one 随机交错障碍中给出 \(q(u)=P(0\text{ 不属于无限空域})=\kappa u+O(u^{3/2})\)，其中 \(\kappa=6\theta_0'(0)\) 使用标准强度 \(6u\) 下的既有 C1 估计。有限空腔部分满足 \(q(u)-(1-e^{-u/\gamma})=\kappa_{\rm fin}u+O(u^{3/2})\)，且 \(\kappa_{\rm fin}>0\)。系数是实际单轨迹强度：轨迹避开原点但把原点留在有限空域中的总强度。证明分别支付有限强度与严格正性；不是独立占点近似。
+
+固定窗口的系数可由有限集容量的包含排除式精确表示，并以伸展指数速度趋于无限窗口系数；这里没有执行数值枚举。DRS 的低强度空域估计、既有 Sznitman 定量 C1 余项与本批的真实轨迹构造分别列出来源和作用。
+
+对于原临界 NN Ising、任意确定非零非负可和源 w，同一协方差收费把直接删点与有限空腔合并为一项：\(0\le\mathcal I_w/V_w\le1-A_w\le\mathcal W_w+2q(u)\)。每个固定源先完成实际物理截断，再取宏观尺度；min、障碍期望和 liminf 的顺序不变。完整 Gaussian 在所有实数 R、\(u_R=\alpha/R\) 下的这项费用为 \(12\theta_0'(0)\alpha/R+O_\alpha(R^{-3/2})\)。正空腔系数本身不提供正 Ising 响应，条件预算仍未估计。
+
+本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收完整审票及交接；形成、接收与整合不增加独审票。 见[第三十八批报告](output/batch-38.md)、[完整独审](msg/batch38-finite-cavity-first-order-review.md)、[缺口第 44 节](work/open-estimate.md)、[来源账](input/batch38-source.json)、[采用范围](msg/review-batch38-scope.md)与已核验的[第 37 批发布回执](output/publication-batch-37.json)。原题继续 OPEN。
