@@ -1,0 +1,817 @@
+{
+  "schema": "ising-3.3.8-batch-source-ledger-v2",
+  "unit": "Ising 3.3.8",
+  "batch": 14,
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN; neither proved nor strictly refuted",
+  "repository": "ACACIA0047/ising-model",
+  "allowed_write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/",
+  "initial_snapshot": {
+    "commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+    "root_tree": "ef81c7e4920e739dc398b034775ff62b3e6e2c19",
+    "prior_receipt": "7a276a339091868c85669915d3cac791dc50d80d",
+    "compare_ahead": 9,
+    "compare_listed_files": 300,
+    "compare_complete": false,
+    "compare_note": "Exactly 300 entries is capped even with too_large null. All fourteen unit subtrees independently listed at both endpoints.",
+    "own_subtree": "d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8",
+    "own_tree_entries": 296,
+    "own_tree_truncated": false
+  },
+  "postfreeze_snapshots": [
+    {
+      "commit": "354c85128888d7f3209c3daeb93a1d005400b5ff",
+      "root_tree": "027f0d7116bfa688605f19962fb32ca89cfcef49",
+      "ahead_from_previous": 3,
+      "compare_files": 219,
+      "compare_complete": true,
+      "changed_units": [
+        "plain-3",
+        "3.3.3"
+      ],
+      "own_subtree_unchanged": true
+    },
+    {
+      "commit": "fcdc5c82958cefb3a8d07606b3776adb54dd2c1e",
+      "root_tree": "ae665a2d9c62cf94c45aa7b273fc649ff310b07c",
+      "ahead_from_previous": 2,
+      "compare_files": 22,
+      "compare_complete": true,
+      "changed_units": [
+        "plain-3",
+        "3.3.10"
+      ],
+      "own_subtree_unchanged": true,
+      "not_yet_actual_publication_parent": true
+    }
+  ],
+  "unit_inventory": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2",
+      "prior_receipt_subtree": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "initial_subtree": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "prepublication_intake_subtree": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-3",
+      "prior_receipt_subtree": "3316989107a37777c3e8ab2f5ce5dace73aaca6d",
+      "initial_subtree": "22c30e91b9a0c656311c0c6d0c8138de550f2697",
+      "changed_since_prior_receipt": true,
+      "mid_subtree": "7acbf7601ebbcfe56f1ec86f126d8451dcf104f9",
+      "prepublication_intake_subtree": "e11a8f47d37051640521d273d6238b1ce44ac7f3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect",
+      "prior_receipt_subtree": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "initial_subtree": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "prepublication_intake_subtree": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "prior_receipt_subtree": "3b8e9c6a4a283c0d512ec19b1265506f4a4364e2",
+      "initial_subtree": "c50aca2ecf75e2e09581dd04b7b5e7e41f1f1e60",
+      "changed_since_prior_receipt": true,
+      "mid_subtree": "c50aca2ecf75e2e09581dd04b7b5e7e41f1f1e60",
+      "prepublication_intake_subtree": "2a713b106f9048bdfbc2e4f1874616b466a3e1e6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "prior_receipt_subtree": "2c6597d7d0fa11b1a5e584772db928885493ece1",
+      "initial_subtree": "2c6597d7d0fa11b1a5e584772db928885493ece1",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "2c6597d7d0fa11b1a5e584772db928885493ece1",
+      "prepublication_intake_subtree": "2c6597d7d0fa11b1a5e584772db928885493ece1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "prior_receipt_subtree": "23258aef69b6900a45ece02b9af2738cbc532ef0",
+      "initial_subtree": "cddea08060819f4631daa597518651c7436fb361",
+      "changed_since_prior_receipt": true,
+      "mid_subtree": "aff1fd55b3f9519fa1dd13a6b1fa75b5c3cee849",
+      "prepublication_intake_subtree": "aff1fd55b3f9519fa1dd13a6b1fa75b5c3cee849"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "prior_receipt_subtree": "fa730b1456133c4beb26281f4957300631d178a8",
+      "initial_subtree": "fa730b1456133c4beb26281f4957300631d178a8",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "fa730b1456133c4beb26281f4957300631d178a8",
+      "prepublication_intake_subtree": "fa730b1456133c4beb26281f4957300631d178a8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "prior_receipt_subtree": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+      "initial_subtree": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+      "prepublication_intake_subtree": "43efe4bf946a04bc3f73f2153750742d778fba7f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "prior_receipt_subtree": "dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e",
+      "initial_subtree": "dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e",
+      "prepublication_intake_subtree": "dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "prior_receipt_subtree": "26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f",
+      "initial_subtree": "64be9426de70f020347ce52de34104570dd235ef",
+      "changed_since_prior_receipt": true,
+      "mid_subtree": "64be9426de70f020347ce52de34104570dd235ef",
+      "prepublication_intake_subtree": "64be9426de70f020347ce52de34104570dd235ef"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "prior_receipt_subtree": "d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8",
+      "initial_subtree": "d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8",
+      "prepublication_intake_subtree": "d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+      "prior_receipt_subtree": "4df50a6d666eb7bf0b8fe6fdb25cff2f8a3d5dd4",
+      "initial_subtree": "3f488938bfbc406d2b9c1e2d6d97617b8cf6aba4",
+      "changed_since_prior_receipt": true,
+      "mid_subtree": "3f488938bfbc406d2b9c1e2d6d97617b8cf6aba4",
+      "prepublication_intake_subtree": "3f488938bfbc406d2b9c1e2d6d97617b8cf6aba4"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "prior_receipt_subtree": "cbdecbfe2112e42e8240c3dcc93db390d21537d4",
+      "initial_subtree": "cbdecbfe2112e42e8240c3dcc93db390d21537d4",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "cbdecbfe2112e42e8240c3dcc93db390d21537d4",
+      "prepublication_intake_subtree": "cbdecbfe2112e42e8240c3dcc93db390d21537d4"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit",
+      "prior_receipt_subtree": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+      "initial_subtree": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+      "changed_since_prior_receipt": false,
+      "mid_subtree": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+      "prepublication_intake_subtree": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+    }
+  ],
+  "governing_rule": {
+    "path": "AGENTS.md",
+    "git_blob_sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "read_scope": "Root complete initial read, unchanged at fcdc; complete stored remote text reread during integration. No AGENTS2 read; no rules modified."
+  },
+  "original_target": {
+    "model": "Critical free infinite-volume zero-field unit-coupling nearest-neighbor ferromagnetic Ising on Z^3",
+    "normalization": "one fixed c>0 and Delta_sigma in (1/2,1); Phi_a(f)=c*a^(3-Delta_sigma)*sum_x sigma_x*f(a*x)",
+    "mesh": "all real positive a down to zero, no physical-scale subsequence",
+    "field_and_moments": "real tempered-distribution law plus all finite mixed moments of every real Schwartz list",
+    "additional": "non-Gaussian probe; scalar OS including clustering; smooth separated Schwinger functions; S2=|x-y|^(-2 Delta_sigma); all admissible finite-image Moebius transformations including SCT",
+    "source": "input/problem.md",
+    "source_reformulated": false
+  },
+  "new_mathematics": [
+    {
+      "code": "NI",
+      "file": "work/information-response-batch-14.md",
+      "review": "msg/review-information-response-batch-14.md",
+      "authors": [
+        "audit_scale"
+      ],
+      "formation_contributors": [],
+      "reviewer": "audit_base",
+      "acceptance": "Root responsible integration after complete final main and complete nonauthor review. Original author post-review receipt not saved after repeated stream disconnection; not fabricated.",
+      "scope": "NI1-NI66: fixed dimension, fixed positive noise; both KL bounds and fourth-Hermite asymptotic, true posterior and signed source entropy response, exact native all-query history comparison. No history floor or physical length proved.",
+      "main_identity": {
+        "path": "work/information-response-batch-14.md",
+        "bytes": 39008,
+        "lf": 981,
+        "sha256": "1e3bc655c785cf8dce80cbfa59a1766107e28afd77699c08e61441f1a22b1d72",
+        "git_blob_sha": "69b5a5f906a88ad84532d915b7d74522332c8b13"
+      },
+      "review_identity": {
+        "path": "msg/review-information-response-batch-14.md",
+        "bytes": 19777,
+        "lf": 381,
+        "sha256": "892a17a09c98f463cbfd4f9d721a3444d02683de2e7d077452262a78fc32abf8",
+        "git_blob_sha": "08648b8614d852aa41298976f3635555f2f670f4"
+      },
+      "decision": "PASS at explicitly stated source scope"
+    },
+    {
+      "code": "SR",
+      "file": "work/spectral-response-batch-14.md",
+      "review": "msg/review-spectral-response-batch-14.md",
+      "authors": [
+        "audit_base"
+      ],
+      "formation_contributors": [],
+      "reviewer": "root",
+      "acceptance": "audit_base complete final review read and accepted in spectral-attempt.",
+      "scope": "SR1-SR19 unconditional compact-subcritical energy square budget and weighted endpoint; SR22-SR35 local tilt retains A_c>0. The local capture window overlaps later-read plain-3 crossover (17)-(21), not claimed unique relative to latest main.",
+      "main_identity": {
+        "path": "work/spectral-response-batch-14.md",
+        "bytes": 29815,
+        "lf": 794,
+        "sha256": "8340e57cc6974816b80c019f1321c4cd0b0d92a4efc10bdbbfb38b63bbc0895c",
+        "git_blob_sha": "fd01985a27519c316b13a74247adcda4ba8fd0cc"
+      },
+      "review_identity": {
+        "path": "msg/review-spectral-response-batch-14.md",
+        "bytes": 10309,
+        "lf": 81,
+        "sha256": "4909301c2c03ca335e7d7fea65969be391d701ecf4ee30cf84495cd5d81c8944",
+        "git_blob_sha": "0e9edd7d95d7b54f27cebfa3e28b0e77cd019393"
+      },
+      "decision": "PASS at explicitly stated source scope"
+    },
+    {
+      "code": "GR",
+      "file": "work/geometry-response-batch-14.md",
+      "review": "msg/review-geometry-response-batch-14.md",
+      "authors": [
+        "audit_geometry",
+        "root"
+      ],
+      "formation_contributors": [
+        "root independently formed the same positive-mass cluster-color / Doob mechanism before receiving geometry candidate"
+      ],
+      "reviewer": "audit_base",
+      "acceptance": "audit_geometry complete final review accepted; root complete review accepted as coauthor. audit_scale original final review was not saved and is not counted.",
+      "scope": "GR1-GR28: fixed nonzero positive ell1 source, prescribed countable beta set containing endpoints within [0,beta_c], actual free-state joint law and full-past martingale, 4/9 maximal bounds. Dominated Hilbert arrays have pairwise bounds only; no signed martingale or physical dilation.",
+      "main_identity": {
+        "path": "work/geometry-response-batch-14.md",
+        "bytes": 21584,
+        "lf": 510,
+        "sha256": "309b9d12b94f3a43785f61eecb7f737cbee3370fd71d2bb564e8bfa817ad5473",
+        "git_blob_sha": "f459c281459386037fa7b12a4f369ee7a1280932"
+      },
+      "review_identity": {
+        "path": "msg/review-geometry-response-batch-14.md",
+        "bytes": 20653,
+        "lf": 286,
+        "sha256": "3e6b0400108a2128f608051f969e2c158a00b4790267719e0760cbc77528a3e1",
+        "git_blob_sha": "43b3bb930ee717d037f7fb2cf6508d1dfdf405ce"
+      },
+      "decision": "PASS at explicitly stated source scope"
+    },
+    {
+      "code": "OE",
+      "file": "work/thermal-observation-escape-batch-14.md",
+      "review": "msg/review-thermal-observation-escape-batch-14.md",
+      "authors": [
+        "root"
+      ],
+      "formation_contributors": [],
+      "reviewer": "audit_geometry",
+      "acceptance": "root author complete 195-LF review read and accepted in root-attempt.",
+      "scope": "OE1-OE19: h>0, beta>=beta_*>0; all sufficiently large real N and R>=1; endpoint escape, quantile, fixed nonzero frequency and strong-S' whole-field degeneracy only in h*C_N->0. No claim excluding other normalizations/windows.",
+      "main_identity": {
+        "path": "work/thermal-observation-escape-batch-14.md",
+        "bytes": 11501,
+        "lf": 285,
+        "sha256": "53088f52b7d9667cf009f7a585adce7671c12e5f33df143e47948b4b6c16be43",
+        "git_blob_sha": "453a7ed95f993a685c5a156c7143f6d4ecd14ab9"
+      },
+      "review_identity": {
+        "path": "msg/review-thermal-observation-escape-batch-14.md",
+        "bytes": 13383,
+        "lf": 195,
+        "sha256": "eb07a0d44161be34338591541ba044382d6f68c007f03f9de21594a7eb1b320f",
+        "git_blob_sha": "b1a9a7b8314025e0d66124d7025b4b9ba4bd9954"
+      },
+      "decision": "PASS at explicitly stated source scope"
+    }
+  ],
+  "adopted_remote_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md",
+      "git_blob_sha": "aaba91fafbab81553cf285d028b683d4db32dd2c",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md",
+      "read_scope": "root and audit_base: complete 536 LF",
+      "adopted_scope": "SR8 Gram and ratio dispersion; previously proved critical energy variance"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md",
+      "git_blob_sha": "28aec37a8ab95ec2fe72e1d2cb3aee3a7d879e6f",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md",
+      "read_scope": "root and audit_base: complete 416 LF",
+      "adopted_scope": "SR22 one fixed positive envelope variance window; no new joint-envelope coupling adopted"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md",
+      "git_blob_sha": "7db1748327847662e001bc7c4babf0a05b32af74",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md",
+      "read_scope": "root and audit_base: complete 353 LF; geometry additionally 151-300 for OE",
+      "adopted_scope": "DSS marked-pair covariance matrix and actual free-state compact-subcritical passage; scalar OE Lebowitz bound independently reconstructed"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md",
+      "git_blob_sha": "f0797b11651fb04ea370486565a62f087bd3ea19",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md",
+      "read_scope": "root and audit_base: complete 307 LF",
+      "adopted_scope": "finite arbitrary-observer NB2 only"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md",
+      "git_blob_sha": "061dd86b6e29d1aa0fbcb857847657b730da735a",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md",
+      "read_scope": "root and audit_base: complete 291 LF",
+      "adopted_scope": "exact finite nonuniform attenuation; actual source normalizer retained"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md",
+      "git_blob_sha": "10cb494297a353f959492e22c11b132fc10c4330",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md",
+      "read_scope": "root and audit_base: complete 124 LF",
+      "adopted_scope": "finite arbitrary nonnegative pair couplings, repeated marks, symmetric endpoints; not a new full primary certification"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md",
+      "git_blob_sha": "d8858772a223bf7af54f63be08e167327b2c9697",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md",
+      "read_scope": "root and audit_base: complete 267 LF",
+      "adopted_scope": "same-temperature finite-response contraction and free-state summable passage, no later strict power assumptions"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md",
+      "git_blob_sha": "cc8fd89a2bd5e86630cd745e551df76ad4d42341",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md",
+      "read_scope": "root and audit_base: only 1-180 of 551 LF newly read",
+      "adopted_scope": "already proved unconditional susceptibility upper bound (5)-(7); no later positive-amplitude premises"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/two-point-regularity.md",
+      "git_blob_sha": "feeed3f71dea7f89689c7b3020a0ed07681ef4dd",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md",
+      "read_scope": "audit_base: complete 194 LF",
+      "adopted_scope": "pointwise IR/MMS scope, not conditional exact power as an unconditional input"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md",
+      "git_blob_sha": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md",
+      "read_scope": "audit_scale and audit_base: complete 677 LF current main",
+      "adopted_scope": "SP1-SP21 genuine all-query history with fixed-source completion; M0 paid by e^12 phi in NI variance normalization"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md",
+      "git_blob_sha": "e2d647a73b325e4c644873a479074b35169c437a",
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md",
+      "read_scope": "audit_scale and audit_base: complete 652 LF",
+      "adopted_scope": "designated old review binds v2 blob 31115b646c277af373b0a21b8661fbba18bab369; audit_base attempted blob fetch returned404, no current-v2 independent byte-diff certification"
+    }
+  ],
+  "own_prior_sources": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5817,
+      "lf": 68,
+      "sha256": "af3e58a2b35f307ecec01f6f6e67a53d1b76c56887e33008afce03bad6e59ead",
+      "git_blob_sha": "8fc90fae43f3de86438a22c4a486d22a9ec75141",
+      "remote_git_blob_sha": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+      "cache_exact_match": false,
+      "cache_single_terminal_lf_only": true,
+      "remote_bytes": 5816,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Root complete read; task authorization and equal-unit source standard.",
+      "local_cache_identity": true,
+      "remote_sha256": "471b2d52640ec38dbb82e64e6c6eefd8a5f4031ec5de36b70b9b58c6d0868b0e",
+      "cache_note": "Recovered cache adds exactly one terminal LF. Removing only that final byte for hash calculation matches pinned remote blob; source file not changed or republished."
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2355,
+      "lf": 19,
+      "sha256": "5349cfa88b2310bb93fb0b32c00392e37417da4e02ff6a0f911dda9476bf9b84",
+      "git_blob_sha": "8c12ffd49b3ac54509f51fe92d77f259de6e0d0a",
+      "remote_git_blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "cache_exact_match": false,
+      "cache_single_terminal_lf_only": true,
+      "remote_bytes": 2354,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Root complete read; exact original model and complete joint quantifiers.",
+      "local_cache_identity": true,
+      "remote_sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "cache_note": "Recovered cache adds exactly one terminal LF. Removing only that final byte for hash calculation matches pinned remote blob; source file not changed or republished."
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2335,
+      "lf": 24,
+      "sha256": "27dadc420f8efb25edf200a0020939ad9d369f0fe57d5e0c2e0eafe226fd053a",
+      "git_blob_sha": "dd5e0a9d5364ae3bcf700cf38d8f9b38237eb9f6",
+      "remote_git_blob_sha": "ae0f26ac702bcf51efb3c8ceb0fb68e19135efc8",
+      "cache_exact_match": false,
+      "cache_single_terminal_lf_only": true,
+      "remote_bytes": 2334,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Root complete read at intake; provenance and inherited entry constraints.",
+      "local_cache_identity": true,
+      "remote_sha256": "0bfd120b79892c607e5faab144f4ba86888522cf0c81abeeaf0bad13ec1c9238",
+      "cache_note": "Recovered cache adds exactly one terminal LF. Removing only that final byte for hash calculation matches pinned remote blob; source file not changed or republished."
+    },
+    {
+      "path": "work/homogeneous-cooling-window-batch-13.md",
+      "bytes": 18965,
+      "lf": 467,
+      "sha256": "aeabe18965a2e31c78027d09955258f01142e27af860d53f67d7945e14ced9df",
+      "git_blob_sha": "8cf9282c5ad138cafa45fd72715d50a5c1ff3723",
+      "remote_git_blob_sha": "8cf9282c5ad138cafa45fd72715d50a5c1ff3723",
+      "cache_exact_match": true,
+      "cache_single_terminal_lf_only": false,
+      "remote_bytes": 18965,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Inherited complete reviewed HC13. NI author freshly HC8-HC12; NI reviewer HC106-232; GR reviewer 1-105 and 250-345; other actual ranges in corresponding B14 review, not a new complete ancestor vote.",
+      "local_cache_identity": true,
+      "remote_sha256": "aeabe18965a2e31c78027d09955258f01142e27af860d53f67d7945e14ced9df",
+      "cache_note": "Exact local bytes agree with pinned initial remote tree."
+    },
+    {
+      "path": "work/thermal-field-coupling-batch-13.md",
+      "bytes": 19822,
+      "lf": 467,
+      "sha256": "1386ffe0e9e19a02b5e018dc2af75d3c7ae27e9e5f8e11647481477ac8a4a72a",
+      "git_blob_sha": "f355d342c98cf81cd481a8d84c6db499204099ab",
+      "remote_git_blob_sha": "f355d342c98cf81cd481a8d84c6db499204099ab",
+      "cache_exact_match": true,
+      "cache_single_terminal_lf_only": false,
+      "remote_bytes": 19822,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Inherited complete reviewed TC13; GR author freshly read LF1-330 (with inherited full B13 review); final reviewer freshly read full 467 LF. Positive-mass color kernel and pairwise Hilbert error reused, new countable chain proved separately.",
+      "local_cache_identity": true,
+      "remote_sha256": "1386ffe0e9e19a02b5e018dc2af75d3c7ae27e9e5f8e11647481477ac8a4a72a",
+      "cache_note": "Exact local bytes agree with pinned initial remote tree."
+    },
+    {
+      "path": "work/covariance-relative-length-batch-13.md",
+      "bytes": 22574,
+      "lf": 606,
+      "sha256": "30ec3d106503991bbcaf2917074d95a56ef75071096ad9589a0d471b75a6f90b",
+      "git_blob_sha": "ea22f36bf9faa7d93c2a8ca4a12c7d1dc41b978e",
+      "remote_git_blob_sha": "ea22f36bf9faa7d93c2a8ca4a12c7d1dc41b978e",
+      "cache_exact_match": true,
+      "cache_single_terminal_lf_only": false,
+      "remote_bytes": 22574,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Inherited complete reviewed RL13 for next-step criterion and the distinction between Fisher energy and square-root length. Fresh selected interface, no new full ancestor review claimed.",
+      "local_cache_identity": true,
+      "remote_sha256": "30ec3d106503991bbcaf2917074d95a56ef75071096ad9589a0d471b75a6f90b",
+      "cache_note": "Exact local bytes agree with pinned initial remote tree."
+    },
+    {
+      "path": "work/cooling-relative-information-batch-13.md",
+      "bytes": 17159,
+      "lf": 447,
+      "sha256": "c1873b6d5ae9973ff4ce3357ff49eab14effecb4d079f4e666c5f0ccdd8e34a7",
+      "git_blob_sha": "023286c49335bc225ff311068c1b3838bd05ae0d",
+      "remote_git_blob_sha": "023286c49335bc225ff311068c1b3838bd05ae0d",
+      "cache_exact_match": true,
+      "cache_single_terminal_lf_only": false,
+      "remote_bytes": 17159,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Inherited complete reviewed CR13; comparison/score transfer as background with covariance and physical relative length still unproved.",
+      "local_cache_identity": true,
+      "remote_sha256": "c1873b6d5ae9973ff4ce3357ff49eab14effecb4d079f4e666c5f0ccdd8e34a7",
+      "cache_note": "Exact local bytes agree with pinned initial remote tree."
+    },
+    {
+      "path": "work/joint-dilation-information-batch-12.md",
+      "bytes": 27113,
+      "lf": 725,
+      "sha256": "bd1beb460264f2902426ffe22c7b46d151efd37c017c20e7248f8fa8efb7cc2c",
+      "git_blob_sha": "ba09a4704410d7f13e793eb43c10e1cc8bfe5068",
+      "remote_git_blob_sha": "ba09a4704410d7f13e793eb43c10e1cc8bfe5068",
+      "cache_exact_match": true,
+      "cache_single_terminal_lf_only": false,
+      "remote_bytes": 27113,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "NI author and reviewer freshly read full 725 LF; cumulants, true Gaussian convolution scores and fixed Schwartz source/velocity scope reused without adding ancestor votes.",
+      "local_cache_identity": true,
+      "remote_sha256": "bd1beb460264f2902426ffe22c7b46d151efd37c017c20e7248f8fa8efb7cc2c",
+      "cache_note": "Exact local bytes agree with pinned initial remote tree."
+    },
+    {
+      "path": "work/thermal-spectral-continuity-batch-12.md",
+      "bytes": 13908,
+      "lf": 241,
+      "sha256": "d123f8f620fc9ebfd72b59c5f711b7b6eee968ae943ad89eb264e965bb311b90",
+      "git_blob_sha": "adc2aef96aa3bf00f530c2e50fe1e9aad7793269",
+      "remote_git_blob_sha": "adc2aef96aa3bf00f530c2e50fe1e9aad7793269",
+      "cache_exact_match": true,
+      "cache_single_terminal_lf_only": false,
+      "remote_bytes": 13908,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Inherited B12 thermal spectral modulus, selected source/interface use; no new full proof certification claimed.",
+      "local_cache_identity": true,
+      "remote_sha256": "d123f8f620fc9ebfd72b59c5f711b7b6eee968ae943ad89eb264e965bb311b90",
+      "cache_note": "Exact local bytes agree with pinned initial remote tree."
+    },
+    {
+      "path": "work/amplitude-response-batch-10.md",
+      "bytes": 33091,
+      "lf": 907,
+      "sha256": "00d0bfe8c0ef1aba52cc4af6f490cff8a92cc8a1cae094ebf7a8758adcd73d22",
+      "git_blob_sha": "0fbddeee2441f75db2faef9f71f7bf4340b7af1e",
+      "remote_git_blob_sha": "15b983207ac571bf6d91a312ae5fc3789bf74dfa",
+      "cache_exact_match": false,
+      "cache_single_terminal_lf_only": true,
+      "remote_bytes": 33090,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Inherited exact Gaussian normalizer and bounded fixed physical jets; selected use only.",
+      "local_cache_identity": true,
+      "remote_sha256": "5b910235a8cd0ea70b8bd33c7e6f67036c758f6d186e8676e32624d7e06c890e",
+      "cache_note": "Recovered cache adds exactly one terminal LF. Removing only that final byte for hash calculation matches pinned remote blob; source file not changed or republished."
+    },
+    {
+      "path": "work/gaussian-defect-transfer-batch-04.md",
+      "bytes": 23287,
+      "lf": 544,
+      "sha256": "45d82c8ec2c92ff65ac6db4fc052f19cf1ba044ab5b3a2850d0db42de3bd8623",
+      "git_blob_sha": "5d0a3eeea409a101a222bb6254b08b666ecb3308",
+      "remote_git_blob_sha": "8318e4ef91e6a85cebb87d411d298dacb3ff4c0b",
+      "cache_exact_match": false,
+      "cache_single_terminal_lf_only": true,
+      "remote_bytes": 23286,
+      "read_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2",
+      "read_scope": "Inherited positive-envelope/signed Schwartz transfer, subGaussian and strong-S' background; selected use only.",
+      "local_cache_identity": true,
+      "remote_sha256": "9f3c2ecfed76d8f7273e91eb7cea06b952321d1442c5a482c4a2b00581913a8d",
+      "cache_note": "Recovered cache adds exactly one terminal LF. Removing only that final byte for hash calculation matches pinned remote blob; source file not changed or republished."
+    }
+  ],
+  "postfreeze_read_sources": [
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md",
+      "git_blob_sha": "90adf8bd67d4abb81e60985f242a3821cde81db5",
+      "bytes": 32901,
+      "lf": 740,
+      "read_scope": "root full 740 LF",
+      "use": "Postfreeze overlap and one fixed positive source window; no common-envelope joint transport extension certified."
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md",
+      "git_blob_sha": "16ef69e3d779e588b859cd5f9ff33559b5eea25d",
+      "bytes": 26053,
+      "lf": 618,
+      "read_scope": "root full 618 LF",
+      "use": "SR overlap credited; broader branch results read for context; no freezing-proof backfill."
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-14.md",
+      "git_blob_sha": "d68a76add1ca40aa857f5c0d2060509a135f121d",
+      "bytes": 14536,
+      "lf": 279,
+      "read_scope": "root full 279 LF",
+      "use": "HV report and RG/LY report-level scope only; RG/LY mains unread."
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md",
+      "git_blob_sha": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54",
+      "bytes": 32281,
+      "lf": 733,
+      "read_scope": "root full 733 LF",
+      "use": "Actual SP history variance loss, unbiased FK fragmentation versus size-biased completion; positive event probability unpaid. No new premise of NI."
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md",
+      "git_blob_sha": "2b9326255353024db9a9faf84481f4a9d8e88330",
+      "bytes": 30743,
+      "lf": 627,
+      "read_scope": "root only LF1-150 of 627 LF",
+      "use": "Stated results and proof prefix only; remaining proof unread, not adopted as a new input."
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md",
+      "git_blob_sha": "e3b38cb97311ac8b85dc5e6d521ff73af25eb8de",
+      "bytes": 23413,
+      "lf": 450,
+      "read_scope": "root only LF1-150 of 450 LF",
+      "use": "Stated results and local two-replica proof prefix only; remaining proof unread, not adopted as a new input."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-source-pool-prediction-and-current-certificate-decay.md",
+      "read_commit": "354c85128888d7f3209c3daeb93a1d005400b5ff",
+      "git_blob_sha": "9944565c63581cc78e7e9cae5fb3650603d08706",
+      "bytes": 35224,
+      "lf": 390,
+      "read_scope": "audit_geometry full 390 LF; root full intake record, not fresh MPC full main",
+      "use": "Raw complete-current square-mass certificate vanishes for fixed bounded selection density; not an upper bound on selected physical moments, augmentation or optimal prediction."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-mixed-source-pool-current-decay-2026-10-12.md",
+      "read_commit": "354c85128888d7f3209c3daeb93a1d005400b5ff",
+      "git_blob_sha": "0a2fec70a30dfafd41eac9810cb891d714b61f8d",
+      "bytes": 7171,
+      "lf": 82,
+      "read_scope": "audit_geometry full 82 LF; root full intake record",
+      "use": "Report summary, no extra mathematical vote."
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "url": "https://arxiv.org/abs/math/0205237v2",
+      "title": "The stochastic random-cluster process",
+      "read_scope": "Abstract page only; author PDF request timed out.",
+      "adopted_as_new_proof_input": false
+    },
+    {
+      "scope": "FK/Ising, Lee-Yang, reflection positivity, DSS and other primary ancestors explicitly inherited through cited and reviewed prior mains. No claim of newly completing every primary-paper proof."
+    }
+  ],
+  "acceptance_and_failures": {
+    "coauthor_record": "msg/coauthor-check-batch-14.md",
+    "NI_original_author_postreview_receipt_saved": false,
+    "NI_responsible_integration_accepted": true,
+    "GR_original_scale_final_review_saved": false,
+    "GR_final_reviewer": "audit_base",
+    "GR_root_is_coauthor_not_independent_reviewer": true,
+    "transport_failure": "audit_scale repeatedly stream disconnected; missing final review/author receipt not reconstructed as performed.",
+    "approval_rejection": false
+  },
+  "recorded_limitations": [
+    "Fixed positive Gaussian noise and fixed finite dimension are essential in NI constants; no noise-to-zero or dimension-to-infinity uniform bound.",
+    "NI entropy derivative is for forward KL; reverse-KL derivative is not claimed.",
+    "Envelope deficit upper controls do not give a joint lower bound unless an actual observed positive scalar carries that deficit.",
+    "Native all-query history loss L_N has no proved positive floor, convergence or signed physical-dilation bound.",
+    "SP designated old reviewed v2 blob fetch returned404; no independent current-v2 byte-diff claim.",
+    "Raw-current certificate decay in MPC does not imply selected physical moments or augmentation vanish.",
+    "HV unbiased FK fragmentation must not be confused with S/V size-biased FK completion.",
+    "SR square response is unconditional subcritical; local finite-support full-spin tilt estimate retains A_c>0 and overlaps the later-read peer result.",
+    "No unweighted critical square integral, fixed susceptibility exponent or uniform critical log derivative.",
+    "All signed ell2 energy observables mean centered L2 extensions of finite-support sums.",
+    "GR constructs one fixed positive-source martingale over a prescribed countable temperature set; arbitrary signed sources have drift.",
+    "No uncountable-beta cadlag or all-source martingale claimed, and pairwise Hilbert budgets do not supply Hilbert maximal bounds.",
+    "OE requires h>0 and h*C_N->0; other cooling windows and normalizations remain possible.",
+    "Thermal interpolation is not physical dilation; fixed-subcritical asymptotics are not uniform in the retained HC observation window.",
+    "Fixed pure-power amplitude, all-real-mesh uniqueness, non-Gaussian witness, full OS/clustering and full Moebius remain open."
+  ],
+  "verification": {
+    "new_mathematical_programs": 0,
+    "old_checker_reruns": 0,
+    "proof_assistant_runs": 0,
+    "method": "Analytic main proofs and complete independent nonauthor reviews. Static UTF8/hash/link/manifest checks are publication metadata only.",
+    "final_static_checks": "Recorded after actual execution in publication receipt; not preclaimed here."
+  },
+  "tool_scope_notes": [
+    "Batch14 writes only the explicit new/modified own-unit paths, not the incomplete local Git tree.",
+    "Recovered selected old source caches add one terminal LF; source objects are not modified or republished.",
+    "Initial compare300 is capped; unit inventory uses independent complete directory/tree reads.",
+    "Combined output truncations were closed by targeted rereads before counting full readings, as root-attempt states.",
+    "Peer reports, proof prefixes, complete proof readings and inherited ancestors keep distinct scope.",
+    "No forum post was sent in this batch."
+  ],
+  "publication_boundary": "Frozen mathematics and source snapshot remain immutable; actual latest-main parent, compare completeness, explicit paths, non-force expected-SHA updates and exact immutable per-file readbacks are written in msg/publication-batch-14.json after those operations.",
+  "peer_audit_records": [
+    {
+      "path": "msg/read-only-audit-base-batch-14.md",
+      "bytes": 14192,
+      "lf": 106,
+      "sha256": "ff1bbfcbd79656e7535a941c71479d801f670d2df68c420bbfb1bfa314e0b0ed",
+      "git_blob_sha": "b7e5516639525e3b63c605bb3790a2f70ed13d29"
+    },
+    {
+      "path": "msg/read-only-audit-geometry-batch-14.md",
+      "bytes": 13715,
+      "lf": 99,
+      "sha256": "a87529284b0eb4b5367212e080a01283b068d393d7ff594d5ac706d46e0e161c",
+      "git_blob_sha": "5098dd233e0ed23b4694fd6991badb324cb339f9"
+    },
+    {
+      "path": "msg/read-only-audit-scale-batch-14.md",
+      "bytes": 15702,
+      "lf": 93,
+      "sha256": "828f12e85001bde8f3dbd1fcc9c703c87f4295e86114ba6af5fc2299aa776332",
+      "git_blob_sha": "74f0d9294273ae32219e29eecc3fb9f2927ca4a1"
+    }
+  ],
+  "attempt_records": [
+    {
+      "path": "msg/geometry-attempt-batch-14.md",
+      "bytes": 16680,
+      "lf": 193,
+      "sha256": "cc092eacc7b633c76248fd6a7e326173231c05334c9fc9400458aaa28234944c",
+      "git_blob_sha": "5e6c886a2d75d292f7f74c0190ab782856827dc5"
+    },
+    {
+      "path": "msg/information-attempt-batch-14.md",
+      "bytes": 13948,
+      "lf": 93,
+      "sha256": "d344e5313675f1c0f07c0c12193b95ed13b6de9bc1fbf5223db52d82022344a1",
+      "git_blob_sha": "057d1adec9026025eba80fec9df87e38057401ed"
+    },
+    {
+      "path": "msg/root-attempt-batch-14.md",
+      "bytes": 20344,
+      "lf": 174,
+      "sha256": "5a88a063163a896ce4217f148659dfbe8777c764b915f84753bb5bda22edea61",
+      "git_blob_sha": "e2a5cca0da130380ad7d60927d86a3a5ff7cfb33"
+    },
+    {
+      "path": "msg/spectral-attempt-batch-14.md",
+      "bytes": 11482,
+      "lf": 110,
+      "sha256": "f839e7a970128cc5436fccaa675e77f394c3f93ce1a0ad51d18517f0cf2af605",
+      "git_blob_sha": "d83531b0a8f921cfd33a3e9a308139832b2e698b"
+    }
+  ],
+  "intake_records": [
+    {
+      "path": "msg/concurrent-intake-batch-14.md",
+      "bytes": 7242,
+      "lf": 60,
+      "sha256": "3b48074b613406d59dab575ae703b44df56324ac90bc0cbe212ea85059992c4a",
+      "git_blob_sha": "25e69eede7348920e296578598baeffb5bbbdc32"
+    },
+    {
+      "path": "msg/postfreeze-native-intake-batch-14.md",
+      "bytes": 9307,
+      "lf": 89,
+      "sha256": "f81615880da62d2d91dad330bbb647e0610efef2c6bf0bd3766c2e1c63e5b6dd",
+      "git_blob_sha": "1aa2c6fabbd7fe47099c5fdc79912aec478a3396"
+    },
+    {
+      "path": "msg/postfreeze-scale-intake-batch-14.md",
+      "bytes": 11873,
+      "lf": 157,
+      "sha256": "d3112f0a004d43a23faea7524f055c20568f526ec40d7dc4fede1829ec4bb234",
+      "git_blob_sha": "e14332fa49d01ebf110f0a6a522a75ff7041bfa1"
+    },
+    {
+      "path": "msg/prepublication-intake-batch-14.md",
+      "bytes": 8416,
+      "lf": 82,
+      "sha256": "8ddd9c8c3e9e0d98afeead72cd8e2e297b528c7f590ebc2bb997af23d8698f7e",
+      "git_blob_sha": "93dffbc61a0704cd74bb3a158aa9a29e3e2bbcca"
+    }
+  ],
+  "coauthor_record_identity": {
+    "path": "msg/coauthor-check-batch-14.md",
+    "bytes": 9069,
+    "lf": 74,
+    "sha256": "b0f060e95ea98c8670a26babd35df408923ee0165ba9bc1960e9223fe511fb4c",
+    "git_blob_sha": "ac0eb036ef98841278c3ef051f2c287079c26956"
+  },
+  "report_identity": {
+    "path": "output/batch-14.md",
+    "bytes": 27750,
+    "lf": 383,
+    "sha256": "0bea287d84f4c6c9a29061914385387901fbeb6728bf0327a46a53f28a4cf28d",
+    "git_blob_sha": "761ec27527ad3d4f6e48ac6a5dfe29519c0ac43a"
+  },
+  "report_review": {
+    "path": "msg/review-batch-14-report.md",
+    "bytes": 22451,
+    "lf": 150,
+    "sha256": "eaa8e1957df13832a9dcd398b65f8122e50d4493d89e6b0c66a0d9593b4475f3",
+    "git_blob_sha": "e89894f67393d53c60aa4886f6ba515991911c9b",
+    "reviewer": "audit_geometry",
+    "decision": "PASS for report scope only",
+    "root_actual_full_read_and_accepted": true,
+    "additional_mathematical_vote": false,
+    "reviewed_root_attempt_historical_sha256": "687d74b1c216a689e56a6bd3b8eba6790b68d0104b02e01d9dfc46da0287ff93",
+    "reviewed_root_attempt_lf": 148,
+    "later_root_acceptance_record": "5a88a063163a896ce4217f148659dfbe8777c764b915f84753bb5bda22edea61",
+    "does_not_pre_certify_ledger_or_publication": true
+  },
+  "planned_mathematics_publication_paths": [
+    "README.md",
+    "input/batch-14-source-ledger.json",
+    "msg/coauthor-check-batch-14.md",
+    "msg/concurrent-intake-batch-14.md",
+    "msg/geometry-attempt-batch-14.md",
+    "msg/information-attempt-batch-14.md",
+    "msg/postfreeze-native-intake-batch-14.md",
+    "msg/postfreeze-scale-intake-batch-14.md",
+    "msg/prepublication-intake-batch-14.md",
+    "msg/read-only-audit-base-batch-14.md",
+    "msg/read-only-audit-geometry-batch-14.md",
+    "msg/read-only-audit-scale-batch-14.md",
+    "msg/review-batch-14-report.md",
+    "msg/review-geometry-response-batch-14.md",
+    "msg/review-information-response-batch-14.md",
+    "msg/review-spectral-response-batch-14.md",
+    "msg/review-thermal-observation-escape-batch-14.md",
+    "msg/root-attempt-batch-14.md",
+    "msg/spectral-attempt-batch-14.md",
+    "output/batch-14.md",
+    "work/geometry-response-batch-14.md",
+    "work/information-response-batch-14.md",
+    "work/spectral-response-batch-14.md",
+    "work/thermal-observation-escape-batch-14.md"
+  ]
+}

@@ -2,7 +2,9 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十三批证明实际易感率尺度上的全空间均匀降温窗口，并构造两种真实温度间的整场及固定尺度区间轨迹耦合。全序列场律的一个充分条件已减弱为“协方差收敛加相对信息长度有限”，不再要求协方差总变差有限。明确可求和的降温安排把这两项等价转移到实际次临界模型，还支付局部频谱差；共同长度与协方差收敛本身仍待证明。固定纯幂、宏观非高斯见证、全实网格场律、完整 OS 与 Möbius 目标保持完整。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十四批把固定正噪声下的真实非 Gaussian 信息与原查询历史的删边方差损失连接，证明两向 KL 的四阶首项、真实源速度的熵响应和 posterior 误差上界。原能量平方响应得到无分支的 susceptibility 对数预算；同一个正探针在任意预定可数温度链上得到层数无关的最大控制。另证明：保留临界方差的 HC 窗口里，完整 susceptibility 端点质量逃出观察尺度，以 susceptibility-volume 规范得到的整个场反而趋零。原历史损失的正下界、物理尺度的联合相对长度、固定纯幂和全序列场律，以及完整 OS／Möbius 仍待支付。
+
+批次 14 的四份主稿已完成匹配最终正文的完整非作者复核；[总报告](output/batch-14.md)、[形成与接受核对](msg/coauthor-check-batch-14.md)和[来源账本](input/batch-14-source-ledger.json)绑定实际角色、来源与适用条件。数学内容正进入发布核对，实际提交与逐文件回读结果随后记录，尚不预称远端发布成功。初始 main 的全部十四 unit 已按子树逐一核对；其后 [plain-3](msg/postfreeze-native-intake-batch-14.md)、[3.3.3 MPC](msg/postfreeze-scale-intake-batch-14.md)与[发布前 3.3.10 HV／plain-3 更新](msg/prepublication-intake-batch-14.md)分别摄取，冻结后结果不回填到本批主稿的证明前提。局部能量捕获窗口与并发 plain-3 已有结果重叠，明确不主张独有。
 
 批次 13 已发布于 [0f8ace0e](https://github.com/ACACIA0047/ising-model/commit/0f8ace0e664aa5fcf6bf42a5e83f1f3c744fe222)。[第十三批发布核对](msg/publication-batch-13.json) 保存实际父提交、23 个文件共 361,849 字节的逐字回读，以及初始审计后 5 个并发提交的保留；其他 13 个 unit 的子树 SHA 与实际父提交完全相同。三份主推导与一份新组合均有匹配冻结正文的完整非作者复核，[总报告](output/batch-13.md)、[作者接收](msg/coauthor-check-batch-13.md)与[来源账本](input/batch-13-source-ledger.json)保留具体条件。发布前另读 [plain-3 新谱接口](msg/postfreeze-native-intake-batch-13.md)和 [3.3.3／3.3.4 新报告及 QAC](msg/postfreeze-current-intake-batch-13.md)；QAC 在固定完成密度、正选择质量与假定 Binder collapse 的同一 family 上支付了局部选中矩下界，仍未获得 native 非高斯矛盾。后置摄取不追加本批冻结证明的前提。
 
@@ -31,6 +33,20 @@
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
+
+1. [批次 14 报告](output/batch-14.md)：B14.1–B14.20 的原模型结论、十四 unit 的平等只读审计、并发去重与原题逐项缺口。
+2. [真实信息响应](work/information-response-batch-14.md)：固定维数与任意固定正噪声下两向 KL 的绝对缺陷平方界、精确四阶首项、posterior 非线性残差、保留协方差变化的有符号熵导数；原历史损失 `L_N` 的两向信息比较保留全部零查询和格点误差。
+3. [原能量平方响应](work/spectral-response-batch-14.md)：全空间可和 marked-edge 权重给 `p''²<=C(1+chi'/chi)`、signed centered 能量的 `ell²` 延拓与 Fourier 谱上界、临界截断平方积分的对数预算；局部全自旋 KL 窗口保留明示正振幅分支及并发归属。
+4. [可数温度链](work/geometry-response-batch-14.md)：真实 FK 质量颜色核的复合、完整此前自旋历史上的一个固定正源 martingale、4/9 最大界及 HC 窗口内所有固定高阶最大差矩；一般带符号源的漂移及反例单独保留。
+5. [热窗口与观察尺度](work/thermal-observation-escape-batch-14.md)：`P_beta(|X|<=RN)<=CR²hC_N`、实际分位关联长度下界、完整 susceptibility-volume 规范的强分布整场退化和全部固定 Schwartz 矩；不把固定次临界的大体积极限直接带回三角窗口。
+
+[十四 unit 初始摄取](msg/concurrent-intake-batch-14.md)、三份只读审计、四份形成记录和四份完整非作者审查由[来源账本](input/batch-14-source-ledger.json)统一索引。[报告范围审查](msg/review-batch-14-report.md)不增加主稿数学票。NI 原作者在冻结正文后会话连续中断，原作者审后回执未保存；root 完整读正文及完整非作者票后的负责人接收另行说明。GR 原指定审查的未保存最终票不计通过，实际最终非作者票来自 audit_base；root 与 geometry 的共同形成身份保留。
+
+下一关是原查询历史造成的**宏观方差损失及其有符号物理尺度响应**。新 HV 给出真实 FK 碎裂和恢复边响应的精确接口，仍欠宏观事件概率或响应质量的正下界。raw-current 平方质量证书已经衰减，不能继续以它替代尚未控制的 selected posterior 与增强分量；常数熵或有限 Fisher 能量也不能替代共同场律的 Cauchy 机制。
+
+## 第十三批背景
+
+第十三批证明实际易感率尺度上的全空间均匀降温窗口，并构造两种真实温度间的整场及固定尺度区间轨迹耦合。全序列场律的一个充分条件已减弱为“协方差收敛加相对信息长度有限”，不再要求协方差总变差有限。明确可求和的降温安排把这两项等价转移到实际次临界模型，还支付局部频谱差；共同长度与协方差收敛本身仍待证明。固定纯幂、宏观非高斯见证、全实网格场律、完整 OS 与 Möbius 目标保持完整。
 
 1. [批次 13 报告](output/batch-13.md)：固定当前 main 的十四 unit 摄取、三份新主推导和一个新组合，明确 B13.1–B13.17 及原题剩余量词。
 2. [全空间均匀降温窗口](work/homogeneous-cooling-window-batch-13.md)：原 Stieltjes 轴值、Gaussian 方差与有限易感率的可比性；相对方差损失 O(√(hχ))，有符号源、全偶阶矩及零残数分支的更宽窗口。
