@@ -1,0 +1,403 @@
+{
+  "schema": "ising-3.3.4-aev-complete-review-source-record-v1",
+  "repository": "ACACIA0047/ising-model",
+  "reviewer": "/root/review_ccl",
+  "review": {
+    "logical_path": "work/review-physical-unread-edge-activation-budget.md",
+    "identity": {
+      "bytes": 24457,
+      "lf": 144,
+      "cr": 0,
+      "git_blob": "6b5e064b5192ebc81295ef5377101a8fb0ec2372",
+      "sha256": "d20600c7b3b242fd862221d592798689d1f895ff9e49ddf030cea75d1a815ee2"
+    },
+    "complete_creation_readback": {
+      "exact_full_text_equal": true,
+      "five_identity_equal": true,
+      "identity": {
+        "bytes": 24457,
+        "lf": 144,
+        "cr": 0,
+        "git_blob": "6b5e064b5192ebc81295ef5377101a8fb0ec2372",
+        "sha256": "d20600c7b3b242fd862221d592798689d1f895ff9e49ddf030cea75d1a815ee2"
+      }
+    },
+    "full_readback_personally_read": true,
+    "verdict": "PASS on corrected AEV v2 within stated adopted-source scope",
+    "first_version_mandatory": 1,
+    "resolved": 1,
+    "final_unresolved": 0,
+    "continuous_complete_AEV_review_votes": 1,
+    "ancestor_votes": 0,
+    "repeated_review_votes": 0
+  },
+  "subjects": [
+    {
+      "version": "v1",
+      "status": "Complete initial pass; one mandatory issue, no PASS",
+      "main": {
+        "bytes": 22279,
+        "lf": 294,
+        "cr": 0,
+        "git_blob": "4a5c73739e527ab087495ee9ee2fc43befc6d3ff",
+        "sha256": "22dc1584e4519486628d04cde58b6ecfc58d4c21b7fe1bd9a95e47e4afa5c4c2"
+      },
+      "source_ledger": {
+        "bytes": 15797,
+        "lf": 252,
+        "cr": 0,
+        "git_blob": "971a389ead659c909006193f10da8a8f9915542b",
+        "sha256": "7d6f753e4d9fa7141a80e4c22b393659668589ae862331b3ced15f250e8c48a9"
+      },
+      "reading": "Whole main 294 LF and whole source ledger 252 LF personally read; complete text fetched and five identities independently checked.",
+      "author_freeze_utc": "2026-10-11 23:57:40 UTC"
+    },
+    {
+      "version": "v2",
+      "status": "Final reviewed version",
+      "main": {
+        "bytes": 23680,
+        "lf": 301,
+        "cr": 0,
+        "git_blob": "78a3b414abf42d4a9ca6921908da1369306292d6",
+        "sha256": "f3ea3edc3bd4c6d8e9016df685f5849f230bfd10e66b9267f5bbb33abce8cfcd"
+      },
+      "source_ledger": {
+        "bytes": 18821,
+        "lf": 304,
+        "cr": 0,
+        "git_blob": "f4027dc022e44d2c6d32af469b939637a9f478db",
+        "sha256": "425202e1b8142d091e988445d78c051e06c3238562557592ccbea9fbe34b57eb"
+      },
+      "reading": "Whole main 301 LF and whole source ledger 304 LF personally reread; complete text fetched and five identities independently checked. Reread continues the same review.",
+      "author_freeze_utc": "2026-10-12 00:07:38 UTC"
+    }
+  ],
+  "formation": {
+    "candidate_mathematical_author": "/root",
+    "reviewer_before_initial_freeze": "Only independent old-source preparation; no AEV candidate, theorem, proof step or repair received or contributed.",
+    "reviewer_after_initial_freeze": "Read the complete v1 and ledger, reported one mandatory supported-loss restoration issue; root proposed and wrote v2. Post-v1 feedback before v2 is recorded, not erased.",
+    "prior_scope_contributor": "/root/audit_response supplied the previously frozen P57 intake and GAS/P57 compatibility scope; not counted as an independent AEV review.",
+    "prior_reviewer_roles": "CCL complete reviewer and bounded GAS/CCL report transcription reader. Those completed roles are distinct from AEV formation."
+  },
+  "repair": {
+    "v1_location": "AEV11, main LF167–177",
+    "issue": "After dropping m, the conditional-restoration sums no longer retained I_+. The text incorrectly said excluded indices contribute zero for original h; m=0 need not imply h=0.",
+    "author_v2_resolution": "Use h_k^+=1_{lambda_k in I_+}h_k in AEV6 and all AEV11 sums. Restore sum h^+ against the same original Bad_L; only then use sum h^+<=sum h<=Lambda. The physical decrement and stops are unchanged.",
+    "comparison": "Full v2 reread plus reviewer-written line/JSON comparison. Only declared supported-loss/version changes in main; source top-level changes only schema, subject, formation, execution and version_history.",
+    "identical_source_sections": [
+      "ten direct old source entries",
+      "P57 carrier binding",
+      "audit_response intake entry"
+    ],
+    "v1_immutable_objects_preserved": true,
+    "v1_historical_path_publication_observed": false
+  },
+  "direct_sources": [
+    {
+      "key": "P57-main",
+      "identity": {
+        "bytes": 29899,
+        "lf": 423,
+        "cr": 0,
+        "git_blob": "d4c9e4fdeeb3e2593b4cb0fcc49ff4751a3e1881",
+        "sha256": "60f61dfb5a25e30c9aad3c24cd3824a72fe72284d8dba42e4dca311e1accac7c"
+      },
+      "ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+      "carrier_key": "P57-carrier",
+      "pointer": "/p57_reviewed_research_delivery/complete_author_archives/0/raw_text",
+      "canonical_main_path_asserted": false,
+      "reading": {
+        "complete": true,
+        "range": "1-423",
+        "stage": "personal old-source preparation before first AEV candidate",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Independent whole blob equals the exact parsed carrier raw_text string.",
+      "adopted_contract": "PJP1–13: original coefficients, supported fee indices, actual loss cap, true heavy completion, exact coarse projection and original-K Bad bound. PJP19–26: actual-union split, one ordinary comparison, complete-source remainder. Fixed-source component assumptions remain inherited."
+    },
+    {
+      "key": "P57-review",
+      "identity": {
+        "bytes": 18005,
+        "lf": 151,
+        "cr": 0,
+        "git_blob": "1fb11d30ff1d45f5831ae5c932e22d34b6f38974",
+        "sha256": "19a5151063141660a54aabbdba1a5935ea39ddd17548db08125d987e54bdb527"
+      },
+      "ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+      "carrier_key": "P57-carrier",
+      "pointer": "/p57_reviewed_research_delivery/frozen_review_archives/0/raw_text",
+      "canonical_main_path_asserted": false,
+      "reading": {
+        "complete": true,
+        "range": "1-151",
+        "stage": "personal old-source preparation before first AEV candidate",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Independent whole blob equals the exact parsed carrier raw_text string.",
+      "adopted_contract": "Complete old review and its exact supported-index, conditional-field, cap and full-source limits. No ancestor reading or additional review vote inherited."
+    },
+    {
+      "key": "ABP-main",
+      "identity": {
+        "bytes": 23498,
+        "lf": 329,
+        "cr": 0,
+        "git_blob": "8bae8ab5597e92c8f744fd895df9dbc31930e053",
+        "sha256": "6b56cdf259e2988d473d0bbc686895bbc18734183407439c5e9dff74f86bc06c"
+      },
+      "ref": "b10f7eb58c63387bfd38798ed2ff0c23eda58f5f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-active-boundary-padding-interface.md",
+      "reading": {
+        "complete": true,
+        "range": "1-329",
+        "stage": "personal old-source preparation before first AEV candidate",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Whole fixed-ref file binding personally verified; all five identities checked.",
+      "adopted_contract": "AB4–5 owns the old two-sourced stopped-record Q_w finite-energy path and near-distance mechanism with p=t^2. Read AB1–25 and unnumbered text for law/scope; not a physical-fee premise for AEV."
+    },
+    {
+      "key": "ABP-review",
+      "identity": {
+        "bytes": 18413,
+        "lf": 234,
+        "cr": 0,
+        "git_blob": "db9a1edbd72fa8a4c8e820b80d3f2fb8da19fed3",
+        "sha256": "675a5aaffcd448f6a6bc21e1a6945effbb040b880df85a1c89fe2bb36751843a"
+      },
+      "ref": "b10f7eb58c63387bfd38798ed2ff0c23eda58f5f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-active-boundary-padding-interface.md",
+      "reading": {
+        "complete": true,
+        "range": "1-234",
+        "stage": "personal old-source preparation before first AEV candidate",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Whole fixed-ref file binding personally verified; all five identities checked.",
+      "adopted_contract": "Full historical scope, corrected v1 threshold passage and disclosed pre-freeze thinning/Cauchy feedback. No relabelling as a zero-formation-contact review."
+    },
+    {
+      "key": "CK-main",
+      "identity": {
+        "bytes": 19731,
+        "lf": 215,
+        "cr": 0,
+        "git_blob": "f273bec454e0d0542f28bcdbd86ccc6eacd58d4b",
+        "sha256": "e6fe739cb60abf8bd7a0d13bc60fcb090bb72ac3343be1753c504fd300139976"
+      },
+      "ref": "8cf43680076945bcad620cf42f4b7826650024b9",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md",
+      "reading": {
+        "complete": true,
+        "range": "1-215",
+        "stage": "personal complete reading in preceding completed batch, retained",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Whole fixed-ref file binding personally verified; all five identities checked.",
+      "adopted_contract": "Only CK4–9 fixed feasible finite-source current construction and finite-edge count-vector TV, with its explicit upstream CK1 spin input. No CK17/IIC/root-finiteness use."
+    },
+    {
+      "key": "CK-review",
+      "identity": {
+        "bytes": 20336,
+        "lf": 97,
+        "cr": 0,
+        "git_blob": "14c7f41e5d2d023e27729fd0a5a3e5478b9f9cc4",
+        "sha256": "fa1b6b9c2465980512b52320c5e6732ecc22c65ccb0f79476b273832981729bd"
+      },
+      "ref": "8cf43680076945bcad620cf42f4b7826650024b9",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-current-kernels-and-iic-exterior-disintegration.md",
+      "reading": {
+        "complete": true,
+        "range": "1-97",
+        "stage": "personal complete reading in preceding completed batch, retained",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Whole fixed-ref file binding personally verified; all five identities checked.",
+      "adopted_contract": "Full old review, used to delimit fixed-source/local-TV contract and denominator restrictions; no new ancestor vote."
+    },
+    {
+      "key": "GAS-main",
+      "identity": {
+        "bytes": 17029,
+        "lf": 204,
+        "cr": 0,
+        "git_blob": "c9d1c393da40b50911eb523850aae8618900f272",
+        "sha256": "03eddfc2cdd254f2378e3a1477813c280a4d508f03855db463236f984032c531"
+      },
+      "ref": "79a5fb3fa2baf5ff1c512397b7a40816bf33dc48",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-generator-anchored-split-budget.md",
+      "reading": {
+        "complete": true,
+        "range": "1-204",
+        "stage": "personal complete reading in preceding completed batch, retained",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Whole fixed-ref file binding personally verified; all five identities checked.",
+      "adopted_contract": "GAS12–14 first-current generator-tagged split union and attachment paid-complement bound, including stated old tail contracts; used before the single PJP21 comparison."
+    },
+    {
+      "key": "GAS-review",
+      "identity": {
+        "bytes": 15105,
+        "lf": 79,
+        "cr": 0,
+        "git_blob": "6e0f42ffa920d4a10586856543b4a6a9496ca770",
+        "sha256": "fa8efcd948b5b3ad72ee8f7638843fbacf36954ea0cc5a2d2558698f3dfbfe78"
+      },
+      "ref": "79a5fb3fa2baf5ff1c512397b7a40816bf33dc48",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-generator-anchored-split-budget.md",
+      "reading": {
+        "complete": true,
+        "range": "1-79",
+        "stage": "personal complete reading in preceding completed batch, retained",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Whole fixed-ref file binding personally verified; all five identities checked.",
+      "adopted_contract": "Full old GAS review and scope. Its source readings and vote remain its own."
+    },
+    {
+      "key": "CCL-main",
+      "identity": {
+        "bytes": 18942,
+        "lf": 205,
+        "cr": 0,
+        "git_blob": "8d5d90569fb2a0de22d7379205dd96e6af46a606",
+        "sha256": "ebc07b183adc0fa6b4ff3347890f1ba63de80e4f92a3be4cc5db40020bb66f2c"
+      },
+      "ref": "79a5fb3fa2baf5ff1c512397b7a40816bf33dc48",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/critical-cell-kernel-and-physical-capacity-load.md",
+      "reading": {
+        "complete": true,
+        "range": "1-205",
+        "stage": "personal complete reading in preceding completed batch, retained",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Whole fixed-ref file binding personally verified; all five identities checked.",
+      "adopted_contract": "Scope only: finer finite-cell exterior, permissible dropping of extra [0,1] completion restrictions, unpaid Omega and capacity-weighted occupation. Not required for AEV7–17."
+    },
+    {
+      "key": "CCL-review",
+      "identity": {
+        "bytes": 21543,
+        "lf": 120,
+        "cr": 0,
+        "git_blob": "ac78ae5a2c87fcdc7081c2a8eb1dff63fde3f26d",
+        "sha256": "d41b05d4bc40545b75a22c25961fc898a842dc9c9f805356927bfc5726d25f90"
+      },
+      "ref": "79a5fb3fa2baf5ff1c512397b7a40816bf33dc48",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-critical-cell-kernel-and-physical-capacity-load.md",
+      "reading": {
+        "complete": true,
+        "range": "1-120",
+        "stage": "personal complete reading in preceding completed batch, retained",
+        "fresh_full_read_vote_added": false
+      },
+      "binding": "Whole fixed-ref file binding personally verified; all five identities checked.",
+      "adopted_contract": "Reviewer-authored old CCL review, fully read back in that completed batch; retained for scope, not an AEV formation contribution or another CCL vote."
+    }
+  ],
+  "carrier": {
+    "key": "P57-carrier",
+    "ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+    "identity": {
+      "bytes": 888033,
+      "lf": 5085,
+      "cr": 0,
+      "git_blob": "8842f12b1630dc25a3e4453625e6502ab8cb84ed",
+      "sha256": "9cec44522fe3ad57b59a1d32dc0cb2505651e1a215ebd67b95b45b73975e014f"
+    },
+    "reading": "Whole blob and canonical file fetched, parsed and five-identity checked; both main/review raw_text pointer strings exactly equal the independent whole blobs. This is not a complete semantic reading of 5085 LF.",
+    "pointer_equalities": {
+      "main": true,
+      "review": true
+    },
+    "deeper_carrier_archives_or_521_LF_author_ledger": "Not adopted as personally read proof sources; no ancestor reading inherited."
+  },
+  "canonical_binding_update": {
+    "ref": "79a5fb3fa2baf5ff1c512397b7a40816bf33dc48",
+    "keys": [
+      "GAS-main",
+      "GAS-review",
+      "CCL-main",
+      "CCL-review"
+    ],
+    "whole_fetch_file_returned_sha_matches": true,
+    "all_five_identities_match": true,
+    "full_text_equals_retained_personally_read_body": true,
+    "reading_credit": "New fixed-ref binding observation only; not four new semantic full rereads or votes."
+  },
+  "scope_intake": {
+    "author": "/root/audit_response",
+    "identity": {
+      "bytes": 12407,
+      "lf": 207,
+      "cr": 0,
+      "git_blob": "792863a2790b8dea708dbc5ed32aab415abbb51c",
+      "sha256": "10f95d2ff8a7f1c03d3b235bd85c7dd6f29e2f44b957a616b3e49e3d2577c335"
+    },
+    "reading": "Whole 207 LF personally read in this AEV review; full blob and five identities checked.",
+    "use": "Scope/attribution metadata and bounded GAS/P57/CCL compatibility cross-check. Direct mathematical bodies were read independently.",
+    "inherited_source_LF": 0,
+    "new_review_votes": 0
+  },
+  "reading_totals": {
+    "initial_v1_main_LF": 294,
+    "initial_v1_source_ledger_LF": 252,
+    "corrected_v2_main_LF": 301,
+    "corrected_v2_source_ledger_LF": 304,
+    "fresh_pre_candidate_old_math_bodies": 4,
+    "fresh_pre_candidate_old_math_LF": 1137,
+    "retained_old_math_bodies": 6,
+    "retained_old_math_LF": 920,
+    "total_distinct_old_math_bodies": 10,
+    "total_distinct_old_math_LF": 2057,
+    "separate_full_scope_intake_metadata_LF": 207,
+    "carrier_fetched_parsed_LF_not_full_semantic": 5085,
+    "note": "The candidate versions are separate full reading events within one review; overlapping unchanged lines are not claimed as new mathematical results. Selected old-source rereads add no distinct old-source lines."
+  },
+  "governance": {
+    "AGENTS_ref": "6b6ea3a5ebb5f7c7c79fc210aed472a1b26bbe68",
+    "AGENTS_path": "AGENTS.md",
+    "AGENTS_identity": {
+      "bytes": 817,
+      "lf": 30,
+      "cr": 0,
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25"
+    },
+    "reading": "Whole fixed-ref AGENTS read before research-source operations in this continuing work. AGENTS2 not read.",
+    "repository_operations": "Existing GitHub connector only; own reviewer outputs are new orphan blobs.",
+    "path_tree_commit_ref_mutations_by_reviewer": 0,
+    "whole_current_tree_or_main_head_certification": false,
+    "original_problem": "OPEN, with the same critical unit-coupling zero-field free 3D Ising model, one fixed c>0 and Delta in (1/2,1), all real meshes without a subsequence, S' field/all real Schwartz mixed moments, non-Gaussianity, scalar OS including clustering, smooth separated kernels, normalized Riesz S2 and every finite-admissible Mobius/SCT transformation."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "simulations": 0,
+    "mathematical_enumerations": 0,
+    "formal_checker_runs": 0,
+    "received_helper_executions": 0,
+    "local_processes_in_AEV_review_and_preparation": 0,
+    "metadata": "Reviewer-written JavaScript UTF8/LF/CR/SHA-1 Git-blob/SHA-256, JSON/pointer equality and text comparison only. Reused only the reviewer's own previously written metadata function.",
+    "AEV_source_fetch_failures": [],
+    "AEV_identity_mismatches": [],
+    "AEV_truncated_whole_subject_displays": [],
+    "prep_navigation": "An initial informal plain-unit abbreviation led to directory/filename misses; the actual gpt-6-astra-pro full path was then supplied and independently bound. Navigation misses are not source reads.",
+    "author_reported_local_metadata_recovery": "v2 ledger records rejected local Delete+Add of the same main target, confirmation of unchanged v1 main bytes, then successful single Update. This is attributed author history, not independently reproduced by the reviewer and not a mathematical or permission rejection.",
+    "old_CCL_display_recoveries": "Remain in the previously frozen CCL review; not reclassified as AEV failures or new reads.",
+    "output_policy": "Create only this new compact source-record orphan and the new complete-review orphan. Full blob readback and five-identity equality required before reporting their final identities."
+  },
+  "limits": [
+    "Adopt precise direct-source theorem contracts with their assumptions; no deeper ancestor proof or review vote is inherited.",
+    "AEV7 uses fixed feasible source/fixed finite-edge TV, not infinite full-parity conditioning or CK root finiteness.",
+    "AEV10 lower probability is under original Pi; AEV6 density integration precedes its use; no hidden-first/finer-exterior domination.",
+    "AEV11 restores restricted actual h^+, then uses full actual h cap with the same Bad_L event.",
+    "AEV14 pays the full selected connected complement with one ordinary comparison and preserves the actual-source full remainder.",
+    "No deep-residual estimate, occupation/coverage payment, natural-scale source-cost estimate, collapse-family construction or original conformal-limit closure."
+  ],
+  "own_source_blob_identity": "Not self-embedded; reported with the actual complete readback after creation."
+}

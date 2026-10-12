@@ -1,6 +1,12 @@
 # 研究智能体团队
 
-**2026-10-11 接续当前入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-generator-split-and-critical-cell-load-2026-10-11.md)采用 [GAS](work/physical-generator-anchored-split-budget.md) 与 [CCL](work/critical-cell-kernel-and-physical-capacity-load.md) 各一份完整非作者 PASS。固定 \(Z\cup\{a,b\}\) 支付 \(\mathsf T_2\cup\mathsf T_{\rm gen}\)，代价 \(2\epsilon_{\rm split}\)；更小残余仍在首次低响应入口前、原自然时钟与索引窗口内，普通修正保持一次。
+**2026-10-12 接续当前入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-unread-edge-activation-budget-2026-10-12.md)采用 [AEV-v2](work/physical-unread-edge-activation-budget.md) 的一次持续完整非作者复核：v1 一项计费节点范围必修已解决，当前未决0；首稿与修订史保留，不重复计票。
+
+在 P57 的真实第二流／已查询第一流粗数据上，令 \(\mathsf d_k\) 为还需补入的最少未读第一流边数。AEV 证明各实际费用分别满足 \(\mathcal X(b\,a_\beta^{\mathsf d})\le\Lambda b_R(L)\)，从而 \(\mathcal X(b1_{\{\mathsf d\le M\}})\le a_\beta^{-M}\Lambda b_R(L)\)，\(a_\beta=1-\operatorname{sech}\beta_c\)。以受限实际损失 \(h_k^+\) 完成条件恢复后才用原总损失 cap；AB4–5 的路径有限能量思想明确归旧源，临界 passage 仅用 CK 固定源有限边 TV。
+
+[来源与采用](input/continuation-unread-edge-activation-budget-2026-10-12.json)记录准确读取、一次独审及 own1056 防覆盖基线。在指定正亏损坍缩族中，该预算允许 \(M\) 按足够小的常数乘 \(\log(1/\delta_R)\) 增长；与 GAS/P57 的分裂区域合并后仍只有一次 ordinary 修正。更深的 joint-current 余项、CCL 的容量乘原历史占用和完整 source-cost 尚未付；固定纯幂、全实网格唯一非高斯场与完整 Möbius 原题仍 **OPEN**。
+
+**2026-10-11 GAS/CCL 历史入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-generator-split-and-critical-cell-load-2026-10-11.md)采用 [GAS](work/physical-generator-anchored-split-budget.md) 与 [CCL](work/critical-cell-kernel-and-physical-capacity-load.md) 各一份完整非作者 PASS。固定 \(Z\cup\{a,b\}\) 支付 \(\mathsf T_2\cup\mathsf T_{\rm gen}\)，代价 \(2\epsilon_{\rm split}\)；更小残余仍在首次低响应入口前、原自然时钟与索引窗口内，普通修正保持一次。
 
 CCL 以 peer333 CK4–9 的固定源局部 TV 证明真实临界有限 cell 条件核，保留 post-heavy 双答及全部已查询边限制；精确还原四物理权、\(s_2/s'\) 与真实第二源。受保护核心容量给出 \(\mathcal C_{\rm eligible}\le E_P[\operatorname{cap}(K_a\cap U_R)\Omega_R]/(p_\dagger\kappa_R)\)，但合格覆盖与带未来得分后产生的原历史占用仍未支付。[接入与采用账](input/continuation-generator-split-and-critical-cell-load-2026-10-11.json)保十二原件、实际独审角色、CK 直接来源、晚到同行报告及 own1041 防覆盖基线。原固定纯幂、全实网格唯一非高斯场与完整 Möbius 原题仍 **OPEN**。
 
