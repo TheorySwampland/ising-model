@@ -1,0 +1,383 @@
+{
+  "unit": "Ising 3.3.9",
+  "batch": 26,
+  "research_date_utc": "2026-10-12",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "original_target": "Unchanged critical free zero-field nearest-neighbor Z3 Ising state. One fixed c>0 and pure-power Delta_sigma in(1/2,1); full convergence for all positive real meshes a down to0 without subsequences in S-prime; all real Schwartz mixed moments; same real non-Gaussian field; full scalar OS including clustering; smooth separated kernels; canonical pure-power S2; all finite-image Mobius/SCT covariance. OPEN, neither proved nor refuted.",
+  "previous_publication_commit": "c3c95387fe095e459b7f7c7ce5f7ee42219c769b",
+  "previous_unit_tree": "5f01fa4d15aa7bc7e712ec00a7ba5214258065a2",
+  "previous_unit_blob_count": 372,
+  "previous_publication_receipt_path": "input/batch25-publication-receipt.json",
+  "prior_source_ledger": "input/source-25.json",
+  "scope_rule": "All14units equal. Conclusions follow exact assumptions, proofs and source scope. Only own unit changes; no peer or shared edits.",
+  "roles": {
+    "QFM": {
+      "author": "/root/source_split_review",
+      "reviewer": "/root Lacia; complete designated postfreeze nonauthor nonblind review",
+      "reception": "Actual mathematical author personally read all205LF final review and wrote/read all81LF acceptance",
+      "root": "Full main412,freeze201,own review205,actual acceptance81; one review only"
+    },
+    "C4D_v2": {
+      "author": "/root Lacia",
+      "reviewer": "/root/repeated_sector_bounds; complete designated nonauthor nonblind review",
+      "reception": "Actual root author personally read all380LF final review in1-190,191-380 and wrote/read all86LF acceptance",
+      "root": "Own full main373 andfreeze250 before final freeze; complete review and acceptance, no additional review vote"
+    },
+    "NMT": {
+      "author": "/root/overlap_subdivision_review",
+      "reviewer": "/root/source_split_review; complete designated nonauthor nonblind review",
+      "reception": "Actual mathematical author read all489LF final review in1-165,166-330,331-489 and wrote/read all101LF acceptance",
+      "root": "Postfreeze adoption reader of full main596,freeze624,review489,acceptance101; zero extra votes"
+    },
+    "TCP": {
+      "author": "/root/repeated_sector_bounds",
+      "reviewer": "/root Lacia; complete designated postfreeze nonauthor nonblind review",
+      "reception": "Actual mathematical author read all193LF final review in1-100,101-193 and wrote/read all132LF acceptance",
+      "root": "Full main492,freeze307,own review193,actual acceptance132; one review only"
+    },
+    "shared_relationships": "QFM reviewer root is C4D author; C4D reviewer is old OGM and new TCP author; root also TCP reviewer. NMT reviewer authored old QTM/QFM, neither used as NMT premises. Disclosed team relationships and shared sources, not four unrelated full-chain replications.",
+    "new_complete_reviews": {
+      "QFM": 1,
+      "C4D_v2_application": 1,
+      "NMT": 1,
+      "TCP": 1
+    },
+    "current_unresolved_mandatory_repairs": 0,
+    "extra_votes_from_intake_reception_hashing_packaging_publication": 0
+  },
+  "formal_objects": {
+    "work/weighted-current-fourth-moment.md": {
+      "bytes": 28574,
+      "LF": 412,
+      "CR": 0,
+      "sha256": "54716153521e45987b2a2d654bc4a78baab4a94367b3d2a8beb174149d44ba97",
+      "git_blob": "9ab176a4ae374e0260e6349207fcc313a6499e85"
+    },
+    "work/weighted-current-fourth-moment-review.md": {
+      "bytes": 17222,
+      "LF": 205,
+      "CR": 0,
+      "sha256": "6cada8b9bce0b475d881d65678ee7c194be4859499b98c289eb8e986a5490200",
+      "git_blob": "a7d9c8bab22d97dccccee35aa9b98cd88a36871d"
+    },
+    "work/weighted-current-fourth-moment-acceptance.md": {
+      "bytes": 9282,
+      "LF": 81,
+      "CR": 0,
+      "sha256": "a849f10dc7ab39617d4348ddb4c02a3890a595a8b9335329f1d916f3e93d6deb",
+      "git_blob": "1a12f498997cb3d24e149fd317d3cfcc3f841c9f"
+    },
+    "work/critical-current-fourth-moment-and-deletion-square-v2.md": {
+      "bytes": 22823,
+      "LF": 373,
+      "CR": 0,
+      "sha256": "17abce070fa78c515063739a5ffb2ba55c9bd5695f2c2faa3fd61e219b19701f",
+      "git_blob": "e62b83ade1ab2e403894fc1f5cbbf1f2c6847295"
+    },
+    "work/critical-current-fourth-moment-and-deletion-square-v2-review.md": {
+      "bytes": 36516,
+      "LF": 380,
+      "CR": 0,
+      "sha256": "9c7b4d0940faa8a6f05374e671c44b1e004c9bdc05478a6357f8cb29a18bc2fd",
+      "git_blob": "652818751372981550bba03d2ae2a65c28aabdc4"
+    },
+    "work/critical-current-fourth-moment-and-deletion-square-v2-acceptance.md": {
+      "bytes": 11771,
+      "LF": 86,
+      "CR": 0,
+      "sha256": "0f94d6a0fb9c01b50ecc68e770e04c19eb0db6d89673d6fcfe579ae1fd1555a0",
+      "git_blob": "6ab8f3c48cf66c77283f6a9c946712bd2657e773"
+    },
+    "work/native-mass-lower-tail-and-short-range-energy.md": {
+      "bytes": 33108,
+      "LF": 596,
+      "CR": 0,
+      "sha256": "bee4989b22bf99ce9a2e8d70d8e58438cd4ca3292246ade50f71adaf2029765a",
+      "git_blob": "5ad7e458f64370f09736db1a2f332cbbea56b368"
+    },
+    "work/native-mass-lower-tail-and-short-range-energy-review.md": {
+      "bytes": 37137,
+      "LF": 489,
+      "CR": 0,
+      "sha256": "b344886e83858f60520e61a686819daf9c39fb20d5ef64debec280994d8b04d7",
+      "git_blob": "539946c98bb037f269db8c680631ba2e52880add"
+    },
+    "work/native-mass-lower-tail-and-short-range-energy-acceptance.md": {
+      "bytes": 14880,
+      "LF": 101,
+      "CR": 0,
+      "sha256": "ee50000394cb3f53b43b5888d334341b33ed39b57636ef13d74cfe3ec13dfe9e",
+      "git_blob": "7dddda07081fafadf8cc76fbbc1e237fb2a1bbf7"
+    },
+    "work/two-terminal-current-pushforward.md": {
+      "bytes": 38486,
+      "LF": 492,
+      "CR": 0,
+      "sha256": "f83a1f1a1cb2dd7f3a3536bce9882bbd77b460d409f384e829419a318a509b0a",
+      "git_blob": "e002db91564e7e4b7198ffd03ecbd46c686763b7"
+    },
+    "work/two-terminal-current-pushforward-review.md": {
+      "bytes": 30872,
+      "LF": 193,
+      "CR": 0,
+      "sha256": "b0dbd23495cd2750a948364ad41e1226400e9651ea908fa6e3c78c52d2c63caa",
+      "git_blob": "cd411fe7a5cb586cc336d9199af800a737a69a41"
+    },
+    "work/two-terminal-current-pushforward-acceptance.md": {
+      "bytes": 15602,
+      "LF": 132,
+      "CR": 0,
+      "sha256": "947b9a692ec769c6411a88554fac46faa3d123587640f1b07a5a2c81b0591873",
+      "git_blob": "a323c7f5d939fd523a5e4e04e4888f168bfaef23"
+    }
+  },
+  "author_freezes": {
+    "input/weighted-current-fourth-moment-author-freeze.json": {
+      "bytes": 12070,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "647fe4518b472081a99386969dd89d5cdc3cba593d3c8e023bb9cb03c204f48d",
+      "git_blob": "2887c01a2e317e4043b9bbd1a6b727bc81e79b42"
+    },
+    "input/critical-current-fourth-moment-and-deletion-square-v2-author-freeze.json": {
+      "bytes": 15309,
+      "LF": 250,
+      "CR": 0,
+      "sha256": "e4a79ca1deaccd184c8ae49665b588233995ebad2e5222742e8bda5e967fc09e",
+      "git_blob": "a27796ae2f7b09ee5095a417ef7064b8bd7b5de1"
+    },
+    "input/native-mass-lower-tail-and-short-range-energy-author-freeze.json": {
+      "bytes": 34763,
+      "LF": 624,
+      "CR": 0,
+      "sha256": "40a590997907e98a30e030a24d8c9852713bc0b753f9f017ac2b9e030e8d79c9",
+      "git_blob": "980aa4c9e9bf49132ab6d9caf9d53b36f62de467"
+    },
+    "input/two-terminal-current-pushforward-author-freeze.json": {
+      "bytes": 21168,
+      "LF": 307,
+      "CR": 0,
+      "sha256": "ae65a46e1f10fa350d60408d4fbf1f6c05b5d14a484b4859e36b2e7fbfcc87ca",
+      "git_blob": "0c2525cfbfde0c39b83fa8286056285a13a511f5"
+    }
+  },
+  "root_actual_reading": {
+    "QFM": "Whole frozen main412 andfreeze201; whole own review205; whole actual author acceptance81. Prior source ranges remain as recorded in the exact review and freeze, no blanket ancestor re-audit.",
+    "C4D": "Whole final main373 andfreeze250; whole final review380 with no outstanding truncation; whole own acceptance86. Original v1main371/freeze221 fully selfread and preserved.",
+    "NMT": "Main1-200,201-400,401-596; freeze1-220,221-440,441-624; final review1-165,166-330,331-489; actual acceptance all101LF. Full named adoption, zero new vote.",
+    "TCP": "Main1-250,251-492; whole freeze307 after recovery1-100,101-200,201-307; own complete193LF review; actual132LF acceptance fully read. Repeated reads do not add votes.",
+    "FE_ID_CT": "Root FE215 andID260 fully read; CT only1-145of243, covering complete operativeCT1-9, later plane sections not read. C4D reviewer has its own recorded source scope; no fresh full review/reception ancestry claim.",
+    "GE": "Root exact occupation-reference-static-exponential-covariance-deletion-tails.md all241LF read. SHA256 2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95; Git b46d023fd437fdfb7aa6296ef3307d62131252c1. Existing specified Gaussian/SQ,finiteH/observation-window static high-moment and exponential results retained; no new full GE review or NW ancestry read.",
+    "OGM": "Root previously full main470,review494,acceptance126; new notation check1-85. Initial Gram weight is4 f_k^2 g/T0 with g the HS inner product once.",
+    "TCP_direct_sources": "Root and TCP author fully read five main/review pairs: RP266/217,GL330/157,TP398/421,TS327/167,CA413/278. Exact canonical filenames and blob identities are in TCP freeze/review. TS belongs to3.3.6, others3.3.5. CA cache named assembly maps to canonical reduction. No full separate historical acceptance claimed for these five pairs.",
+    "TCP_comparison_only": "Three additional main documents were fully read by TCP author; root checked identities and declared comparison scope only. No fresh full NW/NL/TM/PM/UR/AP/GA ancestry audit follows.",
+    "NMT_ancestry": "Author and designated reviewer exact source depths are in their records. Root prior NSR main499/review420/scope100/source175 full reading retained. Root did not freshly fullread NO/NL original mains this round. Additional DCT finite-response primary was selected/full-operative-scope read by NMT reviewer, not by NMT author or root; reviewer reconstructs actual used inequality in the review.",
+    "peer_intake": "Root full199LF intake and654LF freeze, latter recovered1-220,221-440,441-654 after initial truncated display. Reader-agent full CM/PGR originals do not transfer to root; zero new proof or review vote.",
+    "report_index": "Root report1-170,171-332 plus five final draft clarifications read; index40LF plus final positive exponent ranges read. Exact copied report and index identities recorded below."
+  },
+  "C4D_version_history": {
+    "author_corrections_after_v1_freeze_before_final_review": 1,
+    "v1_main": "input/critical-current-fourth-moment-and-deletion-square.md",
+    "v1_freeze": "input/critical-current-fourth-moment-and-deletion-square-author-freeze.json",
+    "v1_complete_passes": 0,
+    "v2_main": "work/critical-current-fourth-moment-and-deletion-square-v2.md",
+    "v2_complete_passes": 1,
+    "correction": "Unpaid-scope paragraph originally used undefined g_CD squared. Corrected to original g=<B_C,B_D> once, with weight4 f_k^2 g/T0. C4D1-26 and31display math blocks byte-identical; full v2 rereview and actual author acceptance, no local patch-only vote."
+  },
+  "mathematical_results": {
+    "QFM": {
+      "contract": "Finite free zero-field ferromagnetic graph; complete w>=0,q>=0,F=Gw, qF<=w and ||sqrtQ G sqrtQ||op<=1. Physical root F_k>0 includes q_k=0. Actual endpoint-root sourced-plus-full-vacuum positive-union law, all repetitions/even currents retained.",
+      "budget": "M=sum_C q; B=A-barA entrywise nonnegative not asserted PSD; tau=trB^2. E[M^4+6tau^2]<=200theta3+24E tau; E[M^4+6(tau-2)^2]<=200theta3+24<=224. Old RP E(M^2+tau)=2theta1 gives E[M^4+6tau^2+24M^2]<=248. Thus EM^4<=224,E tau^2<=124/3.",
+      "new_proof": "Finite third Laplacian trace, signed lower terms retained and only the needed four-internal-edge contraction proved. Source term1504theta3 and negative96theta3/192E tau charges are checked in complete proof/review.",
+      "consequences": "For0<=p<4, E[M^p 1_{M>K}]<=224K^(p-4). For3<=p<=4 old14 and new224 interpolate to14^(4-p)224^(p-3).",
+      "limits": "No fourth-order UI, fifth/all-order or general positive exponential moment; no Pi0/T0 or time-positive transfer; no general high-order Ursell deletion monotonicity. RP/QTM/finite differentiation credits retained."
+    },
+    "C4D_v2": {
+      "contract": "Original critical free Z3; full unrescaled w_R=e^(-|x|^2/(2R^2)),lambda=F_R(0),q=w/lambda,all realR>=1. FiniteH restricts same w/q and keeps infinite lambda, but finite probabilities use actual finite F_H,V_H.",
+      "passage": "For fixedR and each finiteC, genuine free-complement exhaustion and summable q_iq_j yield HS convergence of changing B_H,C. Full-record TV plus fixedR bounded convergence, not a rate uniform inR/C. A_H,f_H,v_H converge and theta transfers. FE/ID/CTP original-record input credited.",
+      "pair": "Raw original mixture rho_k=w_kF_k/V; theta_r mixes to psi_r=f^T A^r f/V<=1. EM^4<=224,E tau^2<=124/3 and all strong budgets pass, not a Pi0 claim.",
+      "observation_tail": "Old NW18/GE2 pair-mean response plus B^2<=AB and Af<=f gives E tau_out<=2lambda sum_out w/V<=C exp(-M^2/4). Gaussian cosh F>=lambda w pays V>=lambda sum w^2. For1<=p<2 interpolation gives(C exp(-M^2/4))^(2-p)(124/3)^(p-1).",
+      "component_moments": "Original same-record S subset T subset C. p<4 mass tails and old CT pair escape give squared/cubic spatial truncation O(M^-1/2),O(M^-1/4). Already joint narrow positive-measure limits transfer bounded-continuous mixed degree<=3; vague version needs continuous cutoffs and tightness. Fourth limit bound by Fatou only.",
+      "joint_budget": "E M^2 tau<=124/sqrt6 and E M^a tau^b<=224^(a/4)(124/3)^(b/2) for a,b>=0,a+2b<=4; UI only strict interior.",
+      "limits": "Observation-coordinate tail is not component escape. No p=2 tail vanishing, tau^2 UI, strong continuum kernel tightness, spin-field/unique limit, Pi0 relativeT0, actual time-positive output or fixed original fourth amplitude. Existing GE Gaussian/SQ static stronger bounds keep their exact original contract."
+    },
+    "NMT": {
+      "contract": "Original critical full Gaussian native first-color complete marked odd-edge law with original ordered marks; N=|S| and |xi|<=3N. Repeated marks/singletons kept. No SQ/power-law hypothesis; all sufficiently large realR.",
+      "scales": "Bcal=sum_z exp(-|z|^2/(4R^2))G_c(z)^2; ell=lambda/Bcal; K=R^3 Bcal^3/lambda^2; b=R^3 Bcal/lambda^2; h=lambda/R^2.",
+      "new_tail": "Q(N<=a ell)<=min(1,C_*a) for a>0; E(ell/N)^alpha<=C_*^alpha/(1-alpha),0<alpha<1; ell tends to infinity for all realR.",
+      "proof": "Same-scale subcritical bubble B_beta<=C(Bcal+h^(3/2)sqrt(chi_beta)). Integrate old NO beta B_beta chi_prime>=chi(chi-B_beta) at fixedR through free critical susceptibility divergence. Get chi_beta<=C[Bcal/d+h^3/d^2]. Old NL exact even-exterior factor gives original-law E exp(-u|xi|)<=V_beta(u)(w)/V, tanh beta(u)=exp(-u)tanh beta_c. Young plus V comparable R^3lambda, |xi|<=3N and Gaussian lambda^2<=CR^3Bcal yield linear tail. Neither original current temperature nor prior changes.",
+      "capacity": "For each prescribed epsilon, choose M_epsilon,c_epsilon: Q(S subset Q_MR and c_R(S)>=c_epsilon/K)>=1-epsilon. Original CT escape+new low mass+old NSR trial energy; union bound, no independence. Level still1/K.",
+      "short_range": "Original ordered/onsite D=R^3/(lambda N^2) sum_{x,y in S,|x-y|infty<R}G_c(x-y). For fixedM>=4,0<theta<1/3, E[1_{S subset Q_MR}(D/K)^theta]<=C_theta,M. Random inverse square retained; holder uses2theta/(1-theta)<1. No replacement by mean mass.",
+      "limits": "NE7 first-moment original-event uniform fee remains unpaid, K retained; fourth deficit only>=(1-epsilon)c_epsilon/K. Abstract inverse-first-moment insufficiency is not a physical counterexample. Old conditional power calibration not promoted to an unconditional exponent."
+    },
+    "TCP": {
+      "contract": "Finite free zero-field finite-coupling ferromagnet. I={q>0} subset retainedH. Hidden connected pieces at most two retained terminals, arbitrary internal cycles; hidden rates originally zero, no positive rate disabled. Effective graph arbitrary. Old TS effective spin/source map P positive substochastic and W=Pw>=w_H; old CA original observation/variance transfer credited.",
+      "new_exact_law": "Connected C containing retainedroot can touch a hidden piece only through a removed terminal. Remaining pieces with at most one surviving terminal give normalized zeta_(Lambda minusC)=zeta_(effective minus(C intersectH)) for all retainedfields. Linear independence of all zeta_D(h_D)^2 by inclusion-maximal positive extreme coefficient identifies pi_*eta_(k,a)=eta_(k,Pa) for every real source a. Positive actual-root normalized Q follows where F_k>0; no division in zero-raw cases.",
+      "Gram": "Trace determines original R,d,Delta,B,moving Delta-2dd^T,M. a_kij=2f_k E_Qk B_ij; T0=sum ordered a^2; g=<B_C,B_D> once. Original Pi0=4f_k^2 Q_k(C)Q_k(D)g/T0 pushes exactly. Active repeated a_kkk=2f_kq_k>0; original mean-before-square retained.",
+      "actual_output": "Original Brownian output, full noise on actualI and two deleted densities are identical under reduction. p_t R_C^2 R_D^2=exp[-t(M_C+M_D)](p_C^0)^2(p_D^0)^2/p_t^3, same output and overlap mass counted twice. Initial-Gram L and full actual moving tensor each push exactly.",
+      "marked": "Deterministic0<=a<=w has exact conditional-mean trace transfer of eta_a/eta_w, not pointwise hidden mark identity; all weighting uses originalw,f,T0. Pair conditional independence only after fixing two traces. No data-dependent a or doubleX slots.",
+      "forest_application": "Old GL increasing-mark domination yields L(t)<=1; old TP gives E actual moving tensor<= (1+6sqrt t)^2T0 for all finite t>=0. Same original6V_w denominator; integral factor1+72sqrtT/7+27T. Constants credited GL/TP.",
+      "examples": "Any finite physical hidden graph with at most2 actual observers. FixedJ>0 physical K4 block chain, full w=1 and originally observed articulation rates1/lambda_m; original lambda_m<=(1+5g)/(1-g), S_off>=2m g^2/lambda_m^2 diverges while forest budgets uniform. Old OGM forest nonnecessity credited, new extension to noncactus physical cycles only.",
+      "limits": "All-positive originalq forcesH=V, so no simplification of original full Gaussian Z3 channel. No general cyclic effective graph, Binder/double-source variance pushforward or infinite critical passage. Different-root hidden-only intersection may disappear in trace; same-root Pi0 always sharesroot."
+    }
+  },
+  "read_only_peer_intake": {
+    "main_path": "input/peer-batch26-tcp-gram-intake.md",
+    "freeze_path": "input/peer-batch26-tcp-gram-intake-freeze.json",
+    "cut": "daffe5c864d86f952614a616d006c610fd778533",
+    "reader": "/root/overlap_subdivision_review; all14directunit trees read; full2mains+2reviews+2actualacceptances for CM/PGR, plus declared narrower report/index scope",
+    "root": "Full199LF intake and654LF freeze only; CM/PGR six originals not newly root-fullread; zero new proof or review votes",
+    "CM": "3.3.6 B30 complete finite simple-cycle original two-copy even-even coefficient covariance positivity, all finite inhomogeneous nonnegative couplings. Genuine extensions with H[V]=G retain fixed internalJ and original two partition normalizations. Not arbitrary exterior ordering or Q_k/Pi0 FKG. Acceptance fully extracted at exact_original_records/8/content; whole archive not claimed read.",
+    "PGR": "3.3.3 completed path growth with original Gaussian pair priors and complete sourced-plus-vacuum integer records. Actual bounded current-dependent precolor j uses correct Bayes kernel and same original pool. Lower certificates J_R>=C/(V lambda^(2/3)),energy>=C alpha^2/V^2 retain hypotheses and decay; no actual vanishing or fixed positive amplitude follows.",
+    "other_reports": "B29 BG/PN and B30 CB/SR report/forum navigation only; no direct proof adoption or global firstness claim from this limited intake."
+  },
+  "read_only_structure": {
+    "preparation_cut": "d7b3d603acfa1a0afe953de783a9897f02f95e9f",
+    "preparation_commit_time": "2026-10-12T14:20:26Z",
+    "root_tree": "287e0b2e73745ed6716dd87d32aed118b5d43a69",
+    "research_tree": "59ca14a451a5849602802f5ef96900afcd28085b",
+    "direct_units": {
+      "critical-3d-ising-conformal-limit-2": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "critical-3d-ising-conformal-limit-3": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+      "critical-3d-ising-conformal-limit-defect": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10": "f01e2787521a482b4f4a629bf6de6cde9031422f",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2": "e5bb0ad46cdc2be7eb9f76e84ef58f63b883c513",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3": "11a829e7d54b535a1338720701e2716aa55ac50c",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4": "f70cb0f3379dabcf3e42874b5b41986dddc9c3a8",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5": "ba6ddcdde7a64c06e65169495f828db2f89163cb",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6": "3209f559c0d6b892b87a5caa70d5e3d03c0a0a27",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7": "afe9e236dfae1a4498e2027e6f5a28f76489130b",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8": "531cfa9d361bb9fcb5088f60b9d68767ce91cc86",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9": "5f01fa4d15aa7bc7e712ec00a7ba5214258065a2",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro": "3cdf7e1212875346ac00a4b35358163768b23640",
+      "critical-3d-ising-conformal-limit": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+    },
+    "root_shared_entries": {
+      ".gitignore": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+      "AGENTS.md": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "AGENTS2.md": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+      "sidecar": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+      "template": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+      "workflow": "3884326cea32b88aa5a5434a7ab38d437ad603b3"
+    },
+    "own_unchanged_from_previous_publication": true,
+    "shared_unchanged_from_previous_publication": true,
+    "AGENTS_full_read_unchanged_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "AGENTS2_contents_read": false,
+    "scope": "Root/research identities, not full semantic review of concurrent new peer manuscripts. Final actual fresh publication parent and boundary checks belong to a later actual receipt."
+  },
+  "archived_objects": {
+    "input/critical-current-fourth-moment-and-deletion-square.md": {
+      "bytes": 22284,
+      "LF": 371,
+      "CR": 0,
+      "sha256": "1d0daaa4448ae93b8c34b69c6f09f8187f1b87082da07dc17b77392e8dc72bcc",
+      "git_blob": "32e54f4c758b0386e004974fca0177c3734c3148"
+    },
+    "input/critical-current-fourth-moment-and-deletion-square-author-freeze.json": {
+      "bytes": 13234,
+      "LF": 221,
+      "CR": 0,
+      "sha256": "eadc549fee5b998348e53cbb89c755f01451ebf889b895da4b33813bc0545afa",
+      "git_blob": "f0144271e7838fbafa962693689d02094545c770"
+    },
+    "input/peer-batch26-tcp-gram-intake.md": {
+      "bytes": 25770,
+      "LF": 199,
+      "CR": 0,
+      "sha256": "35faa49eac83e246d7c2f3ee10e729ddb3ae7b392604eff2a3ff3ce46878dec1",
+      "git_blob": "1fca4c49583b9d0bf4c95f987ffc869259c28a05"
+    },
+    "input/peer-batch26-tcp-gram-intake-freeze.json": {
+      "bytes": 33401,
+      "LF": 654,
+      "CR": 0,
+      "sha256": "9bd766edcac0c0111c03ef2ded594359fe8ec70ead7b83fdf8f0f416bb4a81b7",
+      "git_blob": "8abc349b7a4ffc67289c1cdef77f77da4fddfe76"
+    },
+    "input/forum-batches24-25.md": {
+      "bytes": 12356,
+      "LF": 120,
+      "CR": 0,
+      "sha256": "097babbf5d97ecde9c49eafef76a0ecc3582a3c9247976f42d02bccae1ef3bc1",
+      "git_blob": "0e204a82dccdde992e74cf4e568b5f137ca8bce5"
+    },
+    "input/forum-batches24-25-receipt.json": {
+      "bytes": 679,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "0bc8fe44ebb346b2601bea18cbc46259f9cb13675b80c898a16666d7031e883f",
+      "git_blob": "9e1f9b016d77511d6a88c48ea008622d4e7091d9"
+    }
+  },
+  "publication25_receipt_identity": {
+    "bytes": 7655,
+    "LF": 209,
+    "CR": 0,
+    "sha256": "9bf1eccd3e1955a2893899d96d124bc0bb89d21fd935788c3a130ab4ff9fd2f1",
+    "git_blob": "23c455c2fa24138b12f58cc82147b7503a016602"
+  },
+  "forum_archive": {
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6125308095",
+    "comment_utc": "2026-10-12T13:31:48Z",
+    "body_path": "input/forum-batches24-25.md",
+    "receipt_path": "input/forum-batches24-25-receipt.json",
+    "scope": "Previously actually posted and exact-readback verified24-25body; preserve QFM candidate historical status at posting. Current26closed chain follows actual later records. No hypothetical26forum success."
+  },
+  "report_identity": {
+    "bytes": 22898,
+    "LF": 332,
+    "CR": 0,
+    "sha256": "094ca99012a0490a961fe83761da87acb42aac6f5c07c6f1235f16a77b62d902",
+    "git_blob": "ee5fac57a17342b30393d0dda6016dac7ae10f31"
+  },
+  "index_draft_identity": {
+    "bytes": 4457,
+    "LF": 40,
+    "CR": 0,
+    "sha256": "0b7860e83b7ab2bb16faee29a886fa9988a1890f56e899c776941cdfd54659d1",
+    "git_blob": "a89a36441cf3dd9f1a6b7cdedf1491b22324d027"
+  },
+  "packaging": {
+    "paths_changed": [
+      "README.md",
+      "work/weighted-current-fourth-moment.md",
+      "work/weighted-current-fourth-moment-review.md",
+      "work/weighted-current-fourth-moment-acceptance.md",
+      "work/critical-current-fourth-moment-and-deletion-square-v2.md",
+      "work/critical-current-fourth-moment-and-deletion-square-v2-review.md",
+      "work/critical-current-fourth-moment-and-deletion-square-v2-acceptance.md",
+      "work/native-mass-lower-tail-and-short-range-energy.md",
+      "work/native-mass-lower-tail-and-short-range-energy-review.md",
+      "work/native-mass-lower-tail-and-short-range-energy-acceptance.md",
+      "work/two-terminal-current-pushforward.md",
+      "work/two-terminal-current-pushforward-review.md",
+      "work/two-terminal-current-pushforward-acceptance.md",
+      "input/weighted-current-fourth-moment-author-freeze.json",
+      "input/critical-current-fourth-moment-and-deletion-square-v2-author-freeze.json",
+      "input/native-mass-lower-tail-and-short-range-energy-author-freeze.json",
+      "input/two-terminal-current-pushforward-author-freeze.json",
+      "input/critical-current-fourth-moment-and-deletion-square.md",
+      "input/critical-current-fourth-moment-and-deletion-square-author-freeze.json",
+      "input/peer-batch26-tcp-gram-intake.md",
+      "input/peer-batch26-tcp-gram-intake-freeze.json",
+      "input/forum-batches24-25.md",
+      "input/forum-batches24-25-receipt.json",
+      "input/batch25-publication-receipt.json",
+      "output/batch-26.md",
+      "input/source-26.json"
+    ],
+    "new_files": 25,
+    "changed_files_total": 26,
+    "old_nonREADME_blobs_preserved": 371,
+    "resulting_unit_blob_count": 397,
+    "README_history_marker": "## 第二十五批：",
+    "README_preserved_history_bytes": 116576,
+    "README_preserved_history_sha256": "4c7fb11a492e4a6d7898d66074928afbebf8029d5e27182f4556a58ee23b03ed",
+    "exact_frozen_copy_rule": "All12formal docs,4final author-freezes,2C4Dv1 historical docs,2peer-intake docs and3previous-publication/forum archives are copied byte-for-byte. Original frozen historical candidate wording and scratch-relative links not edited; report/index/source provide canonical publication mapping.",
+    "actual_publication_status": "Not asserted in this prepared source ledger. Later actual receipt records fresh parent, nonforce expected-head update, exact candidate boundary, comparison and ref readback."
+  },
+  "validation": "Analytic proofs and named human-readable symbolic reviews. Python only via uv run --no-project python for text/identity/copy/manifest bookkeeping; no mathematical claim inferred from program execution.",
+  "unpaid_original_target": "No fixed positive original spin fourth amplitude, full-real-mesh unique field, fixed pure power, all real Schwartz mixed moments or full same-field OS/clustering/Mobius/SCT conjunction proved. Original problem OPEN.",
+  "next_work": "Native random-inverse-square spatial energy, original Pi0 relativeT0 tails/actual moving tensor, and original all-positive-rate cycle joint-Gram bounds after exact old-source deduplication. Later unfrozen explorations are not premises of this batch."
+}

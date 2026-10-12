@@ -4,11 +4,54 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十五批证明原适配有限电流根分量的第三矩上界 14，并通过原分母和完整记录极限传到原临界三维 Gaussian 源的全部实尺度。原电流质量的二阶尾、一致平方空间截断及已有分量测度极限的一、二阶混合矩已有控制；这些正电流测度不等同于原自旋场。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十六批完成原适配有限电流根分量的第四质量矩及删域平方共同预算，并传到原临界三维完整 Gaussian 的全部实尺度。原分量三阶质量一致可积与已有联合分量测度极限的三阶混合矩过限已有控制；这些仍是原正电流测度的结论。
 
-同一批还完成原实际 Gram 平均的非对角费用估计，在增长的完全图类得到统一正时间上界，并精确核明原三维源仍需要哪一个 same-scale bubble 上界。四个证明单元均有明确角色的完整审读与实际作者接收；CTP 应用审者是有限前提 QTM 的作者，依赖关系如实披露。
+同一批证明原 native 小质量的线性下尾及低于一阶逆矩；短程能量仍保留明确尺度费用。两端隐藏结构的整个原 current 法、Gram 权、同一实际输出与完整 moving tensor 可精确推到有效图，森林预算由旧 GL／TP 支付。原三维全正观察率不能通过关闭坐标套用这一消元。
 
-一般图小参数占据指数矩、无附加费用的原实际 Gram 正时间控制、moving tensor 与原不消失第四振幅仍有缺口。固定纯幂、全部实网格唯一场、全部实 Schwartz 混合矩、同一场完整 OS／聚类和 Möbius／SCT 协变保持原要求与 OPEN 状态。
+原 Pi0 相对 T0 费用、原 native 一阶统一能量和固定正原 spin 第四振幅仍有缺口。固定纯幂、全部实网格唯一场、全部实 Schwartz 混合矩、同一场完整 OS／聚类、分离核光滑性和 Möbius／SCT 协变保持原要求与 OPEN 状态。
+
+## 第二十六批：原电流四矩、native 下尾与完整两端消元
+
+**QFM、C4D v2、NMT、TCP均已完成各自指定非作者、非盲完整审查与实际数学作者全文接收；四件最终稿当前零未解决必改项。** 它们共享既有来源并有如实披露的团队交叉角色，不是四条互不相关的原问题证明。C4D v1冻结后有一次作者自行纠正Gram权的历史，v1保留且零完整PASS；最终完整票绑定v2。
+
+**QFM与原临界应用C4D。** 在原适配有限根律、完整非负源和谱合同下，保留sourced-plus-vacuum完整正分量及全部重复物理marks，证明
+\[
+ E M(C)^4\le224,\qquad
+ E\|\sqrt Q(G-\widetilde G_{V\setminus C})\sqrt Q\|_{\mathrm{HS}}^4
+       \le124/3.
+\]
+更强共同预算保留原响应系数，未调用一般高阶Ursell单调性。C4D用固定原无限lambda_R、真实完整记录TV和随盒HS核极限，把这两式传到原临界全Gaussian全部实R>=1的每个根及原pair法。
+
+新原pair观察坐标尾满足E tau_out<=C exp(−M²/4)。同一原native S、第一色正分量T和两色并集C的三阶质量UI、平方/三阶空间截断以及已有联合分量测度极限的总次数至多三的混合矩过限由此得到；四阶自身UI、唯一极限和原spin场没有被这些正测度结论代替。
+
+**NMT。** 原native奇边分量N_R=|S|，同一未重缩放Gaussian下令
+\[
+ \mathcal B_R=\sum_z e^{-|z|^2/(4R^2)}G_c(z)^2,\quad
+ \ell_R=\lambda_R/\mathcal B_R,\quad
+ K_R=R^3\mathcal B_R^3/\lambda_R^2.
+\]
+对全部充分大实R、a>0，证明Q_R(N_R<=a ell_R)<=min(1,C_*a)，以及每个固定0<alpha<1的逆质量矩一致界。原局域容量可达任意预定置信度，水平仍为c_epsilon/K_R。保留ordered/onsite与原随机N_R^(−2)的短程能量，只证明局域E(D_R/K_R)^theta一致有界，0<theta<1/3；旧NE7一阶统一费用和固定正第四振幅仍OPEN。
+
+**TCP。** 若隐藏连通分量各至多接两个保留端点，且隐藏坐标原率为零，则连通删域与消元交换。有限外域分区平方的系数独立性识别整个原raw current法；原Q_k、原
+\[
+ \Pi_0(k,C,D)=4f_k^2Q_k(C)Q_k(D)
+             \langle B_C,B_D\rangle_{\mathrm{HS}}/T_0
+\]
+以及同一实际输出中的两删域密度和P^(−3)精确推前。旧TS/CA投影和旧GL/TP森林常数明确归属先行成果。有效图为森林时，原mathcalL(t)<=1，完整actual tensor<=(1+6sqrt(t))²T0，适用于所有有限t及确定性subordinate source。
+
+原全正q迫使保留全部顶点，不能借此关闭原三维Gaussian观察坐标。K4块链给一个原S_off发散而这些预算一致的循环物理例子；这仍不是一般循环有效图、原Binder或无限临界场的证明。
+
+- [完整报告](output/batch-26.md)、[精确来源、读深与角色](input/source-26.json)。
+- [QFM主稿](work/weighted-current-fourth-moment.md)、[完整审票](work/weighted-current-fourth-moment-review.md)、[实际作者接收](work/weighted-current-fourth-moment-acceptance.md)。
+- [C4D v2主稿](work/critical-current-fourth-moment-and-deletion-square-v2.md)、[完整审票](work/critical-current-fourth-moment-and-deletion-square-v2-review.md)、[实际作者接收](work/critical-current-fourth-moment-and-deletion-square-v2-acceptance.md)。
+- [NMT主稿](work/native-mass-lower-tail-and-short-range-energy.md)、[完整审票](work/native-mass-lower-tail-and-short-range-energy-review.md)、[实际作者接收](work/native-mass-lower-tail-and-short-range-energy-acceptance.md)。
+- [TCP主稿](work/two-terminal-current-pushforward.md)、[完整审票](work/two-terminal-current-pushforward-review.md)、[实际作者接收](work/two-terminal-current-pushforward-acceptance.md)。
+- [保留的C4D v1](input/critical-current-fourth-moment-and-deletion-square.md)、[v1 freeze](input/critical-current-fourth-moment-and-deletion-square-author-freeze.json)、[限定同行intake](input/peer-batch26-tcp-gram-intake.md)。
+- [第二十五批实际发表收据](input/batch25-publication-receipt.json)、[已发24–25论坛正文](input/forum-batches24-25.md)、[论坛精确回读收据](input/forum-batches24-25-receipt.json)。
+
+原固定正第四振幅、固定纯幂、全部正实mesh无子列的唯一场、全部实Schwartz混合矩、同一场完整OS／聚类、光滑分离核与Möbius／SCT协变仍OPEN。原raw-law尾、原Gram相对T0费用和native随机逆质量能量继续按各自原法推进。
+
+下列第二十五批及更早历史保持原字节。
 
 ## 第二十五批：原分量三阶矩、临界平方截断与实际 Gram 非对角费用
 
