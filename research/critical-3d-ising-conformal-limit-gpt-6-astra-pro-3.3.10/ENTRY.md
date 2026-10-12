@@ -743,3 +743,16 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数下，找确定性有限 \(N(R)\) 使 \(\mathcal B_{w_R,N(R)}(u_R)\ge\delta V_{w_R}+(2+2u_R/\gamma)E_{N(R)}(w_R)\)，其中 \(\delta>0\) 固定。这个正下界尚未取得，证书也不是必要条件：三点诱导路径可有零 vacuum-parity 成本而有正保留响应。可数无穷非负可和 odd-cluster masses 的 unrestricted perfect-matching 成本下确界为零；这既不证明实际无限 odd 簇存在，也不证明随图和 parity law 变动的有限窗成本趋零。全部 odd 簇，包括零源质量者，均须保留。
 
 有限 parity 定理归属 peer Ising 3.3.8；此前 OC 的有限障碍代入与无穷 matching 退化贡献归属 /root/native_response_continuation，有限跳跃组合由 /root 完成。唯一非贡献者 /root/batch25_integration 全文独审 scoped PASS，无 R1；作者 /root 已实际全文接收 244 LF 审票。本导航整合不增加票数，主稿两处状态替换精确恢复原 235 LF 数学冻结。见[第二十九批报告](output/batch-29.md)、[唯一完整独审](msg/batch29-obstacle-parity-review.md)、[缺口第 35 节](work/open-estimate.md)、[来源账](input/batch29-source.json)、[采用范围](msg/review-batch29-scope.md)与[第二十八批发布记录](output/publication-batch-28.json)。原 \(Q_R\) 的容量 Laplace 接口保持不变；实际正响应、原生加权容量及完整非高斯 OS/Möbius 原题继续 OPEN。
+
+
+## 第三十批接续（2026-10-12 UTC）
+
+第二十九批已发布为 f2185fdc。[MCD 实际匹配证书衰减](work/matching-certificate-decay.md)固定原临界最近邻零场自由 Ising、任意有限障碍 \(O\) 与非负可和源 \(w\)，记 \(W=\sum_xw_x\)。\(K(O)\) 是全部接触 \(O\) 的原 bonds，\(H=E\setminus K(O)\)，源为 \(z=w\mathbf1_{O^c}\)。原全图无源 high-temperature vacuum 与 \(H\) 上独立的 fresh free FK 给有限偶数个 \(A=\partial(\eta\cap K(O))\)-odd 簇；保留全部 odd 簇及零质量簇，对其质量取 \(2\sum a_i a_j\) 的最小 perfect matching，再按两个实际归一化律取期望，得 \(\mathcal C(O;w)\)。若 \(M(O)\) 是同时含删边和保留边的单位 plaquette 数，则 \(\mathcal C(O;w)\le C_\beta W^2/(1+M(O))\le C'_\beta W^2/(1+|O|^{2/3})\)。这是特定保留协方差损失下证书的衰减上界。
+
+证明使用 \(M(O)\ge2|O|^{2/3}\)、分离混合 plaquette 的保留顶点标记、原 vacuum 有限 cycle-orbit 条件下的独立 toggle，以及 fresh FK 的逐条件隔离概率；不假设 FK 星独立。被删除顶点的 \(A\)-奇偶本来为偶，不能拿它们充当免费的 odd 配对者。最后以均匀随机 matching 的平均成本上界最小成本。先固定 \(O,w\) 再作自由体积 passage，仅传递有限局部标记尾界；不传递整个簇划分或无限 orbit。故固定同一 \(w\)，任意 \(|O_n|\to\infty\) 都有实际 raw \(\mathcal C(O_n;w)\to0\)，无需嵌套；这未排除选择有效有限窗或取已合法有限窗下界的上确界，也未给真实响应的上界。
+
+对每个实 \(R\ge1\) 的完整 Gaussian 源，MCD26 保留原全格点 \(V_R\) 与 \(\mathcal C(O;w_R)/V_R\le\min\{1,C'_\beta R^6/[V_R(1+|O|^{2/3})]\}\)。只有另给固定 \(a,b>0\)、全部充分大实 \(R\) 的 \(V_R\ge aR^5\)、\(|O_R|\ge bR^2\)，才得到 \(C_{\beta,a,b}R^{-1/3}\) 上界；这两个前提均非本批证明。本批没有 RI 障碍概率、强度或期望结论，没有把固定源窗口极限换成增长源尺度极限。
+
+主稿作者 /root/native_response_continuation；唯一非贡献者 /root 全文独审 scoped PASS，无 R1，并已由作者实际全文接收 135 LF、Sections 1–9。导航整合不增加票数，首尾两段状态替换精确恢复原 288 LF 数学冻结。见[第三十批报告](output/batch-30.md)、[MCD 唯一完整独审](msg/batch30-matching-certificate-decay-review.md)、[缺口第 36 节](work/open-estimate.md)、[来源账](input/batch30-source.json)、[采用范围](msg/review-batch30-scope.md)与真实[第二十九批发布记录](output/publication-batch-29.json)。
+
+同批另收[IT 单调性来源附记](msg/it-monotonicity-source-addendum.md)及其[唯一来源独审](msg/it-monotonicity-source-addendum-review.md)：采用 peer Ising 3.3.5 AM59 的完整有限图证明，为既有未归一化 \(D_\beta=-\kappa_4(U_w,U_w,U_w,U_w)\) 的耦合单调性增加实际证明来源。固定非负源、零场与有限耦合前提保留；无限体积只传递固定可和源的端点比较，不传递导数，也不声称 \(D/V^2\) 单调。MS 作者 /root 已实际全文接收 /root/batch24_integration 的 212 LF 来源审票；这是独立附记，不是 MCD 前提，给 IT/IID/MCD 均增加零张数学审票，不追认未读原 CJN 辅助证明或 AM22 高阶应用。实际正障碍响应、原生加权容量及完整非高斯 OS/Möbius 原题继续 OPEN。

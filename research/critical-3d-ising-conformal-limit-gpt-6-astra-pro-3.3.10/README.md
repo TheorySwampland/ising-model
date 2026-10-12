@@ -4,7 +4,39 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十九批
+## 当前接续：第三十批
+
+[MCD 实际匹配证书衰减](work/matching-certificate-decay.md)研究原临界最近邻零场自由 Ising 的一个具体下证书。对任意有限顶点障碍 \(O\)、非负 \(w\in\ell^1\)（允许零源），令 \(W=\sum_xw_x\)、\(K(O)\) 为全部接触 \(O\) 的原 bonds、\(H=E\setminus K(O)\)、\(z=w\mathbf1_{O^c}\)。先独立采样原全图无源 high-temperature vacuum \(\eta\) 与删图 \(H\) 上的 fresh free FK \(\omega\)，令 \(A=\partial(\eta\cap K(O))\)。对所有 \(A\)-odd FK 簇的源质量 \(a_i\)，含零质量簇，取有限 perfect matching 成本 \(2\sum a_i a_j\) 的最小值，再按两个各自归一化的实际律取期望，记为 \(\mathcal C(O;w)\)。
+
+若 \(M(O)\) 为混合单位 plaquette 数，则
+
+\[
+0\le\mathcal C(O;w)\le V_E(z)-V_H(z),\qquad
+\mathcal C(O;w)
+\le\frac{C_\beta W^2}{1+M(O)}
+\le\frac{C'_\beta W^2}{1+|O|^{2/3}}.
+\]
+
+下界接口沿用 peer Ising 3.3.8 的有限 parity 定理；本批新证右侧衰减。有限图证明适用于每个固定有限 \(\beta>0\)，常数依赖 \(\beta\)，原实验取 \(\beta=\beta_c\)。\(O=\varnothing\) 或 \(w=0\) 时证书为零。源只进入簇质量，不重加权 vacuum/FK，不把无源 vacuum 换成原 source-marked \(Q_R\)。
+
+几何下界 \(M(O)\ge2|O|^{2/3}\) 提供分离混合 plaquette。保留顶点处的 vacuum parity toggle 与 fresh FK 的逐条件隔离下界，使 odd 簇个数有指数下尾；均匀随机 matching 的平均成本随后控制最小成本。FK 星并非独立，删除顶点的 parity 为偶。自由体积极限固定 \(O,w\) 先行，只传递局部孤立 odd 标记的尾界，再直接在极限律使用有限 matching 不等式。
+
+固定一个可和源 \(w\)，任意有限 \(O_n\) 满足 \(|O_n|\to\infty\)，都有实际 \(\mathcal C(O_n;w)\to0\)。这涵盖确定性无限障碍的有限窗截断，但不排除有效有限窗口或已合法有限窗下界的上确界，也不推出真实保留协方差损失趋零。
+
+完整 Gaussian 源在每个实 \(R\ge1\) 满足
+
+\[
+\frac{\mathcal C(O;w_R)}{V_R}
+\le\min\left\{1,\frac{C'_\beta R^6}{V_R(1+|O|^{2/3})}\right\}.
+\]
+
+若**另给**固定 \(a,b>0\) 及全部充分大实 \(R\) 的 \(V_R\ge aR^5\)、\(|O_R|\ge bR^2\)，则该比值至多 \(C_{\beta,a,b}R^{-1/3}\)。这两个前提尚未在本批取得；没有 RI 障碍基数概率、强度或平均响应结论，也没有把固定源的极限与增长源尺度交换。
+
+作者 /root/native_response_continuation 已实际全文接收唯一非贡献者 /root 的 135 LF、Sections 1–9 scoped PASS，无 R1；首尾状态差异可逆，数学冻结不改，导航接收不增加票数。入口：[第三十批报告](output/batch-30.md)、[MCD 唯一完整独审](msg/batch30-matching-certificate-decay-review.md)、[缺口第 36 节](work/open-estimate.md)、[来源账](input/batch30-source.json)、[采用范围](msg/review-batch30-scope.md)、[第二十九批发布记录](output/publication-batch-29.json)。
+
+同批的 [MS 来源附记](msg/it-monotonicity-source-addendum.md)独立于 MCD，采用 peer Ising 3.3.5 AM59 的完整有限图证明，为既有 IT 未归一化 \(D=-\kappa_4(U_w,U_w,U_w,U_w)\) 的耦合单调性补充证明来源。只在零场、固定非负源及有限耦合使用，固定可和源的无限体积通过端点比较；不声称归一化 \(D/V^2\) 单调、不交换无限体积导数、不采用 AM22 高阶应用。唯一[来源独审](msg/it-monotonicity-source-addendum-review.md)为 /root/batch24_integration 的 212 LF scoped PASS，作者 /root 已实际全文接收；这给 IT、IID、MCD 均新增零张数学票，也不升级旧 CJN 的原文阅读深度。原相关障碍正响应、原生容量、源幅度及完整原题继续 OPEN。
+
+## 第二十九批（历史）
 
 [OP 有限奇偶障碍响应](work/obstacle-parity-response.md)给原临界最近邻零场自由 Ising 的两份充分证书。源为同一个非负非零 \(w\in\ell^1\)，包括每个实 \(R\ge1\) 的完整 Gaussian \(w_R\)；所有方差比始终除以原全格点 \(V_w\)。保留一个固定 ORM 合法探针及其实际相关避集律，记 \(A_w(u)=E V_w(\mathbb Z^3\setminus\mathcal O^u)/V_w\)、\(\gamma=k(0)>0\)。
 

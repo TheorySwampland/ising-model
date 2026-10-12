@@ -4173,3 +4173,155 @@ E_N(w)=2\|w\|_1\sum_{x\notin J_N}w_x
 先把有限大质量项分别配给足够小的不同尾项，再任意匹配剩余尾项，成本可以压到 \(2\epsilon+\epsilon^2\)。这是下确界，未宣称总能达到零的最小值。零质量 odd 簇也必须保留。该确定性事实不证明实际障碍产生无穷多个 odd 簇，不证明随 parity law 和删图变化的有限窗成本趋零，更不否定实际累计响应有正质量。
 
 主稿由 /root 完成；有限 parity theorem 归属 peer Ising 3.3.8，OC 的固定障碍代入与可数 matching 退化贡献归属 /root/native_response_continuation。唯一非贡献者 /root/batch25_integration 已全文独审，给 scoped PASS、无 R1，作者 /root 已实际全文接收 244 LF、Sections 1–11。本导航整合实际接收最终主稿 235 LF、审票 244 LF 与精确状态差异 35 LF，独立逆验只有 LF3/230 两段变化；不增加审票，也不把来源记录升级为新的祖先全文审查。见[第二十九批报告](../output/batch-29.md)、[唯一完整独审](../msg/batch29-obstacle-parity-review.md)、[来源账](../input/batch29-source.json)、[采用范围](../msg/review-batch29-scope.md)及真实[第二十八批发布记录](../output/publication-batch-28.json)。实际正响应、原生加权容量、固定纯幂、全实网格场极限与全部 Schwartz 混合矩、非高斯性、完整 OS（含 clustering）、分离点正则性及全部 admissible finite-image Möbius/SCT 协变仍 OPEN。
+
+
+## 36. 第三十批：实际最小匹配下证书的衰减与独立 IT 来源附记
+
+### 36.1 固定原模型、有限障碍及两个实际采样律
+
+[MCD 主稿](matching-certificate-decay.md)固定原临界最近邻零场自由 Ising。有限图论证对每个固定有限 \(\beta>0\) 成立，原实验取 \(\beta=\beta_c\)；常数允许依赖 \(\beta\)，没有温度比较或 \(\beta\downarrow0\) 一致结论。取任意有限 \(O\subset\mathbb Z^3\)、\(D=O^c\)、全部接触 \(O\) 的原最近邻 bonds \(K(O)\)、\(H=E\setminus K(O)\)。图 \(H\) 包含实际诱导保留图及孤立的删除顶点；非负可和源 \(w\) 可为零，记 \(W=\sum_xw_x\)、\(z=w\mathbf1_D\)。
+
+\(\eta\) 使用原全图的无源 high-temperature edge-bit vacuum；有限盒中的未归一化权重为 \(t^{|\eta|}\)、\(t=\tanh\beta\in(0,1)\)，再除以其自身配分函数。\(\omega\) 独立使用删图 \(H\) 上 \(p=1-e^{-2\beta}\)、\(q=2\) 的 fresh free FK。源只进入簇质量，不重加权任何采样律。该 vacuum 不是删图 \(H\) 的 vacuum，也不是原有序 marks 的 \(Q_R\)。
+
+令 \(A=\partial(\eta\cap K(O))\)。全部 \(A\)-odd FK 簇数 \(N\) 有限且为偶数，即使存在无限 FK 簇仍然如此；对这些簇依次赋非负质量 \(a_i=\sum_{x\in C_i}z_x\)。所有 odd 簇均列入，零源质量者也不删除。定义
+
+\[
+\mathfrak m_A
+=2\min_{\mathcal P\ {\rm perfect\ matching\ of}\ [N]}
+  \sum_{\{i,j\}\in\mathcal P}a_i a_j,\qquad
+\mathfrak m_\varnothing=0,\qquad
+\mathcal C(O;w)=E_\eta E_\omega\,\mathfrak m_A.
+\tag{36.1}
+\]
+
+peer Ising 3.3.8 的有限 parity 定理及 MCD 的固定源接续给
+
+\[
+0\le\mathcal C(O;w)
+\le V_E(z)-V_H(z)\le V_E(w).
+\tag{36.2}
+\]
+
+本批研究这个**下证书自身的上界**。(36.2) 不允许用 \(\mathcal C\) 的上界反向控制真实保留协方差损失。
+
+### 36.2 混合 plaquette、保留标记与真实 odd 簇下尾
+
+单位 plaquette 同时含至少一条 \(K(O)\) 边和一条 \(H\) 边时称为混合，记总数 \(M(O)\)。有限集合的坐标投影 Cauchy–Schwarz 估计给边界等周式；对 \(B=O\cup(O-e_1)\) 的 longitudinal/transverse bond 差分计数进一步给
+
+\[
+M(O)\ge2|O|^{2/3}\quad(O\ne\varnothing).
+\tag{36.3}
+\]
+
+不要求障碍连通、稀疏或接近球形。每个混合 cycle 有位于保留域 \(D\) 的 \(K/H\) 转接标记，翻转整个 cycle 会改变该标记的 \(A\)-奇偶。相反，删除顶点 \(x\in O\) 的所有 incident bonds 都在 \(K(O)\)，原 vacuum 的偶度使其 \(A\)-奇偶恒为偶；不能把删除的零质量点当作免费的 odd 配对者。
+
+有界冲突贪心选择给 \(m\ge c_{\rm geom}M(O)\) 个分离 cycle；其边集及所选标记的 FK 星分别不相交。有限原 vacuum 在固定 cycle-toggle orbit 上分解为独立 bit 权重，每个 bit 两个值的条件概率均至少
+
+\[
+a_\beta=\frac{t^4}{1+t^4}>0.
+\tag{36.4}
+\]
+
+fresh FK 的单边条件关闭概率至少 \(e^{-2\beta}\)，度数至多六的保留标记全部 incident bonds 关闭的逐条件概率至少
+
+\[
+\delta_\beta=e^{-12\beta}.
+\tag{36.5}
+\]
+
+FK 星之间不被假设独立。先对星逐条件迭代 Laplace 界，再使用 vacuum orbit 条件下的独立 parity bits，可令 \(J\) 为局部孤立 odd 标记数，得到 \(N\ge J\) 及
+
+\[
+P(N<b_\beta m)\le2e^{-c_\beta m},\qquad
+b_\beta=\frac{a_\beta\delta_\beta}{4},\quad
+c_\beta=\frac{a_\beta\delta_\beta}{16}.
+\tag{36.6}
+\]
+
+这里原 vacuum 与 fresh FK 的实际独立采样使两次条件化兼容；MCD20 的同一尾界先对局部 \(J\) 成立，随后才用 \(N\ge J\)。
+
+### 36.3 最小 matching 的平均比较与固定源自由体积
+
+当 \(N\ge2\) 时，均匀随机 perfect matching 让每一对被匹配的概率为 \(1/(N-1)\)。最小成本不超过平均成本，所以
+
+\[
+\mathfrak m_A
+\le\frac{(\sum_i a_i)^2-\sum_i a_i^2}{N-1}
+\le\frac{W^2}{N-1};
+\qquad
+0\le\mathfrak m_A\le W^2\ \text{在所有 }N\text{ 下成立}.
+\tag{36.7}
+\]
+
+\(N=0\) 按零成本处理，不出现分母问题；\(N=2\) 的第一步为等式。将 (36.6) 的好坏事件分开，并把有界小 \(m\) 吸收进固定 \(\beta\) 常数，得
+
+\[
+\mathcal C(O;w)
+\le\frac{C_\beta W^2}{1+M(O)}
+\le\frac{C'_\beta W^2}{1+|O|^{2/3}}.
+\tag{36.8}
+\]
+
+\(O=\varnothing\) 或 \(W=0\) 时 \(\mathcal C=0\)，单独处理。为得到无限体积的实际律，先固定 \(O,K(O)\)、全部所选 cycle、标记星与可和源 \(w\)。原 vacuum 的固定 \(K\) 边际用有限 parity 多项式与自由 Ising moments 表示，分母含空项且至少为一，故固定边际有极限。fresh free FK 的固定边模式有极限；两个有限体积独立律的局部乘积边际使 \(J\) 的尾界通过。
+
+本论证不对无限 vacuum 作 orbit 条件化，不假设全记录 total variation，也不把整个 odd 簇划分、\(N\) 或最小 matching 随有限盒逐点送入极限。极限中 \(A\) 仍有限，质量的可测性由有限路径见证与可数非负和保证；直接对完整源应用确定性 (36.7) 和局部尾界即得 (36.8)。障碍或源随尺度增长之前，须先完成这个固定 \(O,w\) passage。
+
+### 36.4 已证明的实际退化与仍带额外前提的 Gaussian 结论
+
+固定**同一个**非负可和源 \(w\)，对任意有限 \(O_n\)（无需嵌套），
+
+\[
+|O_n|\longrightarrow\infty
+\quad\Longrightarrow\quad
+\mathcal C(O_n;w)\longrightarrow0.
+\tag{36.9}
+\]
+
+特别地，对确定性无限障碍 \(O\) 及穷尽有限窗口 \(J_n\)，\(O_n=O\cap J_n\) 给 (36.9)。这是实际原 vacuum、随删图正确变动的 fresh FK 与保留源 \(w\mathbf1_{O_n^c}\) 下的有限证书极限；它加强了上一批仅对抽象可数 masses 所作的 unrestricted matching 下确界提醒。它仍不排除选择有效的有限窗口，或取已合法有限窗口下界的上确界；也不证明真实保留响应消失。
+
+对每个实 \(R\ge1\) 的完整 Gaussian \(w_R(x)=e^{-|x|^2/(2R^2)}\)，一维和的积分估计逐坐标相乘给 \(W_R\le CR^3\)。以原全格点临界 \(V_R=V_E(w_R)>0\)，MCD26 为
+
+\[
+\frac{\mathcal C(O;w_R)}{V_R}
+\le\min\left\{1,\frac{C_\beta R^6}{V_R(1+M(O))}\right\}
+\le\min\left\{1,\frac{C'_\beta R^6}{V_R(1+|O|^{2/3})}\right\}.
+\tag{36.10}
+\]
+
+若**另行给定**固定 \(a,b>0\)，并在全部充分大实 \(R\) 上同时满足
+
+\[
+V_R\ge aR^5,\qquad |O_R|\ge bR^2,
+\tag{36.11}
+\]
+
+则 (36.10) 才推出
+
+\[
+\frac{\mathcal C(O_R;w_R)}{V_R}
+\le C_{\beta,a,b}R^{-1/3}\longrightarrow0.
+\tag{36.12}
+\]
+
+(36.11) 的两个前提均非本批证明；不能把 (36.9) 的固定源极限用于代付它们。这里没有 RI 障碍基数的概率估计、\(\alpha/R\) 强度结论、随机障碍的期望结论或随机律比较。MCD 没有取得 OP20 的正响应预算，也没有否定有限窗口的有效选择或真正响应路线。原 \(Q_R\) 的加权容量接口及其源幅度前提仍在原位置。
+
+### 36.5 与 MCD 无依赖关系的 MS 来源采用
+
+[MS 附记](../msg/it-monotonicity-source-addendum.md)为既有 IT24 的未归一化
+
+\[
+D_\beta=-\kappa_{4,\beta}(U_w,U_w,U_w,U_w)
+\tag{36.13}
+\]
+
+耦合单调性补充 peer Ising 3.3.5 AM59 的完整有限图证明来源。有限铁磁耦合、零场、固定非负源和重复物理标签原样保留；证明处理 root-component current 的实际质量、偶 partition 项与 marked-block 平均，按 sign/monotonicity 交错归纳。固定可和 \(w\) 时用有界源 moments 将端点比较送入自由无限体积；对 Gaussian 源也是逐固定 \(R\) 先行，再取全部实尺度。
+
+MS 不导出 \(D/V^2\) 的单调性，不通过无限体积交换导数，不提供随机障碍比较，不采用 AM22 的高阶 energy 应用，也不把新增 peer 有限证明的完整读取追认为旧 CJN/Shlosman 原文辅助步骤的完整审计。MS 不在 MCD 的数学前件中；MCD 的直接有限 parity 来源仍是 peer Ising 3.3.8 PM36。
+
+MS 的唯一来源采用审票为 /root/batch24_integration 的 212 LF、Sections 1–14 scoped PASS；作者 /root 已实际全文读取并接受全部范围。仅 LF3 状态替换反演为原 72 LF 冻结。这是独立的来源采用审查，给 IT、IID、MCD 的新数学票数均为零。
+
+### 36.6 审查、历史保留与原题状态
+
+MCD 的形成作者为 /root/native_response_continuation；唯一非贡献者 /root 作完整 135 LF、Sections 1–9 scoped PASS，无 R1。审查非盲：root 曾提出调查方向并接收形成中的范围消息，但未提供该稿的形成证明、文本或修补。作者已实际全文接收该审票。本导航整合实际完整读取当前 MCD 288 LF、审票 135 LF、精确状态差异 80 LF，逆验仅 LF3/288 两段变化；又实际读取 MS 当前全部 72 LF、核其唯一状态更新及原 212 LF 来源审票的未变身份。导航不增加 MCD 票，也不把这次接收记成 PM36/AM59 或原 primary 的新全文阅读。
+
+第二十九批历史字节保留。见[第三十批报告](../output/batch-30.md)、[MCD 唯一完整独审](../msg/batch30-matching-certificate-decay-review.md)、[MS 唯一来源独审](../msg/it-monotonicity-source-addendum-review.md)、[来源账](../input/batch30-source.json)、[采用范围](../msg/review-batch30-scope.md)及真实[第二十九批发布记录](../output/publication-batch-29.json)。实际正相关障碍响应、原生加权容量、固定纯幂、全实网格场律及全部 Schwartz 混合矩、非高斯性、完整标量 OS（含 clustering）、分离点正则性与全部 admissible finite-image Möbius/SCT 协变仍 OPEN。
