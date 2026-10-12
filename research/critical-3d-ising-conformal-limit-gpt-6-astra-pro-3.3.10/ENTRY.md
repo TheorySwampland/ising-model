@@ -732,3 +732,14 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 在原临界 \(Q_R\) 有序 marks 和完整奇边分量 \(S\) 的同一归一化下，已有 \(E_{Q_R}e^{-u|S|}\le A_R^{\rm iid}(u)\)，并在 \(A_R^{\rm iid}(u)\le\theta\)、\(u>0\) 时给 \(|S|>\log(1/\theta)/(2u)\) 的概率至少 \(1-\sqrt\theta\)。这是基数结论，尚未给原生加权容量的固定正水平。普通 interlacement 在任何固定有限强度下都不能通过全格点集合包含支配正密度 iid 删除；其 cube 容量至多 \(CL\) 与 iid 避集的体积阶指数冲突。特定源方差或另付前提的有限窗口比较仍未被这项反证排除。
 
 本稿贡献者为 /root 与 /root/native_response_continuation，唯一非贡献者 /root/batch24_integration 全文独审 scoped PASS，无数学 R1；两贡献者已分别实际全文接收 320 LF 审票。旧 IT 审票、作者接收与本次导航整合不增加 IID 票数，首尾两处状态替换可逆恢复原 219 LF 数学冻结。见[第二十八批报告](output/batch-28.md)、[唯一完整独审](msg/batch28-iid-dilution-review.md)、[缺口第 34 节](work/open-estimate.md)、[来源账](input/batch28-source.json)、[范围记录](msg/review-batch28-scope.md)与[第二十七批发布记录](output/publication-batch-27.json)。原相关障碍响应、原生正容量、非高斯幅度及完整共形标度极限题面继续 OPEN。
+
+
+## 第二十九批接续（2026-10-12 UTC）
+
+第二十八批已发布为 ebf4cedc。[OP 实际相关障碍的有限奇偶证书](work/obstacle-parity-response.md)在原临界最近邻零场自由 Ising、同一个非负非零可和源 \(w\)、原方差 \(V_w\) 与固定 ORM 合法探针下，给出两份源与采样律匹配的充分下界。有限观察窗 \(J\) 内取 \(O=\mathcal O^u\cap J\)、删除所有接触 \(O\) 的原 bonds，并使用 \(z_O=w\mathbf1_{O^c}\)。原全格点无源 high-temperature vacuum 与该删图上的 fresh free FK 给非负匹配量 \(\mathcal M_{K(O)}(z_O)\)，满足 \(1-A_w(u)\ge E\mathcal M_{K(O)}(z_O)/V_w\)、\(\mathcal I_w(u)/V_w\ge E\mathcal M_{K(O)}(z_O)/V_w-2u/\gamma\)。这里无需令 \(J\) 趋于全空间。
+
+另一份证书在有限自由盒 \(J_N\) 的每个实际 obstacle 跳跃中，使用当时保留图 \(E_D\) 的无源 vacuum、删去本次 incident bonds 后的 fresh FK，以及真实保留源 \(w\mathbf1_{D\setminus T}\)。保留未归一化 trace rates 后积分得 \(\mathcal B_{w,N}(u)\le\mathcal I_{w,J_N}(u)\)，并有 \(1-A_w(u)\ge[\mathcal B_{w,N}(u)-(2+2u/\gamma)E_N(w)]_+/V_w\)。\(E_N(w)\) 是 OP5 的原临界 plus-box 与完整源尾误差；逐固定源趋零，无增长尺度速率。此式不再另扣 endpoint fee，不把有限 matching、rate 或 response density 逐点送入无限体积极限。
+
+OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数下，找确定性有限 \(N(R)\) 使 \(\mathcal B_{w_R,N(R)}(u_R)\ge\delta V_{w_R}+(2+2u_R/\gamma)E_{N(R)}(w_R)\)，其中 \(\delta>0\) 固定。这个正下界尚未取得，证书也不是必要条件：三点诱导路径可有零 vacuum-parity 成本而有正保留响应。可数无穷非负可和 odd-cluster masses 的 unrestricted perfect-matching 成本下确界为零；这既不证明实际无限 odd 簇存在，也不证明随图和 parity law 变动的有限窗成本趋零。全部 odd 簇，包括零源质量者，均须保留。
+
+有限 parity 定理归属 peer Ising 3.3.8；此前 OC 的有限障碍代入与无穷 matching 退化贡献归属 /root/native_response_continuation，有限跳跃组合由 /root 完成。唯一非贡献者 /root/batch25_integration 全文独审 scoped PASS，无 R1；作者 /root 已实际全文接收 244 LF 审票。本导航整合不增加票数，主稿两处状态替换精确恢复原 235 LF 数学冻结。见[第二十九批报告](output/batch-29.md)、[唯一完整独审](msg/batch29-obstacle-parity-review.md)、[缺口第 35 节](work/open-estimate.md)、[来源账](input/batch29-source.json)、[采用范围](msg/review-batch29-scope.md)与[第二十八批发布记录](output/publication-batch-28.json)。原 \(Q_R\) 的容量 Laplace 接口保持不变；实际正响应、原生加权容量及完整非高斯 OS/Möbius 原题继续 OPEN。

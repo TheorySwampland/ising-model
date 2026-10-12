@@ -4046,3 +4046,130 @@ e^{-v\operatorname{cap}_g(Q_L)}
 因此只匹配一个顶点的保留概率，不能把 (34.1)–(34.10) 当作相关障碍响应。该反证并未排除特定源方差的直接比较或另付前提的有限窗口比较。第 33 节实际保留端点响应的正质量、NCO/FOC 所需严格下降、原生正容量和 signed stress 预算继续未付。
 
 本稿由 /root 与 /root/native_response_continuation 贡献；唯一非贡献者 /root/batch24_integration 全文审查初冻 219 LF 及两份直接数学主源 IT/NCO 共 752 LF，给 scoped PASS、无数学 R1。主作者与 root 已分别实际全文接收 320 LF 审票；本次导航角色没有增加第二票。导航整合另实际全文读取最终 219 LF 主稿与两处状态差异，反向恢复精确数学冻结。来源的 author/reviewer 读深及未重审祖先边界见[来源账](../input/batch28-source.json)、[范围记录](../msg/review-batch28-scope.md)、[报告](../output/batch-28.md)、[唯一完整独审](../msg/batch28-iid-dilution-review.md)，前批真实发布见[第 27 批记录](../output/publication-batch-27.json)。固定纯幂、全实网格、全部 Schwartz 混合矩、非高斯 OS/Möbius 原始联合题面继续 OPEN。
+
+
+## 35. 第二十九批：真实相关障碍的两份有限奇偶充分证书
+
+### 35.1 原模型、完整源与精确有限匹配
+
+[OP1–21](obstacle-parity-response.md)固定原 \(\mathbb Z^3\) 最近邻、零场、\(\beta_c\) 自由 Ising，所有幸存相互作用保持 \(\beta_c\)。源 \(w\ge0\) 非零且可和，包括所有实 \(R\ge1\) 的完整 \(w_R(x)=e^{-|x|^2/(2R^2)}\)。定义
+
+\[
+V_w(D)=\sum_{x,y\in D}w_xw_yG_D^{\rm f}(x,y),\qquad
+V_w=V_w(\mathbb Z^3),\qquad
+A_w(u)=\frac{E V_w(\mathbb Z^3\setminus\mathcal O^u)}{V_w}.
+\tag{35.1}
+\]
+
+原 \(V_w\ge\sum_xw_x^2>0\) 是全部归一化的分母；有限保留图上的源允许为零。选一个固定 ORM 合法探针：核 \(k\) 对称、非负、平移不变、有限限制严格正定，\(\gamma=k(0)\) 有限且为正，并另有与 Ising 独立的实际障碍律满足精确有限集避集式 \(P(\mathcal O^u\cap E=\varnothing)=e^{-u\operatorname{cap}_k(E)}\)。核的正定性本身不被当成障碍存在性证明。沿用 ORM 的连续累计保留响应
+
+\[
+0\le1-A_w(u)-\frac{\mathcal I_w(u)}{V_w}\le\frac{2u}{\gamma}.
+\tag{35.2}
+\]
+
+有限 parity 定理归属 peer Ising 3.3.8 的 PM36，OP 在其实际归一化下重建所需部分。对有限自由图 \(E\)、\(K\subset E\)、\(H=E\setminus K\) 及非负源 \(z\)，保留删边的端点顶点。记 \(\varphi_H\) 为 cluster weight 二、edge parameter \(1-e^{-2\beta_c}\) 的 fresh free FK；其源平方是 \(\sum_C(\sum_{x\in C}z_x)^2\)，含全部有序 pair 与对角项。对于 parity 集 \(A\)，先将重复端点按模二消去，令 \(I_A^H\) 表示所有 FK 簇均为 \(A\)-even，\(g_A=\varphi_H I_A^H\)。精确 mixture 权重为
+
+\[
+q_K(B)=\frac{t_c^{|B|}g_{\partial B}}{Z_K}
+       =P_E^\varnothing(\eta\cap K=B),\qquad
+Z_K=\sum_{B\subset K}t_c^{|B|}g_{\partial B}\ge1,\quad
+t_c=\tanh\beta_c.
+\tag{35.3}
+\]
+
+这里 \(P_E^\varnothing\) 是原图无源 high-temperature vacuum。给定一个 fresh FK 配置，把所有 \(A\)-odd 簇的源质量列为 \(a_1,\ldots,a_{2r}\)，包括质量为零者，并取
+
+\[
+\mathfrak m_A(\omega;z)=
+2\min_{\mathcal P\ {\rm perfect\ matching\ of}\ [2r]}
+  \sum_{\{i,j\}\in\mathcal P}a_i a_j,\qquad
+\mathcal M_K^E(z)=E_{\eta\sim P_E^\varnothing}
+                 E_{\omega\sim\varphi_H}
+                 \mathfrak m_{\partial(\eta\cap K)}(\omega;z).
+\tag{35.4}
+\]
+
+无 odd 簇时成本为零；每个固定 \(E,K,z\) 下两次抽样独立。Increasing parity event 的有限 monotone coupling 给真实下界 \(0\le\mathcal M_K^E(z)\le V_E(z)-V_H(z)\)，不更换 \(Z_K\)、parity prior、fresh FK 图或源质量。其下界性允许成本为零而真实响应为正。
+
+### 35.2 有限观察窗与原全格点 vacuum 的证书
+
+对任意固定确定性有限 \(J\)，令 \(O=\mathcal O^u\cap J\)、\(K(O)\) 为所有接触 \(O\) 的原 NN bonds，\(z_O=w\mathbf1_{O^c}\)。删边图恰为原诱导图 \(O^c\) 加 \(O\) 上的孤立零源顶点。因此有限 parity 下界控制原图删去 \(O\) 后的真实保留端点响应。
+
+固定有限 \(K(O)\) 的全格点 passage 先截成有限源，再取递增自由 FK 外体积极限。源支撑和 \(K(O)\) 端点的联合有限集合上的连接 partition 稳定，精确有限 \(B\subset K(O)\) 权重与 matching 成本随之收敛；最后恢复可和全源。原 vacuum 的局部边模式由同一个 \(q_K\) 极限识别。没有要求无穷 FK 簇不存在，也没有使用无穷 parity matching。
+
+实际全障碍删除至少 \(O\) 中的顶点。丢掉非负 endpoint 项，再使用上述保留响应下界并在同一个实际障碍律下平均，得 OP4：
+
+\[
+1-A_w(u)\ge\frac{E\mathcal M_{K(O)}(z_O)}{V_w},\qquad
+\frac{\mathcal I_w(u)}{V_w}
+\ge\frac{E\mathcal M_{K(O)}(z_O)}{V_w}-\frac{2u}{\gamma}.
+\tag{35.5}
+\]
+
+原全格点 vacuum 可独立于整个障碍采样；给定 \(O\)，fresh FK 使用其对应删图，并与该 vacuum 独立。这个真空律没有变成原有源 current \(Q_R\)。第一项界定实际总方差损失；第二项才扣去一次 ORM endpoint fee。两项都不需要令 \(J\to\infty\) 或通过随机删域协方差的增长窗口极限。
+
+### 35.3 逐实际有限跳跃的 current-domain 证书
+
+固定自由盒 \(J_N\)，保留 ORM 的真实非负 trace rates \(\nu_N(T)\)，\(\varnothing\ne T\subseteq J_N\)，其总率为 \(\operatorname{cap}_k(J_N)\)。这些是 rate measure，不能归一化成任选的概率 prior。在强度 \(s\) 时取实际 \(D=J_N\setminus\mathcal O^s\)；每次跳跃定义 \(B=D\cap T\)、\(C=D\setminus T\)、\(E_D\) 为 \(D\) 的原 NN 图、\(K_{D,T}\) 为 \(E_D\) 中接触 \(B\) 的全部 bonds，及 \(z_{D,T}=w\mathbf1_C\)。定义
+
+\[
+\mathcal B_{w,N}(u)=
+\int_0^u E_D
+\sum_{\varnothing\ne T\subseteq J_N}\nu_N(T)\,
+\mathcal M_{K_{D,T}}^{E_D}(z_{D,T})\,ds.
+\tag{35.6}
+\]
+
+每个 \(D,T\) 使用当时原保留图 \(E_D\) 的无源 vacuum，独立配上 \(E_D\setminus K_{D,T}\) 的 fresh free FK。此 vacuum 随保留图变化，不能沿用 (35.5) 的全格点 vacuum。源恰为本次保留端点的 \(z_{D,T}\)；若跳跃不碰 \(D\)、去掉全部源、或 parity 集为空，相应成本为零。所有有限图恒等式均允许空图和零源，未除以其可能为零的方差。
+
+对同一个 \(D,T\)，删边后的孤立顶点零源，故 variance difference 正好是 \(\sum_{x,y\in C}w_xw_y[G_D(x,y)-G_C(x,y)]\)。有限 parity 下界、保留原 rates 的求和及有限时间积分给 \(0\le\mathcal B_{w,N}(u)\le\mathcal I_{w,J_N}(u)\)。采用同一个 ORM15/20 误差
+
+\[
+E_N(w)=2\|w\|_1\sum_{x\notin J_N}w_x
+       +4\|w\|_1\sum_{x\in J_N}w_xm_N^+(x),
+\tag{35.7}
+\]
+
+其中 \(m_N^+\) 为原临界 plus-box magnetization。于是 OP6 保持精确常数与方向：
+
+\[
+\mathcal I_w(u)\ge
+\mathcal B_{w,N}(u)-(2+2u/\gamma)E_N(w),\qquad
+1-A_w(u)\ge
+\frac{[\mathcal B_{w,N}(u)-(2+2u/\gamma)E_N(w)]_+}{V_w}.
+\tag{35.8}
+\]
+
+此处先给累计保留响应下界，再用 \(1-A_w\ge\mathcal I_w/V_w\)，没有第二次 endpoint fee。原临界 \(m_*=0\) 的既有输入给 \(E_N(w)\to0\) 对每个固定可和源成立，没有规定速率。只比较有限累计响应与无限累计量；没有把 matching cost、minimizer、trace rate 或 response density 逐点送入无限体积极限，没有证明 \(\mathcal B_{w,N}\) 随 \(N\) 单调，也没有把 ORM 的连续 Stieltjes 响应提升为绝对连续响应。
+
+### 35.4 正下界仍是未付的充分前提
+
+固定同一个 probe 与 \(\alpha>0\)，普通尺度取 \(u_R=\alpha/R\)；分数阶尺度则另固定 \(1<p<3/2\)，取 \(u_R=\alpha/R^p\)。OP20 需要存在固定 \(\delta>0\) 与确定性有限 \(N(R)\)，对全部充分大实 \(R\) 有
+
+\[
+\mathcal B_{w_R,N(R)}(u_R)
+\ge\delta V_{w_R}
+ +(2+2u_R/\gamma)E_{N(R)}(w_R).
+\tag{35.9}
+\]
+
+这才给 \(\mathcal I_{w_R}(u_R)\ge\delta V_{w_R}\)、\(A_{w_R}(u_R)\le1-\delta\)。逐固定源的 \(E_N(w_R)\to0\) 可以为每个 \(R\) 选择满足指定误差容差的辅助有限 \(N(R)\)；它既不证明 (35.9) 的 matching 正下界，也不保证物理局域性、多项式 cutoff 或 \(R\) 一致收敛。固定正 \(\alpha,\delta\) 不能由随尺度退零的系数代替。
+
+第一份证书同样须另证 \(E\mathcal M_{K(O)}(z_O)\) 的原方差阶正期望。目前两份均未取得这个输入。NCO/ORM 的原接口 \(E_{Q_R}e^{-u_R\operatorname{cap}_k(S)}\le A_{w_R}(u_R)\) 保持原有序 marks、重复物理标签、完整奇边分量与源归一化。即使将来由上述证书取得 probe-capacity 正分位数，NCO/FOC 的原生 source-amplitude 和 pointwise/comparison 前提也仍须分别支付。
+
+### 35.5 两个范围障碍与审查接收
+
+三点诱导路径 \(a-b-c\) 删除中点、源在两端时，原树的无源 high-temperature vacuum 为空，匹配成本为零，真实保留响应却为 \(2w_aw_c(\tanh\beta_c)^2>0\)。所以证书是充分下界，不能在所有有限诱导图上反向等价为真实响应。该有限路径不是原全格点 Gaussian 临界实验。
+
+若可数无穷 odd 簇的质量 \(a_i\ge0\) 可和，则
+
+\[
+\inf_{\mathcal P\ {\rm perfect\ matching\ of}\ \mathbb N}
+2\sum_{\{i,j\}\in\mathcal P}a_i a_j=0.
+\tag{35.10}
+\]
+
+先把有限大质量项分别配给足够小的不同尾项，再任意匹配剩余尾项，成本可以压到 \(2\epsilon+\epsilon^2\)。这是下确界，未宣称总能达到零的最小值。零质量 odd 簇也必须保留。该确定性事实不证明实际障碍产生无穷多个 odd 簇，不证明随 parity law 和删图变化的有限窗成本趋零，更不否定实际累计响应有正质量。
+
+主稿由 /root 完成；有限 parity theorem 归属 peer Ising 3.3.8，OC 的固定障碍代入与可数 matching 退化贡献归属 /root/native_response_continuation。唯一非贡献者 /root/batch25_integration 已全文独审，给 scoped PASS、无 R1，作者 /root 已实际全文接收 244 LF、Sections 1–11。本导航整合实际接收最终主稿 235 LF、审票 244 LF 与精确状态差异 35 LF，独立逆验只有 LF3/230 两段变化；不增加审票，也不把来源记录升级为新的祖先全文审查。见[第二十九批报告](../output/batch-29.md)、[唯一完整独审](../msg/batch29-obstacle-parity-review.md)、[来源账](../input/batch29-source.json)、[采用范围](../msg/review-batch29-scope.md)及真实[第二十八批发布记录](../output/publication-batch-28.json)。实际正响应、原生加权容量、固定纯幂、全实网格场极限与全部 Schwartz 混合矩、非高斯性、完整 OS（含 clustering）、分离点正则性及全部 admissible finite-image Möbius/SCT 协变仍 OPEN。

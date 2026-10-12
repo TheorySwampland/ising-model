@@ -4,7 +4,36 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十八批
+## 当前接续：第二十九批
+
+[OP 有限奇偶障碍响应](work/obstacle-parity-response.md)给原临界最近邻零场自由 Ising 的两份充分证书。源为同一个非负非零 \(w\in\ell^1\)，包括每个实 \(R\ge1\) 的完整 Gaussian \(w_R\)；所有方差比始终除以原全格点 \(V_w\)。保留一个固定 ORM 合法探针及其实际相关避集律，记 \(A_w(u)=E V_w(\mathbb Z^3\setminus\mathcal O^u)/V_w\)、\(\gamma=k(0)>0\)。
+
+对任意确定性有限观察窗 \(J\)，令 \(O=\mathcal O^u\cap J\)、\(K(O)\) 为全部接触 \(O\) 的原 bonds、\(z_O=w\mathbf1_{O^c}\)。原全格点无源 vacuum 与对应删图上的 fresh free FK，给
+
+\[
+1-A_w(u)\ge\frac{E\mathcal M_{K(O)}(z_O)}{V_w},
+\qquad
+\frac{\mathcal I_w(u)}{V_w}
+\ge\frac{E\mathcal M_{K(O)}(z_O)}{V_w}-\frac{2u}{\gamma}.
+\]
+
+该 vacuum 可独立于整个障碍采样；给定 \(O\) 后，fresh FK 使用其实际删图并与 vacuum 独立。精确奇偶 mixture 保留配分函数归一化，matching 包含所有 odd 簇及零源质量簇。这里没有 \(J\to\infty\) 的随机域协方差 passage，也没有把无源 vacuum 当成原 source-marked \(Q_R\)。
+
+第二份证书在实际有限 union generator 的每次跳跃中重新使用当时保留图的 vacuum、正确删图的 fresh FK 及保留源；其未归一化 trace rates 积分成 \(\mathcal B_{w,N}(u)\)。以 OP5 的精确固定源 plus-box／源尾误差 \(E_N(w)\)，有
+
+\[
+0\le\mathcal B_{w,N}(u)\le\mathcal I_{w,J_N}(u),\qquad
+1-A_w(u)\ge
+\frac{[\mathcal B_{w,N}(u)-(2+2u/\gamma)E_N(w)]_+}{V_w}.
+\]
+
+此处使用 current-domain vacuum，不能换成第一份证书的原全格点 vacuum；下界经累计保留响应得到，无第二次 endpoint fee。只比较有限累计积分与 ORM 的连续 Stieltjes 累计量，不假设无限体积响应密度、绝对连续性或 \(\mathcal B_{w,N}\) 对 \(N\) 单调。\(E_N(w)\to0\) 只在逐固定源处理，没有给增长尺度的多项式 cutoff。
+
+要在 \(u_R=\alpha/R\) 或固定分数阶 \(u_R=\alpha/R^p\)、\(1<p<3/2\) 下取得实际严格方差损失，OP20 仍需固定 \(\alpha,\delta>0\)、全部充分大实 \(R\) 和确定性有限 \(N(R)\) 满足 \(\mathcal B_{w_R,N(R)}(u_R)\ge\delta V_{w_R}+(2+2u_R/\gamma)E_{N(R)}(w_R)\)。这一正下界未付。有限诱导路径表明 matching 下界可遗漏正响应；可数无穷可和 odd masses 的 unrestricted matching **下确界**为零，只约束该无穷替换，未证明有限窗证书退化或原问题不可能。
+
+peer Ising 3.3.8 的 finite parity 定理、OC 作者 /root/native_response_continuation 的既有贡献及 /root 的有限跳跃组合均保留归属。唯一非贡献者 /root/batch25_integration 的 244 LF 完整 scoped PASS 已由作者 /root 实际全文接收；导航不增加票数。入口：[第二十九批报告](output/batch-29.md)、[唯一完整独审](msg/batch29-obstacle-parity-review.md)、[缺口第 35 节](work/open-estimate.md)、[来源账](input/batch29-source.json)、[采用范围](msg/review-batch29-scope.md)、[第二十八批发布记录](output/publication-batch-28.json)。原 \(Q_R\) 的容量接口、原生容量与源幅度的额外前提仍在原位置，完整原题继续 OPEN。
+
+## 第二十八批（历史）
 
 [IID 独立顶点稀释校准](work/iid-dilution-calibration.md)给出原最近邻零场自由 Ising 的实际方差比较。令 \(D_q\) 按概率 \(q\) 独立保留顶点，\(\omega_p\) 按概率 \(p\) 独立保留边；对 \(0\le\beta\le\beta_c\)、\(w\ge0\)、\(w\in\ell^1\)，
 
