@@ -2,6 +2,10 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## EIV 接续：偶重叠方差与完整原四标记成本
+
+已完整接收EIV324 LF、26式及全部证明的独审与作者接受。原偶测试的平方成本等于完整四标记似然平方矩；全部实尺度有空间成本下界，同一H族有匹配上界及对数方差下界。同一尺度族上一致成本等价于原bubble比率有界，后者和真实选中正响应仍未支付。单票PASS，0必改/阻塞/未决/修补；原题OPEN。[报告](continuation-even-overlap-variance-and-original-four-mark-cost-2026-10-12.md) · [完整包](../input/even-overlap-variance-and-original-four-mark-cost/index.md)。
+
 ## WPV 接续：整个原池响应与完整 colored-FK 方差
 
 已完整接收 WPV393 LF、34式及全部证明的独审，root/selected 两位共同作者均接受。整个原池系数由原完整着色方差与 Binder 缺陷控制，给出对数加强及条件性必要方差下限；原两prior、整数记录、实际密度和全部实尺度保持。单票PASS，0必改/阻塞/修补；未得到正响应、固定质量或最优预测上界，原题OPEN。[报告](continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md) · [完整包](../input/whole-pool-response-and-original-colored-variance/index.md)。

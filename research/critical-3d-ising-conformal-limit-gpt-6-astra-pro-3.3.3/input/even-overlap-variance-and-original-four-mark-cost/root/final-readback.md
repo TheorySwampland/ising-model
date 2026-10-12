@@ -1,0 +1,13 @@
+# EIV root 接收与发布映射的实际最终读回
+
+Root 已完成原 EIV324主文、其全部26式、完整116审查、491 LF逐式/正文/请求覆盖、候选前来源准备和证明作者接受的接收。各阶段具体阅读、实际metadata核验及恢复分别留在原reception/verification；不继承其他人的阅读或额外票。
+
+本批映射准备中又完整重读 EIV1–174和175–324、原root review/acceptance reception，以及新报告和完整包index。Root新写的mapping-tools builder、discovery123 LF和mapper146 LF全部在实际运行前读回；三次实际UV metadata均退出0。304原绑定、177 resident文件、27唯一外部对象实际核验0差异，26旧对象对当前own tree精确路径/身份0差异。仅新增一份GCV chronology freeze副本。
+
+500258 B /8192 LF的完整映射已实际生成：SHA256 3eaf1a82b3138fe59dc94753dd701150fdc1fefc0a5f7da4e22c616e836963e2，blob80fa2ce08bf25689eb00e6221f033cf8acb58d8b。Root读取全部非重复头部、全部四包头部、首末实际绑定；304逐行数据为本轮实际metadata执行结果，不额外宣称逐字8192 LF数学阅读。
+
+当前发布准备有一次JS模板中Markdown反引号引起的解析失败，发生在apply_patch或任何文件操作之前；之后实际创建预定报告/index且全文读回。没有非零进程或新的显示裁剪。当前own树的13697总条目曾在未冻结观察中误标成叶子数，已明确改成13697条目、11882 blob叶子和1815目录条目，原记录附修正说明。此前EIV审查接收的显示恢复和各作者/审查者历史保持原时序。
+
+所有新旧数学、prior、integer记录、源/边界normalizer、selected密度、原Gaussian观察及全实尺度义务保持正文适用域。EIV的一票由source_response持有，selected是唯一新证明作者并完整接受，root为协调/接收/发布，0新独审票。
+
+本文件读回后才运行root自写freeze。冻结成功、实际发布父提交、CAS、逐文件完整远端读回均不能在发生前声称。新的root freeze只绑定本目录文件；其他原packet的绝对路径由明确映射解析，原冻结字节不改。原问题OPEN。

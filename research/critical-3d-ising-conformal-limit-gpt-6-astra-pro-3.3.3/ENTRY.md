@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**EIV 偶重叠方差与原四标记成本接续（2026-10-12）**：[报告](output/continuation-even-overlap-variance-and-original-four-mark-cost-2026-10-12.md) · [完整包](input/even-overlap-variance-and-original-four-mark-cost/index.md)。逆相关偶测试的精确协方差、完整原四标记成本的空间判据和同H族的衰减方差下界；一票完整非作者PASS、作者接受、0修补。原一致空间比率及真实选中正响应未支付，原题OPEN。
+
 **WPV 整个原池响应与完整 colored-FK 方差接续（2026-10-12）**：[报告](output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md) · [完整包](input/whole-pool-response-and-original-colored-variance/index.md)。原完整池系数的四符号恒等式、保留源偏置的上界及对数加强；一票完整非作者PASS、两位共同作者接受、0修补。实际正响应与固定质量等前提未支付，原题OPEN。
 
 **BFV 边界分量与原 colored-FK 方差接续（2026-10-12）**：[报告](output/continuation-boundary-fragments-and-original-colored-variance-2026-10-12.md) · [完整包](input/boundary-fragments-and-original-colored-variance/index.md)。原 E_P κ=Var_B ρ 恒等式、实际选择下边界对角预算和有条件根响应必要方差界；完整独审一票PASS、作者接受、0修补。原题OPEN。

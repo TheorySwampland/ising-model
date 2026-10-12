@@ -1,0 +1,491 @@
+{
+  "kind": "EIV-v1 complete analytical formula, proof, body and request coverage",
+  "reviewer": "/root/source_response_route",
+  "candidate_main_sha256": "53b9ada6289b8b45da99f763aa5dfc2de4d04103d198fef17bc413a0cb47158e",
+  "candidate_main_LF": 324,
+  "candidate_read_ranges": [
+    [
+      1,
+      164
+    ],
+    [
+      165,
+      324
+    ]
+  ],
+  "status": "Complete analytical review; PASS within stated scope",
+  "mandatory_changes": 0,
+  "blocking_issues": 0,
+  "unresolved_math": 0,
+  "reviewer_proof_repairs": 0,
+  "new_EIV_independent_votes": 1,
+  "formula_count": 26,
+  "formulas": [
+    {
+      "tag": "EIV1",
+      "main_formula_and_proof_range": [
+        11,
+        19
+      ],
+      "request_group": 1,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Connected positive-edge paths give every G_ab>0; w nonnegative/nonzero gives V>0. Jensen and repeated-label Lebowitz give 0<=delta<=1. Zero weights, repeated marks and a one-site source are retained."
+    },
+    {
+      "tag": "EIV2",
+      "main_formula_and_proof_range": [
+        21,
+        28
+      ],
+      "request_group": 1,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Replica interchange at fixed actual overlap gives equal conditional one-replica squares. H is symmetric, m has mean one and is a density, not the completed selection mass."
+    },
+    {
+      "tag": "EIV3",
+      "main_formula_and_proof_range": [
+        30,
+        41
+      ],
+      "request_group": 1,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Conditional full(q,Omega) fair physical signs give sum W_C^2/V for each replica. Tower yields E[rho|q]=m. Base p2=1-exp(-4J) differs from current augmentation p1=1-exp(-2J); only unselected hidden-mark output has density rho."
+    },
+    {
+      "tag": "EIV4",
+      "main_formula_and_proof_range": [
+        43,
+        52
+      ],
+      "request_group": 2,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "All four ordered labels and coincidences stay in xi and T. GKS gives xi>=1. T is even but need not be pointwise nonnegative; no inverse-kernel PSD is assumed."
+    },
+    {
+      "tag": "EIV5",
+      "main_formula_and_proof_range": [
+        54,
+        60
+      ],
+      "request_group": 2,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Positive original path bound and the triangle inequality give a product of two Gaussian-linear-exponential sums. Both converge for each fixed real R. No uniform R bound is inferred."
+    },
+    {
+      "tag": "EIV6",
+      "main_formula_and_proof_range": [
+        62,
+        71
+      ],
+      "request_group": 2,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Replica independence gives squared original correlations for overlap products. Exact pi tensor pi cancellation yields ET=1 and ET^2=E xi^2; no endpoint-product prior or common-kernel transfer is substituted."
+    },
+    {
+      "tag": "EIV7",
+      "main_formula_and_proof_range": [
+        73,
+        85
+      ],
+      "request_group": 2,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "The old pointwise E[m q_a q_b] identity cancels exactly one G_ab in T. Contracting all original weights gives EM^4/V^2=3-2delta and centered covariance 2(1-delta). E[rho T]=E[mT] by q measurability."
+    },
+    {
+      "tag": "EIV8",
+      "main_formula_and_proof_range": [
+        87,
+        96
+      ],
+      "request_group": 3,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Centered covariance Cauchy gives Var(m)(C-1)>=4(1-delta)^2. Conditional Jensen transfers this lower certificate to upsilon. C=1 forces constant T and delta=1; no quotient is formed there."
+    },
+    {
+      "tag": "EIV9",
+      "main_formula_and_proof_range": [
+        98,
+        103
+      ],
+      "request_group": 3,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Independent replicas give EH^2=2-delta. Conditional H -> rho -> m yields 0<=Var(m)<=upsilon<=1-delta. This does not use an odd-overlap statistic."
+    },
+    {
+      "tag": "EIV10",
+      "main_formula_and_proof_range": [
+        107,
+        121
+      ],
+      "request_group": 4,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "A deterministic possibly nonsymmetric h retains the ordered sums. e_h lies in [0,1]; GKS gives c_h>=0; ET_h^2 contains exactly h_ab h_xy and is bounded by C. The repeated-label covariance upper bound is the old GA17 contraction."
+    },
+    {
+      "tag": "EIV11",
+      "main_formula_and_proof_range": [
+        121,
+        127
+      ],
+      "request_group": 4,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "For A-measurable T_h, tower gives its same covariance with E[m|A]. Cauchy is valid also at zero variance, where c_h=0. An arbitrary four-mark restriction does not automatically represent this squared statistic."
+    },
+    {
+      "tag": "EIV12",
+      "main_formula_and_proof_range": [
+        129,
+        138
+      ],
+      "request_group": 4,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Omitted covariance is bounded by 2[1-varpi(A_L)^2]<=4 varpi(A_L^c). Original IM endpoint Gaussian tails are uniform over real R>=1. The full target and original V are untouched."
+    },
+    {
+      "tag": "EIV13",
+      "main_formula_and_proof_range": [
+        140,
+        146
+      ],
+      "request_group": 4,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Choose one L after delta0 so error<=1-delta0. Then c_A>=1-delta_R>0 for delta_R<=delta0, and Var(T_A)<=C. The observed q window grows proportionally to R and is not the actual terminal pool."
+    },
+    {
+      "tag": "EIV14",
+      "main_formula_and_proof_range": [
+        150,
+        154
+      ],
+      "request_group": 5,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Bubble uses Euclidean ball and original two-point kernel; Q=R^3 B(R)/lambda^2 has the actual Gaussian units."
+    },
+    {
+      "tag": "EIV15",
+      "main_formula_and_proof_range": [
+        156,
+        165
+      ],
+      "request_group": 5,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "GO7 fixed-ratio doubling and the explicit dyadic Gaussian shell sum give weighted-bubble equivalence. IM row bounds give V~R^3 lambda. Cauchy gives Q>=c0 at every real R>=1."
+    },
+    {
+      "tag": "EIV16",
+      "main_formula_and_proof_range": [
+        167,
+        175
+      ],
+      "request_group": 5,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "If |y|2<=n/sqrt(3), then |y|1<=n and MMS implies G(y)>=G(z) for n=|z|infty. Lattice ball counts give G(z)^2<=C B(n)/n^3. Keeping the smaller R/sqrt(3) ball in lambda gives the exterior upper bound; no rotational symmetry."
+    },
+    {
+      "tag": "EIV17",
+      "main_formula_and_proof_range": [
+        177,
+        193
+      ],
+      "request_group": 5,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "The complete positive four-mark sum dominates the stated crossed two-box construction for R>=64; bounded real radii use C>=1 and bounded Q. The lower constant is model-only and requires no H assumption."
+    },
+    {
+      "tag": "EIV18",
+      "main_formula_and_proof_range": [
+        183,
+        193
+      ],
+      "request_group": 5,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "There are c R^6 central choices; x=a+z,y=b+v gives unique tuples. Both original paired displacements exceed R even with floor(4R). Crossed GKS, denominator upper bounds and positive Gaussian weights give R^6 B(R/16)^2/[V^2(lambda/R^3)^2], then c Q^2."
+    },
+    {
+      "tag": "EIV19",
+      "main_formula_and_proof_range": [
+        195,
+        202
+      ],
+      "request_group": 6,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "The product of enlarged ordered cubes contains both (a,b) and (x,y). Each mask factor contributes h_*, retaining h_*^2. e_h^2<=1. Fixed L>=6 centered windows contain the construction. No all-observable or actual-IRM impossibility claim."
+    },
+    {
+      "tag": "EIV20",
+      "main_formula_and_proof_range": [
+        204,
+        215
+      ],
+      "request_group": 7,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Exactly the old IM-H family and one A are used. IM13's original-lattice exponential lower bound applies on that same real family and is never transported to a deleted graph."
+    },
+    {
+      "tag": "EIV21",
+      "main_formula_and_proof_range": [
+        217,
+        231
+      ],
+      "request_group": 7,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "At p=2 exact two-pair cancellation leaves one inverse original correlation product. IM13 produces a linear exponential once per endpoint; Gaussian absorption and deterministic crossed factorization follow. Square completion has z/2 shift and exp(-|z|^2/(8R^2)); shifted lattice Gaussian is O(R^3). All V,lambda,R powers give C_A Q^2."
+    },
+    {
+      "tag": "EIV22",
+      "main_formula_and_proof_range": [
+        233,
+        240
+      ],
+      "request_group": 7,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "The same bound covers U'. xi^2<=3(1+U^2+U'^2), Q>=c0 absorbs the constant, and EIV17 supplies the lower half. This is complete xi^2 under original pi tensor pi, not a capped sector."
+    },
+    {
+      "tag": "EIV23",
+      "main_formula_and_proof_range": [
+        242,
+        257
+      ],
+      "request_group": 7,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Squaring the H envelope and summing shells yields B<=C A^2 lambda^2 R^-3 log(2+R), including the onsite term. Combine the complete cost upper bound and zero-safe projection. For delta=1 the lower bound is zero; otherwise C>1 before division. Window form retains its fixed delta0/L order."
+    },
+    {
+      "tag": "EIV24",
+      "main_formula_and_proof_range": [
+        261,
+        279
+      ],
+      "request_group": 8,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Necessity is the all-real lower cost. If Q<=K on the actual family, inward squared MMS supplies its inner H bound, B>=1 treats z=0, and the exterior bound supplies the outer branch. IM-H holds on the same family with A(K), so EIV22 pays the uniform cost. No universal pointwise upper constant or new selector."
+    },
+    {
+      "tag": "EIV25",
+      "main_formula_and_proof_range": [
+        283,
+        290
+      ],
+      "request_group": 9,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Disintegration is on the genuine completed joint probability, whose unselected q marginal is m mu_q. Thus selected density is m E_Pbar[j|q], bounded by B_R m with mass b_R. Both priors, integers, record, second residual source and randomization remain inside this conditional expectation."
+    },
+    {
+      "tag": "EIV26",
+      "main_formula_and_proof_range": [
+        292,
+        302
+      ],
+      "request_group": 9,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Integrate the same centered test against the selected density. j=1 gives c_h exactly; a cap and positive mass alone do not evaluate the actual selected covariance. No J positivity, adverse selected average, Gaussian-predictor upper bound or reversal of WPV follows."
+    }
+  ],
+  "complete_body_group_count": 15,
+  "complete_body_groups": [
+    {
+      "main_range": [
+        1,
+        8
+      ],
+      "title": "Title, role/status and abstract",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "The complete cost/lower-variance summary and all nonconclusions are consistent with the proved ranges."
+    },
+    {
+      "main_range": [
+        9,
+        41
+      ],
+      "title": "Finite and original-current setup",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Positive denominators, original double prior, physical base and current kernel, unselected marginal, complete record and residual sources all checked."
+    },
+    {
+      "main_range": [
+        42,
+        85
+      ],
+      "title": "Inverse statistic and full covariance",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "All definitions, absolute summability, repeated-label identities and contracted normalization checked."
+    },
+    {
+      "main_range": [
+        86,
+        103
+      ],
+      "title": "Variance certificate",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Both Jensen directions, Cauchy and all zero cases checked."
+    },
+    {
+      "main_range": [
+        104,
+        127
+      ],
+      "title": "Arbitrary pair masks",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Nonsymmetric masks, covariance sign, exact mask product and sigma-field projection checked."
+    },
+    {
+      "main_range": [
+        128,
+        146
+      ],
+      "title": "Macroscopic window",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Full-target endpoint tail, covariance loss, fixed delta0 then L and growing R order checked."
+    },
+    {
+      "main_range": [
+        147,
+        175
+      ],
+      "title": "Spatial preliminaries",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Original bubble/Gaussian comparison, Q floor, MMS directions and discrete norms checked."
+    },
+    {
+      "main_range": [
+        176,
+        193
+      ],
+      "title": "Complete lower cost",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Actual crossed sum, floor/boxes, cardinalities, normalizers and bounded real interval checked."
+    },
+    {
+      "main_range": [
+        194,
+        202
+      ],
+      "title": "Retained mask cost",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Exact enlarged-product condition, fixed L>=6 and restricted class of conclusions checked."
+    },
+    {
+      "main_range": [
+        203,
+        240
+      ],
+      "title": "H upper cost",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Same H lower envelope, direct complete p=2 summation, shifted Gaussian, all constants and ranges checked."
+    },
+    {
+      "main_range": [
+        241,
+        257
+      ],
+      "title": "Logarithmic variance bound",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Onsite/shell contributions, zero branch and macroscopic-window consequence checked."
+    },
+    {
+      "main_range": [
+        258,
+        279
+      ],
+      "title": "Uniform criterion",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Same-family Q-to-H implication, K-dependent constants, old GO/IF credit and unpaid critical hypothesis checked."
+    },
+    {
+      "main_range": [
+        280,
+        302
+      ],
+      "title": "Completed selection boundary",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Actual disintegration and centered response, original xi cap, SUI/SL kernel restrictions and WPV upper-direction context checked."
+    },
+    {
+      "main_range": [
+        303,
+        312
+      ],
+      "title": "Every limit paragraph",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Fixed marks/source before free volume, actual CFK complete-component construction, full Gaussian restoration, conditional contraction, Tonelli and only then all-real R checked."
+    },
+    {
+      "main_range": [
+        313,
+        324
+      ],
+      "title": "Attribution and remaining problem",
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Current selected authorship, old GA/CCS/SUI/GO/IM credit, OV-summary/unread-body distinction, historical BFV/WPV status, inert helpers and OPEN original problem checked."
+    }
+  ],
+  "request_group_count": 10,
+  "requests": [
+    {
+      "request_number": 1,
+      "request_LF": 7,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Finite original law, both priors, full counts, complete base field and distinct current/base augmentation parameters checked in report Section 2."
+    },
+    {
+      "request_number": 2,
+      "request_LF": 9,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "All inverse denominators, fixed-real-R summability, repeated-label overlap moments and original pi tensor pi cancellation checked in report Section 3."
+    },
+    {
+      "request_number": 3,
+      "request_LF": 11,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Exact covariance, two nested Jensen steps, Cauchy and zero-safe branches checked in report Section 3."
+    },
+    {
+      "request_number": 4,
+      "request_LF": 13,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "All masks and original endpoint tails, full target, deterministic L choice and observable sigma-field checked in report Section 4."
+    },
+    {
+      "request_number": 5,
+      "request_LF": 15,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Old spatial inputs, both MMS directions, exact discrete two-box sum and bounded real interval checked in report Section 5."
+    },
+    {
+      "request_number": 6,
+      "request_LF": 17,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Precise enlarged product, mask factors, mean-square subtraction and limited test-family interpretation checked in report Section 6."
+    },
+    {
+      "request_number": 7,
+      "request_LF": 19,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Same-H input, IM13 proof scope, direct p=2 mechanism, four Gaussian factors and all units checked in report Section 7."
+    },
+    {
+      "request_number": 8,
+      "request_LF": 21,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Both directions on the very same family, onsite/exterior branches and constant dependence checked in report Section 8."
+    },
+    {
+      "request_number": 9,
+      "request_LF": 23,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Full selected joint density, unchanged actual j and unpaid native response/optimal-predictor bounds checked in report Section 9."
+    },
+    {
+      "request_number": 10,
+      "request_LF": 25,
+      "verdict": "PASS within stated scope",
+      "analytical_check": "Every remaining main paragraph, complete source/role/execution companions, actual source identities and limiting order checked in report Section 10 and the source/execution records."
+    }
+  ],
+  "unnumbered_proofs_included": true,
+  "all_scope_nonconclusions_included": true,
+  "candidate_changed": false,
+  "received_helper_or_math_execution": 0,
+  "original_problem": "OPEN"
+}

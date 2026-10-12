@@ -1,0 +1,34 @@
+{
+  "kind": "Root EIV review intake metadata display recovery",
+  "actor": "/root",
+  "events": [
+    {
+      "phase": "root EIV review reception",
+      "kind": "inner source metadata display clipping",
+      "range": "source records1–28 plus headers",
+      "original_tokens": 5791,
+      "budget": 4400,
+      "recovered": "All headers and records1–14 then15–28 fully displayed separately, excluding repeated identity fields."
+    },
+    {
+      "phase": "root EIV review reception",
+      "kind": "inner source metadata display clipping",
+      "range": "source records29–55",
+      "original_tokens": 5062,
+      "budget": 4400,
+      "recovered": "Records29–38 and43–55 fully visible initially; records39–42 fully displayed with identities separately."
+    },
+    {
+      "phase": "root EIV review reception",
+      "kind": "combined outer metadata display clipping",
+      "original_tokens": 10652,
+      "budget": 10000,
+      "removed_tokens": 652,
+      "recovered": "Affected first source metadata region also fully reread in records1–14/15–28 recovery. Own WPV helper text was completely visible before the outer clipped source region."
+    }
+  ],
+  "all_intended_55_nonidentity_source_fields_and_headers_actually_read_after_recovery": true,
+  "math_prose_and_full_formula_coverage_clipped": false,
+  "root_received_helper_execution_import_source": 0,
+  "old_frozen_objects_modified": false
+}

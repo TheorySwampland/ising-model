@@ -1,0 +1,110 @@
+{
+  "kind": "Actual subsequent WPV receipt-only publication observation",
+  "actor": "/root",
+  "observed_utc": "2026-10-12T09:00:02.163Z",
+  "research_commit": "38eb9b516504f728304bdc27e250f000155185bd",
+  "receipt_commit": "134df443beb7a831987d796dabe98ebcb7ec9dc6",
+  "receipt_parent": "3ae914283f6720581d07a0b283e8fe022e4ff2f6",
+  "root": "22711b6461e243e16da4d58458905d7ed471a0d0",
+  "research": "582afa84755121095ee83fd7b45d5d6ca67ea0f4",
+  "own": "095f7a4a7ab8b5c177d0f4d6baadbe830402af2b",
+  "receipt_identity": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/wpv-publication-receipt.json",
+    "bytes": 173240,
+    "LF": 3434,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "5d4ab98d9af1ddf05ab2bcb02acc470ec85a93ebdf4554446b56fdb409340df4",
+    "git_blob": "6008feacb6a52dc790d8ba70da0569d43c8f9d0d",
+    "readback_records": 150,
+    "differences": 0
+  },
+  "CAS": {
+    "expected_parent": "3ae914283f6720581d07a0b283e8fe022e4ff2f6",
+    "force": false,
+    "success": true
+  },
+  "actual_ref": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main",
+    "object": {
+      "sha": "134df443beb7a831987d796dabe98ebcb7ec9dc6",
+      "type": "commit",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/134df443beb7a831987d796dabe98ebcb7ec9dc6"
+    }
+  },
+  "actual_commit": {
+    "sha": "134df443beb7a831987d796dabe98ebcb7ec9dc6",
+    "node_id": "C_kwDOUxwH_toAKDEzNGRmNDQzYmViN2E4MzE5ODdkNzk2ZGFiZTk4ZWJjYjdlYzlkYzY",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/134df443beb7a831987d796dabe98ebcb7ec9dc6",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/134df443beb7a831987d796dabe98ebcb7ec9dc6",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T08:59:38Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T08:59:38Z"
+    },
+    "tree": {
+      "sha": "22711b6461e243e16da4d58458905d7ed471a0d0",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/22711b6461e243e16da4d58458905d7ed471a0d0"
+    },
+    "message": "research(ising-3.3.3): record complete WPV publication verification\n\nRecord the actual expected-parent publication, preserved concurrent units and all 150 fixed-commit UTF-8 readbacks, including the recovered initial README validation failure. Keep the original mathematical status and every other repository path unchanged.",
+    "parents": [
+      {
+        "sha": "3ae914283f6720581d07a0b283e8fe022e4ff2f6",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/3ae914283f6720581d07a0b283e8fe022e4ff2f6",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/3ae914283f6720581d07a0b283e8fe022e4ff2f6"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "tree_audit": {
+    "parent": "3ae914283f6720581d07a0b283e8fe022e4ff2f6",
+    "root": "22711b6461e243e16da4d58458905d7ed471a0d0",
+    "research": "582afa84755121095ee83fd7b45d5d6ca67ea0f4",
+    "own": "095f7a4a7ab8b5c177d0f4d6baadbe830402af2b",
+    "declared_new_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/publication-receipt.json",
+    "changed_owned_leaves": 1,
+    "new_owned_leaves": 11882,
+    "other_own_leaves_preserved": 11881,
+    "peer_units_preserved": 13,
+    "root_other_preserved": 6,
+    "shared_research_preserved": true,
+    "all_differences": 0,
+    "new_parent_owned_unchanged": true,
+    "new_own_identical_to_complete_receipt_frame_verification": true
+  },
+  "full_UTF8_readback": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/publication-receipt.json",
+    "ref": "134df443beb7a831987d796dabe98ebcb7ec9dc6",
+    "sha": "6008feacb6a52dc790d8ba70da0569d43c8f9d0d",
+    "bytes": 173240,
+    "full_utf8_body_equal": true,
+    "all_differences": 0
+  },
+  "parent_advance_events": [
+    {
+      "phase": "receipt immediate pre-CAS parent guard",
+      "previous_parent": "710625ad3c58d003bae6bc8ba478f8ea98b748f4",
+      "new_parent": "3ae914283f6720581d07a0b283e8fe022e4ff2f6",
+      "unpublished_commit": "2124cca37179b9ef45edc6f66b0abd316a1df794",
+      "unpublished_root": "d89e9dcbcbab29e6b5fb6bc48e837ebbf93969cf",
+      "outcome": "No CAS attempted; preserve newest parent and reconstruct same one-file receipt addition."
+    }
+  ],
+  "receipt_publication_errors": [],
+  "original_problem": "OPEN",
+  "old_backend_fully_stopped": "UNKNOWN",
+  "all_frozen_intake_objects_unchanged": true
+}
