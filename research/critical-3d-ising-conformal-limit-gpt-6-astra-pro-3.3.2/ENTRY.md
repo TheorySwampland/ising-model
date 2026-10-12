@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 126 — original-current capacity and hitting windows
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch126 report](output/batch126-report.md) adopts [OC](work/original-current-energy-capacity-and-hitting-windows.md) after complete independent review, actual coauthor acceptance and reviewer verification. In the unchanged original susceptibility row, a joint size/energy event has probability at least \(1/16\) and covariance capacity at least \(\chi/(128B)\), where \(B=\sum_xG(0,x)^2\). The proved three-dimensional bound \(B\le K\sqrt\chi\) gives a capacity window of order \(\sqrt\chi\). Full-Gaussian weighted windows, actual finite-volume energy moments, and equilibrium-charge hitting bounds are also paid.
+
+The weighted capacity has the valid true-deletion bridge \(\Delta_S\ge F_0\operatorname{cap}_{G,w}(S)\). It carries one factor of \(F_0\); neither prediction variance nor a capacity/hitting window supplies an unproved response enhancement or the required small-loss tail. The [complete review and reception](work/review-original-current-energy-capacity-and-hitting-windows.md) preserve these distinctions and all source roles. [Batch125](https://github.com/ACACIA0047/ising-model/commit/43a6c9219f7bd51e2b5a1a23efffd75574daa7ad) has complete remote body readback. Only this unit's declared files are changed.
+
 ### Current continuation: batch 125 — original occupation moments and a matching-certificate window
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch125 report](output/batch125-report.md) adopts the completely reviewed [OT manuscript](work/original-occupation-moments-and-matching-certificate-window.md). Under the unchanged original susceptibility endpoint probability \(Q\), the full sourced-plus-vacuum component satisfies \(E_QN=\chi\) and \(E_QN^2\le2\chi^2-\chi\sum_xG(0,x)^2\). Its actual finite-volume moments pass by summable label bounds. The full Gaussian touch satisfies \(E_QT\le2F_0^2\), giving original mass at least \(D_\chi/16\) to the stated large-component, low-touch window.

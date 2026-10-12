@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 125 — actual occupation moments in the original current row
+## Latest research batch: 126 — energy, capacity and hitting in the original current measure
+
+The [batch126 report](output/batch126-report.md) adopts the fully reviewed [OC manuscript](work/original-current-energy-capacity-and-hitting-windows.md). Complete sourced-plus-vacuum components keep the physical root, all positive even counts, the susceptibility endpoint prior and total mass \(D_\chi=\chi/\lambda\). Actual finite-volume energy moments converge. Nonnegative equilibrium charges give unweighted and full-Gaussian capacity windows of positive original mass, translated-current hitting estimates, and a two-component intersection bound with its explicit vacuum contribution.
+
+The true loss obeys \(\Delta_S\ge F_0\sum_{x\in S}w_x^2\ge F_0\operatorname{cap}_{G,w}(S)\). The manuscript proves the fixed-hole boundary-density identity and the exact prediction-variance decomposition, including examples that prevent replacing the true loss by prediction variance or treating the covariance kernel as automatically Markovian. These are finite analytic restrictions, not counterexamples to the original Ising scaling limit. Capacity amplification, sufficient scale normalization and the original inverse-loss tail remain unpaid; the original non-Gaussian conformal target remains open. The [full review and actual reception](work/review-original-current-energy-capacity-and-hitting-windows.md) preserve the accepted proof and source boundaries. [Batch125](https://github.com/ACACIA0047/ising-model/commit/43a6c9219f7bd51e2b5a1a23efffd75574daa7ad) has complete remote readback.
+
+## Previous research batch: 125 — actual occupation moments in the original current row
 
 The [batch125 report](output/batch125-report.md) adopts [OT](work/original-occupation-moments-and-matching-certificate-window.md) after full independent review, actual sole-author acceptance and the reviewer's actual reception verification. All repeated marked labels, positive even current counts, the physical root, the original endpoint mass \(\chi/\lambda\), and the full Gaussian are retained. The one/two-visit identities preserve the vacuum subtraction and pay actual first and second occupation moments, including their finite-volume limit. A joint event of original mass at least \(D_\chi/16\) has \(N\ge\chi/2\) and the stated small touch cost, so the earlier matching-dilution comparison now has one proved event window.
 
