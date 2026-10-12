@@ -4,11 +4,47 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十七批把原 Gram 平方质量一致可积写成精确投影尾条件，给出原第四分量矩向原第三 Gram 矩的有限转移，并用保留全部对角的原适配 Curie–Weiss 家族证明相应充分源比不能自动统一有界。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十八批支付一族原 canonical Curie–Weiss 一次 Gram law 的真实指数矩，明确原三维 native 计数点对与物理 marks 的联合律障碍，并证明同一实际输出的切口相互作用费用。
 
-同批证明原 native 短程能量的逐样本空间界与更高矩费用，以及任意有限简单环、全部原观察率的环长一致实际 Gram 正时间界。原 native 一阶尺度无关常数、原三维 Gram 边界费用、完整 moving 第四张量与固定正原 spin 第四振幅仍有缺口。
+原 native 一阶尺度无关常数、一般原三维 Gram 正时间与 moving 第四张量、固定正原 spin 第四振幅仍有缺口。固定纯幂、全部正实 mesh 唯一同一非 Gaussian 场、全部实 Schwartz 混合矩、完整 scalar OS／聚类、光滑分离核及有限像 Möbius／SCT 保持原要求与 OPEN 状态。
 
-固定纯幂、全部实网格唯一非 Gaussian 场、全部实 Schwartz 混合矩、同一场完整 OS／聚类、分离核光滑性和 Möbius／SCT 协变保持原要求与 OPEN 状态。第二十六批及更早结果按原假设继续有效。
+## 第二十八批：原 Gram 指数矩、计数点对法则与切口费用
+
+**CGE、NCP、CIG 均已完成指定非作者、非盲完整审查与实际数学作者全文接收；三条最终主稿各一张完整 PASS，0 必改、0 未解决 blocker、冻结后0候选数学修补。** 本报告的采用阅读不增加票数。
+
+**CGE。** 完整原 source、canonical rates、sourced-plus-vacuum 分量、一次 Gram 权与所有有序重复标签均保留。每个固定 \(0<\beta<1\)，原 \(W=(|C|+|D|)/\chi_N\) 满足
+\[
+ \lim_{N\to\infty}E_{\Pi_0}e^{\lambda W}
+ =\left(\frac{(1-\beta)e^{\lambda(1-\beta)}}
+ {1-\beta e^{\lambda(1-\beta)}}\right)^2\le(1-\lambda)^{-2},
+ \quad0\le\lambda<1 .
+\]
+先于样本确定性选 \(\beta_m=1-1/m\)、递增有限 \(N_m\)，可同时得到
+\[
+ \sup_mE_{\Pi_0}e^{W_m/2}\le5,\quad
+ W_m\Rightarrow\operatorname{Gamma}(2,1),\quad EW_m^3\to24,\quad
+ \mathfrak R_m\ge62m\to\infty .
+\]
+原平方尾对 \(L\ge4\) 至多 \(5L^2e^{-L/2}\)。旧 GMR 充分费用发散不等于真实 Gram 矩失控；这不是全部 \(N,\beta\) 或原三维模型的统一定理。
+
+**NCP。** 在同一原 native odd 分量和 NE7 事件上，均匀计数点对精确表示原随机 \(N^{-2}\) 能量，但它不服从物理 marks 的条件法。保留完整奇边记录时两联合 law 的 TV 沿全部实尺度趋一，原事件上重叠至多 \(C\ell_R^{-2}\)。拒绝非法非对角提案给 \(2N^{-2}Q_R\) 的未归一化偏置。原事件内真实诱导路径进一步给遗忘奇边后的非绝对连续性，以及反方向最优 \(R^6\) pair／\(R^3\) root 密度费用；其稀有概率只判定支持，未证明原能量均值发散。单根非对角密度 \(N/2\) 只在合法奇端点成立，内部根为零。原 NE7 一阶常数仍未付。
+
+**CIG。** 对固定 \(C\)，令 \(b_C(v)\) 为跨切口边耦合在两个端点的和，\(K_C=b_C^{\mathsf T}G_0QG_0b_C\)。在原 full actual 输出和一次 \(\Pi_0\) 下，
+\[
+ E_{P_t}R_C^p\le e^{p(p-1)tK_C/2},\qquad
+ \mathcal L(t)\le E_{\Pi_0}e^{3t(K_C+K_D)} .
+\]
+新费用尚未一般支付。旧 CBG 边界平方指数费用在固定耦合、全正 Gaussian、各自有限原比例率的三维自由盒族中，每个固定 \(t>0\) 发散；这不是实际 \(\mathcal L\) 发散，也不把有限 \(\lambda_L\) 当原无限 \(\lambda_R\)。
+
+- [完整报告](output/batch-28.md)、[精确来源与实际读域](input/source-28.json)。
+- [CGE 主稿](work/curie-weiss-original-gram-mass-exponential-bound.md)、[完整审票](work/curie-weiss-original-gram-mass-exponential-bound-review.md)、[实际作者接收](work/curie-weiss-original-gram-mass-exponential-bound-acceptance.md)。
+- [NCP 主稿](work/native-counting-pair-law-obstruction.md)、[完整审票](work/native-counting-pair-law-obstruction-review.md)、[实际作者接收](work/native-counting-pair-law-obstruction-acceptance.md)。
+- [CIG 主稿](work/cut-interaction-actual-gram-fee.md)、[完整审票](work/cut-interaction-actual-gram-fee-review.md)、[实际作者接收](work/cut-interaction-actual-gram-fee-acceptance.md)。
+- [有界导航记录](input/batch28-root-navigation-scope.json)、[第二十七批实际发表收据](input/batch27-publication-receipt.json)、[已发论坛正文](input/forum-batch27.md)、[论坛回读收据](input/forum-batch27-receipt.json)。
+
+下列第二十七批及更早历史保持原字节。
+
+
 
 ## 第二十七批：原 Gram 转移、native 空间矩与所有有限环
 
