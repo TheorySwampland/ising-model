@@ -1,14 +1,15 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1458 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1466 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (316)
+## Derivation and working note (318)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
+* [work/actual-boundary-pairs-near-the-raw-root.md](work/actual-boundary-pairs-near-the-raw-root.md)
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-real-native-capacity-and-ns-stop.md](work/all-real-native-capacity-and-ns-stop.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
@@ -247,6 +248,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/overlap-operator-tangent.md](work/overlap-operator-tangent.md)
 * [work/overlap-product-deletion-transport.md](work/overlap-product-deletion-transport.md)
 * [work/overlapping-cycle-obstructions.md](work/overlapping-cycle-obstructions.md)
+* [work/p65-boundary-remainder-and-attachment-recovery.md](work/p65-boundary-remainder-and-attachment-recovery.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -756,7 +758,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (162)
+## Proof review (163)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -880,6 +882,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p62-original-pool-optimal-prediction.md](work/review-p62-original-pool-optimal-prediction.md)
 * [work/review-p63-selected-physical-anti-concentration.md](work/review-p63-selected-physical-anti-concentration.md)
 * [work/review-p64-prediction-at-weak-observation-strength.md](work/review-p64-prediction-at-weak-observation-strength.md)
+* [work/review-p65-actual-boundary-pairs-near-the-raw-root.md](work/review-p65-actual-boundary-pairs-near-the-raw-root.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -961,7 +964,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (249)
+## Result and check report (251)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1005,6 +1008,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md](output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md)
 * [output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.json](output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.json)
 * [output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.md](output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.md)
+* [output/continuation-p65-actual-boundary-pairs-near-the-raw-root-2026-10-12.json](output/continuation-p65-actual-boundary-pairs-near-the-raw-root-2026-10-12.json)
+* [output/continuation-p65-actual-boundary-pairs-near-the-raw-root-2026-10-12.md](output/continuation-p65-actual-boundary-pairs-near-the-raw-root-2026-10-12.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1213,9 +1218,11 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (275)
+## Source record (278)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
+* [input/sources/actual-boundary-pairs-near-the-raw-root-adoption.json](input/sources/actual-boundary-pairs-near-the-raw-root-adoption.json)
+* [input/sources/actual-boundary-pairs-near-the-raw-root.json](input/sources/actual-boundary-pairs-near-the-raw-root.json)
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-real-native-capacity-and-ns-stop.json](input/sources/all-real-native-capacity-and-ns-stop.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
@@ -1426,6 +1433,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p50-through-allocation-and-signed-gap.json](input/sources/p50-through-allocation-and-signed-gap.json)
 * [input/sources/p51-path-retention-and-projected-attachment.json](input/sources/p51-path-retention-and-projected-attachment.json)
 * [input/sources/p64-route-reassessment.json](input/sources/p64-route-reassessment.json)
+* [input/sources/p65-boundary-remainder-and-attachment-recovery.json](input/sources/p65-boundary-remainder-and-attachment-recovery.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)
