@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 123 — matching dilution under the actual vacuum law
+## Latest research batch: 124 — a positive spectral comparison for actual Ising deletions
+
+The [batch124 report](output/batch124-report.md) adopts [CK](work/clock-spectrum-and-square-root-defect-deletion-bound.md) after full independent review, actual author acceptance, reviewer verification and root reception. The positive measure \((4/\pi)\log(\Phi_1/\Phi_0)\,dv/v^3\) has exact lost-variance mass. It gives the ordered estimate \(K_1-K_0\le\sqrt{12\pi}\sqrt{K_1}\Delta\) and, by actual path integration, \(\sqrt{K_1}-\sqrt{K_0}\le\sqrt{3\pi}\Delta\). The source-only sharp constant \(\sqrt2\) cannot be imported into general coupling changes; an exact two-spin example forces a constant at least2.
+
+The complete true-denominator Laplace-ratio refinement remains a lower bound. The original full Gaussian, same strictly subcritical temperature, critical variance normalization, full sourced-plus-vacuum component and mass \(\chi/\lambda_R\) are unchanged. The [full review and reception](work/review-clock-spectrum-and-square-root-defect-deletion-bound.md) and exact source map preserve every actual role and reading boundary. [Batch123](https://github.com/ACACIA0047/ising-model/commit/462b7549abcd3e884526f2bce83735e16363dd64) is published and fully read back. The original non-Gaussian conformal-limit target remains OPEN.
+
+## Previous research batch: 123 — matching dilution under the actual vacuum law
 
 The [batch123 report](output/batch123-report.md) adopts [MD](work/matching-cost-dilution-upper-bound.md), following its complete independent report, actual coauthor acceptance and actual reviewer verification. A reciprocal odd-mark estimate, conditional plaquette switching, and the component's active boundary yield \(M_C\le K_\beta\|f\|_1^2/(1+|C|^{2/3})\). Every odd deleted-FK cluster is counted, including zero source mass. The constants are uniform on compact positive-temperature intervals; finite boxes must contain the stated neighbourhood of the complete hole.
 

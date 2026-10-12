@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 124 — exact lost-variance spectrum and fourth-defect retention
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch124 report](output/batch124-report.md) adopts the complete reviewed [CK theorem](work/clock-spectrum-and-square-root-defect-deletion-bound.md). Genuine ordered ferromagnetic models admit a positive clock comparison measure of exact mass \(\Delta=V_1-V_0\). Its two complementary kernels represent the normalized Laplace gap and the Gaussian-deficit gap. Along an actual ordered coupling/source path, \(\sqrt{K_1}-\sqrt{K_0}\le\sqrt{3\pi}\,\Delta\).
+
+The true-hole comparison and its quantitative squared-Laplace-ratio lower bound pass through fixed summable-source free limits. On the literal original current row, \(\sqrt\epsilon-\sqrt{\epsilon_C}\le\sqrt{3\pi/2}\,r_C\), with every original normalizer and mass \(\chi/\lambda_R\) retained. These pointwise positive-moment statements do not pay the inverse-loss tail or positive Binder floor. [Batch123](https://github.com/ACACIA0047/ising-model/commit/462b7549abcd3e884526f2bce83735e16363dd64) has complete remote readback. Only this unit's declared files are changed.
+
 ### Current continuation: batch 123 — reciprocal matching cost and component size
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch123 report](output/batch123-report.md) adopts the completely reviewed [MD estimate](work/matching-cost-dilution-upper-bound.md). For the actual vacuum parity and freshly sampled deleted FK model, the matching correction satisfies \(M_C(f)\le K_\beta\|f\|_1^2/(1+|B(C)|)\le K_\beta\|f\|_1^2/(1+|C|^{2/3})\). Conditional unit-plaquette switching supplies the original vacuum parity count; finite-hole and original strict-subcritical current limits are proved with their boundary conditions.
