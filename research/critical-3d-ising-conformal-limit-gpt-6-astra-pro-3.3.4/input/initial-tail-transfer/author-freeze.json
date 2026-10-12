@@ -1,0 +1,292 @@
+{
+  "schema": "ising-3.3.4-ICT-author-freeze-v1",
+  "unit": "Ising 3.3.4",
+  "candidate": "Initial crossed-pair tails and attachment-density transfer",
+  "version": "ICT-v1",
+  "status": "AUTHOR_FROZEN_PENDING_NONCONTRIBUTOR_REVIEW",
+  "original_problem": "OPEN",
+  "new_proof_contributors": [
+    "/root",
+    "/root/explore_activation"
+  ],
+  "independent_ICT_review_votes_at_freeze": 0,
+  "author_stage_started_at_utc": "2026-10-12 04:46:18 UTC",
+  "first_complete_main_write_interval_utc": [
+    "2026-10-12 05:02:04 UTC",
+    "2026-10-12 05:02:05 UTC"
+  ],
+  "final_main_full_self_read_completed_by_utc": "2026-10-12 05:11:41 UTC",
+  "final_source_ledger_full_self_read_completed_by_utc": "2026-10-12 05:11:55 UTC",
+  "final_source_identity_recheck_completed_by_utc": "2026-10-12 05:12:37 UTC",
+  "frozen_at_utc": "2026-10-12 05:13:05 UTC",
+  "proof_subjects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/initial-crossed-pair-tails-and-attachment-transfer.md",
+      "identity": {
+        "bytes": 26244,
+        "LF": 427,
+        "CR": 0,
+        "git_blob": "c4555b7a576a1079f672990494362f8356e9bd37",
+        "sha256": "9ac1c4e5de2991d9478a319a77b5ef568fca1561f66c9d2b4a7929fa73657351"
+      }
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/initial-crossed-pair-tails-and-attachment-transfer-source-ledger.md",
+      "identity": {
+        "bytes": 38894,
+        "LF": 203,
+        "CR": 0,
+        "git_blob": "92f322586a7f66a5a637fe25152a90c5bce7d29c",
+        "sha256": "c97c32be738e644e2b7238f8d913b713e19d50fbd826f15cd0f58746597ed884"
+      }
+    }
+  ],
+  "auxiliary_metadata": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/initial-crossed-pair-tails-and-attachment-transfer-source-records.json",
+      "identity": {
+        "bytes": 42148,
+        "LF": 741,
+        "CR": 0,
+        "git_blob": "3aabb88583a06b85269b2793f1334143376773b4",
+        "sha256": "ea2b14a7b951c534cdb655f466d623627de8d45188b87968cb0f751cd1dc8d27"
+      },
+      "role": "self-written text/acquisition/byte metadata, not a mathematical proof or an independent verdict"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/source-acquisition-spec.json",
+      "identity": {
+        "bytes": 9665,
+        "LF": 159,
+        "CR": 0,
+        "git_blob": "c3be67eba5e85b137144c07c542f6563131790bc",
+        "sha256": "a3930638c15f4b78890239ad6d26b9adc0fb8a45d4e93849f2ee991d4e5239fa"
+      },
+      "role": "self-written text/acquisition/byte metadata, not a mathematical proof or an independent verdict"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/source-identities.json",
+      "identity": {
+        "bytes": 16324,
+        "LF": 377,
+        "CR": 0,
+        "git_blob": "0233827e165f3ceb0840a516dfa7ca223aeb4f36",
+        "sha256": "0b82666d3712b17f739d0822c84e172ef36f94f78efb5ff2002e1afcf4066e58"
+      },
+      "role": "self-written text/acquisition/byte metadata, not a mathematical proof or an independent verdict"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/additional-source-identities.json",
+      "identity": {
+        "bytes": 5706,
+        "LF": 140,
+        "CR": 0,
+        "git_blob": "e346307591f15c99cbcda9b92ad1e87dbc2c3af3",
+        "sha256": "3cc698c94b9c139d4e2c47d16c4d1441a90ad20913b534e0a5a4e8c7fb145078"
+      },
+      "role": "self-written text/acquisition/byte metadata, not a mathematical proof or an independent verdict"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/canonical-review-subject-binding.json",
+      "identity": {
+        "bytes": 885,
+        "LF": 32,
+        "CR": 0,
+        "git_blob": "b51000cda3c472c511515907f8a0b2ced72875f0",
+        "sha256": "d0a7599b0c4230062c3dfbcd4fc57d566f98628683eab4cbd564989d1960a1ce"
+      },
+      "role": "self-written text/acquisition/byte metadata, not a mathematical proof or an independent verdict"
+    }
+  ],
+  "source_boundary": {
+    "fresh_immutable_ref_for_first_13_objects": "a5744e7b90d11f8c6264ebe5dc76ca064a8a2bc5",
+    "late_MGC_report_only_ref": "40fb5e264b34821eef1c6ff3fc630fa392466b93",
+    "retained_source_ref": "daa9de820bce9fc90b2a2e055a5bd7ec77c19199",
+    "fresh_remote_source_object_count": 14,
+    "fresh_remote_source_total_LF": 3092,
+    "current_main_full_tree_audit_by_this_author": false,
+    "mathematical_program_executions": 0,
+    "received_helper_executions": 0,
+    "received_helper_body_reads": 0,
+    "connector_source_fetch_failures": 0,
+    "source_identity_mismatches": 0
+  },
+  "source_identity_rechecks": {
+    "count": 37,
+    "all_unchanged": true,
+    "objects": [
+      {
+        "name": "peer3310-batch15.md",
+        "unchanged": true
+      },
+      {
+        "name": "initial-gaussian-likelihood-moments-on-positive-density-scales.md",
+        "unchanged": true
+      },
+      {
+        "name": "review-initial-gaussian-likelihood-moments-on-positive-density-scales.md",
+        "unchanged": true
+      },
+      {
+        "name": "initial-source-feasibility-and-history-boundary.md",
+        "unchanged": true
+      },
+      {
+        "name": "review-initial-source-feasibility-and-history-boundary.md",
+        "unchanged": true
+      },
+      {
+        "name": "SG.md",
+        "unchanged": true
+      },
+      {
+        "name": "SG-review.md",
+        "unchanged": true
+      },
+      {
+        "name": "SL.md",
+        "unchanged": true
+      },
+      {
+        "name": "SL-review.md",
+        "unchanged": true
+      },
+      {
+        "name": "IGM.md",
+        "unchanged": true
+      },
+      {
+        "name": "IGM-review.md",
+        "unchanged": true
+      },
+      {
+        "name": "IGL.md",
+        "unchanged": true
+      },
+      {
+        "name": "IGL-review.md",
+        "unchanged": true
+      },
+      {
+        "name": "LC",
+        "unchanged": true
+      },
+      {
+        "name": "LC-review",
+        "unchanged": true
+      },
+      {
+        "name": "AGO",
+        "unchanged": true
+      },
+      {
+        "name": "AGO-ledger",
+        "unchanged": true
+      },
+      {
+        "name": "AGO-review",
+        "unchanged": true
+      },
+      {
+        "name": "AGO-review-sources",
+        "unchanged": true
+      },
+      {
+        "name": "AD2",
+        "unchanged": true
+      },
+      {
+        "name": "AD2-ledger",
+        "unchanged": true
+      },
+      {
+        "name": "AD2-freeze",
+        "unchanged": true
+      },
+      {
+        "name": "MCE",
+        "unchanged": true
+      },
+      {
+        "name": "MCE-review",
+        "unchanged": true
+      },
+      {
+        "name": "CCL",
+        "unchanged": true
+      },
+      {
+        "name": "CCL-review",
+        "unchanged": true
+      },
+      {
+        "name": "AEV",
+        "unchanged": true
+      },
+      {
+        "name": "AEV-review",
+        "unchanged": true
+      },
+      {
+        "name": "AD2-review",
+        "unchanged": true
+      },
+      {
+        "name": "AD2-review-sources",
+        "unchanged": true
+      },
+      {
+        "name": "AD2-review-freeze",
+        "unchanged": true
+      },
+      {
+        "name": "AGO-review-freeze",
+        "unchanged": true
+      },
+      {
+        "name": "CMS",
+        "unchanged": true
+      },
+      {
+        "name": "CMS-review",
+        "unchanged": true
+      },
+      {
+        "name": "AGENTS",
+        "unchanged": true
+      },
+      {
+        "name": "problem",
+        "unchanged": true
+      },
+      {
+        "name": "MGC-report",
+        "unchanged": true
+      }
+    ]
+  },
+  "preserved_adopted_dispositions": {
+    "AGO": {
+      "main_git_blob": "c8d12faf593679a356f3433978612c2fe481df3c",
+      "review_git_blob": "a6a6a1720c1fea0389d523d303932912f6d6f23d",
+      "review_frozen_at_utc": "2026-10-12 04:36:11 UTC",
+      "role": "this same agent's earlier separate nonauthor review; not a new ICT vote"
+    },
+    "AD2": {
+      "main_git_blob": "1ba8d33782aa4eff3b30ef1267d35fb52328c56f",
+      "review_git_blob": "fbeb83e16da84ed4801829473f532dfc41d96145",
+      "review_frozen_at_utc": "2026-10-12 04:51:29 UTC",
+      "role": "complete final noncontributor review freshly read; not an ICT vote"
+    },
+    "SUI_GRC": "Exact canonical-prefix/raw-reviewed-main bindings are recorded in the fully read source ledger and bound metadata; their old moment theorem is credited."
+  },
+  "scope_to_review": "Whole 427-LF author main, all 40 numbered formulas and intervening proofs, full 203-LF source ledger, matching original-law/selected-scale/normalization/source-review contracts; no preselected PASS.",
+  "remaining_open_interfaces": [
+    "Uniform original crossed-ratio small-value control and initial xi UI over all real scales",
+    "Original-source denominator moment D_epsilon uniformly over all real scales",
+    "Actual kappa_f growth, whole-space finite cost, selected mass and sufficient certificate balances",
+    "Large-pool response tail for this density, positive native/IRM response and original physical remainder domination",
+    "The original fixed-power full-real-mesh non-Gaussian conformal scaling-limit problem"
+  ],
+  "publication": "No remote mutation by this author. Root may publish only after its actual review and receipt process; future outcomes are not pre-recorded."
+}

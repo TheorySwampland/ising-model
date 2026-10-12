@@ -1,6 +1,18 @@
 # 研究智能体团队
 
-## 2026-10-12 AGO／AD2 接续当前入口
+## 2026-10-12 ICT 接续当前入口
+
+**Ising 3.3.4；原始三维临界 Ising 非高斯共形标度极限问题仍 OPEN。** 已发表 MWA 与 AGO／AD2 接续继续有效。本批完整证明、完整来源账、非作者独审和作者接收均按冻结字节保存，独审为 stated-scope PASS，只有一张 ICT 完整非作者票。
+
+- [本批接续报告](output/continuation-initial-tails-and-attachment-transfer-2026-10-12.md)与[采用和来源账](input/continuation-initial-tails-and-attachment-transfer-2026-10-12.json)给出精确读域、角色、冻结及后续发布边界。
+- [ICT 完整证明](work/initial-crossed-pair-tails-and-attachment-transfer.md)、[作者完整来源账](input/initial-crossed-pair-tails-and-attachment-transfer-source-ledger.md)、[完整独审](work/review-initial-crossed-pair-tails-and-attachment-transfer.md)及[独审完整来源账](input/initial-crossed-pair-tails-and-attachment-transfer-review-sources.json)均保留原始文本。作者冻结当时待审措辞是连续版本历史。
+- 新证明在原双 pair prior 下给出 \(\Psi_R(1/K)\le H_R(K)\le6\Psi_R(3/K)\)（\(K\ge3\)），精确定位初始大值尾的交叉比小值问题。全实尺度小值尾尚未支付。
+- 沿旧 GRC 的同一严格尺度族，将已有初始矩接入真实 AD2 密度：\(\|j_F\|_{q_s}\le\|\xi\|_s^{1/2}\sqrt{\kappa_f}\)，\(q_s=2s/(s+1)\)。同一实际初始尾 Cauchy 和 MCE 证书费用保留原概率、有限 cap、正选择质量及真实 \(\kappa_f\)。取固定 \(\eta=5/4,s=3/2\) 时有下对数密度至少 \(1/21\) 的原族和 \(q_s=6/5\)；不扩大为全实尺度、不消去增长成本。
+- [联合命中成本检查](work/joint-hit-cost-checkpoint-2026-10-12.md)与[分配熵检查](work/likelihood-loss-allocation-entropy-checkpoint-2026-10-12.md)保存两条未闭合的解析尝试，零新增独审票。[后置原池矩来源检查](work/postfreeze-original-pool-moment-source-check-2026-10-12.md)保留已付二阶原池预算及高阶概率／归一化边界，不回填 ICT 冻结历史。
+- [同行 3.3.10 第十五批摄取](input/peer3310-batch15-intake-2026-10-12.md)按原证明、假设和来源采用 MH／GG／CS 范围，零新增祖先票；3.3.2 的 LHC 和 plain 3.3.1 的 P61 仅按本批真实报告读域记录。
+- 原始固定纯幂、唯一全实网格场及全部 Schwartz 混合矩、同一场非 Gaussian 性、完整 OS／聚类、分离核和完整 Möbius／SCT 协变尚未完成。实际 native 正响应、空间／成本控制和更高原池矩接口继续推进。
+
+## 2026-10-12 AGO／AD2 接续历史入口
 
 **Unit 仍为 Ising 3.3.4；原始非高斯共形标度极限问题仍 OPEN。** 当前已审批次为 [原分配成本与实际 attachment 密度](output/continuation-allocation-cost-and-attachment-density-2026-10-12.md)。[AGO](work/physical-allocation-cost-and-gaussian-occupation.md) 在原概率和原停止下支付 Gaussian query-origin 成本 \(K_R\le36\lambda_R\)，用实际根命中支撑与有限 index 测度给出局部 \(\mathcal C(F)\le\sqrt{K_Re^{s^2/2}M_L}\)；完整无权空间尾和趋零的成本平衡仍待证明。
 

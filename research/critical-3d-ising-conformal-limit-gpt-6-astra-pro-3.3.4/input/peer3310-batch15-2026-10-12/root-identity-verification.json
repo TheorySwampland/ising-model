@@ -1,0 +1,464 @@
+{
+  "schema": "ising334-root-peer3310-intake-metadata-verification-v1",
+  "fixed_ref": "a5744e7b90d11f8c6264ebe5dc76ca064a8a2bc5",
+  "root_reading": {
+    "memo": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          145
+        ],
+        [
+          146,
+          277
+        ]
+      ],
+      "display_recovery": "The first combined memo+receipt output clipped 980 tokens in memo LF146–277; that entire range was reprinted separately in the following tool result."
+    },
+    "identity_receipt": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          311
+        ]
+      ]
+    },
+    "source_ledger": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          350
+        ],
+        [
+          351,
+          700
+        ],
+        [
+          701,
+          1057
+        ]
+      ]
+    },
+    "scope": "Root reads intake conclusions/provenance only; direct peer theorem bodies not inherited.",
+    "new_votes": 0
+  },
+  "file_checks": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/intake-peer3310-batch15.md",
+      "identity": {
+        "bytes": 30732,
+        "LF": 277,
+        "CR": 0,
+        "git_blob": "5ac758169ae84a5a06aa83c7d7d5564088e8aeb4",
+        "sha256": "ad0bc79b69939aa460a213bc98a1aeac21c9eb5dce2095c21f5696dbc2af7e0e"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Root fully read this intake artifact"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/source-ledger.json",
+      "identity": {
+        "bytes": 38642,
+        "LF": 1057,
+        "CR": 0,
+        "git_blob": "7f594c16d071eeeda2cc0e90171192feb16e9133",
+        "sha256": "c406f5334c6408c782506b37a55534e7c9f1d0fcbd7d8c0109776bbc1688ead9"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Root fully read this intake artifact"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/build_source_ledger.py",
+      "identity": {
+        "bytes": 18796,
+        "LF": 204,
+        "CR": 0,
+        "git_blob": "56134a473090bc89dc4d4b4c4f0a92ad3a00919a",
+        "sha256": "0e1556d1288c74489d71d1a194e0ca806a798af938ab53cb7af79dc8a15cb72c"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/history/build-source-ledger-v1-ref-shape.py",
+      "identity": {
+        "bytes": 17940,
+        "LF": 202,
+        "CR": 0,
+        "git_blob": "13f47fd1482d2aa0edd0f2f9306fc589953b6cd1",
+        "sha256": "e8225b4f72f410f327eec6c6aa8744b2fef54cbac4345415a074038b7cf669e7"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/history/intake-prefreeze-time-wording.md",
+      "identity": {
+        "bytes": 30696,
+        "LF": 277,
+        "CR": 0,
+        "git_blob": "6ec15886926c7093ea22460a43d9c0edad892cc7",
+        "sha256": "a1b671f8b867490c99304cbd033e591ec7768dc82efb31d3dd4c3b356e8f4508"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/history/source-ledger-prefreeze-read-time.json",
+      "identity": {
+        "bytes": 38460,
+        "LF": 1056,
+        "CR": 0,
+        "git_blob": "fc0f4ad5ae00af6f6cd3e8ce6a65eaa87ffcd099",
+        "sha256": "c71d4a27d63643deb4466d7eee55231b2bb38b56b7b8aa6d731d3a732492b112"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/sources/batch-15.md",
+      "identity": {
+        "bytes": 16118,
+        "LF": 332,
+        "CR": 0,
+        "git_blob": "e2a191786ae6b79a9b433368f22d580f1a708e2a",
+        "sha256": "8efa5c066034bc8ff304f1cf49fa70bf8379a4c40b50e763c6324393c268f846"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/sources/macroscopic-history-loss.md",
+      "identity": {
+        "bytes": 39049,
+        "LF": 914,
+        "CR": 0,
+        "git_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2",
+        "sha256": "9cfd7015ea8631f0ff6c7232e0bfb1664b5821ce2f7641fd27d6bc7f39a94df7"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/sources/macroscopic-history-loss-review.md",
+      "identity": {
+        "bytes": 29918,
+        "LF": 709,
+        "CR": 0,
+        "git_blob": "50d392284cd4d9df9b257c3a17f9844662a659a0",
+        "sha256": "84365f582abea49537cf8af343f127c3e135272075bc95da6f322a6e8e8def4d"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/sources/gaussian-gram-response.md",
+      "identity": {
+        "bytes": 28218,
+        "LF": 626,
+        "CR": 0,
+        "git_blob": "c76f36b4690670c1ac5b336ea7e867b38ff65cb5",
+        "sha256": "e798516a07acfa7763ad6fbeccdce6c2e3c68585e8915afdd065cddb9f00b773"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/sources/gaussian-gram-response-review.md",
+      "identity": {
+        "bytes": 27686,
+        "LF": 399,
+        "CR": 0,
+        "git_blob": "819238750bd50d1e11bc43f0002df0391bef51af",
+        "sha256": "05cd7e55f906db658984b3afa2b7e7d2b9f56cc6b1ae27b1798bd764e44ba550"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/sources/cubic-stress-response.md",
+      "identity": {
+        "bytes": 40105,
+        "LF": 920,
+        "CR": 0,
+        "git_blob": "ec795479574c975df5d4bf39faf27baa7f34d07a",
+        "sha256": "5e7d3985351752154b00457780d3d1de1ed064a676aacebad70c7b7b5148378a"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/sources/cubic-stress-response-review.md",
+      "identity": {
+        "bytes": 34073,
+        "LF": 712,
+        "CR": 0,
+        "git_blob": "79c0875fb171ec2fdebfeb3a37318f2dcdd30d06",
+        "sha256": "a4a18632d6110fc7de6b541409bee034f1cc379cb513514ec606de12f6c64241"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/sources/peer-input-problem.md",
+      "identity": {
+        "bytes": 2354,
+        "LF": 18,
+        "CR": 0,
+        "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+        "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/LY.md",
+      "identity": {
+        "bytes": 28233,
+        "LF": 584,
+        "CR": 0,
+        "git_blob": "d52eeb0590d7eadca6c9d28e588f1c6ee11d5e0a",
+        "sha256": "8e0b4671059874f44e186b7945deb8834c09fe662ce8b2b27436d5fde6238bc8"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/LY_review.md",
+      "identity": {
+        "bytes": 29564,
+        "LF": 598,
+        "CR": 0,
+        "git_blob": "09acccac95c138aa1a1711ad480c4e07e76401fc",
+        "sha256": "8a01b293f05f36254a06cda0e9b259d2f249c01b594efe231afb827114aeea38"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/HV.md",
+      "identity": {
+        "bytes": 32281,
+        "LF": 733,
+        "CR": 0,
+        "git_blob": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54",
+        "sha256": "e3077972fc40fb86eafacf9a9aa56e8eb407e1a6de08e43fe6a8cad7de68ad7c"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/HV_review.md",
+      "identity": {
+        "bytes": 18407,
+        "LF": 430,
+        "CR": 0,
+        "git_blob": "2fcc1b947198bea8b30471a98b8c763f1a782139",
+        "sha256": "4217356f45681e6cd4535577621a428bf8c16fe93ae69813bd77f7f8428c8a09"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/attachment-density-second-moment-and-certificate-cost.md",
+      "identity": {
+        "bytes": 13453,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "1ba8d33782aa4eff3b30ef1267d35fb52328c56f",
+        "sha256": "ea3c3b41830e3b88ecd61cf1f29efd53acdaf0a7cd4a709653f7c88d45f65769"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-mwa/parent-snapshot-v2.json",
+      "identity": {
+        "bytes": 8200309,
+        "LF": 156267,
+        "CR": 0,
+        "git_blob": "43bd402d8398283d471e9bb6f6d2c2f335bd6b6d",
+        "sha256": "072ef92dbba8dd3dc38b0400ac3fbfe0ac1b7136129620c0fc34e40256560a23"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Identity-only in this root check; no additional semantic reading or code execution"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/peer3310-batch15/identity-receipt.json",
+      "identity": {
+        "bytes": 11172,
+        "LF": 311,
+        "CR": 0,
+        "git_blob": "262864b6b07181613f4976c3c7e00beb01628158",
+        "sha256": "5b304125a2b65fea1d717f376e623ede0bd9007e118ccc96cc9c769e9eede8ba"
+      },
+      "all_five_match": true,
+      "semantic_body_reading": "Root fully read this intake artifact"
+    }
+  ],
+  "canonical_leaf_checks": [
+    {
+      "id": "REPORT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-15.md",
+      "identity": {
+        "bytes": 16118,
+        "LF": 332,
+        "CR": 0,
+        "git_blob": "e2a191786ae6b79a9b433368f22d580f1a708e2a",
+        "sha256": "8efa5c066034bc8ff304f1cf49fa70bf8379a4c40b50e763c6324393c268f846"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "MH",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md",
+      "identity": {
+        "bytes": 39049,
+        "LF": 914,
+        "CR": 0,
+        "git_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2",
+        "sha256": "9cfd7015ea8631f0ff6c7232e0bfb1664b5821ce2f7641fd27d6bc7f39a94df7"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "MH-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md",
+      "identity": {
+        "bytes": 29918,
+        "LF": 709,
+        "CR": 0,
+        "git_blob": "50d392284cd4d9df9b257c3a17f9844662a659a0",
+        "sha256": "84365f582abea49537cf8af343f127c3e135272075bc95da6f322a6e8e8def4d"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "GG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response.md",
+      "identity": {
+        "bytes": 28218,
+        "LF": 626,
+        "CR": 0,
+        "git_blob": "c76f36b4690670c1ac5b336ea7e867b38ff65cb5",
+        "sha256": "e798516a07acfa7763ad6fbeccdce6c2e3c68585e8915afdd065cddb9f00b773"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "GG-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response-review.md",
+      "identity": {
+        "bytes": 27686,
+        "LF": 399,
+        "CR": 0,
+        "git_blob": "819238750bd50d1e11bc43f0002df0391bef51af",
+        "sha256": "05cd7e55f906db658984b3afa2b7e7d2b9f56cc6b1ae27b1798bd764e44ba550"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "CS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md",
+      "identity": {
+        "bytes": 40105,
+        "LF": 920,
+        "CR": 0,
+        "git_blob": "ec795479574c975df5d4bf39faf27baa7f34d07a",
+        "sha256": "5e7d3985351752154b00457780d3d1de1ed064a676aacebad70c7b7b5148378a"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "CS-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response-review.md",
+      "identity": {
+        "bytes": 34073,
+        "LF": 712,
+        "CR": 0,
+        "git_blob": "79c0875fb171ec2fdebfeb3a37318f2dcdd30d06",
+        "sha256": "a4a18632d6110fc7de6b541409bee034f1cc379cb513514ec606de12f6c64241"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "PROBLEM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+      "identity": {
+        "bytes": 2354,
+        "LF": 18,
+        "CR": 0,
+        "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+        "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "LY",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md",
+      "identity": {
+        "bytes": 28233,
+        "LF": 584,
+        "CR": 0,
+        "git_blob": "d52eeb0590d7eadca6c9d28e588f1c6ee11d5e0a",
+        "sha256": "8e0b4671059874f44e186b7945deb8834c09fe662ce8b2b27436d5fde6238bc8"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "LY_review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion-review.md",
+      "identity": {
+        "bytes": 29564,
+        "LF": 598,
+        "CR": 0,
+        "git_blob": "09acccac95c138aa1a1711ad480c4e07e76401fc",
+        "sha256": "8a01b293f05f36254a06cda0e9b259d2f249c01b594efe231afb827114aeea38"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "HV",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md",
+      "identity": {
+        "bytes": 32281,
+        "LF": 733,
+        "CR": 0,
+        "git_blob": "51bce2bea74aff7f97f0d4ef39ef51636bcf4d54",
+        "sha256": "e3077972fc40fb86eafacf9a9aa56e8eb407e1a6de08e43fe6a8cad7de68ad7c"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    },
+    {
+      "id": "HV_review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss-review.md",
+      "identity": {
+        "bytes": 18407,
+        "LF": 430,
+        "CR": 0,
+        "git_blob": "2fcc1b947198bea8b30471a98b8c763f1a782139",
+        "sha256": "4217356f45681e6cd4535577621a428bf8c16fe93ae69813bd77f7f8428c8a09"
+      },
+      "tree_blob_matches": true,
+      "tree_bytes_match": true
+    }
+  ],
+  "mathematical_programs": 0,
+  "received_helpers_executed_or_imported": 0,
+  "new_review_votes": 0,
+  "failures": []
+}
