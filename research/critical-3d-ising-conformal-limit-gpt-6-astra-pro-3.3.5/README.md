@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第五十批：九点图否定全标记曲率的普适推广（2026-10-12）
+
+[报告](output/batch-50.md) · [报告核对](work/review-batch-50.md) · [来源](input/batch50-source.json) · [第49批收据](input/batch49-publication-receipt.json)。原三维非高斯共形全题仍 OPEN。
+
+- [TMC 正文](work/theta-marked-curvature-obstruction.md)：三条路径长4、4、2的诱导九点图，完整原 raw current 穷尽给八环权321/16384、source-ab权225/16384、两旧块权1/256及全图权1381/65536；显示有限场严格产生负单坐标曲率。
+- 完整正源和原速率全部保留，负原分子有有理证书 \(<-408359/2^{30}\)，真实 \(\rho\le1\)，原重复观察标签给 \(T_0>0\)。参数区间和有限场配方另有证明，不附加临界点数值断言。
+- 反例标记是 all-eight-cycle upset，不是已经识别的原 \(B_C(j,k)\) 或 \(g(C,D)\)。它排除任意递增标记的通用曲率引理，原较小标记锥和完整实际平均继续研究；实际坏邻域正概率不决定期望符号。
+- [完整独审](work/review-theta-marked-curvature-obstruction.md)及[root作者侧接收](work/theta-marked-curvature-obstruction-author-acceptance.md)完成一张新TMC票。原主要作者的最终阅读未被代写；冻结旧件和全部其他unit保持。
+
 ### 第四十九批：叶删除的实际整体范数费用（2026-10-12）
 
 [报告](output/batch-49.md) · [报告核对](work/review-batch-49.md) · [来源](input/batch49-source.json) · [第 48 批收据](input/batch48-publication-receipt.json)。原三维全题仍 OPEN。

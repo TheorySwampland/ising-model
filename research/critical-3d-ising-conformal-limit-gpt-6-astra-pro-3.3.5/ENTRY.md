@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十九批，2026-10-12
+## 当前接续记录：第五十批，2026-10-12
+
+[报告](output/batch-50.md) · [报告核对](work/review-batch-50.md) · [来源](input/batch50-source.json) · [第 49 批真实收据](input/batch49-publication-receipt.json)。原三维完整目标仍 OPEN，unit 不变。
+
+[TMC](work/theta-marked-curvature-obstruction.md)给出九顶点、十边、最大度3的诱导 \(\mathbb Z^3\) theta 图反例：全边 \(J_0=\operatorname{arsinh}(1/2)\)、八个场 \(H_0=3J_0+\log8\) 有限，原 all-eight-cycle 递增标记的单坐标曲率严格为负。完整 current parity 计数保留两旧分量正补项，原重复源分子 \(<-127/131072\)。
+
+严格正的原完整源 \(w_r=1,w_{x\ne r}=2^{-17}\) 仍给原分子 \(<-408359/2^{30}\)，原 \(q=w/\max F\)、\(qF\le w\)、真谱帽 \(\rho\le1\)、全部观察及 \(T_0>0\) 保留。此反例排除全递增标记曲率的任意有限图推广；它不判定原 \(B/g\) 较小锥、全坐标和或实际 \(\Pi_0\) 平均的符号。
+
+[完整独立审查](work/review-theta-marked-curvature-obstruction.md)一张，[作者侧全文接收](work/theta-marked-curvature-obstruction-author-acceptance.md)及报告核对零额外票。实际坏邻域正概率不等于平均失败；既有 MCC 边/三角块、TG/FC固定标记支配及原下界/完整记录/fixed-R成果保持原范围，原moving第四张量与全极限仍待证。
+
+## 历史接续记录：第四十九批，2026-10-12
 
 [报告](output/batch-49.md) · [报告核对](work/review-batch-49.md) · [来源](input/batch49-source.json) · [第 48 批真实收据](input/batch48-publication-receipt.json)。原题仍 OPEN，unit 与完整原目标不变。
 

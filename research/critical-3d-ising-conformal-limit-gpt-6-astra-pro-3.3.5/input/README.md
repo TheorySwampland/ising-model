@@ -1,5 +1,17 @@
 # Input
 
+## 第五十批来源与采用边界（2026-10-12）
+
+[batch50-source.json](batch50-source.json)绑定TMC精确五件：[正文](../work/theta-marked-curvature-obstruction.md)、[原来源](../work/theta-marked-curvature-obstruction-source.json)、[原冻结](../work/theta-marked-curvature-obstruction-author-freeze.json)、[完整独审](../work/review-theta-marked-curvature-obstruction.md)、[作者侧接收](../work/theta-marked-curvature-obstruction-author-acceptance.md)。保留原始pending时刻与全部冻结字节，后续完整独审及接收记录给采用状态。
+
+advance_actual_average为主要作者；root提供已披露的诱导格点坐标和有限证书/范围要求，属作者侧。review_sixth_curvature完整审阅410LF正文、194LF来源、116LF冻结及所有TMC1–30、奇偶表和无编号论证，最终350LF审票完整读回；一张新数学票，作者侧/报告核对零额外票。root另完整读回最终审票并接收，不冒称连接中断的主要作者完成了最终阅读。
+
+另精确保存[285LF DSS官方证明路线笔记](batch50-dss-official-proof-route-notes.md)，作者review_source_defect，尚未完整独审、零采用票。其Hellinger/Hall和DSS复读属于历史路线记录，TMC自包含证明不依赖它；其中全标记运输目标须受新反例限制。此归档不把未审笔记升级成已证结论。[第49批真实发布收据](batch49-publication-receipt.json)按实际成功后字节保存。
+
+原外域partition平方、源通道质量和全域分母保留，完整正源及原观测谱帽由有限精确式核对。官方HJK的既有双current/XOR计数得到准确归源；不宣称全文阅读或计数优先权。新较小B/g标记的并行诊断不是本次TMC证明输入。
+
+只更新本unit的新文件及三导航。基线自有树739blob/6目录共745项；本批10新+3导航=13变更，保护736旧非导航。其他13个unit和根共享路径保持；真实最新父树、非强制expected-parent更新、全变更不可变提交逐字读回和成功后的真实收据均为发布条件。
+
 ## 第四十九批来源与采用边界（2026-10-12）
 
 [batch49-source.json](batch49-source.json)绑定两份精确五件包。[LME 正文](../work/leaf-moving-entry-obstruction.md)、[来源](../work/leaf-moving-entry-obstruction-source.json)、[冻结](../work/leaf-moving-entry-obstruction-author-freeze.json)、[完整独审](../work/review-leaf-moving-entry-obstruction.md)、[作者接收](../work/leaf-moving-entry-obstruction-author-acceptance.md)；[LSN 正文](../work/leaf-star-actual-norm-payment.md)、[来源](../work/leaf-star-actual-norm-payment-source.json)、[冻结](../work/leaf-star-actual-norm-payment-author-freeze.json)、[完整独审](../work/review-leaf-star-actual-norm-payment-v2.md)、[作者接收](../work/leaf-star-actual-norm-payment-author-acceptance.md)。另存[第 48 批实际发布收据](batch48-publication-receipt.json)。
