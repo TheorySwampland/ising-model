@@ -1,0 +1,137 @@
+{
+  "schema": "ising335-PT-original-gram-mass-trace-moments-author-freeze-v1",
+  "title": "PT author freeze: original Gram joint mass and covariance trace moments",
+  "date_utc": "2026-10-12",
+  "status": "AUTHOR FROZEN. The exact main/source below are complete and submitted for a new complete nonauthor review. The freeze supplies zero independent mathematical votes.",
+  "writing_author": "/root/review_current_occupation",
+  "mathematical_authors": [
+    "/root",
+    "/root/review_current_occupation"
+  ],
+  "main": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/original-gram-mass-trace-moments.md",
+    "bytes": 24494,
+    "lf": 587,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "ff21b5758297efe3f7f1d985d7d0da95ebffc4d39735fbc300f69ea2550156b7",
+    "git_blob_sha1": "6b9f4486d0e2a17ffb6bf0d67561368698dff9c0"
+  },
+  "source": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/original-gram-mass-trace-moments-source.json",
+    "bytes": 46737,
+    "lf": 694,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "67903032f6dfe5f8300836e44dc9dbf9f57ec97373cac5603ec41c26063b3a24",
+    "git_blob_sha1": "5d483985107d3fe3bbb4f6fbbf9f00b6d23b6478"
+  },
+  "completed_author_readback": {
+    "main_LF": [
+      [
+        1,
+        587
+      ]
+    ],
+    "source_LF": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        480
+      ],
+      [
+        481,
+        560
+      ],
+      [
+        561,
+        694
+      ]
+    ],
+    "all_outputs_untruncated": true,
+    "after_last_main_edit": true,
+    "after_last_source_write": true,
+    "main_scope": "All PT1-PT28 and all unnumbered proof, original source/current and Gram normalization, all-order PG interfaces, both labelled extraction paths, simultaneous polynomials, exact mixed joint moments, explicit trace and mass/trace exponentials, UI and boundaries.",
+    "source_scope": "Entire source including all61 protected records. Reading identities does not imply body-reading those61 files.",
+    "last_main_condition_clarification": "Eta>=0 explicitly written in B_r admissibility before the final full1-587 author read. This did not change the intended nonnegative parameter theorem.",
+    "new_independent_votes_from_author_reads": 0
+  },
+  "retained_result": {
+    "model": "Finite free zero-field pair Ising ferro, finite nonnegative full source and rates, F=Gw, qF<=w. Original Q and Pi0, full root and all ordered/repeated indices retained.",
+    "objects": "M=tr B=sum_Cq, tau=tr(B^2)=||B||HS^2, P=2f EQ B, T0=||P||^2. B is symmetric and entrywise nonnegative; no PSD deletion order.",
+    "coefficient": "F00=1; n=p+2m>=1 gives K_pm=2^n(n-1)!(p+m)/(p!m!), F_pm=d_n/K_pm=D_n p!m!/[(n-1)!(p+m)], D_n=d_n/2^n.",
+    "tensor_and_Gram": "Gamma_n>=K_pm c_pm/2, ||Gamma_n||<=d_n||P||/2; E_Pi M_C^p tau_C^m M_D^u tau_D^v=<c_pm,c_uv>/T0<=F_pm F_uv.",
+    "simultaneous": "Wn=sum_(p+2m=n) (n-1)!(p+m)/(p!m!) M^p tau^m; E_Pi Wn(C)Wr(D)<=D_nD_r. W0=1 separately.",
+    "checks": "F01=14, F11=47, F02=2008/3. W1-4=M; M^2+tau; M^3+4M tau; M^4+9M^2tau+6tau^2, with2,14,188,4016 costs.",
+    "trace_exponential": "For eta>=0,0<r<pi/2,a_r(eta)=3eta^3/(4r^4)<1, B_r=1+2sec(r)^4 a_r/(1-a_r): E exp(eta tau_C^(1/3))<=5 B_r; joint bound25 B_r(eta)B_s(zeta). Every eta<(pi^4/12)^(1/3) is covered.",
+    "combined_exponential": "PT27 explicitly allows0<=alpha,beta<pi/(2sqrt2) and0<=eta,zeta<(pi^4/12)^(1/3)/2, with the stated10 sec^2 sec^2 sqrt(BB) bound.",
+    "UI": "Every fixed nonnegative power and product has a uniform finite higher-integer-moment tail bound.",
+    "no_sharpness_or_endpoint_claim": true,
+    "no_inactive_root_ratio": true
+  },
+  "author_proof_checks": [
+    "Reused PG source norm has weighted Gamma and fixed original f_k; no inverse q_k or differentiation of source/normalizer.",
+    "Every labelled H/L component term has the AM59/PG common sign, including repeated deleted and retained pins.",
+    "L0 uses p-1 single original diagonal groups,m unordered group pairs and their two crossing matchings; coefficient2^n(n-1)!/[(p-1)!m!].",
+    "L2 chooses one complete original diagonal group uniquely; -Delta L=2tau and the remaining p singles,m-1 group pairs give2^n(n-1)!/[p!(m-1)!].",
+    "Different L derivative subsets and H partitions identify disjoint selected families. Physical coincidences preserve occurrences; no extra binomial or factorial.",
+    "The same signed derivative may retain every p+2m=n at once, giving Wn. Higher blocks and other allocations remain nonnegative and omitted.",
+    "The original g appears once in the finite QxQ contraction. Cauchy-Schwarz uses the entire root/observer tensor, with the Q mean inside its square.",
+    "F0m simplifies exactly; the positive sec^4 coefficient bound and product_(j=1)^m(3m+j)/(m+j)<=3^m give the explicit geometric majorant.",
+    "The scalar S3 identity and e^x<=5S3(x), followed by Tonelli, prove the stated trace-exponential parameter domain. Joint bounds do not assume Pi independence.",
+    "PT27 parameter halves and factor10 follow by Cauchy-Schwarz; PT28 uses a strictly higher moment."
+  ],
+  "priority_and_authorship": {
+    "DC_precedence": "DC5-7 already include the M^2+tau fee14, the first trace moment and combined total-mass-square plus traces36. Their stronger retained matrix contractions and low joint consequences remain prior results.",
+    "PG_precedence": "The complete four-leaf network source payment and all pure mass moments/exponentials are prior PG results. One existing PG review and its real author acceptance stay PG-only.",
+    "root_contribution": "Mixed trace tensor, both extraction-path coefficients and simultaneous retention, low constants, plus the explicit factorial/S3 tail argument.",
+    "writer_contribution": "Full independent author reconstruction and writing of labelled non-overcount, original-law tensor/Gram payment, precise prior DC attribution, combined exponential parameter domain and UI.",
+    "role": "Both named agents are mathematical authors of PT. Prior independent review work by this writer on other packages supplies no PT vote.",
+    "new_independent_PT_reviews": 0,
+    "transferred_old_votes": 0
+  },
+  "prefreeze_protection": {
+    "checked_at_utc": "2026-10-12 19:54:03 UTC",
+    "protected_distinct_files": 61,
+    "unchanged_from_initial_guard": true,
+    "guard_differences": [],
+    "manifest_location": "source.protected_inputs.records",
+    "manifest_sha256": "75ae3689d0727e1e0c3d66bed3b20875bcf87857c509c09d674cdcfd4c7a286e",
+    "PG_old_manifest_plus_direct_bindings_checked": 48,
+    "PG_binding_errors": [],
+    "PG_45_manifest_sha256": "0a771e819fc88fa9b2f27a50b3c7e5f4066655633a6f21ef1c7d6374f434559b",
+    "PG_manifest_matched": true,
+    "PT_source_binding_checks": 18,
+    "PT_source_binding_results_all_match": true,
+    "canonical_plus_one_terminal_LF_checks": 4,
+    "all_canonical_relations_match": true,
+    "source_object_matches_serialized_author_record": true,
+    "original_PG_SAT_OM_and_predecessors_unmodified": true,
+    "hashing_is_not_body_reading": true
+  },
+  "read_boundary": "Current complete PG main689/source852/freeze150/review239/author acceptance211, HM387 and DC154; true prior full RP267 and AM59341/OM732 reads reused with exact identity. PG review/acceptance evidence and other manifest bodies are not falsely counted as new full reads. Complete details and prior AM ranges are in source.",
+  "methods": {
+    "mathematical_programs": 0,
+    "enumeration_programs": 0,
+    "simulations": 0,
+    "symbolic_software": 0,
+    "runtime": "uv run python for file/JSON/LF/hash administration only.",
+    "old_frozen_file_writes": 0,
+    "other_unit_writes": 0,
+    "remote_writes": 0,
+    "AGENTS2_body_reads": 0
+  },
+  "review_required": "Separate complete nonauthor review of the natural main/source/freeze package and all PT1-PT28 proofs before adoption. Authors' verification and this freeze are not independent approval.",
+  "retained_OPEN": [
+    "Linear positive exponential budgets in M or tau.",
+    "Actual positive-time common p_t^(-3), inverse Gram and signed moving tensor/score fee.",
+    "General synchronous-clock and complete-observation relative posterior bound; SAT is not a PT premise.",
+    "Infinite component-law passage and the full original 3D non-Gaussian conformal scaling-limit problem."
+  ],
+  "final_protocol": "After saving this freeze, actually read every LF of it. Recompute all three identities, the61-file protection,48 PG bindings, all direct PT source/freeze bindings and the four canonical-LF relations. Report the final self identity in the handoff; no circular self-hash is embedded. Any correction after author freeze requires a separately identified successor or addendum, never an overwrite."
+}

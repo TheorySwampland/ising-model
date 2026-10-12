@@ -1,0 +1,711 @@
+{
+  "document": "NOM-author-v1: native optimized local moment kernel average",
+  "author": "/root/overlap_subdivision_review",
+  "created_utc": "2026-10-12T21:15:30.087183+00:00",
+  "candidate": {
+    "path": "/workspace/scratch/8adc72944d9b/native-optimized-local-moment-kernel-average.md",
+    "bytes": 22896,
+    "LF": 390,
+    "CR": 0,
+    "NUL": 0,
+    "finalLF": true,
+    "sha256": "f87908057b66d55e66cde12dc6f6e350ef697ed907c64b0ee3141520adbe276b",
+    "git_blob": "fe114cffc76425a5d4bdb79090b584ea2e20247b"
+  },
+  "author_status": {
+    "completed_analytic_proof": "NOM1–25、全部未编号、原法、有限通过、阶数选择、费用、范围与来源均由本作者独立形成并已完整自读。",
+    "completed_new_nonauthor_reviews": 0,
+    "formal_reviewer_designated": false,
+    "candidate_patch_or_adoption_by_another_actor": 0,
+    "actual_future_author_acceptance": "尚不存在；须后续一张完整非作者票正式交付后本人实际全文接收。",
+    "parent_adoption": "尚未发生；root 的旧源采用与本稿目标通知不是 NOM 采用。",
+    "publication": "尚未发生；此前批次与旧链状态不向本稿自动转移。"
+  },
+  "formation_and_role": {
+    "mathematical_work": "纯解析；没有数学程序、数值拟合、模拟、枚举、CAS、自动证明或旧 checker。uv run --no-project Python 只用于文本、JSON、路径、时钟、行尾、字节及哈希。",
+    "stage_order": [
+      "此前本作者已实际全文接收 NBS 完整票；GCL 作为另一主稿的指定非作者审查已经正式交付，随后完成有限 batch33 source mapping。GCL 审查与行政 mapping 都不是 NOM 数学前提；旧 NBS 证明仍作为本稿明示的先行输入。",
+      "本作者在这些自然节点后仅从自己已闭合 NLA/NBS/NKA 与公开固定 OM/OA/AM59 原文独立形成 NOM；root 只给 NE7/NKA19 目标、保留原法的范围和公开来源导航，没有给 NOM 公式、证明或修补。",
+      "本作者在 NOM 形成期只向 root 报告非公式性的进度，没有向任何未来审者发送形成步骤，也未打开他人未冻结候选或 forming review。",
+      "完整初稿先按 1–155、156–285、286–390 实际全文自读；之后仅由本作者作三处定位/域/阅读账澄清：NBS7、11 处补 NBS12，NOM23 明写 1≤r≤2R，NBS 读深补记 75–180。",
+      "最终主稿按 1–150、151–280、281–390 全部本人阅读。末段曾因 exec-server transport 中断未返回，另一次返回被工具预算截断；这些均不计完整读取。恢复后对 281–390 重新完整读取，无截断。",
+      "工具等待期间 root 曾发出未来审者人选的先行措辞，随后主动明确撤回，要求最终 freeze 前不预选。这里如实保留此时间顺序；当前没有正式指定审者，本作者未向该人传稿或提供形成内容。",
+      "最终主稿全文自读完成不晚于 2026-10-12 21:11:28 UTC；此后没有编辑主稿。本 JSON 完整自读与最后 guard 是实际交付前的独立门槛，不由此记录预先签成完成。"
+    ],
+    "historical_roles": [
+      "本作者是 NLA、NBS、NKA、NCP 及此前 native 研究作者，同时是旧 GCL、OGM、SCF、OLC 等稿的审者；这些旧身份不构成 NOM 非作者票。",
+      "OM 数学作者为 peer Ising 3.3.5 的 advance_current_occupation 与其 root；本 NOM 作者不是 OM、OA、AM59 的新作者或新审者。",
+      "Parent /root 是本 unit 的旧 NLA、NKA 非作者审者和既有来源采用者；此次仅给目标与公开导航，未参与 NOM 公式/证明/修补。是否指定未来完整审者只在 final freeze 后实际决定。",
+      "任何未来审者若与旧 NMT/NSM/NCP/NBS 或 QFM/OM 等来源存在交叉关系，应在新票如实披露；本 JSON 不替未来审者填写身份或读深。"
+    ]
+  },
+  "actual_final_main_author_read": {
+    "line_ranges": [
+      "1–150",
+      "151–280",
+      "281–390"
+    ],
+    "complete_untruncated": true,
+    "completed_no_later_than_utc": "2026-10-12 21:11:28 UTC",
+    "final_version_bytes": 22896,
+    "final_version_LF": 390,
+    "all_numbered_and_unnumbered_text": true,
+    "edits_after_that_read": 0
+  },
+  "new_mathematical_payment": [
+    "NOM6–10：采用 OM 已有完整 H_{p,k}/F_k 而非先把它压为 1；有限严格正原源下合法 q=ε1_D 的两侧 ε^p 精确消去，原 root probability w_kF_k/V 混合得到 C_p F_D^T G_D^(p−1) F_D/V。",
+    "对固定实 R、有限 D、有限整数 p，只有 bounded numerator |S_H∩D|^p 通过有限原 native TV；vacuum 仅给 S_H⊂C_H 的分子比较，原随机 N^-2 不替换。",
+    "NOM11–14：扩大盒重叠至多 27，同样本全阶 Hölder 后保留同一个 N，再用原事件 N>n_R；所有几何乘数统一于 p，得到 E_Q[1_A P_r/N²]≤min(1,C χ_{6r} a_{p,R})。",
+    "NOM15–18：旧 OM18 标量正项系列在 η=1 给 C_p≤K_sc(2p)!，故 C_p^(1/(p−1))≤C p²。选择有限 p_R=2+ceil(log⁺(λ_R/n_R))，得到 inf_p a_{p,R}≤C B_R(1+log B_R)²/λ_R。",
+    "NOM19–22：重用已付 NBS 有限 dyadic square sum 与旧红外 cap，支付同一原事件 E_Q[1_A D_R]≤C min(F_R,U_R,F_R^log,U_R^log)，其中 F_R^log=R³B_R²(1+log B_R)²/λ_R²，U_R^log=R³B_R^(1/2)(1+log B_R)/λ_R^(3/2)。",
+    "NOM23：原计数函数密度在 r=o(s_R^log) 消失，s_R^log=√(λ_R/B_R)/(1+log B_R)→∞；这没有把物理 marks 改为计数点对。",
+    "NOM24–25：保留旧完整 RN、κ_u(S)、实际 auxiliary pair prior 和 V_{R,u}、临界 G_c 与同一事件，将新原总均值上界传给原非负 near-window integral；不是等价改写自身给出新的支付。"
+  ],
+  "exact_original_law_and_limit_contract": [
+    "三维最近邻零场临界无限自由态，原 β_c 与完整 Gaussian w_R(x)=exp(−|x|²/(2R²))；所有充分大实 R，不限制整数 mesh 或选取子序列。",
+    "原 ordered physical pair prior w_R(a)w_R(b)G_c(a−b)/V_R；sourced integer current 的完整 odd component 与完整 odd record (a,b,S,ξ)，重复 marks、非空偶图和 marked singleton 都保留。",
+    "同一事件 A_R={S⊂Q_{M0 R}, Σ_S w_R>b0 λ_R/B_R} 及原既有 Q_R(A_R)≥η0。没有 conditioning 后另施 OM、筛选换事件、size bias、uniform-counting-root 或 free marks 迁移。",
+    "NOM3 的 a_{p,R}=C_p^(1/(p−1)) λ_R^(1/(p−1)) n_R^(−p/(p−1))；n_R=b0 λ_R/B_R 是确定阈值。随机 N^-2 先在逐样本式中保留，之后只在已固定事件使用 N>n_R。",
+    "每个 finite free box 用其自身 G_H,F_{R,H},V_{R,H} 和 unchanged w_R|_H>0。测试 q=ε1_D 先满足 εF_i≤w_i 与完整 observed-space covariance norm ε||G_D||≤1。G_D 是 full covariance 限制，不是 induced D model。",
+    "q 是 OM 估计中的合法局部测试参数；原零场 Q_k 不依赖它。精确消去 ε 不构造一个改率的原观察实验；root 在 D 外时 q_k=0 仍在旧 OM 的合法范围。",
+    "先固定 R,D,p 后取 free-box limit；|S_H∩D|^p≤|D|^p 有界，右侧有限矩阵与可和原源收敛。之后才在同一无限 Q_R 上选有限 p_R 或取确定性 infimum；无 p→∞/volume 交换，无须 ε 对 H,R,D 一致。",
+    "每个固定 u>0 的辅助法若使用局部矩，必须整体换成自己的 G_u,F_{R,u},V_{R,u}；本稿实际总均值的改进直接在 critical Q_R 证明，没有不付成本地替换 critical/subcritical kernel。",
+    "所有 P_r、K_R 有序并含 onsite，P_1=N。NOM20 显示 onsite 成本 n_R^-1；NOM21 用 r=1 的同一占据式处理它，绝不删掉。",
+    "NKA 完整 Radon–Nikodym 因子为 (V_{R,u}/V_R)e^{uM}κ_u(S)，N^-2=9∫_0∞u e^{−3uN}du。原 near window u_R^(a)=(a+4)log R/(3n_R) 与旧 O_a(R^-a) tail 保持。",
+    "无穷体积 partition quotient、无限 augmented observation density、原 Π0 更换、临界 Gibbs 空间核换成其他 law、root-component FKG 或 moving nonlinear Gram 结论均未用。"
+  ],
+  "paid_and_open_boundaries": {
+    "unconditional_payment": "NOM4–5、原条件均值除以 η0、NOM23 与 NOM25 在原既有 native 合同下成立，不附加临界指数或 bubble 发散假设。",
+    "strict_relative_improvement": "F_log/F=(1+log B)²/B^(1/3)，U_log/U=(1+log B)/B^(1/6)。仅沿满足 B_R→∞ 的尺度族宣称相对旧费用的趋零比值；本文没有另证真实三维 bubble 必发散。",
+    "not_paid": [
+      "NE7 原同事件的一阶统一常数，以及原 NKA19 一致 near-window joint constant。",
+      "κ_u 与 native 质量、局部占据、critical/subcritical cross-kernel 在新显式右侧之外的联合增益。",
+      "原规范化第四振幅严格正下界、原完整 Ising scaling-limit 问题。"
+    ],
+    "old_priority": "OM 全阶/常数/平方根指数级数、AM59 内部单调性、NLA 第四阶局部机制、NBS MMS/有限 Hardy 和 NKA RN/tail 全归旧成果；OM 的一般 C3=14 不覆盖旧 OC3 的更强 10。",
+    "no_extra_obstruction": "这是一项原一阶均值的明确较低尺度上界，不是另一个静态充分费用反例，不把上界发散说成实际原均值反例。",
+    "original_problem": "OPEN：固定纯幂归一化、全部实 mesh、全部实 Schwartz 混合矩、唯一非 Gaussian S′ 场、OS/cluster、光滑分离核与完整 finite-image Möbius/SCT。完整 Gaussian 是当前路线固定探针，不缩减原题的 Schwartz 量词。"
+  },
+  "source_cut_and_reading": {
+    "public_cached_cut": "bf34186611504c9fef7cb4314d176889d339b5f3",
+    "present_stage_remote_queries": 0,
+    "peer_cache_directory": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/",
+    "canonical_git_blob_vs_local": "下列 cache 对应的 canonical Git blob 与原已冻结来源身份相同；Git blob 在本地按标准 blob header 计算不是 Git 写入。",
+    "fresh_whole_sources": [
+      "NLA 386 LF",
+      "OM 实际作者接受 156 LF",
+      "OA 前提采用 146 LF"
+    ],
+    "fresh_partial_sources": [
+      "OM 1–220、340–455/732 LF，另有范围内复核",
+      "NBS 1–175 与 75–180/322 LF",
+      "NKA-v2 95–259/340 LF",
+      "NCP 75–180/311 LF，comparison only"
+    ],
+    "old_whole_reused": "OM main/review、AM59 main/two reviews/intake/source 与本人旧 native chains 的真实全文已分别在各条记录；不冒充本阶段新全文。",
+    "excluded_reading_claims": "没有新增全文读 OM source1080/OA source415/相邻 freeze，也没有新全文读外部 CJN、Shlosman、MMS 或 ADC 论文；不继承他人论文、evidence、root-adoption 或全部 peer unit 的读深。",
+    "mms_locator": "采用 NBS 最终票及本人真实接受的 ADC v4 §5.1 / Proposition 5.1 / (5.4)。旧冻结 NBS 主稿的 §5.2.1 不改写。",
+    "gram_sources": "PG/GCL 等只可能在保护集合中出现，均不是 NOM 数学前提；任何 Π0 all-order Gram 结论不免费迁入 native。"
+  },
+  "direct_sources": [
+    {
+      "id": "OM",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/original-current-all-occupation-moments.md",
+      "mathematical_or_record_use": "旧 OM2/17 的完整 source-homogeneous H_{p,k}/F_k、OM18 标量正项级数与原 Q_k；新稿不重作先行权。",
+      "actual_personal_reading": "此前本人全文 732 LF；NOM 阶段新读 1–220、340–455，最终自读期间又连续复核 1–185 和 340–455。此次是部分刷新，不称新全文。",
+      "bytes": 31822,
+      "LF": 732,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "91ce30f819ebbb4f062dd23ef23bea56ee4e92ab8d5ebe53a3433d867f7cd777",
+      "git_blob": "453bb1a9849a4697717470f5b80b214584a3deb8",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "OM-review",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/review-original-current-all-occupation-moments.md",
+      "mathematical_or_record_use": "旧 OM+OA 自然包的一张完整非作者审票；本稿直接采用已经闭合的旧定理，不把旧票转为 NOM 新票。",
+      "actual_personal_reading": "此前本人实际全文 377 LF；本阶段复用相同字节，未新读全文。",
+      "bytes": 24328,
+      "LF": 377,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "bc2e631a5c7bfa4dc8de353cb1b7417788546a565a64db64db4ac2953fff3ff3",
+      "git_blob": "f5421a282fc618dfeedcb1967af6c61d3d0ad188",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "OM-author-acceptance",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/original-current-all-occupation-moments-author-acceptance.md",
+      "mathematical_or_record_use": "真实作者接受一票；完整 observed-space ρ≤1 兼容范围、F_k>0、q_k=0、OM28 的 r≥2 与原内部 AM59 接口。",
+      "actual_personal_reading": "NOM 阶段单次全文 156 LF；最终主稿自读期间再次单次全文读完 156 LF，均无截断。不继承其作者对 evidence 1435 LF 的阅读。",
+      "bytes": 9674,
+      "LF": 156,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "d6589cd506b933bdee2f6d9c21411a5852b96b011a7bc40001c6b3a37a1dcfbf",
+      "git_blob": "f1378b74cc9ac5a3f8aeada80063a906e81f48eb",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "OA",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/om-am59-premise-adoption.md",
+      "mathematical_or_record_use": "OA1–2、§3 明确用 AM59 内部有限证明支付同一 OM 全阶前提，并保留 H_{p,k}/F_k。",
+      "actual_personal_reading": "NOM 阶段单次全文 146 LF，主稿最终自读期间又单次全文 146 LF，均无截断。",
+      "bytes": 7325,
+      "LF": 146,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c95b804acda854472f339e1d6d4f072c519dea06855a86069d50725a18b0540c",
+      "git_blob": "8d0cb20cb517c0cd73184615addf13ec83e37b85",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "AM59",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/all-order-coupling-monotonicity.md",
+      "mathematical_or_record_use": "已读先行有限模型全部阶符号、marked-root 平均与非循环耦合单调性；通过 OA 为 OM 的前提，不在本稿新造。",
+      "actual_personal_reading": "GCL 正式指定前本人全文 341 LF（1–183、184–341）；NOM 阶段复用同字节，未新读全文。",
+      "bytes": 23307,
+      "LF": 341,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+      "git_blob": "46c8717eda97e0b68b39a30870c454fee9cbeb36",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution",
+        "GCL/input_objects"
+      ]
+    },
+    {
+      "id": "AM59-review1",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/review-all-order-coupling-monotonicity.md",
+      "mathematical_or_record_use": "先行 AM59 第一完整非作者票的角色记录。",
+      "actual_personal_reading": "GCL 正式指定前本人全文 158 LF；NOM 阶段仅身份复用，不增加票。",
+      "bytes": 16696,
+      "LF": 158,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "a853f711633973792b442e471c4f7169981d2e00aa67e13efdbc6536e463a7fb",
+      "git_blob": "59fd8cd1be681e6952b6a29482f25beafc605b04",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution",
+        "GCL/input_objects"
+      ]
+    },
+    {
+      "id": "AM59-review2",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/review-all-order-coupling-monotonicity-second.md",
+      "mathematical_or_record_use": "先行 AM59 第二完整非作者票的角色记录。",
+      "actual_personal_reading": "GCL 正式指定前本人全文 200 LF；NOM 阶段仅身份复用，不增加票。",
+      "bytes": 21074,
+      "LF": 200,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "62f91ff5a54635dde07ab6442614fd0a01f1d9038dc054b011f2a00fdd5b190f",
+      "git_blob": "c3226d697123b448782c429ec612cb25ec91e650",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution",
+        "GCL/input_objects"
+      ]
+    },
+    {
+      "id": "AM59-intake",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/batch59-intake.json",
+      "mathematical_or_record_use": "先行 AM59 实際作者侧接收及两票状态的既有记录，不能扩大为祖先全文。",
+      "actual_personal_reading": "GCL 正式指定前本人全文 158 LF；NOM 阶段复用，未新读全文。",
+      "bytes": 11953,
+      "LF": 158,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "02ce0457e9f72966e3587c9c3f5c1831a09141c13f17f479d0e0f2370760126c",
+      "git_blob": "22fafc07e360dbcef493ad87e4fffbb198c94de9",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution",
+        "GCL/input_objects"
+      ]
+    },
+    {
+      "id": "AM59-source",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/all-order-coupling-monotonicity-source.json",
+      "mathematical_or_record_use": "先行精确源与形成身份；不复制其祖先读深。",
+      "actual_personal_reading": "GCL 完整审查期间本人全文 266 LF；NOM 阶段 metadata-only 复核同一身份。",
+      "bytes": 14209,
+      "LF": 266,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183",
+      "git_blob": "1e0763bcc81f4e29c03809c81d4e392d62941efd",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "OM-source",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/original-current-all-occupation-moments-source.json",
+      "mathematical_or_record_use": "旧闭合源包定位与字节保护；其未读历史正文不是新证明输入。",
+      "actual_personal_reading": "本阶段仅 JSON 字段/身份定位及 metadata；不称本人本阶段全文或继承作者、root 的全文账。",
+      "bytes": 45813,
+      "LF": 1080,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "bf46a00938b081075f80691d3f633d02f332ce51530e544648e373d6a9d3c5bb",
+      "git_blob": "7bf325ef28dc2779cc848f0fe4deba1915fcc6e4",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "OM-freeze",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/original-current-all-occupation-moments-author-freeze.json",
+      "mathematical_or_record_use": "旧闭合源包定位与字节保护；其未读历史正文不是新证明输入。",
+      "actual_personal_reading": "本阶段仅 JSON 字段/身份定位及 metadata；不称本人本阶段全文或继承作者、root 的全文账。",
+      "bytes": 7666,
+      "LF": 146,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f8e3a0a90cd51b53dc2d64d34a45545522937b65a0bdeccf68ffb952a250fceb",
+      "git_blob": "141a959ba3b20ef5af4da3b89edb26833e1da42f",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "OA-source",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/om-am59-premise-adoption-source.json",
+      "mathematical_or_record_use": "旧闭合源包定位与字节保护；其未读历史正文不是新证明输入。",
+      "actual_personal_reading": "本阶段仅 JSON 字段/身份定位及 metadata；不称本人本阶段全文或继承作者、root 的全文账。",
+      "bytes": 14087,
+      "LF": 415,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "ae6c5f44c1d1977e6c686081160ef1ac927d436f85078a6e6fa09af2475e87ac",
+      "git_blob": "cadae2aa4cea0bb907c1d313cab7f71f4cc14c1b",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "OA-freeze",
+      "path": "/workspace/scratch/8adc72944d9b/occupation-om-source-bf341866/bf341866/3.3.5/om-am59-premise-adoption-author-freeze.json",
+      "mathematical_or_record_use": "旧闭合源包定位与字节保护；其未读历史正文不是新证明输入。",
+      "actual_personal_reading": "本阶段仅 JSON 字段/身份定位及 metadata；不称本人本阶段全文或继承作者、root 的全文账。",
+      "bytes": 4906,
+      "LF": 132,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f75a805edc950ac10b14adff1bbc387319181f2023856935cadff41131d5d388",
+      "git_blob": "8a9dfbc0a73738989cc6f773e97c231797694da2",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution"
+      ]
+    },
+    {
+      "id": "NLA",
+      "path": "/workspace/scratch/8adc72944d9b/native-local-occupation-kernel-average.md",
+      "mathematical_or_record_use": "NLA 原事件、第四阶局部测试与源混合、bounded-native 通过、27 重叠分块、样本内插值和旧 U_R 费用；新稿明确扩展已付局部机制。",
+      "actual_personal_reading": "原作者旧全文已完成；NOM 阶段新全文 386 LF（1–210、211–386），均无截断。",
+      "bytes": 23918,
+      "LF": 386,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "48fcde872e55a10662abaa57a03ce593f80a9a08bb95ee9d1cb8d6a7f6951637",
+      "git_blob": "018c5a34bb1233ad2653db6148e46eaf0c5826d5",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NLA-freeze",
+      "path": "/workspace/scratch/8adc72944d9b/native-local-occupation-kernel-average-author-freeze.json",
+      "mathematical_or_record_use": "旧 NLA 形成与真实来源记录；不是 NOM 新源全部继承。",
+      "actual_personal_reading": "本人在旧 NLA 作者阶段实际全文自读 485 LF；NOM 阶段 metadata-only 复用。",
+      "bytes": 28679,
+      "LF": 485,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "ffb8956c3c830d219d84a0d24ce0dd8419ac3354ac4e9f8fee2c50c546827ccc",
+      "git_blob": "c2c81eb5a9b148210554402b0e7aa0c9e685956f",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NLA-review",
+      "path": "/workspace/scratch/8adc72944d9b/native-local-occupation-kernel-average-full-review.md",
+      "mathematical_or_record_use": "旧 NLA 的 root 唯一完整非作者票，已由本人实际接收。",
+      "actual_personal_reading": "此前本人完整阅读最终 188 LF；NOM 阶段仅同字节复用，0 新票。",
+      "bytes": 21398,
+      "LF": 188,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "726515366926ff99b39df2259b882051c3a0ee574af007f9fe524ddb56bcd4f1",
+      "git_blob": "0474356ada5c027e83ae592e3098c876b4c004b8",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NLA-review-delivery",
+      "path": "/workspace/scratch/8adc72944d9b/native-local-occupation-kernel-average-review-delivery.json",
+      "mathematical_or_record_use": "旧 NLA 最终审查交付身份定位。",
+      "actual_personal_reading": "本阶段仅 metadata 定位；这里不另声称该 delivery 正文的历史或新全文。",
+      "bytes": 1793,
+      "LF": 42,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "dfcc99e45dbb1272a2e15ed2ea124c606ab8f2f5fa8f04a33e8569b4cc114de9",
+      "git_blob": "2c957c37553223a2f8bf8f680cd58ea0b5d8c668",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NLA-author-acceptance",
+      "path": "/workspace/scratch/8adc72944d9b/native-local-occupation-kernel-average-author-acceptance.md",
+      "mathematical_or_record_use": "本人对 NLA 完整票的既有真实作者接受，包含原法及 NE7 OPEN。",
+      "actual_personal_reading": "本人旧阶段完整形成并自读最终 106 LF；NOM 阶段 metadata-only 复用。",
+      "bytes": 14462,
+      "LF": 106,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "207b81400aea289b3186e593cfb596017cc6ac7f802096dd73f490ab5ca83e8b",
+      "git_blob": "478e8793a74145f48da36344a0b43def28493522",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NBS",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-bubble-summation.md",
+      "mathematical_or_record_use": "旧 NBS5–14 的 MMS 比较、有限 dyadic 平方和、原 kernel/onsite 和旧 F_R 费用；不重计旧 Hardy 步骤为本稿新结果。",
+      "actual_personal_reading": "本人旧作者全文；NOM 新读 1–175，随后在主稿自读中复核 75–180。实际本阶段读取覆盖 1–180/322 LF，非新全文。",
+      "bytes": 21323,
+      "LF": 322,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "d0cba49209c76870364913f74bbd841b77b808e8e41ce3481b1089b82d72efd7",
+      "git_blob": "1c8daa0310d0975e3e34ff39c5711f098faf5790",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NBS-freeze",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-bubble-summation-author-freeze.json",
+      "mathematical_or_record_use": "旧 NBS 原法、来源与冻结记录。",
+      "actual_personal_reading": "本人旧作者阶段全文自读 802 LF；NOM 阶段仅 metadata 复用。",
+      "bytes": 41393,
+      "LF": 802,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "fcd8d203a58ee85c9ff6a06b10e0171b9a36fdd2b5a247e5eb63f17afedbb5d0",
+      "git_blob": "4d8f12fdbcbc0b44f2efd89c8a435e7521c59c5f",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/bound_source_resolution",
+        "mapping/administrative_input_records",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NBS-review",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-bubble-summation-full-review.md",
+      "mathematical_or_record_use": "旧 NBS 唯一完整非作者票及 MMS locator 澄清 §5.1/Prop5.1/(5.4)。",
+      "actual_personal_reading": "此前本人完整读取最终 402 LF（1–140、141–280、281–402）并实际接收；NOM 阶段仅同字节复用。",
+      "bytes": 37915,
+      "LF": 402,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "6b2a762f48122f44f599fb50aa0e90f1e75a06b0c34e3ebf2a7dc1329748c0df",
+      "git_blob": "0b83745d1f8a17c2077e7fb5a59b2d05c043e5b8",
+      "old_identity_bindings": [
+        "mapping/copy_objects"
+      ]
+    },
+    {
+      "id": "NBS-review-delivery",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-bubble-summation-review-delivery.json",
+      "mathematical_or_record_use": "旧 NBS 完整审票真实交付记录。",
+      "actual_personal_reading": "本阶段开始前本人全文 103 LF；本阶段 metadata-only 复用。",
+      "bytes": 4519,
+      "LF": 103,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "a6e435e98f6b66eb670bf69baceda76ab967c3a7a1b27715681cb7257a9107db",
+      "git_blob": "e5fdf9fb3fd85198a085f7e097cef2f4fd5dbd2e",
+      "old_identity_bindings": [
+        "mapping/copy_objects"
+      ]
+    },
+    {
+      "id": "NBS-author-acceptance",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-bubble-summation-author-acceptance.md",
+      "mathematical_or_record_use": "本人实际接受 NBS 整票、MMS §5.1 定位与原 native 边界。",
+      "actual_personal_reading": "本人完整形成并自读最终 124 LF；本阶段 metadata-only 复用。",
+      "bytes": 14098,
+      "LF": 124,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "a7236723d46953dd00880cfb22ff7f63430c6bfea56bc99eb2e284745513d61b",
+      "git_blob": "dd7394c55fb9597a618a4aee60cbc8dbe4171cc0",
+      "old_identity_bindings": [
+        "mapping/copy_objects"
+      ]
+    },
+    {
+      "id": "NBS-review-input-guard",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-bubble-summation-review-input-guard.json",
+      "mathematical_or_record_use": "旧 NBS 源对象的身份保护清单，不是新的正文阅读或数学前提。",
+      "actual_personal_reading": "本阶段只解析 records 并对路径和字节核验；不把 637 LF 声称为语义全文。",
+      "bytes": 22770,
+      "LF": 637,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "0678e317f2aecccf2973274655197102391d047eeb426f3aaff1576bd6fda742",
+      "git_blob": "ef85a97b133bb1ba7d9cbaea751f6894a1594ad6",
+      "old_identity_bindings": [
+        "mapping/copy_objects",
+        "mapping/administrative_input_records"
+      ]
+    },
+    {
+      "id": "NKA-v2",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-thermal-average-checkpoint-v2.md",
+      "mathematical_or_record_use": "NKA 完整 native RN、d_β(S)、原 N^-2 热积分、固定 u TV、旧近窗和窗外 O(R^-a)。",
+      "actual_personal_reading": "本人旧作者全文 340 LF；NOM 阶段新读 95–259（165 LF），不称新全文。",
+      "bytes": 22535,
+      "LF": 340,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "0787ee57ecc52561f3d5f8d56186f99e3b51d22c1ce0e2ab09dc779472cee0f1",
+      "git_blob": "bf702e69f0b7d4ea26a3446945ce555c4b6c69cb",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NKA-v2-freeze",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-thermal-average-checkpoint-v2-author-freeze.json",
+      "mathematical_or_record_use": "旧 NKA-v2 精确源与形成身份，v1 未采用历史不升级。",
+      "actual_personal_reading": "本人旧作者阶段全文自读；NOM 阶段 metadata-only 复用，不重称新全文。",
+      "bytes": 22339,
+      "LF": 369,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4f1134678a227de39cbce274f681c2581e4e107ded3d02eaecdd1c0249fc44c1",
+      "git_blob": "baa3a654df730244b658e76f89f2eb2757daaf7f",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NKA-v2-review",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-thermal-average-checkpoint-v2-full-review.md",
+      "mathematical_or_record_use": "root 的旧 NKA-v2 唯一完整非作者非盲票及未付 near-window 边界。",
+      "actual_personal_reading": "本人旧实际作者接收时全文 272 LF；NOM 阶段同字节复用，0 新票。",
+      "bytes": 21414,
+      "LF": 272,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "120fbf8bbca7646a3c4914272fc745f8a151b0e73c1377d9d62c1f2ba690b85b",
+      "git_blob": "c5be069b06de9dbef49f4dc2e69d3a0d2856c432",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NKA-v2-review-delivery",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-thermal-average-checkpoint-v2-review-delivery.json",
+      "mathematical_or_record_use": "旧 NKA-v2 精确最终交付定位。",
+      "actual_personal_reading": "本阶段 metadata-only；这里不另声称该 JSON 正文的新全文。",
+      "bytes": 1955,
+      "LF": 63,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "ef32ec02f23181c3ca00d4630ea4741218f114d82156b97d643877b562a24a33",
+      "git_blob": "af1f856dc9f39363b30ee45fbdcea51f97eda5a2",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NKA-v2-author-acceptance",
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-thermal-average-checkpoint-v2-acceptance.md",
+      "mathematical_or_record_use": "本人对 NKA-v2 整票的真实作者接受。",
+      "actual_personal_reading": "本人旧阶段完整形成并自读最终 93 LF；NOM 阶段 metadata-only 复用。",
+      "bytes": 13046,
+      "LF": 93,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c2b592726b2bf8dd59d92480935cbe49e15202c2fc8c8b2e648485dd199572f6",
+      "git_blob": "693c19c593ecdb55f45d78967f9973ccb67676d1",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    },
+    {
+      "id": "NCP-comparison-only",
+      "path": "/workspace/scratch/8adc72944d9b/native-counting-pair-law-obstruction.md",
+      "mathematical_or_record_use": "只用于避免将 NCP10 的 λ_R 分母误写为 λ_R²；不是 NOM 正向证明输入。",
+      "actual_personal_reading": "本人原 NCP 作者旧全文 311 LF；NOM 阶段只新读 75–180（106 LF）。",
+      "bytes": 26353,
+      "LF": 311,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4e49f410b79003ed719b75b1f3608446e5b236469148654aebff44706788096b",
+      "git_blob": "927ae2636b0ccf5376c764bfde22bc1b9783519c",
+      "old_identity_bindings": [
+        "mapping/bound_source_resolution",
+        "NBS/records"
+      ]
+    }
+  ],
+  "preservation_manifests": [
+    {
+      "path": "/workspace/scratch/8adc72944d9b/batch33-source-archive-mapping-draft.json",
+      "bytes": 115657,
+      "LF": 255,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f242a41229114695441137c65e867d1b88d3a72d89dbf9e77786b024965eed55",
+      "git_blob": "e18cc80d948bb11c955a8bdaab7a1d0cd37465bf",
+      "scope": "行政旧映射。这里只用 copy_objects.source、bound_source_resolution.original_absolute_path、same_blob_selected_source_aliases.source_alias、external_paper_locators_only.source_cache、nonselected_intake_locator_objects.source、administrative_input_records.path 各项既有五身份；此映射及全部旧路径均只保护，不扩大语义阅读或论文归档。"
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/gram-covariance-linear-curl-actual-payment-review-delivery.json",
+      "bytes": 20387,
+      "LF": 118,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "b37ee09c89f0400084a07d547acaa4e29e3a7bd92de88672a180f5e3bdc04a60",
+      "git_blob": "51794de9d6fece82755dc80481e04ef3383425d3",
+      "scope": "旧 GCL 最终 review delivery。只用 input_objects 的路径和五身份，以及此 manifest 自己的字节身份；GCL 的数学不是 NOM 前提。"
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/native-kernel-bubble-summation-review-input-guard.json",
+      "bytes": 22770,
+      "LF": 637,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "0678e317f2aecccf2973274655197102391d047eeb426f3aaff1576bd6fda742",
+      "git_blob": "ef85a97b133bb1ba7d9cbaea751f6894a1594ad6",
+      "scope": "旧 NBS review-input guard。只用 records 路径与五身份，lf/cr/nul/final_lf 与大写字段按同义规范化；JSON 解析及哈希不是全文阅读。"
+    }
+  ],
+  "extra_protected_objects": [
+    {
+      "path": "/workspace/scratch/8adc72944d9b/gram-covariance-linear-curl-actual-payment-full-review.md",
+      "bytes": 27348,
+      "LF": 300,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "7316dae3f210796aa0b3278b6866bf2fa5b6311cb5fd4001e7d45fcb534a2a52",
+      "git_blob": "6bd7bdebb86d204954a889b7f25b8ad96b22231b"
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/gram-covariance-linear-curl-actual-payment-author-acceptance.md",
+      "bytes": 11595,
+      "LF": 102,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "e0a9a544de2fed73d195eed74ae7b12ff215c454aa17825dbe7e40eecf0593f3",
+      "git_blob": "a7b8ded42ac8ffbaf9b9905cd48e59fa5b3ef826"
+    }
+  ],
+  "preservation_check_before_this_JSON": {
+    "checked_utc": "2026-10-12T21:13:41.742997+00:00",
+    "distinct_old_protected_paths": 152,
+    "plus_final_main": 1,
+    "total_distinct_paths_before_this_JSON": 153,
+    "direct_sources": 30,
+    "direct_sources_missing_previous_frozen_identity": [],
+    "duplicate_identity_conflicts": [],
+    "mismatches": [],
+    "exact_fields": [
+      "bytes",
+      "LF",
+      "CR",
+      "NUL",
+      "finalLF",
+      "sha256",
+      "git_blob"
+    ],
+    "closure_definition": "三个已冻结 manifests 的上述有限字段、三个 manifest 自己，以及两件 extra_protected_objects 取路径并集，共152旧文件；所有30直接来源均已在该旧并集中。再加入本主稿为153件。最后实际交付须再加入本 JSON 自己，核154件。这个检查只读，不另开未列或未冻结文件。",
+    "no_ancestor_semantic_inheritance": true
+  },
+  "final_freeze_gate": {
+    "actual_main_full_read_complete": true,
+    "this_JSON_full_read": "写成后必须本人完整实际全文读取；完成时刻和准确范围只在完成后由正式交付消息记录，不预先签收。",
+    "fresh_final_guard": "本 JSON 全文回读后重新核上述152旧件、主稿与本JSON，共154件；最后结果与两件五身份在正式交付时给出。",
+    "future_review": "只有两件最终实际自读并精确交付以后，由 parent 正式指定未参与形成者作一张完整非作者、非盲审查。不能把本作者自读或旧票当作这张票。",
+    "preservation": "只新写 NOM 主稿与这个 freeze；不编辑旧稿、repo、stage、remote、其他 unit、shared 或 AGENTS2。"
+  }
+}

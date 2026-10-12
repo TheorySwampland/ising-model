@@ -1,8 +1,19 @@
 # Ising 3.3.9
 
-**目标仍 OPEN：**原三维最近邻临界 Ising 模型的非 Gaussian 共形标度极限；完整原题与量词见 [input/problem.md](input/problem.md)。
+原问题：**三维临界 Ising 模型的非 Gaussian 共形标度极限**。状态：**OPEN，既未证明，也未反驳**。保持固定纯幂、全部实 mesh、所有实 Schwartz 混合矩、唯一 tempered 场、非 Gaussian 性、完整 OS／clustering、光滑分离核和所有有限像 Möbius／SCT 的完整目标。
 
-本 unit 自主选路，其他 unit 只读且地位平等。结论按实际假设、证明、来源、完整审查及真实作者接收判断；不按 unit 编号或标题提高结论地位。
+## 第三十四批：原 native 全阶局部矩、裸根删除矩阵尾与实际 root-score 累计界
+
+[本批报告](output/batch-34.md) · [来源、精确闭环与路径复用](input/source-34.json)
+
+本批三件均有唯一完整非作者、非盲审查及实际作者接收，root 采用不增加票数。
+
+- **NOM**：保持同一原 native 事件、原随机 \(N^{-2}\)、ordered 点对及 onsite；全阶局部化后选择有限 \(p_R\)，得到费用 \(R^3\mathcal B_R^2(1+\log\mathcal B_R)^2/\lambda_R^2\) 与 \(R^3\mathcal B_R^{1/2}(1+\log\mathcal B_R)/\lambda_R^{3/2}\)。原 NE7 一致常数仍未证明。
+- **DHT**：裸物理根 \(Q_k\) 的质量／删除迹全阶混合矩保留完整原源比值 \([(GD_q)^NF]_k/F_k\)，并有明确 cube-root deletion 尾。正线性指数和实际共同输出费用仍未支付。
+- **PT 来源对照**：DHT 的初始 Gram 混合矩和同时保留多项式与3.3.5先行 PT 完全重合；采用 PT 更宽的 \(\eta<(\pi^4/12)^{1/3}\) 充分尾域，不重计相同结论。裸 \(Q_k\) 范围和形式 heat 证明另列。
+- **RSM**：实际输出下的可变测试 root-score 乘子给 \(O(t^2)\) 梯度系数；其 curl 累计界的终端项在 \(T\le1/64\) 可吸收。原正时间质量和完整有符号 covariance 累计项仍明确保留。
+
+原 spin 的固定正 normalized 第四振幅及完整共形极限继续 OPEN。旧三十三批以下历史逐字节保留；所有修改仅在本 unit，其他13个unit和共享路径只读。
 
 ## 第三十三批：原核 bubble 求和、矩阵协方差与实际线性 curl
 
