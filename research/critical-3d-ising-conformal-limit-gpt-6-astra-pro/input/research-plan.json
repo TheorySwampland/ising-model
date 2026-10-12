@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "No original fixed-power non-Gaussian limiting field or scale-uniform Binder floor. P62 pays the full nonlinear pool upper and actual no-hit energy error; P63 pays bounded-selection physical u2 and an all-sites Gaussian probe only. A positive actual random-pool response on the same completed family, the exact weighted P60 connector remainder, and the needed original geometric complete-variance input remain unpaid."
+      "gap": "No original fixed-power non-Gaussian limiting field or scale-uniform Binder floor. P62 pays the full nonlinear pool upper and actual no-hit unscaled energy error; P63 pays bounded-selection physical u2 and an all-site probe. P64 retains alpha squared for the gated optimal pool upper and gives a conditional exterior innovation. Positive actual random-pool response, weighted actual boundary mass, exact P60.28 and the original geometric complete-variance input remain unpaid. No joint-collapse family or common-family intersection is constructed."
     },
     {
       "id": "O4",
@@ -5747,17 +5747,67 @@
         "work/review-p63-selected-physical-anti-concentration.md"
       ],
       "note": "SAC15-19: for original pre-color j and 0<alpha<=alpha0, complete Gaussian-only tanh response>=k_* alpha and unnormalized energy>=k_*^2 alpha^2/B. Homogeneous infinite critical Gaussian source only. Full-site observer differs from actual beta,Y_E; no contradiction with P62 and no Binder/non-Gaussian field conclusion."
+    },
+    {
+      "id": "ORIGINAL_GATED_POOL_PREDICTION_STRENGTH_SQUARE",
+      "title": "Actual gated optimal pool prediction retains the observation-strength square",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "P62_CFK_SSG_ORIGINAL_PHYSICAL_LAW",
+        "P62_BASE_COLORED_FK_MOMENT",
+        "P62_ORIGINAL_POOL_SECOND_MOMENT"
+      ],
+      "proofs": [
+        "work/prediction-at-weak-observation-strength.md",
+        "work/review-p64-prediction-at-weak-observation-strength.md"
+      ],
+      "note": "QPE1-21: independent relative global phases pay the diagonal alpha-squared cost; the old exact component-pair posterior pays the off-diagonal term. Entire optimal E_j,L<=B alpha^2 L^2(1+2sqrt(3))^2 f(delta+upsilon). Fixed B,L and joint collapse give E_j,L/alpha^2->0 for any positive deterministic alpha. Gate retention assumes positive initial mass; gate removal is explicitly unscaled. No positive pool response."
+    },
+    {
+      "id": "ORIGINAL_GATED_EXTERIOR_GAUSSIAN_INNOVATION",
+      "title": "Conditional same-measure exterior Gaussian innovation beyond the actual gated pool",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_GATED_POOL_PREDICTION_STRENGTH_SQUARE",
+        "ORIGINAL_COMPLETE_GAUSSIAN_SELECTED_RESPONSE_FLOOR",
+        "P62_ORIGINAL_POOL_SECOND_MOMENT"
+      ],
+      "proofs": [
+        "work/prediction-at-weak-observation-strength.md",
+        "work/review-p64-prediction-at-weak-observation-strength.md"
+      ],
+      "note": "QPE22: on the same stipulated original fixed-B, positive-mass family with delta+upsilon->0, choose a fixed retained gate. For 0<alpha<=alpha0, the actual full Gaussian projection minus the pool projection has unnormalized energy eventually at least k0^2 alpha^2/(2B). All projections use the same F_L/m_L. No family construction, contradiction, positive actual-pool response or original scaling-limit obligation is supplied."
     }
   ],
-  "coverage": "P63: actual physical-source L2 density and Lee-Yang Fejer anti-concentration pay selected u2 at fixed B and positive retained mass on the same sufficiently small-defect family. This pays the existing all-site SSG Gaussian probe lower response and energy, not the actual random pool. P62 full-pool upper and no-hit energy payment remain published; read-only GCV intake excludes a geometry-free variance-collapse shortcut. P60 weighted connector fee, positive actual pool response and all O1-O5 remain open.",
+  "coverage": "P64 bounds the complete optimal original-pool energy by B alpha^2 L^2 [sqrt(f(s))+2sqrt(2)sqrt(f(t))]^2 on its actual fixed source-mass gate, s=delta+upsilon and t=delta+3upsilon/2. Gate retention and unscaled removal retain their actual costs. P63 gives a conditional exterior Gaussian innovation under the same bounded positive-mass joint-collapse family, not a contradiction or positive pool response. Two reviewed failed attempts close marks/block decoding and qualitative record localization as standalone directions. Actual boundary mass, exact P60.28, original-plane fine-count KL and O1-O5 remain open.",
   "review_date": "2026-10-12",
   "records": [
+    {
+      "title": "P64 prediction at weak observation strength",
+      "proof": "work/prediction-at-weak-observation-strength.md",
+      "source": "input/sources/prediction-at-weak-observation-strength-adoption.json",
+      "scope": "P64 bounds the complete optimal original-pool energy by B alpha^2 L^2 [sqrt(f(s))+2sqrt(2)sqrt(f(t))]^2 on its actual fixed source-mass gate, s=delta+upsilon and t=delta+3upsilon/2. Gate retention and unscaled removal retain their actual costs. P63 gives a conditional exterior Gaussian innovation under the same bounded positive-mass joint-collapse family, not a contradiction or positive pool response. Two reviewed failed attempts close marks/block decoding and qualitative record localization as standalone directions. Actual boundary mass, exact P60.28, original-plane fine-count KL and O1-O5 remain open.",
+      "evidence_status": "written derivation prepared for publication; one complete independent noncontributor QPE1-QPE22 review by peer_audit_c, PASS with zero required changes or unresolved objections. Root is sole QPE author and read the complete review. Exact author proof and ledger remain unchanged."
+    },
+    {
+      "title": "P64 route reassessment after physical prediction",
+      "proof": "work/route-reassessment-after-physical-prediction.md",
+      "source": "input/sources/p64-route-reassessment.json",
+      "scope": "Root synthesis of two fully read and independently reviewed failed attempts: MP marks/certified-block response and RL complete-record count KL. Exact author/reviewer files and a single MP scope correction are preserved in the formation record. Read-only AFN/BCO/B27 intake retains its limited personal reading scopes. Active original NS response/P60.28 and sole original-plane KL challenger remain open.",
+      "evidence_status": "written derivation prepared for publication; the MP and RL frozen memos each have one distinct complete noncontributor review. This root-authored synthesis does not claim another independent theorem review, positive critical bound or new review vote on QPE/peer sources."
+    },
     {
       "title": "P63 selected physical anti-concentration",
       "proof": "work/selected-physical-anti-concentration.md",
       "source": "input/sources/selected-physical-anti-concentration-adoption.json",
       "scope": "P63: actual physical-source L2 density and Lee-Yang Fejer anti-concentration pay selected u2 at fixed B and positive retained mass on the same sufficiently small-defect family. This pays the existing all-site SSG Gaussian probe lower response and energy, not the actual random pool. P62 full-pool upper and no-hit energy payment remain published; read-only GCV intake excludes a geometry-free variance-collapse shortcut. P60 weighted connector fee, positive actual pool response and all O1-O5 remain open.",
-      "evidence_status": "written derivation prepared for publication; complete independent noncontributor SAC1-SAC19 review by peer_audit_a, accepted after one finite-graph scope sentence clarification. Root and peer_audit_b are authors. Exact initial/final identities and original source ledger remain preserved."
+      "evidence_status": "published written derivation; commit 8712082be31f1f8c868d9a447f36c340db986727; complete independent noncontributor SAC1-SAC19 review by peer_audit_a, accepted after one finite-graph scope sentence clarification. Root and peer_audit_b are authors. Exact initial/final identities and original source ledger remain preserved."
     },
     {
       "title": "P62 original-pool optimal prediction",
@@ -6805,11 +6855,15 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Continue the same original actual-h stopped source-response route. P62 upper-bounds the whole nonlinear pool energy under joint complete-variance/Binder collapse and pays the actual chi/minimum-hit energy difference. P63 now pays selected U^2 and the existing all-sites Gaussian signal on the stated fixed-B, positive-mass small-defect family; the missing comparison is to the actual (beta,Y_E) observer. Pursue a positive actual marks/queried-block pool response with the exact selection and source density, or pay P60 weighted light-first-current/large-connector remainder. GCV shows scalar Gaussianity cannot by itself eliminate complete colored-FK variance on general ferromagnets. No information-enlargement lower shortcut, law replacement or third route.",
-    "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced.",
+    "next": "Continue the same original NS stopped capture/source-response route. P64 now pays the full optimal pool upper with alpha squared at a fixed actual mass gate; P63 gives the conditional all-site lower and exterior innovation on the same stipulated family. These compatible results do not supply a positive actual pool response. Marks-only and certified-block decoding have been checked and closed as standalone attempts. Direct the next bounded calculation to actual weighted exterior boundary-cluster pairs and their coverage, or the exact P60.28 light-first-current/large-connector remainder with true second current and all source/conditional allocation factors. AFN inverse recovery and its scale-family restriction remain; BCO finite-cut mass remains. No new route, law replacement or information-enlargement lower shortcut.",
+    "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced. P64 RL now preserves a complete independently reviewed failed record-localization attempt: the original unconditioned q and integer-cap bulk activity leave the explicit successful within-bin KL N_(R,L,N). Qualitative record exhaustion pays only its truncation allowance. Continue only toward the original sublogarithmic rate with the same overflow and limit order; do not repeat localization as a new payment.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
   "warnings": [
+    "P64 QPE7-8 is an upper bound on the complete optimal prediction at a fixed actual pool-source-mass gate, with alpha squared retained. The gate is not a deterministic spatial radius; varying B,L and normalized energy retain their displayed costs.",
+    "P64 QPE21 pays the removed gate only before division by alpha squared. Do not discard this tail uniformly as alpha tends to zero at fixed L.",
+    "P64 QPE22 is a nested-projection lower bound for additional exterior Gaussian information under the same stipulated joint-collapse and positive-mass family. It is compatible with the small actual gated-pool energy and is not a positive actual-pool response or an unconditional Binder contradiction.",
+    "P64 MP and RL are complete independently reviewed failed-route records with different authors/reviewers from QPE. No extra proof vote or positive critical estimate follows. AFN keeps its inverse score and E_(5/4) family; BCO keeps actual selected bounded-cut mass; RL keeps original-q within-bin likelihood.",
     "P63 SAC14 is an actual selected physical second-moment floor under fixed B, m>=m0 and sufficiently small original deficit. It is not a lower bound on any conditional-prediction energy without a legal observation test.",
     "P63 SAC18-19 uses all original Gaussian sites and SSG31 homogeneous critical source comparison. Do not apply its c_G constant to arbitrary finite/deleted graphs or move its lower bound to the actual random stopped pool by data processing.",
     "GCV at 7b476ee is a read-only finite Curie-Weiss obstruction: Gaussian/Binder collapse and smaller coloring-only variance collapse can coexist with complete colored-FK variance tending to one. It is not a Z3 counterexample or a selected-pool response theorem.",
@@ -7582,10 +7636,10 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md",
-  "continuation_sources": "input/sources/selected-physical-anti-concentration-adoption.json",
-  "continuation_publication": "output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md",
-  "continuation_publication_record": "output/continuation-p63-selected-physical-anti-concentration-2026-10-12.json",
+  "continuation_report": "output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.md",
+  "continuation_sources": "input/sources/prediction-at-weak-observation-strength-adoption.json",
+  "continuation_publication": "output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.md",
+  "continuation_publication_record": "output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.json",
   "archived_continuation": {
     "manuscript": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
     "serialized_record": "output/ns-path-retention-and-projected-attachment-2026-10-09.json",
@@ -7594,25 +7648,29 @@
     "navigation_restored_from": "P51"
   },
   "previous_batch_publication": {
-    "batch": "P62",
-    "commit": "a8c380a54e1517f16fcecca474034cf72039540e",
-    "parent": "7b476ee708ba60f6637c3b07f6bf511dece5908b",
-    "committed_utc": "2026-10-12T10:22:15Z",
-    "changed_own_files": 14,
+    "batch": "P63",
+    "commit": "8712082be31f1f8c868d9a447f36c340db986727",
+    "parent": "2938750acc8837ad139cbce76a253fb0838974cd",
+    "committed_utc": "2026-10-12T10:32:57Z",
+    "changed_own_files": 11,
     "other_unit_trees_unchanged": 13,
     "shared_paths_unchanged": true,
-    "uploaded_blobs_matched": 14,
-    "consistency": "PASS; unchanged checker, 1444 indexed files, 1014 source pins and 3495 local links",
-    "report": "output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md"
+    "uploaded_blobs_matched": 11,
+    "consistency": "PASS; unchanged checker, 1450 indexed files, 1020 source pins and 3512 local links",
+    "report": "output/continuation-p63-selected-physical-anti-concentration-2026-10-12.md"
   },
   "recent_read_only_intake": {
-    "commit": "7b476ee708ba60f6637c3b07f6bf511dece5908b",
-    "unit": "Ising 3.3.3",
-    "proof_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md",
-    "proof_git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
-    "report_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md",
-    "report_git_blob": "2f8d12209c52ca1ae64d971fbdb94c6394552627",
-    "reading": "Root directly read the complete 236-LF proof and 119-LF report. peer_audit_c read both, the complete independent review and source application, and the sole new primary random-graph theorem and proof. This is a read-only intake, not an additional independent vote on that package or a new proof premise for P63.",
-    "scope": "Finite complete graphs with J_n=(1-epsilon_n)/n, epsilon_n->0, n epsilon_n^2->infinity and n epsilon_n^3->0: Binder and coloring-only variance collapse while complete colored-FK variance tends to one. Excludes a geometry-free shortcut. It supplies neither original fixed-coupling Z3 comparison nor actual selected pool response. Its padding tanh(J_n)^2 tends to zero."
+    "source": "input/sources/p64-route-reassessment.json",
+    "scope": "Complete B27 report and complete peer334 AFN/BCO report, operative proofs and reviews at their pinned refs; GPF report only. No QPE premise or additional independent vote. Later d394b468 navigation is explicitly separate.",
+    "previous_GCV_intake": {
+      "commit": "7b476ee708ba60f6637c3b07f6bf511dece5908b",
+      "unit": "Ising 3.3.3",
+      "proof_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md",
+      "proof_git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
+      "report_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md",
+      "report_git_blob": "2f8d12209c52ca1ae64d971fbdb94c6394552627",
+      "reading": "Root directly read the complete 236-LF proof and 119-LF report. peer_audit_c read both, the complete independent review and source application, and the sole new primary random-graph theorem and proof. This is a read-only intake, not an additional independent vote on that package or a new proof premise for P63.",
+      "scope": "Finite complete graphs with J_n=(1-epsilon_n)/n, epsilon_n->0, n epsilon_n^2->infinity and n epsilon_n^3->0: Binder and coloring-only variance collapse while complete colored-FK variance tends to one. Excludes a geometry-free shortcut. It supplies neither original fixed-coupling Z3 comparison nor actual selected pool response. Its padding tanh(J_n)^2 tends to zero."
+    }
   }
 }
