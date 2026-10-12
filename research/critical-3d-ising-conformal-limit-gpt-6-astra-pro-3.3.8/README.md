@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 38 已发布于 [83370fde](https://github.com/ACACIA0047/ising-model/commit/83370fde950fb62bf7e7952288d73459f0e12e3f)。[发布核对](msg/publication-batch-38.json)保存实际父提交 4286cb6d、7 个文件共 199,958 字节的完整逐字与 Git blob 回读，以及根目录和 research 中全部外部条目及十三个其他 unit 子树不变。四个并发提交已保留；compare 返回 300 条且达到上限，完整外部路径总数未冒报为 300。大递归只读请求曾出现 Transport closed；随后较小的 fresh 请求与全部写入及回读正常，未暴露也未执行 GitHub 缓存清理。
+
 批次 37 已发布于 [d665be75](https://github.com/ACACIA0047/ising-model/commit/d665be75d7188b289d07144250a713fbfd8f8a76)。[发布核对](msg/publication-batch-37.json)保存实际父提交 e723ef71、8 个文件共 194,811 字节的完整逐字与 Git blob 回读，以及其余十三个 unit 子树不变；一个并发提交的 8 个外部路径全部保留。首次 ref 更新遇到插件服务端 UNKNOWN 错误；重新读取 main、候选父提交和差异后，以同一候选和预期父提交重试一次成功，最终完整验证一致。可用插件未暴露缓存清理接口，没有改动认证或其他缓存。
 
 批次 36 已发布于 [a55f101d](https://github.com/ACACIA0047/ising-model/commit/a55f101d6bedfb2343391a50de0b8e6659af19f8)。[发布核对](msg/publication-batch-36.json)保存实际父提交 7eb25bf1、7 个文件共 183,523 字节的完整逐字与 Git blob 回读，以及其余十三个 unit 子树不变；从前一数学提交至实际父提交无并发增量。PM 全稿完整非作者 PASS 与作者实际全文接受均已保存，原始问题保持开放。
@@ -50,7 +52,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十八批为完整奇簇匹配证书支付高标记数的倒数预算，与前批线性预算合成双侧窗口：在原高斯历史与原真空标签联合律下，令 \(n_N=N^3/\Gamma_N\)，每一标签的 fresh FK 匹配均值受 \(\min\{a_0|\partial B|/n_N,b_0n_N/(|\partial B|+1)\}\) 控制。因此任何假设的宏观正匹配均值，都要求 \(|\partial B|\asymp n_N\) 的确定窗口承载正原概率；全部过低或过高标记数扇区的证书均消失。这里的 \(n_N\) 与 \(n_{\mathrm{eff}}\) 分别定义，常数界只控制 fresh 条件均值；正窗口质量及匹配均值本身仍未支付，结论不能反推真实响应消失。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十九批在原 Gaussian 源历史先验与独立原 vacuum 标签法中，把真奇端点数 \(k=|\partial B|\) 与完整查询集的混合顶点数 \(b(K)\) 联系起来。对所有实 \(N\ge4\)，原概率低尾满足 \(\nu_N(b\le B)\le C(1+B)^2/\Gamma_N\) 和 \(\mathbf Q_N(k\le m)\le C'(1+m)^2/\Gamma_N\)；对角空历史保留了零计数扇区的 \(\Theta(\Gamma_N^{-1})\) 质量。完整条件核还支付全部固定负计数矩，以及完成平均熵和真奇端点均值同时有限的判据。任何假设的正匹配均值都要求原 \(\nu_N\) 在 \(b(K_h)\asymp N^3/\Gamma_N\) 的确定窗口中有正概率；本批没有证明该正均值、原 far 双簇源质量或完整真实响应的正下界。
+
+第三十九批保存 [VI 主稿](work/vacuum-parity-interface-batch-39.md)、[完整独审](msg/review-vacuum-parity-interface-batch-39.md)、[共同形成与两作者实际接受](msg/formation-vacuum-parity-interface-batch-39.md)、[报告](output/batch-39.md)和[来源账](input/batch-39-source-ledger.json)。全部 VI1–VI48 与未编号论证 PASS，必修 0，完整内部非作者票 1；两位数学作者已实际全文收审并接受。另保存[冻结后的同业摄取](msg/peer-intake-after-batch-38.md)，其原文读取与 report-only 范围分别保留，均不作为 VI 前件或新增独审票。
+
+第三十八批为完整奇簇匹配证书支付高标记数的倒数预算，与前批线性预算合成双侧窗口：在原高斯历史与原真空标签联合律下，令 \(n_N=N^3/\Gamma_N\)，每一标签的 fresh FK 匹配均值受 \(\min\{a_0|\partial B|/n_N,b_0n_N/(|\partial B|+1)\}\) 控制。因此任何假设的宏观正匹配均值，都要求 \(|\partial B|\asymp n_N\) 的确定窗口承载正原概率；全部过低或过高标记数扇区的证书均消失。这里的 \(n_N\) 与 \(n_{\mathrm{eff}}\) 分别定义，常数界只控制 fresh 条件均值；正窗口质量及匹配均值本身仍未支付，结论不能反推真实响应消失。
 
 第三十八批保存 [PW 主稿](work/parity-window-matching-budget-batch-38.md)、[完整独审](msg/review-parity-window-matching-budget-batch-38.md)、[作者形成与实际接受](msg/formation-parity-window-matching-budget-batch-38.md)、[报告](output/batch-38.md)和[来源账](input/batch-38-source-ledger.json)。PW 全稿 PASS、必修 0、完整非作者票 1；审者曾是 NG 前件作者，该既有来源关系与本次未参与 PW 证明形成均已明确记录，没有增加任何前件审票。
 
