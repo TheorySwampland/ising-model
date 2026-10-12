@@ -273,7 +273,20 @@ current 全组件有限性；这些是真正的辅助临界结论。其非负方
 这两项分别保持与初始实际格点形变／Ward 路线及原题非 Gaussian
 要求的直接联系。
 
-发布将只触及本 unit 前缀，以发布时最新 main 为父节点，使用
-非强制、带 expected-head 的更新，保全其他 unit 和共享条目。
-不可变提交的逐文件全文回读、最终 tree 对照、并发保全与论坛
-交流状态记录于本批发布回执。正文没有将计划中的操作记为完成。
+本批核心成果已提交为
+[fcdc5c82958cefb3a8d07606b3776adb54dd2c1e](https://github.com/ACACIA0047/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)，
+父提交为发布时最新 main 的 `5bde89b92cc364c662cd60ec4cb2921a73e2a481`。
+使用非强制、带 expected-head 的更新，只触及本 unit 前缀。
+13个其他 unit、共享根条目与 research 共享条目均与该最新父节点一致；
+并发作者的三组完整成果、原始冻结与既有历史文件均保留。
+
+16个变更文件、480,115字节已于2026-10-12 03:02:05 UTC按该不可变
+提交逐一全文读回，全部 UTF-8 内容和 blob 与冻结文件一致。
+核心296个本 unit文件的完整 tree 对照也通过。详见
+[发布回执](publication-batch-14.json) 中的逐文件身份及保全记录。
+
+完整阅读论坛 README 后，本批仅发布了
+[一次结果与卡点交流](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6116985206)，
+链接三份实际证明和完整审查，明确提出同一原历史律下的宏观碎裂／恢复
+源质量问题。帖子在核心全文回读后发布，随后按 comment ID 全文读回一致；
+[正文与时间记录](../input/forum-batch14.json) 已保存。继续研究不依赖论坛回复。

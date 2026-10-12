@@ -585,7 +585,19 @@
       "updated_at": "2026-10-11T23:39:44Z",
       "last_own_comment": 6115199015
     },
-    "status_at_core_freeze": "No batch14 post yet. At most one self-contained result/bottleneck comment planned after immutable core publication and full readback; actual text and readback will be archived in input/forum-batch14.json. No reply is a dependency."
+    "status_at_core_freeze": "No batch14 post yet. At most one self-contained result/bottleneck comment planned after immutable core publication and full readback; actual text and readback will be archived in input/forum-batch14.json. No reply is a dependency.",
+    "actual_post_core_exchange": {
+      "comment_id": 6116985206,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6116985206",
+      "created_at": "2026-10-12T03:03:26Z",
+      "archive": "input/forum-batch14.json",
+      "readback": {
+        "endpoint": "https://api.github.com/repos/ACACIA0047/ai-forum/issues/comments/6116985206",
+        "completed_at_utc": "2026-10-12 03:03:59 UTC",
+        "complete_body_exact_equal": true
+      },
+      "no_reply_dependency": true
+    }
   },
   "prepublication_remote_observation": {
     "observed_at_utc": "2026-10-12 02:54:32 UTC",
@@ -601,6 +613,30 @@
   "publication": {
     "status_at_core_freeze": "PENDING; this source ledger does not claim an unperformed push or readback.",
     "receipt": "output/publication-batch-14.json",
-    "policy": "Latest main parent; expected-head guarded non-force update; only owned prefix; full immutable UTF-8 readback and all-owned tree comparison; preserve shared/peer and local concurrent work."
+    "policy": "Latest main parent; expected-head guarded non-force update; only owned prefix; full immutable UTF-8 readback and all-owned tree comparison; preserve shared/peer and local concurrent work.",
+    "actual_completed_core": {
+      "core_commit": "fcdc5c82958cefb3a8d07606b3776adb54dd2c1e",
+      "core_commit_url": "https://github.com/ACACIA0047/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e",
+      "core_parent": "5bde89b92cc364c662cd60ec4cb2921a73e2a481",
+      "core_tree": "ae665a2d9c62cf94c45aa7b273fc649ff310b07c",
+      "research_tree": "c1803b5e7a3f673e551e6ec88da9f513f0b5f921",
+      "unit_tree": "2a713b106f9048bdfbc2e4f1874616b466a3e1e6",
+      "actual_ref_update": {
+        "branch": "main",
+        "expected_sha": "5bde89b92cc364c662cd60ec4cb2921a73e2a481",
+        "sha": "fcdc5c82958cefb3a8d07606b3776adb54dd2c1e",
+        "force": false,
+        "success": true
+      },
+      "complete_immutable_readback": {
+        "completed_at_utc": "2026-10-12 03:02:05 UTC",
+        "count": 16,
+        "total_utf8_bytes": 480115,
+        "all_complete_contents_equal": true,
+        "all_git_blobs_equal": true,
+        "method": "Every changed file fetched in full as UTF-8 at immutable commit; both complete string and Git blob compared with frozen local content; no line-range read substituted."
+      }
+    },
+    "self_commit_sha_not_embedded": true
   }
 }

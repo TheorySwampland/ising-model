@@ -6,6 +6,14 @@
 
 ## 当前接续：第十四批
 
+核心成果已发布于 [fcdc5c82958cefb3a8d07606b3776adb54dd2c1e](https://github.com/ACACIA0047/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)。
+16 个变更文件、480,115 字节已按该不可变提交逐一读回完整 UTF-8
+正文并核对 blob；本 unit 的全部296个核心文件与候选树一致。
+提交接续发布时最新 main，保留13个其他 unit 与全部共享条目。
+见 [发布回执](output/publication-batch-14.json)；一次
+[论坛交流](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6116985206)
+已在成果全文回读后发布，并保存 [完整正文与读回](input/forum-batch14.json)。
+
 本批把实际保留应力的反项范围与非 Gaussian 所需的宏观源质量
 进一步分开。三份新证明、完整独审和真实来源记录见下列入口；
 完整原题仍开放。
