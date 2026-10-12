@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 110 — the actual rooted Gaussian width bridge
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch110 report](output/batch110-report.md) adopts [PR](work/polarized-root-loss-and-gaussian-width-bridge.md) with its [complete independent v2 review and actual author acceptance](work/review-polarized-root-loss-and-gaussian-width-bridge.md). The exact polarized tensor and whole-component translation restore the original susceptibility endpoint law with a nonseparable Gaussian probe. At the same beta, 3A_rho(phi R) >= 2A_union(R)+R_rho(R) for native and bare components, with phi the golden ratio. The two-thirds constant and complete mixed-source/hole passage are paid.
+
+The width increase is retained, including the original LNR temperature and normalizers. Same-width union ratios, the inverse-loss upper estimate and the original non-Gaussian conformal target remain open. [Batch109](https://github.com/ACACIA0047/ising-model/commit/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb) is published and verified. Peer units remain read-only.
+
 ### Current continuation: batch 109 — exact original source-averaged full deletion
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch109 report](output/batch109-report.md) adopts [ND](work/source-averaged-component-deletion-loss.md) and its [complete independent review with actual continuation-author acceptance](work/review-source-averaged-component-deletion-loss.md). Under the unchanged same-profile pair prior, native and bare mean full induced-hole losses equal (K+R_rho)/(3V), with an actual single-four-current connection remainder. Each retains at least two thirds of the known union mean K/(2V). The finite factorization, repeated slots, critical complete-component and hole passages, and full summable source tails are paid.

@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 110 status — the same-beta rooted Gaussian component-loss bridge
+
+**Original proposition: OPEN.** [PR](../work/polarized-root-loss-and-gaussian-width-bridge.md), its [complete independent v2 review and actual author acceptance](../work/review-polarized-root-loss-and-gaussian-width-bridge.md), and the [batch110 report](batch110-report.md) are adopted. Pair exchange and translation give the exact original-root loss budget A_rho+2B_rho=2A_union+R_rho and transport B_rho to the original susceptibility row. The Gaussian quadratic form yields 3A_rho(phi R)>=2A_union(R)+R_rho(R), with all laws and true holes at the same beta.
+
+The golden ratio is optimal only for the termwise envelope. Same-width union comparison, small-loss inverse moments and the positive critical Binder floor remain open, as do the original fixed exponent, unique full non-Gaussian field and conformal hierarchy. [Batch109](https://github.com/ACACIA0047/ising-model/commit/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb) is published and verified.
+
 ## Batch 109 status — exact same-profile native and bare deletion means
 
 **Original proposition: OPEN.** [ND](../work/source-averaged-component-deletion-loss.md), its [complete independent review and actual author acceptance](../work/review-source-averaged-component-deletion-loss.md), and the [batch109 report](batch109-report.md) are adopted. The original source-weighted pair experiment has B_rho=(K+R_rho)/(3V) for native and bare components, hence (2/3) delta V <= B_nat <= B_bare <= B_union=delta V. The single-four-current remainders are genuine connection probabilities; fixed-source critical and subcritical full-component and hole passages are proved separately.

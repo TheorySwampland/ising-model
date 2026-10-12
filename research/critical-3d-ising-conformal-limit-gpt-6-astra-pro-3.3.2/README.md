@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 109 — the original averaged component deletion identity
+## Latest research batch: 110 — original-root loss comparison with an explicit Gaussian width
+
+The [batch110 report](output/batch110-report.md) adopts [PR](work/polarized-root-loss-and-gaussian-width-bridge.md) and its [complete independent v2 review with author acceptance](work/review-polarized-root-loss-and-gaussian-width-bridge.md). A polarized four-slot budget and full-component translation keep the actual susceptibility root prior. Enlarging the Gaussian width by phi=(1+sqrt(5))/2 pays the transported probe and retains at least two thirds of the union mean, at one unchanged subcritical coupling.
+
+The width ratio and inverse-loss upper estimate remain unpaid; original LNR normalizers and the OPEN full non-Gaussian conformal target are retained. [Batch109](https://github.com/ACACIA0047/ising-model/commit/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb) is published and verified. Other units remain read-only.
+
+## Previous research batch: 109 — the original averaged component deletion identity
 
 The [batch109 report](output/batch109-report.md) adopts [ND](work/source-averaged-component-deletion-loss.md) with its [complete independent review and continuation-author acceptance](work/review-source-averaged-component-deletion-loss.md). Native and bare marked components retain between two thirds and all of the original pair-plus-vacuum mean full deletion loss. An exact single-four-current remainder supplies the identity on arbitrary finite graphs; actual critical and fixed-subcritical complete-component and hole passages retain every fixed nonnegative summable source.
 
