@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十六批，2026-10-12
+## 当前接续记录：第四十七批，2026-10-12
+
+[报告](output/batch-47.md) · [报告核对](work/review-batch-47.md) · [来源](input/batch47-source.json) · [第 46 批真实收据](input/batch46-publication-receipt.json)。原题仍 OPEN，unit 与完整原目标不变。
+
+[FC](work/four-cycle-current-domination.md)解析关闭原四环全部端点与递增组件事件，含完整原 parity 扇区、任意实场、零边和重复根；经已有单割点闭合，原未再归一化的 marked 比较扩展到边/三角/四环块图。两处新 max 引理穷尽全部有限顶点与无界方向，无数学扫描。
+
+同一原 source、current Gram 和实际输出的 \(\mathcal L(t)\le1\) 对该有限图类全部有限时间成立，原 \(g\Phi\) 分别递增的整笔费用传播，DC 的14/28/36与AC固定收缩沿其原假设继承。[完整独审](work/review-four-cycle-current-domination.md)一张，[作者接收](work/four-cycle-current-domination-author-acceptance.md)与报告接收零额外票。
+
+仍未付 moving \(H_C\)、一般四点正对角块/更大二连通块与原三维全极限；格点方格沿边重叠不满足单割点假设。本批不增加 fixed-\(R\) passage，既有成果保持。第46批实际幅值/添叶桥独立保留，未成为FC前提。
+
+## 历史接续记录：第四十六批，2026-10-12
 
 [报告](output/batch-46.md) · [报告核对](work/review-batch-46.md) · [来源](input/batch46-source.json) · [第 45 批真实收据](input/batch45-publication-receipt.json)。原题仍 OPEN，unit 与完整原目标不变。
 

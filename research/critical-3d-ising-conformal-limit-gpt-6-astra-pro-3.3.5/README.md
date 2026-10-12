@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第四十七批：原四环完整支配与有限块类扩展（2026-10-12）
+
+[报告](output/batch-47.md) · [报告核对](work/review-batch-47.md) · [来源](input/batch47-source.json) · [第 46 批收据](input/batch46-publication-receipt.json)。原题仍 OPEN。
+
+- [FC](work/four-cycle-current-domination.md)：完整原 double-current 下五个相邻、四个相对及十四个重复根 upsets 全部支付。两个新最大值引理给全部混合符号实场的解析证明，完整环权、零边和源归一化均保留。
+- 通用单割点闭合扩展到边、三角、无正对角边四环组成的有限块图；原全源 \(Q_k\)、全有序 \(T_0\)、原 \(\Pi_0\) 与同一实际输出不变，全部有限 \(t\) 有 \(\mathcal L(t)\le1\)。
+- 只在原 \(g\Phi\) 分别递增及各自额外假设下传播整笔费用；不推出单 pair 质量一、时间单调性、MC9或完整 moving 张量。正对角块、共享边的格点方格与一般三维盒子仍未覆盖。
+- [完整非作者审查](work/review-four-cycle-current-domination.md)及[作者全文接收](work/four-cycle-current-domination-author-acceptance.md)已闭合，一张新FC票；保留[旧11/14 checkpoint](input/batch47-fc-checkpoint-history.md)和[已发布论坛原文证据](input/batch47-forum-publication-receipt.json)，不倒填历史。
+
 ### 第四十六批：实际幅值—符号与原 current 添叶桥（2026-10-12）
 
 [报告](output/batch-46.md) · [报告核对](work/review-batch-46.md) · [来源](input/batch46-source.json) · [第 45 批收据](input/batch45-publication-receipt.json)。原题仍 OPEN。

@@ -1,5 +1,17 @@
 # Input
 
+## 第四十七批来源与采用边界（2026-10-12）
+
+[batch47-source.json](batch47-source.json)绑定FC五件精确冻结包：[正文](../work/four-cycle-current-domination.md)、[原source](../work/four-cycle-current-domination-source.json)、[原freeze](../work/four-cycle-current-domination-author-freeze.json)、[完整独审](../work/review-four-cycle-current-domination.md)、[作者接收](../work/four-cycle-current-domination-author-acceptance.md)。五件保留在同一目录以闭合冻结相对链接，不改正文任何字节。
+
+另保存[旧checkpoint](batch47-fc-checkpoint-history.md)、[第46批真实收据](batch46-publication-receipt.json)和[论坛发布原文读回](batch47-forum-publication-receipt.json)。后两项只记录实际已发生动作；论坛仅使用已发布TG/CHD/CHU，不倒填FC或ALB。
+
+FC作者review_sixth_curvature，root路线及失败锥为作者侧；review_source_defect完整独审604 LF正文、337 LF来源、87 LF冻结及全部FC1–57/无编号后PASS，442 LF审稿由作者全文接收。只有一张新FC票；旧TG/RP/AC/DC前提及其实际阅读范围明确继承，报告采用核对零额外票。
+
+新数学为有限解析证明，无数学程序或扫描。边/三角/四环块类的原递增组件比较和固定mark费用已付，moving covariance/score完整第四张量、共享边拼接、增长三维盒子与新实R传递仍未付。原完整题面、既有fixed-R成果和原相对下界保持。
+
+基线为第46批d394b468641caeaa31a61717b5d155dcf876d1f5，自有树611e83c018bc375a0ba9fa49e3efed3c3c662cf2：706项/700blob/6目录。本批最终11新+3nav=14变更，保护697旧非导航及其他13个unit；真实最新父树、非强制更新与全部变更逐字读回完成后才写发布收据。
+
 ## 第四十六批来源与采用边界（2026-10-12）
 
 [batch46-source.json](batch46-source.json)绑定 ALB 原主稿、[作者 source](batch46-alb-author-source.json)、[原 freeze](batch46-alb-author-freeze.json)、完整独审及[作者全文接收](batch46-alb-author-acceptance.md)，另保存[第 45 批真实收据](batch45-publication-receipt.json)。[报告](../output/batch-46.md)与[采用核对](../work/review-batch-46.md)只使用对应精确字节。
