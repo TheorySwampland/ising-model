@@ -1,0 +1,86 @@
+{
+  "recorded_utc": "2026-10-12T05:43:58.094958+00:00",
+  "phase": "BCR independent review, after full candidate/proof reading",
+  "shell_or_metadata_nonzero_exits": 1,
+  "failure": {
+    "script": "intake_bcr.py",
+    "initial_line": 70,
+    "exception": "KeyError: id",
+    "cause": "Own prior-role coverage rows identify their source by path and do not require an id field; initial generic map wrongly required id.",
+    "completed_before_error": "Candidate46 identities and47 fileset checked;10 exact new top copies written.",
+    "not_completed_before_error": "Source37 origin checks and new intake report had not been produced."
+  },
+  "recovery": {
+    "schema_inspected": true,
+    "own_script_amended": "Use existing id when present, otherwise the actual recorded path; allow existing identical retained copies with no overwrite.",
+    "success_of_next_run_not_yet_claimed": true
+  },
+  "old_or_candidate_bytes_changed": false,
+  "mathematical_programs": 0,
+  "received_helpers_executed_or_imported": 0,
+  "source_navigation_display_clipping": 1,
+  "navigation_recovery": "Required CFK167-330 and RPF171-248/274-294 displayed in complete bounded follow-up ranges; broad search counted as navigation only.",
+  "candidate_body_display_clipping": 0,
+  "actual_successful_initial_recovery": {
+    "recorded_utc": "2026-10-12T05:44:04.166995+00:00",
+    "candidate_bound": 46,
+    "candidate_fileset": 47,
+    "sources": 37,
+    "old_freeze_identities": 6,
+    "old_nested_rows_structural_only": 162,
+    "differences": 0,
+    "historical_pre_recovery_flag_above_preserved": true
+  },
+  "subsequent_current_events": [
+    {
+      "type": "display_clipping",
+      "phase": "late FNC source scope",
+      "details": "Combined two independent outputs totaled12294 tokens and outer output was truncated.",
+      "recovery": "All affected projected records77-89 redisplayed in a complete bounded call.",
+      "candidate_or_mathematical_body_affected": false
+    },
+    {
+      "type": "own_readonly_metadata_nonzero_exit",
+      "phase": "late FNC schema navigation",
+      "exception": "KeyError: bound_objects",
+      "cause": "Own inline projection assumed author-style bound_objects; actual FNC reviewer freeze uses bound_files.",
+      "side_effects": "Read-only display; no files written, no verification/copy success claimed.",
+      "recovery": "Actual bound_files schema inspected; correct all non-bound headers and needed final-verification fields displayed.",
+      "associated_display_clipping": "Wrong exclusion displayed134 identity rows; tool output clipped10911 tokens at6500. No full raw freeze read credited; all needed headers restored and134 identities now separately verified."
+    }
+  ],
+  "final_current_counts_at_late_receipt": {
+    "own_nonzero_metadata_exits": 2,
+    "own_display_clipping_episodes": 3,
+    "candidate_main_clipping": 0,
+    "unresolved_adopted_semantic_gaps": 0
+  },
+  "updated_utc": "2026-10-12T05:54:12.803407+00:00",
+  "later_final_readback_event": {
+    "type": "display_clipping",
+    "actual_marker": "658 tokens truncated",
+    "scope": "Presentation of source-object-coverage author_source_records14–26 during final readback; exact layer not inferred.",
+    "recovery": "Records19–21 fully redisplayed in standalone call. All adopted fields recovered.",
+    "candidate_math_affected": false
+  },
+  "current_final_counts_after_coverage_readback": {
+    "own_nonzero_metadata_exits": 2,
+    "own_display_clipping_episodes": 4,
+    "candidate_main_clipping": 0,
+    "unresolved_adopted_semantic_gaps": 0
+  },
+  "subsequent_header_projection_event": {
+    "type": "display_clipping",
+    "phase": "final metadata schema navigation after continuation",
+    "actual_report": "nested output4356 tokens at3000;1356-token clipping marker",
+    "scope": "Own source coverage projection included already-read nested late FNC core arrays; no candidate mathematical text or new adopted theorem affected.",
+    "recovery": "Changed fields and schema projected in bounded follow-up; late FNC core identities/scopes reprojected separately before freeze. Previous complete semantic reads remain recorded."
+  },
+  "current_final_counts_after_final_projection": {
+    "own_nonzero_metadata_exits": 2,
+    "own_display_clipping_episodes": 5,
+    "candidate_main_clipping": 0,
+    "unresolved_adopted_semantic_gaps": 0
+  },
+  "latest_event_recorded_utc": "2026-10-12T06:19:27.447157+00:00"
+}

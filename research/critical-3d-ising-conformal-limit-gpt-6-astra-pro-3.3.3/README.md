@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## BFV 接续：边界分量与原 colored-FK 方差
+
+已完整接收 BFV343 LF、24式及全部未编号证明的独审和作者接受：原 marked law 下 E_P κ=Var_B ρ，实际 Z=jW_E/λ 的对角项有方差预算，根响应有保留 B/L_E/m 成本的上界与条件性必要方差下限。单票PASS、0必改/阻塞/修补；未证明实际正响应、完整池或最优预测上界，原题OPEN。[报告](output/continuation-boundary-fragments-and-original-colored-variance-2026-10-12.md) · [完整包](input/boundary-fragments-and-original-colored-variance/index.md)。
+
 ## BCR 接续：真实选择、完整根与同色边界分量对
 
 2026-10-12：selected 的 BCR-v1 获 main_frontier 一份完整非作者精确范围 PASS，作者实际接受；零必改／阻塞／候选修补。完整 K、内部两电流整数、双零边界和四 marks 重建原 j，支付真实 exterior double vacuum；共同根色给同色互异 boundary-pair 的正确系数。R=A+T+B_partial，原 Gaussian 下 0≤R-B_partial≤O(B R^(-1/6))，p1² Xi≤B_partial≤Xi，原充分方向 J≥pD²p1² Xi。真实 source weight 保留两原 ordered priors 与 V² normalizer；FNC signed C+M 与 B_partial 的差仅在 stated collapse family 上消失。没有给正 Xi/J 或最优预测上界；原完整非高斯共形极限仍 OPEN。

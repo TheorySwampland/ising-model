@@ -1,0 +1,29 @@
+{
+  "kind": "Own unfrozen source-scope field naming clarification",
+  "recorded_utc": "2026-10-12T05:44:53.534013+00:00",
+  "changed_record_count": 46,
+  "field_before": "source_actor",
+  "field_after": "source_packet_supplier",
+  "reason": "The field identifies the supplier of BCR copies, not the proof author of every older source body; original actors remain governed by original bodies and frozen role ledgers.",
+  "scope_before": {
+    "bytes": 163835,
+    "LF": 3174,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "be2fa16ad6c8c2467c38116e7103939739876491de07554add320132783f6a71",
+    "git_blob": "c1aab60958a0e5602aad7a24bfa2b6d5e419390b"
+  },
+  "scope_after": {
+    "bytes": 164433,
+    "LF": 3176,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "110a6c4fceb0fff1417e299bd3164e49de88a8b75dead8a71bf978b498c8f59e",
+    "git_blob": "eb1a3f3a4ff3798affeb9710efa10434596b7d23"
+  },
+  "source_reading_ranges_or_original_source_identities_changed": false,
+  "candidate_or_old_frozen_objects_changed": false,
+  "mathematical_programs": 0,
+  "received_helpers_executed_imported_or_sourced": 0,
+  "own_uv_invocations_through_this": 3
+}

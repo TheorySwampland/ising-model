@@ -1,0 +1,158 @@
+{
+  "kind": "BFV reviewer current-stage failure and display recovery",
+  "reviewer": "/root/source_response_route",
+  "own_nonzero_command_exits": 4,
+  "own_UV_failures": 1,
+  "own_semantic_schema_projection_misses": 2,
+  "schema_projection_miss": {
+    "phase": "recover prior-scope projection after continuation",
+    "wrong_fields": [
+      "path",
+      "matched_prior_records"
+    ],
+    "actual_result": "jq exit 0 with null/empty projections; not credited as successful semantic reading",
+    "correct_fields": [
+      "author_copied_path",
+      "own_prior_registry_matches"
+    ],
+    "recovery": "Read exact first-record schema, then full records12:24 and24:37 projected registry/category/scope/ranges",
+    "files_or_candidate_mutated": false,
+    "resolved": true
+  },
+  "display_clipping_episodes": [
+    {
+      "id": 1,
+      "scope": "BFV roles53 combined output",
+      "reported_missing_tokens": 74,
+      "recovery": "Standalone full53 cat, later whole reread",
+      "resolved": true
+    },
+    {
+      "id": 2,
+      "scope": "Broad old-source rg navigation",
+      "reported_original_tokens": 3419,
+      "requested_tokens": 3000,
+      "recovery": "Short tag/basename navigation and exact SP/IRM/PPD body ranges; navigation not full source reading",
+      "resolved": true
+    },
+    {
+      "id": 3,
+      "scope": "Outer combined response containing BFV source-manifest1–250",
+      "reported_total_tokens": 12428,
+      "outer_limit": 10000,
+      "recovery": "Complete1–250 displayed; all1510 raw source-manifest LF covered",
+      "resolved": true
+    },
+    {
+      "id": 4,
+      "scope": "PPD134–210 body display",
+      "reported_missing_tokens": 382,
+      "layer": "Not inferred from budgets",
+      "recovery": "Full145–182 standalone read",
+      "resolved": true
+    },
+    {
+      "id": 5,
+      "scope": "All37 personal-prior-scope projection",
+      "reported_original_tokens": 8930,
+      "requested_tokens": 6000,
+      "recovery": "0:12,12:24,24:37 complete adopted projection; separate semantic schema miss recorded above",
+      "resolved": true
+    },
+    {
+      "id": 6,
+      "scope": "Late BCR first combined main/source/execution intake",
+      "reported_combined_tokens": 16956,
+      "outer_limit": 16000,
+      "visible_truncation_marker_tokens": 4038,
+      "recovery": "Main161 standalone; scope88/contact61/readback47 fullcat; opening20/failure86 fullcat",
+      "resolved": true
+    },
+    {
+      "id": 7,
+      "scope": "Late BCR source-object author_source_records0:12",
+      "reported_original_tokens": 6069,
+      "requested_tokens": 5000,
+      "reported_missing_tokens": 1069,
+      "recovery": "Records4:7 all fields standalone",
+      "resolved": true
+    },
+    {
+      "id": 8,
+      "scope": "First final readback batch: external records0:12 combined with prose and12:24",
+      "reported_total_tokens": 11586,
+      "outer_limit": 10000,
+      "visible_missing_tokens": 1586,
+      "recovery": "All external records0:12 displayed again completely;12:24 complete in first batch;24:36 and36:49 subsequently complete.",
+      "resolved": true
+    },
+    {
+      "id": 9,
+      "scope": "BCR acceptance identity projection included unintended all_bound_rows_checked; same batch current receipt schema display also clipped",
+      "reported_acceptance_original_tokens": 14984,
+      "requested_acceptance_tokens": 8000,
+      "visible_missing_tokens": 6984,
+      "second_projection_visible_missing_tokens": 1789,
+      "recovery": "Complete intended author noncollection fields and both packets excluding actual all_bound_rows_checked separately read; current receipt selected metadata and final scope headers separately read. Repeated134 check rows deliberately not claimed full or rerun.",
+      "resolved": true
+    },
+    {
+      "id": 10,
+      "scope": "Own unfrozen writer first100-line inspection combined with prior-schema samples",
+      "reported_original_tokens": 3314,
+      "requested_tokens": 3000,
+      "reported_missing_tokens": 314,
+      "recovery": "Own writer lines47–62 separately read in full, including the clipped manual-formula rows; actual prior anchor constructor131–159 separately read. These are my serialization source, not a received mathematical helper or a new proof run.",
+      "resolved": true
+    }
+  ],
+  "current_display_clipping_count": 10,
+  "candidate_main_complete_reads": 2,
+  "candidate_main_display_clipping": 0,
+  "unresolved_adopted_semantic_gaps": 0,
+  "EOF_precision_recovery": {
+    "root_candidate_reception_actual_LF": 15,
+    "earlier_root_candidate_reception_estimate": 17,
+    "late_BCR_opening_actual_LF": 20,
+    "late_BCR_failure_actual_LF": 86,
+    "earlier_late_BCR_navigation_estimates": [
+      19,
+      98
+    ],
+    "full_cat_reading_covered_actual_EOF": true,
+    "old_frozen_objects_changed": false
+  },
+  "other_actors_or_old_stage_error_counts_inherited": false,
+  "metadata_checks_are_not_mathematical_proofs": true,
+  "mathematical_programs": 0,
+  "received_helper_execution_import_source": 0,
+  "new_repository_or_primary_GET": 0,
+  "remote_writes": 0,
+  "original_problem": "OPEN",
+  "own_nonzero_shell_cells": 2,
+  "late_metadata_recoveries": [
+    {
+      "kind": "missing short locator",
+      "actual": "Two jq commands tried handoff freeze.json; one shell cell exit2. rg actual inventory showed acceptance-freeze.json.",
+      "recovery": "Read actual249 LF acceptance-freeze and check its handed SHA; no source mutation.",
+      "resolved": true
+    },
+    {
+      "kind": "wrong prior registry key",
+      "actual": "jq canonical_records[0]|keys failed because actual key is records; shell final command exited0, this jq error counted separately.",
+      "recovery": "Complete top-level keys read; final verifier uses records. No reading inferred from failed projection.",
+      "resolved": true
+    }
+  ],
+  "nonzero_count_definition": "Three explicitly erroring jq invocations in two episodes plus one self-written UV verify invocation; two returned nonzero shell cells (exit2 and exit1).",
+  "final_verifier_first_attempt": {
+    "exit_code": 1,
+    "exception": "AssertionError at source member cardinality",
+    "cause": "Own final verifier wrongly treated every one of37 source bindings as an ordinary member. The original receiver correctly distinguished34 explicit members and3 freeze-itself objects.",
+    "actual_recovery_action": "Read original self-written receiver binding branch and all37 original path/freeze locators; corrected only own new verifier to preserve the freeze-itself case.",
+    "candidate_or_source_difference": false,
+    "mathematical_repair": false,
+    "partial_final_verification_file_created": false,
+    "successful_retry_not_preclaimed": "The following actual successful final-verification.json and final-readback.md, if produced, record resolution."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "Actual BFV first staging preparation failure and bounded locator recovery",
+  "actor": "/root",
+  "failed_command": "uv run --no-project python oct11-root-continuation/plb-tools/prepare_additive_batch.py oct11-root-continuation/bfv-publication-seed.json",
+  "exit_code": 1,
+  "actual_output": "Traceback (most recent call last):\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/plb-tools/prepare_additive_batch.py\", line 153, in <module>\n    main()\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/plb-tools/prepare_additive_batch.py\", line 96, in main\n    before = base.read_bytes()\n             ^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1019, in read_bytes\n    with self.open(mode='rb') as f:\n         ^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/028fc82c1e64/oct12-bcr-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/status.md'\n",
+  "original_seed_identity": {
+    "bytes": 94787,
+    "LF": 1961,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "fde0886e6b200f1f4fb15abb1885ad78ef0fda0d0287cbeed616b3043a4e7642",
+    "git_blob": "1deba4f76747d2b740bd1e87c93cb887518c5cff"
+  },
+  "root_cause": "Root-generated seed used status.md at unit top; verified BCR staging manifest and original BCR seed locate output/status.md with the same expected blob492082b80c779ad88b96f0bf8d9ad53cc834fda5.",
+  "actual_previous_state": "First prepare wrote identical intended ENTRY/README navigation outputs, then failed before source-manifest/assembly-config or staged batch existed. No remote mutation.",
+  "recovery_scope": "Create a separate v2 seed from the unchanged initial seed. Correct only third navigation destination/baseline and its relative links; append this execution evidence, exact initial seed, and root-owned recovery helper as extras. Original frozen research packets and first seed remain unchanged.",
+  "mathematical_changes": 0,
+  "received_helpers_executed": 0,
+  "old_frozen_objects_modified": 0,
+  "original_problem": "OPEN",
+  "recovery_execution_success_not_preclaimed": true
+}

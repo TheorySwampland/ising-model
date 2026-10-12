@@ -1,0 +1,832 @@
+{
+  "kind": "BFV-v1 complete independent formula/request/whole-body coverage",
+  "reviewer": "/root/source_response_route",
+  "compiled_utc": "2026-10-12T06:48:32.871432+00:00",
+  "candidate_identity": {
+    "bytes": 28387,
+    "LF": 343,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "e394f66cf222b9e40353c3b31c33a00aa93919d8fd3831e4824eec23407e25c6",
+    "git_blob": "de0f5ec359c5302ea160b0ea7896aa84a6fdc3de"
+  },
+  "actual_full_main_reads": [
+    [
+      [
+        1,
+        175
+      ],
+      [
+        176,
+        343
+      ]
+    ],
+    [
+      [
+        1,
+        175
+      ],
+      [
+        176,
+        343
+      ]
+    ]
+  ],
+  "candidate_main_clipping": 0,
+  "formula_count": 24,
+  "whole_body_group_count": 23,
+  "whole_body_LF_covered": 343,
+  "request_group_count": 10,
+  "formulas": [
+    {
+      "formula": "BFV1",
+      "display_LF": [
+        16,
+        22
+      ],
+      "tag_LF": 21,
+      "subject": "原 probability 与两个完整 ordered priors",
+      "manual_independent_check": "V>0，π总和1；所有重复 physical marks保留，仅源集用对称差。给生成pair后的两integer current law不变。K是实际完整raw union component，包括对角生成singleton。",
+      "source_contract": "CFK F7、SP原概率、BFV finite setup",
+      "retained_boundary": "无deleted prior或预先删除target pair。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV2",
+      "display_LF": [
+        26,
+        37
+      ],
+      "tag_LF": 36,
+      "subject": "真实 answered-loss / whole-chi / minimum-hit",
+      "manual_independent_check": "d为实际已回答loss；辅助hit已以真实normalized law积分，ω零分母为0。cap/guard/proper prospective exclusion/allowed crossing/late/γ及fixed corridor B都来自原IRM12–17和RPF2。完整K数据逐步重建β/F/E/j/Z。",
+      "source_contract": "LH3–10、IRM12–17、RPF2、SP几何",
+      "retained_boundary": "live第二残源不换vacuum；不扩成任意integer-dependent mask。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV3",
+      "display_LF": [
+        43,
+        50
+      ],
+      "tag_LF": 49,
+      "subject": "原physical kernel和同Z根响应",
+      "manual_independent_check": "q fair rawblocks、同色p1 augmentation、fair firstsign构成原K_G。r≥0且r≤Y用root-flip deletion；Z为完整K字段可测，故EZr=EZbar r。",
+      "source_contract": "CFK F1–11、RPF4/13–14",
+      "retained_boundary": "latent完整K字段不公开；无Z独立性假设。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV4",
+      "display_LF": [
+        56,
+        62
+      ],
+      "tag_LF": 61,
+      "subject": "完整 colored-FK base field",
+      "manual_independent_check": "S/T4/ρ/d含全部components及isolates。Base physical marginal为两原replicas，给q是coupling2J的FK参数1-exp(-4J)，区别actualaugmentationp1。Eρ=1。",
+      "source_contract": "CFK F7–11",
+      "retained_boundary": "不等同CCS coloring-only密度。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV5",
+      "display_LF": [
+        64,
+        70
+      ],
+      "tag_LF": 69,
+      "subject": "两conditional second moments",
+      "manual_independent_check": "给完整(q,Ω)的firstsigns公平独立，secondsign乘固定qC，两条件secondmoments皆S；U的条件mean为d。直接证明完整字段。",
+      "source_contract": "CFK完整sign kernel、BFV4",
+      "retained_boundary": "不从较粗字段norm反向提升。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV6",
+      "display_LF": [
+        74,
+        83
+      ],
+      "tag_LF": 82,
+      "subject": "2−δ 和 k! full-field预算",
+      "manual_independent_check": "条件Jensen与独立原replicas给四阶交叉项(2m4+2V²)/(4V²)=2−δ。非负源even moment卷积由(1−z)^(-1/2)平方的系数得k!；(-1)!!=1保留全部端点。",
+      "source_contract": "CCS14–15方法及完整review、原even moments",
+      "retained_boundary": "旧CFK较松常数仍有效；不是新primary范围。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV7",
+      "display_LF": [
+        91,
+        95
+      ],
+      "tag_LF": 94,
+      "subject": "原source-bias后的三阶根矩24",
+      "manual_independent_check": "原hidden-mark输出ρB；Y=E_Nρ，故EPY³≤EBρ⁴≤24。r≤Y和完整K conditional Jensen给EPbar r³≤24。额外ρ不能漏。",
+      "source_contract": "CFK F7–11、RPF deletion、BFV6",
+      "retained_boundary": "只未选择norm；targetprior仅此合法积分1。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV8",
+      "display_LF": [
+        103,
+        109
+      ],
+      "tag_LF": 108,
+      "subject": "真实完整根外部和h/κ/κ2",
+      "manual_independent_check": "保留四marks及internal counts条件化完整zero-boundary atom，factorial weights给两独立exterior vacua。h=1-exp(-2J nboundary)，仅有限边界接触components非零。",
+      "source_contract": "RPF13、BCR5/10、BFV§4",
+      "retained_boundary": "内部normalizers和两prior仍在原完整K law；非liveprefixvacuum。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV9",
+      "display_LF": [
+        111,
+        116
+      ],
+      "tag_LF": 115,
+      "subject": "单一共同root color的half系数",
+      "manual_independent_check": "给exterior joint(q,Ω)和rootcolor，不同D coinsets不交。单一fairroot平均给h/2与hhprime*1samecolor/2；不能乘无条件marginals。",
+      "source_contract": "BCR11与原kernel",
+      "retained_boundary": "不假设q给Ω后独立；pair不是1/4。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV10",
+      "display_LF": [
+        125,
+        128
+      ],
+      "tag_LF": 127,
+      "subject": "旧BCR三项root response",
+      "manual_independent_check": "total-square increase为a²+2aΣIWD+2ΣpairsIIprimeWDWDprime，两个2抵掉half，得Vbar r=a²+ab+qpartial。完整未编号rootflip证明已核。",
+      "source_contract": "BCR13、RPF旧flip/deletion",
+      "retained_boundary": "旧证明归旧来源；empty/singleton/zero components覆盖。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV11",
+      "display_LF": [
+        139,
+        142
+      ],
+      "tag_LF": 141,
+      "subject": "新增遗漏diagonal比较",
+      "manual_independent_check": "增强root mass square为(a+ΣIWD)²，比total-square increment多ΣIWD²，其条件mean为Vκ/2，故L=bar r+κ/2。",
+      "source_contract": "BFV8–10的完整展开",
+      "retained_boundary": "两种root二阶mass不可混同；重复marks未删。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV12",
+      "display_LF": [
+        144,
+        147
+      ],
+      "tag_LF": 146,
+      "subject": "非负fragment与deletion上界",
+      "manual_independent_check": "0≤h²≤h≤1给κ2≤κ≤EH ΣWD²/V=v；普通ferromagnetic source-zero-extension deletion给v≤1。",
+      "source_contract": "原spin variance比较、CFK exterior marginal",
+      "retained_boundary": "不声明raw-current support随机单调。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV13",
+      "display_LF": [
+        153,
+        158
+      ],
+      "tag_LF": 157,
+      "subject": "实际marked output law",
+      "manual_independent_check": "保持wawb/V与1(a↔b in Ω)的精确baseB密度。currents给marks law不变；独立targetpair留到未选择平均才积分1。",
+      "source_contract": "CFK F7及完整review",
+      "retained_boundary": "不是auxiliary joint或deleted-source prior。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV14",
+      "display_LF": [
+        160,
+        164
+      ],
+      "tag_LF": 163,
+      "subject": "原增强root square平均",
+      "manual_independent_check": "按同组件orderedpairs求和wawb WCa²/V²给T4含diagonal。Rademacher m4/V²=3Eρ²−2ET4，故EPL=3υ/2+δ。",
+      "source_contract": "CFK marked law、经典fourth moment",
+      "retained_boundary": "不能把EPL误写为υ+δ。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV15",
+      "display_LF": [
+        170,
+        173
+      ],
+      "tag_LF": 172,
+      "subject": "原root response平均",
+      "manual_independent_check": "先firstsign平均U得d，再sum qK=q_a的原标记权又得d，EPr=EBd²。Pplus/Pminus条件上使用disjoint signs，ρ²−d² mixed moment等于1−δ，得EPr=υ+δ。",
+      "source_contract": "RPF19旧calibration、BFV直接复核",
+      "retained_boundary": "只条件plus/minus独立；不宣称无条件独立。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV16",
+      "display_LF": [
+        184,
+        189
+      ],
+      "tag_LF": 188,
+      "subject": "精确原P碎片预算",
+      "manual_independent_check": "BFV11两边原P平均，减EPL−EPr=(3υ/2+δ)−(υ+δ)，得EPκ=υ；完整marks/counts只在此未选择expectation最终积分。",
+      "source_contract": "BFV11/14/15",
+      "retained_boundary": "与SP8/κ≤v相容但不循环依赖consistencycheck。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV17",
+      "display_LF": [
+        199,
+        206
+      ],
+      "tag_LF": 205,
+      "subject": "同实际Z的D1/D2",
+      "manual_independent_check": "κ²≤κ及EPκ=υ；原P Cauchy和||Z||2≤B LE给D2≤D1≤B LE sqrtυ。Θ(K)=E[Z|K]保留全部source/count/selector相关性。",
+      "source_contract": "BFV12/16、原P Cauchy",
+      "retained_boundary": "不把未选择平均当选择后mean或正lower。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV18",
+      "display_LF": [
+        210,
+        221
+      ],
+      "tag_LF": 220,
+      "subject": "根响应四分之一次方上界",
+      "manual_independent_check": "非负bar r的Cauchy插值Ebar r²≤(Ebar r Ebar r³)^1/2≤sqrt(24(υ+δ))，再和原Z做Cauchy。有限图保留真实LE。",
+      "source_contract": "BFV7/15/17",
+      "retained_boundary": "无selected positive moment或monotonicity输入。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV19",
+      "display_LF": [
+        226,
+        233
+      ],
+      "tag_LF": 232,
+      "subject": "原Gaussian常数和必要条件",
+      "manual_independent_check": "固定GM6 marks及外部平方、原π平均给EWK²≤2λ²；genuine queried padding给LE≤sqrt2/pD。根上界四次方常数4*24=96。B=0不除，m=0不normalize，positive normalized-root liminf需明确m0/r0/fixedB/pD/δcollapse。",
+      "source_contract": "GM5–6、SP、PPD17–19",
+      "retained_boundary": "正根/正mass前提未由本文支付；非原Gaussian有限图不得套常数。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV20",
+      "display_LF": [
+        254,
+        257
+      ],
+      "tag_LF": 256,
+      "subject": "旧two-color exactrelation",
+      "manual_independent_check": "H+I=2E Z(Bplus²+Bminus²)/V=2D2+4Bpartial，保留h²WD²diagonal及无序同色distinctpairs。",
+      "source_contract": "BCR两色代数",
+      "retained_boundary": "旧代数无新root/本review贡献。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV21",
+      "display_LF": [
+        259,
+        268
+      ],
+      "tag_LF": 267,
+      "subject": "selected boundary-square上下界",
+      "manual_independent_check": "H/I非负及Bpartial≤R，移项给lower max(0,H/4−B LE sqrtυ/2)与各square≤4Rupper+2B LE sqrtυ。",
+      "source_contract": "BFV10/17/18/20",
+      "retained_boundary": "diagonal趋零不表示pair正。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV22",
+      "display_LF": [
+        278,
+        282
+      ],
+      "tag_LF": 281,
+      "subject": "unthinned真实pair比较",
+      "manual_independent_check": "真实contact n≥1给p1≤h≤1，逐项非负比较p1²Xi≤Bpartial≤R；原Z/V、同色和互异components全保留。",
+      "source_contract": "BCR contactquantity、BFV18/21",
+      "retained_boundary": "root/pair decay不扩大为全池Jupper。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV23",
+      "display_LF": [
+        295,
+        299
+      ],
+      "tag_LF": 298,
+      "subject": "有符号first-current辅助约束",
+      "manual_independent_check": "n1加1-exp(-J)coins与actualparity remainder，用同Z得EZS(ωminus)=EZV(GminusF)。fullK identity给R=C+M+Q；M/Q≥0而C signed；t=1−v,Et=δ,t²≤t给Q≤B LE sqrtδ，故−Qbound≤C+M≤Rupper。",
+      "source_contract": "FNC4–9、SP8、RPF complete-root",
+      "retained_boundary": "共享n1不供independence；无C单独sign或criticalfinitegraph反例。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "formula": "BFV24",
+      "display_LF": [
+        310,
+        316
+      ],
+      "tag_LF": 315,
+      "subject": "原same-poolGaussian系数及充分方向",
+      "manual_independent_check": "richβ不增latent信息；noise标准差1且强度sqrt(αw/λ)，J原分母λ V WE。WE=0约定0；reviewedRPF genuinepadding对原parityselectors给J≥pD²R。",
+      "source_contract": "SSG/PPD原observer、RPF7–9",
+      "retained_boundary": "不反向推J/predictor/selectedU²upper；α0noise且旧positive-strength/gate保留。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    }
+  ],
+  "continuous_whole_body_and_unnumbered_groups": [
+    {
+      "id": "U01",
+      "whole_body_LF": [
+        1,
+        12
+      ],
+      "subject": "目标/范围/形成史",
+      "manual_check_including_unnumbered_proofs": "独立新作者身份、原题OPEN、root-route范围与wholepool非结论完整核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U02",
+      "whole_body_LF": [
+        13,
+        24
+      ],
+      "subject": "原有限law/marks/completeK",
+      "manual_check_including_unnumbered_proofs": "原Vδπ、twoorderedpriors、integersectors、diagonal及singletonroot核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U03",
+      "whole_body_LF": [
+        25,
+        41
+      ],
+      "subject": "真selector与完整信息重建",
+      "manual_check_including_unnumbered_proofs": "全部d/ω/capguard/proper/late/γ及fullK可测归纳、parity与integer范围核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U04",
+      "whole_body_LF": [
+        42,
+        52
+      ],
+      "subject": "实际K_G和root coefficient",
+      "manual_check_including_unnumbered_proofs": "q/p1/signs与两个replicas、r非负、同Z条件平均与latent边界核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U05",
+      "whole_body_LF": [
+        53,
+        72
+      ],
+      "subject": "完整basefield的条件矩",
+      "manual_check_including_unnumbered_proofs": "p2与p1区别、fullS/T4/ρ/d、两conditionalsecondmoments、coarserprojection边界核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U06",
+      "whole_body_LF": [
+        73,
+        89
+      ],
+      "subject": "全部moment证明和旧方法归属",
+      "manual_check_including_unnumbered_proofs": "2−δ交叉项、k!系数证明、(-1)!!、旧looserceilings合法性核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U07",
+      "whole_body_LF": [
+        90,
+        97
+      ],
+      "subject": "source bias与cubic24",
+      "manual_check_including_unnumbered_proofs": "未选择ρBlaw、Y conditionalJensen、r≤Y、目标prior合法积分与selectednorm边界核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U08",
+      "whole_body_LF": [
+        98,
+        109
+      ],
+      "subject": "完整根双vacuum与h定义",
+      "manual_check_including_unnumbered_proofs": "两整数内外factorization、源/marknormalizers、joint exterior kernel、a/v/h/κ/κ2核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U09",
+      "whole_body_LF": [
+        110,
+        118
+      ],
+      "subject": "commonrootcolor attachment",
+      "manual_check_including_unnumbered_proofs": "独立仅在给rootcolor与exteriorjoint后、half系数、非乘marginals核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U10",
+      "whole_body_LF": [
+        119,
+        132
+      ],
+      "subject": "旧BCRroot展开完整证明",
+      "manual_check_including_unnumbered_proofs": "Qpartialdistinctsamecolor无序、total-square increase、rootflip与系数核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U11",
+      "whole_body_LF": [
+        133,
+        149
+      ],
+      "subject": "rootmass额外diagonal及删除范围",
+      "manual_check_including_unnumbered_proofs": "L定义、L−r=κ/2、零组件/空exterior、κ2≤κ≤v≤1、非rawcurrentmonotonicity核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U12",
+      "whole_body_LF": [
+        150,
+        168
+      ],
+      "subject": "markednormalization与增强root均值",
+      "manual_check_including_unnumbered_proofs": "精确marked输出、targetprior适时积分、diagonalpairs、Rademacherfourth与3υ/2+δ核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U13",
+      "whole_body_LF": [
+        169,
+        191
+      ],
+      "subject": "root mean直接证明及精确budget",
+      "manual_check_including_unnumbered_proofs": "EPr=EBd²、plus/minusconditionalindependence、全部mixed等式、EPκ=υ及非循环consistency核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U14",
+      "whole_body_LF": [
+        192,
+        208
+      ],
+      "subject": "actualweightedfragment payment",
+      "manual_check_including_unnumbered_proofs": "LE定义、D1/D2、两步Cauchy、实际Θ(K)不可常量替换核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U15",
+      "whole_body_LF": [
+        209,
+        223
+      ],
+      "subject": "根norm插值",
+      "manual_check_including_unnumbered_proofs": "全部未编号Cauchy说明、24及quarterpower、有限图保留LE核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U16",
+      "whole_body_LF": [
+        224,
+        240
+      ],
+      "subject": "原criticalGaussian/real尺度/量词",
+      "manual_check_including_unnumbered_proofs": "原wRλRVR、pD、GM/PPD预算、96、B0/m0边界和所有positive normalized-root liminf前提核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U17",
+      "whole_body_LF": [
+        241,
+        259
+      ],
+      "subject": "weightedtwo-color定义与归属",
+      "manual_check_including_unnumbered_proofs": "H/I/Bpartial同Z、未编号定义、diagonal系数、旧BCRcredit核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U18",
+      "whole_body_LF": [
+        260,
+        284
+      ],
+      "subject": "boundarysquare与Xi后果",
+      "manual_check_including_unnumbered_proofs": "BFV21/22全部上下界、contactpairs定义、p1²、fixedbounds下collapse而无positivepair/fullJupper核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U19",
+      "whole_body_LF": [
+        285,
+        301
+      ],
+      "subject": "完整FNC辅助约束",
+      "manual_check_including_unnumbered_proofs": "全部auxcoins/graphs/A1/C/M/Q定义、conditionalparity接口、sameZidentity与signednet、formationpending核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U20",
+      "whole_body_LF": [
+        302,
+        322
+      ],
+      "subject": "原observer和未付fixedmass目标",
+      "manual_check_including_unnumbered_proofs": "noiseunits/β/WE0/J方向、α0与oldgate、Θcorrelation、fixedmass不等于正根核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U21",
+      "whole_body_LF": [
+        323,
+        329
+      ],
+      "subject": "finiteatoms至critical/fixedhole",
+      "manual_check_including_unnumbered_proofs": "完整zero-boundaryfactorization、CFKexit/completeTV而非cylinder、positivepriorpairconditioning、fixedhole正概率与samecoin包含核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U22",
+      "whole_body_LF": [
+        330,
+        335
+      ],
+      "subject": "两个fullpriors及allrealpassage",
+      "manual_check_including_unnumbered_proofs": "四markmass(VA/V)²、固定R全部momentsdomination、actualthreshold先构造、finite-rootrecordcountability、变量bounds核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "id": "U23",
+      "whole_body_LF": [
+        336,
+        343
+      ],
+      "subject": "贡献去重/来源/全部nonconclusions",
+      "manual_check_including_unnumbered_proofs": "selectedsoleproof、oldCFK/CCS/RPF/BCR/GM/FNC/HV、root两色chronology、无正J/R/Binder/limit/CCV核。",
+      "entire_range_read": true,
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    }
+  ],
+  "request_groups": [
+    {
+      "group": 1,
+      "title": "原 probability/actual completed weight",
+      "formulas": [
+        "BFV1",
+        "BFV2",
+        "BFV3"
+      ],
+      "whole_body_groups": [
+        "U02",
+        "U03",
+        "U04"
+      ],
+      "manual_independent_check": "报告§3；源/两prior/真整数、全部原selector和信息重建完整检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 2,
+      "title": "Full colored-FK field/two-replica moments",
+      "formulas": [
+        "BFV4",
+        "BFV5",
+        "BFV6",
+        "BFV7"
+      ],
+      "whole_body_groups": [
+        "U05",
+        "U06",
+        "U07"
+      ],
+      "manual_independent_check": "报告§4；完整CFK/CCS正文和review、crossmoments/k!/sourcebias24逐项检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 3,
+      "title": "Complete-root disintegration/boundary attachment",
+      "formulas": [
+        "BFV8",
+        "BFV9",
+        "BFV10"
+      ],
+      "whole_body_groups": [
+        "U08",
+        "U09",
+        "U10"
+      ],
+      "manual_independent_check": "报告§5；原fullK条件、双vacuum、单一rootcolor及所有half/零情况检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 4,
+      "title": "Rootsquare/exact fragment budget",
+      "formulas": [
+        "BFV11",
+        "BFV12",
+        "BFV13",
+        "BFV14",
+        "BFV15",
+        "BFV16"
+      ],
+      "whole_body_groups": [
+        "U11",
+        "U12",
+        "U13"
+      ],
+      "manual_independent_check": "报告§5–6；L与totalincrement区别、two-marknormalization、diagonal、plus/minus证明及budget检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 5,
+      "title": "Same-density payment/interpolation",
+      "formulas": [
+        "BFV17",
+        "BFV18",
+        "BFV19"
+      ],
+      "whole_body_groups": [
+        "U14",
+        "U15",
+        "U16"
+      ],
+      "manual_independent_check": "报告§7；actualΘ、Cauchy、GM6外部平方、genuinepadding、24/sqrt2/pD/96和全部量词检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 6,
+      "title": "Boundary squares/pairs",
+      "formulas": [
+        "BFV20",
+        "BFV21",
+        "BFV22"
+      ],
+      "whole_body_groups": [
+        "U17",
+        "U18"
+      ],
+      "manual_independent_check": "报告§8；oldtwocolor、h²diagonal、nonnegativebounds、p1²contactpairs及wholepool边界检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 7,
+      "title": "Signed auxiliary comparison",
+      "formulas": [
+        "BFV23"
+      ],
+      "whole_body_groups": [
+        "U19"
+      ],
+      "manual_independent_check": "报告§8；原n1辅核、sameZparityremainder、C/M/Q所有定义/符号/不推出单独sign检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 8,
+      "title": "Exactly original Gaussian observer",
+      "formulas": [
+        "BFV24"
+      ],
+      "whole_body_groups": [
+        "U20"
+      ],
+      "manual_independent_check": "报告§9；unitnoise/β/no latent、WE0、原充分方向、α0与oldgate前提检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 9,
+      "title": "Finite/critical/full-source/all-real passages",
+      "formulas": [],
+      "whole_body_groups": [
+        "U03",
+        "U08",
+        "U13",
+        "U16",
+        "U18",
+        "U19",
+        "U20",
+        "U21",
+        "U22"
+      ],
+      "manual_independent_check": "报告§9及各节；completecomponents非local、fixedhole、两fullpriors、全部moments、threshold与allreal检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    },
+    {
+      "group": 10,
+      "title": "Complete sources/contributions/execution/nonconclusions",
+      "formulas": [],
+      "whole_body_groups": [
+        "U01",
+        "U23"
+      ],
+      "manual_independent_check": "报告§1–2/10及全包scope/execution；所有source精确身份/个人实际范围、晚到BCR时序、角色去重、helpers不执行及OPEN检查。",
+      "conclusion": "PASS within stated scope",
+      "mandatory_correction": false
+    }
+  ],
+  "verdict": "PASS within stated scope",
+  "mandatory_corrections": [],
+  "blockers": [],
+  "unresolved_mathematical_objections": [],
+  "new_BFV_complete_nonauthor_votes": 1,
+  "new_ancestor_votes": 0,
+  "candidate_or_old_source_repaired": false,
+  "reviewer_candidate_proof_contribution": false,
+  "metadata_only_tag_and_LF_continuity_check_not_a_math_program": true,
+  "received_helper_execution_import_source": 0,
+  "mathematical_programs": 0,
+  "original_problem": "OPEN"
+}
