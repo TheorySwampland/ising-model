@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "artifact_type": "author_source_record",
+  "unit": "Ising 3.3.5",
+  "development": 62,
+  "title": "All sharp eighth-cumulant frames",
+  "date_utc": "2026-10-12",
+  "principal_author": "/root/fixed_time_oct12",
+  "author_contributors": [
+    {
+      "agent": "/root",
+      "scope": "Selected the continuation, discussed positive Schur weights, and checked proposed contraction/symmetrization interfaces on the author side; no independent review vote for this package."
+    }
+  ],
+  "author_package_complete_independent_nonauthor_review_votes_at_freeze": 0,
+  "prior_review_roles_not_transferred": [
+    "The principal author previously completed a nonauthor review of the frozen Development 57 main/source pair.",
+    "The principal author previously completed the second nonauthor review of the frozen Development 59 main/source pair, including only the stated old55 premise interface.",
+    "The principal author previously completed a nonauthor review of the frozen Development 60 main/source pair.",
+    "Those earlier reading histories and verdicts are not independent reviews of Development 62. Authorship here precludes self-awarding such a vote."
+  ],
+  "artifact": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-complete.md",
+    "utf8_bytes": 28007,
+    "lf_count": 446,
+    "cr_count": 0,
+    "final_lf": true,
+    "sha256": "4a1a91b113bfbdbe98fdad5040c527d85f6f6614219eedd081699719580a2dc6",
+    "git_blob_sha1": "081d3a4dff08ca2799a9763b1afcd66c5f98223d",
+    "principal_author_complete_readback": {
+      "ranges_lf": [
+        "1-155",
+        "156-305",
+        "306-446"
+      ],
+      "complete": true,
+      "tool_outputs_untruncated": true,
+      "completed_by_utc": "2026-10-12 03:01:24 UTC",
+      "scope": "Every final main-manuscript line, including all branch tables, finite and fixed-real-scale proofs, roles and boundaries."
+    }
+  },
+  "source_record": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-complete-source.json",
+    "self_hash_policy": "The source record does not embed its own hash. The final freeze receipt supplies its actual UTF8 identity after full readback and JSON/binding verification.",
+    "freeze_handoff_requirements": [
+      "Full author-main readback completed as recorded above.",
+      "Read every line of this source record and parse its actual JSON before issuing a freeze receipt.",
+      "Verify actual bound manuscript/source identities against the filesystem using only text/hash code.",
+      "Issue the frozen pair to root and the assigned nonauthor reviewer only after these gates; no unfrozen manuscript is sent for an independent vote."
+    ]
+  },
+  "mathematical_scope": {
+    "finite_model": "Finite zero-field pair Ising model, arbitrary finite nonnegative physical couplings, any observed subset, all hidden physical spins retained, arbitrary fixed rates q_i>=0.",
+    "covariance": "A is the original full-model observed weighted covariance. It is PSD and entrywise nonnegative. Only q_i=0 tensor coordinates are removed; no source-active restriction or source-adaptation hypothesis is added.",
+    "index_convention": "Complete ordered occurrence tuples with counting-measure Hilbert norms; physical repetitions keep all labelled multiplicities. General signed or complex tensor inputs are allowed.",
+    "new_cases": [
+      "3-to-5",
+      "4-to-4",
+      "5-to-3"
+    ],
+    "adopted_earlier_cases": [
+      "1-to-7 from UF60",
+      "2-to-6 from UF60",
+      "6-to-2 from UF60",
+      "7-to-1 from UF60"
+    ],
+    "finite_statement": "For all p=1,...,7, ||-kappa_8(s^8)_{p-to-8-p}|| <= 272 rho^4, with rho=||A||.",
+    "sharpness": "A single zero-field spin has -kappa_8((sqrt(q)*sigma)^8)=272 q^4, so each 1-by-1 flattening saturates the finite-class constant.",
+    "lattice_statement": "At each fixed real R>=1, retain q_R=w_R/lambda_R from the original infinite critical free state. All seven actual full free-state pure eighth flattenings extend to bounded ordered-tuple operators of norm <=272 rho_R^4<=272.",
+    "signed_mixed_interface": "FC-29 gives |<g,U_{3-to-5}f>|<=272 rho^4 ||f|| ||g|| for arbitrary signed three- and five-index arrays.",
+    "not_claimed": [
+      "A pure tensor Hilbert-Schmidt bound for the complete eight-index tensor.",
+      "A posterior-field version of any zero-field frame.",
+      "Payment of the actual positive-time source-cube fee RF39.",
+      "A newly derived or reviewed complete one-physical-source tenth-energy theorem.",
+      "Any argument from unpublished Development 61 mathematics.",
+      "A scale-uniform inverse-likelihood theorem or HS premise for the original covariance.",
+      "Resolution of the original non-Gaussian conformal scaling-limit conjunction."
+    ]
+  },
+  "mathematical_inputs": [
+    {
+      "id": "AM59",
+      "role": "Physical zero-field signs and the marked-root odd-subset inequality underlying UF5; same-site sharpness input AM21.",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+        "utf8_bytes": 23307,
+        "lf_count": 341,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+        "git_blob_sha1": "46c8717eda97e0b68b39a30870c454fee9cbeb36"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+        "utf8_bytes": 14209,
+        "lf_count": 266,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183",
+        "git_blob_sha1": "1e0763bcc81f4e29c03809c81d4e392d62941efd"
+      },
+      "actual_read_domain": {
+        "earlier_same_thread_main_full_read_lf": [
+          "1-175",
+          "176-341"
+        ],
+        "earlier_same_thread_author_source_full_read_lf": [
+          "1-266"
+        ],
+        "current_development_targeted_main_reread_lf": [
+          "180-310"
+        ],
+        "current_development_actual_bytes_reconfirmed": true,
+        "adopted_formulas": [
+          "AM-2",
+          "AM-17",
+          "AM-21"
+        ],
+        "boundary": "No new full external-paper read, no transfer of an earlier AM review vote to this new proof, and no adoption or re-review of old55's complete proof."
+      }
+    },
+    {
+      "id": "SF57",
+      "role": "Any fixed fourth matching, the structured four-term sixth inequality, physical-component/zero-row framework, and original fixed-real-scale calibration and tensor passage.",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction.md",
+        "utf8_bytes": 31206,
+        "lf_count": 448,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "21bc975d820eb57717717a0c2bb25476cfcdba8f3e9fdfe162744ef5c3e843f8",
+        "git_blob_sha1": "f55a96ff7ff323d90ab1ebf85ed65bc23d9d83e6"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json",
+        "utf8_bytes": 12531,
+        "lf_count": 188,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "58ce40d9c27e970e177978c737ba86a93e1dfa2e31112e773647993d915a7244",
+        "git_blob_sha1": "3290850b7031e3b3e7a703c127e286df3a6ed0a8"
+      },
+      "actual_read_domain": {
+        "earlier_same_thread_main_full_read_lf": [
+          "1-160",
+          "161-249",
+          "250-448"
+        ],
+        "earlier_same_thread_author_source_full_read_lf": [
+          "1-188"
+        ],
+        "current_development_targeted_main_reread_lf": [
+          "215-365",
+          "366-448"
+        ],
+        "current_development_actual_bytes_reconfirmed": true,
+        "adopted_formulas": [
+          "SF-11",
+          "SF-12",
+          "SF-19 as auxiliary-weight precedent",
+          "SF-36 through SF-39"
+        ],
+        "boundary": "All sixth frames had been read and are available, but the new proof uses only the explicit fixed fourth matching and four-term sixth cut rather than assuming any unproved eighth result. Physical component positivity and independence are the same elementary finite-model inputs used in SF."
+      }
+    },
+    {
+      "id": "UF60",
+      "role": "Exact six-AQ/ten-PP eighth decomposition, the four already proved eighth cuts, and the original fixed-real-scale extension framework.",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-unbalanced.md",
+        "utf8_bytes": 24954,
+        "lf_count": 319,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "c558049cebd425e5fb2627214c4b2fbb1a76be5b362f3f8c35200754fa5ec388",
+        "git_blob_sha1": "cf86198e305cf4113a65aab5afa7b3bf44a43226"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json",
+        "utf8_bytes": 16969,
+        "lf_count": 321,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "e39c1835bdac7b2629774c64f289d8749615217a4ff0ccbbf1e0f32fa5b751e4",
+        "git_blob_sha1": "461aceccb1f7aaa09c683234315a2af9c20ea6fb"
+      },
+      "actual_read_domain": {
+        "earlier_same_thread_main_full_read_lf": [
+          "1-160",
+          "161-319"
+        ],
+        "earlier_same_thread_author_source_full_read_lf": [
+          "1-321"
+        ],
+        "current_development_targeted_main_reread_lf": [
+          "1-110",
+          "283-319"
+        ],
+        "current_development_actual_bytes_reconfirmed": true,
+        "adopted_formulas": [
+          "UF-2",
+          "UF-3",
+          "UF-4",
+          "UF-5",
+          "UF-14",
+          "UF-15",
+          "UF-16"
+        ],
+        "boundary": "The principal author had not participated in UF60's author derivation and previously reviewed its frozen pair. This new proof is an author continuation with a distinct proof and no new independent vote."
+      }
+    }
+  ],
+  "boundary_only_source": {
+    "id": "RF58",
+    "role": "Identification of the remaining actual positive-time source-cube eighth-energy fee; no positive-time estimate is an input to the present frame proof.",
+    "main": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/relative-sixth-flow.md",
+      "utf8_bytes": 31833,
+      "lf_count": 557,
+      "cr_count": 0,
+      "final_lf": true,
+      "sha256": "08ba85963c12c0bcf07974a28bbf650505e23aaa1d2b35c7e076c24acbce60ff",
+      "git_blob_sha1": "b045304a1872f17a0fdf30e9b1d95fa0909b80e4"
+    },
+    "author_source": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/relative-sixth-flow-source.json",
+      "utf8_bytes": 17104,
+      "lf_count": 308,
+      "cr_count": 0,
+      "final_lf": true,
+      "sha256": "523d40b173606cdfca60cbd6477bab519f6a3a65320f681a565c335f11ec58d1",
+      "git_blob_sha1": "2ce0b8c646c91d2486eb72b12eb6b9ecd211d1e6"
+    },
+    "actual_read_domain": "The principal author wrote RF58 and previously read the amended final main completely in ranges 1-185,186-370,371-557. A separate preceding read-only HS exploration reread main 360-460; that exploration is not a mathematical premise here. The exact final RF main/source bytes were checked again while preparing this source record.",
+    "boundary": "RF39 stays OPEN in this result. No earlier review of RF58 is counted as a review of FC62."
+  },
+  "proof_checkpoints": [
+    {
+      "id": "FC-5/FC-6",
+      "hand_check": "Select the four legal P pairings in FC-3. Retain the two equal first final products as separate branches. Six AQ terms give twenty-four coefficient-eight branches; ten PP terms give ten coefficient-eight branches.",
+      "not_used": "An arbitrary prescribed six-pin perfect-matching bound or a matching-enumeration program."
+    },
+    {
+      "id": "FC-7/FC-8",
+      "hand_check": "The positive Neumann resolvent gives u>0 and Au<=ru. Apply the entrywise nonnegative matrices successively to show ABAu<=beta*r^2*u; no A/B commutation is required."
+    },
+    {
+      "id": "FC-9 through FC-13",
+      "hand_check": "The 4-to-4 input is u_x*u_y*B_pq. AQ cases have counts 1,1,4 with four branches each; PP cases have counts 4,6. Each branch keeps B on one u-to-output path, another Au-to-output path, and one output A pair. Every branch is bounded by beta*r^3*u*u*A. The full input weight has six terms and the output average is S_A^(4)/6; these factors cancel.",
+      "retained_boundary": "No u-to-u scalar path, output ABA, closed covariance cycle, trace or observation-count factor is silently estimated."
+    },
+    {
+      "id": "FC-14 through FC-18",
+      "hand_check": "The 3-to-5 input is u_x*B_pq. AQ counts 1,5 and PP count 10 yield all thirty-four branches. Each has the open ABAu path and two output A pairs. Three input-weight terms and fifteen output monomials give the factor 3/15, hence (272/5)*beta*r^2.",
+      "retained_boundary": "The complete fifteen-term W5 includes all labelled repetitions without normalization."
+    },
+    {
+      "id": "FC-19 through FC-23",
+      "hand_check": "With five-input weight u_x*A_pq*A_hk, AQ counts 1,2,3 yield eighteen A^5u*A branches and six A^3u*A^3 branches. The PP subsets contain zero, one or two of h,k, with counts 1,6,3, and all ten are A^5u*A. Thus there are twenty-eight r^5*u*A branches and six r^3*u*A^3 branches. Multiplying the coefficient eight by the input/output ratio 15/3 gives 1120 and 240.",
+      "retained_boundary": "The six output A^3 matrices are kept. An entrywise A^3<=r^2*A assertion is not made."
+    },
+    {
+      "id": "FC-24 through FC-27",
+      "hand_check": "L=(14/17)A+(3/(17*r^2))A^3 has Lu<=ru. Reverse bound is 1360*r^5*S_L and forward bound is (272/5)*r^3*W5. Their scalar product is 272^2*r^8; the displayed full weighted Cauchy-Schwarz proves the rectangular norm for every signed or complex input.",
+      "not_used": "Interpolation from the previously known 2-to-6 and the new 4-to-4 flattenings."
+    },
+    {
+      "id": "FC-26 through FC-29",
+      "hand_check": "Nonzero cumulant blocks lie wholly in one physical component, where A and L are strictly positive. Only zero rows/columns receive arbitrary positive replacement weights. The balanced absolute quadratic-form Schur bound requires no PSD order for the eighth cumulant matrix. Taking r down to rho takes only the numerical bound; the weights need not converge. Single-spin sharpness and arbitrary signed three/five pairings are stated separately."
+    },
+    {
+      "id": "FC-30/FC-31",
+      "hand_check": "At each fixed real R use the original q_R in genuine finite free boxes. Entrywise covariance domination and absolute vectors give the same rho_R cap. Pass finitely many actual cumulant entries against finite-support input/output tests, then use monotone sums of output squares and Hilbert-space density to identify the full actual operator.",
+      "not_used": "HS summability of the pure eight-index tensor, a hole/window-dependent calibration, an infinite current law, a scale subsequence, a uniform-in-R convergence rate, or a time derivative/volume exchange."
+    }
+  ],
+  "safety_and_write_boundary": {
+    "requested_repository": "ACACIA0047/ising-model",
+    "root_reported_remote_parent": "a54bc0030d81a6bb68d6348e3434cc42afb17c5c",
+    "root_reported_absence_check_utc": "2026-10-12 02:55:11 UTC",
+    "root_reported_check_scope": "Root reported both new paths absent locally and in the current recovery complete own-unit tree at that remote parent.",
+    "principal_author_independent_local_check": "Both new paths were actually checked absent immediately before writing this pair.",
+    "remote_check_attribution": "The principal author did not independently re-fetch that remote parent or certify publication. Remote-tree safety facts in this record are attributed to root's handoff.",
+    "owned_new_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-complete.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-complete-source.json"
+    ],
+    "modified_existing_files": [],
+    "git_mutations_by_principal_author": false,
+    "remote_mutations_by_principal_author": false,
+    "other_units_modified": false,
+    "root_guides_or_human_status_modified": false,
+    "agents2_body_read": false,
+    "old_session_backend_termination": "UNKNOWN",
+    "old_unpublished_work_complete_recovery": "UNKNOWN"
+  },
+  "methods_and_limits": {
+    "mathematical_derivations": "All branch selections, contractions, finite counts, identities, inequalities, Schur tests, limits and sharpness calculations were performed by hand.",
+    "mathematical_programs_run": false,
+    "symbolic_or_numerical_mathematics_run": false,
+    "enumeration_or_connectivity_or_matching_programs_run": false,
+    "simulations_or_legacy_mathematical_tests_run": false,
+    "permitted_code_only": [
+      "text retrieval and writing",
+      "path existence",
+      "UTF8 validation",
+      "byte and LF/CR counts",
+      "SHA256 and Git-blob content identities",
+      "JSON serialization and parsing",
+      "binding comparison"
+    ],
+    "python_execution_rule": "Every Python invocation used uv run python and was confined to text/path/hash/JSON integrity.",
+    "external_primary_paper_reads_for_this_development": [],
+    "external_proof_adoption": "No new external-paper proof. Earlier AM/SF/UF source records retain their own external reading and attribution boundaries.",
+    "whole_original_problem": "OPEN",
+    "actual_positive_time_RF39": "OPEN",
+    "independent_review_handoff": "Assigned reviewer receives the author pair only after final freeze; no author-side handcheck is represented as an independent vote."
+  }
+}
+

@@ -1,0 +1,135 @@
+{
+  "schema": "ising-3.3.5.batch62-intake.v1",
+  "unit": "Ising 3.3.5",
+  "development": 62,
+  "actor": "/root",
+  "recorded_utc": "2026-10-12 03:24:14 UTC",
+  "status": "ADOPTED after one complete independent nonauthor review: all seven sharp pure zero-field eighth cuts are now accounted for, including the three new complete proofs.",
+  "original_problem_status": "OPEN",
+  "frozen_artifacts": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-complete.md",
+      "name": "eighth-frames-complete.md",
+      "bytes": 28007,
+      "LF": 446,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "4a1a91b113bfbdbe98fdad5040c527d85f6f6614219eedd081699719580a2dc6",
+      "git_blob": "081d3a4dff08ca2799a9763b1afcd66c5f98223d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-complete-source.json",
+      "name": "eighth-frames-complete-source.json",
+      "bytes": 18352,
+      "LF": 321,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "f4b0e6192a1a5e90ee781cbaa68b7fbb13611b31f1188bebcd56fce5664ba00e",
+      "git_blob": "4b904f8c9b91adc297a793929f8225f061667a5f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-eighth-frames-complete.md",
+      "name": "review-eighth-frames-complete.md",
+      "bytes": 17683,
+      "LF": 172,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "32ace58101a8532e9d7406a2b1cf6b505562465ca585c97c80a09ebf1f7b07ca",
+      "git_blob": "c061af0a74f6feeedb17aef23f4d32544fe03c0a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json",
+      "name": "review-eighth-frames-complete-source.json",
+      "bytes": 18489,
+      "LF": 314,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "0a3eb9b163e0c05c4663c31a36512aa17f40a8e96ac028bb8c85836f414c4a48",
+      "git_blob": "6539e1fda2398868ba25ef9d589fba5a5ca7b73d"
+    }
+  ],
+  "roles": {
+    "principal_author": "/root/fixed_time_oct12",
+    "root": "Author-side route discussion, full final manuscript/source intake and hand checks; not an independent vote.",
+    "nonauthor_reviewer": "/root/higher_energy_oct12",
+    "complete_nonauthor_votes": 1,
+    "author_freeze_utc": "2026-10-12 03:04:40 UTC",
+    "review_freeze_utc": "2026-10-12 03:21:58 UTC",
+    "independence": "Reviewer did not participate in FC62 derivation and first read it after author freeze. Reviewer's prior authorship of SF57 and AM59 is disclosed and confers no independent vote on those inputs. Author historical zero-vote record stays frozen."
+  },
+  "root_readback": {
+    "main": {
+      "ranges": [
+        "1-160",
+        "161-310",
+        "311-446"
+      ],
+      "complete": true,
+      "role": "author-side mathematical intake; not an independent vote",
+      "untruncated": true
+    },
+    "author_source": {
+      "ranges": [
+        "1-165",
+        "166-321"
+      ],
+      "complete": true,
+      "untruncated": true
+    },
+    "review_pair": {
+      "review_ranges": [
+        "1-172"
+      ],
+      "source_ranges": [
+        "1-314"
+      ],
+      "complete": true,
+      "untruncated": true
+    },
+    "manual_check": "All final 446-LF main and 321-LF source read without truncation; complete displayed branch tables, contractions, multiplicities, Schur tests, null cases, one-spin sharpness and finite-support/free-box operator passage checked by hand.",
+    "bindings": "All nine author-source and twelve review-source actual UTF8 bindings MATCH; existing input identities match the complete parent own-unit tree. Metadata checks do not count as body reads."
+  },
+  "adopted_results": [
+    {
+      "labels": "FC-3--8",
+      "statement": "Selected-pair sixth expansion has four coefficient-four branches, including the duplicated first product. Six AQ and ten PP terms yield thirty-four coefficient-eight branches. The positive resolvent u and successive nonnegative-matrix application give Au<=r u and ABAu<=beta r^2 u without commutation."
+    },
+    {
+      "labels": "FC-9--13",
+      "statement": "Every balanced four-to-four branch contracts to an Au endpoint, an ABAu endpoint and a free covariance pair. Six input-weight terms and the one-sixth labelled output average cancel, proving ||U_(4-to-4)||<=272 rho^4 on arbitrary signed arrays."
+    },
+    {
+      "labels": "FC-14--27",
+      "statement": "Three-to-five contracts to (272/5) beta r^2 W5. The reverse contraction has twenty-eight r^5 u A and six r^3 u A^3 branches, giving 1120 r^5 S_A+240 r^3 S_(A^3). L=(14/17)A+(3/(17r^2))A^3 retains the actual cubic matrix. The two positive Schur constants multiply to 272^2 r^8, completing the three-to-five and five-to-three norms."
+    },
+    {
+      "labels": "FC-26--31",
+      "statement": "Physical components, rate-zero slots, zero rows/columns, repeated occurrence labels and signed/complex inputs are handled explicitly. Taking r down to rho uses only the numerical norm bound. A single spin proves finite-class sharpness. Together with UF60, all seven pure zero-field eighth cuts have norm <=272 rho^4; the actual full tensors at every fixed real original R have norm <=272 rho_R^4<=272."
+    }
+  ],
+  "source_scope": {
+    "root": "Frozen AM59, SF57 and UF60 inputs retain their own author/reviewer history; no new external-paper proof adopted. Root's final author-side input check is not an additional independent review of those prior manuscripts.",
+    "reviewer": "Complete FC main446/source321. UF60 main319 newly complete; UF source identity only. SF targeted80-150,170-235,366-448 after earlier complete authorship; AM205-250 after full341 in preceding64 authorship. R6/RF reading histories remain exactly as separately disclosed. No old verdict becomes a new vote."
+  },
+  "boundaries": [
+    "The four old UF60 cuts retain their attribution; the new proof independently supplies exactly three missing cuts. No interpolation of flattenings is used.",
+    "There is no entrywise A^3<=r^2 A assertion and no covariance trace or observation-count cost.",
+    "No complete pure eighth tensor HS bound or infinite Gram law is asserted.",
+    "No positive-time posterior frame, complete tenth source-energy theorem or RF39 payment follows here.",
+    "Original fixed c, Delta, all-real-mesh law/moments, non-Gaussianity, full scalar OS/clustering, separated kernels and Mobius/SCT conjunction remains OPEN."
+  ],
+  "publication_scope": {
+    "branch": "research/ising-3.3.5-checkpoint-20261009-1443-98b049",
+    "expected_parent": "a54bc0030d81a6bb68d6348e3434cc42afb17c5c",
+    "new_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118",
+    "files": "Only the four exact frozen author/review files and this new intake.",
+    "required_preservation": "Every prior own-unit blob and every non-own root/research entry remains byte-identical. Only declared new paths and their ancestor tree SHA values may change.",
+    "main_updated": false,
+    "other_units_modified": false,
+    "AGENTS2_body_read": false,
+    "old_backend_termination": "UNKNOWN",
+    "old_unpublished_recovery": "UNKNOWN",
+    "mechanism": "Candidate tree preservation audit, immediate ref read, non-force expected-parent CAS, then actual full immutable-commit UTF8 readback. This intake does not pre-certify a future observation.",
+    "mathematics": "All manual; code only text, UTF8, JSON, path and cryptographic/Git integrity."
+  }
+}

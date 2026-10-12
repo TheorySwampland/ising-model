@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "artifact_type": "complete_independent_nonauthor_review_source",
+  "unit": "Ising 3.3.5",
+  "reviewed_development": 62,
+  "date_utc": "2026-10-12",
+  "reviewer": "/root/higher_energy_oct12",
+  "verdict": "PASS",
+  "mandatory_corrections": 0,
+  "fresh_complete_nonauthor_votes_for_this_exact_author_pair": 1,
+  "review_main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-eighth-frames-complete.md",
+    "utf8_bytes": 17683,
+    "lf_count": 172,
+    "cr_count": 0,
+    "final_lf": true,
+    "sha256": "32ace58101a8532e9d7406a2b1cf6b505562465ca585c97c80a09ebf1f7b07ca",
+    "git_blob_sha1": "c061af0a74f6feeedb17aef23f4d32544fe03c0a"
+  },
+  "review_main_complete_readback": {
+    "ranges_lf": [
+      "1--115",
+      "116--172"
+    ],
+    "complete": true,
+    "untruncated": true,
+    "final_text_integrity": "UTF-8, CR0, final LF, no non-tab/non-LF ASCII control characters."
+  },
+  "review_source_self_binding_policy": "No self-hash is embedded. Final receipt supplies this source identity after complete actual readback, JSON parse and binding verification.",
+  "reviewed_author_pair": {
+    "main": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-complete.md",
+      "utf8_bytes": 28007,
+      "lf_count": 446,
+      "cr_count": 0,
+      "final_lf": true,
+      "sha256": "4a1a91b113bfbdbe98fdad5040c527d85f6f6614219eedd081699719580a2dc6",
+      "git_blob_sha1": "081d3a4dff08ca2799a9763b1afcd66c5f98223d"
+    },
+    "author_source": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-complete-source.json",
+      "utf8_bytes": 18352,
+      "lf_count": 321,
+      "cr_count": 0,
+      "final_lf": true,
+      "sha256": "f4b0e6192a1a5e90ee781cbaa68b7fbb13611b31f1188bebcd56fce5664ba00e",
+      "git_blob_sha1": "4b904f8c9b91adc297a793929f8225f061667a5f"
+    },
+    "main_actual_read_ranges_lf": [
+      "1--225",
+      "226--446"
+    ],
+    "author_source_actual_read_ranges_lf": [
+      "1--170",
+      "171--321"
+    ],
+    "both_complete": true,
+    "both_outputs_untruncated": true,
+    "author_source_json_parse": "PASS",
+    "author_source_all_embedded_binding_count": 9,
+    "author_source_all_embedded_bindings": "MATCH"
+  },
+  "independence": {
+    "reviewer_participated_in_fc62_derivation": false,
+    "reviewer_read_unfrozen_fc62_candidate": false,
+    "fc62_first_handoff": "Exact author-frozen main/source received after principal author complete readback; reviewer started reading only after own Development64 author freeze at 2026-10-12 03:11:01 UTC.",
+    "reviewer_prior_authorship": [
+      "SF57 main/source author",
+      "AM59 coauthor"
+    ],
+    "scope_of_independence": "The distinct FC62 argument and correct use of its frozen inherited inputs. Prior authorship of SF and AM is disclosed and gives no nonauthor vote on either older object.",
+    "other_author_roles": "Root participated on the FC62 author side. The principal author fixed_time_oct12 derived the new branch classifications and Schur weights. Neither receives a nonauthor vote from those checks.",
+    "prior_votes_transferred": false,
+    "author_zero_vote_history": "The zero-vote author freeze remains unchanged. This separately bound record adds one later complete nonauthor vote only for the specified FC62 author pair.",
+    "reviewer_development64_separation": "Development64 was frozen before FC62 reading and is not a mathematical input to this review or FC62 proof.",
+    "development61_separation": "No Development61 argument is adopted for FC62."
+  },
+  "scope_passed": {
+    "finite_model": "Original finite zero-field pair-Ising model with arbitrary finite nonnegative couplings, original observed covariance, all hidden physical spins retained, arbitrary nonnegative q.",
+    "new_cuts": [
+      "3-to-5",
+      "4-to-4",
+      "5-to-3"
+    ],
+    "inherited_cuts": [
+      "1-to-7",
+      "2-to-6",
+      "6-to-2",
+      "7-to-1"
+    ],
+    "bound": "Every full ordered pure eighth cut has operator norm at most 272 rho^4; the new proof supplies the three missing cuts and adopts UF60 for the other four.",
+    "domains": "Complete counting-measure ordered-tuple Hilbert spaces; arbitrary signed and complex inputs; no product-input restriction or physical-source adaptation hypothesis.",
+    "sharpness": "Single-spin finite-class equality for every flattening. No critical-lattice saturation assertion.",
+    "fixed_real_scale": "For each fixed real R>=1, unchanged original q_R and actual complete free-state tensor, norm at most 272 rho_R^4<=272.",
+    "null_and_collision_scope": "All repeated physical sites retain occurrence labels and multiplicities; q=0 coordinates vanish; missing edges and independent components require no division by covariance."
+  },
+  "manual_checkpoints": [
+    {
+      "id": "FC3--6",
+      "result": "PASS",
+      "detail": "AM17 with m=3 gives the one+five AQ and ten PP terms. The four selected legal P matchings in FC3 give FC5, with its first two equal products retained separately. Six AQ expansions and ten PP matchings produce precisely 34 coefficient-eight branches. No arbitrary six-pin matching bound is used."
+    },
+    {
+      "id": "FC7--8",
+      "result": "PASS",
+      "detail": "The finite nonnegative resolvent produces u>0 and Au<=ru. Successive A,B,A actions give ABAu<=beta r^2 u from Bu<=beta u, without commutation."
+    },
+    {
+      "id": "FC10--11 balanced paths",
+      "result": "PASS",
+      "detail": "All five table families were checked against actual labels: branch counts 4,4,16,4,6. Every sum is one Au endpoint, one ABAu endpoint and one remaining output A pair. There is no scalar u-to-u path, output ABA, covariance cycle or independent internal sum."
+    },
+    {
+      "id": "FC12--13 balanced averaging",
+      "result": "PASS",
+      "detail": "Each of six unordered A-pair choices occurs four times in 24 labelled output permutations, so the average is S_A^(4)/6. Six symmetric input-weight sums cancel that denominator exactly. B=A and beta=r give the sharp symmetric Schur weight bound."
+    },
+    {
+      "id": "FC14--18 forward rectangular",
+      "result": "PASS",
+      "detail": "All 34 branches have an open ABAu path and two output covariance pairs. Three input monomials and fifteen output monomials give 3/15, yielding (272/5) beta r^2 W5. The inequality holds for any allowed B, not merely B=A."
+    },
+    {
+      "id": "FC19--22 reverse rectangular",
+      "result": "PASS",
+      "detail": "AQ counts 1,2,3 produce 18 A^5u*A branches and 6 A^3u*A^3 branches. The actual split paths are x,h,k,b and z,q,p,c. The PP counts 1,6,3 add ten A^5u*A terms. Thus all 28+6 branches are paid, with both original input covariances retained."
+    },
+    {
+      "id": "FC23--25 polynomial",
+      "result": "PASS",
+      "detail": "The fifteen-to-three averaging ratio and coefficient eight give 1120 and 240. L=(14/17)A+(3/(17r^2))A^3 has Lu<=ru and exactly rewrites the reverse bound as 1360 r^5 S_L. Forward substitution gives (272/5) r^3 W5. No entrywise A^3<=r^2 A or interpolation is assumed."
+    },
+    {
+      "id": "FC26--27 full Schur",
+      "result": "PASS",
+      "detail": "The balanced absolute quadratic form uses symmetry, not PSD of the cumulant matrix. The rectangular weighted Cauchy-Schwarz works on arbitrary signed/complex arrays, with product (272/5)*1360*r^8=272^2*r^8. Taking r down to rho only changes numerical bounds."
+    },
+    {
+      "id": "FC26--29 components/repeats",
+      "result": "PASS",
+      "detail": "Nonzero cumulant blocks use one component of the full physical graph. Positive path/current weights imply strictly positive observed covariances there. Formula weights are positive on nonzero blocks; only zero rows/columns need arbitrary positive replacements. Occurrence collisions change no labelled count or dummy-variable sum. Empty effective coordinates give the zero case."
+    },
+    {
+      "id": "FC28 single spin",
+      "result": "PASS",
+      "detail": "The inherited repeated-spin identity gives -kappa8=272, and all one-by-one cuts equal 272q^4 with rho=q. The finite-class sharpness statement is exact."
+    },
+    {
+      "id": "FC30--31 fixed R",
+      "result": "PASS",
+      "detail": "The actual original Gaussian rate normalization is held fixed in genuine free boxes. Entrywise covariance domination plus absolute vectors caps finite norms by rho_R. Finite-support input and finite-output convergence, then monotone squared-output sums, then Hilbert-space density identify the actual full free-state operator at each real R. No uniform-in-R convergence, HS premise, scale subsequence, current-law limit or time/volume exchange is used."
+    },
+    {
+      "id": "UF60 adopted cuts",
+      "result": "PASS as input check",
+      "detail": "Full UF main read. The 2-to-6 tensor allocation gives 272; the connected block-incidence graph gives an Euler trail, hence an A^8 path. PP/PP and AQ/PP cases and all five AQ/AQ classes (1,5,5,5,20) retain legal residual sixth choices, shared quartets, no fixed cycle and no fixed endpoint path. All coefficient mass is 272^2. This checks adoption but gives no new standalone UF vote."
+    },
+    {
+      "id": "author source",
+      "result": "PASS",
+      "detail": "Complete 321-LF read, JSON parse and all nine embedded identities match. Reading boundaries, prior roles, new/inherited theorem scope, unchanged rates and remaining positive-time gap agree with the proof."
+    }
+  ],
+  "dependency_bindings_and_read_domains": [
+    {
+      "id": "AM59",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+        "utf8_bytes": 23307,
+        "lf_count": 341,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+        "git_blob_sha1": "46c8717eda97e0b68b39a30870c454fee9cbeb36"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+        "utf8_bytes": 14209,
+        "lf_count": 266,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183",
+        "git_blob_sha1": "1e0763bcc81f4e29c03809c81d4e392d62941efd"
+      },
+      "reviewer_actual_read_domain": {
+        "main": "All 341 LF of this exact main were completely read and author-checked in the immediately preceding Development 64 work; current review reread LF 205--250 for AM17.",
+        "author_source": "Current-review metadata/identity check only; no new whole source-body read claimed.",
+        "role": "Reviewer is an AM coauthor. No independent review vote on AM is awarded here."
+      }
+    },
+    {
+      "id": "SF57",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction.md",
+        "utf8_bytes": 31206,
+        "lf_count": 448,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "21bc975d820eb57717717a0c2bb25476cfcdba8f3e9fdfe162744ef5c3e843f8",
+        "git_blob_sha1": "f55a96ff7ff323d90ab1ebf85ed65bc23d9d83e6"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json",
+        "utf8_bytes": 12531,
+        "lf_count": 188,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "58ce40d9c27e970e177978c737ba86a93e1dfa2e31112e773647993d915a7244",
+        "git_blob_sha1": "3290850b7031e3b3e7a703c127e286df3a6ed0a8"
+      },
+      "reviewer_actual_read_domain": {
+        "main": "All 448 LF and its full source had previously been read in reviewer authorship. Current-review rereads LF 80--150,170--235,366--448; explicit lower inequalities and the complete fixed-real-scale passage were checked.",
+        "author_source": "Previously fully read in authorship, current-review identity check only.",
+        "role": "Reviewer is an SF author. No independent review vote on SF is awarded here."
+      }
+    },
+    {
+      "id": "UF60",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-unbalanced.md",
+        "utf8_bytes": 24954,
+        "lf_count": 319,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "c558049cebd425e5fb2627214c4b2fbb1a76be5b362f3f8c35200754fa5ec388",
+        "git_blob_sha1": "cf86198e305cf4113a65aab5afa7b3bf44a43226"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json",
+        "utf8_bytes": 16969,
+        "lf_count": 321,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "e39c1835bdac7b2629774c64f289d8749615217a4ff0ccbbf1e0f32fa5b751e4",
+        "git_blob_sha1": "461aceccb1f7aaa09c683234315a2af9c20ea6fb"
+      },
+      "reviewer_actual_read_domain": {
+        "main": "All 319 LF newly read for this review in untruncated ranges 1--165 and 166--319. The two-input argument, block-incidence lemma, all five AQ/AQ classes, mixed cases, Gram coefficient and fixed-real-scale passage were checked by hand.",
+        "author_source": "Metadata/identity only in this review; no complete source-body read claimed.",
+        "role": "Adopted four earlier cuts checked as mathematical input, with no standalone UF review or extra UF vote."
+      }
+    },
+    {
+      "id": "RF58-boundary-only",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/relative-sixth-flow.md",
+        "utf8_bytes": 31833,
+        "lf_count": 557,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "08ba85963c12c0bcf07974a28bbf650505e23aaa1d2b35c7e076c24acbce60ff",
+        "git_blob_sha1": "b045304a1872f17a0fdf30e9b1d95fa0909b80e4"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/relative-sixth-flow-source.json",
+        "utf8_bytes": 17104,
+        "lf_count": 308,
+        "cr_count": 0,
+        "final_lf": true,
+        "sha256": "523d40b173606cdfca60cbd6477bab519f6a3a65320f681a565c335f11ec58d1",
+        "git_blob_sha1": "2ce0b8c646c91d2486eb72b12eb6b9ecd211d1e6"
+      },
+      "reviewer_actual_read_domain": {
+        "main": "Exact final 557-LF main previously completely read in this reviewer separate independent RF58 review; current-review metadata only.",
+        "author_source": "Exact final 308-LF source previously completely read in that RF58 review; current-review metadata only.",
+        "role": "RF39 boundary identification only. No new RF review or vote and no positive-time premise."
+      }
+    }
+  ],
+  "additional_calibration_read_history": {
+    "main": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+      "utf8_bytes": 24504,
+      "lf_count": 422,
+      "cr_count": 0,
+      "final_lf": true,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob_sha1": "208848542d834d7a97873ffe0efe968f849f4a74"
+    },
+    "actual_read_domain": "Complete 422-LF main read in earlier SF57/RF58 work. LF 286--422, including the full all-real Gaussian calibration R6-26--27 and genuine-free-box interface, reread in the immediately preceding Development64 task. This review uses that history to check the inherited SF fixed-real-scale premise.",
+    "new_external_read_or_vote": false
+  },
+  "remaining_open": [
+    "Original actual-law positive-time source-cube eighth fee RF39.",
+    "Original same-Pi0 positive-time root budget RP5.",
+    "A complete one-source tenth-energy theorem is outside FC62: this review does not determine the status of a separate development devoted to it.",
+    "A general all-even-order relative energy recurrence and its coefficient growth.",
+    "Transfer from zero-field frames to actual mixed posterior fields.",
+    "Original non-Gaussian conformal scaling-limit conjunction, including fixed amplitude and dimension, uniqueness along all real meshes, real-Schwartz moments, full scalar OS, regularity and finite-admissible conformal covariance."
+  ],
+  "review_process": {
+    "mathematical_work": "Every branch choice, coefficient, contraction, connectivity case, norm argument, limit and sharpness check was performed by hand.",
+    "mathematical_programs_run": false,
+    "symbolic_or_numerical_math_run": false,
+    "matching_or_connectivity_enumeration_program_run": false,
+    "simulations_or_legacy_tests_run": false,
+    "code_scope": "Text reading/writing, path absence, UTF-8 and control-character integrity, JSON, bytes/LF/CR, SHA256 and Git blob identities only. Python commands used uv run python.",
+    "new_external_paper_full_read_claims": [],
+    "root_authorization": "Root authorized only the two new review paths and reported their local and complete remote own-tree absence at 2026-10-12 03:07:25 UTC. This reviewer attributes that remote check to root and independently checked local absence before writing.",
+    "owned_new_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-eighth-frames-complete.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json"
+    ],
+    "author_pair_modified": false,
+    "development64_frozen_pair_modified": false,
+    "old_files_or_other_units_modified": false,
+    "root_guides_or_human_STATUS_modified": false,
+    "AGENTS2_body_read": false,
+    "git_or_remote_mutations": false,
+    "old_backend_termination": "UNKNOWN",
+    "all_old_unpublished_work_recovered": "UNKNOWN",
+    "final_handoff_gate": "Read every line of the final review/source pair, parse final JSON and recheck exact bindings before sending final receipt. Any previous unfrozen review text identity is superseded by that receipt."
+  }
+}
