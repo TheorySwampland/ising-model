@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 118 — general scalar full-hole gap closed
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [CP](work/clock-positive-integral-scalar-deletion-bound.md) proves the exact unit-factor scalar deletion comparison for arbitrary ferromagnetic graphs and arbitrary nonnegative sources. A positive integral of the logarithm of the actual two-replica clock transform orders B=t^2V/2-log L. The [complete independent review and actual author acceptance](work/review-clock-positive-integral-scalar-deletion-bound.md) bind the unchanged proof. See the [batch118 report](output/batch118-report.md).
+
+The full Gaussian on the actual cubic lattice is included after the fixed summable-source passage. Its original susceptibility row now has an all-amplitude lower Laplace-ratio bound and small-loss/inverse-loss upper certificates through the actual localized response. LR/DY's fourth-error factor and sqrt(epsilon) resolution restriction are removed from this scalar comparison. A sufficiently strong response upper estimate, uniform original inverse moment and Binder floor remain unpaid. [Batch117](https://github.com/ACACIA0047/ising-model/commit/7d3df475116897a20783ffd56bc66ad8f9196a53) is published with all four new bodies read back. All thirteen peers and shared files are retained.
+
 ### Current continuation: batch 117 — arbitrary-graph complete-source comparisons
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [LR](work/loss-relative-full-source-laplace-comparison.md) and [DY](work/dyadic-clock-laplace-response-bound.md) give full-source scalar hole comparisons on arbitrary ferromagnetic graphs with explicit fourth-order costs. DY retains a convergent product of actual transforms and bounds its error by 2B/3 and Kt^4/36. The [complete review and actual author acceptance](work/review-loss-relative-and-dyadic-full-source-laplace-comparisons.md) contain separately reconstructed whole-manuscript verdicts, with unchanged mathematics. See the [batch117 report](output/batch117-report.md).

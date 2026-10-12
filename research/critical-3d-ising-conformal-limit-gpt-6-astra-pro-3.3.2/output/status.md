@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 118 status — exact arbitrary-graph scalar deletion adopted
+
+**Original proposition: OPEN; former unit-factor scalar full-hole proposal: PAID.** [CP](../work/clock-positive-integral-scalar-deletion-bound.md), its [complete independent report and actual author acceptance](../work/review-clock-positive-integral-scalar-deletion-bound.md), and the [batch118 report](batch118-report.md) prove and delimit the new result. An exact positive integral of log Phi establishes coupling/source order of the normalized Gaussian gap, yielding the full-source scalar comparison on arbitrary finite ferromagnetic graphs and the fixed ell-one free-state/true-hole passage.
+
+The original full Gaussian ratio square is at least exp(-u^2 r) for every finite amplitude. Its unchanged susceptibility measure therefore has exact all-amplitude small-loss and inverse-integral certificates. The fourth-order error and sqrt(epsilon) threshold from LR/DY are no longer needed for this comparison. The actual response upper bound, uniform original inverse moment, joint cardinality/loss control, Binder floor and full non-Gaussian conformal package remain unpaid. [Batch117](https://github.com/ACACIA0047/ising-model/commit/7d3df475116897a20783ffd56bc66ad8f9196a53) is published with all four new bodies read back. Every peer and shared file is preserved.
+
 ## Batch 117 status — complete-source normalized comparisons and exact response certificates
 
 **Original proposition: OPEN.** [LR](../work/loss-relative-full-source-laplace-comparison.md) and [DY](../work/dyadic-clock-laplace-response-bound.md) are adopted after their separately reconstructed complete independent reviews and actual author acceptance, preserved [in full](../work/review-loss-relative-and-dyadic-full-source-laplace-comparisons.md). The arbitrary-graph results retain the full denominator and complete source. DY has a convergent actual-transform factor with log Xi at most 2B/3 and Kt^4/36. See the [batch117 report](batch117-report.md) for finite, fixed-source and original-row scopes.

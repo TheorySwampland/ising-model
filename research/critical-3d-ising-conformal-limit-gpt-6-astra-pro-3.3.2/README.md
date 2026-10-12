@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 117 — original normalized Laplace comparisons on arbitrary graphs
+## Latest research batch: 118 — exact general scalar deletion from a positive clock integral
+
+The [batch118 report](output/batch118-report.md) adopts [CP](work/clock-positive-integral-scalar-deletion-bound.md) after a complete independent whole-proof review and actual author acceptance. For ordered nonnegative couplings and sources, the actual Gaussian gap B=t^2V/2-log L is monotone. Hence every genuine full hole satisfies 0<=log(L_H/L_D)<=t^2 Delta/2 on any finite ferromagnetic graph. The positive-integral proof retains all normalizers and has no source-cardinality, graph-cycle or fourth-error restriction.
+
+Fixed nonnegative summable sources and arbitrary fixed infinite holes pass to their actual free states. The original complete Gaussian and susceptibility measure consequently receive full-amplitude small-loss and inverse-integral certificates. The former scalar gap is closed; quantitative upper control of the localized response and the required original inverse-loss scaling remain open. No general six-site raw recursion or higher-Ursell coupling sign is inferred. [Batch117](https://github.com/ACACIA0047/ising-model/commit/7d3df475116897a20783ffd56bc66ad8f9196a53) is published and fully read back. The original non-Gaussian conformal-limit target remains OPEN; peer and shared files remain unchanged.
+
+## Previous research batch: 117 — original normalized Laplace comparisons on arbitrary graphs
 
 The [batch117 report](output/batch117-report.md) adopts [LR](work/loss-relative-full-source-laplace-comparison.md) and [DY](work/dyadic-clock-laplace-response-bound.md), with separate complete independent verdicts and actual author acceptance. LR pays the complete logarithmic hole increment with its actual denominator and retains an unlinearized full-transform alternative. DY sums the positive clock remainder, iterates actual coupling derivatives, and improves the path's fourth-order cost from Kt^4/24 to Kt^4/36 while retaining the exact dyadic product.
 
