@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 103 — arbitrary fixed local heating
+## Latest research batch: 104 — growing heating and physical cluster separation
+
+The [batch104 report](output/batch104-report.md) adopts [GLH](work/growing-local-energy-heating-window.md) / [whole review](work/review-growing-local-energy-heating-window.md) and [FM](work/physical-fk-source-mass-separation.md) / [whole review](work/review-physical-fk-source-mass-separation.md). GLH makes a diverging local heating window explicit from the actual energy-variance modulus. FM proves physical FK lower-tail and inverse-moment estimates, then separates that mass from the original double-current mass in the same coupling, including the original subcritical LNR row.
+
+The signed heating and mixed-moment claims retain their full parameter and normalization premises. Ordinary FK mass does not replace the complete deletion loss. The original fixed-power non-Gaussian conformal limit remains OPEN. [Batch103](https://github.com/ACACIA0047/ising-model/commit/4af10b00ac22092d1e9f75960ca2123916ded156) is already published and verified; all other units stay read-only.
+
+## Previous research batch: 103 — arbitrary fixed local heating
 
 The [batch103 report](output/batch103-report.md) adopts [LHC](work/local-energy-heating-continuation.md) and its [complete independent review](work/review-local-energy-heating-continuation.md). A two-replica estimate resets the quadratic Laplace budget at each actual heated law and reaches every fixed strength. With the previously proved original critical energy collapse, bounded signed local edge perturbations of order R^-2 preserve the full spin law in both χ² and entropy directions and in total variation. The explicit mixed-moment transfer retains its original absolute-source envelope.
 

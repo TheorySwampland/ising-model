@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 104 status — growing heating and actual FK/current separation
+
+**Original proposition: OPEN.** [GLH](../work/growing-local-energy-heating-window.md) / [complete review](../work/review-growing-local-energy-heating-window.md) and [FM](../work/physical-fk-source-mass-separation.md) / [complete review](../work/review-physical-fk-source-mass-separation.md) are adopted in the [batch104 report](batch104-report.md). GLH controls a growing local coupling strength of order log log(1/v_R) with all signed likelihood costs. FM proves lower-tail and inverse-half-moment estimates for ordinary physical FK and an actual same-experiment mass separation from the original double current, including LNR's original endpoint row.
+
+The original fixed normalization, non-Gaussian floor, full field uniqueness and Möbius covariance remain open. The full induced-exterior covariance loss is not replaced by cluster mass. The integer-current likelihood transfer and susceptibility-weighted route audit are separate successors. Batch103 is published at [4af10b00](https://github.com/ACACIA0047/ising-model/commit/4af10b00ac22092d1e9f75960ca2123916ded156); peer units remain unchanged by this unit.
+
 ## Batch 103 status — arbitrary fixed local critical heating
 
 **Original proposition: OPEN.** [LHC](../work/local-energy-heating-continuation.md) and its [complete independent review](../work/review-local-energy-heating-continuation.md) pay every fixed local positive heating strength, then bounded signed profiles, with both directions of χ²/relative entropy and full-spin TV tending to zero. The new two-replica trace estimate is explicit; the original-model energy-collapse input and its upstream dependencies retain their scope. See the [report](batch103-report.md) and [fourteen-unit intake](../input/batch103-frontier-intake.md).

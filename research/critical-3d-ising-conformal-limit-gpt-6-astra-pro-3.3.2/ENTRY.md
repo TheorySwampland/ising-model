@@ -8,6 +8,14 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 104 — growing heating and physical cluster separation
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch104 report](output/batch104-report.md) adopts [GLH](work/growing-local-energy-heating-window.md) / [complete independent review](work/review-growing-local-energy-heating-window.md) and [FM](work/physical-fk-source-mass-separation.md) / [complete independent review](work/review-physical-fk-source-mass-separation.md).
+
+GLH pays a growing local heating strength of order log log(1/v_R), with actual variance and trace differential bounds, the original center, both likelihood directions and explicit signed-parameter costs. FM proves physical FK small-mass tails and a vanishing original-double-current/FK mass ratio in the same sourced experiment, both for the critical full Gaussian source and the exact subcritical LNR endpoint row. No Binder-collapse or Coulomb branch is used for FM. The full deletion loss remains distinct from either mass.
+
+Batch103 was published and read back at [4af10b00](https://github.com/ACACIA0047/ising-model/commit/4af10b00ac22092d1e9f75960ca2123916ded156). All peer units remain read-only. The remaining original goals are fixed exponent/amplitude, a non-Gaussian lower floor, full field uniqueness and complete Möbius covariance. Current-configuration transport and the viability of the susceptibility-weighted inverse-loss estimate are separate successors.
+
 ### Current continuation: batch 103 — arbitrary fixed local heating
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch103 report](output/batch103-report.md) and [fourteen-unit intake](input/batch103-frontier-intake.md) resume from actual remote main `070dcdf05c3784093e896738009e50a0c6670f56`; no uncommitted predecessor material is assumed saved.
