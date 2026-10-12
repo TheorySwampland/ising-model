@@ -1,6 +1,12 @@
 # Current status
 
-Updated: 2026-10-11. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
+Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
+
+## Batch 103 status — arbitrary fixed local critical heating
+
+**Original proposition: OPEN.** [LHC](../work/local-energy-heating-continuation.md) and its [complete independent review](../work/review-local-energy-heating-continuation.md) pay every fixed local positive heating strength, then bounded signed profiles, with both directions of χ²/relative entropy and full-spin TV tending to zero. The new two-replica trace estimate is explicit; the original-model energy-collapse input and its upstream dependencies retain their scope. See the [report](batch103-report.md) and [fourteen-unit intake](../input/batch103-frontier-intake.md).
+
+All-real scales, the actual infinite critical base, finite support at each scale and the original field normalization are retained. Mixed moments transfer under their paid absolute-source variance envelope. Fixed exponent/amplitude, the non-Gaussian lower floor, full field uniqueness, LNR's inverse-loss upper and complete Möbius covariance remain open. Growing heating and FK/current mass separation are separately developing successors.
 
 ## Batch 102 status — exact log normalizer and original one-sided mass
 

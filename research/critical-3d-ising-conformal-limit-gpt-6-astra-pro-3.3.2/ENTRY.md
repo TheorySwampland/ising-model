@@ -8,6 +8,14 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 103 — arbitrary fixed local heating
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch103 report](output/batch103-report.md) and [fourteen-unit intake](input/batch103-frontier-intake.md) resume from actual remote main `070dcdf05c3784093e896738009e50a0c6670f56`; no uncommitted predecessor material is assumed saved.
+
+[LHC](work/local-energy-heating-continuation.md) / [independent review](work/review-local-energy-heating-continuation.md) extends the already known critical local cooling to every fixed positive heating strength by a two-replica trace estimate and finite-step continuation. For bounded signed nearest-neighbor profiles on O(R)-diameter support, coupling changes of order R^-2 preserve the entire original spin law in both χ² directions, relative entropy and total variation. The original-model application explicitly adopts the existing all-branch local energy-collapse theorem. Field maps and mixed moments retain their exact original normalization and envelope premises. The fixed exponent/amplitude, non-Gaussian floor, full uniqueness and Möbius covariance remain open.
+
+Root and survey_early coauthored the new proof; survey_late supplied the complete independent review with its earlier separate cooling role disclosed. A finite exact-enumeration check covers the replica and likelihood identities. All other units remain read-only. Quantitative growing heating and original FK/current mass separation are subsequent research, not claimed by this batch.
+
 ### Verified publication: batch 102
 
 Research commit [43b2ffad1475c090ffcb5bae8252c2fbd3900af4](https://github.com/ACACIA0047/ising-model/commit/43b2ffad1475c090ffcb5bae8252c2fbd3900af4) is an actual nonforce main update from b10f7eb58c63387bfd38798ed2ff0c23eda58f5f, confirmed 2026-10-12 00:11:18 UTC. The actual commit has exactly that parent and root tree d313d1e50bf2c95c9426e01a54c2b2dbb9ed7db1. All19 changed bodies (3385374 bytes) were fetched in full at the actual commit and matched their prepared Git blobs and UTF-8 bytes; readback completed 2026-10-12 00:11:52 UTC.

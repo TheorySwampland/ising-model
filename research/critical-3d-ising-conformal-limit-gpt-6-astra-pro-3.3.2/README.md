@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 102 — logarithmic normalizer and one-sided mass
+## Latest research batch: 103 — arbitrary fixed local heating
+
+The [batch103 report](output/batch103-report.md) adopts [LHC](work/local-energy-heating-continuation.md) and its [complete independent review](work/review-local-energy-heating-continuation.md). A two-replica estimate resets the quadratic Laplace budget at each actual heated law and reaches every fixed strength. With the previously proved original critical energy collapse, bounded signed local edge perturbations of order R^-2 preserve the full spin law in both χ² and entropy directions and in total variation. The explicit mixed-moment transfer retains its original absolute-source envelope.
+
+The [read-only fourteen-unit intake](input/batch103-frontier-intake.md) records the exact starting main and remaining goals. The original fixed-power non-Gaussian conformal limit remains OPEN; no homogeneous supercritical law or unproved boundary comparison is substituted. The new files and all navigation changes stay in Ising 3.3.2.
+
+## Previous research batch: 102 — logarithmic normalizer and one-sided mass
 
 The [batch102 report](output/batch102-report.md) adopts [LNR](work/log-normalizer-inverse-deletion-loss.md) / [whole review](work/review-log-normalizer-inverse-deletion-loss.md) and [OSMP](work/one-sided-current-mass-payment.md) / [whole review](work/review-one-sided-current-mass-payment.md), with one fresh complete independent PASS and complete sole-author acceptance for each. The first retains the full field normalizer and identifies an original inverse-loss average; the second pays mass-weighted and thresholded one-sided bridges through the actual current law.
 
