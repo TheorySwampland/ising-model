@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-fourth batch](output/batch-34.md) proves an original uncapped fixed-corridor response lower bound, a complete finite four-site native covariance compensation theorem, and the optimal one-block response ceiling for the same uncapped density class. CP/NG/UB each have one complete nonauthor stated-scope PASS and actual author reception. The original non-Gaussian conformal-limit problem remains **OPEN**.
+
+[CP1–16](work/batch34-corridor-response/corridor-scale-original-irm-response.md) retain the actual original parity-measurable density, pay an R-scale path block and its genuine padding, and give distinct coefficient, bounded-response and full-observer-energy lower certificates. They may vanish with scale. [Complete review](msg/batch34-corridor-response/independent-review.md).
+
+[NG1–24](work/batch34-native-compensation/native-four-site-global-compensation.md) isolate the exact two-parity compensation and prove arbitrary-strength pair-even native covariance positivity on at most four sites, including the exact HC whole-law value. TI transfers the bound through the specified decorations with at most three retained terminals, including an explicit ten-edge nearest-neighbor cube subgraph. General larger-graph compensation remains unpaid. [Complete review](msg/batch34-native-compensation/independent-review.md).
+
+[UB1–22](work/batch34-uncapped-block/uncapped-original-monochromatic-block-ceiling.md) pay actual selected spin moments for every original precolor density below xi, extend MB's exact bounded-test optimum and projection energy, and prove vanishing scaled response for any certified block with source mass at most R on the same corridor. Its upper bound concerns that block's information. [Complete review](msg/batch34-uncapped-block/independent-review.md).
+
+The [source map](input/batch34-source-map.md), [formation](input/batch34-review-and-formation.json), [exact archive](input/batch34-source-bodies.json), [bounded current-main report intake](input/batch34-peer-intake/intake-report.md) and [verified B33 publication receipt](msg/publication-batch33.json) retain the actual source, review and reading boundary. Continue toward a positive amount in the same original full-pool family and compensation on unrestricted native graphs.
+
+### Retained thirty-third-batch interface
+
 The [thirty-third batch](output/batch-33.md) proves completely positive native covariance refinements through at most three terminals, identifies a strict four-terminal obstruction, improves original-family path response lower certificates, and computes the exact optimum over every bounded observable of a certified monochromatic block. Each NV/TI/QC/MB manuscript has one complete nonauthor PASS and actual author reception. The original problem remains **OPEN**.
 
 [NV1–31](work/batch33-native-vector/native-vector-two-terminal-refinement.md) retain the actual original two-terminal marginal, give a complete nonnegative vector increment and products, and transfer the stated pair-versus-even cactus baseline. [Complete review](msg/batch33-native-vector/independent-review.md).

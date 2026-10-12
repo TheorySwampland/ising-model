@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Original uncapped corridor response | R-scale actual odd-path block, nonnegative uncapped padding passage and separate coefficient, bounded-response and full-observer energy lower bounds; no macroscopic floor. | [CP1–16](../work/batch34-corridor-response/corridor-scale-original-irm-response.md), [complete review](../msg/batch34-corridor-response/independent-review.md) |
+| Complete finite four-site native compensation | Actual two-parity decomposition, arbitrary finite nonnegative strengths, pair-even retained-fraction bounds and strict iff; TI transfer through the specified at-most-three-terminal decorations. | [NG1–24](../work/batch34-native-compensation/native-four-site-global-compensation.md), [complete review](../msg/batch34-native-compensation/independent-review.md) |
+| Uncapped optimal single-block ceiling | Actual selected first/second spin moments extend every-bounded-test optimum and block prediction energy to j<=xi; any R-mass block has vanishing scaled response on the fixed corridor. | [UB1–22](../work/batch34-uncapped-block/uncapped-original-monochromatic-block-ceiling.md), [complete review](../msg/batch34-uncapped-block/independent-review.md) |
 | Native vector refinement through two terminals | Completely positive covariance increment, exact posterior, nonnegative-coefficient products and actual nested marginalization; retained pair-versus-even cactus baseline only. | [NV1–31](../work/batch33-native-vector/native-vector-two-terminal-refinement.md), [complete review](../msg/batch33-native-vector/independent-review.md) |
 | Three-terminal closure and four-terminal obstruction | Actual original ferromagnetic pair marginal, common fiber direction and explicit Doob completely positive representation through three terminals; four-star true average increment has a negative entry. | [TI1–29](../work/batch33-three-terminal/three-terminal-native-refinement.md), [complete review](../msg/batch33-three-terminal/independent-review.md) |
 | Original quadratic-cutoff lower certificates | Credited prior square-root cutoff composed with the same original stopped family and unit-noise observer; coefficient, bounded response and energy bounds still decay. | [QC1–22](../work/batch33-quadratic-cutoff/quadratic-cutoff-native-response-checkpoint.md), [complete review](../msg/batch33-quadratic-cutoff/independent-review.md) |
@@ -146,7 +149,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 33
+## Next estimate after batch 34
+
+Pay a macroscopic response in the same actual original family's full observer. CP establishes a positive decaying uncapped certificate; UB proves the limitation of all bounded tests on one small certified block. The existing full-pool moment interfaces are the next source for an actual corridor payment, with positive response still a separate obligation. NG closes the finite four-site compensation and its stated small-terminal extensions; a general four-terminal interior or exterior requires a new proof. Fixed exponent, pure normalization, all-real-mesh uniqueness and the full OS/Möbius package remain open. [B34 report](batch-34.md), [source map](../input/batch34-source-map.md), [formation](../input/batch34-review-and-formation.json).
+
+### Historical next estimate after batch 33
 
 Pay a positive response in the same actual original family's whole pool or joint block observer. NV/TI pay finite vector refinement through small terminal sets, but the four-terminal average obstruction and B32 critical complexity cost block a free extension. QC improves original path certificates; MB proves that optimizing only that same small block cannot pay a fixed scaled response. Complete original-kernel multiblock information and genuine full-law native compensation remain the next targets. Fixed exponent, pure normalization, full-real-mesh uniqueness and the full OS/Möbius package remain open. [B33 report](batch-33.md), [source map](../input/batch33-source-map.md), [formation](../input/batch33-review-and-formation.json).
 

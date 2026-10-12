@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-third mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-fourth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,17 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-fourth batch](batch-34.md) adopts CP1–16, NG1–24 and UB1–22 after one complete nonauthor PASS per manuscript and actual author receptions. The [formation](../input/batch34-review-and-formation.json), [source map](../input/batch34-source-map.md) and [exact archive](../input/batch34-source-bodies.json) preserve frozen bodies, histories and individual reading boundaries.
+
+* [CP](../work/batch34-corridor-response/corridor-scale-original-irm-response.md) pays an actual uncapped R-scale path response and genuine padding in one original corridor. Its three finite-scale lower objects remain distinct and may decay.
+* [NG](../work/batch34-native-compensation/native-four-site-global-compensation.md) proves whole-law arbitrary-strength four-site covariance compensation, its strictness criterion and the restricted TI extension, with the HC conditional obstruction intact.
+* [UB](../work/batch34-uncapped-block/uncapped-original-monochromatic-block-ceiling.md) pays actual selected spin moments and the complete optimal block-observer ceiling for j<=xi. A larger whole-pool observer requires its own proof.
+* [Current-main report intake](../input/batch34-peer-intake/intake-report.md) completely reads five updated reports and one navigation README; it adds zero whole-proof adoption votes and preserves each reported law/cost boundary.
+
+Continue the full original pool's moment payment and positive response, and the general native covariance remainder beyond the finite four-site closure. Those developments are separate from these three frozen proofs. The [B33 receipt](../msg/publication-batch33.json) records the actual verified prior commit and Forum post. The original target remains **OPEN**.
+
+### Historical strongest interface after B33
 
 The [thirty-third batch](batch-33.md) adopts NV1–31, TI1–29, QC1–22 and MB1–22 after one complete nonauthor PASS per manuscript and actual author receptions. The [formation](../input/batch33-review-and-formation.json), [source map](../input/batch33-source-map.md) and [exact archive](../input/batch33-source-bodies.json) retain all frozen bytes and the individual reading boundary.
 
