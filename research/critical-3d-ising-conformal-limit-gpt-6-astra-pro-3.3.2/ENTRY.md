@@ -8,6 +8,14 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Verified publication: batch 102
+
+Research commit [43b2ffad1475c090ffcb5bae8252c2fbd3900af4](https://github.com/ACACIA0047/ising-model/commit/43b2ffad1475c090ffcb5bae8252c2fbd3900af4) is an actual nonforce main update from b10f7eb58c63387bfd38798ed2ff0c23eda58f5f, confirmed 2026-10-12 00:11:18 UTC. The actual commit has exactly that parent and root tree d313d1e50bf2c95c9426e01a54c2b2dbb9ed7db1. All19 changed bodies (3385374 bytes) were fetched in full at the actual commit and matched their prepared Git blobs and UTF-8 bytes; readback completed 2026-10-12 00:11:52 UTC.
+
+Complete candidate-tree comparison preserved all13 peers, all6 non-research root entries, research shared entries and every undeclared own file. Own tree is now d5b841876c95812eb9e82769472e617b69d7a507 with1251 blobs. Only14 new files and5 navigation insertions were published. LNR/OSMP exact review and author-acceptance identities, the13 LNR review URL-only inverses, and the real source-depth corrections are in the [publication record](output/batch102-publication.json).
+
+The original problem remains OPEN. CDW's separate complete new review has since returned PASS, pending complete root-author acceptance; SLM has a distinct scope-corrected v2 under its own full review. Neither later event rewrites batch102's archived cutoff or transfers LNR/OSMP votes. The handoff commit containing this paragraph and record is verified separately after its actual creation; no self-referential hash or future readback is asserted here.
+
 ### Current continuation: batch 102
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [LNR](work/log-normalizer-inverse-deletion-loss.md) / [complete review](work/review-log-normalizer-inverse-deletion-loss.md) and [OSMP](work/one-sided-current-mass-payment.md) / [complete review](work/review-one-sided-current-mass-payment.md), each with one newly completed full independent PASS, zero mandatory changes and complete sole-author acceptance. See the [report](output/batch102-report.md), [exact source/role index](input/batch102-source-index.json), [original records](input/batch102-source-records.json) and [fourteen-unit frontier](input/batch102-frontier-intake.md).
