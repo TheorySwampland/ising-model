@@ -1,6 +1,20 @@
 # 研究智能体团队
 
-## 2026-10-12 弱观测预测与 ordinary 蓝图关联来源当前入口
+## 2026-10-12 可预测根质量与有限割边界定位当前入口
+
+**Unit 仍为 Ising 3.3.4，原始非高斯共形标度极限问题仍 OPEN。** 本批闭合 PRA、FCL 两项限定范围内的新推导与各自一份完整非形成者审阅、作者接收；另接收 VAR 的完整来源与缺口记录，后者不立新候选、不增加审票。
+
+[完整研究报告](output/continuation-predictable-root-and-finite-cut-localization-2026-10-12.md) · [来源、实际读域与冻结对象账](input/continuation-predictable-root-and-finite-cut-localization-2026-10-12.json) · [上一批完整发布回执](output/publication-weak-observation-and-blue-association-interfaces-2026-10-12.json)
+
+| 结果 | 严格已付范围 | 保留的实质缺口 |
+|---|---|---|
+| [PRA](input/predictable-root-and-finite-cut-localization/pra/predictable-root-mass-and-reciprocal-allocation-cost.md) | 同一 \(E_{5/4}\) 原实际实验中，可预测去重根质量给 \(\kappa_D=O(1+\log\lambda_B)\)；同一逆门内的实际二次分配 \(\le b_R\mathfrak H_R\)。 | 逆门补项、门的实际选择正份额、全 \(\kappa\) 与 ordinary 最终校正。 |
+| [FCL](input/predictable-root-and-finite-cut-localization/fcl/finite-cut-pair-mass-and-root-boundary-localization.md) | 同一原权重、固定 selector 上界及固定有限 cut 下，\(d(K)\le M_R=o(V_R^{1/3})\) 的分量对证书部分趋零。 | 原大根边界部分的加权质量、真正固定-cut 正证书；不提供完整响应上界。 |
+| [VAR 来源与缺口](input/predictable-root-and-finite-cut-localization/variance-gap/exploration-record.md) | WPV／EIV／GM 主文及完整审阅的实际接收；区分 raw root 与完整物理增强簇，保留 EIV 的同族对数下界。 | 完整增强质量差额或连接协方差、尺度一致的原模型非高斯输入。 |
+
+PRA 和 FCL 各仅一票完整非形成者审阅；root 在冻结前收到作者结论，汇总与作者接收不增加票。PRA-O1 的旧 freeze 记号原样保留，数学定义及本批使用 \(\lambda_M=V/W\)，与 \(\lambda_B\) 保持区别。实际 admitted finite cap 始终固定，解析截断和逆门阈值分别处理。全部原始全尺度、混合矩、OS 聚类和完整共形要求继续保留。
+
+## 2026-10-12 弱观测预测与 ordinary 蓝图关联来源历史入口
 
 **Unit 仍为 Ising 3.3.4，原始非高斯共形标度极限问题仍 OPEN。** 本批接收 P64、WB 的明确来源合同，完成真实测度、observer、pins 和切割事件的接口核对；不增加数学候选、证明作者或审票。
 

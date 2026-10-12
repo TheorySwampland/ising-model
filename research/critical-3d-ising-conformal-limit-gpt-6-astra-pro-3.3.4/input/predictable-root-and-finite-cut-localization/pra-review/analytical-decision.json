@@ -1,0 +1,21 @@
+{
+  "document_type": "PRA reviewer analytical decision before report/ledger selfreading and final freeze",
+  "reviewer": "/root/explore_activation",
+  "candidate": "PRA-v1",
+  "analytical_completion_utc": "2026-10-12T13:37:50.766786Z",
+  "verdict": "PASS within the exact mathematical scope of the frozen main; one nonblocking optional editorial observation in freeze metadata",
+  "findings": {
+    "mandatory": 0,
+    "optional": 1,
+    "blockers": 0,
+    "author_repairs": 0
+  },
+  "optional_observation": {
+    "id": "PRA-O1",
+    "location": "author freeze.json /normalization_and_scope/lambda_M",
+    "text": "The summary says C_R/W_R although PRA1 and the direct AFN/IFM contracts define lambda_M=V_R/W_R and the frozen PRA main does not define C_R. This review binds only PRA1. A later reception/publication summary can consistently use V_R/W_R without modifying the frozen candidate. No mathematical bound or proof step needs repair."
+  },
+  "formal_vote_status": "Not yet released; report, complete ledger and final freeze still require actual full selfreading and final guards",
+  "candidate_or_old_files_changed": 0,
+  "new_ancestor_votes": 0
+}

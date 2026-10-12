@@ -1,0 +1,879 @@
+{
+  "document_type": "FCL review intake and source binding metadata; not a proof program",
+  "recorded_utc": "2026-10-12T13:35:21.440736Z",
+  "reviewer": "/root/explore_occupation",
+  "candidate_author": "/root/frontier_review",
+  "unit": "Ising 3.3.4",
+  "first_candidate_semantic_read_utc": "2026-10-12T13:28:02.716781Z",
+  "prior_PRA_final_guard_and_delivery_boundary": "PRA final 41-path guard 13:26:07.179441Z; final handoff to root completed before FCL formal task and first access",
+  "role": "No FCL proof formation or repair; old BCR source-only reader, BCO independent reviewer, separate PRA sole author; not a theme-blind or parent-blind claim",
+  "original_problem": "OPEN",
+  "current_verdict": "Not finalized at intake metadata creation",
+  "new_ancestor_votes": 0,
+  "author_core_full_read": {
+    "main_LF": 278,
+    "ledger_LF": 562,
+    "freeze_LF": 321,
+    "total_LF": 1161,
+    "start": "2026-10-12T13:28:02.716781Z",
+    "complete_after_recovery": "2026-10-12T13:28:26.497992Z",
+    "display_failure": "Initial combined display clipped ledger middle and omitted freeze text; ledger LF170-295 and entire freeze 1-321 separately redisplayed. No remaining adopted gap."
+  },
+  "direct_full_source_body_LF": 1017,
+  "source_semantics": "Four exact main/full reviews individually fully read here, not inherited from author",
+  "author_bound_history_full_read": {
+    "opening_LF": 16,
+    "strengthening_record_LF": 39,
+    "old_draft_LF": 259,
+    "source_copy_metadata_LF": 65,
+    "start": "2026-10-12T13:31:05.469629Z",
+    "end": "2026-10-12T13:31:05.470177Z"
+  },
+  "canonical_bindings": [
+    {
+      "source": "BCR-main",
+      "mode": "Existing archived connector independently decoded in this review; original acquisition not claimed as mine",
+      "ref": "e2b23524f92a8807ac1993f75d6ca8f174e81fa8",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md",
+      "receipt_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/latest-remote-intake/connector-receipts/selected-1.json",
+      "receipt_identity": {
+        "bytes": 45944,
+        "LF": 13,
+        "CR": 0,
+        "git_blob": "c53a4b2082e54e7d33a7539a108a9401b338793f",
+        "sha256": "1339ac1a4617cee1d7d4b2dccba4bb440f48491a2e1ed41070dbb2802b306e1a",
+        "final_LF": true
+      },
+      "source_identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035",
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "final_LF": true
+      },
+      "ASCII_whitespace_removed": 730,
+      "checks": {
+        "repository": true,
+        "ref": true,
+        "path": true,
+        "url": true,
+        "encoding": true,
+        "blob": true,
+        "complete_body_equal": true
+      }
+    },
+    {
+      "source": "BCR-review",
+      "mode": "Existing archived connector independently decoded in this review; original acquisition not claimed as mine",
+      "ref": "e2b23524f92a8807ac1993f75d6ca8f174e81fa8",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md",
+      "receipt_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/latest-remote-intake/connector-receipts/selected-2.json",
+      "receipt_identity": {
+        "bytes": 35523,
+        "LF": 13,
+        "CR": 0,
+        "git_blob": "d5a3b9ca3373a4ef873a8c7751d0220bda28de96",
+        "sha256": "38d9c922383ffd461e8842eb77bf128a517a2060c18cf9f123c726f89f6d2869",
+        "final_LF": true
+      },
+      "source_identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822",
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "final_LF": true
+      },
+      "ASCII_whitespace_removed": 562,
+      "checks": {
+        "repository": true,
+        "ref": true,
+        "path": true,
+        "url": true,
+        "encoding": true,
+        "blob": true,
+        "complete_body_equal": true
+      }
+    },
+    {
+      "source": "BCO-main",
+      "mode": "This reviewer fresh full GitHub connector GET at explicit fixed ref",
+      "ref": "2938750acc8837ad139cbce76a253fb0838974cd",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/original-boundary-color-odds-and-cut-budget.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/2938750acc8837ad139cbce76a253fb0838974cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/original-boundary-color-odds-and-cut-budget.md",
+      "receipt_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/connector-receipts/BCO-main.json",
+      "receipt_identity": {
+        "bytes": 32704,
+        "LF": 29,
+        "CR": 0,
+        "git_blob": "22054bbd15d79911e15a6c464cea0c94b4de1de1",
+        "sha256": "d9230a07f45df0cf3cd0a2b3a362bc5abda6fc44c80d7259929494652f4e1511",
+        "final_LF": true
+      },
+      "source_identity": {
+        "bytes": 22893,
+        "LF": 328,
+        "CR": 0,
+        "git_blob": "eb69bd48d821d8b898b9794ecf67932244188051",
+        "sha256": "2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a",
+        "final_LF": true
+      },
+      "ASCII_whitespace_removed": 509,
+      "checks": {
+        "repository": true,
+        "ref": true,
+        "path": true,
+        "url": true,
+        "encoding": true,
+        "blob": true,
+        "complete_body_equal": true
+      }
+    },
+    {
+      "source": "BCO-review",
+      "mode": "This reviewer fresh full GitHub connector GET at explicit fixed ref",
+      "ref": "2938750acc8837ad139cbce76a253fb0838974cd",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco-review/review-original-boundary-color-odds-and-cut-budget.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/2938750acc8837ad139cbce76a253fb0838974cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco-review/review-original-boundary-color-odds-and-cut-budget.md",
+      "receipt_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/connector-receipts/BCO-review.json",
+      "receipt_identity": {
+        "bytes": 31701,
+        "LF": 29,
+        "CR": 0,
+        "git_blob": "27e16c26f7ec727486ab6065fd12b79d97541b9d",
+        "sha256": "738974d016b7e552a62009999437b7c4bafd691495531dbdeb587da8ddfa2c6c",
+        "final_LF": true
+      },
+      "source_identity": {
+        "bytes": 22138,
+        "LF": 163,
+        "CR": 0,
+        "git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1",
+        "sha256": "c4ccdcf85641b0fa38ddc9fd49f5baae769efa4845ba98b548e3dbc8428bbf90",
+        "final_LF": true
+      },
+      "ASCII_whitespace_removed": 492,
+      "checks": {
+        "repository": true,
+        "ref": true,
+        "path": true,
+        "url": true,
+        "encoding": true,
+        "blob": true,
+        "complete_body_equal": true
+      }
+    }
+  ],
+  "exact_new_copies": [
+    {
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/finite-cut-pair-mass-and-root-boundary-localization.md",
+      "copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/received/finite-cut-pair-mass-and-root-boundary-localization.md",
+      "identity": {
+        "bytes": 17546,
+        "LF": 278,
+        "CR": 0,
+        "git_blob": "1d299994d8053360d9b82b65d9fb3834127435eb",
+        "sha256": "58dd886dd5c98fb70bd2327d745304f64dc5fa42425c579c78dab898c334f4a8",
+        "final_LF": true
+      },
+      "equal": true,
+      "scope": "Exact frozen author core; byte copying is not another semantic read"
+    },
+    {
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/finite-cut-pair-mass-and-root-boundary-localization-source-ledger.json",
+      "copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/received/finite-cut-pair-mass-and-root-boundary-localization-source-ledger.json",
+      "identity": {
+        "bytes": 28194,
+        "LF": 562,
+        "CR": 0,
+        "git_blob": "953f4781ed01fa879a8d837b63b36e1d688bac79",
+        "sha256": "c605eb970133254bf0c0c00a9bb8ce258891182f61256736454b0320fc8064d7",
+        "final_LF": true
+      },
+      "equal": true,
+      "scope": "Exact frozen author core; byte copying is not another semantic read"
+    },
+    {
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/freeze.json",
+      "copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/received/freeze.json",
+      "identity": {
+        "bytes": 14155,
+        "LF": 321,
+        "CR": 0,
+        "git_blob": "ae674a2d86d891d7685edcb78eda97f19f35ec34",
+        "sha256": "04fc8b9b87e5d34b319fcc9ad1b155273dcc4db1d4255be9c18253ea27872b95",
+        "final_LF": true
+      },
+      "equal": true,
+      "scope": "Exact frozen author core; byte copying is not another semantic read"
+    },
+    {
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/sources/BCR-main.md",
+      "copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/sources/BCR-main.md",
+      "identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035",
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "final_LF": true
+      },
+      "equal": true,
+      "scope": "Exact directly and completely read source; no inherited semantic domain"
+    },
+    {
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/sources/BCR-review.md",
+      "copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/sources/BCR-review.md",
+      "identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822",
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "final_LF": true
+      },
+      "equal": true,
+      "scope": "Exact directly and completely read source; no inherited semantic domain"
+    },
+    {
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/sources/BCO-main.md",
+      "copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/sources/BCO-main.md",
+      "identity": {
+        "bytes": 22893,
+        "LF": 328,
+        "CR": 0,
+        "git_blob": "eb69bd48d821d8b898b9794ecf67932244188051",
+        "sha256": "2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a",
+        "final_LF": true
+      },
+      "equal": true,
+      "scope": "Exact directly and completely read source; no inherited semantic domain"
+    },
+    {
+      "source_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/sources/BCO-review.md",
+      "copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl/sources/BCO-review.md",
+      "identity": {
+        "bytes": 22138,
+        "LF": 163,
+        "CR": 0,
+        "git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1",
+        "sha256": "c4ccdcf85641b0fa38ddc9fd49f5baae769efa4845ba98b548e3dbc8428bbf90",
+        "final_LF": true
+      },
+      "equal": true,
+      "scope": "Exact directly and completely read source; no inherited semantic domain"
+    }
+  ],
+  "protected_old_objects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/latest-remote-intake/selected-sources/bcr-main.md",
+      "identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035",
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/sources/BCR-main.md",
+      "identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035",
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/latest-remote-intake/selected-sources/bcr-review.md",
+      "identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822",
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/sources/BCR-review.md",
+      "identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822",
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/actual-boundary-pair-exploration/original-boundary-color-odds-and-cut-budget.md",
+      "identity": {
+        "bytes": 22893,
+        "LF": 328,
+        "CR": 0,
+        "git_blob": "eb69bd48d821d8b898b9794ecf67932244188051",
+        "sha256": "2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only",
+        "BCO original author main bound by exact author freeze"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/sources/BCO-main.md",
+      "identity": {
+        "bytes": 22893,
+        "LF": 328,
+        "CR": 0,
+        "git_blob": "eb69bd48d821d8b898b9794ecf67932244188051",
+        "sha256": "2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-bco/review-original-boundary-color-odds-and-cut-budget.md",
+      "identity": {
+        "bytes": 22138,
+        "LF": 163,
+        "CR": 0,
+        "git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1",
+        "sha256": "c4ccdcf85641b0fa38ddc9fd49f5baae769efa4845ba98b548e3dbc8428bbf90",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only",
+        "Own previous BCO review final binding; report fully reread, ledger specified metadata only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/sources/BCO-review.md",
+      "identity": {
+        "bytes": 22138,
+        "LF": 163,
+        "CR": 0,
+        "git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1",
+        "sha256": "c4ccdcf85641b0fa38ddc9fd49f5baae769efa4845ba98b548e3dbc8428bbf90",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/opening.json",
+      "identity": {
+        "bytes": 966,
+        "LF": 16,
+        "CR": 0,
+        "git_blob": "9122a06c5f26dbfbf993abd3acda5fbd11f4db2a",
+        "sha256": "750b46a66a3e65411281fafa89593e945648c6b5fd96cda07d3f06ef8936fd2c",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/source-copy-identities.json",
+      "identity": {
+        "bytes": 3387,
+        "LF": 65,
+        "CR": 0,
+        "git_blob": "d62d083b409fb02b086920304577370997b20247",
+        "sha256": "2275fac525f6225519d38968be8be4c0cd6a1b697740bdeacc806dcb46e36834",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/history/initial-one-pair-bound-draft.md",
+      "identity": {
+        "bytes": 15309,
+        "LF": 259,
+        "CR": 0,
+        "git_blob": "7d398ed72d77a053a80cbc3bcd94f5b65d6baa6e",
+        "sha256": "9add46ba067c7dcee5a6ca85b9c5e4909fe27c7e7041bcd05209b3f9daffe2e9",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/history/author-prefreeze-strengthening-history.json",
+      "identity": {
+        "bytes": 2422,
+        "LF": 39,
+        "CR": 0,
+        "git_blob": "117e29dfce4ff8972ab1fcd08d374ff53b554b42",
+        "sha256": "5bb7d8e6253e0ab41edb1f1804fa5aaab25126f02bb50e47df5cf63ddb29c029",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/post-ifm-blue-association-source-preparation/sources/BBA-main.md",
+      "identity": {
+        "bytes": 20411,
+        "LF": 270,
+        "CR": 0,
+        "git_blob": "45d78f8c843a6d0d11c414d475a9b88e43569664",
+        "sha256": "3cd8298f386db387814e3b87c97a53653a78bdda919d0276b5f7505c25e5a2e1",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/post-ifm-blue-association-source-preparation/sources/BBA-review.md",
+      "identity": {
+        "bytes": 26585,
+        "LF": 218,
+        "CR": 0,
+        "git_blob": "87811542b8bc9d0126c2e582a6adb2bb11d1b774",
+        "sha256": "f02ecfb01d618e6547d9212e922a63b59590284b1dad3f81632239ab51a2a1bf",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/finite-cut-pair-mass-and-root-boundary-localization.md",
+      "identity": {
+        "bytes": 17546,
+        "LF": 278,
+        "CR": 0,
+        "git_blob": "1d299994d8053360d9b82b65d9fb3834127435eb",
+        "sha256": "58dd886dd5c98fb70bd2327d745304f64dc5fa42425c579c78dab898c334f4a8",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/finite-cut-pair-mass-and-root-boundary-localization-source-ledger.json",
+      "identity": {
+        "bytes": 28194,
+        "LF": 562,
+        "CR": 0,
+        "git_blob": "953f4781ed01fa879a8d837b63b36e1d688bac79",
+        "sha256": "c605eb970133254bf0c0c00a9bb8ce258891182f61256736454b0320fc8064d7",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author-frozen binding; WB bodies metadata-only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration/freeze.json",
+      "identity": {
+        "bytes": 14155,
+        "LF": 321,
+        "CR": 0,
+        "git_blob": "ae674a2d86d891d7685edcb78eda97f19f35ec34",
+        "sha256": "04fc8b9b87e5d34b319fcc9ad1b155273dcc4db1d4255be9c18253ea27872b95",
+        "final_LF": true
+      },
+      "scopes": [
+        "FCL author freeze fully read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/predictable-root-mass-and-reciprocal-allocation-cost.md",
+      "identity": {
+        "bytes": 22603,
+        "LF": 297,
+        "CR": 0,
+        "git_blob": "cba5ce8c35f88835d920451daf636b6a3e31e14b",
+        "sha256": "9ee1d7797d9c4ce93a53b30f665353e233905aafa7987080d5a549a9c274ac14",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/source-ledger.json",
+      "identity": {
+        "bytes": 36468,
+        "LF": 653,
+        "CR": 0,
+        "git_blob": "776b9749ac4c8c67893321c49cef429650bd5b16",
+        "sha256": "993f66bab8177ce09994e2a5e8e96bf829fff5c0128a3e1a9b7c8fed7a83692d",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/sources/IFM-main.md",
+      "identity": {
+        "bytes": 21196,
+        "LF": 267,
+        "CR": 0,
+        "git_blob": "0897d1d0125377d1b574869122be7a6681d13580",
+        "sha256": "88684faf2ef0070a1b2e15f0842ad40cacd9636f53f4e5d1fa727899daa85e70",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/sources/IFM-review.md",
+      "identity": {
+        "bytes": 22198,
+        "LF": 143,
+        "CR": 0,
+        "git_blob": "bc10881d65f4dae97ab58d60a80ed0f559fad9bd",
+        "sha256": "850300b2a669c47d2d699b64b682bde5f6bd279de3edea8647341b98674d3488",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/sources/AFN-main.md",
+      "identity": {
+        "bytes": 17967,
+        "LF": 236,
+        "CR": 0,
+        "git_blob": "ee33ae620d2d2a628ea7c5194f5569b7bd90dd12",
+        "sha256": "1233f11909f400382ae5eb5f167e774d44009470f8bd9aeeff485a5151ec822a",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/sources/AFN-review.md",
+      "identity": {
+        "bytes": 24234,
+        "LF": 234,
+        "CR": 0,
+        "git_blob": "b4e5b65cd715470af0cb3d7497345064641a2b9d",
+        "sha256": "1834b000d8a87195eaeadc162f1919a5d39af99fe95ff83d5f0e0dcbab176097",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/sources/RADM-main.md",
+      "identity": {
+        "bytes": 23288,
+        "LF": 308,
+        "CR": 0,
+        "git_blob": "b7aa77e26e44c34eded36427c005723c75c4e931",
+        "sha256": "047c0d420f865495ad5214dca4aff29dc4cc859f060a3630939a3d18f5829c97",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/sources/RADM-review.md",
+      "identity": {
+        "bytes": 29744,
+        "LF": 221,
+        "CR": 0,
+        "git_blob": "a50de2cab631f7be10cdf502d272449c232d26bb",
+        "sha256": "c0785d800b66ae470117883db4be03b2d2d3775d5efdf35dec06ad6bbcc9023b",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/metadata/initial-source-and-protected-identities.json",
+      "identity": {
+        "bytes": 32689,
+        "LF": 715,
+        "CR": 0,
+        "git_blob": "6be40a539e946043febef48c80f2d48400fd738e",
+        "sha256": "4302794ef8e6c75af2ea2f3d30d5634ea58f7afb1972bbce9820f53ec863ab48",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/metadata/canonical-receipt-schema-recovery.json",
+      "identity": {
+        "bytes": 4269,
+        "LF": 82,
+        "CR": 0,
+        "git_blob": "8d8f68cff72b95c6bcca0d3fb33a38b24346e36c",
+        "sha256": "0a3b1b6a67ca458e9dfa783ef8fc911ca428398b1c275788aeae1f48bf1e0869",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/history/unfrozen-main-before-reference-and-clarity-corrections.md",
+      "identity": {
+        "bytes": 22369,
+        "LF": 297,
+        "CR": 0,
+        "git_blob": "5076e0cb261d7ea0072eea56a2a0c257ebc1ecbd",
+        "sha256": "41e9c4e6f892ad94bf61ade3435e40783a714b74145484ff913394f7029de6c3",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/history/author-prefreeze-corrections.json",
+      "identity": {
+        "bytes": 5586,
+        "LF": 55,
+        "CR": 0,
+        "git_blob": "c770ce72eea5661e67c01cfbaf7dc767b96a7be8",
+        "sha256": "af0834ce7766b865d15b574c7ccda4fd2d17a7c135cbafac84e4e4dd487e58c0",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA frozen object guard only; not an FCL premise or new read"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation/freeze.json",
+      "identity": {
+        "bytes": 13544,
+        "LF": 285,
+        "CR": 0,
+        "git_blob": "36757db74320980f905a5fad27dc1debbe72fa49",
+        "sha256": "956cf6cde44bc0ac3a946082250ac444d219cc2b197bef402ef488abafe6e833",
+        "final_LF": true
+      },
+      "scopes": [
+        "Prior PRA freeze guard only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-bco/source-ledger.json",
+      "identity": {
+        "bytes": 89943,
+        "LF": 2285,
+        "CR": 0,
+        "git_blob": "5a87ad0457e867a0eb72ae8eac0914b9067111ae",
+        "sha256": "6873c7a68e038729cd3cd11cc4681cdf203a5a8f2c3613c02c5f19f5ce82e81c",
+        "final_LF": true
+      },
+      "scopes": [
+        "Own previous BCO review final binding; report fully reread, ledger specified metadata only"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-bco/freeze.json",
+      "identity": {
+        "bytes": 14558,
+        "LF": 361,
+        "CR": 0,
+        "git_blob": "3a0f5770335920054c5a722201aca295d44e8e9d",
+        "sha256": "5a1d68109f1983e49bd81fca592b174da8289c25d267ce2fde635bef17dedddf",
+        "final_LF": true
+      },
+      "scopes": [
+        "BCO complete matching review freeze metadata"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/actual-boundary-pair-exploration/freeze.json",
+      "identity": {
+        "bytes": 12503,
+        "LF": 289,
+        "CR": 0,
+        "git_blob": "2bc5d7d6ca8396775ecbfd89a1f59ae3647f362f",
+        "sha256": "8804e140db9d6abab551b07cf1243e9abb6a8ac6582de6a607c3c1cd47573d25",
+        "final_LF": true
+      },
+      "scopes": [
+        "BCO original author freeze metadata"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-afn-bcr-source-preparation/bcr-source-only-preparation.md",
+      "identity": {
+        "bytes": 10061,
+        "LF": 63,
+        "CR": 0,
+        "git_blob": "a60323f391f4fc524899cb38ccb6c7a3723b775d",
+        "sha256": "836ba91d188c34744b651c8bc8d93f6b26aab56f5c266113f3e6092295324d3f",
+        "final_LF": true
+      },
+      "scopes": [
+        "Own prior source-only anchor, metadata-only in this review"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-afn-bcr-source-preparation/bcr-source-only-ledger.json",
+      "identity": {
+        "bytes": 51876,
+        "LF": 1000,
+        "CR": 0,
+        "git_blob": "3a3bff0359736d0a986a63e5e13e5ddd2cde0e91",
+        "sha256": "9e82cd55c5dd596d3a28257c78c2aaf4236ca120b653169ec1b1421176d6325e",
+        "final_LF": true
+      },
+      "scopes": [
+        "Own prior source-only anchor, metadata-only in this review"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-afn-bcr-source-preparation/freeze.json",
+      "identity": {
+        "bytes": 8338,
+        "LF": 168,
+        "CR": 0,
+        "git_blob": "3fda50949a1c746e553c2abafed86d955f5c8769",
+        "sha256": "a9de6788c8d438843f1121055dcb5a21c7b3d800304b8aacac811895c8142709",
+        "final_LF": true
+      },
+      "scopes": [
+        "Own previous BCR source-only freeze metadata"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-afn-bcr-source-preparation/sources/bcr-main.md",
+      "identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035",
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "final_LF": true
+      },
+      "scopes": [
+        "Own earlier exact BCR full-body copy, no new semantic display here"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-bco/sources/BCR-main.md",
+      "identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035",
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "final_LF": true
+      },
+      "scopes": [
+        "Own old complete BCO source copy, no new semantic display here"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-afn-bcr-source-preparation/sources/bcr-review.md",
+      "identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822",
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "final_LF": true
+      },
+      "scopes": [
+        "Own earlier exact BCR full-body copy, no new semantic display here"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-bco/sources/BCR-review.md",
+      "identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822",
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "final_LF": true
+      },
+      "scopes": [
+        "Own old complete BCO source copy, no new semantic display here"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/latest-remote-intake/connector-receipts/selected-1.json",
+      "identity": {
+        "bytes": 45944,
+        "LF": 13,
+        "CR": 0,
+        "git_blob": "c53a4b2082e54e7d33a7539a108a9401b338793f",
+        "sha256": "1339ac1a4617cee1d7d4b2dccba4bb440f48491a2e1ed41070dbb2802b306e1a",
+        "final_LF": true
+      },
+      "scopes": [
+        "Archived BCR connector transport metadata; complete body independently decoded"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/latest-remote-intake/connector-receipts/selected-2.json",
+      "identity": {
+        "bytes": 35523,
+        "LF": 13,
+        "CR": 0,
+        "git_blob": "d5a3b9ca3373a4ef873a8c7751d0220bda28de96",
+        "sha256": "38d9c922383ffd461e8842eb77bf128a517a2060c18cf9f123c726f89f6d2869",
+        "final_LF": true
+      },
+      "scopes": [
+        "Archived BCR connector transport metadata; complete body independently decoded"
+      ]
+    }
+  ],
+  "protected_old_unique_paths": 42,
+  "identity_failures": [],
+  "read_boundary": {
+    "WB_two_objects": "Hash metadata only; neither source main nor review semantically read or adopted in this review",
+    "PRA_all13": "Identity preservation only; no proof input to FCL",
+    "old_BCO_and_BCR_intake_ledgers_freezes": "Specified navigation, schema and identity metadata only; not claimed newly fully read",
+    "new_copies": "Byte identity only after originals already fully read"
+  },
+  "execution": {
+    "mathematical_programs_CAS_enumeration_simulation_proof_checker": 0,
+    "received_helper_body_read_execute_import": 0,
+    "Git_CLI": 0,
+    "new_remote_GET": 2,
+    "remote_writes": 0,
+    "author_or_old_frozen_edits": 0,
+    "new_write_scope": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-fcl"
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "schema": "ising-3.3.4-checkpoint-after-p64-wb-source-publication",
+  "at": "2026-10-12 13:31:46 UTC",
+  "publication": {
+    "sha": "4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab",
+    "tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+    "parent": "774e457522af712e2ed4eb56d7d2cbe8f9341ff6"
+  },
+  "research_readback": "2026-10-12 13:20:21 UTC",
+  "research_files": 32,
+  "research_bytes": 1069292,
+  "research_LF": 7272,
+  "receipt": {
+    "sha": "8e563062be7ec0f2d259f47097d1d337eed4cf70",
+    "tree": "7e7ecc05cb762aec369de6dad44f128e34b787ad",
+    "parent": "c3c95387fe095e459b7f7c7ce5f7ee42219c769b"
+  },
+  "receipt_identity": {
+    "bytes": 32435,
+    "LF": 56,
+    "CR": 0,
+    "git_blob": "2ed30ceed84e5b018033de5edee5f2c5331d8805",
+    "sha256": "d9879e92b3d813181e6b6a33edfec95e535ca3bbdaac87891fa7ef55390bd559"
+  },
+  "receipt_readback": "2026-10-12 13:30:01 UTC",
+  "own_baseline_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/receipt-reconcile3-candidate-compact.json",
+  "own_baseline_tree": "7e7ecc05cb762aec369de6dad44f128e34b787ad",
+  "own_baseline_leaves": 1639,
+  "current_entry_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/ENTRY.md",
+  "entry_identity": {
+    "bytes": 61000,
+    "LF": 371,
+    "CR": 0,
+    "git_blob": "6e259278c638e460c042bb3c4da0a8d7dee687e6",
+    "sha256": "6e00e7cf8abee4c805f641dd1c4baf8bffa4fe6fa02219174ee680ba46945ba0"
+  },
+  "current_source_report_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/continuation-weak-observation-and-blue-association-interfaces-2026-10-12.md",
+  "current_source_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/continuation-weak-observation-and-blue-association-interfaces-2026-10-12.json",
+  "corrected_prior_report_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/continuation-inverse-fee-parity-and-root-self-response-corrected-2026-10-12.md",
+  "corrected_prior_report_identity": {
+    "bytes": 15673,
+    "LF": 175,
+    "CR": 0,
+    "git_blob": "788094092a216a7d7ee44398adc81af98118946b",
+    "sha256": "421998272995349cdbdd1121d83c77aa9229c176c6daa2ab82befc2faed5c4aa"
+  },
+  "manifest_history": [
+    {
+      "stage": "first manifest metadata guard",
+      "spec_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/publication-manifest-spec.json",
+      "result_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/publication-manifest-result.json",
+      "selected": 32,
+      "failures": [
+        "unexpected existing-file replacement: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-inverse-fee-parity-and-root-self-response-2026-10-12.md"
+      ],
+      "reason": "Existing root helper was written for batches with ENTRY as the only existing-file replacement. This batch additionally contains the explicitly reviewed one-sentence correction of an already published root report.",
+      "effect": "No blob/tree/commit/ref operation for this batch has occurred. No authorization or approval rejection; this is a self-authored metadata helper's narrower interface.",
+      "closed": "pending exact old/new correction support and full tree guard"
+    },
+    {
+      "stage": "exact old/new one-sentence metadata support",
+      "result_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/publication-manifest-exact-correction-result.json",
+      "helper_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/root_exact_text_correction_metadata.py",
+      "helper_selfread_complete": "2026-10-12 13:15:49 UTC",
+      "failures": [],
+      "scope": "A separate root-authored helper retains the original ENTRY rule, requires the exact set of all selected existing non-ENTRY paths, checks each old five-identity against actual parent, unique old sentence, exact one replacement, new five-identity and every selected expected identity. The original helper/source/spec/failure outputs remain unchanged. Full candidate-tree publication guard remains required."
+    }
+  ],
+  "receipt_tree_error_and_identical_retry": [
+    {
+      "attempt": 1,
+      "parent": "d27c89641bc8c32fdef7d98c9413c7489e3cf028",
+      "base_tree": "f6b23e0d4440668bff005da7b11487617bb085e0",
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "tool call error: tool call failed for `codex_apps/github.create_tree`\n\nCaused by:\n    Mcp error: -32603: Internal error"
+          }
+        ],
+        "isError": true
+      },
+      "observed_at": "2026-10-12 13:23:28 UTC",
+      "effect": "Internal connector error (-32603), no commit/ref operation; same exact tree request to be retried."
+    },
+    {
+      "attempt": 2,
+      "parent": "d27c89641bc8c32fdef7d98c9413c7489e3cf028",
+      "base_tree": "f6b23e0d4440668bff005da7b11487617bb085e0",
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "sha": "cddef1b5d917cf072d8eae3f7ba912e7663840ce"
+        },
+        "isError": false
+      },
+      "observed_at": "2026-10-12 13:23:46 UTC",
+      "identical_request": true
+    }
+  ],
+  "receipt_update_ref_history": [
+    {
+      "commit": "30559a9037228b9d12528e31daddfb87bf30fbe3",
+      "parent": "d27c89641bc8c32fdef7d98c9413c7489e3cf028",
+      "tree": "cddef1b5d917cf072d8eae3f7ba912e7663840ce",
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T13:24:24Z. Please include `D1F4:1EFC26:1A158E:55B3FA:6ACCDF88` when reporting this issue.'}]"
+          }
+        ],
+        "structuredContent": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T13:24:24Z. Please include `D1F4:1EFC26:1A158E:55B3FA:6ACCDF88` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "isError": true
+      },
+      "guard": {
+        "initial_tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+        "parent_tree": "f6b23e0d4440668bff005da7b11487617bb085e0",
+        "child_tree": "cddef1b5d917cf072d8eae3f7ba912e7663840ce",
+        "own_baseline_leaves": 1638,
+        "own_parent_leaves": 1638,
+        "own_parent_unchanged": true,
+        "selected_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/publication-weak-observation-and-blue-association-interfaces-2026-10-12.json"
+        ],
+        "other_unit_changes_since_intake": 28,
+        "all_parent_unselected_leaves_preserved": true,
+        "tree_verification": {
+          "initial": {
+            "root_tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+            "entries": 23412,
+            "leaves": 21242,
+            "directories_checked": 2171,
+            "failures": []
+          },
+          "parent": {
+            "root_tree": "f6b23e0d4440668bff005da7b11487617bb085e0",
+            "entries": 23436,
+            "leaves": 21266,
+            "directories_checked": 2171,
+            "failures": []
+          },
+          "child": {
+            "root_tree": "cddef1b5d917cf072d8eae3f7ba912e7663840ce",
+            "entries": 23437,
+            "leaves": 21267,
+            "directories_checked": 2171,
+            "failures": []
+          }
+        },
+        "failures": []
+      },
+      "candidate_snapshot_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/receipt-candidate-snapshot.json",
+      "candidate_compact_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/receipt-candidate-compact.json"
+    },
+    {
+      "commit": "b6146b89496b0985784acaaeaf53779d837fe496",
+      "parent": "388e0d5856a451fe6857237ffcade012a7a1a895",
+      "tree": "e830612ef98e686d8fb58d5817fa195654aec512",
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T13:26:18Z. Please include `F9D5:2D6120:8C6C8D:1D1ECA3:6ACCDFF9` when reporting this issue.'}]"
+          }
+        ],
+        "structuredContent": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T13:26:18Z. Please include `F9D5:2D6120:8C6C8D:1D1ECA3:6ACCDFF9` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "isError": true
+      },
+      "guard": {
+        "initial_tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+        "parent_tree": "bb4f69fadc6fcf63613a6525d7c26a19ce38f732",
+        "child_tree": "e830612ef98e686d8fb58d5817fa195654aec512",
+        "own_baseline_leaves": 1638,
+        "own_parent_leaves": 1638,
+        "own_parent_unchanged": true,
+        "selected_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/publication-weak-observation-and-blue-association-interfaces-2026-10-12.json"
+        ],
+        "other_unit_changes_since_intake": 34,
+        "all_parent_unselected_leaves_preserved": true,
+        "tree_verification": {
+          "initial": {
+            "root_tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+            "entries": 23412,
+            "leaves": 21242,
+            "directories_checked": 2171,
+            "failures": []
+          },
+          "parent": {
+            "root_tree": "bb4f69fadc6fcf63613a6525d7c26a19ce38f732",
+            "entries": 23439,
+            "leaves": 21269,
+            "directories_checked": 2171,
+            "failures": []
+          },
+          "child": {
+            "root_tree": "e830612ef98e686d8fb58d5817fa195654aec512",
+            "entries": 23440,
+            "leaves": 21270,
+            "directories_checked": 2171,
+            "failures": []
+          }
+        },
+        "failures": []
+      },
+      "reconciliation": "After the UNKNOWN GraphQL error, full latest main snapshot showed zero own changes and no receipt path. Rebuilt the unchanged receipt on this observed new main.",
+      "candidate_compact_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/receipt-reconcile1-candidate-compact.json"
+    },
+    {
+      "reconciliation": 2,
+      "commit": "92708c64149e141eeef40c3944aa0a0828cf5729",
+      "parent": "8934ffded918b27d4fc3a64b5fce77f61c405654",
+      "tree": "0303048ed89e7d9b47129932931a25a2d777fa55",
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T13:28:48Z. Please include `10A2:88D90:1F4DE5:66BCAE:6ACCE08F` when reporting this issue.'}]"
+          }
+        ],
+        "structuredContent": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T13:28:48Z. Please include `10A2:88D90:1F4DE5:66BCAE:6ACCE08F` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "isError": true
+      },
+      "guard": {
+        "initial_tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+        "parent_tree": "2b02376e992445e49c913fea42d240a48ca704e4",
+        "child_tree": "0303048ed89e7d9b47129932931a25a2d777fa55",
+        "own_baseline_leaves": 1638,
+        "own_parent_leaves": 1638,
+        "own_parent_unchanged": true,
+        "selected_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/publication-weak-observation-and-blue-association-interfaces-2026-10-12.json"
+        ],
+        "other_unit_changes_since_intake": 207,
+        "all_parent_unselected_leaves_preserved": true,
+        "tree_verification": {
+          "initial": {
+            "root_tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+            "entries": 23412,
+            "leaves": 21242,
+            "directories_checked": 2171,
+            "failures": []
+          },
+          "parent": {
+            "root_tree": "2b02376e992445e49c913fea42d240a48ca704e4",
+            "entries": 23621,
+            "leaves": 21439,
+            "directories_checked": 2183,
+            "failures": []
+          },
+          "child": {
+            "root_tree": "0303048ed89e7d9b47129932931a25a2d777fa55",
+            "entries": 23622,
+            "leaves": 21440,
+            "directories_checked": 2183,
+            "failures": []
+          }
+        },
+        "failures": []
+      },
+      "candidate_compact_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/receipt-reconcile2-candidate-compact.json",
+      "observed_at": "2026-10-12 13:28:48 UTC"
+    },
+    {
+      "reconciliation": 3,
+      "commit": "8e563062be7ec0f2d259f47097d1d337eed4cf70",
+      "parent": "c3c95387fe095e459b7f7c7ce5f7ee42219c769b",
+      "tree": "7e7ecc05cb762aec369de6dad44f128e34b787ad",
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "success": true
+        },
+        "isError": false
+      },
+      "guard": {
+        "initial_tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+        "parent_tree": "860c14315e839e177cc30257ee570985a930c6e8",
+        "child_tree": "7e7ecc05cb762aec369de6dad44f128e34b787ad",
+        "own_baseline_leaves": 1638,
+        "own_parent_leaves": 1638,
+        "own_parent_unchanged": true,
+        "selected_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/publication-weak-observation-and-blue-association-interfaces-2026-10-12.json"
+        ],
+        "other_unit_changes_since_intake": 230,
+        "all_parent_unselected_leaves_preserved": true,
+        "tree_verification": {
+          "initial": {
+            "root_tree": "c7b9e312f8ea9ad95dbafed07ce9ae684b3d97c2",
+            "entries": 23412,
+            "leaves": 21242,
+            "directories_checked": 2171,
+            "failures": []
+          },
+          "parent": {
+            "root_tree": "860c14315e839e177cc30257ee570985a930c6e8",
+            "entries": 23643,
+            "leaves": 21461,
+            "directories_checked": 2183,
+            "failures": []
+          },
+          "child": {
+            "root_tree": "7e7ecc05cb762aec369de6dad44f128e34b787ad",
+            "entries": 23644,
+            "leaves": 21462,
+            "directories_checked": 2183,
+            "failures": []
+          }
+        },
+        "failures": []
+      },
+      "candidate_compact_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-weak-observation-and-blue-association-sources/receipt-reconcile3-candidate-compact.json",
+      "observed_at": "2026-10-12 13:29:15 UTC"
+    }
+  ],
+  "postclosure_metadata_history": [
+    {
+      "event": "Optional full compact JSON display was oversized and the tool output began with a Warning; JSON.parse therefore failed. The complete actual cached candidate snapshot and already verified saved compact/tree-guard were intact.",
+      "recovery": "Constructed the metadata compact directly from the already complete actual candidate snapshot. No source body or proof-reading claim relied on the oversized display; no remote mutation or baseline advance preceded successful receipt raw verification.",
+      "scope": "Metadata reporting only."
+    }
+  ],
+  "pending": {
+    "FCL": {
+      "dir": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/finite-cut-boundary-pair-exploration",
+      "author": "/root/frontier_review",
+      "freeze_at": "2026-10-12 13:18:04.774511 UTC",
+      "core_full_LF": 1161,
+      "reviewer": "/root/explore_occupation",
+      "review_scope": "Full non-forming review assigned only after reviewer's own PRA freeze; no verdict yet.",
+      "root_role": "Prefreeze author conclusion and scope/finite-box-boundary critique received; no blind vote."
+    },
+    "PRA": {
+      "dir": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/predictable-root-mass-allocation",
+      "author": "/root/explore_occupation",
+      "freeze_at": "2026-10-12 13:25:37.760475 UTC",
+      "core_full_LF": 1235,
+      "reviewer": "/root/explore_activation",
+      "review_scope": "Full non-forming review assigned after author freeze, previous candidate access zero.",
+      "root_role": "Prefreeze author's formulas received; no blind vote."
+    },
+    "variance": {
+      "dir": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/colored-fk-variance-gap-exploration",
+      "author": "/root/explore_activation",
+      "kind": "Exploration/source-gap record only, no candidate or new vote",
+      "freeze_at": "2026-10-12 13:17:41.988107 UTC",
+      "root_full_read_pending": true
+    }
+  },
+  "original_problem": "OPEN",
+  "constraints": "Only own unit edits; peers read-only; GitHub connector only/no Git CLI; no math programs; own text/metadata programs only; no received helper body/read/execute."
+}

@@ -1,0 +1,93 @@
+{
+  "document_type": "FCL author reception short recovery checkpoint 02; no author acceptance or freeze",
+  "author": "/root/frontier_review",
+  "checkpoint_utc": "2026-10-12T14:05:19.819223+00:00",
+  "recovery4_readonly_inventory_utc": "2026-10-12T14:04:13.574798+00:00",
+  "prior_checkpoint": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/fcl-author-reception/read-checkpoint-01.json",
+    "identity": {
+      "bytes": 2216,
+      "LF": 84,
+      "CR": 0,
+      "git_blob": "e074d6a74683cedda8eb32ae651ad3932a5ebaee",
+      "sha256": "c57390128d7af9cdc7dd991127aaac1a8408efa26396c079b4f6d2725fffc9eb",
+      "final_LF": true
+    }
+  },
+  "confirmed_append_log": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/fcl-author-reception/read-progress.jsonl",
+    "identity": {
+      "bytes": 1828,
+      "LF": 8,
+      "CR": 0,
+      "git_blob": "1e5dc1a93bf9a28878f567988d82811042ef1eef",
+      "sha256": "6f602f7004d46517da17c804d7e653bd528b27a48ebe42f59f34f554647c5253",
+      "final_LF": true
+    },
+    "full_selfread_utc": "2026-10-12T14:04:39.801878+00:00"
+  },
+  "root_reported_stream_failure_ids": [
+    "686e59fd-e860-491d-9931-592191ac5d70",
+    "5a067d54-0988-4e3f-a264-1fa22db75290",
+    "9e0aada8-0b5e-4d0e-937f-9bfc248c7472",
+    "31ab811a-6219-4670-a5df-79122fcc7120"
+  ],
+  "stream_failure_boundary": "Root-reported failures; exact server failure times not independently known; no failed turn is treated as a completed delivery. Actual returned-tool reading is individually recorded.",
+  "verified_semantic_ranges": {
+    "review-finite-cut-pair-mass-and-root-boundary-localization.md": [
+      [
+        1,
+        177
+      ]
+    ],
+    "source-ledger.json": [
+      [
+        1,
+        1011
+      ]
+    ],
+    "freeze.json": [
+      [
+        1,
+        100
+      ]
+    ]
+  },
+  "freeze_first100_evidence": {
+    "display_start_utc": "2026-10-12T14:02:40.838369+00:00",
+    "display_end_utc": "2026-10-12T14:02:40.838509+00:00",
+    "returned_tool_chunk": "a6e4a4",
+    "actual_personal_reading": "Complete untruncated LF1-100 returned and personally read in this thread before the fourth recovery; first persisted range confirmation is this checkpoint"
+  },
+  "completed_distinct_review_core_LF": 1288,
+  "remaining_only": {
+    "file": "occupation/review-fcl/freeze.json",
+    "LF": [
+      101,
+      377
+    ],
+    "count": 277
+  },
+  "this_short_round_new_review_source_LF": 0,
+  "short_round_scope": "Source ledger was already fully read and append-checkpointed. This round only verified and consolidated those records; no repeated source reading or further freeze reading.",
+  "formal_author_acceptance": "Pending remaining 277LF and final identity reception; no acceptance report or freeze created",
+  "new_FCL_votes_by_this_author_reception": 0,
+  "existing_independent_FCL_vote": "One occupation exact-scope review, not duplicated by reception",
+  "original_problem": "OPEN",
+  "large_boundary_exploration": {
+    "state": "paused; opening only",
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/large-boundary-root-moment-exploration/opening.json",
+    "identity": {
+      "bytes": 807,
+      "LF": 17,
+      "CR": 0,
+      "git_blob": "ed50d6e247ad521c05e475dc01f9f6b64847a810",
+      "sha256": "bf5f9c798dc7c4f8b9fc30b10cb382a6ca454e48919355f6ca47ec10387bcc6e",
+      "final_LF": true
+    }
+  },
+  "old_FCL_11_files_or_peer_files_changed": 0,
+  "mathematical_programs": 0,
+  "received_helper_body_read_execution_import": 0,
+  "Git_CLI_remote_writes": 0
+}

@@ -1,0 +1,82 @@
+{
+  "document_type": "PRA canonical receipt schema recovery, text metadata only",
+  "recovery_start_utc": "2026-10-12T13:19:05.067838Z",
+  "recovery_complete_utc": "2026-10-12T13:19:05.070931Z",
+  "failure_preserved": {
+    "failed_action": "Tested canonical_path/html_url values extracted from structuredContent against expected GitHub path/ref",
+    "actual_result": "Canonical ref/path mismatch; source baseline recorded both fields null because connector uses outer ref/repository and structuredContent.display_url",
+    "failure_observed_before_utc": "2026-10-12T13:18:17.144764Z",
+    "exact_failure_clock": "Not printed before that failed assertion; no finer clock invented",
+    "initial_baseline_unchanged": true,
+    "initial_baseline_identity": {
+      "bytes": 32689,
+      "LF": 715,
+      "CR": 0,
+      "git_blob": "6be40a539e946043febef48c80f2d48400fd738e",
+      "sha256": "4302794ef8e6c75af2ea2f3d30d5634ea58f7afb1972bbce9820f53ec863ab48",
+      "final_LF": true
+    },
+    "prior_full_body_and_blob_checks": "Already passed; failure was absent schema keys, not a source byte mismatch"
+  },
+  "actual_schema_inspected_utc": "2026-10-12T13:18:38.265450Z",
+  "corrected_bindings": [
+    {
+      "source": "AFN-main",
+      "repository": "ACACIA0047/ising-model",
+      "fixed_ref": "2938750acc8837ad139cbce76a253fb0838974cd",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/afn/physical-fk-normalization-of-actual-attachment-fees.md",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/2938750acc8837ad139cbce76a253fb0838974cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/afn/physical-fk-normalization-of-actual-attachment-fees.md",
+      "receipt_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/inverse-fk-mass-moment-control/connector-receipts/AFN-main.json",
+      "receipt_identity": {
+        "bytes": 25625,
+        "LF": 18,
+        "CR": 0,
+        "git_blob": "33efc720ec0729df00c13f0fc10158b0a5235eab",
+        "sha256": "d0355a484afaf36f1f60fb82bb300c9b907400fd310ff85718cc63a0e3733ae6",
+        "final_LF": true
+      },
+      "source_identity": {
+        "bytes": 17967,
+        "LF": 236,
+        "CR": 0,
+        "git_blob": "ee33ae620d2d2a628ea7c5194f5569b7bd90dd12",
+        "sha256": "1233f11909f400382ae5eb5f167e774d44009470f8bd9aeeff485a5151ec822a",
+        "final_LF": true
+      },
+      "ASCII_transport_whitespace_removed": 400,
+      "complete_decoded_body_equal": true
+    },
+    {
+      "source": "AFN-review",
+      "repository": "ACACIA0047/ising-model",
+      "fixed_ref": "2938750acc8837ad139cbce76a253fb0838974cd",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/afn-review/review-physical-fk-normalization-of-actual-attachment-fees.md",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/2938750acc8837ad139cbce76a253fb0838974cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/afn-review/review-physical-fk-normalization-of-actual-attachment-fees.md",
+      "receipt_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/inverse-fk-mass-moment-control/connector-receipts/AFN-review.json",
+      "receipt_identity": {
+        "bytes": 34280,
+        "LF": 18,
+        "CR": 0,
+        "git_blob": "c7079ee1994277dce734b03a2a442541d8644217",
+        "sha256": "e99f7f91acaf87cd3984a688035a277eb9909b5c1001b5a6557bb0b0d71bbfcd",
+        "final_LF": true
+      },
+      "source_identity": {
+        "bytes": 24234,
+        "LF": 234,
+        "CR": 0,
+        "git_blob": "b4e5b65cd715470af0cb3d7497345064641a2b9d",
+        "sha256": "1834b000d8a87195eaeadc162f1919a5d39af99fe95ff83d5f0e0dcbab176097",
+        "final_LF": true
+      },
+      "ASCII_transport_whitespace_removed": 539,
+      "complete_decoded_body_equal": true
+    }
+  ],
+  "recovery_failures": [],
+  "new_remote_GET": 0,
+  "mathematical_programs": 0,
+  "received_helper_body_access": 0,
+  "old_files_modified": 0,
+  "new_independent_votes": 0
+}
