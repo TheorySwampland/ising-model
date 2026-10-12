@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第五十批，2026-10-12
+## 当前接续记录：第五十一批，2026-10-12
+
+本批采用v2元数据：[首版采用意见](work/review-batch-51.md)指出发布树计数多1，[另版修订diff](input/batch51-revision-v2.diff)保留修正与新增档案；数学冻结件不变。
+
+[报告](output/batch-51-v2.md) · [采用核对](work/review-batch-51-v2.md) · [来源](input/batch51-source-v2.json) · [第50批真实收据](input/batch50-publication-receipt.json)。原三维完整目标仍 OPEN，unit 不变。
+
+[THS](work/theta-uniform-slice-hitting-curvature.md)在TMC同一九点theta图、同一耦合、根0与更新8上，证明八个环场相等为任意有限实数H、更新场任意有限s时，九个原源×（36个删根树路径命中标记+常数）全部333个曲率量严格正。完整原current、重复根、外域partition平方与原归一化均保留。
+
+原固定B条目及固定D的完整有序g由森林路径式化为非负线性组合；先求固定D曲率再乘同场Q(D)R_D²求和，得到该单根/单坐标/切片配对式。一般独立场、产品标记、完整实际平均和moving第四张量仍待证；TMC的全标记反例没有被忽略。
+
+[完整系数](input/batch51-ths-certificate.json)共113个primitive表、1581对整数；[完整独审](work/review-theta-uniform-slice-hitting-curvature.md)以不同方法重建全部10989个展开系数位置，一张PASS；[主要作者接收](work/theta-uniform-slice-hitting-curvature-author-acceptance.md)与root共同作者接收零额外票。[仓库复现入口](check/reproduce_batch51_ths.py)已实际成功，属于复现检查，零新票。
+
+## 历史接续记录：第五十批，2026-10-12
 
 [报告](output/batch-50.md) · [报告核对](work/review-batch-50.md) · [来源](input/batch50-source.json) · [第 49 批真实收据](input/batch49-publication-receipt.json)。原三维完整目标仍 OPEN，unit 不变。
 

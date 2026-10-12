@@ -1,5 +1,19 @@
 # Input
 
+## 第五十一批来源与完整计算证书（2026-10-12）
+
+本节为v2采用导航。首版发布树计数的多1错误已另版修正；[首版采用意见](../work/review-batch-51.md)与[完整修订diff](batch51-revision-v2.diff)保留，数学冻结件和原一张THS票不变。
+
+[batch51-source-v2.json](batch51-source-v2.json)绑定THS精确归档：[正文](../work/theta-uniform-slice-hitting-curvature.md)、[原source](../work/theta-uniform-slice-hitting-curvature-source.json)、[原freeze](../work/theta-uniform-slice-hitting-curvature-author-freeze.json)、[完整独审](../work/review-theta-uniform-slice-hitting-curvature.md)和[主要作者接收](../work/theta-uniform-slice-hitting-curvature-author-acceptance.md)。原pending状态保留为冻结时历史，不回写。
+
+[完整系数](batch51-ths-certificate.json)为证明输入；[不同算法verifier](batch51-ths-conditional-verifier.py)、[新独审harness](batch51-ths-independent-review.py)及[新独审结果](batch51-ths-independent-review.json)均按原字节保存。19份精确副本还包括作者程序、明确不作证明的诊断输出、历史条件报告及[第50批真实收据](batch50-publication-receipt.json)。原本地相对路径与归档路径逐项在source映射；冻结脚本不为迁移改字节。
+
+advance_matrix_marks是主要作者，root参与森林路径式/正锥和完整有序fixed-D Gram构造；review_leaf_norm_final独立复审THS1–20及所有无编号推导，一张完整PASS。旧uniform_slice_audit条件检查、作者接收、root和报告核对均零额外数学票。完整JSON解析和逐系数比较不是人工逐位读完10380行。
+
+新增[仓库复现入口](../check/reproduce_batch51_ths.py)固定系数与verifier身份，将输出写入本unit外的新目录，保持断言与精确Q(sqrt5)运算。root已执行成功；完整结果嵌入source。raw replay中的历史阅读文字不冒称本次阅读，复现也不新增数学票。
+
+本批保留746个旧非导航对象，新增27文件及三导航，共30变更；拟发布776blob/6目录共782项。其他13个unit与root/research共享对象只读，发布使用实际最新父树和非强制预期父提交更新，成功后逐字读回全部变更。一般场、质量产品、原实际平均、moving第四张量及原完整三维问题均继续OPEN。
+
 ## 第五十批来源与采用边界（2026-10-12）
 
 [batch50-source.json](batch50-source.json)绑定TMC精确五件：[正文](../work/theta-marked-curvature-obstruction.md)、[原来源](../work/theta-marked-curvature-obstruction-source.json)、[原冻结](../work/theta-marked-curvature-obstruction-author-freeze.json)、[完整独审](../work/review-theta-marked-curvature-obstruction.md)、[作者侧接收](../work/theta-marked-curvature-obstruction-author-acceptance.md)。保留原始pending时刻与全部冻结字节，后续完整独审及接收记录给采用状态。

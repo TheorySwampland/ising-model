@@ -1,0 +1,323 @@
+{
+  "status": "PASS: fresh exact verification of all frozen THS coefficient identities; the mathematical review is separate.",
+  "reviewer": "/root/review_leaf_norm_final",
+  "finished_utc": "2026-10-12T12:56:03.294846+00:00",
+  "original_goal": "OPEN",
+  "proof_class": "Finite exact computer-assisted coefficient certificate; no floating-point proof calculation.",
+  "verifier_replay_note": "Frozen algorithm rerun after full reviewer reading. Its raw report contains historical author-side prose; that prose is not this reviewer's reading record or vote.",
+  "all_19_frozen_inputs_match_before_and_after": true,
+  "freeze_identity": {
+    "bytes": 11217,
+    "LF": 239,
+    "sha256": "82d5bd226bd075790a1ab96d29559a105bba31181ea1e851505a377f30bdf323",
+    "git_blob": "1411362bac3181638bf9436cfa7d875b73fd16ed"
+  },
+  "coefficient_data_identity": {
+    "bytes": 188863,
+    "LF": 10380,
+    "sha256": "0b5d30a9eeb6b078470069ec3e108cdadd7d8f5081e81f76ac03eff97789dc2c",
+    "git_blob": "8168aec88e2dc6f35754fa5bbd5492464057f3d6"
+  },
+  "verifier_identity": {
+    "bytes": 14890,
+    "LF": 325,
+    "sha256": "ce1b2c29d2fed4fbb07579bcac4347d8ac63b8a8c224f670a5c9f41aacd13600",
+    "git_blob": "b7308d0f0f37c104043f11c0de34220733db32d0"
+  },
+  "harness_identity": {
+    "bytes": 9081,
+    "LF": 187,
+    "sha256": "b2ae7a19b04becd04ea5587f47ba27350e022775886e3d2c99a3005675802e03",
+    "git_blob": "1872f758fb7079f8c14a55460639f809a075eafa"
+  },
+  "data_reading": "Complete JSON parsed and every supplied coefficient checked computationally; not a claim of manual digit-by-digit reading of 10380 lines.",
+  "exact_checks": {
+    "verification_method": [
+      "Normalized spin sums reconstructed by positive-spin bit masks and rational Q(sqrt(5)) exponentiation.",
+      "Raw connected two-current weights reconstructed by exact induced-domain convolution inversion; no author code imported.",
+      "Every supplied F expanded through X^(16-k) (X-1)^(2k), independent of reciprocal-basis recurrence."
+    ],
+    "partition_scale": 1024,
+    "current_scale_after_stripping_source_sqrt5": 262144,
+    "curvature_polynomial_scale": "2^58 / sqrt(5)^epsilon(x)",
+    "source_parities": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "checked_channel_mark_identities": 333,
+    "checked_certificate_count": 113,
+    "checked_coefficient_pair_count": 1581,
+    "certificate_degree_counts": {
+      "10": 1,
+      "11": 7,
+      "12": 28,
+      "13": 39,
+      "14": 32,
+      "15": 6
+    },
+    "minimum_positive_primitive_constant_coefficient": 1202111550,
+    "positive_current_coefficients_per_source": [
+      94,
+      62,
+      46,
+      46,
+      62,
+      46,
+      46,
+      62,
+      65
+    ],
+    "content_counts": {
+      "8388608": 129,
+      "41943040": 172,
+      "209715200": 32
+    },
+    "reconstructed_polynomial_sha256": "94de1d1e1aa1f95cfbcef7c2cdbd75c853394c24f3045198ea423c7af33d03f5",
+    "zero_powers_for_all_333": [
+      0,
+      32
+    ]
+  },
+  "expanded_coefficient_pair_positions_compared": 10989,
+  "distinct_primitive_lists": 113,
+  "every_primitive_list_used": true,
+  "strict_integer_encoding_and_primitive_gcd_checked": true,
+  "all_A_strictly_positive_all_B_nonnegative_all_B0_zero": true,
+  "degree_at_most_15_for_every_certificate": true,
+  "THS19_all_14_pairs_and_content_match_manuscript": true,
+  "THS1_through_THS20_labels_complete": true,
+  "all_nine_manuscript_row_statistics_match": [
+    {
+      "source_endpoint": 0,
+      "marks": 37,
+      "degree_min": 12,
+      "degree_max": 15,
+      "pairs_with_multiplicity": 549,
+      "minimum_A": 39603,
+      "minimum_A0": 21970453050,
+      "minimum_B": 0
+    },
+    {
+      "source_endpoint": 1,
+      "marks": 37,
+      "degree_min": 11,
+      "degree_max": 14,
+      "pairs_with_multiplicity": 515,
+      "minimum_A": 15127,
+      "minimum_A0": 5221790550,
+      "minimum_B": 0
+    },
+    {
+      "source_endpoint": 2,
+      "marks": 37,
+      "degree_min": 10,
+      "degree_max": 13,
+      "pairs_with_multiplicity": 480,
+      "minimum_A": 15127,
+      "minimum_A0": 1872058050,
+      "minimum_B": 0
+    },
+    {
+      "source_endpoint": 3,
+      "marks": 37,
+      "degree_min": 11,
+      "degree_max": 13,
+      "pairs_with_multiplicity": 508,
+      "minimum_A": 11556,
+      "minimum_A0": 1202111550,
+      "minimum_B": 0
+    },
+    {
+      "source_endpoint": 4,
+      "marks": 37,
+      "degree_min": 12,
+      "degree_max": 14,
+      "pairs_with_multiplicity": 541,
+      "minimum_A": 30254,
+      "minimum_A0": 5340611250,
+      "minimum_B": 0
+    },
+    {
+      "source_endpoint": 5,
+      "marks": 37,
+      "degree_min": 11,
+      "degree_max": 13,
+      "pairs_with_multiplicity": 508,
+      "minimum_A": 11556,
+      "minimum_A0": 1202111550,
+      "minimum_B": 0
+    },
+    {
+      "source_endpoint": 6,
+      "marks": 37,
+      "degree_min": 10,
+      "degree_max": 13,
+      "pairs_with_multiplicity": 480,
+      "minimum_A": 15127,
+      "minimum_A0": 1872058050,
+      "minimum_B": 0
+    },
+    {
+      "source_endpoint": 7,
+      "marks": 37,
+      "degree_min": 11,
+      "degree_max": 14,
+      "pairs_with_multiplicity": 515,
+      "minimum_A": 15127,
+      "minimum_A0": 5221790550,
+      "minimum_B": 0
+    },
+    {
+      "source_endpoint": 8,
+      "marks": 37,
+      "degree_min": 13,
+      "degree_max": 15,
+      "pairs_with_multiplicity": 558,
+      "minimum_A": 39603,
+      "minimum_A0": 16021833750,
+      "minimum_B": 0
+    }
+  ],
+  "frozen_inputs": [
+    {
+      "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature.md",
+      "bytes": 21789,
+      "LF": 342,
+      "sha256": "f455c977c97245a5485a9874664facc672fb9def3423b6ae6d15b9baf82075fe",
+      "git_blob": "75d0e2c4cde029a11731ea910f80821e05cb9508"
+    },
+    {
+      "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature-source.json",
+      "bytes": 12066,
+      "LF": 221,
+      "sha256": "f9ba72f7053727d0e0d1f682ea3dc1b28c76247ae2848466af3ba4c261576ca9",
+      "git_blob": "6fcd6736240c6c9cd105016b41f1bc4ef7f53dab"
+    },
+    {
+      "path": "matrix_mark_research/theta_uniform_hitting_certificate.json",
+      "bytes": 188863,
+      "LF": 10380,
+      "sha256": "0b5d30a9eeb6b078470069ec3e108cdadd7d8f5081e81f76ac03eff97789dc2c",
+      "git_blob": "8168aec88e2dc6f35754fa5bbd5492464057f3d6"
+    },
+    {
+      "path": "matrix_mark_research/theta_uniform_hitting_algebra.py",
+      "bytes": 10690,
+      "LF": 260,
+      "sha256": "83815e7e8c7fbdc6006630c4233b09a6614dcea2de9d7ad69aec407f54ffe6ad",
+      "git_blob": "fb8f7892b766d28196668c1bbd45fc5527fa59f3"
+    },
+    {
+      "path": "matrix_mark_research/theta_hitting_probe.py",
+      "bytes": 9240,
+      "LF": 211,
+      "sha256": "916e07f3640fafc8d0631aad89c877437365777cf33577929a084dc2723f8763",
+      "git_blob": "89d6f7bd0e5972d11fdd6f112b6ccbb90fa3a3ca"
+    },
+    {
+      "path": "matrix_mark_research/theta_uniform_hitting_validation.py",
+      "bytes": 4222,
+      "LF": 86,
+      "sha256": "a136cb770da3b023c3fb94278446439766895b6209807a7d268569a6576a3736",
+      "git_blob": "1f7c49d1bb9c9a78d84fe2d83360af1c1924990d"
+    },
+    {
+      "path": "matrix_mark_research/theta_uniform_hitting_validation.json",
+      "bytes": 989,
+      "LF": 31,
+      "sha256": "32e60a7e1833370b9588e828114d8bad45d18dbc406afb2c597542d691adb61b",
+      "git_blob": "a74700e4256627766b41c54dea4db3c0ee263075"
+    },
+    {
+      "path": "matrix_mark_research/uniform_slice_audit/verify_certificate_independently.py",
+      "bytes": 14890,
+      "LF": 325,
+      "sha256": "ce1b2c29d2fed4fbb07579bcac4347d8ac63b8a8c224f670a5c9f41aacd13600",
+      "git_blob": "b7308d0f0f37c104043f11c0de34220733db32d0"
+    },
+    {
+      "path": "matrix_mark_research/uniform_slice_audit/independent_verification.json",
+      "bytes": 4888,
+      "LF": 172,
+      "sha256": "62323dd8db19dfcb12e4508592ea910c7dff67a2207e4b98837244815ef6bbdf",
+      "git_blob": "168c38c74519ab3d1c5ee0af6de0c42bb1a229b9"
+    },
+    {
+      "path": "matrix_mark_research/theta_hitting_diagnostic.json",
+      "bytes": 2172,
+      "LF": 106,
+      "sha256": "cb34602ce6b6b2d14cadd08f395a106f8bd6d15deb802823a2ceeef0c354b5aa",
+      "git_blob": "ad9e1c28bd73f4a681583988f286b6cc1b758a66"
+    },
+    {
+      "path": "matrix_mark_research/theta_uniform_hitting_algebra.json",
+      "bytes": 193536,
+      "LF": 7979,
+      "sha256": "0f53a8de540896a802081093037081095c2489eff1c40761fa44003545b2e07b",
+      "git_blob": "6d2cd8e0b1e765e36f191ae6dd373b5f98243d33"
+    },
+    {
+      "path": "matrix_mark_research/theta_uniform_hitting_polynomials.json",
+      "bytes": 718544,
+      "LF": 42900,
+      "sha256": "7df28371a83e4d45d79015914df0468453601fc1e916c19d4700372f389e4112",
+      "git_blob": "0f98a93c9b5d1f5f43f1a59e1c9cb837cdca45ed"
+    },
+    {
+      "path": "actual_average_research/theta-marked-curvature-obstruction.md",
+      "bytes": 22800,
+      "LF": 410,
+      "sha256": "fdc886542c41eb468285cf73abeec8405fd23c685f2fdfd7c928203c9e472f1f",
+      "git_blob": "760da3ebdddf6b681c59a61b9aecc18e6a667c4e"
+    },
+    {
+      "path": "actual_average_research/theta-marked-curvature-obstruction-source.json",
+      "bytes": 13293,
+      "LF": 194,
+      "sha256": "a0cf4c9d98cd6ab24b36fa548fce880a54c86047264573b5d755b1ab9cd00ca0",
+      "git_blob": "6dde96a9f06e021f106232f0b66984e701d4b4bc"
+    },
+    {
+      "path": "actual_average_research/theta-marked-curvature-obstruction-author-freeze.json",
+      "bytes": 6336,
+      "LF": 116,
+      "sha256": "31a352e717753168728d8e2f8c30b45ce5a9e33a3045560c38c4dc136afc7a62",
+      "git_blob": "9125717a31abcc138ff2fe95ba0697c301a317d8"
+    },
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "bytes": 15924,
+      "LF": 267,
+      "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+      "git_blob": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a"
+    },
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/marked-current-coordinate-concavity.md",
+      "bytes": 34611,
+      "LF": 629,
+      "sha256": "10f92a7c18e0d88577fe187853f7ee8f339df5696cd9fdd7f6d316a39c09240f",
+      "git_blob": "86d0f16336222865464e8bca02c16ef1ad3c6186"
+    },
+    {
+      "path": "actual_average_research/mass_curl_cycle_probe.py",
+      "bytes": 10187,
+      "LF": 228,
+      "sha256": "377dbbcd6ebc2ce35522a5e3fcf1f341165054a2a72602f0633a0c3c36fb2160",
+      "git_blob": "625bfc231bc201a1d5321fa254de40a02164602f"
+    },
+    {
+      "path": "actual_average_research/marked_curvature_polynomial_probe.py",
+      "bytes": 5325,
+      "LF": 125,
+      "sha256": "bd85da56a61c4eadde994812c91fc01165744e69a358a816a77b31a13610201f",
+      "git_blob": "32b914efa0faf3b9ea2f24459aa3c6727e5099f9"
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "unit": "Ising 3.3.5",
+  "batch": 51,
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "commit": "774e457522af712e2ed4eb56d7d2cbe8f9341ff6",
+    "root": "298ea6d8703ba5daae7aa9876fe5dc0122dff76d",
+    "research": "fbee5f72026eb02b765820ae96c96f5934d8a2d0",
+    "own": "ffaf5a1ffebf72bf67210488e4661140f4c2dab9",
+    "entries": 755,
+    "blobs": 749,
+    "directories": 6,
+    "protected_old_non_navigation": 746
+  },
+  "original_problem": {
+    "path": "input/problem.md",
+    "canonical_git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+    "scope": "Unchanged all-real-mesh unique non-Gaussian conformal field, fixed power normalization, all mixed moments, OS and full prescribed conformal covariance."
+  },
+  "package": {
+    "label": "THS-author-v1",
+    "main_author": "/root/advance_matrix_marks",
+    "root_role": "Disclosed coauthor of forest-path and complete ordered fixed-D Gram reduction; not an independent reviewer.",
+    "reviewer": "/root/review_leaf_norm_final",
+    "complete_independent_reviews": 1,
+    "decision": "PASS, no mandatory revision",
+    "primary_author_acceptance_complete": true,
+    "primary_author_final_verification_utc": "2026-10-12 13:09:38 UTC",
+    "additional_author_or_root_or_report_votes": 0,
+    "conditional_audit": "uniform_slice_audit: author-side conditional check, zero complete/adopted review votes",
+    "root_reception_objects": [
+      {
+        "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature.md",
+        "bytes": 21789,
+        "LF": 342,
+        "sha256": "f455c977c97245a5485a9874664facc672fb9def3423b6ae6d15b9baf82075fe",
+        "git_blob": "75d0e2c4cde029a11731ea910f80821e05cb9508"
+      },
+      {
+        "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature-source.json",
+        "bytes": 12066,
+        "LF": 221,
+        "sha256": "f9ba72f7053727d0e0d1f682ea3dc1b28c76247ae2848466af3ba4c261576ca9",
+        "git_blob": "6fcd6736240c6c9cd105016b41f1bc4ef7f53dab"
+      },
+      {
+        "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature-author-freeze.json",
+        "bytes": 11217,
+        "LF": 239,
+        "sha256": "82d5bd226bd075790a1ab96d29559a105bba31181ea1e851505a377f30bdf323",
+        "git_blob": "1411362bac3181638bf9436cfa7d875b73fd16ed"
+      },
+      {
+        "path": "matrix_mark_research/review-theta-uniform-slice-hitting-curvature.md",
+        "bytes": 20163,
+        "LF": 212,
+        "sha256": "7a1e41bf4bfbbb818a7ef6691fae6ae1bed7e5f14a675aba5f570718ca0417cb",
+        "git_blob": "60ac8a9d650cc61ec07c7ab7b461d214bb3adb3f"
+      },
+      {
+        "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature-author-acceptance.md",
+        "bytes": 9989,
+        "LF": 92,
+        "sha256": "c80292ec698a02ec78138bdaa821945ae697a648bd293c47509f701a00635f88",
+        "git_blob": "17a675469607d5f711dcd1b7d6e6f21b68bb0599"
+      },
+      {
+        "path": "matrix_mark_research/independent_review/ths_exact_review_results.json",
+        "bytes": 10866,
+        "LF": 323,
+        "sha256": "15cfa8515b3033f5417ed8b35c95952e49981574a11b6977464a8853df38994b",
+        "git_blob": "e7e5e4e4075c14f445f4c39147312acea6fcb5f3"
+      },
+      {
+        "path": "matrix_mark_research/independent_review/run_ths_review.py",
+        "bytes": 9081,
+        "LF": 187,
+        "sha256": "b2ae7a19b04becd04ea5587f47ba27350e022775886e3d2c99a3005675802e03",
+        "git_blob": "1872f758fb7079f8c14a55460639f809a075eafa"
+      }
+    ],
+    "protected_original_bindings_count": 19
+  },
+  "adopted_scope": [
+    "Fixed nine-vertex theta graph with paths4,4,2, J0=asinh(1/2), root0, update8.",
+    "All finite real H shared by eight cycle vertices, and arbitrary finite real update field s; not independent cycle fields.",
+    "Original full source-plus-vacuum current law, all integer multiplicities, repeated source, exterior partition squares and original normalization.",
+    "Nine source endpoints times constant plus36 nonempty tree-path-hit marks:333 strictly positive original coordinate-curvature quantities.",
+    "Analytic forest-path identity and nonnegative fixed initial B-entry / fully ordered fixed-D Gram decomposition.",
+    "Fixed original nonnegative source mixing without changing w,q,F; nonzero B-entry weights or active-root fixed-D Gram give strictness.",
+    "Only fixed-D curvature first, then multiplication by Q_a(D)R_D^2 at the same field; not the second derivative of the whole pair object.",
+    "Exact original normalized curvature factor4z^2/[G_xa(A+zB)^4], scales2^18/2^10/2^58 and source parity.",
+    "Exact connected-current three-state infinite sums and reciprocal center16 with zero endpoint coefficients0,32.",
+    "All113 primitive coefficient tables,1581 integer pairs,333 cases and10989 expanded coefficient positions; Y=4sinh^2H>=0."
+  ],
+  "retained_boundaries": [
+    "No arbitrary independent signed cycle fields, general couplings, other roots/updates, general-graph sign or product closure.",
+    "TMC all-increasing-mark curvature obstruction remains valid; it is not a B/g or global marked-domination counterexample.",
+    "No integration over the actual nine-dimensional Gaussian-mixture output and no Pi0 average, inverse-Gram or moving deletion payment.",
+    "Actual pair work must retain same output, R_C^2R_D^2, every N_CD and full p_t^3 denominator.",
+    "No original moving fourth-tensor relative upper, infinite-volume/full-mesh/moment/OS/conformal solution.",
+    "Finite exact computer-assisted proof, not a fully hand-analytic theorem on arbitrary graphs."
+  ],
+  "new_exact_copies": [
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta-uniform-slice-hitting-curvature.md",
+      "path": "work/theta-uniform-slice-hitting-curvature.md",
+      "role": "Frozen mathematical package and completed review/reception",
+      "copied_exact": true,
+      "bytes": 21789,
+      "lf": 342,
+      "sha256": "f455c977c97245a5485a9874664facc672fb9def3423b6ae6d15b9baf82075fe",
+      "git_blob_sha1": "75d0e2c4cde029a11731ea910f80821e05cb9508"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta-uniform-slice-hitting-curvature-source.json",
+      "path": "work/theta-uniform-slice-hitting-curvature-source.json",
+      "role": "Frozen mathematical package and completed review/reception",
+      "copied_exact": true,
+      "bytes": 12066,
+      "lf": 221,
+      "sha256": "f9ba72f7053727d0e0d1f682ea3dc1b28c76247ae2848466af3ba4c261576ca9",
+      "git_blob_sha1": "6fcd6736240c6c9cd105016b41f1bc4ef7f53dab"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta-uniform-slice-hitting-curvature-author-freeze.json",
+      "path": "work/theta-uniform-slice-hitting-curvature-author-freeze.json",
+      "role": "Frozen mathematical package and completed review/reception",
+      "copied_exact": true,
+      "bytes": 11217,
+      "lf": 239,
+      "sha256": "82d5bd226bd075790a1ab96d29559a105bba31181ea1e851505a377f30bdf323",
+      "git_blob_sha1": "1411362bac3181638bf9436cfa7d875b73fd16ed"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/review-theta-uniform-slice-hitting-curvature.md",
+      "path": "work/review-theta-uniform-slice-hitting-curvature.md",
+      "role": "Frozen mathematical package and completed review/reception",
+      "copied_exact": true,
+      "bytes": 20163,
+      "lf": 212,
+      "sha256": "7a1e41bf4bfbbb818a7ef6691fae6ae1bed7e5f14a675aba5f570718ca0417cb",
+      "git_blob_sha1": "60ac8a9d650cc61ec07c7ab7b461d214bb3adb3f"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta-uniform-slice-hitting-curvature-author-acceptance.md",
+      "path": "work/theta-uniform-slice-hitting-curvature-author-acceptance.md",
+      "role": "Frozen mathematical package and completed review/reception",
+      "copied_exact": true,
+      "bytes": 9989,
+      "lf": 92,
+      "sha256": "c80292ec698a02ec78138bdaa821945ae697a648bd293c47509f701a00635f88",
+      "git_blob_sha1": "17a675469607d5f711dcd1b7d6e6f21b68bb0599"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta_uniform_hitting_certificate.json",
+      "path": "input/batch51-ths-certificate.json",
+      "role": "Complete proof coefficient data",
+      "copied_exact": true,
+      "bytes": 188863,
+      "lf": 10380,
+      "sha256": "0b5d30a9eeb6b078470069ec3e108cdadd7d8f5081e81f76ac03eff97789dc2c",
+      "git_blob_sha1": "8168aec88e2dc6f35754fa5bbd5492464057f3d6"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta_uniform_hitting_algebra.py",
+      "path": "input/batch51-ths-author-algebra.py",
+      "role": "Frozen author exact generator",
+      "copied_exact": true,
+      "bytes": 10690,
+      "lf": 260,
+      "sha256": "83815e7e8c7fbdc6006630c4233b09a6614dcea2de9d7ad69aec407f54ffe6ad",
+      "git_blob_sha1": "fb8f7892b766d28196668c1bbd45fc5527fa59f3"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta_hitting_probe.py",
+      "path": "input/batch51-ths-author-helper.py",
+      "role": "Frozen author helper; old imports mapped separately",
+      "copied_exact": true,
+      "bytes": 9240,
+      "lf": 211,
+      "sha256": "916e07f3640fafc8d0631aad89c877437365777cf33577929a084dc2723f8763",
+      "git_blob_sha1": "89d6f7bd0e5972d11fdd6f112b6ccbb90fa3a3ca"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta_uniform_hitting_validation.py",
+      "path": "input/batch51-ths-author-validation.py",
+      "role": "Floating normalization diagnostic only",
+      "copied_exact": true,
+      "bytes": 4222,
+      "lf": 86,
+      "sha256": "a136cb770da3b023c3fb94278446439766895b6209807a7d268569a6576a3736",
+      "git_blob_sha1": "1f7c49d1bb9c9a78d84fe2d83360af1c1924990d"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta_uniform_hitting_validation.json",
+      "path": "input/batch51-ths-author-validation.json",
+      "role": "Floating normalization diagnostic only",
+      "copied_exact": true,
+      "bytes": 989,
+      "lf": 31,
+      "sha256": "32e60a7e1833370b9588e828114d8bad45d18dbc406afb2c597542d691adb61b",
+      "git_blob_sha1": "a74700e4256627766b41c54dea4db3c0ee263075"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/uniform_slice_audit/verify_certificate_independently.py",
+      "path": "input/batch51-ths-conditional-verifier.py",
+      "role": "Frozen different-method exact verifier; inherited historical prose is not a new review",
+      "copied_exact": true,
+      "bytes": 14890,
+      "lf": 325,
+      "sha256": "ce1b2c29d2fed4fbb07579bcac4347d8ac63b8a8c224f670a5c9f41aacd13600",
+      "git_blob_sha1": "b7308d0f0f37c104043f11c0de34220733db32d0"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/uniform_slice_audit/independent_verification.json",
+      "path": "input/batch51-ths-conditional-verification.json",
+      "role": "Historical author-side conditional check, zero complete review votes",
+      "copied_exact": true,
+      "bytes": 4888,
+      "lf": 172,
+      "sha256": "62323dd8db19dfcb12e4508592ea910c7dff67a2207e4b98837244815ef6bbdf",
+      "git_blob_sha1": "168c38c74519ab3d1c5ee0af6de0c42bb1a229b9"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta_hitting_diagnostic.json",
+      "path": "input/batch51-ths-diagnostic.json",
+      "role": "Historical diagnostic, not proof input",
+      "copied_exact": true,
+      "bytes": 2172,
+      "lf": 106,
+      "sha256": "cb34602ce6b6b2d14cadd08f395a106f8bd6d15deb802823a2ceeef0c354b5aa",
+      "git_blob_sha1": "ad9e1c28bd73f4a681583988f286b6cc1b758a66"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta_uniform_hitting_algebra.json",
+      "path": "input/batch51-ths-algebra-diagnostic.json",
+      "role": "Historical generator output, not adopted proof input",
+      "copied_exact": true,
+      "bytes": 193536,
+      "lf": 7979,
+      "sha256": "0f53a8de540896a802081093037081095c2489eff1c40761fa44003545b2e07b",
+      "git_blob_sha1": "6d2cd8e0b1e765e36f191ae6dd373b5f98243d33"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/theta_uniform_hitting_polynomials.json",
+      "path": "input/batch51-ths-expanded-polynomials.json",
+      "role": "Historical expanded coefficients, not adopted proof input",
+      "copied_exact": true,
+      "bytes": 718544,
+      "lf": 42900,
+      "sha256": "7df28371a83e4d45d79015914df0468453601fc1e916c19d4700372f389e4112",
+      "git_blob_sha1": "0f98a93c9b5d1f5f43f1a59e1c9cb837cdca45ed"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/independent_review/run_ths_review.py",
+      "path": "input/batch51-ths-independent-review.py",
+      "role": "Complete independent review harness",
+      "copied_exact": true,
+      "bytes": 9081,
+      "lf": 187,
+      "sha256": "b2ae7a19b04becd04ea5587f47ba27350e022775886e3d2c99a3005675802e03",
+      "git_blob_sha1": "1872f758fb7079f8c14a55460639f809a075eafa"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/independent_review/ths_exact_review_results.json",
+      "path": "input/batch51-ths-independent-review.json",
+      "role": "Fresh exact independent-review evidence",
+      "copied_exact": true,
+      "bytes": 10866,
+      "lf": 323,
+      "sha256": "15cfa8515b3033f5417ed8b35c95952e49981574a11b6977464a8853df38994b",
+      "git_blob_sha1": "e7e5e4e4075c14f445f4c39147312acea6fcb5f3"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/matrix_mark_research/independent_review/frozen_verifier_replay/independent_verification.json",
+      "path": "input/batch51-ths-independent-replay.json",
+      "role": "Independent review's raw frozen-verifier replay; historical prose unchanged",
+      "copied_exact": true,
+      "bytes": 4888,
+      "lf": 172,
+      "sha256": "62323dd8db19dfcb12e4508592ea910c7dff67a2207e4b98837244815ef6bbdf",
+      "git_blob_sha1": "168c38c74519ab3d1c5ee0af6de0c42bb1a229b9"
+    },
+    {
+      "source": "/workspace/scratch/d781838df207/batch50/publication-receipt.json",
+      "path": "input/batch50-publication-receipt.json",
+      "role": "Actual successful publication and exact immutable-commit readbacks",
+      "copied_exact": true,
+      "bytes": 6147,
+      "lf": 157,
+      "sha256": "df1f15c6cd16335959cc870b051e0b1a63ba9bfd5958d76c3629f3b89db6e41b",
+      "git_blob_sha1": "e8bd7fbc711165280abab72e2db2726165f899a0"
+    }
+  ],
+  "new_runner": {
+    "path": "check/reproduce_batch51_ths.py",
+    "bytes": 4028,
+    "lf": 100,
+    "sha256": "c367c69e96941a51d34cc3242980bb28dc7eda4fc40038574637202a9fb1500b",
+    "git_blob_sha1": "28c3a17a12199e04629811dcdc7927154f55d073"
+  },
+  "repository_reproduction": {
+    "command": "uv run python -B check/reproduce_batch51_ths.py --output-dir /fresh/path/outside/unit",
+    "actual_scratch_output": "/workspace/scratch/d781838df207/batch51/repository-reproduction/reproduction.json",
+    "exact_result_identity": {
+      "bytes": 1371,
+      "lf": 27,
+      "sha256": "30d83f82090bfa7ade771c48236ff826ad546c667899bf10ad031c826cb24b45",
+      "git_blob_sha1": "409b85b0ee65dff6ff31e88b52c7d0a0771320eb"
+    },
+    "complete_result": {
+      "status": "PASS: repository-only exact coefficient reproduction",
+      "finished_utc": "2026-10-12T13:20:18.914769+00:00",
+      "additional_mathematical_review_votes": 0,
+      "inputs_unchanged": {
+        "input/batch51-ths-certificate.json": {
+          "bytes": 188863,
+          "sha256": "0b5d30a9eeb6b078470069ec3e108cdadd7d8f5081e81f76ac03eff97789dc2c"
+        },
+        "input/batch51-ths-conditional-verifier.py": {
+          "bytes": 14890,
+          "sha256": "ce1b2c29d2fed4fbb07579bcac4347d8ac63b8a8c224f670a5c9f41aacd13600"
+        }
+      },
+      "checks": {
+        "checked_channel_mark_identities": 333,
+        "checked_certificate_count": 113,
+        "checked_coefficient_pair_count": 1581,
+        "minimum_positive_primitive_constant_coefficient": 1202111550,
+        "reconstructed_polynomial_sha256": "94de1d1e1aa1f95cfbcef7c2cdbd75c853394c24f3045198ea423c7af33d03f5"
+      },
+      "expanded_coefficient_pair_positions": 10989,
+      "proof_class": "Exact rational Q(sqrt(5)) reconstruction; no floating point.",
+      "historical_replay_note": "The raw replay preserves the frozen verifier's historical author-side prose and reading ledger. Those are not new reader or review claims.",
+      "scope": "Only the fixed nine-vertex graph and coupling, root0/update8, equal ring fields H and arbitrary finite update field s, constant/path-hit marks and their fixed nonnegative linear combinations.",
+      "original_3d_goal": "OPEN"
+    },
+    "raw_replay_exactly_equal_to_archived_independent_replay": true,
+    "mathematical_review_votes": 0,
+    "purpose": "Verify the relocated repository-only coefficient/verifier path, without original scratch imports.",
+    "staging_record": {
+      "status": "Completed only missing local check directory/runner and control records",
+      "first_attempt": "All19 exact copies succeeded; runner write failed because the remote check directory was not locally materialized. No mathematics ran.",
+      "second_command": "Initial requested replay consequently failed to open its absent runner; no mathematics ran.",
+      "recovery": "Rechecked every preexisting exact copy without rewriting; created missing local directory and runner; then wrote records.",
+      "frozen_objects_modified": false
+    }
+  },
+  "script_relocation": {
+    "frozen_scripts_edited": false,
+    "direct_entry": "check/reproduce_batch51_ths.py",
+    "complete_manifest_mapping": "Every new_exact_copies row maps original absolute source to exact canonical archive bytes.",
+    "historical_helpers": "Author scripts/harness retain original relative paths; they are archived evidence. The separate runner reads only canonical certificate/verifier and rebinds SOURCE/HERE before main.",
+    "old_dependency_archives": [
+      {
+        "original": "actual_average_research/mass_curl_cycle_probe.py",
+        "canonical": "input/batch43-mass-curl-cycle-probe.py"
+      },
+      {
+        "original": "actual_average_research/marked_curvature_polynomial_probe.py",
+        "canonical": "input/batch48-marked-curvature-polynomial-probe.py"
+      }
+    ],
+    "historical_prose": "Raw verifier replay preserves old author-side status and reading ledger, not new reader/vote claims."
+  },
+  "root_actual_reading": {
+    "main": "All342 LF earlier in this continuing turn.",
+    "source_freeze": "All221 and239 LF earlier in this continuing turn.",
+    "final_review": "All212 LF; initial combined display had outer truncation near its end, then180-212 LF separately reread in full.",
+    "primary_author_acceptance": "All92 LF in a separate untruncated output after an outer-truncated combined display.",
+    "new_harness_result": "All187 LF harness and323 LF fresh exact-review result; all data identities mechanically checked.",
+    "author_generator_helper_verifier": "Full260 LF generator,211 LF helper and325 LF different-method verifier previously actually read.",
+    "author_validation": "Full86 LF code and31 LF results; no floating-point execution by root.",
+    "coefficient_data": "Only1-80 LF manually displayed plus all14 representative pairs in the manuscript. No manual whole10380-LF claim.",
+    "diagnostic_data": "Only identities checked; not proof inputs.",
+    "root_programs": "This reception script performs identity/JSON checks only, not a new mathematical replay or review vote.",
+    "receipt": "All157 LF of actual batch50 receipt read after publication;13 changed raw files independently fetched at immutable commit774e457522af712e2ed4eb56d7d2cbe8f9341ff6.",
+    "new_runner": "Root authored the100-LF relocation runner; final full read and one repository-only exact execution required before report reception.",
+    "exact_reproduction": "Complete fresh result read from actual successful process output; verifies all333 identities. No new independent vote.",
+    "report_source_navigation": "Root read all161 LF v1 report,511 LF v1 source,100 LF runner and all3 v1 navigation diffs. Final v2 report/source and all5 complete revision diffs must be read before v2 reception.",
+    "external_and_peers": "No new external paper or peer-unit mathematics adopted in this batch. Earlier14-unit remote-main survey retained.",
+    "v1_adoption_review": "Root actually read all154 LF of final v1 adoption review in one complete untruncated output on2026-10-12 UTC; accepts R51-1 and preserves the original THS complete mathematical PASS."
+  },
+  "old_canonical_inputs": [
+    {
+      "path": "work/root-pair-posterior-budget.md",
+      "canonical_git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "role": "Original current interface; local cached version has one extra final LF."
+    },
+    {
+      "path": "work/marked-current-coordinate-concavity.md",
+      "canonical_git_blob": "86d0f16336222865464e8bca02c16ef1ad3c6186",
+      "role": "Original coordinate-curvature identity; no theta sign inherited."
+    },
+    {
+      "path": "work/theta-marked-curvature-obstruction.md",
+      "canonical_git_blob": "760da3ebdddf6b681c59a61b9aecc18e6a667c4e",
+      "role": "Same graph all-upset obstruction, distinct mark class."
+    },
+    {
+      "path": "work/theta-marked-curvature-obstruction-source.json",
+      "canonical_git_blob": "6dde96a9f06e021f106232f0b66984e701d4b4bc",
+      "role": "Original TMC provenance, unchanged."
+    },
+    {
+      "path": "work/theta-marked-curvature-obstruction-author-freeze.json",
+      "canonical_git_blob": "9125717a31abcc138ff2fe95ba0697c301a317d8",
+      "role": "Original TMC frozen identity, unchanged."
+    },
+    {
+      "path": "input/batch43-mass-curl-cycle-probe.py",
+      "canonical_git_blob": "625bfc231bc201a1d5321fa254de40a02164602f",
+      "role": "Historical helper dependency, not imported by exact repository verifier."
+    },
+    {
+      "path": "input/batch48-marked-curvature-polynomial-probe.py",
+      "canonical_git_blob": "32b914efa0faf3b9ea2f24459aa3c6727e5099f9",
+      "role": "Historical diagnostic dependency, not exact proof input."
+    }
+  ],
+  "protection": {
+    "original19_bindings_verified": true,
+    "independent_result19_bindings_match": true,
+    "copied_all9_frozen_objects_and3_diagnostic_outputs": true,
+    "all_original_mathematics_sources_freezes_reviews_unmodified": true,
+    "cached_RP_terminal_LF_relation_preserved": true,
+    "other13_units_read_only": true,
+    "AGENTS2_body_read": false
+  },
+  "report": {
+    "path": "output/batch-51-v2.md",
+    "bytes": 11487,
+    "lf": 163,
+    "sha256": "51ebdf3117987f7ebe0460a91c94d7e5b186ed96aeac69467ca7e767a27a1b9f",
+    "git_blob_sha1": "1b750e249e130aa95b2f89c2af78fe9fb609826e"
+  },
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "bytes": 58749,
+        "lf": 386,
+        "sha256": "b9ce40fbc7e2a73d154c6edf54865ae1a185811dc4d7c9bdcf203df384d235db",
+        "git_blob_sha1": "f940edb20994df5278383ede2499d3d5279aafae"
+      },
+      "frozen_v1": {
+        "bytes": 60158,
+        "lf": 396,
+        "sha256": "8fb1498752d66b0ac115e3f465c11aced717fad403328f57c41876ecf32ed73d",
+        "git_blob_sha1": "b748df112a9781e700280220ad419ff28eb978a6"
+      },
+      "after": {
+        "bytes": 60372,
+        "lf": 398,
+        "sha256": "0692c4c8a766e69b0dd4572b398b7009cc129e39156a972c583bd6a363ae92a1",
+        "git_blob_sha1": "252d55155f3c861c76fa51c6448b08ed89a44356"
+      },
+      "operation": "Append batch51 and retain the v1-to-v2 metadata correction; earlier batch50 heading historical."
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "bytes": 79486,
+        "lf": 459,
+        "sha256": "b59b0664561bbcae7aa2cd07c1c6343d0242221ed4e8a21ad4638e7eefbeb6df",
+        "git_blob_sha1": "5631133847eab8d92c13a97f58c8b08f0b8914fe"
+      },
+      "frozen_v1": {
+        "bytes": 80663,
+        "lf": 468,
+        "sha256": "20a8bdb16d84f248d46ab9a8d83414fc110ecd2dc6e8b0b79c850912f64311bf",
+        "git_blob_sha1": "9d1c52848c6d2e5622cadb5471e9e1932532571e"
+      },
+      "after": {
+        "bytes": 80843,
+        "lf": 470,
+        "sha256": "96e352dbc25780dbd01d136f7a099cff31bd88c7248bb8eaa2ac438b2155d6bc",
+        "git_blob_sha1": "0a8b59fd48b41f6821cb572c975a3e5ef8518240"
+      },
+      "operation": "Append batch51 and retain the v1-to-v2 metadata correction; earlier batch50 heading historical."
+    },
+    {
+      "path": "input/README.md",
+      "before": {
+        "bytes": 62364,
+        "lf": 431,
+        "sha256": "5044e0ea88b076725c5012d994097f33c2209e01e5f3a1e96acf127aad98a9ff",
+        "git_blob_sha1": "295ead384b71d3a8cd7fed7fac35f7c0ebfb2d43"
+      },
+      "frozen_v1": {
+        "bytes": 64490,
+        "lf": 443,
+        "sha256": "920b50d653d9abea94cd1d9e348b209085189c12c0e7ff0ffa1f8865fe52b09c",
+        "git_blob_sha1": "8ed7ecd59690cb99ee11ba0d929c31e0e1f5ec48"
+      },
+      "after": {
+        "bytes": 64722,
+        "lf": 445,
+        "sha256": "397a9503689e6f52f46d30d68233418954fc6e4a29035ef5d7eb3979647ccb24",
+        "git_blob_sha1": "08895be64f78a10abd61e8943f2bbae358ed0233"
+      },
+      "operation": "Append batch51 and retain the v1-to-v2 metadata correction; earlier batch50 heading historical."
+    }
+  ],
+  "reception": {
+    "path": "work/review-batch-51-v2.md",
+    "status": "Pending full corrected-version report/source/navigation adoption; zero new mathematical votes."
+  },
+  "publication_policy": {
+    "only_own_unit": true,
+    "changed_existing_paths": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md"
+    ],
+    "exact_copies": 19,
+    "new_runner": 1,
+    "final_new_files": 27,
+    "final_changed_files": 30,
+    "expected_own_entries": 782,
+    "expected_own_blobs": 776,
+    "expected_own_directories": 6,
+    "actual_latest_parent_required": true,
+    "force": false,
+    "all_changed_raw_readbacks_required": true,
+    "receipt_after_actual_success_only": true,
+    "counts_derived_from_manifest_set": true,
+    "revision_extra_paths": [
+      "work/review-batch-51.md",
+      "output/batch-51-v2.md",
+      "input/batch51-source-v2.json",
+      "input/batch51-revision-v2.diff",
+      "work/review-batch-51-v2.md"
+    ]
+  },
+  "revision": {
+    "version": "v2",
+    "reason": "First adoption review found off-by-one publication tree counts; no mathematical change.",
+    "previous_report": {
+      "path": "output/batch-51.md",
+      "bytes": 10824,
+      "lf": 161,
+      "sha256": "494c01cc831bbf1730dad859c7ae8e9f1c94e1930e0d3e9637c06895b739b80e",
+      "git_blob_sha1": "1344e144636a916ac296b69aad6574673e33aff9"
+    },
+    "previous_source": {
+      "path": "input/batch51-source.json",
+      "bytes": 25170,
+      "lf": 511,
+      "sha256": "80d238d457889252d55bbce3779f59d6a318c4e7547dacb059702d4454252ad2",
+      "git_blob_sha1": "d1dd6c70c1ab5302668013376701241cabeccd6a"
+    },
+    "required_by_review": {
+      "path": "work/review-batch-51.md",
+      "bytes": 18559,
+      "lf": 154,
+      "sha256": "8072cfb3c7651c4e7145e2efe57522f17a95fc2ef42a582a5965ce0d55a2657c",
+      "git_blob_sha1": "765ccc3bad261931f2143d0d25bb0bbed8e36b72"
+    },
+    "original_v1_expected_new_files": 23,
+    "original_v1_correct_final_blobs": 772,
+    "original_v1_correct_final_entries": 778,
+    "original_v1_incorrect_final_blobs": 773,
+    "original_v1_incorrect_final_entries": 779,
+    "mathematical_scope_clarification": "Nonnegative combinations have nonnegative curvature; nonzero combinations are strict. This is the existing theorem, not a new proof.",
+    "all_v1_non_navigation_objects_retained": true,
+    "navigation_v1_bytes_saved_locally_and_exact_diff_archived": true,
+    "diff_path": "input/batch51-revision-v2.diff",
+    "final_manifest_paths": [
+      "work/theta-uniform-slice-hitting-curvature.md",
+      "work/theta-uniform-slice-hitting-curvature-source.json",
+      "work/theta-uniform-slice-hitting-curvature-author-freeze.json",
+      "work/review-theta-uniform-slice-hitting-curvature.md",
+      "work/theta-uniform-slice-hitting-curvature-author-acceptance.md",
+      "input/batch51-ths-certificate.json",
+      "input/batch51-ths-author-algebra.py",
+      "input/batch51-ths-author-helper.py",
+      "input/batch51-ths-author-validation.py",
+      "input/batch51-ths-author-validation.json",
+      "input/batch51-ths-conditional-verifier.py",
+      "input/batch51-ths-conditional-verification.json",
+      "input/batch51-ths-diagnostic.json",
+      "input/batch51-ths-algebra-diagnostic.json",
+      "input/batch51-ths-expanded-polynomials.json",
+      "input/batch51-ths-independent-review.py",
+      "input/batch51-ths-independent-review.json",
+      "input/batch51-ths-independent-replay.json",
+      "input/batch50-publication-receipt.json",
+      "check/reproduce_batch51_ths.py",
+      "output/batch-51.md",
+      "input/batch51-source.json",
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "work/review-batch-51.md",
+      "output/batch-51-v2.md",
+      "input/batch51-source-v2.json",
+      "input/batch51-revision-v2.diff",
+      "work/review-batch-51-v2.md"
+    ],
+    "counts_derived_from_path_sets": {
+      "old_blobs": 749,
+      "old_directories": 6,
+      "new_files": 27,
+      "changed_existing_files": 3,
+      "changed_files": 30,
+      "final_blobs": 776,
+      "final_directories": 6,
+      "final_entries": 782,
+      "preserved_old_non_navigation": 746
+    },
+    "review_and_source_status": "Only this revision is proposed for publication adoption; v1 adopted-report review required revision.",
+    "mathematical_review_votes_added": 0
+  }
+}

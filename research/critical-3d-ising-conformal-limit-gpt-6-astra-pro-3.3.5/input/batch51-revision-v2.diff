@@ -1,0 +1,284 @@
+# Batch51 v1-to-v2 metadata and navigation correction; frozen mathematics unchanged.
+# First proposal:749+23=772 blobs, plus6 directories=778, not773/779.
+# Revised proposal includes all retained v1 and new revision/review objects; counts derive from its actual path set.
+--- v1/output/batch-51.md
++++ v2/output/batch-51-v2.md
+@@ -1,14 +1,16 @@
+-# 第五十一批：theta 图较小矩阵标记的精确正曲率证书
++# 第五十一批 v2：theta 图较小矩阵标记的精确正曲率证书
+ 
+ Ising 3.3.5，2026-10-12 UTC。
+ 
+-**本批采用已完成完整独立非作者 PASS 与真实作者接收的 THS-author-v1。** 在第50批反例使用的同一九点 theta 图上，常数、删根树路径命中标记及其固定非负线性组合，对“八个环场相等、短路径中点场任意”的整个有限实场切片具有正曲率量。原固定初始矩阵条目 \(B_C(j,k)\) 和固定 \(D\) 的完整有序 Gram 标记 \(g(C,D)\) 属于这一正锥。
++**本批采用已完成完整独立非作者 PASS 与真实作者接收的 THS-author-v1。** 在第50批反例使用的同一九点 theta 图上，常数与删根树路径命中标记对“八个环场相等、短路径中点场任意”的整个有限实场切片具有严格正曲率量；其固定非负线性组合具有非负曲率量，非零组合严格正。原固定初始矩阵条目 \(B_C(j,k)\) 和固定 \(D\) 的完整有序 Gram 标记 \(g(C,D)\) 属于这一正锥。
+ 
+ 证明包含解析归一化与有限精确计算证书：九个原源端点、37个标记，共333项恒等式，全部系数在 \(\mathbb Q(\sqrt5)\) 内重建。没有用浮点采样代替全切片结论。**原三维非高斯共形全标度极限仍 OPEN。**
+ 
++**第二版修正范围：** [首版采用审稿](../work/review-batch-51.md)发现发布树计数多1；原首版方案的749个旧blob加23个新文件应为772个blob、778个含目录条目，不是773/779。首版报告/source/审稿均保留。计入本次另版报告/source/diff/复审后，实际最终清单为27个新文件加3导航，共30个变更；776个blob、6目录，共782项。[精确修订diff](../input/batch51-revision-v2.diff)保存全部报告/source/导航差异。THS数学正文、系数、程序、原独审及作者接收均不改字节，仍只有一张完整数学票。
++
+ ## 1. 采用包与原始目标
+ 
+-采用文件为[正文 THS1–20](../work/theta-uniform-slice-hitting-curvature.md)、[原来源](../work/theta-uniform-slice-hitting-curvature-source.json)、[原冻结清单](../work/theta-uniform-slice-hitting-curvature-author-freeze.json)、[完整独审](../work/review-theta-uniform-slice-hitting-curvature.md)和[主要作者接收](../work/theta-uniform-slice-hitting-curvature-author-acceptance.md)。[本批来源](../input/batch51-source.json)给出原路径与精确归档路径的对应、阅读边界、全部对象身份及复现记录；[本批采用核对](../work/review-batch-51.md)不新增数学票。
++采用文件为[正文 THS1–20](../work/theta-uniform-slice-hitting-curvature.md)、[原来源](../work/theta-uniform-slice-hitting-curvature-source.json)、[原冻结清单](../work/theta-uniform-slice-hitting-curvature-author-freeze.json)、[完整独审](../work/review-theta-uniform-slice-hitting-curvature.md)和[主要作者接收](../work/theta-uniform-slice-hitting-curvature-author-acceptance.md)。[本批来源](../input/batch51-source-v2.json)给出原路径与精确归档路径的对应、阅读边界、全部对象身份及复现记录；[本批采用核对](../work/review-batch-51-v2.md)不新增数学票。
+ 
+ [原题](../input/problem.md)要求对三维临界最近邻 Ising 的原场，以固定 \(c>0,\Delta\in(1/2,1)\) 的幂归一化，获得不取子列的全实网格唯一非高斯极限、全部指定混合矩、OS/欧氏/反射正性及完整 Möbius/SCT 共形协变。本批没有完成从有限原电流、原实际输出预算到该极限的通行。
+ 
+--- v1/input/batch51-source.json
++++ v2/input/batch51-source-v2.json
+@@ -379,8 +379,9 @@
+     "receipt": "All157 LF of actual batch50 receipt read after publication;13 changed raw files independently fetched at immutable commit774e457522af712e2ed4eb56d7d2cbe8f9341ff6.",
+     "new_runner": "Root authored the100-LF relocation runner; final full read and one repository-only exact execution required before report reception.",
+     "exact_reproduction": "Complete fresh result read from actual successful process output; verifies all333 identities. No new independent vote.",
+-    "report_source_navigation": "Complete final report/source and all3 final diffs must be read before report reception.",
+-    "external_and_peers": "No new external paper or peer-unit mathematics adopted in this batch. Earlier14-unit remote-main survey retained."
++    "report_source_navigation": "Root read all161 LF v1 report,511 LF v1 source,100 LF runner and all3 v1 navigation diffs. Final v2 report/source and all5 complete revision diffs must be read before v2 reception.",
++    "external_and_peers": "No new external paper or peer-unit mathematics adopted in this batch. Earlier14-unit remote-main survey retained.",
++    "v1_adoption_review": "Root actually read all154 LF of final v1 adoption review in one complete untruncated output on2026-10-12 UTC; accepts R51-1 and preserves the original THS complete mathematical PASS."
+   },
+   "old_canonical_inputs": [
+     {
+@@ -429,11 +430,11 @@
+     "AGENTS2_body_read": false
+   },
+   "report": {
+-    "path": "output/batch-51.md",
+-    "bytes": 10824,
+-    "lf": 161,
+-    "sha256": "494c01cc831bbf1730dad859c7ae8e9f1c94e1930e0d3e9637c06895b739b80e",
+-    "git_blob_sha1": "1344e144636a916ac296b69aad6574673e33aff9"
++    "path": "output/batch-51-v2.md",
++    "bytes": 11487,
++    "lf": 163,
++    "sha256": "51ebdf3117987f7ebe0460a91c94d7e5b186ed96aeac69467ca7e767a27a1b9f",
++    "git_blob_sha1": "1b750e249e130aa95b2f89c2af78fe9fb609826e"
+   },
+   "navigation": [
+     {
+@@ -444,13 +445,19 @@
+         "sha256": "b9ce40fbc7e2a73d154c6edf54865ae1a185811dc4d7c9bdcf203df384d235db",
+         "git_blob_sha1": "f940edb20994df5278383ede2499d3d5279aafae"
+       },
+-      "after": {
++      "frozen_v1": {
+         "bytes": 60158,
+         "lf": 396,
+         "sha256": "8fb1498752d66b0ac115e3f465c11aced717fad403328f57c41876ecf32ed73d",
+         "git_blob_sha1": "b748df112a9781e700280220ad419ff28eb978a6"
+       },
+-      "operation": "Insert batch51; only ENTRY additionally marks batch50 heading historical."
++      "after": {
++        "bytes": 60372,
++        "lf": 398,
++        "sha256": "0692c4c8a766e69b0dd4572b398b7009cc129e39156a972c583bd6a363ae92a1",
++        "git_blob_sha1": "252d55155f3c861c76fa51c6448b08ed89a44356"
++      },
++      "operation": "Append batch51 and retain the v1-to-v2 metadata correction; earlier batch50 heading historical."
+     },
+     {
+       "path": "README.md",
+@@ -460,13 +467,19 @@
+         "sha256": "b59b0664561bbcae7aa2cd07c1c6343d0242221ed4e8a21ad4638e7eefbeb6df",
+         "git_blob_sha1": "5631133847eab8d92c13a97f58c8b08f0b8914fe"
+       },
+-      "after": {
++      "frozen_v1": {
+         "bytes": 80663,
+         "lf": 468,
+         "sha256": "20a8bdb16d84f248d46ab9a8d83414fc110ecd2dc6e8b0b79c850912f64311bf",
+         "git_blob_sha1": "9d1c52848c6d2e5622cadb5471e9e1932532571e"
+       },
+-      "operation": "Insert batch51; only ENTRY additionally marks batch50 heading historical."
++      "after": {
++        "bytes": 80843,
++        "lf": 470,
++        "sha256": "96e352dbc25780dbd01d136f7a099cff31bd88c7248bb8eaa2ac438b2155d6bc",
++        "git_blob_sha1": "0a8b59fd48b41f6821cb572c975a3e5ef8518240"
++      },
++      "operation": "Append batch51 and retain the v1-to-v2 metadata correction; earlier batch50 heading historical."
+     },
+     {
+       "path": "input/README.md",
+@@ -476,18 +489,24 @@
+         "sha256": "5044e0ea88b076725c5012d994097f33c2209e01e5f3a1e96acf127aad98a9ff",
+         "git_blob_sha1": "295ead384b71d3a8cd7fed7fac35f7c0ebfb2d43"
+       },
+-      "after": {
++      "frozen_v1": {
+         "bytes": 64490,
+         "lf": 443,
+         "sha256": "920b50d653d9abea94cd1d9e348b209085189c12c0e7ff0ffa1f8865fe52b09c",
+         "git_blob_sha1": "8ed7ecd59690cb99ee11ba0d929c31e0e1f5ec48"
+       },
+-      "operation": "Insert batch51; only ENTRY additionally marks batch50 heading historical."
++      "after": {
++        "bytes": 64722,
++        "lf": 445,
++        "sha256": "397a9503689e6f52f46d30d68233418954fc6e4a29035ef5d7eb3979647ccb24",
++        "git_blob_sha1": "08895be64f78a10abd61e8943f2bbae358ed0233"
++      },
++      "operation": "Append batch51 and retain the v1-to-v2 metadata correction; earlier batch50 heading historical."
+     }
+   ],
+   "reception": {
+-    "path": "work/review-batch-51.md",
+-    "status": "Pending full frozen report/source/navigation adoption check; zero additional mathematical votes."
++    "path": "work/review-batch-51-v2.md",
++    "status": "Pending full corrected-version report/source/navigation adoption; zero new mathematical votes."
+   },
+   "publication_policy": {
+     "only_own_unit": true,
+@@ -498,14 +517,101 @@
+     ],
+     "exact_copies": 19,
+     "new_runner": 1,
+-    "final_new_files": 23,
+-    "final_changed_files": 26,
+-    "expected_own_entries": 779,
+-    "expected_own_blobs": 773,
++    "final_new_files": 27,
++    "final_changed_files": 30,
++    "expected_own_entries": 782,
++    "expected_own_blobs": 776,
+     "expected_own_directories": 6,
+     "actual_latest_parent_required": true,
+     "force": false,
+     "all_changed_raw_readbacks_required": true,
+-    "receipt_after_actual_success_only": true
++    "receipt_after_actual_success_only": true,
++    "counts_derived_from_manifest_set": true,
++    "revision_extra_paths": [
++      "work/review-batch-51.md",
++      "output/batch-51-v2.md",
++      "input/batch51-source-v2.json",
++      "input/batch51-revision-v2.diff",
++      "work/review-batch-51-v2.md"
++    ]
++  },
++  "revision": {
++    "version": "v2",
++    "reason": "First adoption review found off-by-one publication tree counts; no mathematical change.",
++    "previous_report": {
++      "path": "output/batch-51.md",
++      "bytes": 10824,
++      "lf": 161,
++      "sha256": "494c01cc831bbf1730dad859c7ae8e9f1c94e1930e0d3e9637c06895b739b80e",
++      "git_blob_sha1": "1344e144636a916ac296b69aad6574673e33aff9"
++    },
++    "previous_source": {
++      "path": "input/batch51-source.json",
++      "bytes": 25170,
++      "lf": 511,
++      "sha256": "80d238d457889252d55bbce3779f59d6a318c4e7547dacb059702d4454252ad2",
++      "git_blob_sha1": "d1dd6c70c1ab5302668013376701241cabeccd6a"
++    },
++    "required_by_review": {
++      "path": "work/review-batch-51.md",
++      "bytes": 18559,
++      "lf": 154,
++      "sha256": "8072cfb3c7651c4e7145e2efe57522f17a95fc2ef42a582a5965ce0d55a2657c",
++      "git_blob_sha1": "765ccc3bad261931f2143d0d25bb0bbed8e36b72"
++    },
++    "original_v1_expected_new_files": 23,
++    "original_v1_correct_final_blobs": 772,
++    "original_v1_correct_final_entries": 778,
++    "original_v1_incorrect_final_blobs": 773,
++    "original_v1_incorrect_final_entries": 779,
++    "mathematical_scope_clarification": "Nonnegative combinations have nonnegative curvature; nonzero combinations are strict. This is the existing theorem, not a new proof.",
++    "all_v1_non_navigation_objects_retained": true,
++    "navigation_v1_bytes_saved_locally_and_exact_diff_archived": true,
++    "diff_path": "input/batch51-revision-v2.diff",
++    "final_manifest_paths": [
++      "work/theta-uniform-slice-hitting-curvature.md",
++      "work/theta-uniform-slice-hitting-curvature-source.json",
++      "work/theta-uniform-slice-hitting-curvature-author-freeze.json",
++      "work/review-theta-uniform-slice-hitting-curvature.md",
++      "work/theta-uniform-slice-hitting-curvature-author-acceptance.md",
++      "input/batch51-ths-certificate.json",
++      "input/batch51-ths-author-algebra.py",
++      "input/batch51-ths-author-helper.py",
++      "input/batch51-ths-author-validation.py",
++      "input/batch51-ths-author-validation.json",
++      "input/batch51-ths-conditional-verifier.py",
++      "input/batch51-ths-conditional-verification.json",
++      "input/batch51-ths-diagnostic.json",
++      "input/batch51-ths-algebra-diagnostic.json",
++      "input/batch51-ths-expanded-polynomials.json",
++      "input/batch51-ths-independent-review.py",
++      "input/batch51-ths-independent-review.json",
++      "input/batch51-ths-independent-replay.json",
++      "input/batch50-publication-receipt.json",
++      "check/reproduce_batch51_ths.py",
++      "output/batch-51.md",
++      "input/batch51-source.json",
++      "ENTRY.md",
++      "README.md",
++      "input/README.md",
++      "work/review-batch-51.md",
++      "output/batch-51-v2.md",
++      "input/batch51-source-v2.json",
++      "input/batch51-revision-v2.diff",
++      "work/review-batch-51-v2.md"
++    ],
++    "counts_derived_from_path_sets": {
++      "old_blobs": 749,
++      "old_directories": 6,
++      "new_files": 27,
++      "changed_existing_files": 3,
++      "changed_files": 30,
++      "final_blobs": 776,
++      "final_directories": 6,
++      "final_entries": 782,
++      "preserved_old_non_navigation": 746
++    },
++    "review_and_source_status": "Only this revision is proposed for publication adoption; v1 adopted-report review required revision.",
++    "mathematical_review_votes_added": 0
+   }
+ }
+--- v1/ENTRY.md
++++ v2/ENTRY.md
+@@ -58,7 +58,9 @@
+ 
+ ## 当前接续记录：第五十一批，2026-10-12
+ 
+-[报告](output/batch-51.md) · [采用核对](work/review-batch-51.md) · [来源](input/batch51-source.json) · [第50批真实收据](input/batch50-publication-receipt.json)。原三维完整目标仍 OPEN，unit 不变。
++本批采用v2元数据：[首版采用意见](work/review-batch-51.md)指出发布树计数多1，[另版修订diff](input/batch51-revision-v2.diff)保留修正与新增档案；数学冻结件不变。
++
++[报告](output/batch-51-v2.md) · [采用核对](work/review-batch-51-v2.md) · [来源](input/batch51-source-v2.json) · [第50批真实收据](input/batch50-publication-receipt.json)。原三维完整目标仍 OPEN，unit 不变。
+ 
+ [THS](work/theta-uniform-slice-hitting-curvature.md)在TMC同一九点theta图、同一耦合、根0与更新8上，证明八个环场相等为任意有限实数H、更新场任意有限s时，九个原源×（36个删根树路径命中标记+常数）全部333个曲率量严格正。完整原current、重复根、外域partition平方与原归一化均保留。
+ 
+--- v1/README.md
++++ v2/README.md
+@@ -6,7 +6,9 @@
+ 
+ ### 第五十一批：较小B/g标记的theta切片精确证书（2026-10-12）
+ 
+-[报告](output/batch-51.md) · [采用核对](work/review-batch-51.md) · [来源](input/batch51-source.json)。原三维非高斯共形全题仍 OPEN。
++v2修正发布树计数，保留[首版采用意见](work/review-batch-51.md)与[另版diff](input/batch51-revision-v2.diff)；数学包及原一张完整独审不变。
++
++[报告](output/batch-51-v2.md) · [采用核对](work/review-batch-51-v2.md) · [来源](input/batch51-source-v2.json)。原三维非高斯共形全题仍 OPEN。
+ 
+ - [THS正文](work/theta-uniform-slice-hitting-curvature.md)：固定九点图、J0=asinh(1/2)、根0/更新8，环上八场共同取任意有限H，更新场取任意有限s。333个原常数/路径命中曲率严格正，覆盖重复源。
+ - 原B条目与固定D的完整有序Gram属于非负正锥；不改原source、q或F，不假设删除PSD。没有产品闭包、任意独立场或原实际Pi0平均结论。
+--- v1/input/README.md
++++ v2/input/README.md
+@@ -2,7 +2,9 @@
+ 
+ ## 第五十一批来源与完整计算证书（2026-10-12）
+ 
+-[batch51-source.json](batch51-source.json)绑定THS精确归档：[正文](../work/theta-uniform-slice-hitting-curvature.md)、[原source](../work/theta-uniform-slice-hitting-curvature-source.json)、[原freeze](../work/theta-uniform-slice-hitting-curvature-author-freeze.json)、[完整独审](../work/review-theta-uniform-slice-hitting-curvature.md)和[主要作者接收](../work/theta-uniform-slice-hitting-curvature-author-acceptance.md)。原pending状态保留为冻结时历史，不回写。
++本节为v2采用导航。首版发布树计数的多1错误已另版修正；[首版采用意见](../work/review-batch-51.md)与[完整修订diff](batch51-revision-v2.diff)保留，数学冻结件和原一张THS票不变。
++
++[batch51-source-v2.json](batch51-source-v2.json)绑定THS精确归档：[正文](../work/theta-uniform-slice-hitting-curvature.md)、[原source](../work/theta-uniform-slice-hitting-curvature-source.json)、[原freeze](../work/theta-uniform-slice-hitting-curvature-author-freeze.json)、[完整独审](../work/review-theta-uniform-slice-hitting-curvature.md)和[主要作者接收](../work/theta-uniform-slice-hitting-curvature-author-acceptance.md)。原pending状态保留为冻结时历史，不回写。
+ 
+ [完整系数](batch51-ths-certificate.json)为证明输入；[不同算法verifier](batch51-ths-conditional-verifier.py)、[新独审harness](batch51-ths-independent-review.py)及[新独审结果](batch51-ths-independent-review.json)均按原字节保存。19份精确副本还包括作者程序、明确不作证明的诊断输出、历史条件报告及[第50批真实收据](batch50-publication-receipt.json)。原本地相对路径与归档路径逐项在source映射；冻结脚本不为迁移改字节。
+ 
+@@ -10,7 +12,7 @@
+ 
+ 新增[仓库复现入口](../check/reproduce_batch51_ths.py)固定系数与verifier身份，将输出写入本unit外的新目录，保持断言与精确Q(sqrt5)运算。root已执行成功；完整结果嵌入source。raw replay中的历史阅读文字不冒称本次阅读，复现也不新增数学票。
+ 
+-本批保留746个旧非导航对象，新增23文件及三导航，共26变更；拟发布773blob/6目录共779项。其他13个unit与root/research共享对象只读，发布使用实际最新父树和非强制预期父提交更新，成功后逐字读回全部变更。一般场、质量产品、原实际平均、moving第四张量及原完整三维问题均继续OPEN。
++本批保留746个旧非导航对象，新增27文件及三导航，共30变更；拟发布776blob/6目录共782项。其他13个unit与root/research共享对象只读，发布使用实际最新父树和非强制预期父提交更新，成功后逐字读回全部变更。一般场、质量产品、原实际平均、moving第四张量及原完整三维问题均继续OPEN。
+ 
+ ## 第五十批来源与采用边界（2026-10-12）
+ 

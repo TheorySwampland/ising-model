@@ -4,6 +4,17 @@
 
 ## Result
 
+### 第五十一批：较小B/g标记的theta切片精确证书（2026-10-12）
+
+v2修正发布树计数，保留[首版采用意见](work/review-batch-51.md)与[另版diff](input/batch51-revision-v2.diff)；数学包及原一张完整独审不变。
+
+[报告](output/batch-51-v2.md) · [采用核对](work/review-batch-51-v2.md) · [来源](input/batch51-source-v2.json)。原三维非高斯共形全题仍 OPEN。
+
+- [THS正文](work/theta-uniform-slice-hitting-curvature.md)：固定九点图、J0=asinh(1/2)、根0/更新8，环上八场共同取任意有限H，更新场取任意有限s。333个原常数/路径命中曲率严格正，覆盖重复源。
+- 原B条目与固定D的完整有序Gram属于非负正锥；不改原source、q或F，不假设删除PSD。没有产品闭包、任意独立场或原实际Pi0平均结论。
+- [完整系数证书](input/batch51-ths-certificate.json)使用Y=4sinh²H≥0的113个正整数对多项式。精确不同算法重建333×33个系数位置、1581对存储整数；浮点诊断不作证明。
+- [完整独审](work/review-theta-uniform-slice-hitting-curvature.md)一张，[主要作者全文接收](work/theta-uniform-slice-hitting-curvature-author-acceptance.md)已完成；root属已披露共同作者。[复现程序](check/reproduce_batch51_ths.py)只读仓库冻结输入，成功记录见source。
+
 ### 第五十批：九点图否定全标记曲率的普适推广（2026-10-12）
 
 [报告](output/batch-50.md) · [报告核对](work/review-batch-50.md) · [来源](input/batch50-source.json) · [第49批收据](input/batch49-publication-receipt.json)。原三维非高斯共形全题仍 OPEN。

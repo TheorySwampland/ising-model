@@ -1,0 +1,106 @@
+{
+  "status": "Floating-point diagnostics only; no finite theorem or actual-average sign is proved.",
+  "graph": {
+    "vertices": 9,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        4,
+        8
+      ]
+    ],
+    "coupling": 0.48121182505960347,
+    "root": 0
+  },
+  "source_channels": "Every original endpoint x with fixed root a, repeated endpoint retained",
+  "field_count": 258,
+  "path_count": 36,
+  "deletion_formula_max_float_error": 1.6044906222423658e-15,
+  "positive_current_vs_subtractive_recursion_max_error": 6.750155989720952e-14,
+  "minimum": {
+    "hitting": {
+      "family": "hitting",
+      "case": "random_5.0_29",
+      "field": [
+        -10.138179295430502,
+        -8.191482085043924,
+        -3.893339659889365,
+        5.783247856024019,
+        -8.033802019825318,
+        -2.142514199593834,
+        4.80406768233144,
+        -6.040806609507578,
+        1.1461751885862161
+      ],
+      "update": 2,
+      "source_endpoint": 7,
+      "root": 0,
+      "mark": "constant",
+      "relative_curvature": -1.953992951874299e-14,
+      "unnormalized_curvature": -3.860339971424759e-35,
+      "unsigned_sum": 1.975616118636387e-21,
+      "diagnostic_only": true
+    },
+    "B_entry": {
+      "family": "B_entry",
+      "case": "random_5.0_29",
+      "field": [
+        -10.138179295430502,
+        -8.191482085043924,
+        -3.893339659889365,
+        5.783247856024019,
+        -8.033802019825318,
+        -2.142514199593834,
+        4.80406768233144,
+        -6.040806609507578,
+        1.1461751885862161
+      ],
+      "update": 2,
+      "source_endpoint": 7,
+      "root": 0,
+      "mark": [
+        4,
+        7
+      ],
+      "relative_curvature": -1.964844843669855e-14,
+      "unnormalized_curvature": -7.533517241499545e-36,
+      "unsigned_sum": 3.8341537581302126e-22,
+      "diagnostic_only": true
+    }
+  }
+}

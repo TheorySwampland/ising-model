@@ -1,0 +1,172 @@
+{
+  "status": "Author-side conditional exact audit only; no independent-review adoption vote.",
+  "original_problem": "OPEN",
+  "adoption_votes": 0,
+  "certificate_source_sha256": "0b5d30a9eeb6b078470069ec3e108cdadd7d8f5081e81f76ac03eff97789dc2c",
+  "certificate_file_programmatically_read_lines": [
+    1,
+    10380
+  ],
+  "verification_method": [
+    "Normalized spin sums reconstructed by positive-spin bit masks and rational Q(sqrt(5)) exponentiation.",
+    "Raw connected two-current weights reconstructed by exact induced-domain convolution inversion; no author code imported.",
+    "Every supplied F expanded through X^(16-k) (X-1)^(2k), independent of reciprocal-basis recurrence."
+  ],
+  "partition_scale": 1024,
+  "current_scale_after_stripping_source_sqrt5": 262144,
+  "curvature_polynomial_scale": "2^58 / sqrt(5)^epsilon(x)",
+  "source_parities": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "checked_channel_mark_identities": 333,
+  "checked_certificate_count": 113,
+  "checked_coefficient_pair_count": 1581,
+  "minimum_positive_primitive_constant_coefficient": 1202111550,
+  "certificate_degree_counts": {
+    "10": 1,
+    "11": 7,
+    "12": 28,
+    "13": 39,
+    "14": 32,
+    "15": 6
+  },
+  "all_coefficients_have_nonnegative_integer_parts": true,
+  "all_primitive_constant_coefficients_strictly_positive": true,
+  "all_contents_positive": true,
+  "channel_coverage": "9 sources x (1 constant + 36 unordered tree-path marks including 8 singletons)",
+  "zero_powers_for_all_333": [
+    0,
+    32
+  ],
+  "positive_current_coefficients_per_source": [
+    94,
+    62,
+    46,
+    46,
+    62,
+    46,
+    46,
+    62,
+    65
+  ],
+  "content_counts": {
+    "8388608": 129,
+    "41943040": 172,
+    "209715200": 32
+  },
+  "reconstructed_polynomial_sha256": "94de1d1e1aa1f95cfbcef7c2cdbd75c853394c24f3045198ea423c7af33d03f5",
+  "scope": "Only this graph, J0, root 0, update 8, equal H on vertices 0..7, all finite real H and h8, constant/path-hit marks and fixed nonnegative linear combinations.",
+  "proof_class": "Finite exact computer-assisted certificate with analytic normalization and positivity reduction; not a fully hand-analytic proof.",
+  "resolved_documentation_gaps": [
+    "The added manuscript THS7-9 defines L and its exact conversion to original normalized curvature.",
+    "The author added p0=p32=0 explicitly at revised algebra.py lines 87-89 and explained the root factor after THS15; all 333 direct expansions independently pass.",
+    "Final manuscript lines 59, 67, 75, 76 correct forest connected-component wording and product typography; lines 96-110 explicitly restore Q, R, G and deleted-mean definitions."
+  ],
+  "rendered_read_ledger": [
+    {
+      "file": "theta_uniform_hitting_algebra.py",
+      "revision": "initial 257 lines",
+      "ranges": [
+        [
+          1,
+          257
+        ]
+      ]
+    },
+    {
+      "file": "theta_uniform_hitting_algebra.py",
+      "revision": "after explicit endpoint assertion; 260 lines",
+      "ranges": [
+        [
+          80,
+          101
+        ]
+      ]
+    },
+    {
+      "file": "theta_hitting_probe.py",
+      "ranges": [
+        [
+          1,
+          211
+        ]
+      ]
+    },
+    {
+      "file": "actual_average_research/marked-current-coordinate-concavity.md",
+      "ranges": [
+        [
+          20,
+          112
+        ]
+      ]
+    },
+    {
+      "file": "actual_average_research/theta-marked-curvature-obstruction.md",
+      "ranges": [
+        [
+          1,
+          116
+        ],
+        [
+          201,
+          251
+        ]
+      ]
+    },
+    {
+      "file": "theta-uniform-slice-hitting-curvature.md",
+      "revision": "initial 335 lines",
+      "ranges": [
+        [
+          1,
+          335
+        ]
+      ]
+    },
+    {
+      "file": "theta-uniform-slice-hitting-curvature.md",
+      "revision": "final checked 342 LF lines",
+      "ranges": [
+        [
+          43,
+          122
+        ],
+        [
+          215,
+          245
+        ],
+        [
+          299,
+          342
+        ]
+      ]
+    },
+    {
+      "file": "theta_uniform_hitting_certificate.json",
+      "ranges": [
+        [
+          1,
+          72
+        ],
+        [
+          138,
+          199
+        ]
+      ],
+      "note": "The initial whole-file display was truncated. Full parsing and exact verification cover lines 1-10380; no claim that a person read every coefficient digit."
+    }
+  ],
+  "remaining_scope_boundaries": [
+    "A general-field, all-update, all-root, arbitrary-mark, product-mark, or actual-output-average conclusion is not covered."
+  ],
+  "audit_self_correction": "An initial audit assertion incorrectly expected p1=p31=0 from a representative degree-14 certificate. That assertion was removed: the complete family includes degree-15 F, hence may have nonzero p1=p31. The required and proven endpoint vanishing is p0=p32=0."
+}
