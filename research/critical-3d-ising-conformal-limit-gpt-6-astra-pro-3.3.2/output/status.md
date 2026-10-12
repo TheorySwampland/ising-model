@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 112 status — sixth response for the original complete loss
+
+**Original proposition: OPEN.** [DL](../work/sixth-cumulant-complete-deletion-loss-budget.md), its [complete independent v3 review and actual author acceptance](../work/review-sixth-cumulant-complete-deletion-loss-budget.md), and the [batch112 report](batch112-report.md) are adopted. The original fixed-pair identity is kappa_6=G E[12 Delta^2+2(K-K_hole)]. The same-profile contraction gives a joint O(delta^(3/2)) square/deficit budget; it is not the original susceptibility prior.
+
+At the unchanged admissible beta_R(s), C_R and lambda_R, the actual finite row of mass chi/lambda satisfies S6=12 nu(r^2)+4 nu(k). Its exact variance and a conditional Cantelli conversion are paid. The required relative-variance and D sqrt(C_R) tail control, inverse-loss upper estimate, positive Binder floor and full conformal target remain open. The repeated-root specialization is credited to SB. [Batch111](https://github.com/ACACIA0047/ising-model/commit/c233313bef7baded9e03d888087008d5cdd4dbed) is published and verified, with its first-mean bridge unchanged.
+
 ## Batch 111 status — uniform width comparison and same-width original-root means
 
 **Original proposition: OPEN.** [DG](../work/dss-positivity-and-uniform-gaussian-width-comparison.md), its [complete independent v2 review and actual author acceptance](../work/review-dss-positivity-and-uniform-gaussian-width-comparison.md), and the [batch111 report](batch111-report.md) are adopted. For all actual 0<beta<beta_c, R>0 and alpha>=1, A_union(R/alpha)>=c_3(alpha)A_union(R), with c_3(alpha)=1/[e^3(2+alpha sqrt(2pi))^6]. The proof uses named DSS covariance domination, finite curvature, absolute chi passage, exact anchored symmetry, a difference-set lemma and full Gaussian boxes.

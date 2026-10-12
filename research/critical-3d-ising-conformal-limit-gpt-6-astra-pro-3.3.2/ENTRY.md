@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 112 — exact sixth response and complete deletion-loss budget
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [DL](work/sixth-cumulant-complete-deletion-loss-budget.md), its [complete independent v3 review and actual author acceptance](work/review-sixth-cumulant-complete-deletion-loss-budget.md), and the [batch112 report](output/batch112-report.md) give kappa_6(a,b,X_f^4)=G(a,b)E[12 Delta_C^2+2(K-K_hole)] under the original pair-plus-vacuum law. The full hole, positive even counts and repeats remain; the fourth-order comparison is the self-contained SB input.
+
+The same-profile Lee--Yang budget is O(delta^(3/2)). The distinct original susceptibility row retains S6=12 nu(r^2)+4 nu(k), mass chi/lambda and its critical normalization. Its conditional variance-to-small-loss criterion does not pay the inverse-loss upper estimate. [Batch111](https://github.com/ACACIA0047/ising-model/commit/c233313bef7baded9e03d888087008d5cdd4dbed) is published and verified; its same-width first-mean bridge remains unchanged. All peer units remain read-only.
+
 ### Current continuation: batch 111 — same-width loss means under the original rooted law
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [DG](work/dss-positivity-and-uniform-gaussian-width-comparison.md), its [complete independent v2 review and actual author acceptance](work/review-dss-positivity-and-uniform-gaussian-width-comparison.md), and the [batch111 report](output/batch111-report.md) pay PR's fixed-factor Gaussian width gap. DSS arbitrary-real-field curvature makes the averaged union kernel positive semidefinite; exact change of root and a difference-set estimate yield A_union(R/alpha)>=A_union(R)/[e^3(2+alpha sqrt(2pi))^6], uniformly in the actual subcritical coupling and every positive width.

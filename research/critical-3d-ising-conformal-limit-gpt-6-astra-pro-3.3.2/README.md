@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 111 — uniform Gaussian widths and original-root same-width means
+## Latest research batch: 112 — sixth-cumulant complete-deletion budget
+
+The [batch112 report](output/batch112-report.md) adopts [DL](work/sixth-cumulant-complete-deletion-loss-budget.md), with its [complete independent v3 review, exact corrections and actual author acceptance](work/review-sixth-cumulant-complete-deletion-loss-budget.md). Four field derivatives of the actual full-hole covariance ratio give a positive budget containing twelve times the squared variance loss and twice the removed fourth deficit. Fixed-source infinite passage includes each critical full Gaussian without introducing a critical susceptibility row.
+
+The same-profile O(delta^(3/2)) bound and the original chi-row identity have explicitly different priors. The latter retains its exact mass and gives a conditional variance criterion; a usable small-loss bound and inverse-loss upper estimate remain unpaid. The full original conformal-limit goal stays OPEN. [Batch111](https://github.com/ACACIA0047/ising-model/commit/c233313bef7baded9e03d888087008d5cdd4dbed) is published and verified. Other units remain read-only.
+
+## Previous research batch: 111 — uniform Gaussian widths and original-root same-width means
 
 The [batch111 report](output/batch111-report.md) adopts [DG](work/dss-positivity-and-uniform-gaussian-width-comparison.md) with its [complete independent v2 review and actual author acceptance](work/review-dss-positivity-and-uniform-gaussian-width-comparison.md). The averaged union kernel has DSS-derived matrix positivity and exact change-of-root symmetry. A finite-set difference bound and full Gaussian box sum pay PR's fixed-factor width cost uniformly in beta and scale. Native and bare consequently retain a universal positive fraction of the union mean at the same Gaussian width and under the original susceptibility row.
 
