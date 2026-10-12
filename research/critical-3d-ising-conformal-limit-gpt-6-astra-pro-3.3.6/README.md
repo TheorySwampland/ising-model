@@ -8,6 +8,20 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-ninth batch](output/batch-29.md) proves articulation closure of the full native coefficient property, a strict selected coefficient on a shared-edge theta graph, an exact sixteen-endpoint equivalent for arbitrary cycles with the all-upper sign paid, and a literal full-probe/pool L2 gap whose independent-noise part is response-orthogonal. All four complete manuscripts have separate full nonauthor PASS reviews and actual author acceptances. The original proposition remains **OPEN**.
+
+[BG1–30](work/batch29-articulation-native-baseline.md) extend the arbitrary-exterior free-core baseline to every finite cactus built from nonnegative-strength bridges and individually uniform squares. The fixed critical-core loss consequence retains the GS full conditional-state premise. Shared-edge and dense cubic cores are outside this graph class. [Complete review](msg/batch29-review-articulation.md).
+
+[TH1–19](work/batch29-theta-cross-coefficient.md) prove a strictly positive specified cross coefficient on two uniform squares sharing an edge, including the original moments, native levels and complete collision-probability decomposition. One positive coefficient does not settle the whole theta exterior sum. [Complete review](msg/batch29-review-theta.md).
+
+[GC1–32](work/batch29-general-cycle-coefficient-reduction.md) pay the root-boundary character class on all finite inhomogeneous cycles. The unrestricted property is exactly equivalent to sixteen explicit endpoint signs, with a quantitative finite positive-coupling realization. The all-upper sign is proved; the other fifteen remain jointly open in this frozen body. [Complete review](msg/batch29-review-general-cycle.md).
+
+[PN1–18](work/batch29-selected-pool-noise-gap.md) keep the same actual selected physical law and observer. Every literal full-probe approximation from the pool has a positive ordinary-L2 gap under the stated mass/strength premises. Exterior Gaussian noise is exactly orthogonal to the response score, so the separate conditional-mean residual remains the transfer obligation. [Complete review](msg/batch29-review-selected-pool.md).
+
+The [intake](input/batch29-intake.md), [formation](input/batch29-review-and-formation.json), [exact source bodies](input/batch29-source-bodies.json), [four bounded peer reports](input/batch29-peer-intake-sources.json) and [verified B28 receipt](msg/publication-batch28.json) retain sources, actual reading depth and every original completion gap. No other unit or older proof is changed.
+
+### Retained twenty-eighth-batch interface
+
 The [twenty-eighth batch](output/batch-28.md) proves open-pin association for the actual ordinary blue law, arbitrary-exterior comparison above the free uniform-square baseline, and an explicit growing-range ordinary-L2 plane projection bound. All three complete manuscripts have separate full nonauthor PASS reviews and accepted author responses. The original proposition remains **OPEN**.
 
 [WB1–23](work/batch28-ordinary-blue-open-pin-association.md) prove association in the q-increasing/t-decreasing mixed order with compatible membership and open-edge pins, including the actual critical bounded-cylinder passage. The constrained domain posterior, conditional FK kernels and finite normalizers are proved explicitly. Closed-edge pins and physical exterior-coupling order remain separate. [Complete review](msg/batch28-review-blue-association.md).

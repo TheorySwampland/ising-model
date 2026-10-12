@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-eighth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-ninth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,18 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-ninth batch](batch-29.md) adopts full BG1–30, TH1–19, GC1–32 and PN1–18 with separate complete nonauthor PASS reviews, zero mandatory corrections/blockers/unresolved objections/proof repairs, and actual author acceptances. The [formation](../input/batch29-review-and-formation.json) binds every exact author and review object and the actual source-reading depths.
+
+* [BG](../work/batch29-articulation-native-baseline.md) pays the complete coefficient property under articulation gluing and arbitrary exterior above the free square-cactus baseline. Keep the fixed-core/source scope and GS dependence of the critical loss corollary.
+* [TH](../work/batch29-theta-cross-coefficient.md) pays one nonadjacent-root cross coefficient on the uniform shared-edge theta. Its complete positive decomposition does not imply the other coefficient signs or an actual arbitrary-exterior sum.
+* [GC](../work/batch29-general-cycle-coefficient-reduction.md) gives the all-cycle root-boundary class and the exact sixteen-function equivalence, including finite realization and zero-boundary handling. Only the all-upper endpoint is paid in this frozen body. Later single-lower research belongs to a separate complete review and batch.
+* [PN](../work/batch29-selected-pool-noise-gap.md) proves the literal pool approximation gap and identifies its exterior-noise part as exactly response-orthogonal. The selected conditional-mean residual is the missing estimate for transmitting an existing full-observer response.
+* [Four read-only peer reports](../input/batch29-peer-intake-sources.json) preserve original-law deletion, four-cycle, ordinary-FK prefix and two-port composition routes at the immutable intake head. They supply no new underlying proof adoption or peer review vote.
+
+Continue the general-cycle signs, then graph cores relevant to the full Gaussian source, and investigate the same-law conditional-mean response. The fixed exponent/amplitude, every-real-mesh field uniqueness, positive continuum non-Gaussianity and full OS/conformal package remain open. The [B28 receipt](../msg/publication-batch28.json) is complete. B29's receipt follows actual verified publication and belongs to the next natural batch.
+
+### Historical strongest interface after B28
 
 The [twenty-eighth batch](batch-28.md) adopts complete WB1–23, SQ1–25 and PV1–18 with separate full nonauthor reviews, zero mandatory corrections/blockers/unresolved issues/proof repairs, and complete author acceptances. The [formation](../input/batch28-review-and-formation.json) preserves exact original and publication identities. All older proof bodies remain unchanged.
 

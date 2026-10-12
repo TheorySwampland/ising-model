@@ -8,6 +8,10 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Articulation closure and square-cactus exterior baseline | Full even-even native coefficient property closes under single-vertex gluing. Any finite bridge/uniform-square cactus supports arbitrary exterior attachments and a fixed critical loss corollary; the latter keeps GS. Dense cores and intermediate-exterior order are unpaid. | [BG1–30](../work/batch29-articulation-native-baseline.md), [complete review](../msg/batch29-review-articulation.md) |
+| One strict shared-edge theta coefficient | Exact positive rational lower bound and full original-marginal collision decomposition for the stated uniform six-vertex core, roots and character pair. All other coefficients and the complete exterior multiplier sum remain open. | [TH1–19](../work/batch29-theta-cross-coefficient.md), [complete review](../msg/batch29-review-theta.md) |
+| General-cycle character class and exact endpoint equivalence | All root-boundary characters on inhomogeneous finite cycles; unrestricted positivity iff sixteen explicit endpoint functions are nonnegative, with quantitative finite realizations. The all-upper sign is paid and fifteen signs remain jointly open. | [GC1–32](../work/batch29-general-cycle-coefficient-reduction.md), [complete review](../msg/batch29-review-general-cycle.md) |
+| Same-selected-law full-probe approximation and response split | Positive literal pool L2 error under the stated mass/strength premises; exact exterior-noise score orthogonality and conditional-mean transfer residual. No positive pool signal or universal alternative-test obstruction follows. | [PN1–18](../work/batch29-selected-pool-noise-gap.md), [complete review](../msg/batch29-review-selected-pool.md) |
 | Actual ordinary blue open-pin association | Joint association in the q-increasing/t-decreasing mixed order under compatible membership/open-edge pins; fixed-law added-pin order and actual critical bounded-cylinder passage. No closed-edge or physical-coupling comparison. | [WB1–23](../work/batch28-ordinary-blue-open-pin-association.md), [complete review](../msg/batch28-review-blue-association.md) |
 | Arbitrary exterior above the free uniform square | All four terminal attachments, true squared exterior multiplier, all 64 even-even tests; \(EF_S\ge C_{S,J}^{\mathrm f}/2\) for nonnegative sources. General cyclic/cubic/growing supports and intermediate-exterior monotonicity unpaid. | [SQ1–25](../work/batch28-square-exterior-baseline.md), [complete review](../msg/batch28-review-square-exterior.md) |
 | Range-tracked mixed-degree plane projection | Explicit \(\Gamma_\beta(r)\) with common mesh threshold; slowly growing ranges under the declared one-bump and target-power premises. Exact ordinary-L2 projection/residual identity; full predictor and same-OS-norm virial approximation unpaid. | [PV1–18](../work/batch28-range-tracked-plane-projection.md), [complete review](../msg/batch28-review-plane-projection.md) |
@@ -127,7 +131,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 28
+## Next estimate after batch 29
+
+Continue the remaining general-cycle endpoint signs and the shared-edge/dense-core coefficient comparison. Keep the same-law selected conditional-mean residual separate from the response-orthogonal Gaussian noise. New peer deletion/composition reports are routes for full source adoption, not automatic changes to the probability law. The positive continuum amount, full-mesh field and conformal package remain open. [B29 report](batch-29.md), [intake](../input/batch29-intake.md), [formation](../input/batch29-review-and-formation.json).
+
+### Historical next estimate after batch 28
 
 The finite-exterior coefficient comparison is paid for a uniform square with all four attachments. Next investigate closure under articulation and the remaining nonadjacent cycle coefficients, then the genuine large cubic core. The actual Gaussian half-Binder still lacks a positive continuum amount. The selected positive full-observer signal reported by the unsuffixed unit must remain on its same physical selection family when testing the stopped-pool observation gap. PV supplies a local ordinary projection, not OS40. [B28 report](batch-28.md), [exact intake](../input/batch28-intake.md), [peer routes](../input/batch28-peer-routing.json).
 
