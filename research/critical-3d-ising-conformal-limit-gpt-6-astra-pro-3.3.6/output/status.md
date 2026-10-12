@@ -8,6 +8,10 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Direct zero-field actual-domain observation | \(0\le\delta_R-\delta_{R,L}\le\min\{1,16b[1+\log(1/b)]\}\), with full original Gaussian normalization, native free-2βc loss and the zero endpoint. No subGaussian variance-residual assumption or field-error differentiation. | [ZR1–22](../work/batch27-zero-field-finite-domain-capture.md), [complete review](../msg/batch27-review-zero-field-reveal.md) |
+| Explicit zero-field relative capture | Errors \(32q_R\) or \(48q_R/\ell_R=o(q_R)\), with \(\log(2+L)\le KR^8\log^6(2+R)\) or \(KR^8\log^8(2+R)\). MR gives relative recovery on all real scales; actual conditional values retain the exterior and the deficit may vanish. | [ZR23–31](../work/batch27-zero-field-finite-domain-capture.md), [B27 precision table](batch-27.md) |
+| Original free-box versus native-domain separation | Older BC/SF/MR/Wick already give polynomial original-coupling free-box moment/Binder approximation. A common-envelope spin coupling gives the stated zero-field local-TV bound; it does not order the annealed random-domain 2βc loss. Centered-mixture interpretation retained. | [OB1–21](../work/batch27-old-bridge-audit.md), [complete review](../msg/batch27-review-old-bridge.md) |
+| Actual forest and two-terminal cycle comparison | For induced forest supports, exterior ferromagnetic extensions increase the actual mean native variance and give \(EF_S\ge C_{S,J}^{\mathrm f}/2\). The same holds for a uniform four-cycle with only the specified opposite terminal attachments. General cycles, cubic/Gaussian supports and positive fields remain open. | [AD1–27](../work/batch27-forest-and-two-terminal-cycle-comparison.md), [complete review](../msg/batch27-review-actual-domain.md) |
 | Actual ordinary-blue quantitative tail | The stationary critical free two-replica blue marginal satisfies \(\theta_R\le C_\beta/\sqrt{\log(2+R)}\), with surface-union multi-root control and the explicit BT13 outer radius. Global branches, fixed-gate surgery, the ordinary diagonal and all-rest finite energy are paid. No strong FKG, ergodicity or moderate-radius claim. | [BT1–15](../work/batch26-ordinary-blue-logarithmic-tail.md), [complete nonauthor review](../msg/batch26-review-blue-tail.md) |
 | Entropy improvement of the actual reveal error | The original Gaussian-source residual satisfies \(4(A-A_L)/C^{3/2}\le8b\sqrt{\log(3/(4b^2))}\), with actual weighted-event cost \(\omega(p)\) and an unconditional sub-Gaussian reveal residual. Both integrated reciprocal-certificate errors retain the original normalizer. | [EG1–28](../work/batch26-entropy-spatial-reveal.md), [complete nonauthor review](../msg/batch26-review-entropy-reveal.md) |
 | Explicit radius for relative observation recovery | BT13 substituted into EG25–27 gives a specified finite radius with grid error \(O(q_R^{5/4}\sqrt{\log(1/q_R)})=o(q_R)\). FC/MR yield relative recovery of the actual deficit. The radius may be enormous, observation values remain infinite-state conditional expectations, and no positive amplitude follows. | [B26 combined estimate](batch-26.md), [formation and exact source scopes](../input/batch26-intake.md) |
@@ -120,7 +124,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 24
+## Next estimate after batch 27
+
+The direct zero-field observation error is now paid at an explicit radius, separately from the older polynomial original-spin free-box approximation. The next missing amount is a positive original-scale opposite covariance, or a quantitative response that supplies it. General cyclic exterior comparison could improve the native boundary-loss payment; the forest and two-terminal square do not cover the growing cubic source. The new plane-observable inputs must still be connected to an actual virial construction. [B27 report](batch-27.md), [exact intake](../input/batch27-intake.md), [peer routes](../input/batch27-peer-routing.json).
+
+### Historical next estimate after batch 24
 
 The [twenty-fourth batch](batch-24.md) pays the actual positive-field conditional q law and a complete positive observation representation of the susceptibility response. Its explicit diagonal contribution integrates to at most h and does not supply the original shrinking-window budget. The remaining magnetic task is a sufficient aggregate off-diagonal or reveal estimate at those moving parameters.
 

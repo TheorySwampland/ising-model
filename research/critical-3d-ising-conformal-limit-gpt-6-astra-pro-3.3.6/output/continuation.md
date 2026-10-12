@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-sixth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-seventh mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,17 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-seventh batch](batch-27.md) adopts complete ZR1–31, OB1–21 and AD1–27 with their separate full nonauthor reviews and author acceptances. The [formation](../input/batch27-review-and-formation.json) and [intake](../input/batch27-intake.md) bind the exact bytes and source scopes. All older proof bodies remain unchanged.
+
+* [ZR](../work/batch27-zero-field-finite-domain-capture.md) supplies a direct zero-field entropy error for the finite observation of the actual ordinary disagreement domain. With \(\ell_R=1+\log(1/q_R)\), the explicit two choices give \(32q_R\) and \(48q_R/\ell_R\) errors and costs \(\log(2+L)\le KR^8\log^6(2+R)\) and \(KR^8\log^8(2+R)\). Both recover \(\delta_R\) relatively by MR on all real scales. Keep the half-Binder convention, actual exterior conditional means and zero-safe entropy branch. No positive amount is paid.
+* [OB](../work/batch27-old-bridge-audit.md) shows what the old original-spin free-box comparison already pays: polynomial-radius variance and moment/Binder retention, and a common-coupling local-TV corollary at zero field. Averages of centered conditional variances equal centered-mixture variances, but Binder diagnostics remain distinct. Do not use original βc reflection/IR inside an arbitrary native 2βc retained graph.
+* [AD](../work/batch27-forest-and-two-terminal-cycle-comparison.md) proves actual exterior monotonicity on induced forests and on the uniform four-cycle with the stated opposite two-terminal exterior. Its loss corollary keeps fixed forest support and GS's already paid complete conditional law. Both opposite-pair cycle compensations are verified. The general cyclic and positive-field comparisons remain open.
+* [P332/P338/P333 routes](../input/batch27-peer-routing.json) retain exact read-only source records. P333 shares the ordinary zero-field membership law but controls the symmetric variance; P338 response stopping keeps its unknown initial relative loss; P332's box theorem retains its actual-volume modulus. These routes do not pay the opposite covariance or create new peer review votes.
+
+Continue the actual cyclic comparison and a positive lower reveal amount. Separately test whether the new fixed-range plane bounds can reach an actual virial approximation; do not infer such an observable merely from a basis estimate. Unreviewed blue-association and general-cycle scratch work is not an accepted input. The [B26 publication receipt](../msg/publication-batch26.json) is complete; the next remote receipt is created after actual B27 publication and included with a subsequent natural batch.
+
+### Historical strongest interface after B26
 
 The [twenty-sixth batch](batch-26.md) adopts the complete BT1–15, EG1–28 and SF1–7 texts, each with a separate full nonauthor PASS review. It continues verified B25 and leaves all earlier mathematical bodies unchanged.
 

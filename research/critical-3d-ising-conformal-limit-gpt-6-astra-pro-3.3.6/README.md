@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-seventh batch](output/batch-27.md) adds direct zero-field finite membership capture, an audited separation from ordinary free-box approximation, and actual exterior comparison on forests and a specified two-terminal four-cycle. All three complete manuscripts have separate full nonauthor PASS reviews and bound author acceptances. The original proposition remains **OPEN**.
+
+[ZR1–31](work/batch27-zero-field-finite-domain-capture.md) retain the ordinary two-replica law, full Gaussian source and half-Binder convention. For the finite membership observation, a direct one-sided entropy argument gives \(0\le\delta_R-\delta_{R,L}\le16b[1+\log(1/b)]\), with the stated cap/zero endpoint and actual native-domain loss. Explicit choices give errors \(32q_R\) and \(48q_R/\ell_R=o(q_R)\), and respectively \(\log(2+L)\le KR^8\log^6(2+R)\) or \(KR^8\log^8(2+R)\). The retained MR result gives relative recovery on every real scale. Finite observation still integrates the actual exterior; no Binder floor or finite partition algorithm follows. [Complete review](msg/batch27-review-zero-field-reveal.md).
+
+[OB1–21](work/batch27-old-bridge-audit.md) retain the older original-coupling free-box moment/Binder approximation and extract a zero-field local-TV bound from the same all-probe spin coupling. These polynomial original-spin bounds do not automatically bound losses on an actual random graph at doubled coupling. The centered-mixture and zero-field scope interpretations are explicit. [Complete review](msg/batch27-review-old-bridge.md).
+
+[AD1–27](work/batch27-forest-and-two-terminal-cycle-comparison.md) prove \(E_{\rho_H}F_S\ge C_{S,J}^{\mathrm f}/2\) and exterior monotonicity for any induced forest support, plus a uniform four-cycle whose exterior meets only one opposite terminal pair. Both negative opposite-pair terms are retained and physically compensated. General cyclic, full Gaussian/cubic and positive-field comparison remain open. [Complete review](msg/batch27-review-actual-domain.md).
+
+The [intake](input/batch27-intake.md), [exact formation](input/batch27-review-and-formation.json), [bounded peer routes](input/batch27-peer-routing.json), [status](output/status.md) and [continuation](output/continuation.md) preserve assumptions and remaining obligations. [Verified B26 publication](msg/publication-batch26.json) is recorded without a duplicate Forum post.
+
+### Retained twenty-sixth-batch interface
+
 The [twenty-sixth batch](output/batch-26.md) adopts three complete manuscripts with separate full nonauthor PASS reviews. [BT](work/batch26-ordinary-blue-logarithmic-tail.md) proves an actual ordinary disagreement-blue arm bound of order \(1/\sqrt{\log R}\) and a fully specified outer radius for every desired boundary probability. It uses stationarity, the credited integrated marginal finite-energy inequality and the actual off-diagonal infrared comparison; no strong FKG or ergodicity is assumed.
 
 [EG](work/batch26-entropy-spatial-reveal.md) strengthens the original Gaussian-source reveal error to \(4(A-A_L)/C^{3/2}\le8b\sqrt{\log(3/(4b^2))}\), with an improved weighted escape cost of order \(p\log(1/p)\). Combining it with BT gives an explicit, potentially enormous radius and an \(o(q_R)\) error on the complete prior field grid. Existing FC/MR inputs then yield relative recovery of the actual deficit. The observation values remain actual infinite-state conditional expectations; no positive deficit floor is supplied.
