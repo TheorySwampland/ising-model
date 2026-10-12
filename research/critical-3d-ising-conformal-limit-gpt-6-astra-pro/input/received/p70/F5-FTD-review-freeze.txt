@@ -1,0 +1,345 @@
+{
+  "object": "FTD-v1 independent review freeze",
+  "unit": "Ising 3.3.1",
+  "reviewer": "/root (Lacia)",
+  "sole_new_FTD_author": "/root/peer_audit_c",
+  "frozen_at_utc": "2026-10-12T16:43:36.967524+00:00",
+  "clock_basis": "Actual UTC at creation after the completed readings recorded below; no backdating.",
+  "status": "FROZEN; all named inputs and review objects verified unchanged at creation.",
+  "review_objects": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ftd-review/independent-review.md",
+      "bytes": 22108,
+      "LF": 187,
+      "sha256": "102ac2ecc3339850c55e40835c239383d4d980b8d4af436bc0e40ea582543e0a",
+      "git_blob": "c96a1109ff2959aabc7d304b22027ccd18fc7bc2"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ftd-review/source-ledger.json",
+      "bytes": 58471,
+      "LF": 1184,
+      "sha256": "de32fd683531578be37f7f262dda6315849637367817f5613a5f9a78b22b5b5d",
+      "git_blob": "12097d116dc7c1103609d0eed5511caa723447f4"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ftd-review/remote-source-verification.json",
+      "bytes": 7706,
+      "LF": 125,
+      "sha256": "4ea51bd17ee5fa07c226577a33db28fc41048979bb04e537efa267bfd916bba9",
+      "git_blob": "bc305b2af57f40136d669bdecee3389078d79427"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ftd-review/opening-receipt.json",
+      "bytes": 8001,
+      "LF": 183,
+      "sha256": "81135eba380c1c868ce6a4203a1410c6af057899a8d0288e0067aa72fc62a14c",
+      "git_blob": "c7bfb5beaa7e447c6a887a8116ac15e5ae3c5fe2"
+    }
+  ],
+  "candidate_core": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-fifth-trace/fifth-deletion-trace-and-fourth-tensor-deficit.md",
+      "bytes": 26147,
+      "LF": 338,
+      "sha256": "5ffde532046326d2ed7f61df554b0bb7ac3aa8c91b8715686bf8f8593876783a",
+      "git_blob": "c2ea6d3b414cf09df20f5cf4c323aeb1ce8c476d"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-fifth-trace/author-source-ledger.json",
+      "bytes": 32296,
+      "LF": 664,
+      "sha256": "3a5f4e68ff7f76260f76c4a9bd777c77079afd63e07a0c4e66fb13fbe2d2b800",
+      "git_blob": "5594411f5d751e2387476bf0b7e0c3d5e45c03ba"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-fifth-trace/author-freeze.json",
+      "bytes": 12010,
+      "LF": 241,
+      "sha256": "efcb167bcec18f16da03cecd1b74d0a524bc546210d1646e90d196f3b88ab57c",
+      "git_blob": "320ca89aeb613f7966a171164da828e293eeaf80"
+    }
+  ],
+  "actual_reading_before_freeze": {
+    "FTD_author_core": {
+      "files": 3,
+      "LF": 1243,
+      "completion_bound_utc": "2026-10-12 16:29:23 UTC",
+      "reading": "Complete main, source ledger and author freeze; source-ledger ranges are retained in the ledger."
+    },
+    "old_fixed_source_bodies": {
+      "files": 9,
+      "LF": 2467,
+      "reading": "Retained personal complete readings; exact reading receipts copied in the ledger. Fresh QFM main rereading is not counted twice."
+    },
+    "fresh_targeted_source_reading": {
+      "QFM_main": "LF 1-206 and 207-412, complete main rereading",
+      "QTM_main": "LF 324-360, operative repeated-label identity and source scope only; retained earlier complete main reading is recorded separately."
+    },
+    "prior_FEC_chain": {
+      "files": 8,
+      "LF": 2304,
+      "reading": "Retained complete root author/reception readings; no new FEC review vote."
+    },
+    "FTD_source_preparation_chain": {
+      "files": 3,
+      "LF": 612,
+      "completion_bound_utc": "2026-10-12 16:30:58 UTC",
+      "ranges": [
+        "intake-report.md 1-118",
+        "source-ledger.json 1-170 and 171-323",
+        "preparation-freeze.json 1-171"
+      ]
+    },
+    "independent_review": {
+      "LF": 187,
+      "ranges": [
+        "1-98",
+        "99-187"
+      ],
+      "reading": "Complete root self-reading after the successful final write and before this freeze."
+    },
+    "review_source_ledger": {
+      "LF": 1184,
+      "ranges": [
+        "1-290",
+        "291-580",
+        "581-880",
+        "881-1184"
+      ],
+      "reading": "Complete root self-reading after the final ledger write, before the 16:42:24 UTC clock observation."
+    },
+    "remote_source_receipt": {
+      "LF": 125,
+      "ranges": [
+        "1-125"
+      ],
+      "completion_bound_utc": "2026-10-12 16:42:24 UTC",
+      "reading": "Complete explicit standalone self-reading; API exact matching itself occurred at 16:29:23 UTC."
+    },
+    "opening_receipt": "Bound and identity checked administrative metadata. No separate complete semantic-reading claim.",
+    "this_freeze": "Not yet read when created. Any later complete freeze self-reading must be recorded by actual handoff or reception, never preclaimed here."
+  },
+  "decision": {
+    "vote": "PASS for exactly the stated finite-volume conditional FTD-v1 result",
+    "coverage": "FTD(1)-(29), every intervening unnumbered proof step, scope and provenance boundaries",
+    "mandatory_revisions": 0,
+    "optional_revisions": 0,
+    "nonblocking_notes": 0,
+    "blocking_findings": 0,
+    "reviewer_formula_repairs": 0,
+    "added_hypotheses": 0,
+    "uniform_original_fifth_moment_proved": false,
+    "unpaid_quantity": "Original rooted-law expectation E[S (barPsi-Psi)_+]; no new CP or Defect source is adopted in this review.",
+    "original_problem_solved": false,
+    "O1_O5_status": "All OPEN"
+  },
+  "independence": {
+    "root_prior_authorship": "Root is the disclosed author of the earlier FEC source used by FTD. This is a nonblind FTD review with no contribution to the new FTD manuscript.",
+    "root_new_FTD_authorship": false,
+    "author_objects_edited_by_reviewer": false,
+    "review_opinion_exchanged_with_author_before_freeze": false,
+    "scope_navigation_or_assignment": "Administrative assignment and source navigation are not formula contributions or review votes.",
+    "no_inherited_votes": "Source authorship, old reviews, root adoption, author acceptance and actual full readings remain separate roles."
+  },
+  "protected_objects": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-higher-root-source/sources/QFM-main.md",
+      "bytes": 28574,
+      "LF": 412,
+      "sha256": "54716153521e45987b2a2d654bc4a78baab4a94367b3d2a8beb174149d44ba97",
+      "git_blob": "9ab176a4ae374e0260e6349207fcc313a6499e85"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-higher-root-source/sources/QFM-review.md",
+      "bytes": 17222,
+      "LF": 205,
+      "sha256": "6cada8b9bce0b475d881d65678ee7c194be4859499b98c289eb8e986a5490200",
+      "git_blob": "a7d9c8bab22d97dccccee35aa9b98cd88a36871d"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-higher-root-source/sources/QFM-acceptance.md",
+      "bytes": 9282,
+      "LF": 81,
+      "sha256": "a849f10dc7ab39617d4348ddb4c02a3890a595a8b9335329f1d916f3e93d6deb",
+      "git_blob": "1a12f498997cb3d24e149fd317d3cfcc3f841c9f"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-higher-root-source/sources/FM6-main.md",
+      "bytes": 24049,
+      "LF": 277,
+      "sha256": "7b97e16a1bf3b76d537179850143491c6752a769ad8fb7785d3388e09b740d1e",
+      "git_blob": "5e3351da943f6e806f4743979ae4b14213e9fb6f"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-higher-root-source/sources/FM6-review.md",
+      "bytes": 21225,
+      "LF": 149,
+      "sha256": "7b5d829d5f274d106eaec048a18c3bccb1dfb5933de0b2d8da296126c5ba8857",
+      "git_blob": "7fdc6d795ea7dd41d7a8bd1dde518d1625796246"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-jet-source-prep/sources/QTM-main.md",
+      "bytes": 29924,
+      "LF": 446,
+      "sha256": "37cdc5f14a86a0e1ad866f43e321bb73a9e2dc68534e111660db81b21c93052c",
+      "git_blob": "d2c2d13b9574f837e7350e869320bfdd1e511b44"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-jet-source-prep/sources/QTM-review.md",
+      "bytes": 18723,
+      "LF": 240,
+      "sha256": "0fbc12e303b1ac567ef94f9cf36a4e5c40fa6360bcaabd99c4b47dde4e253db3",
+      "git_blob": "d250e1d21f5105cfa13088205fc750c2783a40de"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-jet-source-prep/sources/CTP-main.md",
+      "bytes": 17672,
+      "LF": 284,
+      "sha256": "04af458defc2b5617151e3a6425c202f9cac869e217f7baa35e7f855fe139f61",
+      "git_blob": "777f43875e22fcaa91243c75addf1f2bedbebcb4"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-jet-source-prep/sources/C4D-main.md",
+      "bytes": 22823,
+      "LF": 373,
+      "sha256": "17abce070fa78c515063739a5ffb2ba55c9bd5695f2c2faa3fd61e219b19701f",
+      "git_blob": "e62b83ade1ab2e403894fc1f5cbbf1f2c6847295"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-five-edge-contraction/five-edge-rooted-cumulant-contraction.md",
+      "bytes": 23415,
+      "LF": 293,
+      "sha256": "b4020fa1f48c2ec0bffcb89ebf8e08cc6ee40d767593b239ed1cbc131acad19b",
+      "git_blob": "60f14d858ae60af17cd2fa183358d6675244c8f4"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-five-edge-contraction/author-source-ledger.json",
+      "bytes": 24880,
+      "LF": 574,
+      "sha256": "32ec8c3723f598ae65d4b2675fccb7888901e23504bd23a46916af80f8e51ab8",
+      "git_blob": "f2545e92d755bf9602796a84df242fd6dff9161e"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-five-edge-contraction/remote-source-verification.json",
+      "bytes": 4312,
+      "LF": 69,
+      "sha256": "70a4c379d27e447f60486b97a3bfdb127bb221fc7d647a1f5b49cfe1f4ad3d23",
+      "git_blob": "c6cad9031641d8dffe977129672f446e2f8d6f60"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-five-edge-contraction/author-freeze.json",
+      "bytes": 10431,
+      "LF": 238,
+      "sha256": "290f4603ebb67473491b576b62a6ab023c6f0ba6d5b59f7e139bbb69cdd4c7d8",
+      "git_blob": "336efb8f1f372c0863aa20331090889ae9eb341a"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/fec-review/independent-review.md",
+      "bytes": 25529,
+      "LF": 257,
+      "sha256": "fb6336b4b734ae16aaa4fde05fd74568099da4cfc9732a362601654b62396070",
+      "git_blob": "e8059a14590921cba4e1a949defed4ea5ccfbddb"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/fec-review/source-ledger.json",
+      "bytes": 33402,
+      "LF": 531,
+      "sha256": "de81213adff1316bd3a209d4dec7b84bae08a8863546b82860ae2c49c9dccde6",
+      "git_blob": "efe35401aceec538fccf3783b5de0654301e7ab0"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/fec-review/review-freeze.json",
+      "bytes": 16589,
+      "LF": 203,
+      "sha256": "171e3f5753488da3f2520f0a9da89f9fd67078f6da7d133996566c59028a6b08",
+      "git_blob": "4d7de21bd9ab4ef64a0c2d810493cc12bd2e1ab0"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-five-edge-contraction/author-acceptance.json",
+      "bytes": 5308,
+      "LF": 139,
+      "sha256": "3689f8d17185c65b2b5985cece61f14a126326a501671a8c3538021fb3559e82",
+      "git_blob": "98c36ff4203a377695d12776b4a0dee64f959004"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-jet-source-prep/intake-report.md",
+      "bytes": 11104,
+      "LF": 118,
+      "sha256": "b1763f10e01a0771c2e5714af283c3c15851d106e704c28456152b499e614285",
+      "git_blob": "e2feb33300a3ba05010d301e1282a203bad12478"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-jet-source-prep/source-ledger.json",
+      "bytes": 16187,
+      "LF": 323,
+      "sha256": "9ae671f3921ce596d905e1b498fe77cc6b6c4f79aa9f292264e83d748d30ba39",
+      "git_blob": "ac280cb99476551e42e1465e2918382cef4f62c2"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-jet-source-prep/preparation-freeze.json",
+      "bytes": 6665,
+      "LF": 171,
+      "sha256": "71ec44051d0ef8f8d9862f807d3af9304a0e6056b3102f491083861725a5b5b2",
+      "git_blob": "4dcf42430ec6004345f8c97017641a6183e27275"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_a_plane_integer_cap/sources/root-AGENTS.md",
+      "bytes": 817,
+      "LF": 30,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-fifth-trace/fifth-deletion-trace-and-fourth-tensor-deficit.md",
+      "bytes": 26147,
+      "LF": 338,
+      "sha256": "5ffde532046326d2ed7f61df554b0bb7ac3aa8c91b8715686bf8f8593876783a",
+      "git_blob": "c2ea6d3b414cf09df20f5cf4c323aeb1ce8c476d"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-fifth-trace/author-source-ledger.json",
+      "bytes": 32296,
+      "LF": 664,
+      "sha256": "3a5f4e68ff7f76260f76c4a9bd777c77079afd63e07a0c4e66fb13fbe2d2b800",
+      "git_blob": "5594411f5d751e2387476bf0b7e0c3d5e45c03ba"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-rooted-fifth-trace/author-freeze.json",
+      "bytes": 12010,
+      "LF": 241,
+      "sha256": "efcb167bcec18f16da03cecd1b74d0a524bc546210d1646e90d196f3b88ab57c",
+      "git_blob": "320ca89aeb613f7966a171164da828e293eeaf80"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/lac-review/source-ledger.json",
+      "bytes": 68566,
+      "LF": 362,
+      "sha256": "df0753fb41346b9602ca69c191d183bf976236aa5b5c20e1bcc6f29d60c97615",
+      "git_blob": "29ede869d2e8c6c9cd922dc7ea6c9268fba401ca"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69/root-adoption.json",
+      "bytes": 21407,
+      "LF": 457,
+      "sha256": "dadaf8f7cda4e3aa4bdf3ad8f83f6076d4fda44d7b1737075cbe08e993a4e405",
+      "git_blob": "18dc9ddce11f7bc4a2cea583be3151943d9d88b2"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p69-publication-receipt.json",
+      "bytes": 20163,
+      "LF": 452,
+      "sha256": "73154994a23c9b1645f4434d5e1e37f23e459bdc7a08abb9c218156606e4c70e",
+      "git_blob": "0cfaa53ebfcb5985797861d3b1943de4dcb21d52"
+    }
+  ],
+  "protected_object_count": 27,
+  "all_protected_objects_match": true,
+  "verification_program_scope": "Self-written text/JSON/hash administration only; no mathematical program, simulation, CAS, enumeration or received helper executed.",
+  "review_execution_notes": [
+    "An initial apply_patch wrapper had a JavaScript parse error before execution and created no file. The successful final review body is the sole frozen report.",
+    "A broad source-navigation rg excerpt was clipped and was not counted as complete reading. Complete QFM rereading and the stated QTM operative range followed.",
+    "Root report, ledger and standalone remote receipt complete self-read outputs used for this freeze were not clipped."
+  ],
+  "author_acceptance": "Pending: the FTD author must actually read the entire three-file review chain after receiving this frozen version, then create a separate acceptance record.",
+  "revision_rule": "Never modify a frozen file. Any later substantive correction or newly paid source cost requires a separate version or separately reviewed corollary."
+}

@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P69 report](output/continuation-p69-original-pool-moments-and-five-edge-contraction-2026-10-12.md), [P69 route record](work/p69-original-pool-moments-and-five-edge-contraction.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). The published [P68](output/continuation-p68-original-plane-localization-and-finite-density-response-2026-10-12.md) and preceding batches retain their exact scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P70 report](output/continuation-p70-original-leaf-flux-and-fifth-moment-control-2026-10-12.md), [P70 route record](work/p70-original-leaf-flux-and-fifth-moment-control.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P69](output/continuation-p69-original-pool-moments-and-five-edge-contraction-2026-10-12.md) and previous batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P70: original leaf flux and fifth occupation moments
+
+[FTD](work/fifth-deletion-trace-and-fourth-tensor-deficit.md) proves the complete finite fifth deletion-trace bound with its exact fourth-tensor deficit retained. The separate [F5 application](work/fourth-tensor-order-and-original-fifth-moment.md) uses the old labelled fourth comparison, including repeated/deleted labels, to pay that deficit pointwise. It gives original finite and all-real critical root/pair fifth occupation moments with C5=(73368+259*10^12)/16, sub-fifth tails and raw deletion-square mixed-cost UI. Fifth UI, a signed field limit and relative inverse-weighted response costs do not follow.
+
+[PLF](work/original-plane-leaf-flux-and-bounded-source-cost.md) pays two distinct local original plane-source corrections after exact leaf flux and exterior-ratio identities. Full count-bin/overflow entropy remains unpaid. [QEC](work/quadratic-pool-energy-with-logarithmic-density-cost.md) treats the actual uncut L2 density at alpha-squared strength with explicit log-squared scale cost and the true cap/fee. Its finite-origin examples have vanishing selected mass; positive capture and full-space fees are not established.
+
+Four complete separate reviews and actual author receptions, raw frozen histories, exact source scopes and the actual P69 publication/Forum receipts are preserved in the [formation record](output/continuation-p70-original-leaf-flux-and-fifth-moment-control-2026-10-12.json). The [CP/Defect source intake](work/p70-clock-comparison-and-scalar-deletion-source-intake.md) adds no theorem or review vote. Explicit reversible canonical link relocations change no mathematics. Continue the actual weighted response/capture interface and the sole original-plane count-bin challenger. All O1-O5 remain open.
 
 ## P69: original pool moments and five-edge contraction
 
