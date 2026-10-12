@@ -4,9 +4,88 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十一批在原临界态、原 Gaussian 探针和真实完整磁响应中建立直接四异源单流连接下界，并使全部六个源对距离超过增长的对数晶格半径。下界相对旧基准增长，但所选 witness 仍有趋零上界，尚未得到非消失四点振幅。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十二批在真正同一非负源的有限四电流实验中，建立任意无源内部二端口网络的精确替换、完整分量投影、交叠增量与割点 raw 余项加法。有效传输有正下界时，旧分区交互支付网络内部增长；路径细分有更强显式常数。一般 CO1 反向比较仍 OPEN，条件反例机制所需的实际网络族尚未找到。
 
-第二十批的全记录增长距离分离、第十九批的重复源剥离及额外 vacuum 连接成本、第十七批的路径增长和位置截取，以及更早的亏损比较与有限首零锥成果继续可用。原非高斯幅度、固定纯幂、全部实网格唯一场与全部实 Schwartz 混合矩极限、同一场完整 OS／聚类和 Möbius／SCT 协变保持 OPEN。
+第二十一批的原四异源增长距离接触下界、第二十批的全记录源分离、第十九批的重复源剥离及额外 vacuum 连接成本，以及更早的亏损与有限首零成果继续可用。新网络公式没有把原格点正源改成零，也没有取得不消失非高斯振幅。固定纯幂、全部实网格唯一场与全部实 Schwartz 混合矩、同一场完整 OS／聚类和 Möbius／SCT 协变保持 OPEN。
+
+## 第二十二批：二端口精确替换与同源重叠的真空成本
+
+**SOR1–SOR33 已完整指定非作者 PASS，实际原作者已全文接收。一般有限图 CO1 和原三维临界非高斯共形标度极限仍 OPEN。** 接续 [第二十一批](output/batch-21.md)。
+
+本批研究同一原非负源 \(w\) 的完整四电流实验：有序 pair prior 为 \(w_aw_bG(a,b)/V\)，一份源电流加一份独立 vacuum 生成完整物理根分量 \(K\)，第二份使用同一个源律及独立电流；\(I=P(K\cap K'\ne\varnothing)\)。重复物理根与正偶计数全部保留。记
+
+\[
+\delta=-\kappa_4(M_w)/(2V^2)=K_4(w)/2,
+\qquad \mathscr R=V^2(I-\delta).
+\]
+
+已有方向是 \(\delta\le I\)，所以几何交叠的正下界尚需反向比较才能推出正第四亏损。它与磁响应单流接触的 law 和分母分别保留。
+
+用任意有限二端口铁磁网络替换粗边，要求内部顶点互不相交、**内部源为零**，并使端口相关 \(q_e=G_{B_e}(u,v)=\tanh J_e\)。替换精确保留整个粗顶点自旋律、\(V,D,\delta\)、原 ordered prior，以及原完整分量的粗投影律。
+
+令 \(\alpha_e\) 为网络内两个独立双真空根分量在各自未连接另一端口的条件下相交的概率，则
+
+\[
+\boxed{
+I_{\widetilde H}=I_H+
+\sum_{A\cap B=\varnothing}Q_H(A)Q_H(B)
+\left[1-\prod_{e\in E(A,B)}(1-\alpha_e)\right].
+}
+\]
+
+所有跨分量边同时计入乘积；粗图和网络都可多环。单边及零传输网络贡献零。旧 partition interaction 给 \(r(A,B)^2\le\prod_{e\in E(A,B)}(1-q_e^2)\)，因此若正替换传输均满足 \(q_e\ge q_0>0\)，
+
+\[
+\boxed{
+I_{\widetilde H}\le\delta+q_0^{-2}(I_H-\delta),
+\qquad
+I_H\le C\delta\Longrightarrow
+I_{\widetilde H}\le[1+q_0^{-2}(C-1)]\delta.
+}
+\]
+
+这个统一性不依赖网络内部大小、回路数或源支撑大小，但仍依赖有效传输下界和一个已独立支付的粗图比较。
+
+路径网络有更强的显式结果。令 \(P=q^2=\prod_jt_j^2\)、\(s=\sum_j(1-t_j^2)\)，则
+
+\[
+\alpha_{\rm path}=\frac{P[s-(1-P)]}{(1-P)^2}
+\le\frac q{1+q},\qquad \alpha_{\rm path}/q\le1.
+\]
+
+固定传输的等段细分给精确标量极限；稳定常数可把 \(q_0^{-2}\) 换成 \(a_0=-\log(q_0^2)/(1-q_0^2)\)。它适用于任意粗环边，旧森林／单环结果仍保持原归属。
+
+若将来找到 \(\alpha_B/q_B\to\infty\) 的实际网络族，原稿的弱耦合完整图构造会给真正同源的 \(I/\delta\to\infty\)：取 \(m=\lfloor(4q)^{-1}\rfloor+1\)、每个粗顶点源一，完整保留所有 pair 扇区，便有
+
+\[
+\delta\le\frac{1024}{81}q,
+\qquad
+\frac I\delta\ge
+\frac{729}{32768}\operatorname{sech}^4(1/3)\frac{\alpha_B}{q}.
+\]
+
+**满足该前提的网络尚未找到；这不是实际反例。** 路径及其任意单端口无源装饰不能满足该发散前提。构造使用增长度数、变化耦合和无源内部，不是原固定 \(\beta_c\) 三维格子反例。
+
+任意单割点拼接另有精确 raw 加法。若分支只交于 \(v\)，令 \(F_i=E_{H_i}(\sigma_vM_{w_i})\)、\(F=\sum_iF_i\)、\(\widetilde w_i=w_i+(F-F_i)\delta_v\)，则
+
+\[
+\mathscr H_H=\sum_i\mathscr H_i(\widetilde w_i)-(m-1)F^4,
+\qquad
+D_H=\sum_iD_i(\widetilde w_i)-(m-1)F^4,
+\qquad
+\mathscr R_H=\sum_i\mathscr R_i(\widetilde w_i).
+\]
+
+单端口无源附着因此不改变 \(V,D,I\)。有源分支的反向界仍多出 \((C-1)(m-1)F^4/V_H^2\)；用 \(D-F_v^4\) 无代价支付余项的强化已被单边 SOR33 反例否定。该失败不否定原森林界或 CO1。
+
+- [完整本批报告](output/batch-22.md)、[精确版本与来源](input/source-22.json)。
+- [SOR 主稿](work/same-source-overlap-revisit.md)、[完整指定非作者审查](work/same-source-overlap-revisit-review.md)、[实际作者接收](work/same-source-overlap-revisit-acceptance.md)。
+
+作者 `/root/repeated_sector_bounds`；指定非作者、非盲审审者 `/root/overlap_subdivision_review`。该审者后续的包装核读不增加独审票，作者已全文接收审票。三份冻结字节及原稿“待审”历史状态句保留。已另行冻结送审的 `two-port-overlap-bound-attempt.md` 不在本批采用范围。
+
+完整 Gaussian 是当前路线选定的非负 Schwartz 探针，不缩减原题全部实 Schwartz 混合矩量词；其每个原晶格点的正源权不能自动改成无源内部。\(F=0\) 使用已有 raw-zero 约定，不定义归一化分量律。本批没有数学程序运行。原不消失非高斯幅度、固定纯幂、全实网格唯一场与全部 Schwartz 混合矩、同一场完整 OS／聚类以及完整有限像 Möbius／SCT 协变均保持 OPEN。
+
+下列第二十一批及更早历史保持原字节。
 
 ## 第二十一批：四异源连接的直接增长下界
 
