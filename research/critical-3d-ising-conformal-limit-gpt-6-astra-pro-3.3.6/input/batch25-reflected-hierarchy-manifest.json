@@ -1,0 +1,92 @@
+{
+  "date_utc": "2026-10-12",
+  "role": "author source audit; not independent review",
+  "manuscript": {
+    "path": "spatial-hierarchy-reflected-boundary.md",
+    "bytes": 29208,
+    "lf_count": 442,
+    "sha256": "05a19695dbb7ea67b34bd47ec0bbcbeda8bb8acb3a5d38838c467ddafa1121f9",
+    "git_blob": "bf16196fb19e02fa97240cf058cc056be4ea5622"
+  },
+  "source_ledger": {
+    "path": "source-ledger.md",
+    "bytes": 8620,
+    "lf_count": 63,
+    "sha256": "76182be1711ab4363be12c049c84f58fec9bf7c7200a90c039d35a154f79f197",
+    "git_blob": "101e97541b50b45529c4017b2eac2517248b935f"
+  },
+  "repository_sources": [
+    {
+      "path": "sources/b12-reflected-flux.md",
+      "bytes": 13335,
+      "lf_count": 278,
+      "sha256": "f5dc52ec013655c0d2a986280a1ade803af520f760b1c03113592d0313c33a08",
+      "git_blob": "df044e200fd35380c63274fa5fb520b822b7a199",
+      "label": "RF",
+      "repository": "ACACIA0047/ising-model",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-reflected-flux.md",
+      "commit": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+      "connector_blob_verified": true,
+      "canonical_bytes": true,
+      "added_terminal_lf": false,
+      "actual_read_scope": "Complete manuscript; adoption boundaries are in source-ledger.md"
+    },
+    {
+      "path": "sources/b12-spectral-endpoint.md",
+      "bytes": 21185,
+      "lf_count": 358,
+      "sha256": "c3a9502492ebb10e460d7c9f3c356f196af4f7dfa7e0f8add6e68aae26ef2b21",
+      "git_blob": "b8f5eacc2a47ce978b6407e3f00adc01cdd7f63e",
+      "label": "SC",
+      "repository": "ACACIA0047/ising-model",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-spectral-endpoint.md",
+      "commit": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+      "connector_blob_verified": true,
+      "canonical_bytes": true,
+      "added_terminal_lf": false,
+      "actual_read_scope": "Complete manuscript; adoption boundaries are in source-ledger.md"
+    },
+    {
+      "path": "sources/hs-published.md",
+      "bytes": 9465,
+      "lf_count": 205,
+      "sha256": "893bbaded221639de7f71d4294482dff872578713b974270ed9e13804c24e1e7",
+      "git_blob": "8a23ea07903d39eade6b06b5e652b42b88d74487",
+      "label": "HS",
+      "repository": "ACACIA0047/ising-model",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-fixed-hierarchy.md",
+      "commit": "2a9b9ecdc6beac08f1381fe39676c4357a057a30",
+      "connector_blob_verified": true,
+      "canonical_bytes": true,
+      "added_terminal_lf": false,
+      "actual_read_scope": "Complete manuscript; adoption boundaries are in source-ledger.md"
+    },
+    {
+      "path": "sources/original-radial-mass.md",
+      "bytes": 9384,
+      "lf_count": 213,
+      "sha256": "a50fc30b53ce31cb942e0f327f472ebdea4bcc6425556116ba7a3a836d80e347",
+      "git_blob": "a5bf0eb4a3ad38b1835aa7789ff63db8a3090be2",
+      "label": "RM",
+      "repository": "ACACIA0047/ising-model",
+      "repository_path": "research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md",
+      "commit": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+      "connector_blob_verified": true,
+      "canonical_bytes": true,
+      "added_terminal_lf": false,
+      "actual_read_scope": "Complete manuscript; adoption boundaries are in source-ledger.md"
+    }
+  ],
+  "primary": {
+    "authors": [
+      "Hugo Duminil-Copin",
+      "Romain Panis"
+    ],
+    "url": "https://arxiv.org/html/2404.05700v2",
+    "version": "v2",
+    "direct_read_scope": "Title and authors; Definition 1.1 and critical sharp-length note; reflection and cube conventions; Theorem 1.2 and (1.12); Theorem 1.3 and proof through (1.19).",
+    "proof_input_scope": "Comparison geometry and theorem quantifiers only; no application of the DCP theorem to the auxiliary covariance; no adoption of the full random-current or Griffiths-Simon proof."
+  },
+  "repository_dedup_scope": "Exactly the four fully read immutable manuscripts listed; no broad repository or literature novelty claim.",
+  "code_scope": "Text and source hash bookkeeping only; no mathematical computation or enumeration."
+}

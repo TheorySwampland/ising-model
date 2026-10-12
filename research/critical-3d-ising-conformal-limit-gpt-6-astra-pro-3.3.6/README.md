@@ -8,6 +8,16 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-fifth batch](output/batch-25.md) adopts the complete [GS source-domain reveal](work/batch25-gaussian-domain-reveal.md) and [RH spatial reflected hierarchy](work/batch25-spatial-reflected-hierarchy.md), each with a separate full nonauthor PASS review and unchanged frozen text.
+
+GS retains the actual original critical Gaussian-source state. The full conditional sectors, original-variance magnetic event transfer and weighted actual blue-cluster comparison give a spatial response residual at most \(2\sqrt2(15e/8)^{1/4}\), with an explicit Gaussian tail and a specified ordinary zero-field blue-boundary probability. Two integrations give an original-normalizer finite-observation fourth-deficit certificate. The stated grid recovers the actual deficit relatively at sufficiently large finite radii; no useful radius growth or positive deficit amount is obtained.
+
+RH constructs one fixed auxiliary spatial covariance satisfying the full ordered-edge reflected DCP functional lower bound while its \(3/2\)-normalized susceptibility has infinite limsup and zero liminf. It proves the exact massive-kernel gradient and mixed-mass strip contribution, then the stated RP/MMS/infrared and bounded sign-law properties. The law is not identified with nearest-neighbor Ising or a temperature family. The [formation record](input/batch25-intake.md), [GS review](msg/batch25-review-gaussian-domain-reveal.md) and [RH review](msg/batch25-review-spatial-reflected-hierarchy.md) retain the precise assumptions, source and role boundaries.
+
+The original positive nonlinear amount, fixed pure-power full-mesh field limit, complete OS/clustering package and full Möbius covariance remain open. Continuing work concerns the actual blue geometry and a lower amount of the positive domain observation covariance.
+
+### Retained twenty-fourth-batch interface
+
 The [twenty-fourth batch](output/batch-24.md) identifies the actual positive-field susceptibility response with an exhaustive nonnegative disagreement-domain observation sum. Its [complete DR1–33 proof](work/batch24-disagreement-domain-response.md) and [separate full review](msg/batch24-review-disagreement-response.md) are accepted at unchanged frozen bytes.
 
 For two original physical replicas conditioned on disagreement at the origin, the entire conditional q sector is the free induced-domain law at doubled coupling. An averaged original-state FK boundary error proves this statement without doubled-coupling uniqueness. The actual complementary conditional mean supplies the opposite monotonicity. Two separate response tails pay the infinite double sum at every positive field.

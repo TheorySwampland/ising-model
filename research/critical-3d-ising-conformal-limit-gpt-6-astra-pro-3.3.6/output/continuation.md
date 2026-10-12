@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-fourth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-fifth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,19 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-fifth batch](batch-25.md) adopts the complete GS1–31 and RH1–28 manuscripts with separate full independent reviews. It continues verified B24 and preserves every previous mathematical text.
+
+* [GS](../work/batch25-gaussian-domain-reveal.md) uses the original complete Gaussian source, original zero-field C and actual ordinary replicas. The zero-field full conditional q/t sectors pass by a fixed bounded source tilt. Domain FKG yields the complete positive observation covariance and its exact response identity. The full pair \(L^p\) norm is at most \(e^{(p-1)u^2}\), giving the optimized original-blue event transfer \(\Theta(a,u)\).
+* The actual weighted blue coupling gives \(4(A-A_L)/C^{3/2}\le2\sqrt2(15e/8)^{1/4}\), where e retains the original full-state truncated-source variance and actual ordinary zero-field boundary probability. Full-frequency Poisson comparison pays \(C_{\sqrt2R}\le8C_R\). The finite reveal is an actual infinite-state conditional observation, not an already completed finite-volume calculation.
+* The integrated certificate is \(3E_L/[u^2(u-E_L)]\le\mathcal F_C\le\delta_R\). The old FC grid and MR input give relative detectability after a sufficiently large finite radius; no useful \(L_R/R\) control or positive covariance amount is proved. GS31 returns the prior query-bridge identity exactly.
+* [RH](../work/batch25-spatial-reflected-hierarchy.md) lifts the fixed scalar hierarchy to one massive-lattice-Green mixture. The exact heat-kernel recurrence and retained short/long mass strip prove a uniform full reflected DCP functional lower bound. The same spatial law has infinite \(3/2\)-normalized limsup and zero liminf, defeating all fixed logarithmic repairs. Its sign law retains the stated RP, association, finite-pattern support, real-space and infrared conclusions. Neither law is identified with nearest-neighbor Ising, full GKS, currents or a temperature family.
+
+Both [GS review](../msg/batch25-review-gaussian-domain-reveal.md) and [RH review](../msg/batch25-review-spatial-reflected-hierarchy.md) are PASS with zero mandatory corrections. Root and each author fully read and accepted their applicable reviews and receipts. The [intake](../input/batch25-intake.md) and [formation record](../input/batch25-review-and-formation.json) retain source identities and development/independent-review boundaries. No mathematical program or old checker was run. The preceding [verified B24 receipt](../msg/publication-batch24.json) is included.
+
+Next seek an effective ordinary zero-field blue boundary tail, a stronger source-normalized observation error, and a positive lower amount of the revealed response. New candidates in those directions remain unreviewed at this batch freeze and are not adopted. Do not substitute a source-current P law or a homogeneous positive-field kernel for the actual Gaussian-source pair law. RH closes only the stated inference from enumerated spatial two-point inputs; an original all-scale susceptibility floor still requires additional structure. The virial/Ward object and same-OS-norm closure also remain unpaid.
+
+### Historical strongest interface after B24
 
 The [twenty-fourth batch](batch-24.md) adopts the complete DR1–33 manuscript and independent review at unchanged bytes. It continues verified B23 and preserves every previous proof.
 
