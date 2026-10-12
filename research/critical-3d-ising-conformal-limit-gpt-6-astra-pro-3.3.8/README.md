@@ -4,7 +4,7 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 第十三批证明实际易感率尺度上的全空间均匀降温窗口，并构造两种真实温度间的整场及固定尺度区间轨迹耦合。全序列场律的一个充分条件已减弱为“协方差收敛加相对信息长度有限”，不再要求协方差总变差有限。明确可求和的降温安排把这两项等价转移到实际次临界模型，还支付局部频谱差；共同长度与协方差收敛本身仍待证明。固定纯幂、宏观非高斯见证、全实网格场律、完整 OS 与 Möbius 目标保持完整。
 
-第十三批的三份主推导与一份新组合均已完成匹配冻结正文的完整非作者复核；[总报告](output/batch-13.md)、[作者接收](msg/coauthor-check-batch-13.md)与[来源账本](input/batch-13-source-ledger.json)给出具体结论、来源和剩余条件。
+批次 13 已发布于 [0f8ace0e](https://github.com/ACACIA0047/ising-model/commit/0f8ace0e664aa5fcf6bf42a5e83f1f3c744fe222)。[第十三批发布核对](msg/publication-batch-13.json) 保存实际父提交、23 个文件共 361,849 字节的逐字回读，以及初始审计后 5 个并发提交的保留；其他 13 个 unit 的子树 SHA 与实际父提交完全相同。三份主推导与一份新组合均有匹配冻结正文的完整非作者复核，[总报告](output/batch-13.md)、[作者接收](msg/coauthor-check-batch-13.md)与[来源账本](input/batch-13-source-ledger.json)保留具体条件。发布前另读 [plain-3 新谱接口](msg/postfreeze-native-intake-batch-13.md)和 [3.3.3／3.3.4 新报告及 QAC](msg/postfreeze-current-intake-batch-13.md)；QAC 在固定完成密度、正选择质量与假定 Binder collapse 的同一 family 上支付了局部选中矩下界，仍未获得 native 非高斯矛盾。后置摄取不追加本批冻结证明的前提。
 
 批次 12 已发布于 [8cf43680](https://github.com/ACACIA0047/ising-model/commit/8cf43680076945bcad620cf42f4b7826650024b9)。[第十二批发布核对](msg/publication-batch-12.json) 保存实际父提交、23 个变更文件共 326,686 字节的逐字回读，以及初始审计后 5 个并发提交、30 个外部路径的完整保留。四份主推导和一份后置组合均有匹配冻结版本的完整非作者复核；原题状态仍为未解。
 
