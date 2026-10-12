@@ -1,0 +1,368 @@
+{
+  "unit": "Ising 3.3.3",
+  "candidate": "MGC-v1",
+  "author": "/root",
+  "frozen_at_utc": "2026-10-12T03:35:25.721979+00:00",
+  "status": "Author candidate; complete nonauthor review pending.",
+  "PPD_source_review_status_at_author_freeze": "Pending; no final independent report received by root.",
+  "main": "uniform-pool-response-mass-gate-and-density-cost.md",
+  "formula_tags": [
+    "MGC1",
+    "MGC2",
+    "MGC3",
+    "MGC4",
+    "MGC5",
+    "MGC6",
+    "MGC7",
+    "MGC8",
+    "MGC9",
+    "MGC10",
+    "MGC11",
+    "MGC12",
+    "MGC13",
+    "MGC14",
+    "MGC15",
+    "MGC16",
+    "MGC17",
+    "MGC18",
+    "MGC19",
+    "MGC20",
+    "MGC21",
+    "MGC22",
+    "MGC23",
+    "MGC24",
+    "MGC25",
+    "MGC26",
+    "MGC27"
+  ],
+  "bound_count": 36,
+  "bound_files": [
+    {
+      "path": "README.md",
+      "bytes": 1465,
+      "LF": 9,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "20d10fbdb8a7e162f056336bbeb035404a4ea6dedc5b5ac6443828994e97cb94",
+      "git_blob": "455aad71bbeb650909be6f8de29ee5d35f91e730"
+    },
+    {
+      "path": "author-readback-record.md",
+      "bytes": 1941,
+      "LF": 16,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "64d65c7d595802142cff80209d3da8a1891eb262584e308bee83b18adac7fb4d",
+      "git_blob": "996fa38e1cf69185e9f2b08e350aa47491e519a8"
+    },
+    {
+      "path": "complete-independent-review-request.md",
+      "bytes": 3129,
+      "LF": 18,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "926a72570ad4cc3c1ceb27bb539b4f8820dbb44fc8b7551fd30c7cc81c712b23",
+      "git_blob": "4328480f417a395485d18a6c3f8dd8f5a6d57a17"
+    },
+    {
+      "path": "derivation-notes.md",
+      "bytes": 8928,
+      "LF": 141,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "00d397b78087ca96632252a6ef512c80d90b75e4c6c1665dec8b9e94bb071d21",
+      "git_blob": "077b223b1cb753e741cb346c4d2e6fed25631b66"
+    },
+    {
+      "path": "mgc_metadata.py",
+      "bytes": 6358,
+      "LF": 119,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "15acc510ef715e4f3c79b8aef20fd1a9ceb15906c390b2ea41af20bb65fdd612",
+      "git_blob": "6bb8ea50c813e483b12c5b422c8cbdda53a5ae4b"
+    },
+    {
+      "path": "pre-freeze-validation.json",
+      "bytes": 461,
+      "LF": 17,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "a7bb3885aa3e07199f9b38537457e3b3b30d67f8b58261617ffcada3421e1b5f",
+      "git_blob": "31cf6edcbf53f04029e692eb73b050ea6826776f"
+    },
+    {
+      "path": "source-copy-config.json",
+      "bytes": 11029,
+      "LF": 186,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "09eafd0f44ab278ab091e256b01e9fe638e789f22441eac9010856f86020b3f7",
+      "git_blob": "02587496b12b69110f3ef689ad210c39f49e0473"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 22433,
+      "LF": 480,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "651fcb5f356811908a84e0aa94812cb400dc4f1607ef0569d3867754117e08cc",
+      "git_blob": "69b36bd0bc2b735a66a93f0d06781592645ad5c6"
+    },
+    {
+      "path": "source-reading-and-contributions.md",
+      "bytes": 8014,
+      "LF": 50,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "2c85ead8992d985ef24312cb174af3251c1320ffc7c047fd05c4fc9104118b16",
+      "git_blob": "12a32b2302a3c1f69b45c0e8474fdf5156f9864e"
+    },
+    {
+      "path": "sources/FCC-main.md",
+      "bytes": 25935,
+      "LF": 301,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "87df3bba44528c8fd59e8b8869d4f9fbc03f65b89ef89d8d695c7d22407d0a1e",
+      "git_blob": "09b9d37763014f644685a5c5b5d214c4178e4ace"
+    },
+    {
+      "path": "sources/FCC-review.md",
+      "bytes": 30618,
+      "LF": 288,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "a90040ea453964961e8edf25b778d0b682886eb953941141e55e699f6de0b097",
+      "git_blob": "e0103cafbfcab3ac5bc6c0bc3004c6a4ea050ba8"
+    },
+    {
+      "path": "sources/GM-main.md",
+      "bytes": 15140,
+      "LF": 201,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+      "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+    },
+    {
+      "path": "sources/GM-review.md",
+      "bytes": 18212,
+      "LF": 114,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+      "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+    },
+    {
+      "path": "sources/MCE-author-acceptance.md",
+      "bytes": 4563,
+      "LF": 19,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "ff560ff10575f99d1b02c5dfbcc9f2fe87eca2d17c37c1ad26ec01e55c942754",
+      "git_blob": "e26edc370d81f71bb4a29630a488db91c81a0929"
+    },
+    {
+      "path": "sources/MCE-author-freeze.json",
+      "bytes": 9763,
+      "LF": 327,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "b1b391a65894ba51647f2bceeda66cc4818e8a095812f3c4a04e5376814b1d88",
+      "git_blob": "94d9a008777d090f293d8010a35a7050a8d38684"
+    },
+    {
+      "path": "sources/MCE-main.md",
+      "bytes": 19265,
+      "LF": 307,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "04728bad8bc36dcbaed97a38f002a5a3137fdd429533d7f0724e6d2595e99daa",
+      "git_blob": "a9f7d7894a63cdb9e1a93a2b29c556be119ec767"
+    },
+    {
+      "path": "sources/MCE-review-execution.md",
+      "bytes": 8269,
+      "LF": 67,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "8ce990fa0d7689cb7190a592cd72060d3ac3aa066227670c31dcbf9e4a9922fd",
+      "git_blob": "e8238725c6c6df9d010397789333eaff8c0d0061"
+    },
+    {
+      "path": "sources/MCE-review-freeze.json",
+      "bytes": 22019,
+      "LF": 667,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "8ae2245503578a83cae17af0d1c8b7455edfea45b36b23517b0a70d6ec962259",
+      "git_blob": "18f2b9f15ec5ce86a63c6a8d8969de91cde2bc4d"
+    },
+    {
+      "path": "sources/MCE-review-scope.md",
+      "bytes": 11547,
+      "LF": 86,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "50114e97943e4b8707847635c209abbeb9a687e0d668bde9512c0de5660a979e",
+      "git_blob": "417ddbf56cfe96e79728fb7f5ba27a07e39e9765"
+    },
+    {
+      "path": "sources/MCE-review.md",
+      "bytes": 23834,
+      "LF": 231,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "e4866e41c39f4e4042069c724117bf01864f9fcb55a8b0eeb6bd591e15e452d8",
+      "git_blob": "10c714f1f6b975afe0f944a4a0ae547eaa3cea5e"
+    },
+    {
+      "path": "sources/MCE-roles.md",
+      "bytes": 8739,
+      "LF": 44,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "f263285bac2dada0d63d78bfe954e3d2d61075b3edd2aee0939b029c13961450",
+      "git_blob": "ba4c5810f517600868373a88d253af0ad93ed7b5"
+    },
+    {
+      "path": "sources/MPC-main.md",
+      "bytes": 35224,
+      "LF": 390,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+      "git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706"
+    },
+    {
+      "path": "sources/MPC-review.md",
+      "bytes": 31209,
+      "LF": 298,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+      "git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e"
+    },
+    {
+      "path": "sources/PPD-author-freeze.json",
+      "bytes": 18385,
+      "LF": 484,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "ddf9978fccdf7dbe83e4b8fca623f6dde19aa53da9b92692bac8e0624b8855a8",
+      "git_blob": "6dce3a5aea8c27b9fb64b46073a9b9eb85442c5f"
+    },
+    {
+      "path": "sources/PPD-main.md",
+      "bytes": 28613,
+      "LF": 296,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+      "git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72"
+    },
+    {
+      "path": "sources/PPD-readback.md",
+      "bytes": 2294,
+      "LF": 11,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "389d8097565fa1ebc573913978c1de90cb0b118a1da321040a199b2e1afade29",
+      "git_blob": "8374edb02700f5ead5fbcefc3ecd5e61dd84f270"
+    },
+    {
+      "path": "sources/PPD-request.md",
+      "bytes": 6102,
+      "LF": 25,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "96717dd3a0debe6c18deb0013ed0385c70e9a1d66d4c787229d5086cb6a8de5d",
+      "git_blob": "14cc56d07efb1c236e89c2bd44ae6b4ffc6aa726"
+    },
+    {
+      "path": "sources/PPD-roles.md",
+      "bytes": 9145,
+      "LF": 46,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "8f9870ce92df2d32004d694f7a5ab9fa2a5d9abec7ffd618a8c8fc7952bf3369",
+      "git_blob": "e19db421af6c0fd21cf0ff3a86ef76bfe90cb16c"
+    },
+    {
+      "path": "sources/SP-main.md",
+      "bytes": 19713,
+      "LF": 278,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+    },
+    {
+      "path": "sources/SP-review.md",
+      "bytes": 31503,
+      "LF": 239,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960",
+      "git_blob": "fed141c144440dab2c29f080e5b66b1e5bd5b086"
+    },
+    {
+      "path": "sources/SSG-main.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "path": "sources/SSG-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "path": "sources/SSG-roles.md",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "path": "sources/original-problem.md",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+    },
+    {
+      "path": "sources/root-agents.md",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "path": "uniform-pool-response-mass-gate-and-density-cost.md",
+      "bytes": 19103,
+      "LF": 278,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "c9e88ffec1bf252d21607f54ef2f9369ea8e3a99a4358c90b089977b0f93de57",
+      "git_blob": "cb8107ac0aa92aaa0fd10aa58f5799756f474fb1"
+    }
+  ],
+  "original_problem": "OPEN",
+  "mathematical_program": false,
+  "received_helper_execution": false
+}

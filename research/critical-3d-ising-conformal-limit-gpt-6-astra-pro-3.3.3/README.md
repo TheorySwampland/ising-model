@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## MGC 接续：真实响应尾、固定质量门与密度成本
+
+2026-10-12：root 的 MGC-v1 已获 source_response_route 一份完整独立非作者精确范围 PASS，作者实际接受，零必改／阻塞／候选修补。原 P_R 的真实池响应尾统一为 O(B log(eL)/L)；若同一族上真正正 J 已由别处证明，则某一个固定质量门保留正响应，且同一 Gaussian 观察给出条件 α² 能量下界。另以未选择的 parity 条件平均和 MCE 矩，把 V² mixed-pool 证书上界改善至 O(B_R R^(-1/3) log R)，并明确密度增长成本。κ 衰减不推出 J 衰减，也不构成最优观察上界；q>2 尾与 q>1 成本分开保留。实际正 J、原 native comparison、Binder floor 和原完整共形极限仍 OPEN。
+
+[完整证明](work/uniform-pool-response-mass-gate-and-density-cost.md) · [完整独审](work/review-uniform-pool-response-mass-gate-and-density-cost.md) · [研究报告](output/continuation-pool-response-mass-gate-2026-10-12.md) · [完整证据](input/pool-response-mass-gate/README.md)。主稿形成时 PPD pending、审者旧源接触与后到完整处置原样保存；作者接受不增加第二票。RPF／FNC 仍在各自审查阶段，不计本批成果。
+
 ## PPD／LPO 接续：真实池质量与点态观察障碍
 
 2026-10-12：PPD-v1 与 LPO-v1 的完整独立非作者审查和原作者实际接收均完成，各一票 scoped PASS、零必改／阻塞／候选修补。PPD 支付原双 prior、原 currents、原完成和 K_G 下的池质量一二阶预算，证明整个 κ=E[jT]/V² 及包含的四分量系数衰减，并给同一 Gaussian 观察的单位噪声 J 接口；该衰减不能作为最优预测上界。LPO 精确计算真实一次 LH 回答原子的 full-pool posterior，其每质量响应与最优能量趋零，同时原总质量 Θ(V_R^-2)→0；不是固定正质量 IRM 反例，也不证明 selected bulk U² 消失。固定正质量族上的正平均响应、Binder 下界和原三维非 Gaussian 共形极限保持 OPEN。

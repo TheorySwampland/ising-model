@@ -1,0 +1,57 @@
+{
+  "kind": "Actual post-publication observation for the separate PPD/LPO receipt",
+  "unit": "Ising 3.3.3",
+  "observed_utc": "2026-10-12 04:27:52 UTC",
+  "main_publication_commit": "413e4ac79b8680607212e3304f6a9dd8f13594e0",
+  "receipt_commit": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+  "receipt_actual_parent": "1f116f46b893c741ed77602dbefca0c3b858e5ab",
+  "receipt_root": "7ad88eb173a164507091d0a05707b294b0e7f8b9",
+  "receipt_research": "bdd0134cad2112a1ddd2808c795084ce0c630a52",
+  "receipt_owned_tree": "26f6a60b617b4355c7ae388299a379c400e27833",
+  "receipt_blob": "1f024f4e4acab95f70549c67915cc70041caeb1d",
+  "receipt_identity": {
+    "path": "oct11-root-continuation/plb-publication-receipt.json",
+    "bytes": 290233,
+    "LF": 5967,
+    "CR": 0,
+    "sha256": "e9ddc2b78f284a87aeac6b099d218d24857c114fc03c37f0fa13a170743aa373",
+    "git_blob": "1f024f4e4acab95f70549c67915cc70041caeb1d"
+  },
+  "branch_compare_and_swap": {
+    "expected_sha": "1f116f46b893c741ed77602dbefca0c3b858e5ab",
+    "force": false,
+    "success": true,
+    "observed_time": "2026-10-12 04:27:04 UTC"
+  },
+  "fresh_main_observed": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+  "actual_receipt_operations": {
+    "create_blob": 1,
+    "create_tree": 2,
+    "create_commit": 1,
+    "update_ref": 1,
+    "rejected_CAS": 0,
+    "remote_write_failures": 0,
+    "unattached_commits": 0,
+    "superseded_uncommitted_tree": "cca64be81127d7c6124d9b0f7ab27b9a3d27b168",
+    "reason_for_second_tree": "Fresh ref advanced from 413e4ac to peer 3.3.1 P60 1f116f46 before commit creation; root and research were reacquired and the one-path addition rebuilt on that actual parent."
+  },
+  "fixed_receipt_full_utf8_readback": {
+    "ref": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+    "whole_UTF8_and_returned_sha_matched": true,
+    "attempts": 1,
+    "failures": 0,
+    "mathematical_semantic_reading_not_inferred": true
+  },
+  "scope_preservation": {
+    "old_owned_leaves": 10600,
+    "new_owned_leaves": 10601,
+    "declared_new_paths": 1,
+    "old_owned_differences": 0,
+    "foreign_units": 13,
+    "foreign_research_differences": 0,
+    "root_outside_research_differences": 0
+  },
+  "old_backend_completely_stopped": "UNKNOWN; unchanged owned tree does not prove old backend termination",
+  "original_problem": "OPEN",
+  "receipt_body_does_not_contain_its_future_commit": true
+}
