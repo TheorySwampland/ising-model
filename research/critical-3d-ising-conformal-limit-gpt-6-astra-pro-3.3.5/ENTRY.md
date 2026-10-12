@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第五十一批，2026-10-12
+## 当前接续记录：第五十二批 v2，2026-10-12
+
+[合并后报告](output/batch-52-v2.md) · [采用核对](work/review-batch-52-v2.md) · [来源](input/batch52-v2-source.json) · [实际 merge 收据](input/checkpoint-merge-2026-10-12-publication-receipt.json)。Owner 指定 checkpoint 已先以双亲提交 eeae4e81 合并，117 原件＋9 审阅件全部逐字回读；原三维完整目标继续 OPEN，unit 不变。
+
+[OC3](work/original-current-occupation-third.md)对完整原 source-plus-vacuum 根组件、有限零场自由铁磁图及原 qF≤w 证明 E_Qk[M³+3Mτ+6tr(AB²)]≤10，特别 E_Qk M³≤10。精确源链费用为6H3+Uk，0≤Uk≤4H3；保留重复标签、正偶占据及 qk=0 的有效根，不假设删除差 PSD。
+
+[完整独审](work/review-original-current-occupation-third.md)一张 PASS，零必须修订；[作者接收](work/original-current-occupation-third-author-acceptance.md)真实完成。同行[WPT](input/batch52-peer-wpt-main.md)只给必要下界6，故6≤sup E M³≤10；保留费用10可达不代表裸三阶最优。原实际Π与共同输出、inverse-Gram及移动第四张量预算仍待证。
+
+[合并说明](work/checkpoint-merge-2026-10-12/README.md)保留历史55–64的原范围、AM59→HM6前提桥及GM/HM优先归属。[本批v1](output/batch-52.md)、[v1来源](input/batch52-source.json)与[v1采用审](work/review-batch-52.md)原样保留为合并前计划；其旧计数不作当前main状态，v2采用增加零张数学票。
+
+## 历史接续记录：第五十一批，2026-10-12
 
 本批采用v2元数据：[首版采用意见](work/review-batch-51.md)指出发布树计数多1，[另版修订diff](input/batch51-revision-v2.diff)保留修正与新增档案；数学冻结件不变。
 

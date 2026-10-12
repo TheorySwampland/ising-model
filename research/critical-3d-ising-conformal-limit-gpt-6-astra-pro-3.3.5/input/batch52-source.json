@@ -1,0 +1,835 @@
+{
+  "title": "Batch52 adopted OC3 source, scope, exact copies and publication freeze",
+  "batch": 52,
+  "version": "author/report-v1",
+  "unit": "Ising 3.3.5",
+  "date_utc": "2026-10-12T13:56:42.732989+00:00",
+  "baseline": {
+    "commit": "6b50a565ad415fa538c062a7b8f5d9f444c1b656",
+    "root": "8ca549bf3cda4cc6578bb66ed7ab6da8a0901ff6",
+    "research": "8f531ce6603dfa312d4ea4f08203ab2387466df7",
+    "own": "ba6ddcdde7a64c06e65169495f828db2f89163cb",
+    "blobs": 776,
+    "directories": 6,
+    "entries": 782
+  },
+  "original_problem": {
+    "canonical_git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+    "unchanged": true,
+    "status": "OPEN",
+    "goal": "Original fixed-power full real-mesh non-Gaussian conformal 3D critical Ising field and all specified mixed moments."
+  },
+  "adoption": {
+    "candidate": "OC3-author-v1",
+    "main": "work/original-current-occupation-third.md",
+    "independent_review": "work/review-original-current-occupation-third.md",
+    "review_evidence": "work/review-original-current-occupation-third-evidence.json",
+    "author_acceptance": "work/original-current-occupation-third-author-acceptance.md",
+    "author_acceptance_evidence": "work/original-current-occupation-third-author-acceptance-evidence.json",
+    "complete_independent_mathematical_reviews": 1,
+    "required_revisions": 0,
+    "real_author_reception": true,
+    "mathematical_author": "/root/advance_current_occupation",
+    "independent_reviewer": "/root/review_current_occupation",
+    "root_role": "Problem assignment, scope and complete reception/publication; no supplied OC3 proof steps and zero new independent vote.",
+    "reviewer_helper": {
+      "agent": "/root/review_current_occupation/audit_oc3_coefficients",
+      "phase": "Post-freeze reviewer-side auxiliary check",
+      "scope": "Complete reading of OC sections 3-5; hand reconstruction of OC10-17 local algebra; OC7 accepted as given interface",
+      "final_result": "No counting, sign or matrix-contraction error found; 8+8+8 chain terms, 4U, six 2+2 assignments, exact trace cancellations and both specified matchings confirmed",
+      "completed_and_exited": true,
+      "complete_independent_review_votes": 0,
+      "author_formation_contribution": false,
+      "files_written": 0,
+      "mathematical_programs_run": 0,
+      "does_not_cover": "Original Q law or complete source chain; not a substitute for the parent reviewer full reading and proof reconstruction"
+    },
+    "historical_pending_preserved": true,
+    "author_reception_and_adoption_extra_votes": 0
+  },
+  "exact_copies": [
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third.md",
+      "path": "work/original-current-occupation-third.md",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 19087,
+      "lf": 460,
+      "sha256": "409433df1d2de0710927286dc5b8c28466b5394079f18c0b272c8b274ccc56e5",
+      "git_blob_sha1": "7ec8c671b0f17e7db7ef75e7a545709ae01dec80"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-source.json",
+      "path": "work/original-current-occupation-third-source.json",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 13391,
+      "lf": 307,
+      "sha256": "338518f27713952c2b7622fcee67c353a68e27fa65333931b7b488318cc2d198",
+      "git_blob_sha1": "f7110909cc2d29122bb314dc301235075d653ae7"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-freeze.json",
+      "path": "work/original-current-occupation-third-author-freeze.json",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 2340,
+      "lf": 62,
+      "sha256": "489c28c8fc21b4c362d990faa15a6e06441852a7a5869bc1d4241bd9aa37752f",
+      "git_blob_sha1": "2f9e6443b05a30476d6269b435a420518aa8d128"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-third.md",
+      "path": "work/review-original-current-occupation-third.md",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 26046,
+      "lf": 356,
+      "sha256": "b7f9d4c187c8aa8ac85da7151ad31018d01b8509eedd9439fb88359da0f4e76e",
+      "git_blob_sha1": "b39d74728bb0c9daa2991d2e6d104fedd8db243a"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-third-evidence.json",
+      "path": "work/review-original-current-occupation-third-evidence.json",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 21205,
+      "lf": 589,
+      "sha256": "a10cf3ee3a4324c8c2e1a3f96626a3a7220cd73258c22c8f5a77d8cc91c82b96",
+      "git_blob_sha1": "e342ce20cc60bf0044e09f5bc1ddb179ada9b350"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-acceptance.md",
+      "path": "work/original-current-occupation-third-author-acceptance.md",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 10417,
+      "lf": 107,
+      "sha256": "a6ceab6569d85790e31f8dfaf1475be9fac64c2332f1160d162e216a68e60c8f",
+      "git_blob_sha1": "9b860f4f268f2f059c3e5fef63f3cf5fa5e671ae"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-acceptance-evidence.json",
+      "path": "work/original-current-occupation-third-author-acceptance-evidence.json",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 14263,
+      "lf": 436,
+      "sha256": "4c2e8600d18e05ec3e53158f149c1ca1d0b1c96d6b78e674b9cb768ffd45c729",
+      "git_blob_sha1": "259f4e62ff9e01b300fee5cec4163951714609a2"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold.md",
+      "path": "input/batch52-peer-wpt-main.md",
+      "role": "Read-only Ising3.3.9 WPT fixed-commit exact copy; lower constant and scope only, no new peer vote",
+      "bytes": 24731,
+      "lf": 440,
+      "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+      "git_blob_sha1": "7a86ec21b99b3ad9908685f18a752106fcceb916"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-review.md",
+      "path": "input/batch52-peer-wpt-review.md",
+      "role": "Read-only Ising3.3.9 WPT fixed-commit exact copy; lower constant and scope only, no new peer vote",
+      "bytes": 13622,
+      "lf": 132,
+      "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+      "git_blob_sha1": "97467949f68098a05b26b06f9c111551e3747f9a"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-acceptance.md",
+      "path": "input/batch52-peer-wpt-acceptance.md",
+      "role": "Read-only Ising3.3.9 WPT fixed-commit exact copy; lower constant and scope only, no new peer vote",
+      "bytes": 9378,
+      "lf": 78,
+      "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+      "git_blob_sha1": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/batch51/publication-receipt.json",
+      "path": "input/batch51-publication-receipt.json",
+      "role": "Actual previous publication receipt with all30 immutable raw readbacks",
+      "bytes": 11492,
+      "lf": 310,
+      "sha256": "1ca3d55cc342856b21c44ee8b23dfa0765bcefa5c065192b547c932e2ef0c54f",
+      "git_blob_sha1": "b596cdb565cabdd7e602916ee2f97d71373b60cf"
+    }
+  ],
+  "claims": {
+    "model": "Every finite loopless zero-field free pair ferromagnet, finite J>=0, unchanged full nonnegative w, F=Gw, q>=0 and q_iF_i<=w_i; every original physical root F_k>0, including q_k=0.",
+    "law": "Original complete source-plus-vacuum integer-current union root component, all source endpoints including outside observations, repeated endpoint root retained, full even multiplicities and vacuum enlargement.",
+    "exact_identity": "F_k E_Qk[M_C^3+3 M_C tau_C+6 tr(A B_C^2)]=6[(G D_q)^3F]_k+U_k",
+    "remainder": "U_k=sum_{mij}[-kappa4(sigma_k,s_m,s_i,s_j)][-kappa4(X,s_m,s_i,s_j)], 0<=U_k<=4[(G D_q)^3F]_k.",
+    "paid_chain": "G D_q F<=F implies [(G D_q)^n F]_k<=F_k, without volume traces or changing source.",
+    "uniform_bound": "E_Qk[M^3+3M tau+6tr(A B^2)]<=10; in particular E_Qk M^3<=10. Retained fee10 attained on q=1 isolated spin; not a claim of bare optimal10.",
+    "tails": "For L>0, Q_k(M>=L)<=min(1,10/L^3); for0<p<3 E[M^p 1_{M>L}]<=10 L^(p-3). No third-power UI follows just from this bound.",
+    "peer_comparison": "WPT exact path family gives necessary lower6; together6<=sup E_Qk M^3<=10. WPT is not used in the upper proof.",
+    "active_block": "Only source-active positive-coupling block can affect B/M/traces; q may be large on source-free disjoint blocks. No unconditional global operator cap asserted.",
+    "original_Gaussian_probe": "Applicable to unchanged original w_R and q=w_R/lambda_R when the finite original data satisfy adaptation; no new infinite-volume or critical-scale passage."
+  },
+  "proof_inputs": {
+    "original_law_and_RP8": "Paid RP1/RP8 all-real-field covariance identities; fixed original Q_k/F_k/q during differentiation.",
+    "fourth_matching": "For any specified pairing 0<=-kappa4(uvij)<=2G_uv G_ij, including repeated pins and zero channels.",
+    "repeated_sixth": "Derived from square-spin generating-function identity; no arbitrary sixth matching/sign or new CJN premise for OC3.",
+    "algebra": "All labelled i,i,j,j Leibniz terms and noncommuting AB/BA retained; tr(B^3) and Mtr(AB) removed by exact identities, not assumed positive.",
+    "no_PSD": "A and B entrywise nonnegative suffice; no deletion Loewner order."
+  },
+  "predecessor_identity_and_original_author_reading": [
+    {
+      "object": "root-pair-posterior-budget.md",
+      "local_identity": {
+        "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+        "bytes": 15924,
+        "lf": 267,
+        "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+        "git_blob": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a",
+        "cr": 0,
+        "nul": 0
+      },
+      "canonical_identity": {
+        "bytes": 15923,
+        "lf": 266,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+        "cr": 0,
+        "nul": 0
+      },
+      "canonical_identity_source": "input/batch38-source.json lines 176-216; local last-LF deletion hash independently matched listed blob",
+      "canonical_snapshot": "66db65ab170ca7b90a0975f4200100c215edb10d",
+      "canonical_url": "https://github.com/ACACIA0047/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "actual_personally_read_local_ranges": [
+        [
+          1,
+          140
+        ],
+        [
+          141,
+          210
+        ],
+        [
+          176,
+          267
+        ]
+      ],
+      "complete_body_read": true,
+      "mathematical_use": [
+        "original source-plus-vacuum full component and normalized partition",
+        "RP1 zero-field and all-real-field covariance identity",
+        "RP7 existing rootwise first and second moments",
+        "RP8 unchanged all-real-field cancellation"
+      ],
+      "newly_read_predecessor_reviews": false,
+      "votes_transferred": 0,
+      "local_was_modified": false
+    },
+    {
+      "object": "gram-component-second-moment.md",
+      "local_identity": {
+        "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md",
+        "bytes": 22821,
+        "lf": 387,
+        "sha256": "d7a71b2a3102f71951d36e4a98ddbf3a19491a22ceafd5bafba2ff9e815c1f77",
+        "git_blob": "62d40b0fb9e688a1088861c6a9c3a39023459ce7",
+        "cr": 0,
+        "nul": 0
+      },
+      "canonical_identity": {
+        "bytes": 22820,
+        "lf": 386,
+        "sha256": "235f38c338d7d2c5541ec207c3c319a1dca5421d1fc7835a31ff3f3a9e5db5fa",
+        "git_blob": "e49e6d0194262ef4b723a353cd68af2b90aeeeb9",
+        "cr": 0,
+        "nul": 0
+      },
+      "canonical_identity_source": "input/batch38-source.json lines 176-216; local last-LF deletion hash independently matched listed blob",
+      "canonical_snapshot": "66db65ab170ca7b90a0975f4200100c215edb10d",
+      "canonical_url": "https://github.com/ACACIA0047/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md",
+      "actual_personally_read_local_ranges": [
+        [
+          1,
+          140
+        ],
+        [
+          141,
+          280
+        ],
+        [
+          281,
+          393
+        ]
+      ],
+      "complete_body_read": true,
+      "mathematical_use": [
+        "HM7 finite four-field derivative identities",
+        "HM9 repeated-spin sixth identity",
+        "fixed-matching fourth bound",
+        "HM Gram-moment scope comparison; not substituted for Q_k"
+      ],
+      "newly_read_predecessor_reviews": false,
+      "votes_transferred": 0,
+      "local_was_modified": false
+    },
+    {
+      "object": "gram-deletion-covariance-fee.md",
+      "local_identity": {
+        "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+        "bytes": 9802,
+        "lf": 154,
+        "sha256": "ba60668197bb01a5d7296dec1db29d944b7eb3fabd23807cbdb331e4670fd129",
+        "git_blob": "5be051823c055845dfde726d6a2f99f5968196ac",
+        "cr": 0,
+        "nul": 0
+      },
+      "canonical_identity": {
+        "bytes": 9801,
+        "lf": 153,
+        "sha256": "e11771d63b5d502a4e991028a33268e1ad06250091d52770a6f098c48e4891fb",
+        "git_blob": "bc23af8ab7624d2dcd305065830ca404554a6f73",
+        "cr": 0,
+        "nul": 0
+      },
+      "canonical_identity_source": "input/batch38-source.json lines 176-216; local last-LF deletion hash independently matched listed blob",
+      "canonical_snapshot": "66db65ab170ca7b90a0975f4200100c215edb10d",
+      "canonical_url": "https://github.com/ACACIA0047/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+      "actual_personally_read_local_ranges": [
+        [
+          1,
+          154
+        ]
+      ],
+      "complete_body_read": true,
+      "mathematical_use": [
+        "DC4 complete algebraic fourth derivative before positivity extraction",
+        "scope comparison for earlier Gram fees"
+      ],
+      "newly_read_predecessor_reviews": false,
+      "votes_transferred": 0,
+      "local_was_modified": false
+    }
+  ],
+  "root_canonical_relation_recheck": [
+    {
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "canonical": {
+        "bytes": 15923,
+        "lf": 266,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+        "cr": 0,
+        "nul": 0
+      },
+      "relation": "original canonical bytes plus one final LF; cache not rewritten"
+    },
+    {
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md",
+      "canonical": {
+        "bytes": 22820,
+        "lf": 386,
+        "sha256": "235f38c338d7d2c5541ec207c3c319a1dca5421d1fc7835a31ff3f3a9e5db5fa",
+        "git_blob": "e49e6d0194262ef4b723a353cd68af2b90aeeeb9",
+        "cr": 0,
+        "nul": 0
+      },
+      "relation": "original canonical bytes plus one final LF; cache not rewritten"
+    },
+    {
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+      "canonical": {
+        "bytes": 9801,
+        "lf": 153,
+        "sha256": "e11771d63b5d502a4e991028a33268e1ad06250091d52770a6f098c48e4891fb",
+        "git_blob": "bc23af8ab7624d2dcd305065830ca404554a6f73",
+        "cr": 0,
+        "nul": 0
+      },
+      "relation": "original canonical bytes plus one final LF; cache not rewritten"
+    }
+  ],
+  "source_HM_read_range_clarification": {
+    "object": "gram-component-second-moment.md",
+    "recorded_requested_last_range": [
+      281,
+      393
+    ],
+    "actual_existing_body_last_range": [
+      281,
+      387
+    ],
+    "full_body_previously_read": true,
+    "frozen_source_modified": false,
+    "new_mathematical_premise": false
+  },
+  "peer_original_author_provenance": [
+    {
+      "object": "weighted-current-path-threshold.md",
+      "identity": {
+        "path": "occupation_research/peer_inputs/weighted-current-path-threshold.md",
+        "bytes": 24731,
+        "lf": 440,
+        "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+        "git_blob": "7a86ec21b99b3ad9908685f18a752106fcceb916",
+        "cr": 0,
+        "nul": 0
+      },
+      "repository": "ACACIA0047/ising-model",
+      "ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md",
+      "tool": "GitHub plugin github_fetch_file",
+      "actual_personally_read_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          320
+        ],
+        [
+          321,
+          440
+        ]
+      ],
+      "complete_body_read": true,
+      "role": "scope and priority comparison; WPT22/WPT29 only for necessary cubic lower constant 6 in OC21",
+      "used_in_new_upper_bound_proof": false,
+      "votes_for_this_candidate": 0
+    },
+    {
+      "object": "weighted-current-path-threshold-review.md",
+      "identity": {
+        "path": "occupation_research/peer_inputs/weighted-current-path-threshold-review.md",
+        "bytes": 13622,
+        "lf": 132,
+        "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+        "git_blob": "97467949f68098a05b26b06f9c111551e3747f9a",
+        "cr": 0,
+        "nul": 0
+      },
+      "repository": "ACACIA0047/ising-model",
+      "ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-review.md",
+      "tool": "GitHub plugin github_fetch_file",
+      "actual_personally_read_ranges": [
+        [
+          1,
+          132
+        ]
+      ],
+      "complete_body_read": true,
+      "role": "scope and priority comparison; WPT22/WPT29 only for necessary cubic lower constant 6 in OC21",
+      "used_in_new_upper_bound_proof": false,
+      "votes_for_this_candidate": 0
+    },
+    {
+      "object": "weighted-current-path-threshold-acceptance.md",
+      "identity": {
+        "path": "occupation_research/peer_inputs/weighted-current-path-threshold-acceptance.md",
+        "bytes": 9378,
+        "lf": 78,
+        "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+        "git_blob": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e",
+        "cr": 0,
+        "nul": 0
+      },
+      "repository": "ACACIA0047/ising-model",
+      "ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-acceptance.md",
+      "tool": "GitHub plugin github_fetch_file",
+      "actual_personally_read_ranges": [
+        [
+          1,
+          78
+        ]
+      ],
+      "complete_body_read": true,
+      "role": "scope and priority comparison; WPT22/WPT29 only for necessary cubic lower constant 6 in OC21",
+      "used_in_new_upper_bound_proof": false,
+      "votes_for_this_candidate": 0
+    }
+  ],
+  "root_peer_fixed_commit_readbacks": {
+    "verified_at_utc": "2026-10-12 13:51:21 UTC",
+    "role": "Exact fixed-commit readbacks after root full reading of all three supplied peer bodies; no new mathematical vote",
+    "objects": [
+      {
+        "object": "weighted-current-path-threshold.md",
+        "ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md",
+        "raw_exact": true,
+        "bytes": 24731,
+        "lf": 440,
+        "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+        "git_blob_sha1": "7a86ec21b99b3ad9908685f18a752106fcceb916"
+      },
+      {
+        "object": "weighted-current-path-threshold-review.md",
+        "ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-review.md",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-review.md",
+        "raw_exact": true,
+        "bytes": 13622,
+        "lf": 132,
+        "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+        "git_blob_sha1": "97467949f68098a05b26b06f9c111551e3747f9a"
+      },
+      {
+        "object": "weighted-current-path-threshold-acceptance.md",
+        "ref": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-acceptance.md",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-acceptance.md",
+        "raw_exact": true,
+        "bytes": 9378,
+        "lf": 78,
+        "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+        "git_blob_sha1": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e"
+      }
+    ]
+  },
+  "root_actual_reading": {
+    "main": "All460 LF earlier in this continuing turn",
+    "source": "All307 LF earlier in this continuing turn",
+    "freeze": "All62 LF earlier in this continuing turn",
+    "review": "All356 LF in1-180 and181-356, earlier in this continuing turn",
+    "review_evidence": "All589 LF, one complete untruncated output earlier in this continuing turn",
+    "author_acceptance": "All107 LF, complete untruncated output earlier in this continuing turn",
+    "author_acceptance_evidence": "All436 LF, complete untruncated output earlier in this continuing turn",
+    "peer_main": "1-220 and221-440, both complete untruncated outputs before this confirmation",
+    "peer_review": "All132 LF, one complete output before this confirmation",
+    "peer_acceptance": "All78 LF, one complete output before this confirmation",
+    "previous_receipt": "All310 LF, one complete output after actual publication and30 raw readbacks",
+    "predecessor_boundary": "RP and DC earlier actual full reading retained; no claim of a new full HM or predecessor-review reading. OC main/review fully reconstruct the used algebra."
+  },
+  "root_reception": {
+    "record_path": "batch52/oc3-reception-confirmed.json",
+    "record_identity": {
+      "bytes": 15763,
+      "lf": 367,
+      "sha256": "60c3056d796cc20df2fb35e6871067a475c176dc884e71abd43c589215cd70b3",
+      "git_blob_sha1": "76cca21f16f272959000595b9ea2548bd8a28461"
+    },
+    "non_navigation_review_inputs": [
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/AGENTS.md",
+        "label": "AGENTS",
+        "bytes": 818,
+        "lf": 31,
+        "sha256": "146f5a47e93f9dd0211e0f20a4b670cbebf694ac12c00a6583cb0f1156fcb333",
+        "git_blob": "2307fb700e652810a5d9f9ca85c3753a826bf24f",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+        "label": "Complete own problem",
+        "bytes": 2305,
+        "lf": 20,
+        "sha256": "8c3ee8807f1bc07ca1e65bb12d6164369ae87946d41243e0ae56a62e9630cd2f",
+        "git_blob": "6ea591be991a23159781de1a2ecdda2912ed3514",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch38-source.json",
+        "label": "Batch-38 source metadata",
+        "bytes": 13960,
+        "lf": 275,
+        "sha256": "a8678f19c281a289b4665e97fe7e666d4b839f65d16585e56963fbd27dc786b4",
+        "git_blob": "f415c35530914e52f5da27b78840f53e6cbc3b11",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+        "label": "root-pair-posterior-budget.md",
+        "bytes": 15924,
+        "lf": 267,
+        "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+        "git_blob": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md",
+        "label": "gram-component-second-moment.md",
+        "bytes": 22821,
+        "lf": 387,
+        "sha256": "d7a71b2a3102f71951d36e4a98ddbf3a19491a22ceafd5bafba2ff9e815c1f77",
+        "git_blob": "62d40b0fb9e688a1088861c6a9c3a39023459ce7",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+        "label": "gram-deletion-covariance-fee.md",
+        "bytes": 9802,
+        "lf": 154,
+        "sha256": "ba60668197bb01a5d7296dec1db29d944b7eb3fabd23807cbdb331e4670fd129",
+        "git_blob": "5be051823c055845dfde726d6a2f99f5968196ac",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third.md",
+        "label": "Frozen OC main",
+        "bytes": 19087,
+        "lf": 460,
+        "sha256": "409433df1d2de0710927286dc5b8c28466b5394079f18c0b272c8b274ccc56e5",
+        "git_blob": "7ec8c671b0f17e7db7ef75e7a545709ae01dec80",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-source.json",
+        "label": "Frozen OC source",
+        "bytes": 13391,
+        "lf": 307,
+        "sha256": "338518f27713952c2b7622fcee67c353a68e27fa65333931b7b488318cc2d198",
+        "git_blob": "f7110909cc2d29122bb314dc301235075d653ae7",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-freeze.json",
+        "label": "Frozen OC author freeze",
+        "bytes": 2340,
+        "lf": 62,
+        "sha256": "489c28c8fc21b4c362d990faa15a6e06441852a7a5869bc1d4241bd9aa37752f",
+        "git_blob": "2f9e6443b05a30476d6269b435a420518aa8d128",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold.md",
+        "label": "Peer weighted-current-path-threshold.md",
+        "bytes": 24731,
+        "lf": 440,
+        "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+        "git_blob": "7a86ec21b99b3ad9908685f18a752106fcceb916",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-review.md",
+        "label": "Peer weighted-current-path-threshold-review.md",
+        "bytes": 13622,
+        "lf": 132,
+        "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+        "git_blob": "97467949f68098a05b26b06f9c111551e3747f9a",
+        "cr": 0,
+        "nul": 0
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-acceptance.md",
+        "label": "Peer weighted-current-path-threshold-acceptance.md",
+        "bytes": 9378,
+        "lf": 78,
+        "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+        "git_blob": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e",
+        "cr": 0,
+        "nul": 0
+      }
+    ],
+    "binding_checks": {
+      "source_to_main": true,
+      "freeze_objects": 2,
+      "review_to_evidence": true,
+      "author_acceptance_to_evidence": true,
+      "stable_review_inputs": 12,
+      "author_protected_objects": 14,
+      "canonical_terminal_LF_relations": 3,
+      "peer_fixed_commit_raw_readbacks": 3
+    },
+    "historical_navigation": [
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+        "old_review_final": {
+          "bytes": 58749,
+          "lf": 386,
+          "sha256": "b9ce40fbc7e2a73d154c6edf54865ae1a185811dc4d7c9bdcf203df384d235db",
+          "git_blob": "f940edb20994df5278383ede2499d3d5279aafae",
+          "cr": 0,
+          "nul": 0
+        },
+        "now": {
+          "bytes": 60372,
+          "lf": 398,
+          "sha256": "0692c4c8a766e69b0dd4572b398b7009cc129e39156a972c583bd6a363ae92a1",
+          "git_blob": "252d55155f3c861c76fa51c6448b08ed89a44356",
+          "cr": 0,
+          "nul": 0
+        },
+        "role": "Historical navigation only; root published batches50/51 since that review. No assertion of unchanged current navigation."
+      },
+      {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/README.md",
+        "old_review_final": {
+          "bytes": 62364,
+          "lf": 431,
+          "sha256": "5044e0ea88b076725c5012d994097f33c2209e01e5f3a1e96acf127aad98a9ff",
+          "git_blob": "295ead384b71d3a8cd7fed7fac35f7c0ebfb2d43",
+          "cr": 0,
+          "nul": 0
+        },
+        "now": {
+          "bytes": 64722,
+          "lf": 445,
+          "sha256": "397a9503689e6f52f46d30d68233418954fc6e4a29035ef5d7eb3979647ccb24",
+          "git_blob": "08895be64f78a10abd61e8943f2bbae358ed0233",
+          "cr": 0,
+          "nul": 0
+        },
+        "role": "Historical navigation only; root published batches50/51 since that review. No assertion of unchanged current navigation."
+      }
+    ],
+    "root_extra_math_votes": 0
+  },
+  "review_completion": {
+    "all_OC1_through_OC21_reviewed": true,
+    "all_unnumbered_proofs_examples_scope_and_source_statements_reviewed": true,
+    "reviewer_personally_reconstructed_proof": true,
+    "reviewer_personally_read_final_review_in_full": true,
+    "final_review_actual_untruncated_read_ranges": [
+      [
+        1,
+        356
+      ]
+    ],
+    "final_review_read_method": "One complete cat output after the final four administrative/notation clarifications to this new review only; no truncated middle",
+    "final_review_modified_after_complete_reread": false,
+    "final_identity_recheck_completed": true
+  },
+  "author_acceptance_vote_record": {
+    "complete_nonauthor_independent_reviews": 1,
+    "reviewer": "/root/review_current_occupation",
+    "new_author_reception_votes": 0,
+    "root_coordination_votes": 0,
+    "old_or_peer_votes_transferred": 0,
+    "reviewer_local_helper_full_review_votes": 0
+  },
+  "methods": {
+    "mathematical_computation_for_OC3": false,
+    "proof": "Analytic finite current identities, labelled derivatives, exact cancellation and fixed fourth matchings.",
+    "normalization_examples": "One isolated spin and a zero-rate physical root on one positive edge, both by hand.",
+    "peer_navigation_computation": "WPT author disclosed old floating navigation; not rerun or certified here and no role in adopted proof.",
+    "root_programs": "uv run Python for text, exact byte identities, copies, binding records and publication guards only.",
+    "AGENTS_body": "Earlier complete actual31-LF read retained; current identity unchanged.",
+    "AGENTS2_body_read": false
+  },
+  "boundaries": {
+    "third_uniform_integrability": "Not proved by OC3 alone",
+    "general_small_positive_exponential": "OPEN",
+    "bare_cubic_optimal6": "OPEN",
+    "arbitrary_order_factorial_recursion": "OPEN",
+    "posterior": "Original Pi0 weighting, inverse Gram, each N_CD, shared output with p_t^3 denominator and moving fourth tensor still unpaid.",
+    "other_candidates": "OC4 and general-field hitting candidates have separate freezes/reviews and are not OC3 or batch52 proof premises.",
+    "theorem": "Original full3D problem OPEN; source-scale/finite-moment result is partial progress only."
+  },
+  "previous_publication": {
+    "path": "input/batch51-publication-receipt.json",
+    "bytes": 11492,
+    "lf": 310,
+    "sha256": "1ca3d55cc342856b21c44ee8b23dfa0765bcefa5c065192b547c932e2ef0c54f",
+    "git_blob_sha1": "b596cdb565cabdd7e602916ee2f97d71373b60cf",
+    "commit": "6b50a565ad415fa538c062a7b8f5d9f444c1b656",
+    "all_changed_raw_exact": true,
+    "count": 30
+  },
+  "report": {
+    "path": "output/batch-52.md",
+    "bytes": 10798,
+    "lf": 188,
+    "sha256": "088190b309ee8e38bbd98f496f2f20e920d15c5ca6389b63100ce7573f3a186b",
+    "git_blob_sha1": "b18c1ad210b0c07d1dc6cca681f991d872e21b40"
+  },
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "bytes": 60372,
+        "lf": 398,
+        "sha256": "0692c4c8a766e69b0dd4572b398b7009cc129e39156a972c583bd6a363ae92a1",
+        "git_blob_sha1": "252d55155f3c861c76fa51c6448b08ed89a44356"
+      },
+      "after": {
+        "bytes": 61643,
+        "lf": 408,
+        "sha256": "257c4f48573d5f424bb801cd8a02298ed84e458973e660a3ea8eda5e9eb0db9b",
+        "git_blob_sha1": "dec9a720db3e56ee6aea008f808ddca9ac302913"
+      },
+      "operation": "Insert batch52; only ENTRY additionally changes the previous batch51 heading to historical."
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "bytes": 80843,
+        "lf": 470,
+        "sha256": "96e352dbc25780dbd01d136f7a099cff31bd88c7248bb8eaa2ac438b2155d6bc",
+        "git_blob_sha1": "0a8b59fd48b41f6821cb572c975a3e5ef8518240"
+      },
+      "after": {
+        "bytes": 81935,
+        "lf": 479,
+        "sha256": "be8bbef057b5c055ed0090f169724db200e99d500ddf0903150eaf3b500ba0ff",
+        "git_blob_sha1": "72548909d4158706a74e49704c8f2b997724274f"
+      },
+      "operation": "Insert batch52; only ENTRY additionally changes the previous batch51 heading to historical."
+    },
+    {
+      "path": "input/README.md",
+      "before": {
+        "bytes": 64722,
+        "lf": 445,
+        "sha256": "397a9503689e6f52f46d30d68233418954fc6e4a29035ef5d7eb3979647ccb24",
+        "git_blob_sha1": "08895be64f78a10abd61e8943f2bbae358ed0233"
+      },
+      "after": {
+        "bytes": 66461,
+        "lf": 455,
+        "sha256": "9fd12e8a8ac65108467ce6895e3569c863bb52dbee70fcc6b09fafdd6ca7a30e",
+        "git_blob_sha1": "fb0901267676367d28e52f6fc1a601dd6737e530"
+      },
+      "operation": "Insert batch52; only ENTRY additionally changes the previous batch51 heading to historical."
+    }
+  ],
+  "reception": {
+    "path": "work/review-batch-52.md",
+    "status": "Pending complete report/source/navigation adoption check; zero additional mathematical votes."
+  },
+  "publication_policy": {
+    "only_own_unit": true,
+    "replaced_existing": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md"
+    ],
+    "exact_copies": 11,
+    "final_manifest_paths": [
+      "work/original-current-occupation-third.md",
+      "work/original-current-occupation-third-source.json",
+      "work/original-current-occupation-third-author-freeze.json",
+      "work/review-original-current-occupation-third.md",
+      "work/review-original-current-occupation-third-evidence.json",
+      "work/original-current-occupation-third-author-acceptance.md",
+      "work/original-current-occupation-third-author-acceptance-evidence.json",
+      "input/batch52-peer-wpt-main.md",
+      "input/batch52-peer-wpt-review.md",
+      "input/batch52-peer-wpt-acceptance.md",
+      "input/batch51-publication-receipt.json",
+      "output/batch-52.md",
+      "input/batch52-source.json",
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "work/review-batch-52.md"
+    ],
+    "counts_derived_from_path_sets": {
+      "old_blobs": 776,
+      "old_directories": 6,
+      "new_files": 14,
+      "changed_existing_files": 3,
+      "changed_files": 17,
+      "final_blobs": 790,
+      "final_directories": 6,
+      "final_entries": 796,
+      "preserved_old_non_navigation": 773
+    },
+    "actual_latest_parent_required": true,
+    "force": false,
+    "all_changed_raw_readbacks_required": true,
+    "receipt_after_actual_success_only": true
+  }
+}

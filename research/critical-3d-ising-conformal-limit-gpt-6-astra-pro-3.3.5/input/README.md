@@ -1,5 +1,15 @@
 # Input
 
+## 第五十二批 v2 来源：真实合并后采用 OC3（2026-10-12）
+
+[batch52-v2-source.json](batch52-v2-source.json)绑定新报告、三导航及发布集合；[v1来源](batch52-source.json)和[v1采用审](../work/review-batch-52.md)原样保留。OC3七件原正文/source/freeze/独审/证据/作者接收/证据以及WPT三件同行精确副本不变，已有OC3完整独审一张，v2采用零新增数学票。
+
+[第51批实际收据](batch51-publication-receipt.json)、[merge实际收据](checkpoint-merge-2026-10-12-publication-receipt.json)与本次发布执行时的真实最新父提交分别记录。merge为eeae4e81，双亲38ea3922/62990e04；已恢复117件历史原件＋9件合并审阅，全部126件3,091,696 B逐字回读。当前插件无可调用清缓存接口；一次只读断连后已重新GET远端状态并成功完成余下核验。
+
+本v2从合并后902 blobs/19目录/921项的实际本unit树出发，按最终路径去重为21个变更：18个新文件＋3份导航，候选920 blobs/19目录/939项，899个既有非导航blob原样继承。v1原17/14/790/6计数仅描述未执行的合并前计划；三份导航新diff从固定merge原始raw重新生成。
+
+[合并说明](../work/checkpoint-merge-2026-10-12/README.md)及其各scope审阅保留AM59有限模型前提和HM6桥的范围。OC3不新增AM59或OC4/OM作为前提；原Q与Gram加权Π不同，共同p³分母、inverse-Gram、moving第四张量和原三维全题仍OPEN。
+
 ## 第五十一批来源与完整计算证书（2026-10-12）
 
 本节为v2采用导航。首版发布树计数的多1错误已另版修正；[首版采用意见](../work/review-batch-51.md)与[完整修订diff](batch51-revision-v2.diff)保留，数学冻结件和原一张THS票不变。

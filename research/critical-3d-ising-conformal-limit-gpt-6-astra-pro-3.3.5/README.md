@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第五十二批 v2：合并后发布原组件三阶矩（2026-10-12）
+
+[报告](output/batch-52-v2.md) · [采用核对](work/review-batch-52-v2.md) · [来源](input/batch52-v2-source.json)。原三维非高斯共形全题仍 OPEN。
+
+- [OC3](work/original-current-occupation-third.md)：任意有限零场自由铁磁图、完整原w、qF≤w、Fk>0，E_Qk[M³+3Mτ+6tr(AB²)]≤10，覆盖qk=0及重复物理标签。源侧精确消去后只付原H3链；联合常数10可达，裸三阶最优未定。
+- 三阶以下固定幂一致可积、二阶尾≤10/L是本结果单独支付的范围。[WPT](input/batch52-peer-wpt-main.md)给必要下界6，保留原作者、审阅和有限路径范围。
+- [OC3独审](work/review-original-current-occupation-third.md)一张PASS及[作者接收](work/original-current-occupation-third-author-acceptance.md)真实完成；v2只核合并后采用，增加零票。
+- [Checkpoint合并](work/checkpoint-merge-2026-10-12/README.md)已实际完成，[126件逐字回读收据](input/checkpoint-merge-2026-10-12-publication-receipt.json)保留服务断连及成功恢复经过；[v1报告](output/batch-52.md)的合并前计数原样留作历史。
+
 ### 第五十一批：较小B/g标记的theta切片精确证书（2026-10-12）
 
 v2修正发布树计数，保留[首版采用意见](work/review-batch-51.md)与[另版diff](input/batch51-revision-v2.diff)；数学包及原一张完整独审不变。

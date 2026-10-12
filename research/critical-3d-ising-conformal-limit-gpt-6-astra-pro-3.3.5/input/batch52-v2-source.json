@@ -1,0 +1,527 @@
+{
+  "schema": "ising335-natural-batch52-postmerge-adoption-v2",
+  "unit": "Ising 3.3.5",
+  "batch": 52,
+  "version": "report-v2",
+  "prepared_at_utc": "2026-10-12T18:39:34.183421+00:00",
+  "original_goal": {
+    "status": "OPEN",
+    "unchanged_problem_git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+    "description": "Original fixed-power full real-mesh critical3D non-Gaussian conformal field and all specified mixed moments."
+  },
+  "baseline": {
+    "commit": "eeae4e81405a754d0312424f293e7496583c1cb0",
+    "root": "c766ec9b6d526f9c4d9fd8e655c1900eb7d36c86",
+    "research": "80daa2143f0f711c9162b5489244dacaa91bdbfe",
+    "own": "e687b29a36fd3d5edf6d4d67be56487b236b792c",
+    "blobs": 902,
+    "directories": 19,
+    "entries": 921,
+    "all_three_trees_untruncated": true
+  },
+  "timeline": {
+    "previous_natural_batch51": "6b50a565ad415fa538c062a7b8f5d9f444c1b656",
+    "actual_checkpoint_merge": "eeae4e81405a754d0312424f293e7496583c1cb0",
+    "first_parent": "38ea39225717552303100145bb2eba1c6f5ef61f",
+    "second_parent": "62990e040e160b802fbe00f9ccb04153aae9182e",
+    "committed_at_utc": "2026-10-12T18:22:13Z",
+    "merge_all_raw_completed_at_utc": "2026-10-12 18:32:19 UTC",
+    "batch52_actual_parent": "Must use the genuine latest main at execution, preserving all other current trees.",
+    "numbering": "Main natural52 and checkpoint historical55-64 remain distinct preserved path sequences."
+  },
+  "historical_v1": {
+    "report": {
+      "path": "output/batch-52.md",
+      "bytes": 10798,
+      "lf": 188,
+      "sha256": "088190b309ee8e38bbd98f496f2f20e920d15c5ca6389b63100ce7573f3a186b",
+      "git_blob_sha1": "b18c1ad210b0c07d1dc6cca681f991d872e21b40"
+    },
+    "source": {
+      "path": "input/batch52-source.json",
+      "bytes": 37858,
+      "lf": 835,
+      "sha256": "ae6165c0fc1d3f8db340316331c42eea5acc4098da9234cf92ece593830d12bb",
+      "git_blob_sha1": "9926d7c40a1b9395b059f7e3a774bc01779effa7"
+    },
+    "adoption_review": {
+      "path": "work/review-batch-52.md",
+      "bytes": 16094,
+      "lf": 158,
+      "sha256": "1d0f280e5c5bbe5bc78ae45d5f331ef8bc5c470097c130675575e5c44b719ee0",
+      "git_blob_sha1": "7be6d721e5bbf5aa79f64a476b27466dbd3d1cfd"
+    },
+    "all_original_bytes_preserved": true,
+    "old_publication_plan_executed": false,
+    "old_counts": {
+      "old_blobs": 776,
+      "old_directories": 6,
+      "new_files": 14,
+      "changed_existing_files": 3,
+      "changed_files": 17,
+      "final_blobs": 790,
+      "final_directories": 6,
+      "final_entries": 796,
+      "preserved_old_non_navigation": 773
+    },
+    "old_pending_records_preserved": true,
+    "explanation": "Old790/6/17 plan was formed before the mandatory merge. Its old navigation identities and pending states are historical evidence, not current main state."
+  },
+  "actual_merge_receipt": {
+    "path": "input/checkpoint-merge-2026-10-12-publication-receipt.json",
+    "bytes": 52499,
+    "lf": 1363,
+    "sha256": "63f66d17e8c641ed7be12dacd409fb407441f0912c40ac9b69d4901d33a378ff",
+    "git_blob_sha1": "29dd6b30e254207cb5ffd6bbb5b403c738945b64",
+    "commit": "eeae4e81405a754d0312424f293e7496583c1cb0",
+    "actual_success": true,
+    "all_126_immutable_raw_exact": true,
+    "total_readback_bytes": 3091696,
+    "review_note": "work/checkpoint-merge-2026-10-12/README.md",
+    "review_intake": "work/checkpoint-merge-2026-10-12/intake.json"
+  },
+  "receipt_recovery": {
+    "prior_failure": {
+      "operation": "read-only immutable raw readback",
+      "path": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit.md",
+      "error": "RemoteProtocolError: Server disconnected without sending a response.",
+      "error_code": "UNKNOWN",
+      "write_failure": false,
+      "prior_exec_cell": "51",
+      "exact_failure_timestamp_not_retained": true
+    },
+    "saved_successful_files_before_recovery": 36,
+    "remaining_files_successfully_completed": 90,
+    "all_resume_pages_had_zero_failures": true,
+    "plugin_capability_check": {
+      "github_cache_clear_refresh_reset_reconnect_callable_found": false,
+      "management_skill_read": true,
+      "cache_clear_performed": false,
+      "permission_changes": false,
+      "uninstall_reinstall": false,
+      "refresh_method": "Fresh GitHub GET main ref and fixed merge commit; lower concurrency raw retry."
+    },
+    "refreshed_main": "eeae4e81405a754d0312424f293e7496583c1cb0",
+    "read_only_retry": true,
+    "merge_not_repeated": true,
+    "failure_was_not_a_permission_denial_or_a_write_failure": true
+  },
+  "exact_11_original_copies": [
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third.md",
+      "path": "work/original-current-occupation-third.md",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 19087,
+      "lf": 460,
+      "sha256": "409433df1d2de0710927286dc5b8c28466b5394079f18c0b272c8b274ccc56e5",
+      "git_blob_sha1": "7ec8c671b0f17e7db7ef75e7a545709ae01dec80"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-source.json",
+      "path": "work/original-current-occupation-third-source.json",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 13391,
+      "lf": 307,
+      "sha256": "338518f27713952c2b7622fcee67c353a68e27fa65333931b7b488318cc2d198",
+      "git_blob_sha1": "f7110909cc2d29122bb314dc301235075d653ae7"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-freeze.json",
+      "path": "work/original-current-occupation-third-author-freeze.json",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 2340,
+      "lf": 62,
+      "sha256": "489c28c8fc21b4c362d990faa15a6e06441852a7a5869bc1d4241bd9aa37752f",
+      "git_blob_sha1": "2f9e6443b05a30476d6269b435a420518aa8d128"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-third.md",
+      "path": "work/review-original-current-occupation-third.md",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 26046,
+      "lf": 356,
+      "sha256": "b7f9d4c187c8aa8ac85da7151ad31018d01b8509eedd9439fb88359da0f4e76e",
+      "git_blob_sha1": "b39d74728bb0c9daa2991d2e6d104fedd8db243a"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-third-evidence.json",
+      "path": "work/review-original-current-occupation-third-evidence.json",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 21205,
+      "lf": 589,
+      "sha256": "a10cf3ee3a4324c8c2e1a3f96626a3a7220cd73258c22c8f5a77d8cc91c82b96",
+      "git_blob_sha1": "e342ce20cc60bf0044e09f5bc1ddb179ada9b350"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-acceptance.md",
+      "path": "work/original-current-occupation-third-author-acceptance.md",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 10417,
+      "lf": 107,
+      "sha256": "a6ceab6569d85790e31f8dfaf1475be9fac64c2332f1160d162e216a68e60c8f",
+      "git_blob_sha1": "9b860f4f268f2f059c3e5fef63f3cf5fa5e671ae"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-acceptance-evidence.json",
+      "path": "work/original-current-occupation-third-author-acceptance-evidence.json",
+      "role": "Exact OC3 mathematical/source/freeze/review/acceptance object",
+      "bytes": 14263,
+      "lf": 436,
+      "sha256": "4c2e8600d18e05ec3e53158f149c1ca1d0b1c96d6b78e674b9cb768ffd45c729",
+      "git_blob_sha1": "259f4e62ff9e01b300fee5cec4163951714609a2"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold.md",
+      "path": "input/batch52-peer-wpt-main.md",
+      "role": "Read-only Ising3.3.9 WPT fixed-commit exact copy; lower constant and scope only, no new peer vote",
+      "bytes": 24731,
+      "lf": 440,
+      "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+      "git_blob_sha1": "7a86ec21b99b3ad9908685f18a752106fcceb916"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-review.md",
+      "path": "input/batch52-peer-wpt-review.md",
+      "role": "Read-only Ising3.3.9 WPT fixed-commit exact copy; lower constant and scope only, no new peer vote",
+      "bytes": 13622,
+      "lf": 132,
+      "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+      "git_blob_sha1": "97467949f68098a05b26b06f9c111551e3747f9a"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-acceptance.md",
+      "path": "input/batch52-peer-wpt-acceptance.md",
+      "role": "Read-only Ising3.3.9 WPT fixed-commit exact copy; lower constant and scope only, no new peer vote",
+      "bytes": 9378,
+      "lf": 78,
+      "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+      "git_blob_sha1": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e"
+    },
+    {
+      "original_path": "/workspace/scratch/d781838df207/batch51/publication-receipt.json",
+      "path": "input/batch51-publication-receipt.json",
+      "role": "Actual previous publication receipt with all30 immutable raw readbacks",
+      "bytes": 11492,
+      "lf": 310,
+      "sha256": "1ca3d55cc342856b21c44ee8b23dfa0765bcefa5c065192b547c932e2ef0c54f",
+      "git_blob_sha1": "b596cdb565cabdd7e602916ee2f97d71373b60cf"
+    }
+  ],
+  "all_14_frozen_v1_objects": [
+    {
+      "path": "input/batch51-publication-receipt.json",
+      "bytes": 11492,
+      "lf": 310,
+      "sha256": "1ca3d55cc342856b21c44ee8b23dfa0765bcefa5c065192b547c932e2ef0c54f",
+      "git_blob_sha1": "b596cdb565cabdd7e602916ee2f97d71373b60cf"
+    },
+    {
+      "path": "input/batch52-peer-wpt-acceptance.md",
+      "bytes": 9378,
+      "lf": 78,
+      "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+      "git_blob_sha1": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e"
+    },
+    {
+      "path": "input/batch52-peer-wpt-main.md",
+      "bytes": 24731,
+      "lf": 440,
+      "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+      "git_blob_sha1": "7a86ec21b99b3ad9908685f18a752106fcceb916"
+    },
+    {
+      "path": "input/batch52-peer-wpt-review.md",
+      "bytes": 13622,
+      "lf": 132,
+      "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+      "git_blob_sha1": "97467949f68098a05b26b06f9c111551e3747f9a"
+    },
+    {
+      "path": "input/batch52-source.json",
+      "bytes": 37858,
+      "lf": 835,
+      "sha256": "ae6165c0fc1d3f8db340316331c42eea5acc4098da9234cf92ece593830d12bb",
+      "git_blob_sha1": "9926d7c40a1b9395b059f7e3a774bc01779effa7"
+    },
+    {
+      "path": "output/batch-52.md",
+      "bytes": 10798,
+      "lf": 188,
+      "sha256": "088190b309ee8e38bbd98f496f2f20e920d15c5ca6389b63100ce7573f3a186b",
+      "git_blob_sha1": "b18c1ad210b0c07d1dc6cca681f991d872e21b40"
+    },
+    {
+      "path": "work/original-current-occupation-third-author-acceptance-evidence.json",
+      "bytes": 14263,
+      "lf": 436,
+      "sha256": "4c2e8600d18e05ec3e53158f149c1ca1d0b1c96d6b78e674b9cb768ffd45c729",
+      "git_blob_sha1": "259f4e62ff9e01b300fee5cec4163951714609a2"
+    },
+    {
+      "path": "work/original-current-occupation-third-author-acceptance.md",
+      "bytes": 10417,
+      "lf": 107,
+      "sha256": "a6ceab6569d85790e31f8dfaf1475be9fac64c2332f1160d162e216a68e60c8f",
+      "git_blob_sha1": "9b860f4f268f2f059c3e5fef63f3cf5fa5e671ae"
+    },
+    {
+      "path": "work/original-current-occupation-third-author-freeze.json",
+      "bytes": 2340,
+      "lf": 62,
+      "sha256": "489c28c8fc21b4c362d990faa15a6e06441852a7a5869bc1d4241bd9aa37752f",
+      "git_blob_sha1": "2f9e6443b05a30476d6269b435a420518aa8d128"
+    },
+    {
+      "path": "work/original-current-occupation-third-source.json",
+      "bytes": 13391,
+      "lf": 307,
+      "sha256": "338518f27713952c2b7622fcee67c353a68e27fa65333931b7b488318cc2d198",
+      "git_blob_sha1": "f7110909cc2d29122bb314dc301235075d653ae7"
+    },
+    {
+      "path": "work/original-current-occupation-third.md",
+      "bytes": 19087,
+      "lf": 460,
+      "sha256": "409433df1d2de0710927286dc5b8c28466b5394079f18c0b272c8b274ccc56e5",
+      "git_blob_sha1": "7ec8c671b0f17e7db7ef75e7a545709ae01dec80"
+    },
+    {
+      "path": "work/review-batch-52.md",
+      "bytes": 16094,
+      "lf": 158,
+      "sha256": "1d0f280e5c5bbe5bc78ae45d5f331ef8bc5c470097c130675575e5c44b719ee0",
+      "git_blob_sha1": "7be6d721e5bbf5aa79f64a476b27466dbd3d1cfd"
+    },
+    {
+      "path": "work/review-original-current-occupation-third-evidence.json",
+      "bytes": 21205,
+      "lf": 589,
+      "sha256": "a10cf3ee3a4324c8c2e1a3f96626a3a7220cd73258c22c8f5a77d8cc91c82b96",
+      "git_blob_sha1": "e342ce20cc60bf0044e09f5bc1ddb179ada9b350"
+    },
+    {
+      "path": "work/review-original-current-occupation-third.md",
+      "bytes": 26046,
+      "lf": 356,
+      "sha256": "b7f9d4c187c8aa8ac85da7151ad31018d01b8509eedd9439fb88359da0f4e76e",
+      "git_blob_sha1": "b39d74728bb0c9daa2991d2e6d104fedd8db243a"
+    }
+  ],
+  "mathematical_adoption": {
+    "candidate": "OC3-author-v1",
+    "original_complete_independent_reviews": 1,
+    "required_revisions": 0,
+    "real_author_acceptance_complete": true,
+    "original_author": "/root/advance_current_occupation",
+    "original_independent_reviewer": "/root/review_current_occupation",
+    "root_role": "Complete source/author reception, scope/adoption and publication. No supplied OC3 proof step.",
+    "new_v1_adoption_math_votes": 0,
+    "new_v2_adoption_math_votes": 0,
+    "new_peer_votes": 0,
+    "root_full_read_reused_from_original_confirmed_reception": true,
+    "confirmation_control_identity": {
+      "bytes": 15763,
+      "lf": 367,
+      "sha256": "60c3056d796cc20df2fb35e6871067a475c176dc884e71abd43c589215cd70b3",
+      "git_blob_sha1": "76cca21f16f272959000595b9ea2548bd8a28461"
+    },
+    "newly_full_read_v1_adoption_review_lf": [
+      1,
+      158
+    ],
+    "AM59_HM6_bridge": "Adopted in the separate merged note; not a new OC3 proof premise.",
+    "claims": {
+      "model": "Every finite loopless zero-field free pair ferromagnet, finite J>=0, unchanged full nonnegative w, F=Gw, q>=0 and q_iF_i<=w_i; every original physical root F_k>0, including q_k=0.",
+      "law": "Original complete source-plus-vacuum integer-current union root component, all source endpoints including outside observations, repeated endpoint root retained, full even multiplicities and vacuum enlargement.",
+      "exact_identity": "F_k E_Qk[M_C^3+3 M_C tau_C+6 tr(A B_C^2)]=6[(G D_q)^3F]_k+U_k",
+      "remainder": "U_k=sum_{mij}[-kappa4(sigma_k,s_m,s_i,s_j)][-kappa4(X,s_m,s_i,s_j)], 0<=U_k<=4[(G D_q)^3F]_k.",
+      "paid_chain": "G D_q F<=F implies [(G D_q)^n F]_k<=F_k, without volume traces or changing source.",
+      "uniform_bound": "E_Qk[M^3+3M tau+6tr(A B^2)]<=10; in particular E_Qk M^3<=10. Retained fee10 attained on q=1 isolated spin; not a claim of bare optimal10.",
+      "tails": "For L>0, Q_k(M>=L)<=min(1,10/L^3); for0<p<3 E[M^p 1_{M>L}]<=10 L^(p-3). No third-power UI follows just from this bound.",
+      "peer_comparison": "WPT exact path family gives necessary lower6; together6<=sup E_Qk M^3<=10. WPT is not used in the upper proof.",
+      "active_block": "Only source-active positive-coupling block can affect B/M/traces; q may be large on source-free disjoint blocks. No unconditional global operator cap asserted.",
+      "original_Gaussian_probe": "Applicable to unchanged original w_R and q=w_R/lambda_R when the finite original data satisfy adaptation; no new infinite-volume or critical-scale passage."
+    },
+    "proof_inputs": {
+      "original_law_and_RP8": "Paid RP1/RP8 all-real-field covariance identities; fixed original Q_k/F_k/q during differentiation.",
+      "fourth_matching": "For any specified pairing 0<=-kappa4(uvij)<=2G_uv G_ij, including repeated pins and zero channels.",
+      "repeated_sixth": "Derived from square-spin generating-function identity; no arbitrary sixth matching/sign or new CJN premise for OC3.",
+      "algebra": "All labelled i,i,j,j Leibniz terms and noncommuting AB/BA retained; tr(B^3) and Mtr(AB) removed by exact identities, not assumed positive.",
+      "no_PSD": "A and B entrywise nonnegative suffice; no deletion Loewner order."
+    },
+    "original_reading_provenance": "Preserved verbatim in input/batch52-source.json; reused with its actual scope/time/roles.",
+    "higher_candidates": "OC4/CNH/CSH/OM retain separate authorship, freezes and review states; not batch52 premises."
+  },
+  "new_root_reading": {
+    "AGENTS_body": [
+      1,
+      31
+    ],
+    "AGENTS2_body": false,
+    "v1_adoption_review": [
+      1,
+      158
+    ],
+    "merge_review_bodies": "Three full final bodies were actually read in the merged intake at18:19:17 UTC.",
+    "merge_receipt": "Whole JSON is mechanically parsed and all126 identity bindings checked; administrative claims and recovery record inspected. Not a new full historical mathematical review.",
+    "v2_report_source_navigation": "Actual final reread is pending at this author preparation; to be received by the following adoption review/receipt.",
+    "no_relabeling_of_peer_or_agent_reads_as_root": true
+  },
+  "report": {
+    "path": "output/batch-52-v2.md",
+    "bytes": 8367,
+    "lf": 118,
+    "sha256": "7ada42bd8c48010bfd4a3ed26ce8f3d5e98768a0faafedcb848aba899a5cf84d",
+    "git_blob_sha1": "cf1dd24a6cec0d9366c320e10341fcea969d908a"
+  },
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "bytes": 60372,
+        "lf": 398,
+        "sha256": "0692c4c8a766e69b0dd4572b398b7009cc129e39156a972c583bd6a363ae92a1",
+        "git_blob_sha1": "252d55155f3c861c76fa51c6448b08ed89a44356"
+      },
+      "after": {
+        "bytes": 61882,
+        "lf": 408,
+        "sha256": "7e2fddcc6970e59e31f307326e3f6fb834bebbcb4685ad228f9dcc4f4940c4b2",
+        "git_blob_sha1": "35fb49b89e56995c249e13095c16cb0bc0c6d11a"
+      },
+      "immutable_before_commit": "eeae4e81405a754d0312424f293e7496583c1cb0",
+      "diff_path": "/workspace/scratch/d781838df207/batch52-v2/navigation-diff-ENTRY.md",
+      "diff": {
+        "bytes": 2130,
+        "lf": 21,
+        "sha256": "07d3eb2981a8de376dbfdf0e041b1f26107151f435c2b5f450b8df12174c02b3",
+        "git_blob_sha1": "4a4ce3c849dce91c5cd082db61f9c650c39cff67"
+      },
+      "operation": "Insert post-merge batch52-v2 navigation; ENTRY alone also relabels old batch51 heading as historical."
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "bytes": 80843,
+        "lf": 470,
+        "sha256": "96e352dbc25780dbd01d136f7a099cff31bd88c7248bb8eaa2ac438b2155d6bc",
+        "git_blob_sha1": "0a8b59fd48b41f6821cb572c975a3e5ef8518240"
+      },
+      "after": {
+        "bytes": 82038,
+        "lf": 479,
+        "sha256": "8b66b663182aa14e2f15dedee4f5be0fe5f1b7776d7b2fca966d69a8dfb4b5dc",
+        "git_blob_sha1": "45599439ad7ab29baec61ce33c00ee9e32817bef"
+      },
+      "immutable_before_commit": "eeae4e81405a754d0312424f293e7496583c1cb0",
+      "diff_path": "/workspace/scratch/d781838df207/batch52-v2/navigation-diff-README.md",
+      "diff": {
+        "bytes": 1539,
+        "lf": 18,
+        "sha256": "94b6247b67622c74990539ab1f2859e6c8d79c81474f9c8713a2124450eca291",
+        "git_blob_sha1": "4eed498fdcf6ced55ee191a6e016970c7618fd61"
+      },
+      "operation": "Insert post-merge batch52-v2 navigation; ENTRY alone also relabels old batch51 heading as historical."
+    },
+    {
+      "path": "input/README.md",
+      "before": {
+        "bytes": 64722,
+        "lf": 445,
+        "sha256": "397a9503689e6f52f46d30d68233418954fc6e4a29035ef5d7eb3979647ccb24",
+        "git_blob_sha1": "08895be64f78a10abd61e8943f2bbae358ed0233"
+      },
+      "after": {
+        "bytes": 66205,
+        "lf": 455,
+        "sha256": "f34642369fc25a0e9b43c142f34c6766b4b4d51c9e2fe73818f90811d4347216",
+        "git_blob_sha1": "cff9fad43d98a8597d014edf6f04f818e62eccd7"
+      },
+      "immutable_before_commit": "eeae4e81405a754d0312424f293e7496583c1cb0",
+      "diff_path": "/workspace/scratch/d781838df207/batch52-v2/navigation-diff-input-README.md",
+      "diff": {
+        "bytes": 1643,
+        "lf": 17,
+        "sha256": "caa7ea9f05287c6fbc244b9c488b9e5d44660ca7b2ea1913f11ea8e25c7967b4",
+        "git_blob_sha1": "ddb20da4aa57615e81bda0087dd3caa5a0e6faad"
+      },
+      "operation": "Insert post-merge batch52-v2 navigation; ENTRY alone also relabels old batch51 heading as historical."
+    }
+  ],
+  "links": {
+    "control_identity": {
+      "bytes": 10286,
+      "lf": 324,
+      "sha256": "19de141bd36b78147fb7188fde8c499a63d08fe94d258ceea94c7cf881f33f2e",
+      "git_blob_sha1": "e2f0480dcfb600b461e16223f943edadbe8e10aa"
+    },
+    "newly_checked_count": 46,
+    "pending_review_links": 3,
+    "scope": "Only new report and inserted navigation blocks; known remote or planned paths. All three raw before bodies were freshly fetched at the immutable merge commit."
+  },
+  "publication": {
+    "final_paths": [
+      "work/original-current-occupation-third.md",
+      "work/original-current-occupation-third-source.json",
+      "work/original-current-occupation-third-author-freeze.json",
+      "work/review-original-current-occupation-third.md",
+      "work/review-original-current-occupation-third-evidence.json",
+      "work/original-current-occupation-third-author-acceptance.md",
+      "work/original-current-occupation-third-author-acceptance-evidence.json",
+      "input/batch52-peer-wpt-main.md",
+      "input/batch52-peer-wpt-review.md",
+      "input/batch52-peer-wpt-acceptance.md",
+      "input/batch51-publication-receipt.json",
+      "output/batch-52.md",
+      "input/batch52-source.json",
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "work/review-batch-52.md",
+      "output/batch-52-v2.md",
+      "input/batch52-v2-source.json",
+      "work/review-batch-52-v2.md",
+      "input/checkpoint-merge-2026-10-12-publication-receipt.json"
+    ],
+    "counts": {
+      "old_blobs": 902,
+      "old_directories": 19,
+      "old_entries": 921,
+      "new_files": 18,
+      "changed_existing_files": 3,
+      "changed_files": 21,
+      "final_blobs": 920,
+      "final_directories": 19,
+      "final_entries": 939,
+      "preserved_old_non_navigation": 899
+    },
+    "replaced_existing": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md"
+    ],
+    "all_899_existing_non_navigation_blobs_preserved": true,
+    "all_117_checkpoint_and_9_merge_review_files_unchanged": true,
+    "only_own_unit": true,
+    "other_unit_trees_protected": 13,
+    "root_and_shared_protected": true,
+    "latest_parent_required": true,
+    "force": false,
+    "success_and_raw_readbacks": "Not yet performed for batch52-v2; required only after actual successful update."
+  },
+  "reception": {
+    "path": "work/review-batch-52-v2.md",
+    "status": "Pending new complete adoption check",
+    "extra_mathematical_votes": 0
+  },
+  "methods": {
+    "python": "uv run, administrative byte/JSON/path/link/tree checks only",
+    "new_mathematical_program": false,
+    "numerical_or_symbolic_math_reruns": false
+  },
+  "remaining": {
+    "original_Q_to_Pi": "No direct transfer claimed; original Gram weights and common-output posterior factors remain distinct.",
+    "original_positive_time_relative_budget": "OPEN",
+    "original_full_3d_problem": "OPEN"
+  }
+}
