@@ -1,0 +1,225 @@
+{
+  "schema": "ising-3.3.5.actual-publication-receipt.v1",
+  "unit": "Ising 3.3.5",
+  "batch": 56,
+  "actual_publication": {
+    "commit": "8349ed84188ebcb93e17beaa57fd9a6627b8887b",
+    "parent": "406a2953eaeab47be47eb45381a693dc2f3923d1",
+    "git_committer_time_utc": "2026-10-12T20:22:14Z",
+    "root_tree": "294ce8dc51f11f65de774cefe0f2068692727c0e",
+    "research_tree": "d3522ec8350e97d92e76d25730452ebb630ee481",
+    "unit_tree": "130a5cd103e1cb53eebe6f668051bc61fc9b5f34",
+    "non_force_compare_and_swap_succeeded": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "success": true
+      },
+      "isError": false
+    },
+    "commit_message": "Ising 3.3.5 batch56: adopt reviewed cycle source and hitting curvature proofs\n\nAdopt CNH and CSH with exact sources, independent reviews and actual author acceptance. Preserve the original full source and fixed Gram marks, including CSH singleton results for all cycle updates and hitting results for root-neighbor updates.\n\nKeep the arbitrary-update hitting extension and actual common-output transport budget open. Include verified batch55 receipt; change only the Ising 3.3.5 unit."
+  },
+  "immutable_raw_verification": {
+    "completed_at_utc": "2026-10-12 20:22:47 UTC",
+    "files": 19,
+    "bytes": 516375,
+    "all_exact_utf8_body_equal": true,
+    "each_immutable_commit": "8349ed84188ebcb93e17beaa57fd9a6627b8887b",
+    "readback_failures": [],
+    "files_verified": [
+      {
+        "path": "work/cycle-neighbor-source-hitting-curvature.md",
+        "bytes": 12413,
+        "lf": 214,
+        "sha256": "ea4040e79c311b283949d5e448104cf1bd07f2244258911a31a29248b42bca37",
+        "git_blob_sha1": "415a56534dcc984892fbb9717f6f6821d52bfe94",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/cycle-neighbor-source-hitting-curvature-source.json",
+        "bytes": 10016,
+        "lf": 197,
+        "sha256": "3cddf4550d40d325d22f9e77b65d823aac0f6393e78cf3d2ebc0935d4feabe74",
+        "git_blob_sha1": "187773b098ae325e76ac2de6ac0e58907a4da717",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/cycle-neighbor-source-hitting-curvature-author-freeze.json",
+        "bytes": 8105,
+        "lf": 144,
+        "sha256": "e05e27afabf865c54f3614de29fcd7f64edd5e1ed1c3e2909390d4497e7f8b3e",
+        "git_blob_sha1": "d0bc053a035bb76acadf171bfaec2d81903a3a88",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/review-cycle-neighbor-source-hitting-curvature.md",
+        "bytes": 22726,
+        "lf": 293,
+        "sha256": "f8ba6641e00211f4e27d0487af2e660fa4ab619533a8c4d22730d9b7621d4aa9",
+        "git_blob_sha1": "d13077f86183bf2d15f1e94db4c973dcdc98d40d",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/cycle-neighbor-source-hitting-curvature-author-acceptance.md",
+        "bytes": 10408,
+        "lf": 109,
+        "sha256": "4af1745836ff684681bcc6d83a8701f71ea0ce949050f831d010aa98b4c0df8f",
+        "git_blob_sha1": "f8cdf0d6b30b5c2fb5b085da6447ee0871eed5d4",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/cycle-source-complete-hitting-curvature.md",
+        "bytes": 21782,
+        "lf": 434,
+        "sha256": "0d580d928caec72070e18754779fb012a2cd6267bed85dca709d6b2099eea461",
+        "git_blob_sha1": "af895103d9d38f4ce08a618cce2ac516ebf38107",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/cycle-source-complete-hitting-curvature-source.json",
+        "bytes": 14362,
+        "lf": 276,
+        "sha256": "3d0840cfdb052b32a5b63eea589845abe697dbf91ef4c79e29a06ec2a8dcfe14",
+        "git_blob_sha1": "4b7006eac3d7680395c732ab2dfaf24e32e2696f",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/cycle-source-complete-hitting-curvature-author-freeze.json",
+        "bytes": 12292,
+        "lf": 217,
+        "sha256": "bfa007f80b62bd49bd27d03f4bb3cf481c6b77cc2fcd855b21a66df96596496a",
+        "git_blob_sha1": "e7d9c4cfe7fbe962c7eeb478b185f793880e0814",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/review-cycle-source-complete-hitting-curvature.md",
+        "bytes": 20453,
+        "lf": 438,
+        "sha256": "7406401334404e04935ac5ba8b99fd57971830406758e75313a209eb6c27f6e0",
+        "git_blob_sha1": "41de807598ea41d4295549ca92fa3020e67918f4",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/review-cycle-source-complete-hitting-curvature-evidence.json",
+        "bytes": 58609,
+        "lf": 1349,
+        "sha256": "5199e0eca7e16298a037378170e2d149f8f8b8018a47c4a42286ad5ca157b3cc",
+        "git_blob_sha1": "ba16a5c333716602627b987d7845cd45974990b1",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/cycle-source-complete-hitting-curvature-author-acceptance.md",
+        "bytes": 8896,
+        "lf": 124,
+        "sha256": "3053bd07df750101ded7bb90963216701b745408b0b3ce58b006cb6414afdd59",
+        "git_blob_sha1": "9f6f79cac4cafb92e9ad6cc02c93d9582e10c2b2",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/cycle-source-complete-hitting-curvature-author-acceptance-evidence.json",
+        "bytes": 31447,
+        "lf": 315,
+        "sha256": "f57b3509014fdb9e7fde0c87157dbb9bc050233c78a4c57296d88b0e5d74928b",
+        "git_blob_sha1": "6a33beb11067057e95fe0d54e58e69a073850402",
+        "exact_utf8": true
+      },
+      {
+        "path": "input/batch55-publication-receipt.json",
+        "bytes": 8182,
+        "lf": 184,
+        "sha256": "b62230ad54fcc734acb8f7988d539080c396a18e6c0ee72526cc785666600af0",
+        "git_blob_sha1": "2fdab0ae03e0595199e6ffc8bac638554326ff7c",
+        "exact_utf8": true
+      },
+      {
+        "path": "output/batch-56.md",
+        "bytes": 10258,
+        "lf": 121,
+        "sha256": "233a6f9c49376017f47a3df3b1f20020faa55dcc0f1f425d2ae33a0401ee5803",
+        "git_blob_sha1": "6d51706ae3904fe1de41a60a11906ef0f9308468",
+        "exact_utf8": true
+      },
+      {
+        "path": "input/batch56-source.json",
+        "bytes": 24089,
+        "lf": 515,
+        "sha256": "dae66276e770360db35a06d777c4fe0a453cc285c8c9008f6f96bcef1ac31ae4",
+        "git_blob_sha1": "69167c7d35b97099cd3578ca86bd6e02df6d6159",
+        "exact_utf8": true
+      },
+      {
+        "path": "ENTRY.md",
+        "bytes": 67367,
+        "lf": 448,
+        "sha256": "d330770537c5e718f3009f8ade02078fe012bfb8b688167b5b303edb5ad9ea52",
+        "git_blob_sha1": "2f8996682f90323c27a6bb9afff8b2b6fcdebeb6",
+        "exact_utf8": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 86281,
+        "lf": 515,
+        "sha256": "066e9ff4e73d9a2fb17fbe5cf9a767591c651951ba97ac0ad6669af0d13fc4d7",
+        "git_blob_sha1": "796e2771d530783afc14f8707839b819748cd174",
+        "exact_utf8": true
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 70947,
+        "lf": 493,
+        "sha256": "ceaea5e2ebef4850f6ec5ed6569a14d567f060f8247a6d458cc727cfba713bec",
+        "git_blob_sha1": "7e53eb7bc7a13a65050e9f231793b4b91e9042eb",
+        "exact_utf8": true
+      },
+      {
+        "path": "work/review-batch-56.md",
+        "bytes": 17742,
+        "lf": 131,
+        "sha256": "102c877bb5cc3dfad629cd2424b7a30e575d4a59cee23eb73964da8eadee0800",
+        "git_blob_sha1": "2eff6f1e422ab5797167c953e3f7cba49ccde6ac",
+        "exact_utf8": true
+      }
+    ]
+  },
+  "tree_accounting": {
+    "changed_paths": 19,
+    "new_blobs": 16,
+    "replaced_navigation_blobs": 3,
+    "unit_blobs_after": 972,
+    "unit_directories_after": 19,
+    "unit_recursive_entries_after": 991,
+    "existing_non_navigation_blobs_preserved": 953,
+    "other_units_preserved": 13,
+    "all_other_unit_and_root_shared_entries_preserved": true,
+    "checkpoint_merge_commit": "eeae4e81405a754d0312424f293e7496583c1cb0",
+    "all_recovered_historical_blobs_and_merge_review_blobs_preserved": true
+  },
+  "frozen_history": {
+    "all_twelve_original_CNH_CSH_proof_review_and_acceptance_objects_preserved_byte_for_byte": true,
+    "original_pending_wording_is_historical": true,
+    "source_manifests_do_not_claim_future_commit_or_self_attest_publication": true,
+    "previous_actual_batch55_receipt_included": true
+  },
+  "adoption": {
+    "mathematical_result": "Finite positive-coupling cycle CNH neighbor-source hitting curvature and CSH source-complete singleton curvature for every update; CSH all nonempty hitting and fixed B/Gram marks for root-neighbor or root updates. Arbitrary independent finite real fields, full source and all repeated labels are retained.",
+    "original_non_author_CNH_reviews": 1,
+    "original_non_author_CSH_reviews": 1,
+    "new_mathematical_votes_from_this_publication": 0,
+    "batch56_adoption_review": "work/review-batch-56.md",
+    "adoption_result": "PASS",
+    "required_corrections": 0,
+    "root_read_review_scope": "All131LF of the frozen adoption review, completed2026-10-12 20:21:17UTC.",
+    "original_problem_status": "OPEN",
+    "unpaid": "Arbitrary-update non-singleton cycle hitting extension; general graph marks; original actual common-output p_t^-3, pair density and moving Hessian/tensor relative positive-time budget; complete critical3D non-Gaussian conformal full scaling-limit theorem."
+  },
+  "final_ref_observation": {
+    "observed_at_utc": "2026-10-12 20:23:41 UTC",
+    "main_sha": "8349ed84188ebcb93e17beaa57fd9a6627b8887b",
+    "meaning": "Observe the current ref without moving it backwards; all raw verification is tied to this immutable publication commit."
+  },
+  "administrative_method": "Exact UTF-8/hash/JSON/link/tree administration only; no mathematical enumeration, simulation, symbolic program or old test rerun. Receipt formed only after successful update and all immutable raw comparisons."
+}

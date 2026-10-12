@@ -1,0 +1,219 @@
+{
+  "schema": "ising-3.3.5-author-source-v1",
+  "candidate": "SAT-author-v1",
+  "title": "原完整张量的一坐标实际观测传递及其迭代缺口",
+  "author": "/root/advance_matrix_marks",
+  "prepared_from_final_main_gate_UTC": "2026-10-12 19:04:50 UTC",
+  "status": {
+    "mathematics": "complete manual analytic author candidate; awaiting its own full independent non-author review",
+    "full_independent_review_votes": 0,
+    "adoption_votes": 0,
+    "original_3d_full_scaling_goal": "OPEN"
+  },
+  "main_binding": {
+    "path": "matrix_mark_research/actual_axis_followup/single-clock-actual-fourth-transport.md",
+    "bytes": 18324,
+    "LF": 408,
+    "sha256": "a42430d73ac140b1a35471fd7e12409fcf904c283246be723693716ab9244904",
+    "git_blob": "79a6945e400e2964a7951025a15af8d5b364565b"
+  },
+  "final_main_author_readback": {
+    "at_UTC": "2026-10-12 19:04:50 UTC",
+    "LF_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        310
+      ],
+      [
+        311,
+        408
+      ]
+    ],
+    "all_408_LF_read": true,
+    "truncated": false,
+    "capacity": "primary author; not an independent review"
+  },
+  "proved_scope": [
+    "Finite zero-field ferromagnet with finite nonnegative couplings and full original nonnegative source X; original observation tensor keeps every ordered q label and repetitions.",
+    "Only one auxiliary observation clock is activated from zero background. Original full w, q, a, T0 and Pi0 remain fixed; all other output coordinates can remain pure noise in the same space.",
+    "SAT7–15: exact original single-field R_C and moving H_C, shared actual p^{-3}, original component means inside the square, and entrywise 0 <= S^(i) <= T^(i).",
+    "SAT16–22: R_i(t) <= 1 + 3 t^2 (q_i + 3 ||A e_i||_2 ||a_{..i}||_HS / ||a||_HS)^2 <= 1 + 48 rho^2 t^2 for all finite t >= 0 when T0 > 0. q_i=0 and source-free independent blocks are treated separately.",
+    "SAT23–29: arbitrary fixed finite background has an exact four-position Bayes partition polynomial, explicit bias-uniform scalar moment bounds through order eight, and an explicit unpaid positive kappa_5 squared term."
+  ],
+  "original_interface_preserved": [
+    "Source channels w_x G_xk / F_k; repeated source=root physical root retained; two original current factorial weights and complete union root component.",
+    "Full original q on I; qF<=w and the explicit full-I rho<=1 cap are retained. No claim that source-free blocks inherit a global cap from the adaptation inequality.",
+    "All ordered root/observation indices and repetitions; T0 = 4 sum_k f_k^2 ||E_Qk B_C||_HS^2; original Pi0 and complete C,D Gram sum.",
+    "Original R_C^2 factors and moving covariance minus 2 d_C d_C^T; E_Qk remains inside the square.",
+    "One shared actual output for C,D; common p^{-3}; original pair normalizer remains inside the exact kernel."
+  ],
+  "proof_dependencies_and_actual_reads": [
+    {
+      "id": "RP",
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "bytes": 15924,
+      "LF": 267,
+      "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+      "git_blob": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a",
+      "actually_read_LF_ranges": [
+        [
+          1,
+          267
+        ]
+      ],
+      "full_text_read": true,
+      "role": "Original current/Q/R, zero-field deletion comparison and moving fourth-tensor identities; actual mathematical interface input."
+    },
+    {
+      "id": "ALB",
+      "path": "actual_average_research/actual-magnitude-leaf-bridge.md",
+      "bytes": 28662,
+      "LF": 493,
+      "sha256": "b4400e54db9bed08ecfa766231e6488c273d8264ae899311c7a035834e33d169",
+      "git_blob": "3f4efc6588e650fe86d9045d9a61c4f114cc09f0",
+      "actually_read_LF_ranges": [
+        [
+          327,
+          398
+        ]
+      ],
+      "full_text_read": false,
+      "role": "ALB26–32 prior scalar fair-channel estimate is credited; the needed short Bayes/Gaussian integration proof is rederived in SAT. No claim to have read all 493 LF in this resumption."
+    },
+    {
+      "id": "MC",
+      "path": "actual_average_research/mass-curl-likelihood-interface.md",
+      "bytes": 18005,
+      "LF": 408,
+      "sha256": "56e7af73395f242df954f30fa9e7b7b1423c5c630826563c02b429c9e0eab0a8",
+      "git_blob": "e821fff6a3d7b041b8aca91b6af6fc36631125f3",
+      "actually_read_LF_ranges": [
+        [
+          1,
+          408
+        ]
+      ],
+      "full_text_read": true,
+      "role": "Full-read boundary and overlap context only; SAT does not claim MC9 or borrow an unpaid MC domination."
+    },
+    {
+      "id": "AC-v2",
+      "path": "actual_average_research/actual-pair-score-contraction-v2.md",
+      "bytes": 21578,
+      "LF": 431,
+      "sha256": "4d0f85b02f5d723ef4ae915b8c8581fd2061c619daf3420f0f2aa3f46d450030",
+      "git_blob": "2f6aa32af5e703565a1f52d4289a52457f8b2341",
+      "actually_read_LF_ranges": [
+        [
+          350,
+          431
+        ]
+      ],
+      "full_text_read": false,
+      "role": "AC21–23 moving-Hessian/Bochner boundary context only. No claim of full 431 LF read in this resumption and no new external DSS premise."
+    },
+    {
+      "id": "MCC",
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/marked-current-coordinate-concavity.md",
+      "bytes": 34611,
+      "LF": 629,
+      "sha256": "10f92a7c18e0d88577fe187853f7ee8f339df5696cd9fdd7f6d316a39c09240f",
+      "git_blob": "86d0f16336222865464e8bca02c16ef1ad3c6186",
+      "actually_read_LF_ranges": [
+        [
+          28,
+          116
+        ]
+      ],
+      "full_text_read": false,
+      "role": "Original marked interface context; no general-graph all-mark curvature premise. Earlier author history included a full 629 LF read, not counted as a new full read here."
+    },
+    {
+      "id": "CSH-main",
+      "path": "matrix_mark_research/source_completion_followup/cycle-source-complete-hitting-curvature.md",
+      "bytes": 21782,
+      "LF": 434,
+      "sha256": "0d580d928caec72070e18754779fb012a2cd6267bed85dca709d6b2099eea461",
+      "git_blob": "af895103d9d38f4ce08a618cce2ac516ebf38107",
+      "actually_read_LF_ranges": [
+        [
+          1,
+          434
+        ]
+      ],
+      "full_text_read": true,
+      "role": "Completed resumption context only; CSH is not a SAT proof premise."
+    },
+    {
+      "id": "CSH-source",
+      "path": "matrix_mark_research/source_completion_followup/cycle-source-complete-hitting-curvature-source.json",
+      "bytes": 14362,
+      "LF": 276,
+      "sha256": "3d0840cfdb052b32a5b63eea589845abe697dbf91ef4c79e29a06ec2a8dcfe14",
+      "git_blob": "4b7006eac3d7680395c732ab2dfaf24e32e2696f",
+      "actually_read_LF_ranges": [
+        [
+          1,
+          276
+        ]
+      ],
+      "full_text_read": true,
+      "role": "Completed resumption identity/read ledger context only; not a mathematical premise or new review vote."
+    },
+    {
+      "id": "CSH-freeze",
+      "path": "matrix_mark_research/source_completion_followup/cycle-source-complete-hitting-curvature-author-freeze.json",
+      "bytes": 12292,
+      "LF": 217,
+      "sha256": "bfa007f80b62bd49bd27d03f4bb3cf481c6b77cc2fcd855b21a66df96596496a",
+      "git_blob": "e7d9c4cfe7fbe962c7eeb478b185f793880e0814",
+      "actually_read_LF_ranges": [
+        [
+          1,
+          217
+        ]
+      ],
+      "full_text_read": true,
+      "role": "Completed resumption binding context only; old author-pending status is not overwritten."
+    }
+  ],
+  "RP_cache_note": {
+    "relation": "The read-only local RP cache has exactly one additional terminal LF versus the canonical blob; no cache edit was made.",
+    "canonical": {
+      "bytes": 15923,
+      "LF": 266,
+      "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+      "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497"
+    }
+  },
+  "contributions": {
+    "primary_author": "Exact original single-axis current transport and shared-output tensor polynomial, T>=S positive structure, three-rank full HS payment, finite Bayes partition polynomial and explicit bias-uniform scalar bound.",
+    "root_author_side": "Adopted feedback to pay chi_C B_C directly by ||a|| and to retain the refined rho-dependent constant, yielding 1+48 rho^2 t^2. This contribution gives zero independent-review votes.",
+    "prior_scalar_credit": "ALB26–32 already pays E tanh^4(gamma S+sqrt(gamma)Z) <= 3 gamma^2; SAT does not claim that scalar estimate as a new discovery.",
+    "not_used": "Root's coarse kappa_6/kappa_8 slice idea is not an assumption, proof step or independent review."
+  },
+  "remaining_open": [
+    "The original simultaneous all-coordinate actual Pi0 average with the original common p^{-3}.",
+    "Controlling the arbitrary-background kappa_5 coefficient norm and the B_2,B_3,B_4 partition tensors relative to the original T0; the positive conditional variance term prevents direct restarting of the zero-background theorem.",
+    "MC9, general fixed-mark domination D, scaling passage and the original 3D non-Gaussian conformal full scaling-limit goal."
+  ],
+  "execution_and_protection": {
+    "new_external_papers_read": 0,
+    "mathematical_programs_or_finite_model_tests_executed": 0,
+    "computation_scope": "uv run Python for identity and JSON bookkeeping only; analytic proofs were developed manually.",
+    "allowed_new_directory": "matrix_mark_research/actual_axis_followup",
+    "prewrite_baseline_UTC": "2026-10-12 18:57:06 UTC",
+    "new_directory_absent_at_baseline": true,
+    "protected_old_file_count": 34,
+    "protected_identity_check_UTC": "2026-10-12 19:04:50 UTC",
+    "all_34_protected_old_files_match": true,
+    "complete_old_identity_manifest": "Stored in the sibling author-freeze JSON; it includes the 29 pre-existing matrix_mark_research files plus RP/MCC/MC/AC-v2/ALB.",
+    "AGENTS2_read": false,
+    "remote_writes": false,
+    "old_or_other_unit_writes": false
+  }
+}

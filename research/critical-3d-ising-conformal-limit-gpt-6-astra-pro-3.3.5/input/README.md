@@ -1,5 +1,13 @@
 # Input
 
+## 第五十七批来源：SAT完整独审与真实作者接收（2026-10-12）
+
+[batch57-source.json](batch57-source.json)逐件绑定SAT七原件、精确work副本、RCO完整独审及MM实际接收。RCO一张SAT非作者票，root/MM作者侧与[发布采用核对](../work/review-batch-57.md)0新数学票，历史pending不回写。
+
+保留零背景单钟、全部原source/rates/有序张量标签、显式全观察域ρ帽、共同p⁻³以及一般有偏背景五阶平方费用。初始矩或固定g曲率不作同步actual正时间的隐藏前提。
+
+[第56批实际收据](batch56-publication-receipt.json)记录8349ed84成功更新及19件516375B固定raw全部相等。本批11新+3导航=14，972/19/991变为983 blobs/19目录/1002项，969旧非导航及其他13unit、根/共享项原样继承，执行时取最新main。
+
 ## 第五十六批来源：CNH与CSH独立接收后采用（2026-10-12）
 
 [batch56-source.json](batch56-source.json)逐件绑定CNH五件和CSH七件的原件、精确副本、完整独审及真实作者接收。CNH/RSC与CSH/CO各自一票；root/MM作者侧及[发布采用核对](../work/review-batch-56.md)0新数学票，历史pending不回写。
