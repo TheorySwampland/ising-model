@@ -1,0 +1,131 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 25,
+  "date_utc": "2026-10-12",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/",
+  "original_problem_status": "OPEN",
+  "original_problem": {
+    "source_id": "Problem",
+    "model": "Exact critical free zero-field unit-coupling nearest-neighbor Ising model on Z^3.",
+    "requirements": "Existence of one fixed c>0 and Delta_sigma in (1/2,1); all-positive-real-mesh convergence without subsequences in S' law and every real-Schwartz mixed moment; a non-Gaussian limiting law; full OS including clustering; smooth separated-point kernels with S2(x,y)=|x-y|^(-2 Delta_sigma); full Mobius covariance on all finite-image tuples including SCT.",
+    "AG_scope": "An additive sufficient geometry for the actual total outside response and an actual-history failure of a pointwise reverse comparison. Neither a proof nor an exact-model negation of the original field problem."
+  },
+  "direct_sources": [
+    {"id": "Problem", "path": "input/problem.md", "bytes": 2354, "LF": 18, "CR": 0, "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634", "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76", "role": "Original problem; report writer freshly read the entire 18-LF text."},
+    {"id": "AG", "path": "work/additive-cavity-geometry-batch-25.md", "bytes": 22250, "LF": 599, "CR": 0, "sha256": "b3b9709884bedb11fc3a09152834518dca103c7992a16f2f0feb67ac56637770", "git_blob": "d5b1adf4bd529d0ca29f62eaf790f3b7b6737e26", "role": "Complete frozen new mathematical object, AG1-AG33 and every unnumbered argument."},
+    {"id": "AG-review", "path": "msg/review-additive-cavity-geometry-batch-25.md", "bytes": 22298, "LF": 392, "CR": 0, "sha256": "1f1470f14becaab3f359a0db827e2627ddfb0bdacf24134c21125c9465adaf65", "git_blob": "56045175311f8cc1bf3cf20b37f9de945524f4dc", "role": "One complete nonauthor independent review; not an extra vote for any predecessor."},
+    {"id": "AG-formation", "path": "msg/formation-additive-cavity-geometry-batch-25.md", "bytes": 13297, "LF": 185, "CR": 0, "sha256": "4dc72337e7fb22b9539e74255a7ab4a071763a63b60581def3e0f792fb1dcca8", "git_blob": "24c14c182f6d9ff828bdbd27da110a6d8dba4adb", "role": "Current 185-LF formation; historical 139-LF review snapshot and appended author acceptance kept distinct."},
+    {"id": "CF", "path": "work/cavity-one-query-response-floor-batch-23.md", "bytes": 28768, "LF": 684, "CR": 0, "sha256": "87a6f78f85c3326a80b26c41b7326c8da6167e75bcb42bf37a8ffeb8c0d9a543", "git_blob": "582e95e206dddee9a0eaa91477d9241fdf9511f3", "role": "Direct paid conditional-covariance and leaf predecessor; complete current main personally read by AG reviewer."},
+    {"id": "CF-review", "path": "msg/review-cavity-one-query-response-floor-batch-23.md", "bytes": 12220, "LF": 216, "CR": 0, "sha256": "ff2709edadd1f6a1eddedab242c2e95aeb405e100f0b9f6aec4ff840b7017b4b", "git_blob": "afb392caa8a05a8a341fc84d0be1fe9eef1c8797", "role": "Complete existing independent CF review, personally read; no new CF vote."},
+    {"id": "OF", "path": "work/one-edge-response-floor-batch-21.md", "bytes": 28115, "LF": 655, "CR": 0, "sha256": "ba138b4f7ca0ffa543b5cd10d4d264656eb657a4d2d84fa5795bc2e19e84c0c0", "git_blob": "a211bf9dd3bc9fa177686c0e5469c1515aeb6ffa", "role": "Original outside law, fixed-edge density, source covariance, and fixed-source limits; complete current main personally read."},
+    {"id": "OF-review", "path": "msg/review-one-edge-response-floor-batch-21.md", "bytes": 14475, "LF": 256, "CR": 0, "sha256": "d0042a21fc864ad5375567acd82d895e668f9ec61fe0f6925bce9c17c852aafa", "git_blob": "de74b8ae20faf2325da93c169d1273c4a839ea13", "role": "Complete existing independent OF review, personally read; no new OF vote."},
+    {"id": "PT", "path": "work/prefix-variance-localization-batch-16.md", "bytes": 23260, "LF": 512, "CR": 0, "sha256": "a54e7c34033bad2cbbf87592c8181e51eff45b2119477cfa78703b653c84d621", "git_blob": "ebd2bd6e8fd74cff5d9c2991fd34e123d0f57072", "role": "Previously completely read actual original-prefix total response framework."},
+    {"id": "PT-review", "path": "msg/review-prefix-variance-localization-batch-16.md", "bytes": 18486, "LF": 380, "CR": 0, "sha256": "07a21139a824291c7b8d38bf38dfbe4c8adeb40bbbb8228f2645cfad15587f0c", "git_blob": "57cc7c34f1e96e3abbd315398d183d1a215fc2f5", "role": "Previously completely read existing independent PT review."},
+    {"id": "ER-scope", "path": "work/edge-response-obstruction-batch-15.md", "bytes": 17583, "LF": 376, "CR": 0, "sha256": "eb200da721a319a4195ddd176f72db913e97110b028730d2803de1817f063c3d", "git_blob": "b2285c43a7fa24a670aac51db2a3fc90dd300401", "role": "Identity bound only in this ledger; author reading is attributed to AG formation. Not an AG lower-bound premise and no new full reviewer ER read."},
+    {"id": "Report", "path": "output/batch-25.md", "bytes": 10828, "LF": 238, "CR": 0, "sha256": "3bdc90f3df71a52a4ab39d1a5c6aa90bc2ac65d406099f0ba8893b74c4d9aa3c", "git_blob": "7291aada6e4ec505658f92916bde376203b6489e", "role": "Self-contained report; authored and fully read back by the same AG reviewer, without an additional mathematical vote."},
+    {"id": "B24-receipt", "path": "msg/publication-batch-24.json", "bytes": 8450, "LF": 184, "CR": 0, "sha256": "c518b08c1d3c490e91e893607c253a3b51a601229d5a1e2b5a2d2faf7a540859", "git_blob": "b3f2fd1ab5544999f5b3d3bb096162d4ef29bb9e", "role": "Previous actual publication receipt; completely read by report/ledger writer, with remote verification attributed to root."}
+  ],
+  "mathematical_roles": {
+    "sole_author": {"actor": "/root/linear_response", "contribution": "Formed the fixed-S^K restoration telescope, separately paid local leaf bounds, whole-K cavity maximum/sum, automatic integrability, and actual six-query star-history example before manuscript delivery.", "author_readback": "Complete initial 597-LF draft, complete precision patch, then complete final 599-LF main. This is self-reading, not an independent vote."},
+    "complete_nonauthor_reviewer": {"actor": "/root/b18_report", "independence": "No contribution to AG formation, mathematical repair or main-file edits. Prior report/ledger work, PG review and postfreeze NSR intake do not constitute AG coauthorship.", "scope": "All AG1-AG33, every unnumbered argument, true law, normalization, constants, degeneracies, source use, finite/infinite limits and nonimplications in all 599 LF.", "verdict": "PASS", "mandatory_revisions": 0, "independent_AG_votes": 1},
+    "root": {"actor": "/root", "formation_role": "Selected the continuation and required exact law, integrability and full proofs; supplied no AG mathematical step or repair.", "recorded_AG_receipt": "Root reported complete AG599 reading in 1-320 and 321-599, complete review392 in 1-205 and 206-392, historical formation139 plus the complete appended140-185, and complete report238 reception without a requested change. No second continuous full final185 formation read is claimed. These are full receptions without an extra independent vote.", "later_integration": "Subsequent ledger reception and publication verification remain separately recorded by root; they do not change the single AG independent vote."},
+    "report_and_ledger": {"actor": "/root/b18_report", "role": "Report author and source/provenance integrator after the sole author's complete acceptance.", "additional_mathematical_votes": 0}
+  },
+  "proof_packet": {
+    "main_source_id": "AG",
+    "review_source_id": "AG-review",
+    "formation_source_id": "AG-formation",
+    "main_changed_by_review": false,
+    "mandatory_revisions": 0,
+    "complete_author_acceptance": "The sole author completely read all 392 LF of the final review in one unclipped display and accepted its entire verdict and scope; formation Section 6 records completion by 2026-10-12 13:00:37 UTC.",
+    "acceptance_append": "Original 139 LF preserved byte for byte; only new Section 6 appended, producing 185 LF. Earlier pending-status text is historical and is explicitly superseded for reception by Section 6.",
+    "reviewer_final_review_readback": "Complete final 392 LF in 1-150, 151-300 and 301-392; all displays complete. Document-only expectation-bracket and set-difference notation was clarified before that final readback; no AG main change.",
+    "report_source_id": "Report",
+    "report_readback": "Complete final 238 LF in 1-140 and 141-238, after full current formation185 and B24 receipt184 reading.",
+    "source_ledger_identity": "This ledger has no self-referential content hash. Its complete identity is recorded by the publishing manifest/receipt and the handoff."
+  },
+  "reported_results": [
+    "AG1-AG8: for the true retained target S^K, R_K >= c_leaf A_K >= (c_leaf/10) B_K, c_leaf=2t^2(1-t)(1-p)^4/(1+t); at most ten oriented retained-neighbor choices per deleted cubic edge.",
+    "AG9-AG11: the same S^K is used at every restoration stage; exact one-edge RN factor (1+t I_i)/(1+t g_i) yields nonnegative increments summing to the actual R_K.",
+    "AG12-AG20: both total-covariance signs are paid; at most four actual closed incident edges give a retained independent Bernoulli(t) leaf; M and S_ext use only H_(K,u), whereas J may use restored K edges; comparison to genuine H is monotone, not equality of marginals.",
+    "AG21-AG23: one maximum per increment, then a sum over distinct restored edges; no joint closing-event probability. Entire A_K <= V/c_leaf and B_K <= 10 V/c_leaf.",
+    "AG24-AG26: the unchanged ordered-pair law, every zero query and original independent FK/seed laws give Rcal >= c_leaf E_nu A_K. Gaussian w_N=g_N/A_N, V_N=1 and all real N>=4 remain exact; no history-length moment, spectral exponent or infrared estimate is needed for AG.",
+    "AG27-AG33: the last initial neighbor yields a genuine five-zero/one-odd terminal star history, with original mass at least t w_x w_y/[V(1+t)^6]; A_K=B_K=0 but its outside response is at least 2t^4(1-p)^5 w_a w_b/(1+t)^6 for perpendicular positive-weight neighbors."
+  ],
+  "source_read_domains": [
+    {"source_ids": "AG, AG-review, AG-formation", "author": "Main full 597-LF draft plus precision patch, then full final599; received complete final review392; original formation139 full read and complete appended Section6 readback.", "reviewer": "Full main599 in 1-220, 221-440, 441-599; full historical formation139 before reviewing; final own review392 full readback.", "report_ledger_writer": "Same reviewer subsequently full-read current formation185 and independently verified its exact old139 prefix; no reassignment of future text to the earlier audit."},
+    {"source_ids": "CF, CF-review", "author": "Complete 679-LF CF draft and complete final precision patch, covering the final684 mathematical text; complete CF review216 accepted. This is not described as a new continuous full final684 read.", "reviewer": "New complete current CF684 in 1-230, 231-460, 461-684, then the complete existing review216; metadata matched exact identities.", "use": "CF6-CF16 supplies the paid conditional-covariance/leaf predecessor, fully restated and changed to a fixed target in AG."},
+    {"source_ids": "OF, OF-review", "author": "Complete 652-LF OF draft and all three final precision clarifications; complete existing review256 accepted. The historical draft-plus-patch coverage is retained.", "reviewer": "New complete final OF655 in 1-230, 231-460, 461-655 and complete review256.", "use": "Original prior, actual outside density, local ordered-source covariance and fixed-source passage. OF's numerical Gaussian floor is not inverted into a new geometry lower bound."},
+    {"source_ids": "PT, PT-review", "author": "Complete PT main512 during B21; no new full PT-review or primary-ancestor read claimed in AG.", "reviewer": "Previously full PT main512 and complete existing review380; reused as the actual-prefix total-budget source.", "use": "Original product experiment, fair scan and total expected q budget; no individual early query theorem follows from the auxiliary restoration index."},
+    {"source_ids": "SP", "author": "Fixed pin LF1-220 was previously read and read again from the exact cached returned text during B25 candidate formation.", "reviewer": "Fresh GitHub read LF1-220 at the exact cited pin; full Sections0-2/SP1-SP6 and the opening of Section3, not complete SP or its full review.", "use": "Rooted neighbor order, all zero queries, exact finite-history cylinder, bounded finite-K critical tilt and the explicitly adopted completion gate. Later SP hit sections and B26 are not AG premises."},
+    {"source_ids": "MH, MH-review", "author": "Complete current MH914 read during B21 with previously clipped 651-805 recovered; no fresh full MH review claimed in AG.", "reviewer": "During B22, full same-byte MH914 and full existing review709 at f448e5b75fcc51c72009b23e40c09a26c3532a05. For AG's cited e2b23524f92a8807ac1993f75d6ca8f174e81fa8, only fresh LF1-1/blob confirmation; returned main blob is identical.", "use": "True clipped/deleted outside laws and fixed-K critical/source passage. Reuse of a previously complete read is not called a new full read."},
+    {"source_ids": "ER-scope", "author": "According to the fully read AG formation: earlier complete ER376 and LF60-155 reread for scope/deduplication.", "reviewer": "Only document-identity binding in this ledger; no fresh full ER manuscript read.", "use": "Boundary concerning earlier endpoint-product failure; not an operative lower-bound premise of AG."},
+    {"source_ids": "Problem, B24-receipt", "report_ledger_writer": "Fresh complete problem18 and complete receipt184. B24 immutable file/tree checks and forum exact readback are root's recorded acts, not repeated remotely by this writer.", "use": "Original goal and prior publication provenance only. Receipt reading does not mean full reading of the nine contained files or direct reading of the forum body."}
+  ],
+  "peer_sources": [
+    {"id": "SP", "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md", "immutable_commit": "63a39a234d604e289221b6c7de66893e6e23f8b2", "plugin_returned_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535", "personal_read_range": "LF1-220; complete operative Sections0-2/SP1-SP6, not the whole source", "full_file_sha256_claim": "None; the plugin's complete-file Git blob is the pinned identity for the retrieved excerpt."},
+    {"id": "MH", "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md", "original_complete_read_commit": "f448e5b75fcc51c72009b23e40c09a26c3532a05", "AG_cited_commit": "e2b23524f92a8807ac1993f75d6ca8f174e81fa8", "bytes": 39049, "LF": 914, "sha256": "9cfd7015ea8631f0ff6c7232e0bfb1664b5821ce2f7641fd27d6bc7f39a94df7", "git_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2", "plugin_returned_blob_at_AG_pin": "b6c3f672efa74661a22e5d0118b1b03fe135aea2", "fresh_read_at_AG_pin": "LF1-1 solely to confirm complete-file blob; same bytes as the earlier full read"},
+    {"id": "MH-review", "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md", "immutable_commit": "f448e5b75fcc51c72009b23e40c09a26c3532a05", "bytes": 29918, "LF": 709, "sha256": "84365f582abea49537cf8af343f127c3e135272075bc95da6f322a6e8e8def4d", "git_blob": "50d392284cd4d9df9b257c3a17f9844662a659a0", "actual_read": "Complete during B22; not freshly fetched or reread during AG"}
+  ],
+  "peer_review_binding_boundary": {
+    "MH": "The already fully read 709-LF existing review identifies the older 876-LF/36,990-byte mathematical freeze. The fully read current914 main includes later status/provenance as stated there. No new old-raw-byte diff or new independent MH certification was performed in AG.",
+    "SP": "The fresh source excerpt includes its own complete-review/status header, but this is not a claim that the AG reviewer newly read the full SP review or all its mathematical sections.",
+    "completion": "The exact critical history-completion gate is adopted through the read SP/MH/PT sources and documented HC ancestry. No new full HC or ADCS primary-paper audit and no quantitative critical-magnetization rate are claimed.",
+    "standing": "All units are equal. Adoption follows explicit assumptions, proofs and source depth, not a unit number or status label."
+  },
+  "historical_formation_snapshot_read_by_review": {
+    "current_source_id": "AG-formation",
+    "historical_source_path": "msg/formation-additive-cavity-geometry-batch-25.md",
+    "bytes": 11025,
+    "LF": 139,
+    "sha256": "c39b2f561be769391396bf1726ff7c5c4ffb95a6930e15d88d59feb6a1688025",
+    "git_blob": "63073e08f0698ae0828cb615f456e94866ee430d",
+    "actual_read": "The reviewer completely read this then-current139 before issuing AG review; later the report/ledger writer completely read current185.",
+    "verification": "Current185's first139 lines were reconstructed and matched the recorded original11,025-byte SHA256 and Git blob exactly. This is a prefix identity check, not a claim of an independently saved old file."
+  },
+  "limits_and_nonresults": {
+    "passage": "Finite K and finite source support first; free-box monotone FK limits on each fixed-deletion graph with finite-path witnesses and positive local conditioning denominators; then source tails controlled by omitted mass and 2W times omitted mass; finite choices/maxima pass; only then average the proper original histories using pointwise bounded A_K,B_K.",
+    "true_law": "Original ordered source pair, every parity query including zeros, fresh independent original FK sample and independent seed are retained. H_(K,u) is the full-K deleted cavity and is not replaced by an original critical field.",
+    "star_boundary": "The positive actual star atom with A_K=0<R_K defeats a pointwise reverse comparison on every admissible history. It does not establish a nonvanishing fraction of the moving history average or refute the original model problem.",
+    "unpaid": "No positive macroscopic E_nu A_K or total response, early linear response, spatial tightness, fixed pure power/same amplitude, all-real-mesh unique field and every Schwartz moment, non-Gaussian limiting witness, complete OS/clustering, smooth separated kernels or full Mobius/SCT.",
+    "postfreeze_candidates": "NSR intake, the proposed history/native bridge, B26 and B27 do not supply AG proof premises or repairs. B26's later independent status is kept in its own batch."
+  },
+  "execution": {
+    "distinct_mathematical_programs": 0,
+    "author_mathematical_runs": 0,
+    "reviewer_mathematical_runs": 0,
+    "report_ledger_writer_mathematical_runs": 0,
+    "B20_diagnostic_reruns": 0,
+    "formal_provers": 0,
+    "metadata_only": "Repository/text retrieval, writing, JSON parsing, line/control counts, SHA256/Git blobs, old-prefix identity and relative-link checks; Python only through uv run. These are not mathematical experiments or verification programs.",
+    "plugin_state": "AG reviewer fresh SP excerpt and MH blob reads succeeded normally. No cache clear or browser fallback was performed."
+  },
+  "previous_publication_saved_now": {
+    "source_id": "B24-receipt",
+    "commit": "6d6ea09d057b3b1418e4d7be1442cea269163f74",
+    "actual_parent": "1804f7e859f8b826ba9716b6400ff9e972ef1d8d",
+    "root_tree": "e315650032e26e81e9baaa64e7ce1cc3985de693",
+    "research_tree": "d88c0a05659ca10348c49ac283f3d0535f0fcb6b",
+    "own_unit_tree": "a300d713ab28a95c2f1bd246fc0c784f4e76081e",
+    "files": 9,
+    "bytes": 164944,
+    "LF": 2284,
+    "verification": "Root's receipt records exact immutable contents and blobs for all9 files, exact actual-parent manifest diff, unchanged external root/research entries and13 peer subtrees. Writer completely read the receipt, without repeating the remote checks.",
+    "concurrent_commits_preserved": 1,
+    "external_paths_preserved": 18,
+    "update_result": "One expected-SHA nonforce ref update returned direct success; final immutable/ref/tree verification succeeded; zero retry writes or abandoned candidates.",
+    "metadata_warning": "Complete manifest whitespace check recorded one README LF312 final-EOF blank-line warning, explicitly accepted without changing reviewed mathematical bytes.",
+    "forum": "Receipt records one exact-readback B18-B23 forum post at https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6124756264; body107 LF/11,264 bytes and its receipt were saved in B24. The AG reviewer did not newly read the whole forum body or perform a forum write.",
+    "cache_boundary": "No exposed GitHub cache-clear/reset/refresh/reconnect operation; all B24 calls completed normally. The earlier B23 create_commit error/refresh/retry remains in its separate preserved receipt.",
+    "storage": "This B24 receipt was created after B24's final remote verification and is being saved in B25, not retroactively in B24."
+  },
+  "publication_policy": {
+    "previous_mathematical_commit": "6d6ea09d057b3b1418e4d7be1442cea269163f74",
+    "actual_B25_parent": null,
+    "B25_commit": null,
+    "parent_rule": "Root refreshes remote main and actual layered trees at publication; the preceding B24 commit is not predeclared as B25's actual parent.",
+    "write_scope": "Only this existing Ising3.3.8 unit. No peer/shared file, frozen predecessor, remote ref or forum was modified by the reviewer/report/ledger writer.",
+    "ledger_role": "Source/provenance artifact, not an additional independent mathematical vote. Later publication details belong in the post-verification receipt."
+  }
+}

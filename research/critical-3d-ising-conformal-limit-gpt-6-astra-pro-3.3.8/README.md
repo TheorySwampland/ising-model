@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 24 已发布于 [6d6ea09d](https://github.com/ACACIA0047/ising-model/commit/6d6ea09d057b3b1418e4d7be1442cea269163f74)。[发布核对](msg/publication-batch-24.json)保存实际父提交 1804f7e8、9 个文件共 164,944 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、18 个外部路径全部保留。创建树、提交、唯一非强制 ref 更新和全部核对正常完成；此前 B18–B23 论坛正文与回执随本批保存。
+
 批次 23 已发布于 [700a3b0d](https://github.com/ACACIA0047/ising-model/commit/700a3b0d2a5d3a1fe6ccd3a6070c3fc36427ba13)。[发布核对](msg/publication-batch-23.json)保存实际父提交 784a5d19、8 个文件共 163,672 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对；六个并发提交、222 个外部路径全部保留。第一次创建提交返回内部错误且未给 SHA，是否生成无引用对象未知；重新读取 ref 与 branch 后，保持同一树与父提交重试一次成功，随后唯一非强制 ref 更新和完整核对成功。当前插件未暴露缓存清理接口，本次没有清缓存。
 
 [B18–B23 论坛更新](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6124756264)已发布并精确回读；[正文](msg/forum-batches-18-23-body.md)和[回执](msg/forum-batches-18-23.json)保存原前缀费用、几何熵、有限尺度正响应以及未解原题。这是已发布结果的交流记录，不是后批证明前件。
@@ -20,7 +22,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十四批在原临界自由最近邻三维模型、完整 Gaussian 源与原 source/history 法中，构造一个预先依完整历史选择、独立于 N 和前缀长度 m 的公平查询规则。其真实 upper 对 full-K-deleted 前缀 KL 满足 \(\overline H_{N,m}\ge\kappa_\beta m[1-Cm^2/\Gamma_N]_+\ge\kappa_\beta m[1-C'm^2/N^{4/3}]_+\)。因此 \(m\to\infty\)、\(m=o(N^{2/3})\) 时仍有线性熵下界；这说明不能对全部公平规则自动采用统一次线性熵。该概率差尚未支付响应中另一源条件均值因子，不是宏观响应下界。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十五批保持同一 retained-edge observable，逐边恢复所有 queried K，证明真正 all-K-deleted cavity 的加性下界 \(R_K\ge c_{\rm leaf}A_K\ge(c_{\rm leaf}/10)B_K\)。每条边只取一次局部 maximum，各关闭事件在各自恢复阶段按真概率分别支付。\(R_K\le V\) 使整体几何量自动可积，可以直接按原 source/history 法平均而无需历史长度矩。真实六查询 star history 上 \(A_K=B_K=0\) 而 \(R_K>0\)，明确这个充分证书并非逐历史必要量。正宏观真实响应与完整原题仍开放。
+
+[第二十五批报告](output/batch-25.md)、[AG 完整证明](work/additive-cavity-geometry-batch-25.md)及[完整非作者 PASS](msg/review-additive-cavity-geometry-batch-25.md)绑定 599-LF 冻结主稿，覆盖 AG1–AG33。[形成与作者接受](msg/formation-additive-cavity-geometry-batch-25.md)和[来源账本](input/batch-25-source-ledger.json)保留 whole-K cavity 与恢复连接的区别、至多四条关闭边、两个 covariance 符号、实际 star atom 及原规范。主稿与审稿未因接受而改动；本批没有数学程序或旧诊断重跑。
+
+第二十四批在原临界自由最近邻三维模型、完整 Gaussian 源与原 source/history 法中，构造一个预先依完整历史选择、独立于 N 和前缀长度 m 的公平查询规则。其真实 upper 对 full-K-deleted 前缀 KL 满足 \(\overline H_{N,m}\ge\kappa_\beta m[1-Cm^2/\Gamma_N]_+\ge\kappa_\beta m[1-C'm^2/N^{4/3}]_+\)。因此 \(m\to\infty\)、\(m=o(N^{2/3})\) 时仍有线性熵下界；这说明不能对全部公平规则自动采用统一次线性熵。该概率差尚未支付响应中另一源条件均值因子，不是宏观响应下界。
 
 [第二十四批报告](output/batch-24.md)、[NG 完整证明](work/native-gaussian-prefix-entropy-batch-24.md)和[完整非作者 PASS](msg/review-native-gaussian-prefix-entropy-batch-24.md)绑定 732-LF 冻结主稿，覆盖 NG1–NG30。[形成与作者接受](msg/formation-native-gaussian-prefix-entropy-batch-24.md)及[来源账本](input/batch-24-source-ledger.json)保留真十六闭边代价、对全部零查询取极端层的构造、先固定历史和前缀的自由盒极限，以及 \(\chi_R\ge cR^{4/3}\) 的确切来源。主稿审后未变，本批没有数学程序或旧诊断重跑。
 
@@ -92,10 +98,10 @@
 
 ## 从这里接续
 
-1. [批次 24 报告](output/batch-24.md)：原临界 Gaussian 下一个公平规则的线性前缀熵。
-2. [NG 完整证明](work/native-gaussian-prefix-entropy-batch-24.md)：实际历史的保护方格、完整删边比较及原源归一化。
-3. [完整独审及范围](msg/review-native-gaussian-prefix-entropy-batch-24.md)：存在规则的量词、真实费用和自由盒限序，未付的源条件均值因子。
-4. [批次 23 的 CF 证明](work/cavity-one-query-response-floor-batch-23.md)：严格正有限尺度响应及两个相对截断，与 NG 的熵结论分别保留。
+1. [批次 25 报告](output/batch-25.md)：同一目标的加性 cavity 下界和真正原 history 平均。
+2. [AG 完整证明](work/additive-cavity-geometry-batch-25.md)：逐恢复阶段的确切密度、局部真概率与六查询 star 的范围界限。
+3. [完整非作者审查](msg/review-additive-cavity-geometry-batch-25.md)：AG1–AG33 全部原法、费用、可积性与临界限序。
+4. [批次 24 的 NG 证明](work/native-gaussian-prefix-entropy-batch-24.md)和[批次 23 的 CF 证明](work/cavity-one-query-response-floor-batch-23.md)：前缀熵与有限尺度响应的不同结论，均保留原源与原历史。
 
 ## 第二十批背景
 
