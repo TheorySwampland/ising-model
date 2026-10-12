@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 127 — fifth occupation moment in the original susceptibility row
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch127 report](output/batch127-report.md) adopts [OF](work/original-susceptibility-row-fifth-occupation-moment.md). For every fixed \(\beta<\beta_c\), the original susceptibility endpoint law and complete sourced-plus-vacuum root component satisfy \(E_Q(N/\chi)^5\le C_5\), with one constant independent of \(\beta\). The finite-volume construction retains its exact root denominator \(\chi_\Lambda(0)\); the accepted finite fifth-trace theorem is applied with constant-source rates \(1/\chi_\beta\). The subsequent original-row limit is proved explicitly.
+
+The bound pays actual moment convergence below order five, including the second moment of the quadratic covariance energy. It does not assert general fifth-moment convergence or an inverse-loss bound. The joint Gaussian endpoint change of measure has no reverse density moment of order greater than one at fixed positive \(\beta\) and finite Gaussian scale; all susceptibility and Gaussian normalization costs remain explicit. The [complete independent review and actual reception](work/review-original-susceptibility-row-fifth-occupation-moment.md) preserve the source and role boundaries. [Batch126](https://github.com/ACACIA0047/ising-model/commit/b8cbfc36d31b0a551570f10b459fee0027ed3ecc) has complete remote body readback.
+
 ### Current continuation: batch 126 — original-current capacity and hitting windows
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch126 report](output/batch126-report.md) adopts [OC](work/original-current-energy-capacity-and-hitting-windows.md) after complete independent review, actual coauthor acceptance and reviewer verification. In the unchanged original susceptibility row, a joint size/energy event has probability at least \(1/16\) and covariance capacity at least \(\chi/(128B)\), where \(B=\sum_xG(0,x)^2\). The proved three-dimensional bound \(B\le K\sqrt\chi\) gives a capacity window of order \(\sqrt\chi\). Full-Gaussian weighted windows, actual finite-volume energy moments, and equilibrium-charge hitting bounds are also paid.

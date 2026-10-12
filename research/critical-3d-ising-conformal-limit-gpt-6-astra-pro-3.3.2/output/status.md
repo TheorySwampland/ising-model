@@ -2,6 +2,23 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 127 status — original susceptibility-row fifth occupation moment adopted
+
+**Original proposition: OPEN.** The [batch127 report](batch127-report.md) adopts [OF1–28](../work/original-susceptibility-row-fifth-occupation-moment.md) with a complete independent PASS, actual coauthor acceptance and the reviewer's later verification. The accepted finite F5 theorem is used with constant-source rates \(q_i=1/\chi_\beta\), weights \(w_i=1\) and \(F_i=\chi_\Lambda(i)\). GKS verifies the finite hypotheses. The rooted source law uses \(G_\Lambda(0,y)/\chi_\Lambda(0)\), including the physical root and all positive even current counts. The original infinite-volume row therefore satisfies
+
+\[
+E_Q(N/\chi_\beta)^5\le C_5,
+\qquad C_5=(73368+259\cdot10^{12})/16.
+\]
+
+Bounded fifth truncation and monotone convergence transfer this upper bound. The proof supplies uniform integrability and actual finite-volume moment convergence for powers strictly below five; fifth-moment convergence is not inferred. A quadratic covariance-energy functional consequently has actual moment convergence below order \(5/2\), including its second moment. Pointwise changing finite-component observables obey the stated growth conditions. Profile convergence under one fixed infinite-volume law through degree five is kept separate from changing-volume fifth-moment convergence.
+
+Every rescaling retains its susceptibility or Gaussian source cost, and the original row mass remains \(D_\chi=\chi/\lambda\). At fixed positive \(\beta\) and finite Gaussian scale, the reverse density of the joint Gaussian endpoint/component law has infinite moments of every order greater than one. This concerns the joint law and does not assert component-marginal density divergence. The original small-loss tail, inverse-row estimate and Binder floor remain unpaid. Fixed pure-power normalization, full real-mesh uniqueness and the full non-Gaussian OS/clustering/Mobius hierarchy remain open; the conditional field-law-to-required-Schwartz-mixed-moments implication remains paid.
+
+Root and geometry_bridge formed OF; even_source_review supplied the single complete nonformer review. Root has now actually received all1510LF of the final review367, source ledger119, source index457, review freeze174, actual coauthor acceptance189, acceptance freeze132 and reviewer verification72. The actual99-LF root reception binds this reading without adding an independent vote. Earlier full OF formation and direct FTD/F5 source readings remain their own recorded acts. Canonical preparation preserves the original proof, review and actual reception bodies and explicitly maps status/link changes and reused sources. Document identities and archive reconstruction are not new whole readings of every source ancestor.
+
+[Batch126](https://github.com/ACACIA0047/ising-model/commit/b8cbfc36d31b0a551570f10b459fee0027ed3ecc) has complete remote readback. Publication checks the fresh main parent and preserves the other thirteen units, shared files and all undeclared own-unit files.
+
 ## Batch 126 status — original-current capacity and hitting windows adopted
 
 **Original proposition: OPEN.** The [batch126 report](batch126-report.md) adopts [OC1–48](../work/original-current-energy-capacity-and-hitting-windows.md) after a complete nonauthor PASS, actual coauthor acceptance and the reviewer's subsequent actual verification. With \(B=\sum_xG(0,x)^2\), the original probability has \(Q\{N\ge\chi/2,\ \mathcal E\le32\chi B\}\ge1/16\), and this event has \(\operatorname{cap}_G(S)\ge\chi/(128B)\). The fixed-subcritical infrared/MMS argument proves \(B\le K\sqrt\chi\). Full-Gaussian energy windows retain \(F_0,F_2,B_w,W\) explicitly; no asymptotic pure power is assumed. Equilibrium charges and two-current intersections give only their specified hitting and overlap probabilities under their explicit laws.

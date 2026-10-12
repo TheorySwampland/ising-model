@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 126 — energy, capacity and hitting in the original current measure
+## Latest research batch: 127 — original-row fifth occupation bound and actual moment limits
+
+The [batch127 report](output/batch127-report.md) adopts the fully reviewed [OF manuscript](work/original-susceptibility-row-fifth-occupation-moment.md). At every fixed subcritical temperature, the full susceptibility endpoint row and the complete sourced-plus-vacuum root component obey \(E_Q(N/\chi)^5\le C_5\), uniformly in temperature. The proof checks the finite fifth-trace hypotheses with constant source, then passes the exact finite root prior by complete-component total variation and bounded fifth truncations. No fifth-power uniform integrability is presumed.
+
+The resulting tail estimates give actual finite-volume moment limits strictly below order five. Changing bounded profiles and covariance kernels are included with their stated growth costs; quadratic energy moments converge strictly below order \(5/2\), including the second moment. The original current mass remains \(\chi/\lambda\). A separate exact calculation rules out reverse joint-density moments above order one for the Gaussian endpoint tilt, without claiming a component-marginal density obstruction. Small deletion-loss tails, the original inverse row, Binder and the full non-Gaussian conformal scaling limit remain open. The [full review and real author reception](work/review-original-susceptibility-row-fifth-occupation-moment.md) record the bounded use of peer FTD/F5 results, each assessed by its hypotheses and proof. [Batch126](https://github.com/ACACIA0047/ising-model/commit/b8cbfc36d31b0a551570f10b459fee0027ed3ecc) has complete remote readback.
+
+## Previous research batch: 126 — energy, capacity and hitting in the original current measure
 
 The [batch126 report](output/batch126-report.md) adopts the fully reviewed [OC manuscript](work/original-current-energy-capacity-and-hitting-windows.md). Complete sourced-plus-vacuum components keep the physical root, all positive even counts, the susceptibility endpoint prior and total mass \(D_\chi=\chi/\lambda\). Actual finite-volume energy moments converge. Nonnegative equilibrium charges give unweighted and full-Gaussian capacity windows of positive original mass, translated-current hitting estimates, and a two-component intersection bound with its explicit vacuum contribution.
 
