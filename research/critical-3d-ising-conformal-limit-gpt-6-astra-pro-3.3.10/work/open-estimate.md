@@ -2637,3 +2637,129 @@ M0、固定有效 \(c,\Delta\)、全实网格唯一非零场、正非 Gaussian
 幅度、完整 scalar OS/clustering、光滑分离核、归一化二点核、
 共同非零 Ward 幅度、trace/Weyl 以及全部有限可容许 Möbius /
 特殊共形协变仍未闭合。
+
+## 22. 第十六批：在真实方差门限内寻找正响应
+
+本节接续第 21 节，原模型、源权、采样范围和所有完整量词不变。
+本批来源与平等 unit 盘点见 [batch 16](../output/batch-16.md)。
+以下新估计仍未给出原题解答。
+
+### 22.1 无 M0 的原历史指数截断
+
+[PB1–PB20](prefix-budget-response.md)固定全部查询 \(K\)，在同一
+原 FK 外边前缀上比较 fresh 下图方差 \(m_n\) 和原上图条件方差
+\(Z_n=E[S^+\mid\mathscr F_n]\)。准确条件商图给 \(0\le m_n\le Z_n\)；
+原 \(S^+\) 的矩界为 \(E(S^+)^p\le(2p-1)!!V^p\)，无需 M0。
+MH13 的可预测正增量及其补偿和满足
+\[
+ \mathfrak a_j=\frac{G_j^+-G_j^-}{1+G_j^-}d_j,\qquad
+ E\mathfrak A_\infty^p\le p^p(2p-1)!!\,V^p .
+ \tag{22.1}
+\]
+停时 \(\tau_B=\inf\{n:Z_n>BV\}\) 保留跨越门限的查询，所以每个
+保留增量的前一状态有 \(d_j\le m_{j-1}\le BV\)。原源及逐点被其
+支配的源在这些 fresh 图上具有相应全部固定偶矩界；不声称每个
+平移源或每个 quotient graph 都继承原 M0。
+
+固定 mesh 和有限 \(K\) 的无限态论证完成后，直接对原 \(\nu_a\)
+积分，得到
+\[
+ 0\le\frac{\mathcal R_a-\mathcal R_a^{(B)}}{V_a}
+ \le r(B):=\min\{1,3/B,2\sqrt2e^{-B/4}\}.
+ \tag{22.2}
+\]
+原历史的全部零查询、原前缀概率、actual quotient 的 parallel
+edges / loops 与聚合源权保留。证明不需要 \(E_{\nu_a}|K_H|<\infty\)。
+因此
+\[
+ \liminf_a\frac{\mathcal R_a}{V_a}>0
+ \iff
+ \exists B<\infty:\quad
+ \liminf_a\frac{\mathcal R_a^{(B)}}{V_a}>0 .
+ \tag{22.3}
+\]
+这是对同一原响应的等价截断，不是其正下界的证明。短路径证书
+\(\mathcal T_{a,\ell,s}^{(B)}\) 保留原两种独立 fresh 条件样本，
+其舍弃量至多 \(r(B)/(c_\ell s^2)\)，
+\(c_\ell=t^{\ell+1}/(1+t)\)。SP 的准确正余项给
+\[
+ 1-\frac{\mu X_a^4}{3V_a^2}
+ \ge\frac{\mathcal F_a+\mathcal R_a^{(B)}}{V_a}
+ \ge\frac{\mathcal F_a}{V_a}
+                  +c_\ell s^2\mathcal T_{a,\ell,s}^{(B)} .
+ \tag{22.4}
+\]
+这一方向不需要 M0 去估计 SP 余项的上界。
+
+**下一实际质量估计：** 找固定 \(B,\ell,s\) 使
+\(\liminf_a\mathcal T_{a,\ell,s}^{(B)}>0\)，或直接给 (22.3) 右边的
+下界。方差门限没有保证两簇质量、两侧平衡或可用短路径出现。
+peer 3.3.8 的真实 leaf 反例仍阻止用完整端点场积替代 cavity
+质量；peer 3.3.2 的 actual current/FK 分离仍阻止混用簇质量。
+
+### 22.2 固定局部平面二次方向不能提供所需正幅度
+
+[LP1–LP17](plane-bond-response-bound.md)对实际
+\(A_{UV}=(U-\theta U)(V-\theta V)/2\) 证明柱函数响应界。
+固定平面区域、固定格点范围 \(r\) 的任意实二自旋和 \(W_\alpha\)
+先合并重复 pair，有
+\[
+ \operatorname{Var}(W_\alpha)
+ \ge \frac{e^{-24\beta_c}}{10[(2r+1)^2-1]}\sum_e\alpha_e^2 .
+ \tag{22.5}
+\]
+这是原态 DLR 的双点残差投影下界，保留跨块二次项。源离平面有
+固定正物理间隙时，同网格 M0 与 MMS 给
+\[
+ \frac{|\operatorname{Cov}(A_{U_aV_a},W_{\alpha_a})|}
+ {\sqrt{\operatorname{Var}(W_{\alpha_a})}}
+ \le C\mathfrak M^2 q_a^2/a
+ =O(a^{2\Delta_\sigma-1})\longrightarrow0
+ \tag{22.6}
+\]
+于题定幂及原采样 mesh。核心不依赖 H2、Gaussian 分支或无限
+条件独立；若另采用 peer CC/PK 的实际半空间条件乘积，便得到
+同一平面条件协方差解释。原切向 \(Q^0\) 模板以 \(r=2\) 属于此类。
+正响应需要超出该固定局部二次探针类；本界不控制整个条件
+协方差的方差，更不控制原三维 CS33。
+
+### 22.3 完整 SCT 可在更少真实源方向上继续估计
+
+[SF1–SF16](source-frequency-response.md)用完整六维源 Fourier
+展开给
+\[
+ |\mathrm{error}|
+ \le C_s w_R a^{-1/2}R^{1/2}A_R K^{3-s},\qquad s>3 .
+ \tag{22.7}
+\]
+原 sampled M0 取 \(w_R=1\)；额外 AN10 才允许
+\(w_R=R^{-2\Delta_\sigma}\)。对有共同紧支撑和全部固定光滑
+半范数界的族，存在同一个维数 \(a^{-o(1)}\) 的实际 OS 源空间，
+误差 \(O(w_RR^{1/2}A_Ra^{1/4})\)。空间经原 null quotient 定义，
+恢复原 source cutoff，不改变整个物理 Gram 的秩。
+
+对实际完整 SCT 核，
+\[
+ \mathbb H_{\rm rec}^{\epsilon}(u;y,z)=
+ \tfrac12f(y)g(z)
+ [F_R^\epsilon(u-c)-F_R^\epsilon(u-y-z+c)] .
+ \tag{22.8}
+\]
+固定任意光滑 \(f,g\)，仅对和坐标展开；明确选取 Gevrey-2 壳与
+辅助平台后，三维尾至多
+\(Cw_R|p|a^{-1/2}R^{1/2}e^{-c\sqrt K}\)。
+\(K=C_\tau\log^2(2/a)\) 给 \(O(a^\tau)\) 误差及
+\(O(\log^6(2/a))\) 维空间。这个空间依赖 \(f,g\)，不能用来声称
+整个光滑源族具有共同 polylog 空间。
+
+全部 half-step、实际 tensor grids、六帽端点、中心项、完整
+Taylor 余项和 SK30 两项均保留。与 CS 远对保留投影合成需另付
+原 CS31 误差；mask 不是 OS 收缩。
+
+**下一实际应力估计：** SF16 中保留源方向上的原应力投影总范数，
+在额外点态幂下要求 inner limsup 至多 \(C|p|R^\kappa\)，
+\(\kappa<2\Delta_\sigma\)，或直接证明完整 signed 壳消失。
+该充分条件还未证明，也未声称与整个 CS33 等价。未重定心壳
+原本已有 rank-one 源表示；源方向数减少本身不消除
+\(a^{-1/2}\)。共同非零 Ward 幅度、compact Ward、trace/Weyl
+以及完整场极限的各项原始义务继续保留。

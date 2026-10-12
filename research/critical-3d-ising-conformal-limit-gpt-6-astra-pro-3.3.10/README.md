@@ -4,7 +4,21 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十五批
+## 当前接续：第十六批
+
+本批从远端 main 的 caa91ce1 恢复，在只读盘点全部 14 个现有 unit 后继续推进；未假定旧会话的未提交内容存在。完整问题仍开放。具体采用范围和原始量词见[第十六批报告](output/batch-16.md)。
+
+| 新结果 | 已经支付 | 继续需要 |
+|---|---|---|
+| [PB 原前缀指数方差截断](work/prefix-budget-response.md)；[独审](msg/batch16-prefix-budget-review.md) | 无需 M0，以真实上方条件方差 \(BV\) 停时，丢弃的原外边反馈至多 \(V\min(1,3/B,2\sqrt2 e^{-B/4})\)；保留原历史全部查询及条件图 | 固定阈值内正确两侧簇质量的正宏观预算 |
+| [LP 平面局部二次探针](work/plane-bond-response-bound.md)；[独审](msg/batch16-plane-bond-review.md) | 原采样 M0 下，固定格点范围任意 signed pair 探针的真实方差标准化响应至多 \(C\mathfrak M^2 q_a^2/a\)，题定幂下趋零 | 超出该局部探针类的正幅度；不由此推断 Gaussian 性 |
+| [SF 完整 SCT 源频率逼近](work/source-frequency-response.md)；[独审](msg/batch16-source-frequency-review.md) | 全部平滑族的共同空间可取维数 \(a^{-o(1)}\)；固定源及选取的 Gevrey 截断可取 \(O(\log^6(2/a))\)，完整误差趋零 | 原物理源方向上的 signed 应力及共同 Ward 幅度 |
+
+PB 的门限使用原 FK 条件质量 martingale，跨阈值那次查询保留；不会把原 M0 逐状态移到 wired 图。LP 包含原张量切向分量，但只处理二维平面探针，不是三维 CS33。SF 保留所有原帽、半步修正、source cutoff 和完整余项；减小源空间本身不支付 raw \(a^{-1/2}\)。
+
+接续入口：[完整报告](output/batch-16.md)、[未闭合估计第 22 节](work/open-estimate.md)、[来源账](input/batch16-source.json)、[独审及贡献范围](msg/review-batch16-scope.md)、[早期 unit 盘点](msg/batch16-survey-early.md)、[近期 unit 盘点](msg/batch16-survey-recent.md)。主方向是同一个原历史下固定方差门限内的正响应，以及更少实际源方向上的完整应力估计。M0、固定纯幂全网格场、非高斯正幅度、完整 OS 与 Möbius 联合命题继续未证。
+
+## 第十五批结果（历史）
 
 核心成果已发布于 [518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb](https://github.com/ACACIA0047/ising-model/commit/518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb)。
 18 个变更文件、628,589 字节已按该不可变提交逐一读回完整 UTF-8
