@@ -1,0 +1,215 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "017",
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "published_batch016_commit": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+    "owned_tree": "9cdeeb8f5c2f9ea287c3bae917652923f7feafd6",
+    "owned_existing_blobs": 359,
+    "recursive_response_truncated": false,
+    "reading_pin_is_not_future_publication_parent": true
+  },
+  "original_target": {
+    "source": "input/problem.md",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "scope": "same fixed c and Delta, all positive real meshes, common S-prime law and all real Schwartz mixed moments, non-Gaussian, full scalar OS and clustering, smooth separated kernels, normalized Riesz covariance and every finite-image Mobius including SCT"
+  },
+  "new_proof": {
+    "key": "FSC",
+    "version": "formal author v1; unchanged after complete review",
+    "body": {
+      "path": "work/folded-sector-completion.md",
+      "bytes": 22279,
+      "lines": 232,
+      "git_blob": "c5144a3e973a41a3ca59ea42ceac1e444940565d",
+      "sha256": "6180450ba2793426034ad160d405c5713a90cde0b5bd21a6096b6c08e841e892"
+    },
+    "mathematical_contributors": [
+      "root",
+      "audit_geometry"
+    ],
+    "author": "audit_geometry",
+    "review": {
+      "path": "work/review-folded-sector-completion.md",
+      "bytes": 20399,
+      "lines": 193,
+      "git_blob": "0bacf624045efd7ce84d164d39701a1649eab3eb",
+      "sha256": "8d6e7081079f0c395f1aa645e600716058693fd08cc7e606afd0ad4ad3239a6b"
+    },
+    "independent_reviewer": "audit_response",
+    "review_verdict": "PASS; zero required mathematical changes",
+    "review_scope": "entire six-section body, FSC1-20 and every unnumbered proof; noncontributor, not claimed fully blind",
+    "reviewed_handoff_git_blob": "691b43e9f2fe5a3518fe15eb68bfb5207634fba7",
+    "acceptance": {
+      "path": "msg/folded-sector-completion.md",
+      "bytes": 10302,
+      "lines": 58,
+      "git_blob": "130a9ad3280eee817c70b28a71cf364462329748",
+      "sha256": "5b6bd8e631b3b1ec5eab1a281618f81cd3ef98708354e40c5cbd09e24ca29b97"
+    },
+    "acceptance_scope": "geometry actually read all 12 sections / 193 LF and accepted without reservation by observed 2026-10-12 13:51:52 UTC; historical pre-acceptance handoff retained",
+    "root_read_scope": "complete author v1 and pre-review handoff; subsequently complete review and final acceptance handoff; contributor, not another review vote"
+  },
+  "direct_dependencies": [
+    {
+      "key": "FE",
+      "path": "work/folded-boundary-exhaustion.md",
+      "git_blob": "472d046e9bea742c81ca75decdf775766e6328f4",
+      "commit": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+      "used": "physical shell comparison, q uniqueness, actual conditional independence, common monotone coupling and sign-only range bound",
+      "credit": "FSC is the adjacent agreement extension, not a repair of FE or a second proof of reveal residual closure",
+      "read_scope": "geometry and root contributors with recorded complete reads; response complete noncontributor review in016 reused with explicit scope"
+    },
+    {
+      "key": "CC",
+      "path": "work/conditional-cumulant.md",
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "used": "actual one-sample physical fold, once-counted plane edges, base membership FKG",
+      "read_scope": "geometry Sections1-5 previously complete and opening180lines again; response Sections1-5 actual previous check; no new complete old-paper certification"
+    },
+    {
+      "key": "ADS",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin",
+        "Vladas Sidoravicius"
+      ],
+      "used": "original three-dimensional critical nearest-neighbor fixed-root plus magnetization tends to zero",
+      "read_scope": "primary first-nine-page model/definitions/Theorem1.2 and Corollaries1.4-1.5 read in016 by root, geometry and response; no additional original-paper read or complete random-current proof review in017",
+      "not_imported": [
+        "decay rate",
+        "random doubled-domain theorem",
+        "scaling limit"
+      ]
+    }
+  ],
+  "targeted_prior_reads": {
+    "commit": "9921f2377e06a65dd0df670765f5842311d1b6fe",
+    "records": [
+      "msg/folded-sector-completion.md",
+      "work/review-folded-sector-completion.md"
+    ],
+    "items": [
+      {
+        "unit": "3.3.6",
+        "path": "work/current-fk-completion.md",
+        "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+        "geometry_read": "complete Sections1-2,5,9,11 and Review; Section3 through initial F9 projection; not complete new-current generation/components proof",
+        "response_read": "complete Sections1-2,5,9,11; not complete Sections6-8 current-component proof",
+        "credited": "two independent original replicas overlap prior, conditional doubled-coupling FK and critical completion/coloring scopes; not silently substituted for physical reflection rho"
+      },
+      {
+        "unit": "3.3.6",
+        "path": "work/current-color-source.md",
+        "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+        "geometry_read": "CC8-13 and complete critical-limit, source/failure and Review sections; integer-counting proof not fully reviewed",
+        "response_read": "opening sources and actual current experiment sections, CC9-13 and complete critical-limit section; not full integer-current normalization"
+      },
+      {
+        "unit": "3.3.3",
+        "path": "work/selected-physical-spins-and-gaussian-observations.md",
+        "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+        "geometry_read": "opening, complete Sections1-2, Section3 through SSG8 ordinary/fresh distinction; last70lines including SSG30-33 and Section8; middle derivations partial",
+        "response_read": "not directly read in017"
+      },
+      {
+        "unit": "3.3.3",
+        "path": "work/local-thermal-scores-and-the-original-colored-variance-gap.md",
+        "git_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+        "geometry_read": "complete275LF and29equations in016; actual replica/conditional-q scope reread in017",
+        "response_read": "not directly read in017"
+      },
+      {
+        "unit": "3.3.3",
+        "path": "work/dobrushin-folded-domain-source-weights.md",
+        "git_blob": "f6e4b2de0ac3551aa94bf2c78d86015f0beff567",
+        "geometry_read": "opening, complete Sections1-2, Section3 through equation5 normalization beginning, complete Sections7-8; external AppendixF not opened",
+        "response_read": "not directly read in017"
+      }
+    ],
+    "root_scope": "actually read author/reviewer records; no new full original-file reading of these peer proofs claimed",
+    "limits": "bounded source-scope check only; empty indexed searches do not establish novelty; no global repository or external priority certification"
+  },
+  "inherited_prior_credit": {
+    "IF": {
+      "path": "work/information-flow.md",
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "commit": "700a3b0d2a5d3a1fe6ccd3a6070c3fc36427ba13",
+      "credit": "original beta_c arbitrary deterministic induced graph with fixed complement uniqueness, and original-plane product; this is not FSC mixed doubled coupling",
+      "read_scope": "geometry completeSection2 and actual stored-response reread; response prior completeSection2; root records not relabeled original-file read"
+    },
+    "PD_IHR": "strong original-beta_c plane scopes retained through the precise016 source audit; no additional broad read claim",
+    "classical_methods": [
+      "finite Edwards-Sokal expansion",
+      "FK single-edge monotonicity",
+      "plus/minus Gibbs sandwich",
+      "countable complete finite-component atom/TV passage",
+      "independent fair component coloring"
+    ],
+    "HJK": "no root or response direct HJK original-paper reading in017; not an inserted proof dependency"
+  },
+  "paid": [
+    "FSC6 averaged agreement shell comparison including plane roots",
+    "actual rho-almost-every agreement Gibbs uniqueness",
+    "FSC13 identification of original lambda_D as unique free kernel",
+    "FSC14 actual two-kernel representation using FE independence",
+    "FSC15 fixed-target sign-oscillation cost",
+    "FSC16-19 canonical wired/free FK equality and no infinite open components",
+    "FSC20 complete finite-component fair coloring reconstructs original physical mu with original rho"
+  ],
+  "not_paid": [
+    "uniform uniqueness for every deterministic D",
+    "absence of infinite active-site induced components",
+    "identification with another sourced-current prior",
+    "growing-root or normalized-source uniform cluster tail",
+    "positive macroscopic normalized response",
+    "fixed exponent/amplitude all-real-mesh scaling limit",
+    "original full non-Gaussian conformal-limit target"
+  ],
+  "archived_postpublication_receipts": [
+    {
+      "path": "msg/publication-015.md",
+      "bytes": 5644,
+      "lines": 56,
+      "git_blob": "0c6fec1fc46a6f4aa7c2892c3807dbcd24658d9c",
+      "sha256": "f5b24f7cd3a19583af97851506b87cfe0696c0f3b517c012850c4be458a7f88d"
+    },
+    {
+      "path": "msg/publication-016.md",
+      "bytes": 4865,
+      "lines": 49,
+      "git_blob": "f4a714dfd1651aaaaa171687849f05750482af99",
+      "sha256": "e7fba490e941db0717eb80453ff3e5ae8ce7df3feff023fd928b220b6f11425d"
+    }
+  ],
+  "programs": {
+    "new_mathematical": 0,
+    "old_checker_reruns": 0,
+    "simulation": 0,
+    "CAS": 0,
+    "administrative": "uv document construction, text and exact-byte identities only"
+  },
+  "publication": {
+    "status": "not yet published at source freeze",
+    "only_owned_unit": true,
+    "preserve_old_non_readme_blobs": 358,
+    "preserve_readme_tail_from": "Batch 016 starts from the actually published",
+    "expected_head_non_force": true,
+    "exclude_unreviewed_batch018": true,
+    "actual_result": "record only after observed success"
+  },
+  "assembly_scope_check": {
+    "checker": "audit_geometry",
+    "role": "017 mathematical contributor; no additional independent mathematical vote",
+    "actual_read": "entire initial report118LF, source206LF, formation41LF and README017 new lines1-26",
+    "findings": "make summary shell domain and zero extension explicit; R integer at least2, roots and finite target inside K_(R-1), real bounded target and rho-a.e. product",
+    "root_action": "all inherited quantifiers restored in report/README; formal body and review unchanged",
+    "record": "msg/batch017-formation.md Section5",
+    "postrevision_read": "not pre-recorded"
+  }
+}
