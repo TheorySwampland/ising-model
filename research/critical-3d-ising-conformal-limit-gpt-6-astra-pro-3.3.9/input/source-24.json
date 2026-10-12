@@ -1,0 +1,805 @@
+{
+  "unit": "Ising 3.3.9",
+  "batch": 24,
+  "research_date_utc": "2026-10-12",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "original_target": "Unchanged original critical free nearest-neighbor Z3 state; fixed c>0 and pure-power Delta_sigma in (1/2,1); full all-real-mesh convergence without subsequences in S-prime; all real Schwartz mixed moments; one real non-Gaussian field, full scalar OS including clustering, smooth separated kernels, pure-power S2, and all finite-image Mobius/SCT covariance. OPEN, not disproved.",
+  "previous_batch_commit": "e2ba254ee31396fb482ebab76b067a2d21bc4373",
+  "previous_unit_tree": "ab1e1abdd67a582887d82213a1b981b05576acbb",
+  "previous_unit_blob_count": 333,
+  "previous_publication_receipt": {
+    "unit": "Ising 3.3.9",
+    "batch": 23,
+    "commit": "e2ba254ee31396fb482ebab76b067a2d21bc4373",
+    "parent": "9f6c133f041bc4d9560aed6e8f6f53a9d59c2bd9",
+    "root_tree": "c096dcd2697989223ce6020bd30458dc47727493",
+    "research_tree": "b6f6049a5944367254bfdffbb91884b053535074",
+    "unit_tree": "ab1e1abdd67a582887d82213a1b981b05576acbb",
+    "changed_paths": 9,
+    "total_unit_blobs": 333,
+    "preserved_previous_nonREADME_blobs": 324,
+    "README22_history_preserved": true,
+    "all_six_formal_objects_and_frozen_report_index_exact": true,
+    "all_root_and_research_siblings_preserved": true,
+    "expected_head_nonforce_update": true,
+    "exact_ref_readback": "e2ba254ee31396fb482ebab76b067a2d21bc4373",
+    "previous_batch_commit": "11224d58b3d1d1daa37a2b10122e0019422e4188",
+    "compare_commits": 1,
+    "local_manifest": "batch23-manifest.json",
+    "abandoned_unpublished_candidates": [
+      "ebab96e1259bcc38c64937fc9120bf3ce0d6f2bb"
+    ]
+  },
+  "research_readonly_main_cut": "604f48fa9ea582e9ca6f7bfa635d894f74d118e9",
+  "research_readonly_own_tree": "ab1e1abdd67a582887d82213a1b981b05576acbb",
+  "AGENTS_full_read_and_unchanged_preflight_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+  "adoption_status": "Both WPT1-29 and APM1-25 v3 have one designated complete nonauthor nonblind PASS and their actual mathematical author has personally read and accepted the complete final review. No mathematical repair. Historical pending wording retained unchanged.",
+  "roles": {
+    "WPT_sole_mathematical_author": "/root/source_split_review",
+    "WPT_designated_reviewer": "Lacia /root; complete post-freeze nonauthor nonblind review, no formation proof steps supplied",
+    "WPT_actual_reception": "/root/source_split_review; personally read the entire exact 132-LF review before writing reception",
+    "APM_sole_mathematical_author": "/root/repeated_sector_bounds",
+    "APM_designated_reviewer": "/root/overlap_subdivision_review; one complete nonauthor nonblind review across v1/v2/v3, finally binding v3",
+    "APM_actual_reception": "/root/repeated_sector_bounds; personally read the entire exact final 388-LF review before writing reception",
+    "root_on_APM": "Direction and problem/scope assignment, synopsis receipt and post-freeze full adoption reading only. No candidate proof steps; no second independent review vote.",
+    "root_packager": "Lacia /root; report, index, source and publication. Packaging does not extend the two review scopes.",
+    "new_designated_votes": {
+      "WPT": 1,
+      "APM": 1
+    },
+    "new_votes_for_author_reception_adoption_packaging_or_program_checks": 0,
+    "other_agent_cross_task_summaries": "Coordination synopses only; no WPT/APM formation proof transfer. WPT first opened later MCE only after its own freeze.",
+    "later_open_tasks": "General rooted third moment and general joint Gram/positive amplitude work are separate unfinished candidates, not adopted in batch24."
+  },
+  "frozen_formal_objects": {
+    "work/weighted-current-path-threshold.md": {
+      "bytes": 24731,
+      "LF": 440,
+      "CR": 0,
+      "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+      "git_blob": "7a86ec21b99b3ad9908685f18a752106fcceb916"
+    },
+    "work/weighted-current-path-threshold-review.md": {
+      "bytes": 13622,
+      "LF": 132,
+      "CR": 0,
+      "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+      "git_blob": "97467949f68098a05b26b06f9c111551e3747f9a"
+    },
+    "work/weighted-current-path-threshold-acceptance.md": {
+      "bytes": 9378,
+      "LF": 78,
+      "CR": 0,
+      "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+      "git_blob": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e"
+    },
+    "work/actual-pair-mass-obstruction-v3.md": {
+      "bytes": 36613,
+      "LF": 502,
+      "CR": 0,
+      "sha256": "aa6d2c97423f4b75f409ef86d55977a054e8fe270b596bdb914c2f424e1bcbc4",
+      "git_blob": "a58ef5bc76e30d552bd4012a3f9f957e4f5a2368"
+    },
+    "work/actual-pair-mass-obstruction-review.md": {
+      "bytes": 39075,
+      "LF": 388,
+      "CR": 0,
+      "sha256": "da0c4a07ff3be033b88c9d284dd14a72447ff7f68981291072ef29d28325cab0",
+      "git_blob": "1c8891e710887ed1cfa19d1adc08895c02baabfd"
+    },
+    "work/actual-pair-mass-obstruction-acceptance.md": {
+      "bytes": 11161,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "12e691a3d534ff49cd314ea5ad49a1f40b08ece5edffeba84cfbd9c003a4df2f",
+      "git_blob": "599afb7a79dc7249119b70b750390d55bc0f07bc"
+    }
+  },
+  "root_actual_reading": {
+    "WPT": "Main 440 LF, author-freeze 162 LF, designated own review 132 LF, and actual author reception 78 LF all fully read in the sustained turn. Independent exact rederivations and scope are in the review. Main and freeze were read after their exact author freeze.",
+    "APM": "Final v3 502 LF fully read in two untruncated ranges 1-270 and 271-502; final designated review 388 LF fully read in ranges 1-205 and 206-388; final actual-author acceptance fully read after freeze. Root is adoption reader, not its designated reviewer.",
+    "report_and_index": "Root personally reread complete final draft bytes before this one-time packaging. This source records actual final identities below.",
+    "ALB": "Root complete main493/review297/actual-reception58 at the exact canonical blobs. No wholesale re-audit of all ancestors follows from these reads.",
+    "GL_AC_MC": "Root complete GL330, AC-v2 431, MC408 mains in this sustained batch. Their old reviews, receptions and every ancestor were not thereby newly read in full. MC9 remains unproved and unadopted.",
+    "KH": "Root fully read main319 and complete review166; no root full-reading claim for the KH embedded JSONs. The APM author read all four extracted provenance bodies. Its designated reviewer read the report-author-freeze266 semantically in full and checked the other three by identity/embedding only. The exact roles remain those in v3 and its review.",
+    "peer_batch28_intake": "Root personally read all 277 LF in ranges 1-160 and 161-277; fixed f448e5b... intake, not current blanket adoption.",
+    "MCE": "Root fully read the 3.3.3 main at blob a9f7d7894a63cdb9e1a93a2b29c556be119ec767 only, as a different-law navigation input. Its review/reception were not read or adopted here.",
+    "unit_navigation": "14 research subtree identities and direct work title inventory checked. Metadata is not semantic full-file reading. A 300-file-capped compare response is not a complete diff.",
+    "author_programs": "Root did not open or execute the two author programs or read/certify their numerical outputs; raw bytes were copied and hashed as transparent author-reported navigation history."
+  },
+  "adopted_WPT": {
+    "law": "Original endpoint prior w_x G_xk/F_k, first current source x triangle k plus independent vacuum, complete union, physical repeated root and positive even counts retained. Unrescaled S=sum_C q.",
+    "path": "Fixed u in (0,1), fixed J=atanh u for all N, full positive source w_i=u^(N-i), p=u^2, a_i=sum_{d=0}^i p^d, d_i=N-i+a_i, q_i=1/d_i.",
+    "adaptation": "Exact F_i=w_i*d_i, q_iF_i=w_i; full A op norm exactly 1 by positive eigenvector and weighted Schur. All finite roots active. No sum(q)<=1 hypothesis.",
+    "complete_component": "Original endpoint uniform on 0..N; L=min(N,endpoint+R), R geometric with (1-p)p^r. Nonterminal probability (1-p^(ell+1))/(N+1), terminal a_N/(N+1), survival d_i/(N+1).",
+    "low_moments": "ES=1; ES^2=2-(N+1)^(-1)sum(2a_i-1)q_i<2, tending to2. Existing general first/second bounds remain DG5/CR4, not a new general theorem.",
+    "distribution_and_UI": "Exact finite-law coupling gives S_N -> Exp(1); fixed-path uniform bound Ee^(theta S)<=1/(1-theta)+(1-u^2)^(-1)e^theta for0<theta<1 gives actual UI. Every fixed real m>0 has ES^m->Gamma(m+1).",
+    "MGF_threshold": "Lambda<1 MGF tends to1/(1-lambda), lambda<=0 by bounded convergence; lambda=1 MGF=log(N+1)+O_u(1); lambda>1 matching explicit (N+1)^(lambda-1) bounds.",
+    "full_class_implications": "No uniform MGF at any lambda>=1. If a general0<lambda<1 constant exists, at least1/(1-lambda); if a positive real m moment bound exists, at leastGamma(m+1). Necessary lower constants only, not general upper bounds.",
+    "limits": "No general small-lambda MGF, n! theorem, Gram-root mixing mass, actual density bound, or original three-dimensional fixed-source field conclusion."
+  },
+  "adopted_APM": {
+    "law": "One original spin sample, one actual output; exact pair e^{-t(M_C+M_D)}integral (p_C0)^2(p_D0)^2/p^3. Auxiliary zero rates keep full output coordinates and do not form inactive-root Gram laws.",
+    "increment_relative_to_inspected_KH": "APM9-10 arbitrary common-deletion conditional inverse-cubic Jensen; APM11 two-sided bounded-interaction comparison with unchanged induced exterior laws. No global priority claim.",
+    "APM9": "E subset C intersect D; qbar zero only on E gives Z_CD(q)>=exp(-2t q(E)) Z_CD(qbar).",
+    "APM11": "Added interaction V with osc Omega and both deleted laws unchanged, fixed rates: exp(-3Omega)Z_mu <= Z_tilde <=exp(3Omega)Z_mu. Total added ferro coupling H gives exp(+-6H). Does not transport Q_k, Pi0 or T0.",
+    "explicit_known_mechanism": "m double-leaf stars, leaf tanhJ=1/2, center chain coupling1/(16m^2); full w=1, leaf rates1/4, center rates1/(4m^2). qF<=w and rho<=17/30.",
+    "original_support": "C=D all centers, q(C)=1/(4m). Exact original Q_c1(C)=(3/4)^(2m)/F_c1 sum_{j=1}^m a_m^(2m-j-1)>0; repeated endpoint retained. Gram factor>=m/128, active root and positive finite T0 give positive original Pi0 atom.",
+    "mass": "Original folded-amplitude z(t)=E(1+3b^2)/(1-b^2)^3 in(1,4864/3375] for every fixedt>0. Z_CC(t)>=exp[-(3/8+t/2)/m]z(t)^m ->infinity with one time-independent parameter sequence.",
+    "attribution": "The star rational factor, small-positive-rate continuity, block amplification and weakly connected supported family principle were already proved in peer KH; APM independently rederived them before finding KH, then corrected attribution in v3. They are not counted as newly discovered.",
+    "not_a_wholesale_KH_strengthening": "KH also proves a moving-kernel obstruction in the narrower original proportional-rate prescription q=w/lambda. APM m>1 with w=1 uses nonproportional adapted rates and proves likelihood mass divergence, not that moving theorem.",
+    "complete_average": "Every target graph is a tree. Inherited original GL forest domination yields fieldwise Gram<=1 and actual L(t)<=1 for all finite t. Positive pair weight is not a uniform typical mass. No general-L counterexample.",
+    "initial_generator": "APM24 explicitly inherits GL7/12 fixed-pair initial derivatives. No new generator or positive-time remainder claimed.",
+    "limits": "No general L upper bound, moving tensor payment, tau-based pair bound, positive original amplitude or original field limit."
+  },
+  "source_identities": {
+    "ALB_main": "3f4efc6588e650fe86d9045d9a61c4f114cc09f0",
+    "ALB_complete_review": "d5297b8af1d29678f74aa3f7d76c14fdbf9846ad",
+    "ALB_actual_author_reception": "cde7a61ce498c955576af8161b2184b99620b412",
+    "RP_main": "016dbf0d0bddadbda6910aa0f24852657732f497",
+    "GL_main": "3fbd1217a482f7cbcdcbcf95e5a30b98ee68906b",
+    "AC_v2_main": "2f6aa32af5e703565a1f52d4289a52457f8b2341",
+    "MC_main": "e821fff6a3d7b041b8aca91b6af6fc36631125f3",
+    "KH_main": "1ef076b7b482cf292b887e88fffdd1e751031a5e",
+    "KH_complete_review": "f44854206ebcdcbe1ef02c1edf994aeb90433892",
+    "KH_wrapper_batch34_source": "21aef2d3521c87682b8c4abb9ebc2148ce7e355a",
+    "KH_actual_peer_root_coauthor_reading_adoption_record": "bc1a83b0209830590d5a46ea1a044c7f58dbfae7",
+    "DG_own": "6588e76bc55a0061e3d1ac96c1085ee57b11a698",
+    "CR_own": "e2b41cef0960af10d93c5560c8de8d2f83509f8d",
+    "MCE_different_law_navigation_only": "a9f7d7894a63cdb9e1a93a2b29c556be119ec767",
+    "other_APM_source_depths": "Exact TG/FC and all19direct-source identities and each author/reviewer actual reading depth remain in APM v3 section8 and complete review section3; source identity alone is not a new root full read."
+  },
+  "external_primary_scope": {
+    "ADC": "https://arxiv.org/pdf/1912.07973v4",
+    "root_actual_read": "Appendix A.2 complete related text at extracted4031-4173, printed50-51, plus returned adjacent context. One/two-point proof boundary only, no all-order conclusion or global absence claim.",
+    "proof_premise_for_new_results": false,
+    "other_author_reading": "APM author exact official DSS/version-history/correction-preview depth is in v3. Unseen corrected formulas and unreviewed external ancestors are not new mathematical premises."
+  },
+  "author_program_history": {
+    "WPT": "Author-reported20,480 floating root/source cases across1024five-vertex graphs, original finite resummation; navigation before analytic proof, no theorem certification by program.",
+    "APM": "Author-reported822exact rational fixed-field cases; no actual Gaussian integration, only finite exploration with no detected pointwise averaged violation in that set.",
+    "root": "No mathematical program run in packaging or either root review. No program output independently certified. Archive preservation is byte-level only.",
+    "python": "All Python via uv; no blanket mathematical-program ban inferred or invented."
+  },
+  "archive_objects": {
+    "input/weighted-current-path-threshold-author-freeze.json": {
+      "bytes": 6513,
+      "LF": 162,
+      "CR": 0,
+      "sha256": "5ccf8c4d28d20501ebda1e9cff72713a8f24e912476e9a7654840bdfcd31d985",
+      "git_blob": "b99dc5d51e76c6448ced207e3438231daa71b65d"
+    },
+    "input/peer-batch28-intake.md": {
+      "bytes": 26574,
+      "LF": 277,
+      "CR": 0,
+      "sha256": "f837ce96dc6c7681d6a84129d92ffaef68f4f675ef5f94c23cdbea2f55bec390",
+      "git_blob": "1d7f42e96f03379a6e3e1842fe1db8af25a69b56"
+    },
+    "input/forum-batches20-23.md": {
+      "bytes": 11390,
+      "LF": 130,
+      "CR": 0,
+      "sha256": "c1e5b832e2468ace16b26a9833441e58fd760cc811aa57faa477da86e9dcbd02",
+      "git_blob": "e8ef341e2838e0af5279f0827e856c4966e768cb"
+    },
+    "input/forum-batches20-23-receipt.json": {
+      "bytes": 587,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "5451ff330da90e5e8ce309876432061caa44236ef133728e3437fd5dd0ca25b2",
+      "git_blob": "4dfb879ca4d53d8ea1309c745a49f3d460bc0ef4"
+    },
+    "input/weighted_occupation_probe.py": {
+      "bytes": 4248,
+      "LF": 103,
+      "CR": 0,
+      "sha256": "1596f616b67675ef2c909a45a2976bb57d1226fddcd62a2b370fa6cdf59c99d0",
+      "git_blob": "9d52ab1cc5a22c627e109258879e71a3a698579e"
+    },
+    "input/weighted_occupation_probe_result.json": {
+      "bytes": 8096,
+      "LF": 448,
+      "CR": 0,
+      "sha256": "7dfeb8a3469703d96179c0983f906b248a67e909c555cb7b528d41e7fcedb17f",
+      "git_blob": "efc97af997fb3055def21c6ef95958ac321e245c"
+    },
+    "input/actual-gram-small-graph-explore.py": {
+      "bytes": 5411,
+      "LF": 129,
+      "CR": 0,
+      "sha256": "1e70176cf9e03968335ff57bc681ae58502bcbc3f25b1c7db3036bc6772e62cf",
+      "git_blob": "7e537109b638337e5ac3bd052c935af72da7cdf5"
+    },
+    "input/actual-gram-small-graph-explore.log": {
+      "bytes": 4239,
+      "LF": 25,
+      "CR": 0,
+      "sha256": "034c82a45d326c071f268682149441e82c6063d5e02183342f834f095985249b",
+      "git_blob": "8a1c6757dc719ef5b1e4e29de22567262c917fa1"
+    }
+  },
+  "historical_versions": {
+    "input/actual-pair-mass-obstruction-history.json": {
+      "bytes": 62748,
+      "LF": 28,
+      "CR": 0,
+      "sha256": "c98455fed0910b8802cc55a2f767462383c3893a65347ef495aa66a91348094f",
+      "git_blob": "dfec21caea48d16bce75a4cf7273cfd96ac2dfa8"
+    }
+  },
+  "forum_record": {
+    "comment_id": 6123464558,
+    "posted_at_utc": "2026-10-12T11:35:48Z",
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6123464558",
+    "body": "input/forum-batches20-23.md",
+    "receipt": "input/forum-batches20-23-receipt.json",
+    "action_this_batch": "Archive exact previously sent and read-back20-23summary only. No duplicate post."
+  },
+  "structural_preflight": {
+    "unit": "Ising 3.3.9",
+    "batch": 24,
+    "kind": "readonly_structural_intake_not_content_review",
+    "research_intake_head": "604f48fa9ea582e9ca6f7bfa635d894f74d118e9",
+    "research_intake_root": {
+      "sha": "e5855b1440c9917509fb2cd70e07133768380d44",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e5855b1440c9917509fb2cd70e07133768380d44",
+      "tree": [
+        {
+          "path": ".gitignore",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+          "size": 47,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+        },
+        {
+          "path": "AGENTS.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+          "size": 817,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+        },
+        {
+          "path": "AGENTS2.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+          "size": 427,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+        },
+        {
+          "path": "research",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "a2dc0abf1f2870703033b9e1d573ab065990cb76",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/a2dc0abf1f2870703033b9e1d573ab065990cb76"
+        },
+        {
+          "path": "sidecar",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+        },
+        {
+          "path": "template",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+        },
+        {
+          "path": "workflow",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+        }
+      ],
+      "truncated": false
+    },
+    "research_intake_research": {
+      "sha": "a2dc0abf1f2870703033b9e1d573ab065990cb76",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/a2dc0abf1f2870703033b9e1d573ab065990cb76",
+      "tree": [
+        {
+          "path": ".gitkeep",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "size": 1,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-defect",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "8030664fa2869d440d0f88bc423e28339991fb94",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/8030664fa2869d440d0f88bc423e28339991fb94"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "0ca629e62ecdaca4917aba4abde0869fc2d9546f",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/0ca629e62ecdaca4917aba4abde0869fc2d9546f"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "6eaf3ef444ff62667b11beee2d69ae9cecb989be",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/6eaf3ef444ff62667b11beee2d69ae9cecb989be"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "7e98dc74dd9529169d58ce5e1d268184e3a8b990",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7e98dc74dd9529169d58ce5e1d268184e3a8b990"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "c83a4ac76eddf368a11d4cc7a26ec00e046484f4",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c83a4ac76eddf368a11d4cc7a26ec00e046484f4"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "316312b127261d7042c868410a9203288fa39c32",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/316312b127261d7042c868410a9203288fa39c32"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b1f06e0e27d17d958ede7993356122f1b10a198"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "4fe4d0e7a3b3b454d4c143f51e252f57063a9bea",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/4fe4d0e7a3b3b454d4c143f51e252f57063a9bea"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "ab1e1abdd67a582887d82213a1b981b05576acbb",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/ab1e1abdd67a582887d82213a1b981b05576acbb"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2dc7001d08185d185eea5bd68a7a73a7211cd07b",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2dc7001d08185d185eea5bd68a7a73a7211cd07b"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+        }
+      ],
+      "truncated": false
+    },
+    "publication_preflight_head": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+    "publication_preflight_commit": {
+      "sha": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "node_id": "C_kwDOUxwH_toAKDkzYTQwMTczMGMwZDgyNjJiZjdlZWVlZTA1ZDhkZDVjYzE0NTY1N2E",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "html_url": "https://github.com/ACACIA0047/ising-model/commit/93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "author": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-12T12:15:19Z"
+      },
+      "committer": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-12T12:15:19Z"
+      },
+      "tree": {
+        "sha": "65e3a6ea8c8bebf554b9744fc1df816fa746a847",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/65e3a6ea8c8bebf554b9744fc1df816fa746a847"
+      },
+      "message": "Ising 3.3.10: native occupation cancellation and localized capacity quantile\n\nProve the source-uniform weighted native occupation/capacity comparison and its deterministic triple-convolution consequence. Obtain an all-real Gaussian-source event on the actual native odd component with simultaneous spatial containment and an explicit capacity level.\n\nComplete noncontributor review and author reception close the finite-mass normalization and small-radius scope corrections. Credit the prior conditional-quantile mechanism, first-current-positive mean floor and known numerical Binder rates. A fixed event probability does not supply a fixed capacity level; the original non-Gaussian conformal scaling-limit problem remains open. Only this unit changes.",
+      "parents": [
+        {
+          "sha": "c233313bef7baded9e03d888087008d5cdd4dbed",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/c233313bef7baded9e03d888087008d5cdd4dbed",
+          "html_url": "https://github.com/ACACIA0047/ising-model/commit/c233313bef7baded9e03d888087008d5cdd4dbed"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "publication_preflight_root": {
+      "sha": "65e3a6ea8c8bebf554b9744fc1df816fa746a847",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/65e3a6ea8c8bebf554b9744fc1df816fa746a847",
+      "tree": [
+        {
+          "path": ".gitignore",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+          "size": 47,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+        },
+        {
+          "path": "AGENTS.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+          "size": 817,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+        },
+        {
+          "path": "AGENTS2.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+          "size": 427,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+        },
+        {
+          "path": "research",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "3ba62a4e3f738583b9be4f1e675652433c616701",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3ba62a4e3f738583b9be4f1e675652433c616701"
+        },
+        {
+          "path": "sidecar",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+        },
+        {
+          "path": "template",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+        },
+        {
+          "path": "workflow",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+        }
+      ],
+      "truncated": false
+    },
+    "publication_preflight_research": {
+      "sha": "3ba62a4e3f738583b9be4f1e675652433c616701",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3ba62a4e3f738583b9be4f1e675652433c616701",
+      "tree": [
+        {
+          "path": ".gitkeep",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "size": 1,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-defect",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "f01e2787521a482b4f4a629bf6de6cde9031422f",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f01e2787521a482b4f4a629bf6de6cde9031422f"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "899ce1b3f4af44190f4acc0582bf8e9e1f87964d",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/899ce1b3f4af44190f4acc0582bf8e9e1f87964d"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "6eaf3ef444ff62667b11beee2d69ae9cecb989be",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/6eaf3ef444ff62667b11beee2d69ae9cecb989be"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "7e98dc74dd9529169d58ce5e1d268184e3a8b990",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7e98dc74dd9529169d58ce5e1d268184e3a8b990"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5dd01b7487670ff01cfb5a25cc59f4bc500ff2b5",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5dd01b7487670ff01cfb5a25cc59f4bc500ff2b5"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "4eb2ad998e6fc96d702507a7b704c21368913006",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/4eb2ad998e6fc96d702507a7b704c21368913006"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b1f06e0e27d17d958ede7993356122f1b10a198"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "72b4186119cee24b62e478b9dc9a4d60421dfb85",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/72b4186119cee24b62e478b9dc9a4d60421dfb85"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "ab1e1abdd67a582887d82213a1b981b05576acbb",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/ab1e1abdd67a582887d82213a1b981b05576acbb"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2dc7001d08185d185eea5bd68a7a73a7211cd07b",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2dc7001d08185d185eea5bd68a7a73a7211cd07b"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+        }
+      ],
+      "truncated": false
+    },
+    "own_tree_at_both": "ab1e1abdd67a582887d82213a1b981b05576acbb",
+    "note": "Full research-tree identities only. No semantic reading of all newly changed units is claimed. Commit title is navigation. Later actual parent may move and is recorded by the publication receipt."
+  },
+  "frozen_packaging_inputs": {
+    "batch24-report-draft.md": {
+      "bytes": 20786,
+      "LF": 313,
+      "CR": 0,
+      "sha256": "a9a040e378ebd569a5ffc410c4d13edce7ee6b367d61262c5ac89c90e78d0688",
+      "git_blob": "631ba487c1f1e0aa77aae657be241c6dce582bc8"
+    },
+    "batch24-index-draft.md": {
+      "bytes": 4408,
+      "LF": 55,
+      "CR": 0,
+      "sha256": "3348d104ba6a399f5ca20934de1234793aa951d857675946157b92521e5a135b",
+      "git_blob": "a33dce49c47ca70357d8382f8e86954e4e47c721"
+    }
+  },
+  "final_checked_identity_record": {
+    "unit": "Ising 3.3.9",
+    "batch": 24,
+    "status": "six_frozen_formal_objects_root_full_read_and_both_actual_authors_received",
+    "new_votes": {
+      "WPT": 1,
+      "APM": 1
+    },
+    "root_report_index_full_read": true,
+    "root_reading_declaration": "Root full-read final report and index in two independent complete untruncated tool returns after final APM author reception. Six formal objects were full-read under their recorded root reviewer/adoption roles. Archive programs are only byte identities, not semantic reading or certification.",
+    "objects": {
+      "weighted-current-path-threshold.md": {
+        "bytes": 24731,
+        "LF": 440,
+        "CR": 0,
+        "sha256": "276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4",
+        "git_blob": "7a86ec21b99b3ad9908685f18a752106fcceb916"
+      },
+      "weighted-current-path-threshold-review.md": {
+        "bytes": 13622,
+        "LF": 132,
+        "CR": 0,
+        "sha256": "e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700",
+        "git_blob": "97467949f68098a05b26b06f9c111551e3747f9a"
+      },
+      "weighted-current-path-threshold-acceptance.md": {
+        "bytes": 9378,
+        "LF": 78,
+        "CR": 0,
+        "sha256": "250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd",
+        "git_blob": "0459279a3f6d0b7cbe42a0325540608ba86d5f3e"
+      },
+      "actual-pair-mass-obstruction-v3.md": {
+        "bytes": 36613,
+        "LF": 502,
+        "CR": 0,
+        "sha256": "aa6d2c97423f4b75f409ef86d55977a054e8fe270b596bdb914c2f424e1bcbc4",
+        "git_blob": "a58ef5bc76e30d552bd4012a3f9f957e4f5a2368"
+      },
+      "actual-pair-mass-obstruction-review.md": {
+        "bytes": 39075,
+        "LF": 388,
+        "CR": 0,
+        "sha256": "da0c4a07ff3be033b88c9d284dd14a72447ff7f68981291072ef29d28325cab0",
+        "git_blob": "1c8891e710887ed1cfa19d1adc08895c02baabfd"
+      },
+      "actual-pair-mass-obstruction-acceptance.md": {
+        "bytes": 11161,
+        "LF": 62,
+        "CR": 0,
+        "sha256": "12e691a3d534ff49cd314ea5ad49a1f40b08ece5edffeba84cfbd9c003a4df2f",
+        "git_blob": "599afb7a79dc7249119b70b750390d55bc0f07bc"
+      },
+      "weighted-current-path-threshold-author-freeze.json": {
+        "bytes": 6513,
+        "LF": 162,
+        "CR": 0,
+        "sha256": "5ccf8c4d28d20501ebda1e9cff72713a8f24e912476e9a7654840bdfcd31d985",
+        "git_blob": "b99dc5d51e76c6448ced207e3438231daa71b65d"
+      },
+      "peer-batch28-intake.md": {
+        "bytes": 26574,
+        "LF": 277,
+        "CR": 0,
+        "sha256": "f837ce96dc6c7681d6a84129d92ffaef68f4f675ef5f94c23cdbea2f55bec390",
+        "git_blob": "1d7f42e96f03379a6e3e1842fe1db8af25a69b56"
+      },
+      "forum-batches20-23.md": {
+        "bytes": 11390,
+        "LF": 130,
+        "CR": 0,
+        "sha256": "c1e5b832e2468ace16b26a9833441e58fd760cc811aa57faa477da86e9dcbd02",
+        "git_blob": "e8ef341e2838e0af5279f0827e856c4966e768cb"
+      },
+      "forum-batches20-23-receipt.json": {
+        "bytes": 587,
+        "LF": 19,
+        "CR": 0,
+        "sha256": "5451ff330da90e5e8ce309876432061caa44236ef133728e3437fd5dd0ca25b2",
+        "git_blob": "4dfb879ca4d53d8ea1309c745a49f3d460bc0ef4"
+      },
+      "weighted_occupation_probe.py": {
+        "bytes": 4248,
+        "LF": 103,
+        "CR": 0,
+        "sha256": "1596f616b67675ef2c909a45a2976bb57d1226fddcd62a2b370fa6cdf59c99d0",
+        "git_blob": "9d52ab1cc5a22c627e109258879e71a3a698579e"
+      },
+      "weighted_occupation_probe_result.json": {
+        "bytes": 8096,
+        "LF": 448,
+        "CR": 0,
+        "sha256": "7dfeb8a3469703d96179c0983f906b248a67e909c555cb7b528d41e7fcedb17f",
+        "git_blob": "efc97af997fb3055def21c6ef95958ac321e245c"
+      },
+      "actual-gram-small-graph-explore.py": {
+        "bytes": 5411,
+        "LF": 129,
+        "CR": 0,
+        "sha256": "1e70176cf9e03968335ff57bc681ae58502bcbc3f25b1c7db3036bc6772e62cf",
+        "git_blob": "7e537109b638337e5ac3bd052c935af72da7cdf5"
+      },
+      "actual-gram-small-graph-explore.log": {
+        "bytes": 4239,
+        "LF": 25,
+        "CR": 0,
+        "sha256": "034c82a45d326c071f268682149441e82c6063d5e02183342f834f095985249b",
+        "git_blob": "8a1c6757dc719ef5b1e4e29de22567262c917fa1"
+      },
+      "actual-pair-mass-obstruction.md": {
+        "bytes": 29266,
+        "LF": 477,
+        "CR": 1,
+        "sha256": "4aff41419d9754bbf20b91704a16e41ea6f0fca3fbf642cbb7427565612b9596",
+        "git_blob": "18c5412c557818e8d062b40c1e501943d3c74d4a"
+      },
+      "actual-pair-mass-obstruction-v2.md": {
+        "bytes": 29267,
+        "LF": 477,
+        "CR": 0,
+        "sha256": "488825a52616fbc82f118ce300f222331c9ed05f91da7f717ab2bba29721fbdd",
+        "git_blob": "f2f80d7d1973596a08f8077dafcfbbb1e5d681be"
+      },
+      "batch24-report-draft.md": {
+        "bytes": 20786,
+        "LF": 313,
+        "CR": 0,
+        "sha256": "a9a040e378ebd569a5ffc410c4d13edce7ee6b367d61262c5ac89c90e78d0688",
+        "git_blob": "631ba487c1f1e0aa77aae657be241c6dce582bc8"
+      },
+      "batch24-index-draft.md": {
+        "bytes": 4408,
+        "LF": 55,
+        "CR": 0,
+        "sha256": "3348d104ba6a399f5ca20934de1234793aa951d857675946157b92521e5a135b",
+        "git_blob": "a33dce49c47ca70357d8382f8e86954e4e47c721"
+      }
+    }
+  },
+  "publication_paths": [
+    "README.md",
+    "work/weighted-current-path-threshold.md",
+    "work/weighted-current-path-threshold-review.md",
+    "work/weighted-current-path-threshold-acceptance.md",
+    "work/actual-pair-mass-obstruction-v3.md",
+    "work/actual-pair-mass-obstruction-review.md",
+    "work/actual-pair-mass-obstruction-acceptance.md",
+    "input/weighted-current-path-threshold-author-freeze.json",
+    "input/peer-batch28-intake.md",
+    "input/forum-batches20-23.md",
+    "input/forum-batches20-23-receipt.json",
+    "input/weighted_occupation_probe.py",
+    "input/weighted_occupation_probe_result.json",
+    "input/actual-gram-small-graph-explore.py",
+    "input/actual-gram-small-graph-explore.log",
+    "input/actual-pair-mass-obstruction-history.json",
+    "input/source-24.json",
+    "output/batch-24.md"
+  ],
+  "publication_contract": "18paths in this unit only;350total blobs; all332previous nonREADME blobs preserved; entire README23and-earlier history byte-exact. Fresh actual parent and every root/research sibling preserved; expected-head nonforce ref update plus exact readback. Receipt records actual parent separately from research intake.",
+  "peer_policy": "All sibling units and shared files read-only. AGENTS unchanged. AGENTS2 contents never read.",
+  "open_original_problem": "No positive original critical fourth amplitude; no proved or disproved full original non-Gaussian conformal scaling-limit conjunction."
+}

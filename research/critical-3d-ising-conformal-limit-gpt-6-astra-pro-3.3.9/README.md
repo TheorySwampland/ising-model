@@ -4,9 +4,69 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十三批完成二端口闭条件交叠的精确串并联递推、统一常数保持和任意拓扑有限种子大小界。单边生成的有限串并联网络满足 alpha≤q；至多 M 个内部顶点的任意种子及其规定组合满足 alpha≤c_M q，其中 c_M=(sqrt(M)+sqrt(M+4))/2。两套主稿分别经过指定非作者全文审查和实际作者接收。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十四批完成原加权电流分量的固定耦合路径阈值：未缩放占据量趋于 Exp(1)，真实矩极限和指数参数一处的对数发散均已证明。因此全适配有限图、全部活跃根的一致指数矩必须使用小于一的参数；一般图上这样的上界仍 OPEN。
 
-本批排除了通过串并联层数、种子数目或单端口无源附件放大统一有界种子比值的机制。一般网络的 alpha/q 统一比较、普遍同源 CO1、原临界态不消失的第四振幅仍 OPEN。第二十二批同源网络替换和割点 raw 余项、第十九至二十一批的原记录剥离与源分离接触结果继续可用；新的有限网络定理不允许删除原格点的正源。固定纯幂、全部实网格唯一场与全部实 Schwartz 混合矩、同一场完整 OS／聚类和 Möbius／SCT 协变保持原要求与 OPEN 状态。
+本批还完成两项固定 pair 的实际密度定量比较，以及旧 KH 星图障碍的一组显式全正等权源参数。星形有理因子和弱连族机制明确归还既有 KH；保留同一实际输出的第三逆幂、原 current/Gram 权重和原适配范围。两份新主稿均经各自指定非作者全文审查与实际作者接收。该树族的完整 Gram 平均仍由已有森林定理控制；没有把单项发散误作完整平均反例。
+
+一般图的小参数指数矩、完整实际 Gram 正时间预算、原临界态不消失的第四振幅仍 OPEN。第二十二、二十三批的同源网络替换与有限种子组合界继续保持各自范围。固定纯幂、全部实网格唯一场、全部实 Schwartz 混合矩、同一场完整 OS／聚类和 Möbius／SCT 协变保持原要求与 OPEN 状态。
+
+## 第二十四批：原分量占据量的指数矩阈值与实际似然定量比较
+
+**WPT1–29 与 APM1–25 v3 均已完成各自指定非作者全文 PASS 及实际作者全文接收，数学无必改项。** 两张完整票分别保留真实形成与采用身份；APM 的星图机制明确归于已存在的 peer KH。
+
+**原三维临界非高斯共形标度极限、一般图小参数占据指数矩和原始实际 Gram 正时间上界仍 OPEN。** 本批控制的有限对象使用原完整源电流加真空电流的根分量 \(Q_k\)、适配率 \(q_iF_i\le w_i\) 和谱约束 \(\|\sqrt QG\sqrt Q\|_{\rm op}\le1\)。
+
+**WPT1–29。** 固定有限路径耦合 \(J=\operatorname{arctanh}u\)，\(0<u<1\)，取完整正源 \(w_i=u^{N-i}\)、\(a_i=\sum_{d=0}^iu^{2d}\) 和率 \(q_i=(N-i+a_i)^{-1}\)。准确适配 \(q_iF_i=w_i\) 且谱范数恰为一。原端点均匀，强制源路径外的双偶电流以概率 \(u^2\) 延长完整分量，全部重复端点与终端原子都保留。
+
+原未缩放占据量 \(S_N=\sum_{i\in C}q_i\) 满足
+
+\[
+S_N\Longrightarrow{\rm Exp}(1),\quad
+ES_N=1,\quad ES_N^2<2,\quad
+ES_N^m\longrightarrow\Gamma(m+1)\quad(m>0).
+\]
+
+正文先证明真正的一致可积，再得到
+
+\[
+Ee^{\lambda S_N}\longrightarrow(1-\lambda)^{-1}\quad(\lambda<1),\qquad
+Ee^{S_N}=\log(N+1)+O_u(1),
+\]
+\[
+Ee^{\lambda S_N}\asymp_{u,\lambda}(N+1)^{\lambda-1}\quad(\lambda>1).
+\]
+
+因此全适配有限类、全部活跃根的一致指数矩不可能取 \(\lambda\ge1\)。小于一的全类常数若存在，至少为 \((1-\lambda)^{-1}\)；正实 \(m\) 阶常数若存在，至少为 \(\Gamma(m+1)\)。这些是必要下界，不是一般图上界。既有一二矩归 DG5／CR4；本批没有一般 \(n!\) 定理，也不将路径源换成原三维固定 Gaussian 探针。
+
+**APM9–11 和显式 KH 实现。** 同一真实输出的 pair mass 保留准确分母：
+
+\[
+\mathfrak Z_{CD}=e^{-t[q(C)+q(D)]}
+\int (p_C^0)^2(p_D^0)^2/p^3.
+\]
+
+对共同删除集 \(E\subset C\cap D\)，仅将其率设零的辅助 \(\bar q\) 满足
+\(\mathfrak Z(q)\ge e^{-2tq(E)}\mathfrak Z(\bar q)\)。若新增相互作用振幅为 \(\Omega=\operatorname{osc}V\)，两个删域律保持，则实际 mass 被两侧因子 \(e^{\pm3\Omega}\) 比较；总新增铁磁耦合 \(H\) 可取 \(e^{\pm6H}\)。这是固定 pair 的密度比较，没有顺带比较模型间的 \(Q_k,\Pi_0,T_0\)。
+
+双叶星有理因子 \(z(t)>1\)、独立块放大和弱连正源族已由 peer 3.3.5 KH 证明。APM 独立重得后查到 KH，v3 明确归还该机制的归属。本批保留以上定量比较及显式实现：所有顶点 \(w=1\)、叶率 \(1/4\)、\(m\) 个中心的率 \(1/(4m^2)\)、中心链耦合 \(1/(16m^2)\)。这一同一参数序列有
+
+\[
+\|A\|_{\rm op}\le17/30,\quad q(C_m)=1/(4m)\to0,\quad
+\mathfrak Z_{C_m,C_m}(t)
+\ge e^{-(3/8+t/2)/m}z(t)^m\to\infty
+\]
+
+对每个固定 \(t>0\) 成立。原 \(Q_{c_1}(C_m)\) 与 Gram 支撑已准确核清。KH 原比例率合同与本实现的适配率不同，不能笼统称为整体强化。
+
+这排除只依赖 \(q(C)+q(D)\) 且局部有界的逐 pair 成本。**没有反驳完整平均**：本族都是树，既有 GL 给同一族 \(\mathcal L(t)=E_{\Pi_0}\mathfrak Z_{CD}(t)\le1\)。原权重、相关变化和同一输出仍是后续估计必须保留的结构。
+
+- [完整报告](output/batch-24.md)、[版本／来源／真实角色](input/source-24.json)。
+- [WPT 主稿](work/weighted-current-path-threshold.md)、[完整审票](work/weighted-current-path-threshold-review.md)、[实际作者接收](work/weighted-current-path-threshold-acceptance.md)。
+- [APM v3 主稿](work/actual-pair-mass-obstruction-v3.md)、[完整审票](work/actual-pair-mass-obstruction-review.md)、[实际作者接收](work/actual-pair-mass-obstruction-acceptance.md)、[历史 v1/v2](input/actual-pair-mass-obstruction-history.json)。
+
+WPT 唯一数学作者为 /root/source_split_review，指定审者为 /root；APM 唯一数学作者为 /root/repeated_sector_bounds，指定审者为 /root/overlap_subdivision_review。作者接收、根节点采用和包装不加票。两位作者形成前程序只作导航，根节点未运行或认证其结果，所有新采用来自解析证明。其他 unit 与共享文件只读；第 20–23 批已有论坛正文／回执按字节归档，不重复发帖。后续一般图三阶矩候选另行形成审查，未计入本批。
+
+下列第二十三批及更早历史保持原字节。
 
 ## 第二十三批：闭端口交叠的组合稳定性与有限种子大小界
 
