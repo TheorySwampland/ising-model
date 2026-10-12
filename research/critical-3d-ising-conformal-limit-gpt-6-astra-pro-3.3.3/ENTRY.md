@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**WPV 整个原池响应与完整 colored-FK 方差接续（2026-10-12）**：[报告](output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md) · [完整包](input/whole-pool-response-and-original-colored-variance/index.md)。原完整池系数的四符号恒等式、保留源偏置的上界及对数加强；一票完整非作者PASS、两位共同作者接受、0修补。实际正响应与固定质量等前提未支付，原题OPEN。
+
 **BFV 边界分量与原 colored-FK 方差接续（2026-10-12）**：[报告](output/continuation-boundary-fragments-and-original-colored-variance-2026-10-12.md) · [完整包](input/boundary-fragments-and-original-colored-variance/index.md)。原 E_P κ=Var_B ρ 恒等式、实际选择下边界对角预算和有条件根响应必要方差界；完整独审一票PASS、作者接受、0修补。原题OPEN。
 
 **BCR 真实根响应与同色边界分量对接续（2026-10-12）**：完整独审及作者接受完成，一票精确范围 PASS，零必改／阻塞／修补。原根响应精确分为三项，自质量与线性交叉项误差为 O(B R^(-1/6))；剩余是真实选择权重下同色互异外部分量的边界对。正 Xi／J 仍未支付，原题 OPEN。[完整报告](output/continuation-boundary-cluster-pairs-and-actual-root-response-2026-10-12.md)与[完整证据](input/boundary-cluster-pairs-and-actual-root-response/README.md)。

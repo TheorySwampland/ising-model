@@ -1,0 +1,39 @@
+{
+  "observed_utc": "2026-10-12T08:33:00.118Z",
+  "main": "c031a127d3637bc8b8a22c0dfd7d52843f11534f",
+  "root": "524fafda364be2ebdf222900dc4e4f06509c1bc0",
+  "research": "c72505be6964ef7678734c2a0d51520d38705130",
+  "own": "250cb41ee5248d02414731fbd42b76dc0548e9f6",
+  "verified_base_map": "Derived from complete verified BFV map with six actual receipt affected-directory frames and all unaffected child identities preserved; exactly one new leaf, no whole-own recursive GET claimed.",
+  "own_unchanged": true,
+  "original_problem": "OPEN",
+  "old_backend_fully_stopped": "UNKNOWN",
+  "no_Oct8_restart_credit": true,
+  "preparation_lookup_failures_and_recovery": [
+    {
+      "phase": "WPV publication preparation",
+      "kind": "jq schema error",
+      "exit_code": 5,
+      "actual_output": "jq: error (at oct11-root-continuation/bfv-publication-seed-v2.json:2003): Cannot iterate over null (null)\n",
+      "cause": "The guessed artifacts array was absent (actual extra_files); map on this null field caused jq exit5. navigation itself exists; its guessed subfield names did not cause the exception.",
+      "no_write": true,
+      "recovery": "Actual keys read, then full actual frozen_groups/navigation/roles and extra_file_sample projections read."
+    },
+    {
+      "phase": "WPV publication preparation",
+      "kind": "missing guessed freeze filename",
+      "exit_code": 2,
+      "actual_output": "jq: error: Could not open file oct11-main-frontier-audit/wpv-review-preparation/preparation-freeze.json: No such file or directory\n{\n  \"file\": \"oct11-selected-spin-route/next-whole-pool-colored-variance/wpv-freeze.json\",\n  \"keys\": [\n    \"BFV_review_status_at_initial_contact\",\n    \"FNC_late_publication\",\n    \"MCE_MGC_RG_bodies_read\",\n    \"bound_count\",\n    \"bound_objects\",\n    \"candidate\",\n    \"complete_review_request_groups\",\n    \"formula_tags\",\n    \"frozen_utc\",\n    \"independent_review_verdicts\",\n    \"late_BFV_preparation_freeze\",\n    \"main\",\n    \"mathematical_programs\",\n    \"new_primary_GET\",\n    \"new_repository_GET\",\n    \"old_bound_objects_verified\",\n    \"old_freezes_verified\",\n    \"old_object_mismatches\",\n    \"original_problem_status\",\n    \"other_unit_writes\",\n    \"proof_authors\",\n    \"received_helpers_executed_or_imported\",\n    \"remote_writes\",\n    \"root_role\",\n    \"selected_role\",\n    \"source_copy_mismatches\",\n    \"source_count\",\n    \"status\",\n    \"unit\"\n  ],\n  \"binding_shape\": [\n    {\n      \"key\": \"bound_objects\",\n      \"n\": 45,\n      \"first\": {\n        \"path\": \"author-readback.md\",\n        \"bytes\": 2335,\n        \"LF\": 11,\n        \"CR\": 0,\n        \"final_LF\": true,\n        \"sha256\": \"49e2ea8f35a6e8011d4114a856ae8978a6a38801304a2de64d8f6e78fa043ecc\",\n        \"git_blob\": \"ff1a7a068cb3d2d7b61729f5a12b69fef41eb037\"\n      }\n    }\n  ]\n}\n{\n  \"file\": \"oct11-main-frontier-audit/wpv-review/review-freeze.json\",\n  \"keys\": [\n    \"BFV_author_acceptance_formally_received\",\n    \"BFV_full_review_formally_received\",\n    \"BFV_full_review_main_LF\",\n    \"BFV_late_review_freeze_identity\",\n    \"blind_review_claim\",\n    \"blockers\",\n    \"bound_count\",\n    \"bound_objects\",\n    \"candidate_freeze_identity\",\n    \"candidate_main_identity\",\n    \"candidate_repairs_supplied\",\n    \"complete_candidate_main_LF\",\n    \"complete_unnumbered_section_ranges\",\n    \"current_command_failures\",\n    \"current_display_clipping\",\n    \"earlier_BFV_pending_and_status_only_records_unchanged\",\n    \"external_bound_count\",\n    \"formula_count\",\n    \"freeze_excludes_itself\",\n    \"frozen_utc\",\n    \"independent_WPV_review_votes\",\n    \"kind\",\n    \"mandatory_corrections\",\n    \"mathematical_programs\",\n    \"new_BFV_votes\",\n    \"new_GET\",\n    \"new_complete_coauthor_formation_LF\",\n    \"old_frozen_objects_written\",\n    \"old_selected_LF_current_review\",\n    \"original_problem\",\n    \"own_preparation_freeze_identity\",\n    \"paths_are_absolute\",\n    \"proof_authors\",\n    \"received_helper_execution_import_source\",\n    \"remote_writes\",\n    \"request_count\",\n    \"resident_bound_count\",\n    \"resident_files_including_freeze\",\n    \"review_topic_known_before_candidate\",\n    \"reviewer\",\n    \"reviewer_is_author\",\n    \"same_person_prior_source_objects\",\n    \"source_objects\",\n    \"unresolved_mathematical_objections\",\n    \"verdict\"\n  ],\n  \"binding_shape\": [\n    {\n      \"key\": \"bound_objects\",\n      \"n\": 87,\n      \"first\": {\n        \"path\": \"/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/candidate-intake.json\",\n        \"bytes\": 32796,\n        \"LF\": 905,\n        \"CR\": 0,\n        \"final_LF\": true,\n        \"sha256\": \"95754a1311c9021b3a272b2a4ca17e20fc08eb619c489ff9d057163b199278a4\",\n        \"git_blob\": \"1a9519ea48c5c360ba479bdfeb2e205e57761422\",\n        \"category\": \"Resident WPV complete independent review evidence\"\n      }\n    }\n  ]\n}\n",
+      "cause": "Guessed preparation-freeze.json before current directory inventory.",
+      "no_write": true,
+      "recovery": "Actual full directory inventory located freeze.json, then actual full keys and first binding schema/count read; prior expected SHA/count unchanged."
+    }
+  ],
+  "mapping_discovery_actual_run": {
+    "chunk_id": "89153b",
+    "wall_time_seconds": 0.139455769,
+    "exit_code": 0,
+    "original_token_count": 152,
+    "output": "{\"path\": \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/wpv-mapping-candidates.json\", \"identity\": {\"bytes\": 92021, \"LF\": 1489, \"CR\": 0, \"final_LF\": true, \"sha256\": \"e16d65bb77e3c1ae8b147a8ac48a325bfc1a5516eb0c4924da3d13ffa4b8958b\", \"git_blob\": \"92ee4fa01fe3c54c1dd34fcd00d1bd0b0edf0f38\"}, \"packets\": [{\"label\": \"author\", \"bindings\": 45, \"files\": 46}, {\"label\": \"preparation\", \"bindings\": 100, \"files\": 22}, {\"label\": \"review\", \"bindings\": 87, \"files\": 37}, {\"label\": \"author-acceptance\", \"bindings\": 31, \"files\": 9}], \"external_paths\": 89, \"old_candidates\": 86, \"new_copies\": 3, \"differences\": 0}\n"
+  }
+}

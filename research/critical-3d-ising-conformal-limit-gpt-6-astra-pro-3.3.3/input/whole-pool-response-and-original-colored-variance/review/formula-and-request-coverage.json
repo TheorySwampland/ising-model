@@ -1,0 +1,934 @@
+{
+  "kind": "WPV complete independent formula/request/unnumbered argument coverage",
+  "reviewer": "/root/main_frontier_audit",
+  "created_utc": "2026-10-12T07:17:51.533824+00:00",
+  "candidate_main_sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+  "main_complete_LF": 393,
+  "formula_count": 34,
+  "formula_records": [
+    {
+      "formula": "WPV1",
+      "main_lines": [
+        7,
+        18
+      ],
+      "request_groups": [
+        7,
+        8,
+        9
+      ],
+      "claim": "Full critical whole-pool bound and stated nonconclusions",
+      "independent_analytic_check": "Substitute the actual critical L_E into the independently checked finite whole-pool chain; no root lower-bound reversal.",
+      "domain_and_nonconclusion": "Original critical Gaussian, all real R>=1, fixed B for collapse; not optimal predictor or U^2.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV2",
+      "main_lines": [
+        22,
+        32
+      ],
+      "request_groups": [
+        1
+      ],
+      "claim": "Finite model, normalization, Binder deficit and two original priors",
+      "independent_analytic_check": "V>=sum w_z^2>0; ordered original pair weights normalize; repeated labels retain physical roots.",
+      "domain_and_nonconclusion": "Connected loopless finite free zero-field homogeneous J>0, nonzero w>=0, lambda>0.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV3",
+      "main_lines": [
+        34,
+        52
+      ],
+      "request_groups": [
+        1,
+        2
+      ],
+      "claim": "Actual whole-chi and normalized minimum-hit completion",
+      "independent_analytic_check": "RPF2 matches every answered decrement, gamma/chi mask, zero auxiliary convention and telescope <=B. Actual mass and Z are unnormalized.",
+      "domain_and_nonconclusion": "Exact stipulated IRM corridor/cap/guard/prospective exclusion/crossing/late masks, not arbitrary integer-sensitive masks.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV4",
+      "main_lines": [
+        54,
+        63
+      ],
+      "request_groups": [
+        1,
+        2
+      ],
+      "claim": "True original count-conditioned residual kernel",
+      "independent_analytic_check": "Residual sources are independently updated by both revealed integer boundaries; second source need not be empty before ordinary completion. Revealed support remains in K_G.",
+      "domain_and_nonconclusion": "No fresh deleted-graph physical kernel and no substituted auxiliary future.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV5",
+      "main_lines": [
+        65,
+        71
+      ],
+      "request_groups": [
+        2,
+        3
+      ],
+      "claim": "Full pre-color and post-augmentation fields",
+      "independent_analytic_check": "All currents/marks/record and E,j fixed before signs; kernel integration keeps the entire pre-color record fixed.",
+      "domain_and_nonconclusion": "Analysis-only enlarged field, not information provided to Gaussian observer.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV6",
+      "main_lines": [
+        75,
+        88
+      ],
+      "request_groups": [
+        3,
+        4
+      ],
+      "claim": "Complete augmented component masses and density variables",
+      "independent_analytic_check": "b_C>=0, b_C<=a_C, sums give W and W_E; a_star uses the complete countable supremum. Epsilon signs are fair independent given the full field.",
+      "domain_and_nonconclusion": "No conditional independence of q given Omega; isolates and zero-weight components retained.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV7",
+      "main_lines": [
+        90,
+        103
+      ],
+      "request_groups": [
+        3
+      ],
+      "claim": "Exact four-independent-sign reduction",
+      "independent_analytic_check": "Three pairings count each all-equal index three times; subtract twice its a_C^2 b_C^2 coefficient to get the exact four-term expression.",
+      "domain_and_nonconclusion": "Fixed full field including actual record and E; this is conditional F, not already averaged mixed positivity.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV8",
+      "main_lines": [
+        105,
+        114
+      ],
+      "request_groups": [
+        3
+      ],
+      "claim": "Same-color unordered-pair remainder",
+      "independent_analytic_check": "Diagonal cancels. A distinct pair has coefficient 2(1+q_C q_D), giving 4 times the same-color pair sum <=2(sum a_C b_C)^2<=2 V a_star W_E^2.",
+      "domain_and_nonconclusion": "Nonnegative component weights; countable sums handled by Tonelli at fixed summable source.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV9",
+      "main_lines": [
+        115,
+        122
+      ],
+      "request_groups": [
+        3,
+        5
+      ],
+      "claim": "Pointwise absolute upper bound and same-j integration",
+      "independent_analytic_check": "First term bounded by V|d| W_E^2; pair remainder by 2V a_star W_E^2; multiply by same actual j/(lambda V W_E), integrate and use triangle inequality.",
+      "domain_and_nonconclusion": "Zero W_E convention correct; actual supported law has w_a>0 and a in E. No independence of j and output.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV10",
+      "main_lines": [
+        124,
+        131
+      ],
+      "request_groups": [
+        3
+      ],
+      "claim": "Finite restricted-Gaussian calibration",
+      "independent_analytic_check": "Three-vertex path and R>=2 use exact original restricted weights. Repeated generating pair and both zero currents are supported atoms; ordinary trace is genuinely empty.",
+      "domain_and_nonconclusion": "Finite conditional kernel calibration only, arbitrary positive J; lambda plays no role in its sign.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV11",
+      "main_lines": [
+        131,
+        136
+      ],
+      "request_groups": [
+        3
+      ],
+      "claim": "Negative conditional F and its limitation",
+      "independent_analytic_check": "Two augmented components give F=1-(w_1+w_2)^2; e^-u>=1-u gives w_1+w_2>=11/8>1. Both answered selectors are zero on this atom.",
+      "domain_and_nonconclusion": "Not a critical or fixed-positive-mass counterexample and not a contradiction to averaged positivity.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV12",
+      "main_lines": [
+        140,
+        152
+      ],
+      "request_groups": [
+        1,
+        4
+      ],
+      "claim": "Exact marked and hidden-mark source-biased output",
+      "independent_analytic_check": "CFK marked weight w_aw_b/V times augmented connection gives rho B after summing all generating marks; independent target prior integrates only in unselected marginals.",
+      "domain_and_nonconclusion": "Density for the specified output, not full integer-current configuration; augmentation 1-e^-2J differs from base FK 1-e^-4J.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV13",
+      "main_lines": [
+        154,
+        163
+      ],
+      "request_groups": [
+        4
+      ],
+      "claim": "Full-field conditional second moments",
+      "independent_analytic_check": "Both individual second moments are sum a_C^2, cross moment is sum q_C a_C^2. Directly proves full-field rho and d before Jensen.",
+      "domain_and_nonconclusion": "No transfer of a smaller-field L2 upper bound to a larger field.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV14",
+      "main_lines": [
+        165,
+        177
+      ],
+      "request_groups": [
+        4,
+        6
+      ],
+      "claim": "Two-replica moment ceiling and k! identity",
+      "independent_analytic_check": "Conditional Jensen plus independent original base replicas and nonnegative-source Wick domination. k=2 keeps exact 2-delta; coefficient of squared (1-z)^-1/2 yields k!.",
+      "domain_and_nonconclusion": "All integer k>=1, (-1)!!=1; 0<=delta<=1 from fourth inequality and Cauchy.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV15",
+      "main_lines": [
+        179,
+        193
+      ],
+      "request_groups": [
+        4,
+        6
+      ],
+      "claim": "Exact s,t and domains",
+      "independent_analytic_check": "One-replica conditional fourth moment gives t=3upsilon/2+delta; signed second identity gives s=upsilon+delta. upsilon<=1-delta implies s<=1, t<=3/2 and s<=t<=3s/2.",
+      "domain_and_nonconclusion": "All expectations under original base B, not selected probability.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV16",
+      "main_lines": [
+        186,
+        193
+      ],
+      "request_groups": [
+        4
+      ],
+      "claim": "Disjoint plus/minus sign calculation",
+      "independent_analytic_check": "P_+ and P_- use disjoint fixed-color components. Their square product, then independent base spins, gives E(rho^2-d^2)=1-delta with correct factor4.",
+      "domain_and_nonconclusion": "No root-response comparison or independent q after Omega is used.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV17",
+      "main_lines": [
+        195,
+        213
+      ],
+      "request_groups": [
+        5
+      ],
+      "claim": "Source-biased moment interpolation",
+      "independent_analytic_check": "Keep rho density. Cauchy factors are |d| and rho|d|, or sqrt(T4) and rho sqrt(T4). Pointwise d^2,T4<=rho^2 pays the last factor by E rho^4<=24.",
+      "domain_and_nonconclusion": "E_barP d^2<=sqrt(24s), E_barP a_star^2<=sqrt(24t); these are unselected biased norms.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV18",
+      "main_lines": [
+        215,
+        223
+      ],
+      "request_groups": [
+        5
+      ],
+      "claim": "Whole-pool finite upper bound",
+      "independent_analytic_check": "E_barP Z^2<=B^2 L_E^2; apply Cauchy separately to d and 2a_star in the newly proved absolute whole-pool reduction.",
+      "domain_and_nonconclusion": "Exact finite L_E retained; same actual current/marks/j correlations, no latent observer enrichment.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV19",
+      "main_lines": [
+        225,
+        233
+      ],
+      "request_groups": [
+        6
+      ],
+      "claim": "Exponential moment constant96",
+      "independent_analytic_check": "Positive-term Tonelli plus E rho^(k+3)<=(k+3)! gives sum (k+3)!/(k!2^k)=6/(1-1/2)^4=96.",
+      "domain_and_nonconclusion": "Analytic series, not mathematical program or a preassumed exponential-moment estimate.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV20",
+      "main_lines": [
+        234,
+        240
+      ],
+      "request_groups": [
+        6
+      ],
+      "claim": "Cutoff payment",
+      "independent_analytic_check": "On rho<=L use rho X<=LX; on the complement use X<=rho^2 and rho^3 1_tail<=e^-L/2 rho^3 e^rho/2.",
+      "domain_and_nonconclusion": "X nonnegative, X<=rho^2, EX<=x, L>=0.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV21",
+      "main_lines": [
+        241,
+        247
+      ],
+      "request_groups": [
+        6
+      ],
+      "claim": "f,h definitions and zero convention",
+      "independent_analytic_check": "For x>0 up to3/2 choose L=2log(96/x)>0, making the tail x. x=0 means X=0 a.s.; both f and h correctly vanish.",
+      "domain_and_nonconclusion": "No unasserted large-x formula. h retains both simultaneous upper bounds.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV22",
+      "main_lines": [
+        248,
+        256
+      ],
+      "request_groups": [
+        5,
+        6
+      ],
+      "claim": "Logarithmic whole-pool bound",
+      "independent_analytic_check": "Apply cutoff to d^2 with x=s and T4 with x=t, then use a_star^2<=T4 and the same final Cauchy norms.",
+      "domain_and_nonconclusion": "Correct outer square roots and factor2; no new selection or changed probability.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV23",
+      "main_lines": [
+        258,
+        266
+      ],
+      "request_groups": [
+        6
+      ],
+      "claim": "Small-s envelopes and constants",
+      "independent_analytic_check": "f prime=2log(96/x)-1>0; f(cs)=cf(s)-2cs log c<=cf(s), c=3/2 and cs<=3/2. Combine separate upper bounds by minimum.",
+      "domain_and_nonconclusion": "s=0 gives t=0. Standard cutoff method and current application credit distinguished.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV24",
+      "main_lines": [
+        268,
+        277
+      ],
+      "request_groups": [
+        7
+      ],
+      "claim": "Original critical Gaussian units",
+      "independent_analytic_check": "Restore original w_R, V_R, lambda_R and fixed p_D=tanh^2 beta_c at every real R>=1.",
+      "domain_and_nonconclusion": "No finite-box or deleted-graph convolution upper bound assumed.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV25",
+      "main_lines": [
+        278,
+        285
+      ],
+      "request_groups": [
+        7,
+        9
+      ],
+      "claim": "Untranslated original root-mass identity",
+      "independent_analytic_check": "Fixed physical GM6 including collisions, multiplied by actual generating prior, gives factor2 F_u F_v. Keep nonnegative B_K square before dropping. Fourier positivity gives F_u<=lambda_R.",
+      "domain_and_nonconclusion": "Fixed-pair complete critical/bounded-descendant passage first; no moving-root or IIC limit.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV26",
+      "main_lines": [
+        287,
+        293
+      ],
+      "request_groups": [
+        7
+      ],
+      "claim": "Genuine padding pays actual pool second moment",
+      "independent_analytic_check": "At coarse parity field true double-even bits have probability p_D. Anchor marginal and conditional Jensen give p_D^2 W_E^2<=E_xi W_T^2<=E W_K^2 conditionally. Then unselected original averaging yields L_E<=sqrt2/p_D.",
+      "domain_and_nonconclusion": "Not independent padding after full integer observation/selection. j only bounded later; target prior not discarded in Z.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV27",
+      "main_lines": [
+        295,
+        303
+      ],
+      "request_groups": [
+        7,
+        8
+      ],
+      "claim": "Stronger all-real critical bound",
+      "independent_analytic_check": "Insert actual uniform L_E into WPV22; h arguments exactly s and t from the same original density and deficit.",
+      "domain_and_nonconclusion": "Constants independent of real R, original model only; no reverse of root lower certificate.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV28",
+      "main_lines": [
+        307,
+        314
+      ],
+      "request_groups": [
+        8
+      ],
+      "claim": "Necessary fourth-power budget",
+      "independent_analytic_check": "(sqrt2*24^(1/4))^4=96 and t<=3s/2 give s>=p_D^4|J|^4/(96 B^4 C4^4).",
+      "domain_and_nonconclusion": "B>0; conditional consequence, not a positive-coefficient construction.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV29",
+      "main_lines": [
+        315,
+        321
+      ],
+      "request_groups": [
+        8
+      ],
+      "claim": "Fixed-mass all-real liminf variance floor",
+      "independent_analytic_check": "Use simultaneous eventual lower bounds with positive slack on actual m and J/m, multiply, apply WPV28 and let slack and delta vanish.",
+      "domain_and_nonconclusion": "Fixed B and original coupling, liminf m>=m0>0 and liminf J/m>=j0>0; bare mass insufficient.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV30",
+      "main_lines": [
+        323,
+        330
+      ],
+      "request_groups": [
+        8
+      ],
+      "claim": "Actual normalization and variable costs",
+      "independent_analytic_check": "Divide only at actual m_R>0, retaining B_R L_E,R/m_R. Stated unnormalized and normalized small-s cost conditions are sufficient with uniform L_E.",
+      "domain_and_nonconclusion": "Changing coupling not given automatic uniform theorem. B=0 or m=0 forms zero unnormalized measure and no conditional normalization.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV31",
+      "main_lines": [
+        332,
+        342
+      ],
+      "request_groups": [
+        8
+      ],
+      "claim": "Unchanged unit-noise Gaussian pool statistic",
+      "independent_analytic_check": "The record-measurable weight vector sqrt(w/W_E) has norm1. It aggregates the original profile and two independent standard noises, preserving the actual observation sigma-field.",
+      "domain_and_nonconclusion": "Actual positive W_E; formally zero pool statistic zero. No latent data is observed.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV32",
+      "main_lines": [
+        344,
+        350
+      ],
+      "request_groups": [
+        8
+      ],
+      "claim": "Exact response-alpha relation",
+      "independent_analytic_check": "Conditional independent noise averaging leaves alpha M_E1 M_E2/(lambda W_E); multiply U=M1 M2/V and actual density to get alpha J.",
+      "domain_and_nonconclusion": "Raw J independent of alpha; bounded intensity needed for immediate collapse, otherwise retain alpha_R.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV33",
+      "main_lines": [
+        352,
+        360
+      ],
+      "request_groups": [
+        8
+      ],
+      "claim": "Optimal energy and Rayleigh boundary",
+      "independent_analytic_check": "Conditioning defined under F/m but energy integrated under F gives certificate (alpha J)^2/D with no extra m. Noise square product >=1 implies D>=m; old moments give finiteness.",
+      "domain_and_nonconclusion": "Only this certificate is upper-bounded by alpha^2 J^2/m. No optimal energy or selected U^2 upper bound.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    },
+    {
+      "formula": "WPV34",
+      "main_lines": [
+        362,
+        383
+      ],
+      "request_groups": [
+        9
+      ],
+      "claim": "Full-source component/supremum and ratio control",
+      "independent_analytic_check": "Same-partition square differences <=2W epsilon, fourth differences <=4W^3 epsilon, also sup and signed numerator. Direct |F|<=W^2 W_E^2 removes reciprocal-pool risk.",
+      "domain_and_nonconclusion": "Fixed source/marks then complete critical laws, fixed-R full source and actual selector, countable sums, original Gaussian L2, then all real R.",
+      "status": "VALID within stated scope",
+      "mandatory_correction": false,
+      "proof_repair_supplied": false,
+      "mathematical_program_used": false
+    }
+  ],
+  "request_count": 10,
+  "request_records": [
+    {
+      "group": 1,
+      "request": "Original law and marks",
+      "formulas": [
+        "WPV2",
+        "WPV3",
+        "WPV4",
+        "WPV12"
+      ],
+      "complete_check": "CFK/SSG/SP/LH/IRM/RPF original contracts checked, both priors and genuine residual sources retained.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 2,
+      "request": "Actual completion and information",
+      "formulas": [
+        "WPV3",
+        "WPV4",
+        "WPV5"
+      ],
+      "complete_check": "Actual answered selector, normalized auxiliary projection, fixed bound and exact pre-color/parity scopes; no latent observer fields.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 3,
+      "request": "Four-sign and sign scope",
+      "formulas": [
+        "WPV6",
+        "WPV7",
+        "WPV8",
+        "WPV9",
+        "WPV10",
+        "WPV11"
+      ],
+      "complete_check": "All pairing coefficients, subtraction, supremum/zero conventions, actual supported finite calibration and its zero-selector scope checked.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 4,
+      "request": "Exact source bias and full base field",
+      "formulas": [
+        "WPV12",
+        "WPV13",
+        "WPV14",
+        "WPV15",
+        "WPV16"
+      ],
+      "complete_check": "Original output density, both independent physical base replicas, full-field proof, all moments and exact s/t identities checked.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 5,
+      "request": "Whole-pool Cauchy chain",
+      "formulas": [
+        "WPV9",
+        "WPV17",
+        "WPV18",
+        "WPV22"
+      ],
+      "complete_check": "Every norm retains source bias and actual Z; whole-pool upper proved directly, not by reversing lower bound.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 6,
+      "request": "Logarithmic strengthening",
+      "formulas": [
+        "WPV14",
+        "WPV15",
+        "WPV19",
+        "WPV20",
+        "WPV21",
+        "WPV22",
+        "WPV23"
+      ],
+      "complete_check": "96 series, Tonelli, cutoff, zero/domain, monotonicity/scaling and both envelopes checked analytically.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 7,
+      "request": "Original critical pool norm",
+      "formulas": [
+        "WPV24",
+        "WPV25",
+        "WPV26",
+        "WPV27"
+      ],
+      "complete_check": "GM physical-source polarization with collisions, complete critical passage, original Fourier bound and actual SP padding verified.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 8,
+      "request": "Mass and intensity costs",
+      "formulas": [
+        "WPV28",
+        "WPV29",
+        "WPV30",
+        "WPV31",
+        "WPV32",
+        "WPV33"
+      ],
+      "complete_check": "Constants, slack-liminf, all variable costs, zero mass, original noises, denominator and Rayleigh directions checked.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 9,
+      "request": "Complete critical and source limits",
+      "formulas": [
+        "WPV34",
+        "WPV4",
+        "WPV12",
+        "WPV25",
+        "WPV31"
+      ],
+      "complete_check": "Complete raw/FK component passage is additional to local integer convergence; full two-prior tail, actual direct critical selector and full-source expansions checked.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    },
+    {
+      "group": 10,
+      "request": "Whole scope, sources and roles",
+      "formulas": [
+        "WPV1",
+        "WPV2",
+        "WPV3",
+        "WPV4",
+        "WPV5",
+        "WPV6",
+        "WPV7",
+        "WPV8",
+        "WPV9",
+        "WPV10",
+        "WPV11",
+        "WPV12",
+        "WPV13",
+        "WPV14",
+        "WPV15",
+        "WPV16",
+        "WPV17",
+        "WPV18",
+        "WPV19",
+        "WPV20",
+        "WPV21",
+        "WPV22",
+        "WPV23",
+        "WPV24",
+        "WPV25",
+        "WPV26",
+        "WPV27",
+        "WPV28",
+        "WPV29",
+        "WPV30",
+        "WPV31",
+        "WPV32",
+        "WPV33",
+        "WPV34"
+      ],
+      "complete_check": "Entire current ledger and source scopes read; own prior reading identities verified, coauthors excluded from vote, pending histories preserved, original problem OPEN.",
+      "verdict": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "blockers": 0
+    }
+  ],
+  "unnumbered_complete_section_coverage": [
+    {
+      "lines": [
+        1,
+        18
+      ],
+      "content": "Abstract, authorship and exact nonconclusions",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        19,
+        71
+      ],
+      "content": "Original experiment, selectors, residual kernels and fields",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        72,
+        122
+      ],
+      "content": "Complete sign conditioning, expansion and zero-pool integration",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        123,
+        136
+      ],
+      "content": "Finite negative conditional calibration and limits of the example",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        137,
+        163
+      ],
+      "content": "Actual base law, density output and direct full-field moments",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        164,
+        193
+      ],
+      "content": "Wick/Jensen k! argument and exact s/t proofs",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        194,
+        223
+      ],
+      "content": "Source-biased norms and whole-pool Cauchy",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        224,
+        266
+      ],
+      "content": "Exponential cutoff, domains, zero cases and envelope proofs",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        267,
+        303
+      ],
+      "content": "Original Gaussian units and GM/SP/PPD cost",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        304,
+        330
+      ],
+      "content": "Necessary variance condition, mass, limits and variable costs",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        331,
+        360
+      ],
+      "content": "Original observations, noise integration and energy nonconclusions",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        361,
+        383
+      ],
+      "content": "Complete critical, full-source, countable and all-real passage",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    },
+    {
+      "lines": [
+        384,
+        393
+      ],
+      "content": "Exact dependencies, contribution credit and original unresolved obligations",
+      "all_prose_and_unnumbered_proofs_read": true,
+      "all_asserted_implications_checked": true,
+      "report_sections": "Corresponding complete-independent-review.md mathematical and source sections",
+      "unresolved_gap": false
+    }
+  ],
+  "overlap_is_intentional": true,
+  "metadata_labels_not_mathematical_testing": true,
+  "mathematical_programs": 0,
+  "received_helpers_executed": 0,
+  "new_proof_or_repair_supplied_to_authors": false,
+  "review_scope": "One complete nonauthor WPV review only; no BFV or other-source vote transferred.",
+  "original_problem": "OPEN"
+}

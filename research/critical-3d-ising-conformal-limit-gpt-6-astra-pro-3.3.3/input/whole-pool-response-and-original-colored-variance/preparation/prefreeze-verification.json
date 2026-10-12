@@ -1,0 +1,397 @@
+{
+  "kind": "WPV preparation actual prefreeze byte verification",
+  "preparer": "/root/main_frontier_audit",
+  "started_utc": "2026-10-12T06:52:10.033521+00:00",
+  "completed_utc": "2026-10-12T06:52:10.084494+00:00",
+  "BFV46_bound_and47_fileset_checked": true,
+  "BFV37_source_origin_copy_checks": 37,
+  "BFV10_retained_top_checks": 10,
+  "old8_freeze_header_checks": 8,
+  "external_expected_identity_checks": 79,
+  "own_historical_manifest_headers": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "identity": {
+        "bytes": 46752,
+        "LF": 978,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "453fd3167065a855556b2b279ca4c39b6513b260b115df69fb92815a0df020e8",
+        "git_blob": "0c762af644d0cd9116c913b8e417aad9c35db003"
+      },
+      "old_bound_count": 88,
+      "all_child_bodies_reexecuted": false
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/freeze.json",
+      "identity": {
+        "bytes": 42353,
+        "LF": 1002,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2890c2aa1300ee430d8b08c34fd4e6b8f379a435a2ad27a7556ad90914f1bb0b",
+        "git_blob": "e92bf74ba3ceaa057a07b0262b7a8bcabfa2ad8c"
+      },
+      "old_bound_count": 89,
+      "all_child_bodies_reexecuted": false
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "identity": {
+        "bytes": 20634,
+        "LF": 636,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "787ac448776afc2f5b2e779edd7792481b82dccb86e0570ee657047b3b18cf32",
+        "git_blob": "1b79c56430d7e071d4f5e3ebe6fc7a102717e5ec"
+      },
+      "old_bound_count": 62,
+      "all_child_bodies_reexecuted": false
+    }
+  ],
+  "own25_evidence_checks": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "freeze header identity itself",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/complete-independent-review.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/source-reading-and-scope.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/contact-and-execution.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/formula-and-request-coverage.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/source-object-coverage.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/final-readback.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/late-fnc-review-reception.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/late-fnc-author-acceptance-reception.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/freeze.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/freeze.json",
+      "kind": "freeze header identity itself",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/source-reading-coverage.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/source-intake.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/post-intake-rpf-author-acceptance.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review-preparation/freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "kind": "freeze header identity itself",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/source-reading-and-scope.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/contact-and-execution.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/final-readback.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/post-intake-fnc-review/complete-independent-review.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/post-intake-fnc-review/source-reading-and-scope.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/post-intake-fnc-review/contact-and-execution.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/post-intake-fnc-review/final-readback.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/post-intake-fnc-review/review-freeze.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/post-intake-fnc-author-acceptance/selected-author-acceptance.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/post-intake-fnc-author-acceptance/author-reading-and-execution.md",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/post-intake-fnc-author-acceptance/acceptance-freeze.json",
+      "old_freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bcr-review/review-freeze.json",
+      "kind": "explicit old frozen row plus current byte identity",
+      "differences": 0
+    }
+  ],
+  "own_BCR88_prep89_RPF62_all_children_reexecuted": false,
+  "author314_all_children_reexecuted": false,
+  "snapshot_count": 19,
+  "resident_snapshot": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/contact-and-execution.md",
+      "bytes": 5104,
+      "LF": 47,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "9317f40c1d002dc997d5b5dcf868c9822fc57161f1c4507cb8f7c005d49dc681",
+      "git_blob": "7b4ab1f9d02dd03544a8b88aa1e5d0ae12a5decf"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/external-source-bindings.json",
+      "bytes": 49595,
+      "LF": 1036,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "d49f303b612b700aaebe67e2233637b0944823f99ea8b2423b1256237ae525f3",
+      "git_blob": "596a18915f7d68349b0f7415be1e4baa952371ae"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/failure-and-recovery.json",
+      "bytes": 801,
+      "LF": 15,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "cc0bfa5161a5206f7194e975cb2049e38d23d61fa3afb742271f8b6931291005",
+      "git_blob": "4c127e50ae378a0127774b97828cb38c28aba26b"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/finalize_preparation.py",
+      "bytes": 9120,
+      "LF": 163,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "5f725d79924605fbec17dabf8eaecfff98540fc48c8211a36cfa283b43f7642b",
+      "git_blob": "3cb58140c9f95a2ae59523797bd2c97c9de2306f"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/independent-source-preparation.md",
+      "bytes": 16309,
+      "LF": 126,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "04ea519536f9040f37ae4cc662aa480dec986992f00d8d0dac64903d5d7ef967",
+      "git_blob": "424d1dbc21639c6c9f1c1c6171e515c6a9103a76"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/opening-contact.json",
+      "bytes": 1849,
+      "LF": 28,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "23bb4a44390a8f9990c045d4281032e0d5dc06be07c3027036050e91b01ab080",
+      "git_blob": "8faf7b46599aa74812f0202334e6cef0c3c51a40"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/prepare_metadata.py",
+      "bytes": 16794,
+      "LF": 258,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "b001c25d65da70be9742c99b86c7948cd710bda5915f54ffcfeaeb8f5a63d90f",
+      "git_blob": "2bf569dd09cd8a750567957af11fc3730de5935a"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/author-readback.md",
+      "bytes": 2519,
+      "LF": 11,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "73e8236b0c17c5e9bf322e14707c1203dd811f165a61d62b73e89b8761e80734",
+      "git_blob": "77abb66396806fedb2659d81439dca3f37a0d4e6"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/bfv-freeze.json",
+      "bytes": 14358,
+      "LF": 479,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "3eefcfb2f639cd24a95e95e844b513cd96c31a25eca2934c5f9d57a00935bc16",
+      "git_blob": "06d0299aa3319685809ac482ea7d5b05ebe3309f"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/bfv_metadata.py",
+      "bytes": 14184,
+      "LF": 269,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "cc453704e0def2a3add0fcd1c7364b57108e2473cf855d23dfeb1b5d65c7c473",
+      "git_blob": "52876a86c94386ba95a91ec4aa78f174cce80374"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/boundary-fragments-and-the-original-colored-fk-variance-budget.md",
+      "bytes": 28387,
+      "LF": 343,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "e394f66cf222b9e40353c3b31c33a00aa93919d8fd3831e4824eec23407e25c6",
+      "git_blob": "de0f5ec359c5302ea160b0ea7896aa84a6fdc3de"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/complete-independent-review-request.md",
+      "bytes": 6761,
+      "LF": 23,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "2f9ee5c8729cfa09bf6c20c729cf0f830e3308c0082b9acefa62bbbecb5ca13f",
+      "git_blob": "9931b1b6e847be92825e217e975d773d4ba93427"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/execution-record.md",
+      "bytes": 4050,
+      "LF": 17,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "0b2e9e808b3a0635faa6cb5cc754d9417726498cb42673e035df04449d274a15",
+      "git_blob": "06c3fc3ac2e6fdc6a6543c749c9622ec901b8654"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/old-object-integrity.json",
+      "bytes": 152907,
+      "LF": 3899,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "62073bab6a80d10aa67a88f8763b140fe5d1648fb77e9d50d63f30de16820c19",
+      "git_blob": "020f0e74e15b5b2fa0f930be35e27df0a5708a6d"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/opening-contact.json",
+      "bytes": 679,
+      "LF": 19,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "adfa8f423ebf15dda0c4a85ca5f996ee311561d30bf9edc60081eb676acb960e",
+      "git_blob": "d60a67c9e31e6f3b67d83c0a13ef0329586ec961"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/source-manifest.json",
+      "bytes": 90564,
+      "LF": 1510,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "66ae51e0eb815692a1f3e4620b684649cbd62b02236cde4d01728eee1284ba91",
+      "git_blob": "160cce52d1ffd0703c5764f0581ed2217b2b7e65"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/received-bfv/source-reading-and-contributions.md",
+      "bytes": 14300,
+      "LF": 53,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "00b3785bb4f4272ac22e651c20dccca8348115f2964b673a661e05f8d7edf893",
+      "git_blob": "c3cdedd894d1bce1f0b10cbb8b7225a39ebd8871"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/source-intake.json",
+      "bytes": 12777,
+      "LF": 317,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "d0a5d7807a2e6003d21048305b239b15be58b7060d0ec1903f0068680d90f3be",
+      "git_blob": "52bcbf75a00fe83b28720639bfe3772707bd39d7"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/source-reading-coverage.json",
+      "bytes": 151048,
+      "LF": 2828,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "b83761d22a3b496ce4233d11e5cfab500877d6b594e62371d67dabae277f12a9",
+      "git_blob": "4adce4e7f95f4787b490d3f1d216935238bd23c5"
+    }
+  ],
+  "new_after_snapshot_before_freeze": [
+    "prefreeze-verification.json",
+    "final-readback.md"
+  ],
+  "differences": 0,
+  "new_BFV_review_vote": 0,
+  "new_WPV_review_vote": 0,
+  "WPV_candidate_access": false,
+  "BFV_independent_review_received": false,
+  "command_failures_current_phase": 0,
+  "display_clipping_current_phase": 1,
+  "received_helper_execution_import_source": 0,
+  "mathematical_programs": 0,
+  "new_repository_or_primary_GET": 0,
+  "remote_writes": 0,
+  "old_objects_written": 0,
+  "original_problem": "OPEN"
+}

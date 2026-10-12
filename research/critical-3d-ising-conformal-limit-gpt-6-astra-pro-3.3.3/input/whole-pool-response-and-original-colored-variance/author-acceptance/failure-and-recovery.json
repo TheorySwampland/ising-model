@@ -1,0 +1,28 @@
+{
+  "kind": "WPV author reception metadata failure and actual recovery",
+  "actor": "/root/selected_spin_route",
+  "recorded_utc": "2026-10-12T07:49:12.391126+00:00",
+  "failures": [
+    {
+      "failed_operation": "Read first source scope row using d[records] after the schema had returned source_records",
+      "exit_code": 1,
+      "exception": "KeyError: records",
+      "actual_field": "source_records",
+      "failed_cell_had_no_file_write": true,
+      "review_or_candidate_bytes_changed": false,
+      "recovery": "Read the actual source_records field and complete remaining schemas successfully in this later self-written metadata call",
+      "mathematical_effect": "none; identity/schema display only"
+    }
+  ],
+  "display_truncations": 1,
+  "mathematical_programs": 0,
+  "received_helpers_execution_import_source": 0,
+  "old_objects_modified": false,
+  "display_recovery": {
+    "recorded_utc": "2026-10-12T07:49:57.786692+00:00",
+    "event": "Combined source 1–9 and10–18 display clipped1149 tokens in rows13–15 of the second output; both commands exited0",
+    "actual_recovery": "Rows13–15 fully redisplayed in separate successful call before their scope was adopted",
+    "all_other_current_source_rows": "1–12 and16–18 untruncated in initial displays;19–24,25–30,31–36 read in separate bounded displays",
+    "candidate_or_old_objects_changed": false
+  }
+}

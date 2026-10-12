@@ -1,0 +1,11 @@
+# WPV-v1 — selected coauthor's actual complete readback
+
+I, /root/selected_spin_route, actually displayed and read the entire final main, 31,245 B / 393 LF, by a complete untruncated cat after the two final author clarifications. Its SHA256 is b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001 and Git blob is 70955b7d265d7c08499f22e7b78818a1eb3715eb. This is an author check, not an independent verdict.
+
+I checked all WPV1–34 and every unnumbered proof: original two priors and both actual residual sources; full pre-color conditioning; four-sign pairing/subtraction and the negative finite empty-trace calibration; full-field rho moments and exact s,t; source-biased Cauchy; logarithmic constant 96, zero case and range; original pool norm; mass/intensity costs; the exact legal statistic and Rayleigh direction; and the complete critical, two-prior, summable-source, component-supremum and all-real-scale limits.
+
+I also displayed/read the entire source/contact/contribution ledger, 65 LF, complete ten-group request, 23 LF, and execution record, 21 LF. All 36 source identities, original bindings and available fixed locators were checked in structured display, with the two display recoveries recorded in execution. Seven original freezes and all 179 bound objects were checked with zero differences; no source-byte comparison is called a new semantic source review.
+
+Root retains authorship of the full-pool reduction and source-biased Cauchy chain. Selected retains the new finite sign calibration, logarithmic application and expanded proof/limits, alongside the older BFV/SSG attribution. Both current authors contribute zero independent votes. BFV/BCR pending and FNC's later accepted/published status remain separated from their historical formation records.
+
+The internal author check leaves no identified unresolved error in the stated candidate, but a complete nonauthor review is still requested. No positive J, variance collapse, unconditional variance floor, optimal-prediction or selected-U² upper bound, or original conformal-limit conclusion is claimed. All work was analytic; Python was self-written metadata through uv only. No MCE/MGC/RG body, received helper, prohibited file, new remote or other-unit write was used. All old freezes remain unchanged and the original problem remains OPEN.

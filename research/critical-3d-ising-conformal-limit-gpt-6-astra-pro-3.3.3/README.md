@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## WPV 接续：整个原池响应与完整 colored-FK 方差
+
+已完整接收 WPV393 LF、34式及全部证明的独审，root/selected 两位共同作者均接受。整个原池系数由原完整着色方差与 Binder 缺陷控制，给出对数加强及条件性必要方差下限；原两prior、整数记录、实际密度和全部实尺度保持。单票PASS，0必改/阻塞/修补；未得到正响应、固定质量或最优预测上界，原题OPEN。[报告](output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md) · [完整包](input/whole-pool-response-and-original-colored-variance/index.md)。
+
 ## BFV 接续：边界分量与原 colored-FK 方差
 
 已完整接收 BFV343 LF、24式及全部未编号证明的独审和作者接受：原 marked law 下 E_P κ=Var_B ρ，实际 Z=jW_E/λ 的对角项有方差预算，根响应有保留 B/L_E/m 成本的上界与条件性必要方差下限。单票PASS、0必改/阻塞/修补；未证明实际正响应、完整池或最优预测上界，原题OPEN。[报告](output/continuation-boundary-fragments-and-original-colored-variance-2026-10-12.md) · [完整包](input/boundary-fragments-and-original-colored-variance/index.md)。

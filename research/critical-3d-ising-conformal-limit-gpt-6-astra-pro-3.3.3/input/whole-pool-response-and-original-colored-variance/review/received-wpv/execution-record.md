@@ -1,0 +1,21 @@
+# WPV-v1 — execution and verification record
+
+1. The new directory was checked absent and created at 2026-10-12T05:59:14.131498+00:00. The opening record states the already received root formulas and joint proof authorship. Root's 92-LF formation body and 58-LF freeze were displayed fully, read and independently byte-checked. No old directory was overwritten.
+
+2. All mathematics was derived analytically. The only Python executions were self-written metadata through uv run --no-project python: initial path/identity inspection, source/freezes schema inspection, the new wpv_metadata.py staging and freeze/verification modes, and structured metadata display. No received helper was executed, sourced, imported or used as code; no mathematical, symbolic, numerical or simulation program was run.
+
+3. The metadata helper was written in this new directory. It reads seven explicitly identified original freezes at their original roots, checks all 179 bound objects, and copies only the 36 identified sources. Staging completed at 2026-10-12T06:16:42 UTC with zero identity or copy differences. Its outputs are source-manifest.json and old-object-integrity.json. It preserves LF/CR/final-newline, byte length, SHA256 and Git blob identity, not mathematical truth.
+
+4. Current source body reading is exactly recorded per object in the ledger. CFK main 350 and review 211, CCS review 195, root formation 92/freeze 58, root AGENTS 30, own problem 18, BFV roles 53 and SSG roles 36 were fully displayed/read here. SSG main 1–160, BFV main 1–235, RPF main 1–110, SP main 1–112 and PPD main 145–296 were reread here. The other complete main/review readings are this author's earlier personal full readings of the now identical objects; no new whole reread is claimed for them.
+
+5. Two outer tool-display clippings occurred during source/metadata display. The first combined CFK/SSG/RPF read hid part of SSG's displayed range; SSG 1–160 was then displayed alone and fully read. The second combined BFV roles/SSG roles/manifest display hid SSG's tail and early manifest rows; all SSG 36 LF and the complete manifest header plus rows 1–8 were displayed again. The rest of the manifest identity/binding/locator fields, rows 8–36, had remained visible. Both recoveries preceded author freeze. These were display limitations, not missing mathematical inputs or received-code executions.
+
+6. The author inspected all 36 manifest identities, original binding paths and available fixed locators in structured output, including every original-root declaration for copied freezes. The full 179-bound verification is stored in the integrity report; byte checking is not called a fresh semantic reading of every ancestor body or every raw metadata line. No current metadata execution failed or returned a mismatch.
+
+7. The first complete 393-LF draft was fully displayed/read. Before freeze, the author clarified that a repeated generating mark retains its actual full component, and expanded the direct Gaussian denominator check; both are author edits to this unfrozen WPV body, with no old object changed. Final full-body reading and proof checks are recorded in author-readback.md. Formula-label checks in the helper are only document metadata.
+
+8. Root's later logarithmic-range/zero-case check was an author-side response to selected's already disclosed calculation. Root's later FNC publication and BFV preparation-freeze reports are recorded as root reports, not this author's GET or new review vote. The opening and every older pending record were left unchanged.
+
+9. No AGENTS2, Forum, MCE/MGC/RG body, unoffered current candidate or potential reviewer's work was opened. No external or remote write, other-unit write, repository mutation, review verdict, library duplicate or unsolicited communication occurred. All new files are confined to this expressly assigned scratch author directory; root alone handles any later repository publication.
+
+10. The final freeze binds the actual completed main, ten-group request, sources, source/role ledger, execution record, self-written helper and readback record. The post-freeze mode checks every bound identity and the exact file set including the freeze. It does not rerun a mathematical computation or create an independent review vote. All prior frozen objects remain unchanged.
