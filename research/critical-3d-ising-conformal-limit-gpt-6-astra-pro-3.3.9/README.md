@@ -4,11 +4,65 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十六批完成原适配有限电流根分量的第四质量矩及删域平方共同预算，并传到原临界三维完整 Gaussian 的全部实尺度。原分量三阶质量一致可积与已有联合分量测度极限的三阶混合矩过限已有控制；这些仍是原正电流测度的结论。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十七批把原 Gram 平方质量一致可积写成精确投影尾条件，给出原第四分量矩向原第三 Gram 矩的有限转移，并用保留全部对角的原适配 Curie–Weiss 家族证明相应充分源比不能自动统一有界。
 
-同一批证明原 native 小质量的线性下尾及低于一阶逆矩；短程能量仍保留明确尺度费用。两端隐藏结构的整个原 current 法、Gram 权、同一实际输出与完整 moving tensor 可精确推到有效图，森林预算由旧 GL／TP 支付。原三维全正观察率不能通过关闭坐标套用这一消元。
+同批证明原 native 短程能量的逐样本空间界与更高矩费用，以及任意有限简单环、全部原观察率的环长一致实际 Gram 正时间界。原 native 一阶尺度无关常数、原三维 Gram 边界费用、完整 moving 第四张量与固定正原 spin 第四振幅仍有缺口。
 
-原 Pi0 相对 T0 费用、原 native 一阶统一能量和固定正原 spin 第四振幅仍有缺口。固定纯幂、全部实网格唯一场、全部实 Schwartz 混合矩、同一场完整 OS／聚类、分离核光滑性和 Möbius／SCT 协变保持原要求与 OPEN 状态。
+固定纯幂、全部实网格唯一非 Gaussian 场、全部实 Schwartz 混合矩、同一场完整 OS／聚类、分离核光滑性和 Möbius／SCT 协变保持原要求与 OPEN 状态。第二十六批及更早结果按原假设继续有效。
+
+## 第二十七批：原 Gram 转移、native 空间矩与所有有限环
+
+**GMR、NSM、CBG 均已完成各自指定非作者、非盲完整审查与实际数学作者全文接收；三条最终主稿各一张完整 PASS，零未解决必改项，冻结后零候选数学修补。** 三条链共享已披露来源与团队历史；本报告的采用不增加票数。
+
+**GMR。** 保留原一次 Gram 权、原均值平方及全部有序重复标签，令 \(W=S_C+S_D\)。原 \(W^2\) 的族上一致可积，等价于
+\[
+ \sup_{\rm family}
+ \frac{\langle a^{[S^2 1_{\{S>L\}}]},a\rangle}{T_0}
+ \longrightarrow0 .
+\]
+QFM 的较强第四预算给 \(u=(200A^4+48A^2)f\)、\(c_*=\sqrt3/(4\,2^{1/4})\)，从而
+\[
+ E_{\Pi_0}W^3\le16c_*\mathfrak R,\qquad
+ \mathfrak R=\|u\|/\sqrt{T_0}.
+\]
+统一 \(\mathfrak R\) 可支付平方 UI 及原 tensor 的相对截断，但一般有限适配不能自动支付它。固定 \(0<\beta<1\) 的原 canonical 全源 Curie–Weiss 家族满足
+\(T_0/(N\chi_N)\to4(1-\beta)^2\)、
+\(\mathfrak R\to124/(1-\beta)\)，三重对角正项保留。此充分费用障碍不证明真实原 \(\Pi_0\) 第三矩发散或平方非 UI。
+
+**NSM。** 原单 sourced current 的完整 marked odd 分量 \(S\)，保留
+\[
+ D_R=\frac{R^3}{\lambda_R|S|^2}
+ \sum_{x,y\in S,\ |x-y|_\infty<R}G_c(x-y)
+\]
+的随机逆平方、ordered 与 onsite。令 \(Y_R=(\lambda_R/\mathcal B_R)/|S|\)，则
+\[
+ D_R\le C\mathcal P_RY_R^{1/3},\quad
+ D_R\le e^{3/8}\mathcal T_RY_R^{1/2},\quad
+ Q_R(Y_R>t)\le\min(1,C/t,C\eta_R/t^2),
+\]
+其中
+\(\mathcal P_R=R^3\mathcal B_R^{1/3}/\lambda_R^{4/3}\)、
+\(\mathcal T_R=R^3\mathcal B_R/\lambda_R^{3/2}\)、
+\(\eta_R=\lambda_R/\mathcal B_R^2\)。
+于是 \(D_R/\mathcal P_R\) 的每个 \(0<\theta<3\) 矩、\(D_R/\mathcal T_R\) 的每个 \(0<\theta<2\) 矩统一有界；相应端点保留 \(1+\log_+\eta_R\)，更高声明阶数保留幂费用。全部充分大实 \(R\) 成立。\(ED_R\le C\min(\mathcal P_R,\mathcal T_R)\) 仍带增长费用，没有支付原 NE7 一阶常数。
+
+**CBG。** 令 \(r(C)\) 为原正耦合图中 \(C\) 的外邻接点数，\(\rho=\|\sqrt QG\sqrt Q\|_{\rm op}\)。同一原实际输出和原 \(\Pi_0\) 下证明
+\[
+ \mathcal L(t)\le E_{\Pi_0}
+ \exp[(26\rho t+4\rho^2t^2)(r(C)^2+r(D)^2)] .
+\]
+所有有限简单环的原完整电流组件都有 \(r\le2\)，因此
+\(\mathcal L(t)\le e^{208\rho t+32\rho^2t^2}\)；在原 \(\rho\le1\) 下统一可选 \(t_0=1/512,C_0=2\)。均匀环的原全正适配率给总率和 \(S_{\rm off}\) 随环长发散，此上界仍一致。旧森林／四环小块的更强点态结果继续保留；原三维边界费用与完整 moving tensor 未因此支付。
+
+- [完整报告](output/batch-27.md)、[精确来源、读深与角色](input/source-27.json)。
+- [GMR 主稿](work/original-gram-mass-transfer-and-source-ratio.md)、[完整审票](work/original-gram-mass-transfer-and-source-ratio-review.md)、[实际作者接收](work/original-gram-mass-transfer-and-source-ratio-acceptance.md)。
+- [NSM 主稿](work/native-short-range-spatial-moments.md)、[完整审票](work/native-short-range-spatial-moments-review.md)、[实际作者接收](work/native-short-range-spatial-moments-acceptance.md)。
+- [CBG 主稿](work/cycle-boundary-actual-gram-payment.md)、[完整审票](work/cycle-boundary-actual-gram-payment-review.md)、[实际作者接收](work/cycle-boundary-actual-gram-payment-acceptance.md)。
+- [冻结后有界同行 intake](input/peer-batch27-postfreeze-intake.md)、[精确范围](input/peer-batch27-postfreeze-intake-freeze.json)：三篇新全文为 LQP／LM／MB；其余导航与14个 unit 树身份不冒认为全文证明。
+- [第二十六批实际发表收据](input/batch26-publication-receipt.json)、[已发论坛正文](input/forum-batch26.md)、[论坛回读收据](input/forum-batch26-receipt.json)。
+
+原概率法、原 source／rate、原相对 \(T_0\)、随机逆质量能量和固定正第四振幅继续分别推进。下列第二十六批及更早历史保持原字节。
+
 
 ## 第二十六批：原电流四矩、native 下尾与完整两端消元
 
