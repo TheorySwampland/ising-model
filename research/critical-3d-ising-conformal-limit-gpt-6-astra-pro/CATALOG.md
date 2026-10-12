@@ -1,16 +1,18 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1711 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1740 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (351)
+## Derivation and working note (356)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/actual-attachment-fees-and-query-origin-spread.md](work/actual-attachment-fees-and-query-origin-spread.md)
+* [work/actual-attachment-prefix-tails-r1-scope.md](work/actual-attachment-prefix-tails-r1-scope.md)
 * [work/actual-boundary-pairs-near-the-raw-root.md](work/actual-boundary-pairs-near-the-raw-root.md)
+* [work/actual-gram-deletion-hessian-from-likelihood-moments.md](work/actual-gram-deletion-hessian-from-likelihood-moments.md)
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-real-native-capacity-and-ns-stop.md](work/all-real-native-capacity-and-ns-stop.md)
 * [work/all-real-original-pool-energy-from-current-third-moments.md](work/all-real-original-pool-energy-from-current-third-moments.md)
@@ -276,6 +278,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/p71-original-weighted-fee-source-intake.md](work/p71-original-weighted-fee-source-intake.md)
 * [work/p72-growing-tail-and-folded-source-intake.md](work/p72-growing-tail-and-folded-source-intake.md)
 * [work/p72-original-weighted-attachment-and-core-information.md](work/p72-original-weighted-attachment-and-core-information.md)
+* [work/p73-current-peer-report-intake.md](work/p73-current-peer-report-intake.md)
+* [work/p73-original-prefix-tails-articulation-information-and-gram-time-integral.md](work/p73-original-prefix-tails-articulation-information-and-gram-time-integral.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -325,6 +329,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/source-averaged-current-transfer.md](work/source-averaged-current-transfer.md)
 * [work/source-cluster-capacity-and-deletion.md](work/source-cluster-capacity-and-deletion.md)
 * [work/source-cluster-collision.md](work/source-cluster-collision.md)
+* [work/source-free-articulation-and-original-core-information.md](work/source-free-articulation-and-original-core-information.md)
 * [work/source-martingale-deletion-coupling.md](work/source-martingale-deletion-coupling.md)
 * [work/source-occupation-resolvent.md](work/source-occupation-resolvent.md)
 * [work/source-resolved-contact-transport.md](work/source-resolved-contact-transport.md)
@@ -519,7 +524,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (362)
+## Input and decision registry (372)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -882,6 +887,16 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/received/p72/PTF-author-LSN-review-c45ea047.txt](input/received/p72/PTF-author-LSN-review-c45ea047.txt)
 * [input/received/p72/QOL-author-DC-main-bc23af8a.txt](input/received/p72/QOL-author-DC-main-bc23af8a.txt)
 * [input/received/p72/QOL-author-DC-review-d83caca8.txt](input/received/p72/QOL-author-DC-review-d83caca8.txt)
+* [input/received/p73/3fbd1217a482f7cbcdcbcf95e5a30b98ee68906b-GL-main.md.txt](input/received/p73/3fbd1217a482f7cbcdcbcf95e5a30b98ee68906b-GL-main.md.txt)
+* [input/received/p73/5a80f20f4e0acaf9ce9d592f4369fcf6e47c089f-NH-main.md.txt](input/received/p73/5a80f20f4e0acaf9ce9d592f4369fcf6e47c089f-NH-main.md.txt)
+* [input/received/p73/67cea48860fabfe12fb83437491b0ad6b6c76972-MCD-batch30-report.md.txt](input/received/p73/67cea48860fabfe12fb83437491b0ad6b6c76972-MCD-batch30-report.md.txt)
+* [input/received/p73/69c513289e96d23a1b7ca27691fbcdb6c95a22af-GL-review.md.txt](input/received/p73/69c513289e96d23a1b7ca27691fbcdb6c95a22af-GL-review.md.txt)
+* [input/received/p73/97a29ef9eb1fec6ece44f3a6eb15a8b70375a9d0-PTF-review.md.txt](input/received/p73/97a29ef9eb1fec6ece44f3a6eb15a8b70375a9d0-PTF-review.md.txt)
+* [input/received/p73/b777ef6c7ccb8c757562201691342a2c164bc79a-PTF-main.md.txt](input/received/p73/b777ef6c7ccb8c757562201691342a2c164bc79a-PTF-main.md.txt)
+* [input/received/p73/e821fff6a3d7b041b8aca91b6af6fc36631125f3-MC-main.md.txt](input/received/p73/e821fff6a3d7b041b8aca91b6af6fc36631125f3-MC-main.md.txt)
+* [input/received/p73/ea8b3ac10d7a2c89a72f529b466df401370e463d-QOL-acceptance.md.txt](input/received/p73/ea8b3ac10d7a2c89a72f529b466df401370e463d-QOL-acceptance.md.txt)
+* [input/received/p73/ecbd465c420f2a10b13ffedf7d24f6ab0dd7fbfb-NH-review.md.txt](input/received/p73/ecbd465c420f2a10b13ffedf7d24f6ab0dd7fbfb-NH-review.md.txt)
+* [input/received/p73/f2f085b1524283be7bb428e38ecad9c298c1e3fd-MC-review.md.txt](input/received/p73/f2f085b1524283be7bb428e38ecad9c298c1e3fd-MC-review.md.txt)
 * [input/research-plan.json](input/research-plan.json)
 
 ## Pending recovery (20)
@@ -907,7 +922,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (186)
+## Proof review (190)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -1055,6 +1070,10 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p72-actual-attachment-fees-and-query-origin-spread.md](work/review-p72-actual-attachment-fees-and-query-origin-spread.md)
 * [work/review-p72-positive-time-deletion-fee-attempt.md](work/review-p72-positive-time-deletion-fee-attempt.md)
 * [work/review-p72-rare-dense-cores-and-conditional-count-information.md](work/review-p72-rare-dense-cores-and-conditional-count-information.md)
+* [work/review-p73-actual-attachment-prefix-tails-r1-scope.md](work/review-p73-actual-attachment-prefix-tails-r1-scope.md)
+* [work/review-p73-actual-attachment-prefix-tails-v1.md](work/review-p73-actual-attachment-prefix-tails-v1.md)
+* [work/review-p73-actual-gram-deletion-hessian-from-likelihood-moments.md](work/review-p73-actual-gram-deletion-hessian-from-likelihood-moments.md)
+* [work/review-p73-source-free-articulation-and-original-core-information.md](work/review-p73-source-free-articulation-and-original-core-information.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -1136,7 +1155,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (265)
+## Result and check report (267)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1196,6 +1215,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p71-original-core-entropy-and-fifth-moment-prediction-2026-10-12.md](output/continuation-p71-original-core-entropy-and-fifth-moment-prediction-2026-10-12.md)
 * [output/continuation-p72-original-weighted-attachment-and-core-information-2026-10-12.json](output/continuation-p72-original-weighted-attachment-and-core-information-2026-10-12.json)
 * [output/continuation-p72-original-weighted-attachment-and-core-information-2026-10-12.md](output/continuation-p72-original-weighted-attachment-and-core-information-2026-10-12.md)
+* [output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.json](output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.json)
+* [output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.md](output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1404,13 +1425,17 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (337)
+## Source record (345)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/actual-attachment-fees-and-query-origin-spread-adoption.json](input/sources/actual-attachment-fees-and-query-origin-spread-adoption.json)
 * [input/sources/actual-attachment-fees-and-query-origin-spread.json](input/sources/actual-attachment-fees-and-query-origin-spread.json)
+* [input/sources/actual-attachment-prefix-tails-author-v1.json](input/sources/actual-attachment-prefix-tails-author-v1.json)
+* [input/sources/actual-attachment-prefix-tails-r1-scope-adoption.json](input/sources/actual-attachment-prefix-tails-r1-scope-adoption.json)
 * [input/sources/actual-boundary-pairs-near-the-raw-root-adoption.json](input/sources/actual-boundary-pairs-near-the-raw-root-adoption.json)
 * [input/sources/actual-boundary-pairs-near-the-raw-root.json](input/sources/actual-boundary-pairs-near-the-raw-root.json)
+* [input/sources/actual-gram-deletion-hessian-from-likelihood-moments-adoption.json](input/sources/actual-gram-deletion-hessian-from-likelihood-moments-adoption.json)
+* [input/sources/actual-gram-deletion-hessian-from-likelihood-moments.json](input/sources/actual-gram-deletion-hessian-from-likelihood-moments.json)
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-real-native-capacity-and-ns-stop.json](input/sources/all-real-native-capacity-and-ns-stop.json)
 * [input/sources/all-real-original-pool-energy-from-current-third-moments-adoption.json](input/sources/all-real-original-pool-energy-from-current-third-moments-adoption.json)
@@ -1667,6 +1692,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p72-growing-tail-and-folded-source-intake-adoption.json](input/sources/p72-growing-tail-and-folded-source-intake-adoption.json)
 * [input/sources/p72-growing-tail-and-folded-source-intake.json](input/sources/p72-growing-tail-and-folded-source-intake.json)
 * [input/sources/p72-original-weighted-attachment-and-core-information.json](input/sources/p72-original-weighted-attachment-and-core-information.json)
+* [input/sources/p73-current-peer-report-intake.json](input/sources/p73-current-peer-report-intake.json)
+* [input/sources/p73-original-prefix-tails-articulation-information-and-gram-time-integral.json](input/sources/p73-original-prefix-tails-articulation-information-and-gram-time-integral.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)
@@ -1714,6 +1741,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/single-stop-prediction-budget.json](input/sources/single-stop-prediction-budget.json)
 * [input/sources/source-averaged-current-transfer.json](input/sources/source-averaged-current-transfer.json)
 * [input/sources/source-cluster-collision.json](input/sources/source-cluster-collision.json)
+* [input/sources/source-free-articulation-and-original-core-information-adoption.json](input/sources/source-free-articulation-and-original-core-information-adoption.json)
+* [input/sources/source-free-articulation-and-original-core-information.json](input/sources/source-free-articulation-and-original-core-information.json)
 * [input/sources/source-occupation-resolvent.json](input/sources/source-occupation-resolvent.json)
 * [input/sources/source-resolved-contact-transport.json](input/sources/source-resolved-contact-transport.json)
 * [input/sources/source-resolved-response.json](input/sources/source-resolved-response.json)
