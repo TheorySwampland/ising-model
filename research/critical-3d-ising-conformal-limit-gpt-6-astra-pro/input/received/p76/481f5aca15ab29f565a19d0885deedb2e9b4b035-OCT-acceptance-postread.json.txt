@@ -1,0 +1,84 @@
+{
+  "schema": "OCT-actual-author-acceptance-post-freeze-selfread",
+  "actor": "/root/plane_core_successor",
+  "actual_post_full_read_and_hash_utc": "2026-10-12T22:04:52.551696+00:00",
+  "frozen_at_utc": "2026-10-12T22:04:31.688426+00:00",
+  "three_core_identities": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/original-count-fee/author-acceptance/author-acceptance.json",
+      "bytes": 15484,
+      "LF": 359,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "6dc2ccfa4f51c1bd6bc006f7a1c360cc84c8508a249f524028bca0d6c0ad3f62",
+      "git_blob": "e5310eeb2b85883c0885e75b8b676044541ff29b"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/original-count-fee/author-acceptance/source-and-preservation-verification.json",
+      "bytes": 7766,
+      "LF": 173,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "5d6e74c22b1c7ebfc21af69218483b68655f1037131afed2a38605dbbeb3b054",
+      "git_blob": "c13604001d127fe0fa65dcc1f8301c77f7c6cb93"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/original-count-fee/author-acceptance/acceptance-freeze.json",
+      "bytes": 5690,
+      "LF": 125,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "421f4feca00d47fe0fcd7c97beac04a7057907cdaf2ebf0819c0ae50ee7667ee",
+      "git_blob": "f30c5dc44264d0527b61c783187c0c88954b5b30"
+    }
+  ],
+  "actual_final_complete_reads": [
+    {
+      "file": "author-acceptance.json",
+      "LF_ranges": [
+        [
+          1,
+          185
+        ],
+        [
+          186,
+          359
+        ]
+      ],
+      "chunks": [
+        "9087e5",
+        "41cce5"
+      ]
+    },
+    {
+      "file": "source-and-preservation-verification.json",
+      "LF_ranges": [
+        [
+          1,
+          173
+        ]
+      ],
+      "chunks": [
+        "fbd906"
+      ]
+    },
+    {
+      "file": "acceptance-freeze.json",
+      "LF_ranges": [
+        [
+          1,
+          125
+        ]
+      ],
+      "chunks": [
+        "1a8a57"
+      ]
+    }
+  ],
+  "distinct_three_core_LF": 657,
+  "all_three_final_cores_actually_read_after_freeze": true,
+  "opening_303_paths_and_three_final_cores_still_match": true,
+  "author_objections_or_revisions": 0,
+  "new_independent_author_or_ancestor_votes": 0,
+  "scope": "Actual author reception of complete OCT stated-scope PASS only; original retained gap and O1-O5 OPEN. This receipt will itself be read before formal handoff."
+}

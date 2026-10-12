@@ -1,0 +1,86 @@
+{
+  "schema": "OCT-independent-review-actual-post-freeze-self-read-receipt",
+  "reviewer": "/root/peer_audit_c",
+  "actual_post_read_and_guard_UTC": "2026-10-12T21:59:11.853834+00:00",
+  "review_frozen_at_UTC": "2026-10-12T21:58:32.039536+00:00",
+  "verdict": "PASS within complete exact stated OCT-v1 scope",
+  "actual_full_final_core_reading": {
+    "report_LF": 130,
+    "personal_ledger_LF": 1188,
+    "remote_verification_LF": 505,
+    "freeze_LF": 270,
+    "total_four_core_LF": 2093,
+    "freeze_actual_full_display_chunk": "8d87cb",
+    "freeze_actual_range": [
+      [
+        1,
+        270
+      ]
+    ],
+    "all_four_core_LF_actually_read": true,
+    "separate_QF_record_LF_read": 43,
+    "total_core_plus_QF_record_LF_read": 2136,
+    "remaining_display_gaps": 0
+  },
+  "exact_final_four_core_objects": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p75-original-count-tail-review/independent-review.md",
+      "bytes": 23986,
+      "LF": 130,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "13424457afd1a34908e950b38da99c46d7896bc647005e1031ce2114445c6f52",
+      "git_blob": "2863ebbe08231574b96059a9505d97d7a7ca1c13"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p75-original-count-tail-review/personal-source-ledger.json",
+      "bytes": 46691,
+      "LF": 1188,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "4dcae2c16675d186bbf734c20aa36d9b80ab9aba8b54fe906fc045fff4c8fab1",
+      "git_blob": "172bb745a7dd013d9b8c8acaa383ea44e43d009f"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p75-original-count-tail-review/remote-source-verification.json",
+      "bytes": 21016,
+      "LF": 505,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "6ad4100452bec78e41f86eb3c885052147df45c53fbfc8f818262e823d398346",
+      "git_blob": "c7fc22cd520dc16769258b8bedffa1f0aa6b2a26"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p75-original-count-tail-review/review-freeze.json",
+      "bytes": 10457,
+      "LF": 270,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "3847e80ad4f49b16ccd017e0e758cf0ae19f2b3c6a93dba3e1f89f9f7c0c51eb",
+      "git_blob": "7e2ecb2e7fc260e2be061702cb838db1e8553bae"
+    }
+  ],
+  "separate_comparison_record": {
+    "path": "/workspace/scratch/feb981e0eb0a/p75-original-count-tail-review/qf-nonoperative-comparison-verification.json",
+    "bytes": 2085,
+    "LF": 43,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "48ca4db73c4443a0ea88128b7e6a39e495080b6dffe77989d0eab684cda4642b",
+    "git_blob": "a1d78dc2ac2c2ab6208f8e69be47e0e40289f451"
+  },
+  "post_freeze_preservation": {
+    "original_guard_reconstructed_and_compared": true,
+    "original_guard_paths": 297,
+    "plus_final_freeze_identity_paths": 298,
+    "all_expected_identities_match": true,
+    "original_guard_digest": "d696827ef45a5f07378b02b4dbbaf935909e43135270d97f9564b48b1d647530",
+    "author_originals_sources_old_reviews_acceptances_unchanged": true
+  },
+  "chronology": "No author acceptance is claimed. Review formal handoff follows actual complete self-reading and this post-freeze identity check. The author and root must make their own actual receptions.",
+  "new_OCT_review_vote": 1,
+  "new_ancestor_votes": 0,
+  "author_or_old_object_mutations": 0,
+  "O1_O5": "OPEN",
+  "receipt_status_at_creation": "This new administrative receipt will itself be fully read before formal handoff; the four core objects and separate QF record remain frozen."
+}

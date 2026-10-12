@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P75 report](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.md), [P75 route record](work/p75-global-hit-time-boundary-and-original-count-tail-payment.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P74](output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P76 report](output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.md), [P76 route record](work/p76-original-gram-magnetization-and-sourced-plane-tail-payments.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P75](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P76: original Gram magnetization and sourced plane tail payments
+
+[MGT](work/vanishing-large-magnetization-part-of-the-original-gram-fee.md) pays the actual large physical posterior-magnetization part of the original common-output Gram fee. Its finite estimates preserve the full source, both complete components and exact p^-3 likelihood law; vanishing holds only on the explicitly stipulated common MGT17 scale family, uniformly over finite approximations and fixed-time expectations. The small-magnetization complement, infinite joint-law identification, all-real GDB17 and signed inverse-Gram GDB19 costs remain unpaid.
+
+[RXT](work/original-sourced-plane-exponential-tails.md) gives exponential original sourced plane-count tails and an absolute O_L(1/R) payment for information above K_star=ceil(4 sqrt(tr(P_R^2)) log(e+R)) at the original fixed-L selected scales. Removed original numerator mass is O_L(1/R^2); the same-full-q binary correction and old PS spatial/cap composition are paid. Original compact bins, whole overflow reference, activities and exterior remain. Retained activity information and positive original response are unpaid.
+
+Both complete independent reviews, actual author acceptances, unchanged raw histories, separate root PT source-only custody and completed P75 publication/Forum receipts are in the [P76 formation record](output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.json). MGT Gaussian and RXT opposite-profile scale families remain separate. Continue the actual retained query/allocation, plane-activity and common-output costs; all O1-O5 remain OPEN.
 
 ## P75: global-hit time boundary and original count-tail payment
 

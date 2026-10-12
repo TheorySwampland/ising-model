@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1817 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1851 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (365)
+## Derivation and working note (368)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/actual-attachment-fees-and-query-origin-spread.md](work/actual-attachment-fees-and-query-origin-spread.md)
@@ -263,6 +263,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/original-plane-leaf-core-conditional-entropy.md](work/original-plane-leaf-core-conditional-entropy.md)
 * [work/original-plane-leaf-flux-and-bounded-source-cost.md](work/original-plane-leaf-flux-and-bounded-source-cost.md)
 * [work/original-pool-optimal-prediction.md](work/original-pool-optimal-prediction.md)
+* [work/original-sourced-plane-exponential-tails.md](work/original-sourced-plane-exponential-tails.md)
 * [work/overlap-buffer-saturation.md](work/overlap-buffer-saturation.md)
 * [work/overlap-covariance-inflation.md](work/overlap-covariance-inflation.md)
 * [work/overlap-determinant-stability.md](work/overlap-determinant-stability.md)
@@ -288,6 +289,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.md](work/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.md)
 * [work/p74-latest-peer-report-intake.md](work/p74-latest-peer-report-intake.md)
 * [work/p75-global-hit-time-boundary-and-original-count-tail-payment.md](work/p75-global-hit-time-boundary-and-original-count-tail-payment.md)
+* [work/p76-original-gram-magnetization-and-sourced-plane-tail-payments.md](work/p76-original-gram-magnetization-and-sourced-plane-tail-payments.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -367,6 +369,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/ursell-monotonicity-domain-control.md](work/ursell-monotonicity-domain-control.md)
 * [work/ursell-resolvent-strengthening.md](work/ursell-resolvent-strengthening.md)
 * [work/vacuum-clearing-resolvent.md](work/vacuum-clearing-resolvent.md)
+* [work/vanishing-large-magnetization-part-of-the-original-gram-fee.md](work/vanishing-large-magnetization-part-of-the-original-gram-fee.md)
 * [work/weak-thermal-tilt-independence.md](work/weak-thermal-tilt-independence.md)
 * [work/weighted-star-tree-attachments.md](work/weighted-star-tree-attachments.md)
 * [work/whole-pool-optimal-prediction-at-finite-density-cost.md](work/whole-pool-optimal-prediction-at-finite-density-cost.md)
@@ -533,7 +536,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (417)
+## Input and decision registry (439)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -951,6 +954,28 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/received/p75/c5f036ae0b5849ebfdff41e3ac6cae88850a3a5a-QF-review.md.txt](input/received/p75/c5f036ae0b5849ebfdff41e3ac6cae88850a3a5a-QF-review.md.txt)
 * [input/received/p75/db9a8d422e3fc5db3fc0afdc089be42270d2358f-ATW-acceptance-verification.json.txt](input/received/p75/db9a8d422e3fc5db3fc0afdc089be42270d2358f-ATW-acceptance-verification.json.txt)
 * [input/received/p75/e05ce9398e6eb8b08a8648482b8bb0e790449493-QF-formation.md.txt](input/received/p75/e05ce9398e6eb8b08a8648482b8bb0e790449493-QF-formation.md.txt)
+* [input/received/p76/0efccef444dd502452bacbba0db5e1096db7162f-PT-acceptance.md.txt](input/received/p76/0efccef444dd502452bacbba0db5e1096db7162f-PT-acceptance.md.txt)
+* [input/received/p76/172bb745a7dd013d9b8c8acaa383ea44e43d009f-OCT-review-source-ledger.json.txt](input/received/p76/172bb745a7dd013d9b8c8acaa383ea44e43d009f-OCT-review-source-ledger.json.txt)
+* [input/received/p76/2863ebbe08231574b96059a9505d97d7a7ca1c13-OCT-complete-review.md.txt](input/received/p76/2863ebbe08231574b96059a9505d97d7a7ca1c13-OCT-complete-review.md.txt)
+* [input/received/p76/29f9824c603b8f29f10b80f8d7d7bec256d35adb-MCC-review.md.txt](input/received/p76/29f9824c603b8f29f10b80f8d7d7bec256d35adb-MCC-review.md.txt)
+* [input/received/p76/31b62fddd9b62212592961b2e17fc1bdb71bf5d1-OCT-review-postread.json.txt](input/received/p76/31b62fddd9b62212592961b2e17fc1bdb71bf5d1-OCT-review-postread.json.txt)
+* [input/received/p76/3c1af2c1626c00203fc3a792144a357ce8612780-CC-review.md.txt](input/received/p76/3c1af2c1626c00203fc3a792144a357ce8612780-CC-review.md.txt)
+* [input/received/p76/3d3d78e0292c020fef2e77a063e6c2e2f2015a7e-MCC-main.md.txt](input/received/p76/3d3d78e0292c020fef2e77a063e6c2e2f2015a7e-MCC-main.md.txt)
+* [input/received/p76/481f5aca15ab29f565a19d0885deedb2e9b4b035-OCT-acceptance-postread.json.txt](input/received/p76/481f5aca15ab29f565a19d0885deedb2e9b4b035-OCT-acceptance-postread.json.txt)
+* [input/received/p76/6b9f4486d0e2a17ffb6bf0d67561368698dff9c0-PT-main.md.txt](input/received/p76/6b9f4486d0e2a17ffb6bf0d67561368698dff9c0-PT-main.md.txt)
+* [input/received/p76/77a199ed444beac95363118679e9e1748b455c94-SQ-radius-locator-only.md.txt](input/received/p76/77a199ed444beac95363118679e9e1748b455c94-SQ-radius-locator-only.md.txt)
+* [input/received/p76/7e2ecb2e7fc260e2be061702cb838db1e8553bae-OCT-review-freeze.json.txt](input/received/p76/7e2ecb2e7fc260e2be061702cb838db1e8553bae-OCT-review-freeze.json.txt)
+* [input/received/p76/8b443d4c9129a4f2df5429b8c2d3ac23c326e688-post-freeze-self-read-receipt.json.txt](input/received/p76/8b443d4c9129a4f2df5429b8c2d3ac23c326e688-post-freeze-self-read-receipt.json.txt)
+* [input/received/p76/9cbbd1ffb33074d8af612fe27bfd1d20ca341cf8-remote-source-verification.json.txt](input/received/p76/9cbbd1ffb33074d8af612fe27bfd1d20ca341cf8-remote-source-verification.json.txt)
+* [input/received/p76/a1d78dc2ac2c2ab6208f8e69be47e0e40289f451-OCT-review-QF-comparison.json.txt](input/received/p76/a1d78dc2ac2c2ab6208f8e69be47e0e40289f451-OCT-review-QF-comparison.json.txt)
+* [input/received/p76/a815be2423ac838b4a4dd4bbb7bbb78d85ee50dd-author-freeze.json.txt](input/received/p76/a815be2423ac838b4a4dd4bbb7bbb78d85ee50dd-author-freeze.json.txt)
+* [input/received/p76/aa2bb29b10d34dce24d7d638ec4e50d86a97ec57-personal-source-ledger.json.txt](input/received/p76/aa2bb29b10d34dce24d7d638ec4e50d86a97ec57-personal-source-ledger.json.txt)
+* [input/received/p76/b4ab8e5331863d41695563619c9d7b2862334f5d-PT-review.md.txt](input/received/p76/b4ab8e5331863d41695563619c9d7b2862334f5d-PT-review.md.txt)
+* [input/received/p76/c13604001d127fe0fa65dcc1f8301c77f7c6cb93-OCT-acceptance-verification.json.txt](input/received/p76/c13604001d127fe0fa65dcc1f8301c77f7c6cb93-OCT-acceptance-verification.json.txt)
+* [input/received/p76/c7fc22cd520dc16769258b8bedffa1f0aa6b2a26-OCT-review-remote-verification.json.txt](input/received/p76/c7fc22cd520dc16769258b8bedffa1f0aa6b2a26-OCT-review-remote-verification.json.txt)
+* [input/received/p76/d388a82aa3809a83ab8ace2ad43a04d2e47bc2ea-opening-identity-guard.json.txt](input/received/p76/d388a82aa3809a83ab8ace2ad43a04d2e47bc2ea-opening-identity-guard.json.txt)
+* [input/received/p76/e5310eeb2b85883c0885e75b8b676044541ff29b-OCT-actual-author-acceptance.json.txt](input/received/p76/e5310eeb2b85883c0885e75b8b676044541ff29b-OCT-actual-author-acceptance.json.txt)
+* [input/received/p76/f30c5dc44264d0527b61c783187c0c88954b5b30-OCT-acceptance-freeze.json.txt](input/received/p76/f30c5dc44264d0527b61c783187c0c88954b5b30-OCT-acceptance-freeze.json.txt)
 * [input/research-plan.json](input/research-plan.json)
 
 ## Pending recovery (20)
@@ -976,7 +1001,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (195)
+## Proof review (197)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -1133,6 +1158,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p74-two-terminal-response-and-original-information.md](work/review-p74-two-terminal-response-and-original-information.md)
 * [work/review-p75-global-hit-probability-and-the-lifetime-fee-check.md](work/review-p75-global-hit-probability-and-the-lifetime-fee-check.md)
 * [work/review-p75-original-count-tail-information-payment.md](work/review-p75-original-count-tail-information-payment.md)
+* [work/review-p76-original-sourced-plane-exponential-tails.md](work/review-p76-original-sourced-plane-exponential-tails.md)
+* [work/review-p76-vanishing-large-magnetization-part-of-the-original-gram-fee.md](work/review-p76-vanishing-large-magnetization-part-of-the-original-gram-fee.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -1214,7 +1241,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (271)
+## Result and check report (273)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1280,6 +1307,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.md](output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.md)
 * [output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.json](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.json)
 * [output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.md](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.md)
+* [output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.json](output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.json)
+* [output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.md](output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1488,7 +1517,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (359)
+## Source record (364)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/actual-attachment-fees-and-query-origin-spread-adoption.json](input/sources/actual-attachment-fees-and-query-origin-spread-adoption.json)
@@ -1722,6 +1751,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/original-plane-leaf-flux-and-bounded-source-cost-adoption.json](input/sources/original-plane-leaf-flux-and-bounded-source-cost-adoption.json)
 * [input/sources/original-plane-leaf-flux-and-bounded-source-cost.json](input/sources/original-plane-leaf-flux-and-bounded-source-cost.json)
 * [input/sources/original-pool-optimal-prediction.json](input/sources/original-pool-optimal-prediction.json)
+* [input/sources/original-sourced-plane-exponential-tails-adoption.json](input/sources/original-sourced-plane-exponential-tails-adoption.json)
+* [input/sources/original-sourced-plane-exponential-tails.json](input/sources/original-sourced-plane-exponential-tails.json)
 * [input/sources/overlap-buffer-saturation.json](input/sources/overlap-buffer-saturation.json)
 * [input/sources/p27-predictable-information-continuation.json](input/sources/p27-predictable-information-continuation.json)
 * [input/sources/p28-query-information-payments.json](input/sources/p28-query-information-payments.json)
@@ -1769,6 +1800,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.json](input/sources/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.json)
 * [input/sources/p74-latest-peer-report-intake.json](input/sources/p74-latest-peer-report-intake.json)
 * [input/sources/p75-global-hit-time-boundary-and-original-count-tail-payment.json](input/sources/p75-global-hit-time-boundary-and-original-count-tail-payment.json)
+* [input/sources/p76-original-gram-magnetization-and-sourced-plane-tail-payments.json](input/sources/p76-original-gram-magnetization-and-sourced-plane-tail-payments.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)
@@ -1842,6 +1874,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/ursell-monotonicity-packing.json](input/sources/ursell-monotonicity-packing.json)
 * [input/sources/ursell-resolvent-strengthening.json](input/sources/ursell-resolvent-strengthening.json)
 * [input/sources/vacuum-clearing-resolvent.json](input/sources/vacuum-clearing-resolvent.json)
+* [input/sources/vanishing-large-magnetization-part-of-the-original-gram-fee-adoption.json](input/sources/vanishing-large-magnetization-part-of-the-original-gram-fee-adoption.json)
+* [input/sources/vanishing-large-magnetization-part-of-the-original-gram-fee.json](input/sources/vanishing-large-magnetization-part-of-the-original-gram-fee.json)
 * [input/sources/weak-thermal-tilt.json](input/sources/weak-thermal-tilt.json)
 * [input/sources/whole-pool-optimal-prediction-at-finite-density-cost-adoption.json](input/sources/whole-pool-optimal-prediction-at-finite-density-cost-adoption.json)
 * [input/sources/whole-pool-optimal-prediction-at-finite-density-cost.json](input/sources/whole-pool-optimal-prediction-at-finite-density-cost.json)
