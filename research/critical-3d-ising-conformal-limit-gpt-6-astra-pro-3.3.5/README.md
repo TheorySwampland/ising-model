@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第四十八批：原组件坐标凹性与实际梯度费用（2026-10-12）
+
+[报告](output/batch-48.md) · [报告核对](work/review-batch-48.md) · [来源](input/batch48-source.json) · [第 47 批收据](input/batch47-publication-receipt.json)。原三维全题仍 OPEN。
+
+- [MCC](work/marked-current-coordinate-concavity.md)：边/三角单割点块图上，固定非负递增原组件标记的精确后验均值二次式为凹；三角五个事件与全部割点场依赖解析支付。四环曲率尚未从既有FC支配推出。
+- 保留原全源、所有有序/重复标签、原 \(Q_k,\Pi_0,T_0\) 和同一个实际输出。原 \(qF\le w,\rho\le1\) 下，完整固定矩阵梯度平方 \(\le12T_0\)，差值平方与积分梯度各 \(\le3tT_0\)，无需全局 trace 费用。
+- 明确保留原实际密度第三逆幂与每个 pair 的 \(N_{CD}\)；12是全部有限时间常数界，两个3t不推出时间单调性或完整 moving 第四张量上界。一般图带标记曲率、MC9及原三维问题仍待证。
+- [完整独审](work/review-marked-current-coordinate-concavity.md)与[作者接收](work/marked-current-coordinate-concavity-author-acceptance.md)已闭合，一张新MCC票。浮点/有理探针仅作冻结探索记录，不是四环、K4或一般图证明。
+
 ### 第四十七批：原四环完整支配与有限块类扩展（2026-10-12）
 
 [报告](output/batch-47.md) · [报告核对](work/review-batch-47.md) · [来源](input/batch47-source.json) · [第 46 批收据](input/batch46-publication-receipt.json)。原题仍 OPEN。

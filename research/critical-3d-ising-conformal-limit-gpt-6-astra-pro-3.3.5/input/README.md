@@ -1,5 +1,17 @@
 # Input
 
+## 第四十八批来源与采用边界（2026-10-12）
+
+[batch48-source.json](batch48-source.json)绑定同目录保存的MCC五件精确包：[正文](../work/marked-current-coordinate-concavity.md)、[原source](../work/marked-current-coordinate-concavity-source.json)、[原freeze](../work/marked-current-coordinate-concavity-author-freeze.json)、[完整独审](../work/review-marked-current-coordinate-concavity.md)、[作者接收](../work/marked-current-coordinate-concavity-author-acceptance.md)。不修改冻结字节，原pending状态由后来审查记录补充。
+
+另存[浮点程序](batch48-marked-curvature-upset-probe.py)、[浮点原输出](batch48-marked-curvature-upset-diagnostic.json)、[有理程序](batch48-marked-curvature-polynomial-probe.py)、[有理原输出](batch48-marked-curvature-polynomial-diagnostic.json)与[第47批真实收据](batch47-publication-receipt.json)。探针保留原执行路径；其FiniteModel依赖已按相同字节保存于[第43批程序](batch43-mass-curl-cycle-probe.py)。归档只记录已发生探索，不宣称下载后原绝对路径可直接运行。
+
+作者advance_actual_average及root已披露作者侧贡献；review_sixth_curvature完整独审629 LF正文、247 LF来源、128 LF冻结、全部MCC1–47及无编号论证后PASS，480 LF最终审查由作者完整接收，另存76 LF接收记录。一张新MCC票；其旧TG作者身份只属已独审前提，报告采用核对零额外票。
+
+新证明只覆盖边/三角单割点有限块图；原适配与真operator norm满足时传播score及完整固定矩阵梯度费用。浮点2880场/720闭包和固定 \(J=\log2\) 有理样本不是图类扩张或普适证书，未在本批接收时重新运行。原moving第四张量及一般图仍未闭合；既有固定R与完整记录成果不撤销。
+
+基线第47批19160e9dede421565ba20ad4490b228bbfda5ea0、自有树c83a4ac76eddf368a11d4cc7a26ec00e046484f4：717项/711blob/6目录。本批13新+3nav=16变更，保护708旧非导航及其他13个unit；使用真实最新父树、非强制更新，并将全部变更逐字读回后才写真实收据。
+
 ## 第四十七批来源与采用边界（2026-10-12）
 
 [batch47-source.json](batch47-source.json)绑定FC五件精确冻结包：[正文](../work/four-cycle-current-domination.md)、[原source](../work/four-cycle-current-domination-source.json)、[原freeze](../work/four-cycle-current-domination-author-freeze.json)、[完整独审](../work/review-four-cycle-current-domination.md)、[作者接收](../work/four-cycle-current-domination-author-acceptance.md)。五件保留在同一目录以闭合冻结相对链接，不改正文任何字节。

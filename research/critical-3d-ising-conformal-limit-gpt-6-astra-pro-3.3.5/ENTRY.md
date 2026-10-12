@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十七批，2026-10-12
+## 当前接续记录：第四十八批，2026-10-12
+
+[报告](output/batch-48.md) · [报告核对](work/review-batch-48.md) · [来源](input/batch48-source.json) · [第 47 批真实收据](input/batch47-publication-receipt.json)。原题仍 OPEN，unit 与完整原目标不变。
+
+[MCC](work/marked-current-coordinate-concavity.md)证明边/三角经单割点连接的有限图上，原双 current 的每个固定非负递增组件标记关于单坐标后验均值为凹二次式；全部混合符号实场、端点及零边界保留。新的三角基例与含变化有效场的全部单割点情况解析闭合，未从FC比较求导扩大图类。
+
+原全源与原 current Gram 平均后，删除 score 由组件质量支付；在原 \(qF\le w,\rho\le1\) 下，完整固定矩阵梯度平方 \(\le12T_0\)，实际差值平方与积分梯度均 \(\le3tT_0\)，且 \(\max(0,1-t\sqrt{6+12\rho+18\rho^2})\le\mathcal L(t)\le1\)。同一个实际输出、全部 \(N_{CD}\) 与 \(p^{-3}\) 保留。
+
+[完整非作者审查](work/review-marked-current-coordinate-concavity.md)一张，[作者全文接收](work/marked-current-coordinate-concavity-author-acceptance.md)与报告接收零额外票。新的数值界不依赖图大小；12不是点态 \(O(t)\)，积分界不证明时间单调性。原 moving covariance/第四张量、MC9、一般二连通块与三维全极限仍未付；旧fixed-\(R\)与原相对下界保留。
+
+## 历史接续记录：第四十七批，2026-10-12
 
 [报告](output/batch-47.md) · [报告核对](work/review-batch-47.md) · [来源](input/batch47-source.json) · [第 46 批真实收据](input/batch46-publication-receipt.json)。原题仍 OPEN，unit 与完整原目标不变。
 
