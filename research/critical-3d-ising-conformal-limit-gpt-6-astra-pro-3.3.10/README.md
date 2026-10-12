@@ -4,7 +4,25 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十四批
+## 当前接续：第二十五批
+
+[FOC 分数阶障碍校准](work/fractional-obstacle-calibration.md)把 walk 探针调整到固定 \(1<p<3/2\)。令 \(\nu=3-p\)、\(s=\nu/2\)，先在全空间构造 \((-\Delta)^s\) 的长跳 Markov 过程与 Green 核 \(g_s(x)\asymp_p(1+|x|)^{-p}\)，再杀死离开原删域的路径。独立障碍的避集概率为 \(e^{-u\operatorname{cap}_{g_s}(E)}\)，没有遗漏总跳率因子。
+
+对同一完整 Gaussian 源，已证
+
+\[
+W_{s,R}(\alpha/R^p)
+\le C_pR^{6-p}\min\{1,\alpha^{-(3-p)/p}\},
+\qquad R\ge1\text{ real},\quad\alpha>0.
+\]
+
+匹配下界仅用于 \(0<\alpha\le R^p\)；更大微观强度有指数限定。证明使用三维核估计、占据能量的二阶矩、容量避集律与长跳截断的鞅约束。参数端点不包含，常数未声称在端点一致。
+
+原 Ising 保持最近邻相互作用。FOC5 精确比较原生容量 Laplace transform 与同一障碍下的原 Ising 方差。原模型的点态上幂律、Gaussian 源幅度下界以及固定强度的实际方差下降仍是未付输入；充分的同源平均比较还要求 \(\liminf C_*(\alpha)\alpha^{-(3-p)/p}=0\)。必须先固定一个合适强度，再取所有充分大实尺度。该探针估计本身未给出非高斯场极限。
+
+作者 /root 已全文接收唯一非贡献者 /root/fsp_independent_review 的 436 LF 审票并接受全部范围限制，初冻无需数学修订；作者接收和报告整合不增加独审票。接续入口：[第二十五批报告](output/batch-25.md)、[完整独审](msg/batch25-fractional-obstacle-review.md)、[缺口第 31 节](work/open-estimate.md)、[来源账](input/batch25-source.json)、[采用范围](msg/review-batch25-scope.md)、[第二十四批发布记录](output/publication-batch-24.json)。原题继续 OPEN。
+
+## 第二十四批（历史）
 
 [FSP 原剪切源与折叠平面预测器](work/folded-source-next.md)证明原 OS 源费用的表面积阶控制
 

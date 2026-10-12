@@ -3483,3 +3483,134 @@ e^{-u\operatorname{cap}_g(\{x,y\})}.
 无须用错误的谱底下界替换原度量。另一方面，\(\delta_T^2=\|v-v_T\|_2^2\) 的全平面观测尾，以及 \(\|(I-\Pi_E)\widehat v_{R,T}\|_2^2\) 的二次观测外余项仍未支付。固定源的 martingale 收敛不能直接给随源尺度变化的一致尾界。FSP32 的密度 \(L^p\) 控制也保留为额外前提。
 
 本稿经唯一非贡献者 [完整独审](../msg/batch24-folded-source-review.md)；作者已完整读取并接受全部 682 LF 审票，初冻无需数学修订。主稿首尾两处状态变化可逆恢复精确数学冻结，记录于[来源账](../input/batch24-source.json)。[报告](../output/batch-24.md)和[采用范围](../msg/review-batch24-scope.md)区分新证明、同行直接输入、论文陈述核对与未递归重读的祖先。原应力平方预算、Ward 幅度、非高斯幅度以及固定纯幂全实网格 OS/Möbius 联合问题继续 OPEN。
+
+
+## 31. 第二十五批：按可能幂律校准的分数阶障碍
+
+### 31.1 固定参数与正确的删域顺序
+
+[FOC1–35](fractional-obstacle-calibration.md)选定
+
+\[
+1<p<\frac32,\qquad\nu=3-p,\qquad s=\nu/2.
+\tag{31.1}
+\]
+
+\(p\) 是固定探测参数，尚无原 Ising 指数结论。每方向率一的三维 NN Laplacian 记作 \(A=-\Delta\)。全空间谱幂 \(A^s\) 产生对称有限总率 jump kernel
+
+\[
+q_s(z)=\frac{s}{\Gamma(1-s)}\int_0^\infty
+p_t^{\rm NN}(z)t^{-1-s}\,dt\quad(z\ne0),
+\qquad\rho_s=\sum_{z\ne0}q_s(z)<\infty.
+\tag{31.2}
+\]
+
+主稿自足证明 \(g_s(x)\asymp_p(1+|x|)^{-p}\)、\(q_s(z)\asymp_p|z|^{-3-\nu}\) 及 \(\sup_xp_t^{(s)}(x)\le C_p(1+t)^{-3/\nu}\)。小时间 jump 积分使用额外的 Poisson 至少跳 \(|z|_1\) 次估计，保留一个可积的 \(t\) 因子。经典 semigroup 和 weighted interlacement 构造有明确归属；一维或二维文献公式未替代三维核证明。
+
+有限 \(U\) 中的 generator 是已经构造的 \((A^s)_U\)，其 exit rate 为 \(\kappa_U(x)=\sum_{y\notin U}q_s(x-y)>0\)。它通常不同于 \((A_U)^s\)。在每点以强度 \(u\kappa_U(x)\) 启动独立 killed paths，平衡电荷恒等式给精确避集概率。固定有限测试集后令 \(U\uparrow\mathbb Z^3\)，得到独立障碍边缘律
+
+\[
+\mathbb P(\mathcal O_s^u\cap E=\varnothing)
+=e^{-u\operatorname{cap}_{g_s}(E)}.
+\tag{31.3}
+\]
+
+这里 capacity 用非负概率电荷的最小能量定义。embedded walk 的访问 Green 为 \(\rho_sg_s\)，weighted equilibrium 的 vertex mass 恰好消去该因子；(31.3) 中无需再乘 \(\rho_s\)。
+
+### 31.2 同一个完整源的上界和匹配下界
+
+对 \(w_R(x)=e^{-|x|^2/(2R^2)}\)，取 \(D_s^u=\mathbb Z^3\setminus\mathcal O_s^u\)，并令 \(g_{s,D}\) 为全空间长跳 walk 离开 \(D\) 时被杀死的 Green 核。精确路径公式为
+
+\[
+W_{s,R}(u)=\int_0^\infty\sum_x w_R(x)
+E_x\!\left[w_R(X_t)e^{-u\operatorname{cap}_{g_s}(\mathcal R_t)}\right]dt.
+\tag{31.4}
+\]
+
+二阶 Green 矩与占据能量满足
+
+\[
+E g_s(X_t)^2\le C_p(1+t)^{-2p/\nu},\quad
+\|I_t\|_2\le C_pt^{2-p/\nu},\quad
+\int_0^\infty E e^{-u\operatorname{cap}_{g_s}(\mathcal R_t)}dt
+\le C_pu^{-\nu/p}.
+\tag{31.5}
+\]
+
+\(2p<3\) 用于空间求和，\(p<\nu\) 用于时间对积分，\(2p>\nu\) 用于最后时间尾积分。Minkowski 无需不同时间增量独立。与无障碍 \(R^{6-p}\) 方差合成，得到所有实 \(R\ge1\)、\(\alpha>0\) 的
+
+\[
+W_{s,R}(\alpha/R^p)
+\le C_pR^{6-p}\min\{1,\alpha^{-\nu/p}\}.
+\tag{31.6}
+\]
+
+若 \(0<\alpha\le R^p\)，取 \(L=R\min\{1,\alpha^{-1/p}\}\ge1\)。大跳 Poisson 概率与截断小跳鞅的最大值估计，使 walk 在 \(c_pL^\nu\) 时间内留在半径 \(L\) 球中的概率有固定正下界；此时容量至多 \(C_pL^p\)、\(uL^p\le1\)，两端原 Gaussian 权重也有正下界。因此
+
+\[
+W_{s,R}(\alpha/R^p)
+\ge c_pR^{6-p}\min\{1,\alpha^{-\nu/p}\}
+\quad(0<\alpha\le R^p).
+\tag{31.7}
+\]
+
+不将该下界延伸到低于格距的 \(L<1\)。所有 \(u>0\) 另有 \(W_{s,R}(u)\le C_pR^3u^{-\nu/p}e^{-u/(2g_s(0))}\)，没有声称微观指数渐近最优。
+
+### 31.3 与原 NN Ising 的精确联系及未付输入
+
+原 Ising covariance、Gaussian 源、ordered marks 和完整 marked odd-edge 分量 \(S\) 均不改变。确定性删域 NCO 比较先在原模型证明，再对独立障碍条件化，给
+
+\[
+E_{Q_R}e^{-u\operatorname{cap}_{g_s}(S)}
+\le\mathcal A_R^{(p)}(u)
+:=\frac{E V_R^{\rm Ising}(D_s^u)}{V_R}\le1.
+\tag{31.8}
+\]
+
+这里保留端点之间的 covariance 仍是自由 NN Ising，并未改为 fractional 模型。构造障碍的局部弱极限未被用作无限 Ising covariance 的连续性论据。
+
+条件性非高斯方向需要两个独立的实际输入组：
+
+\[
+G(x)\le C_0(1+|x|)^{-p},\qquad
+\lambda_R\ge aR^{3-p}\quad(R\text{ sufficiently large real}),
+\tag{31.9}
+\]
+
+以及某个固定 \(\alpha>0\)、\(0<\theta<1\) 下
+
+\[
+\mathcal A_R^{(p)}(\alpha/R^p)\le\theta
+\quad(R\text{ sufficiently large real}).
+\tag{31.10}
+\]
+
+原 Gaussian 恒等式无条件给 \(V_R\asymp R^3\lambda_R\)。在 (31.9) 下，非负电荷能量比较给 \(\operatorname{cap}_G(E)\ge c\operatorname{cap}_{g_s}(E)\)；这不是 signed PSD order。在 \(E\subset Q_{MR}\) 上进一步有
+
+\[
+c_R(E)\ge c_{p,C_0,M}\frac{\lambda_R}{R^3}
+\operatorname{cap}_{g_s}(E).
+\tag{31.11}
+\]
+
+令 \(b=\log(1/\theta)/(2\alpha)\)，(31.8)–(31.10) 使原 \(Q_R\) 下容量大于 \(bR^p\) 的概率至少 \(1-\sqrt\theta\)。再用 CT/NSR 的原律全实尺度 containment，先取一个固定足够大 \(M\)，可得固定 \(c,\eta>0\) 的原生事件
+
+\[
+Q_R(S\subset Q_{MR},\ c_R(S)\ge c)\ge\eta.
+\tag{31.12}
+\]
+
+NSR6–7 的 \(E c_R(S)\le2\delta_R-\delta_R^2\) 随后给条件性正第四缺额。这里没有把 \(S\) 与 augmented component 视为同一律，也未据此构造尚不存在的场极限或交换混合矩。
+
+(31.10) 的一项充分但尚未证明的输入是：在无界允许强度集合上，对每个固定 \(\alpha\) 及全部充分大实 \(R\)，
+
+\[
+E V_R^{\rm Ising}(D_s^{\alpha/R^p})
+\le C_*(\alpha)W_{s,R}(\alpha/R^p),\qquad
+\liminf_{\alpha\to\infty}C_*(\alpha)\alpha^{-\nu/p}=0.
+\tag{31.13}
+\]
+
+先从 liminf 选择一个强度，再取相应全实尺度尾部；不令强度随 \(R\) 偷换。原 Ising 的 (31.9)、(31.10) 或 (31.13) 均未付。
+
+本稿作者 /root 已全文接收 [436 LF 唯一非贡献者独审](../msg/batch25-fractional-obstacle-review.md)，初冻无数学修订；状态版只改两处接收信息，可逆恢复完整冻结。[来源账](../input/batch25-source.json)、[范围记录](../msg/review-batch25-scope.md)与[报告](../output/batch-25.md)保留 NCO/NSR/CT 直接读深及两份 primary 的确切范围，不递归升级祖先审查。接续集中于原相关性响应与原生几何；第 30 节应力缺口及完整非高斯 OS/Möbius 题面继续 OPEN。

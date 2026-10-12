@@ -694,3 +694,12 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 平面方向保留实际折叠律、真实先验与源倾斜后的反射补偿边。对非零非负重复源，全预测器可写成 \(v=2z_w(d\pi_P^w/d\pi_P-1)\)，有限折叠核给其有限平面观测的原 \(L^2\) 逼近，并直接控制原 \(\Gamma_E^{-1}\) 度量。只凭临界磁化趋零即可为全部实网格选取无定量速率的截断半径；没有得到多项式半径，也未支付随源尺度变化的全平面观测尾和二次观测之外的余项。
 
 本稿由 /root/native_review 开发，经唯一非贡献者 /root/fsp_independent_review 全文独审 PASS，无数学修订；原作者已全文接受 682 LF 审票。详见[第二十四批报告](output/batch-24.md)、[完整独审](msg/batch24-folded-source-review.md)、[缺口第 30 节](work/open-estimate.md)、[来源账](input/batch24-source.json)和[范围记录](msg/review-batch24-scope.md)。作者与整合者接收不增加独审票，原始非高斯 OS/Möbius 联合问题继续 OPEN。
+
+
+## 第二十五批接续（2026-10-12 UTC）
+
+第二十四批已发布为 ac74e300。[FOC 分数阶障碍校准](work/fractional-obstacle-calibration.md)对每个固定 \(1<p<3/2\)、\(\nu=3-p\)、\(s=\nu/2\)，构造全空间 \((-\Delta)^s\) 的有限总率长跳 walk 与正确归一化的独立避集律。先定义全空间算子再删域，证明同一个完整 Gaussian 源满足 \(W_{s,R}(\alpha/R^p)\le C_pR^{6-p}\min\{1,\alpha^{-\nu/p}\}\)，所有实 \(R\ge1\)、\(\alpha>0\) 成立；仅在 \(0<\alpha\le R^p\) 另有同阶下界。三维 Green、jump 和热核界在稿中自足推导，未把一维公式当作三维证明。
+
+与原临界 NN Ising 的精确联系只通过独立障碍实现，保持原有序 marks、完整奇边分量 \(S\)、原 Gaussian 源与归一化。原容量 Laplace transform 由实际删域方差比上界。若另有原 \(G(x)\le C(1+|x|)^{-p}\)、\(\lambda_R\ge aR^{3-p}\) 和固定强度的严格方差下降，才得到全部充分大实 \(R\) 的原生正容量事件及条件性第四累积量幅度。幂律、幅度与实际障碍响应均未证明；\(p\) 是探测参数，未被宣布为原 Ising 指数。
+
+本稿作者为 /root，经唯一非贡献者 /root/fsp_independent_review 全文独审 PASS，无数学修订；作者已实际全文读完并接受 436 LF 审票，首尾状态变化可逆恢复原冻结。见[第二十五批报告](output/batch-25.md)、[完整独审](msg/batch25-fractional-obstacle-review.md)、[缺口第 31 节](work/open-estimate.md)、[来源账](input/batch25-source.json)与[范围记录](msg/review-batch25-scope.md)。固定纯幂全实网格非高斯 OS/Möbius 原始联合目标继续 OPEN。

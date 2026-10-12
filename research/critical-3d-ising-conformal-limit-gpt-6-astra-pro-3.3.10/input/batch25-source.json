@@ -1,0 +1,437 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 25,
+  "date_utc": "2026-10-12",
+  "purpose": "Source, proof-status, author-reception and adoption-scope ledger for FOC. This integration adds no independent mathematical review vote.",
+  "original_problem": {
+    "source": "input/problem.md",
+    "bytes": 2354,
+    "LF": 18,
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+    "fixed_upstream": "https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/problems/13-three-dimensional-ising-limit.md",
+    "status": "OPEN",
+    "scope": "Original zero-field nearest-neighbor unit-coupling critical three-dimensional free Ising model; existential fixed c>0 and Delta_sigma in (1/2,1); convergence along all real meshes without subsequence in S prime; every mixed real Schwartz moment; non-Gaussian law; full scalar OS including clustering; smooth off-diagonal kernels, prescribed two-point normalization, and all admissible finite-image Mobius/SCT transformations."
+  },
+  "actual_published_mathematical_inputs": {
+    "repository": "ACACIA0047/ising-model",
+    "NCO22_commit": "70b71b85b207307ffb5df0e468de5aba52c4839e",
+    "NSR20_commit": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+    "CT_read_commit": "70b71b85b207307ffb5df0e468de5aba52c4839e",
+    "scope": "Fixed direct source identities below; these are not a future batch25 commit or an assertion about current main."
+  },
+  "manuscript": {
+    "path": "work/fractional-obstacle-calibration.md",
+    "title": "A fractional obstacle probe calibrated to a possible Ising power",
+    "author": "/root",
+    "mathematical_developers": [
+      "/root"
+    ],
+    "mathematical_freeze": {
+      "bytes": 29713,
+      "LF": 433,
+      "git_blob": "f5a2fe2cc546ef7e8d3b57da6cfc69827370a6de",
+      "sha256": "5ffa98848c19bb829d230d52173a67df8e462aa1eff051953a09f059f58aaa9f"
+    },
+    "canonical_status_version": {
+      "bytes": 30531,
+      "LF": 433,
+      "git_blob": "842898852fc36826fc51f00d123ad95dc3e298a3",
+      "sha256": "81d9099761a5f334fc14b914aad65de70c199fb60bc9c013fc87c78fe6d0ad7b"
+    },
+    "independent_review_status": "One complete noncontributor PASS, without mathematical revision; actual full author reception accepted.",
+    "status_only_changes": {
+      "count": 2,
+      "exact_changes": [
+        {
+          "old": "**Complete candidate; noncontributor independent review pending.** This manuscript is not a review vote, and is not yet an adopted result. It does not modify a published manuscript.",
+          "new": "**One complete independent noncontributor PASS, received and accepted by the author after reading the entire report.** The reviewed mathematical freeze is 29,713 UTF-8 bytes / 433 LF, Git blob f5a2fe2cc546ef7e8d3b57da6cfc69827370a6de, SHA256 5ffa98848c19bb829d230d52173a67df8e462aa1eff051953a09f059f58aaa9f. The sole reviewer is /root/fsp_independent_review; the [complete report](../msg/batch25-fractional-obstacle-review.md) is 35,956 bytes / 436 LF, Git blob 8bfb0c0f7717f6fe0f6fd346990b581b9a93a08d, SHA256 65ffc99ca6bacda764e719141356a97bd248d7ee6342e74f3c4f78f902439cc9. This author reception is not an independent vote."
+        },
+        {
+          "old": "At this draft stage no numerical or simulation test was used as proof, and no independent PASS has occurred.",
+          "new": "No numerical or simulation test was used as proof. The author has now read every LF 1–436 of the sole independent review, including Sections 1–13, and accepts all its hypothesis, model, source-depth and limit-order restrictions. The review requested no mathematical change. FOC6, FOC7 or its sufficient replacement FOC34, and the original field/OS/conformal requirements remain unpaid. The original problem remains OPEN. This actual author reception is not another review vote."
+        }
+      ],
+      "temporary_diff_identity": {
+        "bytes": 6638,
+        "LF": 31,
+        "git_blob": "23c7bdf0c99c4485c78415001d4dd366a5faad4b",
+        "sha256": "3aa45013baeb73386cf9852de642d4cc69cab2bc42a3645fa034abe27222ced3"
+      },
+      "byte_increase": 818,
+      "LF_change": 0,
+      "frozen_identity_reproduced_without_writing": true,
+      "verification_scope": "Integrator read both exact replacements, reversed them in memory, recovered the frozen byte/LF/Git-blob/SHA256 identity, and compared the restored bytes against the original scratch freeze. No manuscript or review was modified by this integration.",
+      "author_acceptance": "All review LF 1–436 and Sections 1–13 read in this root continuation; all restrictions accepted; no mathematical correction requested. One independent vote only."
+    }
+  },
+  "sole_independent_review": {
+    "path": "msg/batch25-fractional-obstacle-review.md",
+    "reviewer": "/root/fsp_independent_review",
+    "bytes": 35956,
+    "LF": 436,
+    "git_blob": "8bfb0c0f7717f6fe0f6fd346990b581b9a93a08d",
+    "sha256": "65ffc99ca6bacda764e719141356a97bd248d7ee6342e74f3c4f78f902439cc9",
+    "binds_mathematical_blob": "f5a2fe2cc546ef7e8d3b57da6cfc69827370a6de",
+    "verdict": "PASS",
+    "mathematical_revision_requested": false,
+    "REQUEST_CHANGES_occurred": false,
+    "independent_vote_count": 1,
+    "actual_main_read": "Every LF 1-433 of the frozen candidate, contiguous reads with overlap and complete two-half readback; independently reconstructed FOC1-35.",
+    "direct_mathematical_source_read_total_LF": 1204,
+    "independence_disclosure": "Reviewer states no contribution to this candidate, construction, or benchmark before the freeze and no manuscript edit. Its separate earlier batch24 folded-source vote, source reading and author reception are not counted as another FOC vote.",
+    "not_additional_votes": [
+      "Author root mathematical development and reconstruction",
+      "Actual root author reception of all 436 LF and Sections 1-13",
+      "The batch24 independent review of a different manuscript",
+      "This integrator full read, identity reversal, report, ledger and scope"
+    ]
+  },
+  "actual_author_readback": {
+    "reader": "/root",
+    "complete": true,
+    "read_scope": "Every LF 1-436 of the sole independent report, including Sections 1-13, actually read in this root continuation.",
+    "accepted": true,
+    "accepts": [
+      "Fixed selectable p in (1,3/2); no proved Ising exponent and no endpoint-uniform constants",
+      "Full-space fractional construction before killing; principal restriction (A^s)_D is not (A_D)^s",
+      "Weighted interlacement marginal normalization with the vertex/embedded-Green rho_s factors cancelling",
+      "Same full Gaussian for every real R>=1; upper for all alpha>0; matching lower only 0<alpha<=R^p",
+      "Original NN beta_c Ising law, ordered source prior, repeated physical marks and complete native odd component retained",
+      "Only nonnegative-charge covariance comparison, no inferred signed PSD order",
+      "FOC6, FOC7 or FOC34, and all original field/OS/conformal obligations remain unpaid",
+      "Select one fixed available intensity before the all-real scale tail",
+      "Source-depth limits and no recursive ancestral audit"
+    ],
+    "mathematical_changes_after_review": false,
+    "independent_vote": false
+  },
+  "root_role_and_reported_reads": {
+    "role": "Author, coordinator and publication owner; no independent FOC review vote.",
+    "root_reported_complete_reads": [
+      "The complete mathematical freeze, 433 LF, before independent review",
+      "The complete sole independent review, 436 LF and Sections 1-13",
+      "Both exact status-only replacements, followed by an exact reverse-to-freeze identity check"
+    ],
+    "direct_source_read_records": "Root source scopes are transcribed from FOC Section 9 and separated from reviewer and integrator scopes below.",
+    "integration_readback_scope": "Root has now read the complete report (276 LF), complete scope (98 LF) and complete source ledger; the aggregate truncation was recovered by full missing scope tail and JSON prefix reads. All three new navigation blocks and the actual previous publication receipt were read in full; navigation changes reverse to the exact published batch24 blobs. This is author/publication integration, not an independent vote."
+  },
+  "integration_role_and_actual_reads": {
+    "integrator": "/root/batch25_integration",
+    "role": "Documentation integration; not an independent mathematical review.",
+    "actual_reads": [
+      "Applicable repository AGENTS.md, complete 30 LF; AGENTS2 not read",
+      "FOC canonical status main, complete 433 LF",
+      "Sole FOC independent review, complete 436 LF",
+      "Original problem.md, complete 18 LF",
+      "Both status old/new replacements and exact reverse-to-freeze identity record",
+      "Root-owned actual output/publication-batch-24.json, complete 19 LF"
+    ],
+    "personal_fresh_direct_source_or_primary_full_read_claim": false,
+    "basis_for_other_readers_depth": "Explicit author source table in FOC Section 9 and reviewer personal source table in review Section 1; not represented as this integrator own new source reading.",
+    "bookkeeping_only_python": "uv run Python for identity, reversible status, JSON and link checks; no numerical test used as proof.",
+    "modified_paths": [
+      "output/batch-25.md",
+      "input/batch25-source.json",
+      "msg/review-batch25-scope.md"
+    ]
+  },
+  "direct_operative_sources": [
+    {
+      "source": {
+        "name": "NCO22",
+        "path": "work/native-capacity-next.md",
+        "commit": "70b71b85b207307ffb5df0e468de5aba52c4839e",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md",
+        "bytes": 37756,
+        "LF": 462,
+        "git_blob": "bf5f42cc22f1237ab6aac4946ca192d583b8768f"
+      },
+      "adopted_scope": [
+        "Original marked Gaussian source/current law and positive-charge capacities",
+        "Deterministic induced-domain confinement NCO18-22, with fixed-source complete-record and free-covariance limits",
+        "Independent finite-avoidance marginal construction model and inherited containment interface"
+      ],
+      "author_actual_read": {
+        "reader": "/root",
+        "scope": "Previously read full final 462-LF main and complete independent report during publication integration; source/law sections re-read for FOC.",
+        "recursive_ancestral_audit": false
+      },
+      "reviewer_actual_read": {
+        "reader": "/root/fsp_independent_review",
+        "scope": "Entire 462 LF, including all original laws, NCO18-22 proof, fixed-source limit, containment use and later restrictions.",
+        "complete": true,
+        "recursive_ancestral_audit": false
+      },
+      "not_adopted_as_new_FOC_input": [
+        "Unproved killed-Green Ising comparison",
+        "VO/GO optimizer ancestry as newly reviewed mathematics",
+        "A PSD obstruction inferred from the nearest-neighbor straight-segment entrywise obstruction"
+      ]
+    },
+    {
+      "source": {
+        "name": "NSR20",
+        "path": "work/native-spatial-response.md",
+        "commit": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md",
+        "bytes": 40742,
+        "LF": 499,
+        "git_blob": "9c8cc1e49bb6b2d27d25e730c8225e567921865b"
+      },
+      "adopted_scope": [
+        "Actual joint native S, first-current positive T and augmented C law, complete-record passage and S subset C coupling",
+        "NSR6-NSR7 actual capacity-to-fourth-deficit upper interface",
+        "NSR22 all-real original-law containment transfer"
+      ],
+      "author_actual_read": {
+        "reader": "/root",
+        "scope": "Previously full final main at publication integration; freshly read all 499 LF for FOC.",
+        "complete": true,
+        "recursive_ancestral_audit": false
+      },
+      "reviewer_actual_read": {
+        "reader": "/root/fsp_independent_review",
+        "scope": "All 499 LF, including joint law, capacity interface, containment, source and scope sections.",
+        "complete": true,
+        "recursive_ancestral_audit": false
+      },
+      "equation_identity_boundary": "NSR20 denotes the batch/source label; the cumulant inequality used is NSR6-NSR7. The NP cited by NSR is native-prediction-hit-kernel.md, not another NP-labelled document."
+    },
+    {
+      "source": {
+        "name": "CT",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md",
+        "unit": "Ising 3.3.3",
+        "commit": "70b71b85b207307ffb5df0e468de5aba52c4839e",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md",
+        "bytes": 20968,
+        "LF": 243,
+        "git_blob": "2b6493be12992cd915ec327625fee959b443fab1"
+      },
+      "adopted_scope": [
+        "CT2-CT9 all-real Gaussian complete-component containment proof",
+        "Use of its explicitly stated MMS/sliding-infrared, reflected-screen and complete-law premises",
+        "Transfer only of the containment event through the actual S subset C coupling"
+      ],
+      "author_actual_read": {
+        "reader": "/root",
+        "scope": "Fetched fixed main and read all 243 LF, including law, all-real inputs, CT6/CT9 proof and later scope restrictions.",
+        "complete": true,
+        "recursive_ancestral_audit": false
+      },
+      "reviewer_actual_read": {
+        "reader": "/root/fsp_independent_review",
+        "scope": "All 243 LF and a complete second read; CT2-CT9 proof checked; later Hilbert-tail and SQ restrictions read but not needed.",
+        "complete": true,
+        "recursive_ancestral_audit": false
+      },
+      "not_used": [
+        "Later plane-coordinate tail claims",
+        "SQ-restricted deletion-covariance result",
+        "A new whole-chain audit of FE/ID/WSO/IHR or primary infrared ancestors"
+      ]
+    }
+  ],
+  "primary_sources": [
+    {
+      "author": "Augusto Teixeira",
+      "fixed_version": "arXiv:0907.0316v1",
+      "url": "https://arxiv.org/html/0907.0316v1",
+      "role": "Credit for classical weighted interlacements and exact conductance/vertex-measure normalization; needed marginal is also constructed directly in FOC.",
+      "author_actual_scope": {
+        "reader": "/root",
+        "read": "Full introduction and entire Section 2, all of Theorem 2.1 proof and Remarks 2.2-2.3 through (2.27).",
+        "retrieval_qualification": "An aggregate output first truncated part of Section 2; a subsequent complete section read recovered it.",
+        "not_completely_read": "Sections 3 onward and later percolation proofs."
+      },
+      "reviewer_actual_scope": {
+        "reader": "/root/fsp_independent_review",
+        "read": "Full introduction HTML 35-120; entire Section 2, 121-265, including Theorem 2.1 proof and Remarks 2.2-2.3. Displayed metadata and opening of Section 3 through 310 read as partial context.",
+        "not_completely_read": "Full Section 3 and later percolation proofs."
+      },
+      "normalization_checked": "Conductances q_s, vertex measure rho_s, embedded visits Green rho_s*g_s, weighted capacity cap_gs without an extra rho_s factor. No bounded-degree percolation theorem imported.",
+      "HTML_lines_are_raw_LF": false,
+      "local_raw_document_hash_claimed": false
+    },
+    {
+      "authors": "Ciaurri, Roncal, Stinga, Torrea, Varona",
+      "fixed_version": "arXiv:1507.04986v1",
+      "url": "https://arxiv.org/html/1507.04986v1",
+      "role": "Classical semigroup, negative-power and long-jump interpretation; not a substituted three-dimensional estimate.",
+      "author_actual_scope": {
+        "reader": "/root",
+        "read": "Introductory semigroup definition, Theorem 1.2 and Remarks 1.3-1.4; Section 2 through complete proof of 1.2(a); whole Section 4 statement/short proof for negative powers; Section 5 two-dimensional discussion.",
+        "not_completely_read": "Other paper portions not listed are not claimed fully read."
+      },
+      "reviewer_actual_scope": {
+        "reader": "/root/fsp_independent_review",
+        "displayed_ranges": [
+          "0-242",
+          "351-548"
+        ],
+        "operative_complete_portions": [
+          "Introduction 63-196",
+          "Section 2 through Theorem 1.2(a) proof, 197-225",
+          "Section 4, 419-449",
+          "Section 5, 450-533"
+        ],
+        "not_completely_read": "The remaining Section 2, Section 3, illustrations and the whole paper are not claimed fully read; other displayed pieces are partial context."
+      },
+      "dimension_boundary": "Explicit one-dimensional formulas and Section 4 one-dimensional restriction are not three-dimensional estimates; Section 5 two-dimensional discussion and higher-dimensional remark do not replace FOC own three-dimensional heat/jump proof.",
+      "HTML_lines_are_raw_LF": false,
+      "local_raw_document_hash_claimed": false
+    }
+  ],
+  "inherited_input_boundaries": {
+    "source": "Direct NCO/NSR/CT interfaces retain their expressly credited original-model and primary-source premises.",
+    "inputs": [
+      "GKS/domain monotonicity and actual complete-current law construction",
+      "CT MMS/sliding-infrared/reflected-screen containment premises",
+      "NSR original native-capacity-to-fourth-deficit interface and joint S subset C coupling"
+    ],
+    "not_newly_recursively_audited": [
+      "NCO VO/GO ancestry",
+      "CT FE/ID/WSO/IHR and primary infrared ancestors",
+      "NSR NP/ND ancestry"
+    ],
+    "fresh_recursive_read_or_review_claimed": false,
+    "standalone_walk_proof": "All extra three-dimensional heat/Green/jump estimates, finite obstacle construction, occupation-energy bounds, same-source benchmark and fractional limits are proved in FOC itself."
+  },
+  "theorem_scope": {
+    "fixed_parameter": "1<p<3/2, nu=3-p, s=nu/2; a selectable probe parameter, not an asserted Ising exponent; constants may depend on p and need not remain bounded at endpoints.",
+    "walk_model": "Construct full-space A^s from the rate-one-per-directed-nearest-neighbor-edge A=-Delta. Its negative is a finite-rate compound-Poisson generator with q_s(z)>0 for every z!=0.",
+    "killing_order": "First full-space fractionalization, then principal restriction (A^s)_D or path killing at first exit. Neither (A_D)^s nor a mixture of already killed NN Green kernels is identified with this operator.",
+    "source": "Same unmodified full Gaussian w_R(x)=exp(-|x|^2/(2R^2)) for every real R>=1.",
+    "green": "g_s(x) comparable to (1+|x|)^(-p); Fourier density a(k)^(-s) integrable and strictly positive; all finite Green restrictions SPD.",
+    "jump_bounds": [
+      "q_s(z) comparable to |z|^(-3-nu)",
+      "Tail sum outside L <=C_p L^(-nu)",
+      "Truncated jump second moment <=C_p L^(2-nu), all real L>=1",
+      "sup p_t^(s) <=C_p(1+t)^(-3/nu)"
+    ],
+    "capacity": "Reciprocal least Green energy over nonnegative probability charges; empty capacity zero; singleton 1/g_s(0); ball capacity <=C_p L^p.",
+    "obstacle": "Independent fixed-u marginal with avoidance exp(-u cap_gs(E)). Direct finite Poisson exit-flux construction; no joint all-u trajectory law needed.",
+    "upper": "W_sR(alpha/R^p)<=C_p R^(6-p) min(1,alpha^(-nu/p)), every real R>=1 and every alpha>0.",
+    "lower": "W_sR(alpha/R^p)>=c_p R^(6-p) min(1,alpha^(-nu/p)), every real R>=1 and 0<alpha<=R^p only.",
+    "microscopic_qualification": "W_sR(u)<=C_p R^3 u^(-nu/p) exp(-u/(2g_s(0))); no matching all-intensity power lower bound or sharp exponential asymptotic.",
+    "key_estimates": [
+      "Small-time jump-kernel integral uses p_t(x)<=C_c t exp(-c|x|) for x!=0",
+      "E g_s(X_t)^2<=C_p(1+t)^(-2p/nu)",
+      "Occupation measure gives cap(range_t)>=t^2/I_t",
+      "Minkowski ||I_t||_2<=C_p t^(2-p/nu), without independent increments across time pairs",
+      "Integrated survival <=C_p u^(-nu/p)",
+      "Unobstructed full Gaussian form comparable to R^(6-p)",
+      "Large-jump Poisson and truncated-small-jump Doob bounds give confinement for c_p L^nu time"
+    ],
+    "strict_parameter_uses": {
+      "s<1": "Finite total rate and small-time jump integral",
+      "2s<3": "Green integrability/transience in dimension three",
+      "2p<3": "Green-square spatial sum",
+      "p<nu": "Minkowski time-pair integral",
+      "2p>nu": "Final survival-time integral",
+      "nu<2": "Truncated jump second moment"
+    },
+    "covariance_type": "Ordinary annealed killed-fractional-walk source form, not actual Ising covariance and not original OS stress Gram."
+  },
+  "original_law_interface": {
+    "equation": "FOC5",
+    "statement": "E_QR exp(-u cap_gs(S))<=A_R^(p)(u)=E V_R^Ising(Z3 minus O_s^u)/V_R<=1.",
+    "original_model_retained": true,
+    "source_pair_prior": "w_R(a) w_R(b) G(a-b)/V_R; parity source {a} symmetric-difference {b}; physical coincident marks retained.",
+    "native_set": "Complete marked odd-edge component S, not T, C or FK replacement.",
+    "induced_domain_model": "Free nearest-neighbor Ising at unchanged beta_c on retained induced edges; deleted source vertices have zero contribution.",
+    "limit_order": "Use existing deterministic-domain inequality after fixed-R complete-record/free-covariance limits; then condition on independent obstacle, or on a.s. finite original S. No random-domain Ising covariance limit inferred from local obstacle convergence.",
+    "unconditional_normalizer": "F_R>=lambda_R w_R, F_R<=lambda_R, V_R comparable to R^3 lambda_R for all real R>=1; no spatial lower power assumed."
+  },
+  "conditional_ising_interface": {
+    "unpaid_FOC6": [
+      "For the same fixed p, actual G(x)<=C0(1+|x|)^(-p) for all lattice x",
+      "Some fixed a>0 gives actual lambda_R>=a R^(3-p) for all sufficiently large real R"
+    ],
+    "unpaid_FOC7": "Some fixed alpha>0 and theta in (0,1) give actual A_R^(p)(alpha/R^p)<=theta for all sufficiently large real R.",
+    "positive_charge_only": "FOC6 upper power plus g_s lower gives cap_G>=c cap_gs for nonnegative charges; no signed PSD order inferred.",
+    "native_capacity_transfer": "On E subset Q_MR, c_R(E)>=c_(p,C0,M) (lambda_R/R^3) cap_gs(E).",
+    "quantile": "Set b=log(1/theta)/(2alpha). Q_R(cap_gs(S)>b R^p)>=1-sqrt(theta); choose fixed M via CT9 and actual S subset C coupling; then Q_R(c_R(S)>=c_(p,C0,M) a b)>=(1-sqrt(theta))/2 for every sufficiently large real R.",
+    "cumulant_consequence": "NSR6-NSR7 E c_R(S)<=2 delta_R-delta_R^2<=2 delta_R gives a positive normalized fourth-deficit lower bound conditionally; delta_R=(3V_R^2-E M_wR^4)/(2V_R^2).",
+    "consequence_status": "Conditional only. Original exponent/source amplitude and obstacle response remain unproved; no field-limit or moment-passage conclusion follows without separate original inputs."
+  },
+  "sufficient_unpaid_comparison": {
+    "equations": "FOC34-FOC35",
+    "available_intensities": "An unbounded J of fixed positive intensities; restrict to alpha>=1 for the upper bound if needed.",
+    "assumption": "For each fixed alpha in J, finite C_*(alpha) and R_0(alpha) give E V_R^Ising(Z3 minus O_s^(alpha/R^p))<=C_*(alpha) W_sR(alpha/R^p) for every real R>=R_0(alpha).",
+    "growth_condition": "liminf as alpha->infinity along J of C_*(alpha) alpha^(-nu/p)=0.",
+    "consequence": "With FOC6 source lower amplitude, limsup_R A_R^(p)(alpha/R^p)<=(C_p/a) C_*(alpha) alpha^(-nu/p).",
+    "limit_order": "Select one fixed available intensity using the liminf; then theta and all sufficiently large real R above that intensity threshold. No alpha_R joint limit and no uniform threshold in alpha assumed.",
+    "sufficient_not_necessary": true,
+    "not_derived_from_full_space_pointwise_FOC6": true,
+    "NN_entrywise_counterexample_does_not_refute_fractional_PSD_or_annealed_comparison": true
+  },
+  "limit_ledger": [
+    "Construct full-space fractional walk/Green, then kill in domains.",
+    "Exhaust finite domains at fixed finite test set and fixed intensity to obtain only the obstacle marginal needed.",
+    "Condition on finite path ranges at each fixed time, then integrate nonnegative sums/times.",
+    "Use previously established fixed-width original Ising complete-record and free-covariance limits before conditioning on independent obstacle.",
+    "Use CT all-real containment and actual S subset C coupling, with no SQ extension.",
+    "Under FOC34 select fixed alpha first, then the all-real R tail."
+  ],
+  "historical_motivation_and_exclusions": {
+    "WOV_status_at_FOC_freeze": "The ordinary-walk occupation/Minkowski candidate was unpublished motivation when FOC was frozen. FOC gives its own fractional construction/proofs, so WOV is not a mathematical premise.",
+    "WOV_later_actual_publication": {
+      "commit": "75ca4d77c33feefd50261e66f6e2ef10d378ba1d",
+      "basis": "Root reports actual completed batch23 publication before assigning this integration. This integrator did not independently fetch current main.",
+      "changes_FOC_mathematical_dependencies": false
+    },
+    "batch24_or_other_candidates_adopted": false,
+    "code_search": "A GitHub search for fractional returned zero with incomplete_results:true; no absence or priority inference made.",
+    "global_priority_claim": false,
+    "peer_unit_exhaustiveness_claim": false
+  },
+  "unpaid_original_targets": [
+    "Actual Ising upper power and source lower amplitude FOC6 for one fixed admissible p",
+    "Actual induced-domain obstacle response FOC7 or sufficient comparison FOC34",
+    "Unconditional native positive-capacity and normalized non-Gaussian floor",
+    "Fixed existential pure-power field normalization and exponent; all-real-mesh non-subsequence field convergence",
+    "All original mixed Schwartz moments, non-Gaussian limit, complete scalar OS including clustering",
+    "Smooth separated correlation functions, prescribed two-point normalization and full finite-image Mobius/SCT covariance",
+    "Other previously open stress/Ward conditions are not discharged by this separate walk benchmark"
+  ],
+  "publication_scope": {
+    "preparation_state": "Reviewed FOC mathematics and actual author reception completed; root owns navigation, integration adoption and actual publication operations.",
+    "this_integrator_paths": [
+      "output/batch-25.md",
+      "input/batch25-source.json",
+      "msg/review-batch25-scope.md"
+    ],
+    "manuscript_and_review_modified_by_integrator": false,
+    "navigation_modified_by_integrator": false,
+    "other_unit_files_modified": false,
+    "remote_or_forum_write_by_integrator": false,
+    "future_commit_recorded": false,
+    "batch25_remote_or_forum_completion_claimed": false,
+    "remaining_root_operations": [
+      "Read completed integration documents and confirm adoption scope",
+      "Select exact natural-batch paths and prepare current predecessor receipt if applicable",
+      "Refresh actual main; preserve all out-of-unit paths and peer trees",
+      "Non-force expected-SHA update and actual immutable commit/tree readback"
+    ],
+    "simulations_or_enumeration_as_proof": false,
+    "previous_actual_receipt": {
+      "path": "output/publication-batch-24.json",
+      "bytes": 890,
+      "LF": 19,
+      "git_blob": "1f9857c9d4f6cc831d3f7c3f8cfe22e78739aa51",
+      "sha256": "f7bb4dfd64584d6fccbebefe0c67d9d43aa20b197006f365493d60c71c7d3b22",
+      "commit": "ac74e3002f425b522a0f48041e188390f34f3bf0",
+      "parent": "75ca4d77c33feefd50261e66f6e2ef10d378ba1d",
+      "owned_tree": "e085950b61bab43093c492a7b1238879bc99d7e3",
+      "owned_files": 381,
+      "changed_files": 9,
+      "changed_bytes": 428495,
+      "committed_at": "2026-10-12T17:50:51Z",
+      "verified_at": "2026-10-12 17:51:01 UTC",
+      "preserved_other_unit_trees": 13,
+      "scope": "Integrator fully read the root-owned actual batch24 receipt. These are completed predecessor publication facts, not a batch25 publication or an additional mathematical premise."
+    }
+  }
+}
