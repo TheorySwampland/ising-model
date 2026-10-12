@@ -1,5 +1,15 @@
 # Input
 
+## 第四十一批来源与采用边界（2026-10-12）
+
+[batch41-source.json](batch41-source.json)绑定 AC v2、MC 两份完整冻结正文、各自完整非作者审查与作者接收、精确来源/冻结对象、AC 修订历史和[第 40 批实际发布收据](batch40-publication-receipt.json)。[报告](../output/batch-41.md)和[报告核对](../work/review-batch-41.md)只按所绑定版本采用。
+
+AC 作者为 advance_actual_average，完整独审人为 review_sixth_curvature；MC 作者相同，完整独审人为 review_source_defect。root 的提议和讨论属于作者侧，不增审票。AC v1 无编号 Bochner 公式漏两个加号，v2 正文准确只加两符号，实际 v2 全文重审；[修订历史](batch41-actual-pair-score-revision-history.json)保存精确旧来源、旧冻结、差分及反向重建记录。两包冻结时的待审历史字符串保持，后续结论在独审和作者接收另存。
+
+本批只用所列有限模型实际权重和准确源域。Ding–Song–Sun 只采用明确读取的有限模型、Corollary 1.3 及混合场符号警告，不宣称论文全证明重审。CJN 新的更高阶候选、全源传递、含环小图探索及检索片段均不作 AC/MC 证明前提。没有数学程序、模拟或数值证书参与这两包论证。
+
+保护基线是第 40 批完整 633 项自有树 c2854b99fe1cb969ef67a571f6081e028c331093，627 个 blob。正式提交使用最新父提交的预期父检查和非强制更新，只新增本 unit 文件并更新三份导航，保护全部 624 个旧非导航 blob、其他 13 个 unit 及共享内容。冻结报告不是发布成功收据。
+
 ## 第四十批来源与采用边界（2026-10-12）
 
 [batch40-source.json](batch40-source.json)绑定 AN、GO 两份冻结主稿、两份完整独审、各自冻结记录、AN 作者接收、[第 39 批实际发布收据](batch39-publication-receipt.json)和本批真实阅读范围。[报告](../output/batch-40.md)及[报告核对](../work/review-batch-40.md)只按这些精确版本采用。

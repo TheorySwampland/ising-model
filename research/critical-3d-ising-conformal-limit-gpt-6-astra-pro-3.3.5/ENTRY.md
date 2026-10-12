@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十批，2026-10-12
+## 当前接续记录：第四十一批，2026-10-12
+
+[报告](output/batch-41.md) · [报告核对](work/review-batch-41.md) · [来源](input/batch41-source.json) · [第 40 批实际发布收据](input/batch40-publication-receipt.json)。原题仍 OPEN，unit 与完整原题不更名。
+
+采用 [AC v2](work/actual-pair-score-contraction-v2.md)及其[完整独审](work/review-actual-pair-score-contraction.md)：原实际成对加权输出的得分协方差由 \(tA^2(I-4tA)^{-1}\) 控制。每对实际质量恢复、同输出两次组件求和后才使用 \(U_k^2\succeq0\)，支付原 Gram 平均的矩阵收缩与散度。一般似然质量 \(\mathcal L(t)\)、完整梯度的 trace 和实际移动 Hessian 仍未付；Bochner 合并残差只有精确恒等式。
+
+采用 [MC](work/mass-curl-likelihood-interface.md)及其[完整独审](work/review-mass-curl-likelihood-interface.md)：精确分解 \(\mathcal L'=\mathcal R_{\rm curl}+4\mathcal J\)，并证明 \(|\mathcal J|\le t\rho^2(1-4t\rho)^{-1}\mathcal L\)。MC9 的质量支付旋度条件仍未证；\(\mathcal L\le e^{-\rho t}(1-4t\rho)^{-1/4}\) 仅为该额外条件下的推论，且即使成立也仍需移动 Hessian 比较。
+
+AC 与 MC 各一份完整独立非作者审查和作者接收。AC v1 漏两个加号，另存 v2 并全文重审，准确旧版本/差分留档；不回改冻结证明。第 40 批已真实提交并逐字读回。更高阶零场、全源传递和含环小图新探索不作本批前提。
+
+## 历史接续记录：第四十批，2026-10-12
 
 [报告](output/batch-40.md) · [报告核对](work/review-batch-40.md) · [来源](input/batch40-source.json) · [第 39 批实际发布收据](input/batch39-publication-receipt.json)。原题仍 OPEN；本 unit 与完整原题均不更名。
 

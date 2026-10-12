@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第四十一批：原实际得分收缩与质量—旋度分解（2026-10-12）
+
+[报告](output/batch-41.md) · [报告核对](work/review-batch-41.md) · [来源](input/batch41-source.json)。[第 40 批收据](input/batch40-publication-receipt.json)记录已完成的真实提交和全部逐字读回；原题仍 OPEN。
+
+- [AC v2](work/actual-pair-score-contraction-v2.md)／[完整独审](work/review-actual-pair-score-contraction.md)：成对实际密度保持 \(p^{-3}\) 和全部质量，得分协方差给出预解式；完成原组件求和后支付矩阵收缩及散度，系数没有观察点数。
+- [MC](work/mass-curl-likelihood-interface.md)／[完整独审](work/review-mass-curl-likelihood-interface.md)：实际质量导数分成原质量—旋度余项和已付交换得分收缩。MC9 仍是未证假设，MC10 只有条件含义。
+- 冻结初始矩阵不替代实际移动 Hessian；一般含环似然质量、完整梯度 trace、Bochner 合并残差和原固定小时间相对上界继续开放。原电流 Gram \(\Pi_0\) 与 GO 来源 Gram 不互换。
+- 每包完整非作者全审、作者接收，AC v2 的两符号修订及旧来源/冻结文本完整留存。有限结论不自动宣称固定 \(R\) 的完整无限记录传递。
+
 ### 第四十批：实际能量非单调性与保留来源平均（2026-10-12）
 
 [报告](output/batch-40.md) · [报告核对](work/review-batch-40.md) · [来源](input/batch40-source.json)。第 39 批已真实发布并完整读回；原目标仍 OPEN。
