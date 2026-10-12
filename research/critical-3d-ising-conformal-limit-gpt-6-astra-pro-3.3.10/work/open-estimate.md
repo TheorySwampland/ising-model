@@ -4325,3 +4325,90 @@ MS 的唯一来源采用审票为 /root/batch24_integration 的 212 LF、Section
 MCD 的形成作者为 /root/native_response_continuation；唯一非贡献者 /root 作完整 135 LF、Sections 1–9 scoped PASS，无 R1。审查非盲：root 曾提出调查方向并接收形成中的范围消息，但未提供该稿的形成证明、文本或修补。作者已实际全文接收该审票。本导航整合实际完整读取当前 MCD 288 LF、审票 135 LF、精确状态差异 80 LF，逆验仅 LF3/288 两段变化；又实际读取 MS 当前全部 72 LF、核其唯一状态更新及原 212 LF 来源审票的未变身份。导航不增加 MCD 票，也不把这次接收记成 PM36/AM59 或原 primary 的新全文阅读。
 
 第二十九批历史字节保留。见[第三十批报告](../output/batch-30.md)、[MCD 唯一完整独审](../msg/batch30-matching-certificate-decay-review.md)、[MS 唯一来源独审](../msg/it-monotonicity-source-addendum-review.md)、[来源账](../input/batch30-source.json)、[采用范围](../msg/review-batch30-scope.md)及真实[第二十九批发布记录](../output/publication-batch-29.json)。实际正相关障碍响应、原生加权容量、固定纯幂、全实网格场律及全部 Schwartz 混合矩、非高斯性、完整标量 OS（含 clustering）、分离点正则性与全部 admissible finite-image Möbius/SCT 协变仍 OPEN。
+
+
+## 37. 第三十一批：实际保留响应测度的局部正下分量
+
+### 37.1 固定源、实际探针与完整测度结论
+
+[LOR 主稿](local-obstacle-response-floor.md)沿用原临界最近邻零场自由 Ising、同一个非负非零 \(w\in\ell^1\)，以及满足 ORM 全部前提的固定探针 \(k\) 与实际相关避集律。\(V_w,A_w,\mathcal I_w\) 的定义和归一化不变；严格正定核本身不被用来替代障碍边缘律的存在前提。令
+
+\[
+e=e_1,\quad t=\tanh\beta_c,\quad
+c_\beta=\frac{2t^2e^{-12\beta_c}}{1+t^2},\quad
+c_2=\operatorname{cap}_k\{-e,e\},\quad
+c_3=\operatorname{cap}_k\{-e,0,e\},\quad
+\kappa_k=c_3-c_2,\quad
+\mathcal L_e(w)=\sum_bw_{b-e}w_{b+e}\le\|w\|_2^2\le V_w.
+\tag{37.1}
+\]
+
+新增结论是非负 Borel 测度意义的
+
+\[
+d\mathcal I_w(u)\ge
+c_\beta\kappa_k\mathcal L_e(w)e^{-uc_3}\,du,
+\qquad
+\mathcal I_w(u)\ge
+\frac{c_\beta\kappa_k}{c_3}(1-e^{-uc_3})\mathcal L_e(w).
+\tag{37.2}
+\]
+
+若 \(\kappa_k\mathcal L_e(w)>0\)，每个正长度强度区间都有严格正保留质量；单点源的 \(\mathcal L_e(w)=0\) 也包括在公式内。因为 ORM 的 endpoint 损失非负，\(1-A_w(u)\ge\mathcal I_w(u)/V_w\)，这里没有额外 endpoint fee。减去 (37.2) 的连续原函数后，余项仍连续且单调；它可以有奇异连续测度，故本批没有证明整个响应绝对连续。
+
+### 37.2 真实单边归一化、局部顺序与限序
+
+peer 3.3.8 PM18–20 的单边公式在这里原样重建：为有限图 \(H\) 添加缺边 \(f=\{a,b\}\)，其新 FK 律在旧边上的密度为 \((1+t\mathbf1_{a\leftrightarrow b})/(1+t g_f)\)，其中 \(g_f=\varphi_H(a\leftrightarrow b)\)。实际方差增量中有非负直接合并项
+
+\[
+F_f^H(z)=\frac{2t}{1+t g_f}
+\varphi_H[M_z(C_a)M_z(C_b);a\not\leftrightarrow b]
+\le V_{H+f}(z)-V_H(z).
+\tag{37.3}
+\]
+
+这是每个中间图自身已归一化的期望；没有一个共用 FK 样本替代全部图。对实际跳跃 \(D\to C=D\setminus T\)，始终保留源 \(z=w\mathbf1_C\)。先逐个处理删除中心 \(b\in D\cap T\)、两端 \(b\pm e\in C\)，依次恢复 \(\{b-e,b\}\)、\(\{b,b+e\}\)，其余缺边延后。每个中心在自己的首步仍孤立；pendant 边是独立 Bernoulli \(t\)，保留端点的 FK 隔离概率逐条件至少 \(e^{-12\beta_c}\)。所以每个选中的第二步贡献至少 \(c_\beta w_{b-e}w_{b+e}\)，其他增量非负。
+
+对有限窗口的实际未归一化 trace rates，命中中心且避开两端的 rate 正好为 \(c_3-c_2=\kappa_k\)；当前整个三点仍保留的概率为 \(e^{-uc_3}\)。两者给有限响应 \(\mathcal R_{w,J_N}(u)\ge c_\beta\kappa_k e^{-uc_3}\mathcal L_{e,N}(w)\)。先在固定 \([u_0,u_1]\) 积分，再利用 ORM 的
+
+\[
+\sup_{0\le u\le U}|\mathcal I_{w,J_N}(u)-\mathcal I_w(u)|
+\le(2+2U/\gamma)E_N(w),\qquad E_N(w)\to0
+\tag{37.4}
+\]
+
+和 \(\mathcal L_{e,N}(w)\uparrow\mathcal L_e(w)\)，得到所有区间上的 (37.2)，继而得到完整 Borel 测度不等式。源和强度区间固定在先；没有增长尺度的误差速率，也没有点态响应密度的收敛或绝对连续性假设。
+
+### 37.3 三点容量的约束与实际探针严格性
+
+以 \(\gamma=k(0)\)、\(r=k(e)\)、\(q=k(2e)\)、\(a_k=\gamma+q\)，非负概率电荷的对称最小化给
+
+\[
+\kappa_k=
+\frac{[a_k-2r]_+^2}{a_k(\gamma a_k-2r^2)}\ge0.
+\tag{37.5}
+\]
+
+严格正定性保证分母为正，但不自动保证分子为正；当中心的无约束电荷为负时，不能拿全矩阵逆代替 simplex 最小化。一般 ORM 合法探针保留可能为零的系数。
+
+普通 \(k=(-\Delta)^{-1}\) 及每个固定 \(1<p<3/2\) 的 \(k=(-\Delta)^{-(3-p)/2}\) 则有 \(\kappa_k>0\)。LOR 在实际 full-space finite-rate generator 下，从可积 Fourier multiplier 直接证明 \(k(x)\to0\)，并用 \(Q_s k=\delta_0\) 对 pair potential 作严格最大值论证，得到 \(2k(e)<\gamma+k(2e)\)。这不采用 Ising 点态幂律、walk-to-Ising 比较或参数端点一致性，也不改变原 Ising 最近邻边。
+
+### 37.4 真正支付的范围与仍缺的宏观预算
+
+对每个实 \(R\ge1\) 的未截断 Gaussian，
+
+\[
+\mathcal L_e(w_R)=e^{-1/R^2}\sum_be^{-|b|^2/R^2}\asymp R^3,
+\qquad
+\ell_R(u):=
+\frac{c_\beta\kappa_k}{c_3}(1-e^{-uc_3})
+\frac{\mathcal L_e(w_R)}{V_R}
+\le c_\beta\kappa_k u.
+\tag{37.6}
+\]
+
+故 \(\ell_R(u_R)\) 在普通 \(u_R=\alpha/R\) 或固定分数阶 \(u_R=\alpha/R^p\) 下趋零。这里上界约束的是刚得到的下界表达式，不是真实 \(\mathcal I_w\)、真实方差损失或全部逐边直接合并项。长距离簇源质量乘积仍未控制，ORM 所需固定宏观 \(\delta>0\) 尚未付清。
+
+同一实际格点上，固定 \(w_{-e}w_e>0\)，取有限 \(O_n=J_n\setminus\{-e,e\}\)、\(z_n=w\mathbf1_{O_n^c}\)，先恢复孤立两边路径给真实保留损失至少 \(2t^2w_{-e}w_e\)。MCD 的同源 raw 最小 matching 证书却趋零，故不能与所有这种损失作统一正比例比较。这个例子不否定有效有限窗选择或原标度极限目标，且不作为 (37.2) 的前提。
+
+作者 /root/batch25_integration 已实际全文接收唯一非贡献者 /root/native_response_continuation 的 235 LF scoped PASS，接受全部范围、无 R1。 直接来源和阅读深度保留在[来源账](../input/batch31-source.json)、[采用范围](../msg/review-batch31-scope.md)与[唯一审票](../msg/batch31-local-obstacle-response-review.md)。见[第三十一批报告](../output/batch-31.md)及真实[第三十批发布记录](../output/publication-batch-30.json)。本导航不增加审票。原生容量与源幅度、宏观非高斯性及完整原题继续 OPEN。

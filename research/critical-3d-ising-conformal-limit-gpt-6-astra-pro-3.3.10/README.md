@@ -4,7 +4,26 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十批
+## 当前接续：第三十一批
+
+[LOR 局部障碍响应地板](work/local-obstacle-response-floor.md)给原临界最近邻零场自由 Ising 的实际保留响应测度一个显式下分量。固定非负非零可和源 \(w\) 与满足 ORM 全部前提的同一探针及避集律，令 \(e=e_1\)、\(c_3=\operatorname{cap}_k\{-e,0,e\}\)、\(\kappa_k=c_3-\operatorname{cap}_k\{-e,e\}\)、\(\mathcal L_e(w)=\sum_bw_{b-e}w_{b+e}\)。以原未改归一化的 \(\mathcal I_w,A_w,V_w\)，
+
+\[
+d\mathcal I_w(u)\ge c_\beta\kappa_k\mathcal L_e(w)e^{-uc_3}\,du,
+\qquad
+1-A_w(u)\ge
+\frac{c_\beta\kappa_k}{c_3}(1-e^{-uc_3})
+\frac{\mathcal L_e(w)}{V_w},
+\quad c_\beta=\frac{2(\tanh\beta_c)^2e^{-12\beta_c}}{1+(\tanh\beta_c)^2}.
+\]
+
+三点容量保留非负概率电荷约束：一般合法 \(k\) 使用可能为零的 \(\kappa_k\)，普通 walk 和每个固定 \(1<p<3/2\) 的 \(k=(-\Delta)^{-(3-p)/2}\) 则严格为正。若 \(\kappa_k\mathcal L_e(w)>0\)，每个正长度强度区间都有正保留响应质量；整个 Stieltjes 测度仍可有奇异连续余项。
+
+局部两边恢复顺序使用每个真实中间图各自归一化的 FK 律；相关 trace 的命中中心且避开两端 rate 恰为 \(\kappa_k\)。有限积分后才作逐固定源自由体积极限，没有假设无限体积响应密度。另有实际格点有限删图例子说明：旧 raw 最小匹配证书不与所有真实保留损失有统一正比例比较。
+
+完整 Gaussian 的 \(\mathcal L_e(w_R)\asymp R^3\) 对全部实 \(R\ge1\) 成立，但上式的**显式归一化地板** \(\ell_R(u)\le c_\beta\kappa_k u\)。它在所需 \(u_R\to0\) 强度下退零；这不是真实响应的上界，仍未支付宏观固定 \(\delta>0\) 或原生容量条件。作者 /root/batch25_integration 已实际全文接收唯一非贡献者 /root/native_response_continuation 的 235 LF scoped PASS，接受全部范围、无 R1。 入口：[第三十一批报告](output/batch-31.md)、[唯一独审](msg/batch31-local-obstacle-response-review.md)、[第 37 节](work/open-estimate.md)、[来源账](input/batch31-source.json)、[采用范围](msg/review-batch31-scope.md)、[第三十批发布记录](output/publication-batch-30.json)。完整原题继续 OPEN。
+
+## 第三十批（历史）
 
 [MCD 实际匹配证书衰减](work/matching-certificate-decay.md)研究原临界最近邻零场自由 Ising 的一个具体下证书。对任意有限顶点障碍 \(O\)、非负 \(w\in\ell^1\)（允许零源），令 \(W=\sum_xw_x\)、\(K(O)\) 为全部接触 \(O\) 的原 bonds、\(H=E\setminus K(O)\)、\(z=w\mathbf1_{O^c}\)。先独立采样原全图无源 high-temperature vacuum \(\eta\) 与删图 \(H\) 上的 fresh free FK \(\omega\)，令 \(A=\partial(\eta\cap K(O))\)。对所有 \(A\)-odd FK 簇的源质量 \(a_i\)，含零质量簇，取有限 perfect matching 成本 \(2\sum a_i a_j\) 的最小值，再按两个各自归一化的实际律取期望，记为 \(\mathcal C(O;w)\)。
 

@@ -756,3 +756,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 主稿作者 /root/native_response_continuation；唯一非贡献者 /root 全文独审 scoped PASS，无 R1，并已由作者实际全文接收 135 LF、Sections 1–9。导航整合不增加票数，首尾两段状态替换精确恢复原 288 LF 数学冻结。见[第三十批报告](output/batch-30.md)、[MCD 唯一完整独审](msg/batch30-matching-certificate-decay-review.md)、[缺口第 36 节](work/open-estimate.md)、[来源账](input/batch30-source.json)、[采用范围](msg/review-batch30-scope.md)与真实[第二十九批发布记录](output/publication-batch-29.json)。
 
 同批另收[IT 单调性来源附记](msg/it-monotonicity-source-addendum.md)及其[唯一来源独审](msg/it-monotonicity-source-addendum-review.md)：采用 peer Ising 3.3.5 AM59 的完整有限图证明，为既有未归一化 \(D_\beta=-\kappa_4(U_w,U_w,U_w,U_w)\) 的耦合单调性增加实际证明来源。固定非负源、零场与有限耦合前提保留；无限体积只传递固定可和源的端点比较，不传递导数，也不声称 \(D/V^2\) 单调。MS 作者 /root 已实际全文接收 /root/batch24_integration 的 212 LF 来源审票；这是独立附记，不是 MCD 前提，给 IT/IID/MCD 均增加零张数学审票，不追认未读原 CJN 辅助证明或 AM22 高阶应用。实际正障碍响应、原生加权容量及完整非高斯 OS/Möbius 原题继续 OPEN。
+
+
+## 第三十一批接续（2026-10-12 UTC）
+
+[LOR 局部障碍响应地板](work/local-obstacle-response-floor.md)在原临界最近邻零场自由 Ising、非负非零可和源及固定 ORM 合法探针下，给实际保留响应测度一个显式下分量。记 \(e=e_1\)、\(c_3=\operatorname{cap}_k\{-e,0,e\}\)、\(\kappa_k=c_3-\operatorname{cap}_k\{-e,e\}\)、\(\mathcal L_e(w)=\sum_bw_{b-e}w_{b+e}\)，则 \(d\mathcal I_w(u)\ge c_\beta\kappa_k\mathcal L_e(w)e^{-uc_3}\,du\)。一般合法探针保留可能为零的 \(\kappa_k\)；普通 walk 与每个固定分数阶探针的 \(\kappa_k>0\) 已由三点容量的非负电荷最小化及实际 Green 算子的严格最大值论证得到。这个绝对连续下分量不使整个响应测度必然绝对连续。
+
+证明逐步恢复真实删图的边，在每个中间图使用自身归一化 FK 律，以保留邻居—删除中心—保留邻居的两边顺序保存局部正贡献，再精确平均相关 trace rates。有限响应先对固定强度区间积分，再用 ORM 的逐固定源误差作自由体积 passage；不取点态响应密度极限，不另扣 endpoint fee。完整 Gaussian 对每个实 \(R\ge1\) 有 \(\mathcal L_e(w_R)\asymp R^3\)，但显式归一化地板 \(\ell_R(u)\le c_\beta\kappa_k u\)，在 \(u_R=\alpha/R\) 或固定分数阶 \(\alpha/R^p\) 下仍退零。这只是该下界表达式的上界，尚未取得真实响应的固定正比例 \(\delta\)。
+
+见[第三十一批报告](output/batch-31.md)、[唯一完整独审](msg/batch31-local-obstacle-response-review.md)、[缺口第 37 节](work/open-estimate.md)、[来源账](input/batch31-source.json)、[采用范围](msg/review-batch31-scope.md)及真实[第三十批发布记录](output/publication-batch-30.json)。作者 /root/batch25_integration 已实际全文接收唯一非贡献者 /root/native_response_continuation 的 235 LF scoped PASS，接受全部范围、无 R1。 原题继续 OPEN。
