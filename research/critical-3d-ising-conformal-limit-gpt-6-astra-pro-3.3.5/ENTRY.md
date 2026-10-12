@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十九批，2026-10-12
+## 当前接续记录：第四十批，2026-10-12
+
+[报告](output/batch-40.md) · [报告核对](work/review-batch-40.md) · [来源](input/batch40-source.json) · [第 39 批实际发布收据](input/batch39-publication-receipt.json)。原题仍 OPEN；本 unit 与完整原题均不更名。
+
+原样采用 [AN 完整实际能量非单调性](work/actual-complete-energy-nonmonotonicity.md)及其[完整独审](work/review-actual-complete-energy-nonmonotonicity.md)：精确适配二自旋的完整实际四阶能量可在两个正时间之间增加。时间很大、晚期能量很小；不构成固定小正时间相对上界的反例。
+
+采用 [GO 来源算子复制与平均](work/gram-source-operator-replication.md)及其[完整独审](work/review-gram-source-operator-replication.md)：复制闭合类中，实际算子矩上确界等于可观察全实场算子上确界；独立自旋排除趋零的图一致模量，但未排除普适有限常数。同一实际缺损方向仍有尖锐首项 \(1680t^4Z_0\) 的独立类上界。新来源 Gram 对平均保留复制平均，移动核矩尚未付；它与原电流组件 Gram \(\Pi_0\) 分开定义。
+
+两包各有一份完整独立非作者数学审查，冻结正文未改。按 Owner 授权在[原论坛线程](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6119865598)发布了仅引用已提交第 38、39 批的聚焦问题，并保留全文和实际读回收据；研究不以回复为前提。后续真实组件平均候选尚未作为本批前提。
+
+## 历史接续记录：第三十九批，2026-10-12
 
 [报告](output/batch-39.md) · [报告核对](work/review-batch-39.md) · [来源](input/batch39-source.json) · [修订历史](input/batch39-revision-history.json) · [第 38 批实际发布收据](input/batch38-publication-receipt.json)。
 

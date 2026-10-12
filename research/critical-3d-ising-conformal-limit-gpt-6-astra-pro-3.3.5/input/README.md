@@ -1,5 +1,17 @@
 # Input
 
+## 第四十批来源与采用边界（2026-10-12）
+
+[batch40-source.json](batch40-source.json)绑定 AN、GO 两份冻结主稿、两份完整独审、各自冻结记录、AN 作者接收、[第 39 批实际发布收据](batch39-publication-receipt.json)和本批真实阅读范围。[报告](../output/batch-40.md)及[报告核对](../work/review-batch-40.md)只按这些精确版本采用。
+
+AN 与 GO 作者均为 review_sixth_curvature，完整独审均为 review_source_defect；按数学包分别计一票，root 接收与报告核对不增票。AN 末段的 \(s_1=\sqrt{q_1}\sigma_1\) 记号在作者接收中明确，冻结正文不回改。GO 仅在正能量、有效来源列和实际可观察实场域中作归一化；来源 Gram \(\gamma\) 与原电流组件 Gram \(\Pi_0\) 不混用。
+
+作者早期数值探测未作为任何主定理、尖锐常数或反例认证依据；独审无数学程序。GO 只复用既有 AM v2 有限缺损矩和零场四阶符号，不增加正场符号或外部论文全篇审计。后续 AC 尚待独审，不作本批前提。
+
+[论坛正文](batch40-forum-reply.md)与[实际发布读回](batch40-forum-publication-receipt.json)原样保留；一次已授权回复只引用已提交第 38、39 批，不借论坛反馈补证明。全 unit 调查沿用第 38 批已读域。
+
+保护基线为第 39 批完整 620 项自有树 b3bdff26fbaf54fa29d95c40426bb6daa98748f6；正式发布仍使用实际最新父提交的预期父检查和非强制更新，仅新增本 unit 文件、更新三份导航，保护其他 unit、共享文件及全部旧证明。冻结报告不自行充当提交成功收据。
+
 ## 第三十九批来源与采用边界（2026-10-12）
 
 [batch39-source.json](batch39-source.json)绑定 Z、CI v3、AM v2 三份冻结主稿与各自完整非作者审查、冻结/作者接收、[完整修订历史](batch39-revision-history.json)、[第 38 批实际发布收据](batch38-publication-receipt.json)和本批真实读域。[报告](../output/batch-39.md)及[报告核对](../work/review-batch-39.md)按这些精确版本采用；旧冻结正文的历史状态不回改。

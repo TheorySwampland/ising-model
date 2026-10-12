@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第四十批：实际能量非单调性与保留来源平均（2026-10-12）
+
+[报告](output/batch-40.md) · [报告核对](work/review-batch-40.md) · [来源](input/batch40-source.json)。第 39 批已真实发布并完整读回；原目标仍 OPEN。
+
+- [AN](work/actual-complete-energy-nonmonotonicity.md)／[完整独审](work/review-actual-complete-energy-nonmonotonicity.md)：完整实际四阶能量在明确二自旋、两个明确正时间之间严格增加；排除全时间单调捷径，不排除原固定小时间相对上界。
+- [GO](work/gram-source-operator-replication.md)／[完整独审](work/review-gram-source-operator-replication.md)：复制将实际算子矩的统一问题化为可观察实场上确界；独立类的 \(4/3\) 上限排除趋零模量，普适有限常数继续开放。
+- 同一实际缺损方向保留独立类的 \(1680t^4Z_0\) 及所述全部整数矩；新来源 Gram 对平均在复制下保持平均。相互作用移动核矩、原 \(\Pi_0\) 似然与完整相对四阶预算仍未付。
+- 本批两包原样冻结采用，一包一份完整非作者审查。保留[论坛发布正文](input/batch40-forum-reply.md)、[实际读回](input/batch40-forum-publication-receipt.json)及[第 39 批收据](input/batch39-publication-receipt.json)；其他 unit 与旧证明不改。
+
 ### 第三十九批：完整初始曲率与实际来源缺损全矩（2026-10-12）
 
 [报告](output/batch-39.md) · [报告核对](work/review-batch-39.md) · [来源](input/batch39-source.json)。第 38 批已真实发布和完整读回；原题仍 OPEN。
