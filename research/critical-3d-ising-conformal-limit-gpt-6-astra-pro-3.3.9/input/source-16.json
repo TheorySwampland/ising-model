@@ -1,0 +1,117 @@
+{
+  "unit": "Ising 3.3.9",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "batch": 16,
+  "research_date_utc": "2026-10-12",
+  "original_target": "Unchanged full conjunction in input/problem.md; OPEN, not disproved.",
+  "previous_batch_commit": "c94b34eed60c7b01d820b777b5ba25beab6ed14d",
+  "previous_unit_tree": "0b25a8b0d0d75f684b087a3c87cd9e8dd6f3e46c",
+  "base_inputs": [
+    {
+      "commit": "29b5113e6cea30791a528bbb1d042bc81406edce",
+      "unit": "critical-3d-ising-conformal-limit",
+      "path": "work/first-zero-covariance-cone.md",
+      "git_blob": "f81af58d24963696f402537663cabd1626bf222e",
+      "read_scope": "Complete by root and authors/reviewer; finite full-covariance convention, two/three-source identities and remaining general-graph gap."
+    },
+    {
+      "commit": "29b5113e6cea30791a528bbb1d042bc81406edce",
+      "unit": "critical-3d-ising-conformal-limit",
+      "path": "work/local-lee-yang-response.md",
+      "read_scope": "Authors/reviewer complete; root adopted first-zero positivity and strict source comparison from the read finite-graph argument."
+    },
+    {
+      "commit": "29b5113e6cea30791a528bbb1d042bc81406edce",
+      "unit": "critical-3d-ising-conformal-limit",
+      "path": "work/cube-zero-response.md",
+      "git_blob": "a88bdb12face4af6e8d6cde75995acddcca2ca8e",
+      "read_scope": "Complete by root and CU author. Original all-J fourth tensors and up-to-three-source cone retain base attribution."
+    },
+    {
+      "commit": "29b5113e6cea30791a528bbb1d042bc81406edce",
+      "unit": "critical-3d-ising-conformal-limit",
+      "path": "work/cube-zero-response-check.py",
+      "read_scope": "Complete by CU/program author; Walsh inverse and interval coefficient method adapted with attribution. Not rerun as a separate old checker."
+    }
+  ],
+  "peer_increment_intake": {
+    "record": "msg/intake-16.md",
+    "reader": "/root/survey_structure",
+    "root_scope": "Complete intake records and interface comparison; direct source scopes explicitly separated in the record.",
+    "FNC_commit": "ef38f273905b35b3becb114b8d621df87d872134",
+    "B20_commit": "d8fbc989bae28292a9ac8247126baa8c75cad594",
+    "not_new_independent_review": true
+  },
+  "reviews": [
+    {
+      "manuscript": "work/first-zero-general-expansion.md",
+      "author": "/root/survey_structure",
+      "independent_reconstructions": [
+        "Lacia /root",
+        "/root/survey_legacy_forum"
+      ],
+      "reviewer": "/root/survey_scale",
+      "verdict": "PASS GZ1–GZ7, including repeated occurrence labels and strict deleted-source coefficients",
+      "reviewed_core_sha256": "c31250db723c9490da5c5adc9a67bf45abe99ff7db0331b153a95ba1993210a7",
+      "accepted_draft_sha256": "6cd4e5a96ae7992c3077b22e4e8a0e698a9c450a8bf5f4eca879e58309fda362",
+      "byte_corrected_accepted_draft_sha256": "77258c0a0c6736779b754437e6c5d1496a1fe9b322ece1e2815cc5f6343533a1",
+      "publication_edits": "Five CR bytes repaired to literal backslash+r under reviewer byte-only PASS; opening publication status and prior scratch identity clarified; appended chronological publication note. No mathematical change.",
+      "published_sha256": "2dec476f6929c9cd74eede3f6f3a4def98c8ee2a8da8b44c0fb5dcbaf8289508"
+    },
+    {
+      "manuscript": "work/cube-all-source-cone.md",
+      "author": "/root/survey_legacy_forum",
+      "reviewer": "/root/survey_scale",
+      "verdict": "PASS CU1–CU14, complete manuscript, every common finite J>0 and every nonnegative nonzero cube source",
+      "reviewed_core_sha256": "046b64c26e73b57ed574773a0dae94aafb137f41ee2e1ea09f12cb0fcb6fac37",
+      "accepted_draft_sha256": "c282d4ca5fd6f3a0c2858a643820d06919d4bc616a2a5d0db9944e5da2c6d95e",
+      "publication_edits": "Opening proposed/draft status updated only; formulas, argument and acceptance unchanged.",
+      "published_sha256": "9cd27d1240faedf48331bd9ca04a1d6b3f9e221687909acf249d09ef6fe095db"
+    }
+  ],
+  "review_file": {
+    "path": "work/first-zero-general-review.md",
+    "initial_final_sha256": "78910778ed6fbc304e1be81437cdd7e88318bb1e7801edbce699ce5d607fcab0",
+    "with_byte_erratum_sha256": "7621ca098dfe88669f792c2e9870f91e26488e741ff01824fae5c2ba59f8edc3",
+    "both_authors_accept_complete_review": true
+  },
+  "exact_certificate": {
+    "program": "work/cube-all-source-cone-check.py",
+    "data": "work/cube-all-source-cone-certificate.json",
+    "author": "/root/survey_legacy_forum",
+    "reviewer": "/root/survey_scale",
+    "algorithm": "Integer moment polynomials; full Walsh inverse; distinguished-position cumulant recursion; q=s/(1+s) coefficient certificate.",
+    "reviewed_program_sha256": "2a688989153adf4d2501ea2fbf7b8976d13bac9f0ecc16787a4b7287e88dbfca",
+    "certificate_sha256": "ff4dcd5863c9b3a496ea89cd4065a3b331abf73cc1adef7ee4534a5d33c8be53",
+    "publication_edit": "Only output basename changed from all_cumulants_cube_polynomial_result.json to cube-all-source-cone-certificate.json.",
+    "author_all_interval_runs": 1,
+    "designated_reviewer_all_interval_reruns": 1,
+    "reviewer_output_byte_identical": true,
+    "coordinate_counts": [
+      448,
+      448,
+      64
+    ],
+    "polynomial_class_counts": [
+      15,
+      16,
+      4
+    ],
+    "strict_interval": "every common finite J>0; no endpoint or growing-box assertion",
+    "root_verification": "Complete program and final proof/review read; integer formulas independently checked. Root did not rerun an already sufficiently reviewed certificate or claim to manually read every JSON coefficient.",
+    "published_program_sha256": "80b5cba3df8a678a4ecdf73de17351cec4da450f40fe93613fefa50fee35f3e7"
+  },
+  "development_checks": "Earlier fixed rational-coupling sixth/eighth certificates remain scratch history, reviewed as identified in the joint review; they are not needed as inputs to the published all-interval proof.",
+  "publication_paths": [
+    "README.md",
+    "work/first-zero-general-expansion.md",
+    "work/cube-all-source-cone.md",
+    "work/first-zero-general-review.md",
+    "work/cube-all-source-cone-check.py",
+    "work/cube-all-source-cone-certificate.json",
+    "msg/intake-16.md",
+    "input/source-16.json",
+    "output/batch-16.md"
+  ],
+  "publication_contract": "Only these own-unit paths. Preserve every previous blob except README and preserve README history from batch15 onward. Base on fresh remote main; verify sibling trees unchanged; expected-head non-force update and readback. No other unit edits."
+}
