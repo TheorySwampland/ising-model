@@ -850,3 +850,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 实际 ordinary 障碍与原始方差下，完整比较为 \(0\le\mathcal I_w/V_w\le1-A_w\le\mathfrak B_w+2q(u)\)，且 \(0\le\mathfrak B_w\le\mathfrak W_w\)。最小值在障碍期望内，标量 liminf 在期望后；全 Gaussian 对每个实 R 先完成固定源极限。有限四边形给出严格预算改善，但条件增量与乘上 \(Q/V\) 的系数尾仍无宏观估计。
 
 唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 见[第四十批报告](output/batch-40.md)、[完整独审](msg/batch40-partial-parity-saturation-review.md)、[缺口第 46 节](work/open-estimate.md)、[来源账](input/batch40-source.json)、[采用范围](msg/review-batch40-scope.md)与[第 39 批发布回执](output/publication-batch-39.json)。正宏观响应、native 幅度及原始非高斯共形极限继续 OPEN。
+
+
+## 第四十一批接续（2026-10-12 UTC）
+
+[ICRL 无限空域响应的定位](work/infinite-component-response-localization.md)对原临界 NN Ising、确定非零非负可和源与实际 ordinary 容量障碍，证明累计保留响应、总协方差损失和源限制在全部无限空域分量之并上的损失，在 \(u_R=\alpha/R\) 的全部实数 R 下具有相同 liminf/limsup。它们之间的显式差至多为 \(O_\alpha(R^{-1})\)，不需要 Ising 方差振幅或空域无限分量唯一性。
+
+更精确的源费用是 \(\varepsilon_w=(2-d_w)q-(1-d_w)q^2\)，其中 \(d_w=\|w\|_2^2/V_w\)。对于完整障碍与任意有限连通外部窗口，整个不同保留分量之间的损失扇区 X 满足 \(E\sup_\Lambda X_{\mathcal O^u\cap\Lambda}/V_w\le2f(u)(1-d_w)\)。上确界在期望内，容许观察完整障碍后选窗口。按实际有限图证明采用 peer 3.3.2 的 CS1–6 联合恢复构造，其证书不超过这个扇区，因此在本障碍法则和尺度下趋零；未对该 peer 的原始 current/Q 或温度接口作结论。
+
+唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 见[第四十一批报告](output/batch-41.md)、[完整独审](msg/batch41-infinite-component-response-localization-review.md)、[缺口第 47 节](work/open-estimate.md)、[来源账](input/batch41-source.json)、[采用范围](msg/review-batch41-scope.md)与[第 40 批发布回执](output/publication-batch-40.json)。无限空域内部的正宏观响应、条件 FK 预算及原始非高斯共形极限继续 OPEN。

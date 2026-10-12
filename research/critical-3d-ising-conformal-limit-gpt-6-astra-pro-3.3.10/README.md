@@ -4,7 +4,41 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十批
+## 当前接续：第四十一批
+
+[ICRL 无限空域响应定位](work/infinite-component-response-localization.md)继续使用原三维临界 NN Ising、确定非零非负可和源 w 和实际 ordinary rate-one 障碍。令 \(V_w=G_E(w,w)\)、\(d_w=\|w\|_2^2/V_w\)，把源限制在全部无限空域分量之并得到 \(w_\infty\)，并定义
+
+\[
+\Delta_w=1-\frac{E G_{D^u}(w,w)}{V_w},\qquad
+L^\infty_w=
+\frac{E[G_E(w_\infty,w_\infty)-G_{D^u}(w_\infty,w_\infty)]}{V_w}.
+\]
+
+真实 Poisson 轨迹的 association 和对角项给出
+
+\[
+0\le\Delta_w-L^\infty_w\le\varepsilon_w,\qquad
+-\frac{2u}{\gamma}\le
+\frac{\mathcal I_w([0,u])}{V_w}-L^\infty_w
+\le\varepsilon_w,\qquad
+\varepsilon_w=(2-d_w)q-(1-d_w)q^2.
+\]
+
+因此，对完整 Gaussian 或其他所述确定源族、固定 \(\alpha>0\) 与所有实数 \(R\to\infty\)，三者具有相同 liminf/limsup，误差统一为 \(O_\alpha(R^{-1})\)。每个固定 R 先完成物理体积极限；不要求原协方差幅度估计或无限空域唯一性。
+
+另一个结论限制了跨分量证书。对完整 trace 窗口 \(\mathcal O^u\cap\Lambda\)，要求有限 \(\Lambda\) 的外部连通，则其不同保留分量损失扇区满足
+
+\[
+\frac{E\sup_\Lambda X_{\mathcal O^u\cap\Lambda}(w)}{V_w}
+\le2f(u)(1-d_w),
+\qquad f=q-(1-e^{-u/\gamma}).
+\]
+
+上确界在障碍期望内，包含自适应窗口。Peer 3.3.2 的 CS1–6 实际联合恢复证书逐点不超过 X；它在这个 ordinary 障碍法则下不能提供正宏观下界。这里未采用或反驳 peer 的原始 current/Q 法则、逆行或变化温度结论。总响应也未被证明趋零。已有 CWC 条件预算获得更小的 \(\varepsilon_w\) 源费用，但预算本身仍待估计。
+
+唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 入口：[报告](output/batch-41.md)、[完整独审](msg/batch41-infinite-component-response-localization-review.md)、[第 47 节](work/open-estimate.md)、[来源账](input/batch41-source.json)、[范围](msg/review-batch41-scope.md)、[第 40 批发布回执](output/publication-batch-40.json)。无限空域内部的正响应、native 幅度以及固定纯幂全实网格的非高斯 OS/clustering/Möbius 极限继续 OPEN。
+
+## 第四十批（历史）
 
 [PPS 部分奇偶饱和预算](work/partial-parity-saturation-budget.md)把所有可行标签同时饱和的条件，扩展为选择一个含空标签的有限族 \(\mathcal F\)。对同一确定性保留分量中的非负可和源 z，
 
