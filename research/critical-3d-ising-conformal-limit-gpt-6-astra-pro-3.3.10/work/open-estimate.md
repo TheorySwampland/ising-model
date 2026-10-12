@@ -2104,3 +2104,152 @@ compact Ward、trace/source 匹配、共同有限非零 \(Z_T\)、
 固定纯幂与完整非高斯场构造均继续开放。
 不重复已付固定源完成、有限记录弱律、源端跨面、stencil 或
 Wick 接口，除非出现具体新证据。
+
+## 19. 第十三批：实际谱舍去已付，四点缺口定位到正删图损失
+
+本节替代“估计全部中央二次模式”和“尽量压小宏观历史”的笼统目标。
+完整题面和前文尚未闭合的 Ward、trace/Weyl、全网格条件不变。
+本批正文和复核见 [GT](gram-stress-response.md)、
+[SP](source-pair-response.md)、[PV](pair-variance-response.md)；
+不是对旧接口的再次命名。
+
+### 19.1 小特征值部分已从完整物理 SCT 响应中支付
+
+取同一原态、每个合法帽各自的原反射四点 Gram
+\(\mathsf G\)，并记
+\[
+ d_a=b_a^2a^{-3},\quad
+ B_{\{u,v\}}=d_a(\sigma_u\sigma_v-G(u,v)),\quad
+ \mathsf K=d_a^2\mathsf G.
+ \tag{19.1}
+\]
+真实平滑二场源的无序对系数是
+\(a^3[h(au)j(av)+h(av)j(au)]\)，其 \(\ell^2\) 范数在固定紧源
+包络下统一有界，且不损失 Fourier 频率。原采样 M0 加 MMS
+在同一 \(L=\lfloor1/a\rfloor\) 给
+\[
+ G(z)\le C\mathfrak M a^6/b_a^2\quad(\|z\|_\infty\ge L),
+ \qquad \operatorname{tr}\mathsf K\le C\mathfrak M^2.
+ \tag{19.2}
+\]
+这不要求有效纯幂，也不提供半径衰减或稀疏网格间插值。
+
+以 \(\ell=a\zeta_a^2\)、\(\zeta_a\to0\) 作实际谱投影。完整
+物理 \(\mathbb H_{\rm rec}^{\epsilon}\) 的舍去响应为
+\[
+ |\mathfrak R_a^{\rm M}(\mathbb H_{\rm rec}^{\epsilon})
+       -\mathfrak R_{a,+}^{\rm M}(\mathbb H_{\rm rec}^{\epsilon})|
+ \le C|p|\zeta_a R^{1/2},\qquad
+ \operatorname{rank}P_+\le C\mathfrak M^2a^{-1}\zeta_a^{-2}.
+ \tag{19.3}
+\]
+完整源 Fourier、四阶源导数、六帽的全部端点、真实中心、
+cutoff-shift 和中心余项均在其中。DO24 用于原局部张量，
+未用于一个伪装为局部张量的非局部投影代表。
+对每个大固定 \(R\)，误差趋零，所以完整壳与保留壳的内层
+limsup 相同，原 mesh-first 条件等价。没有选取 \(R(a)\)。
+
+### 19.2 下一项应力估计只要求实际保留模式
+
+在额外原态点态幂前提 GT10 下，改用
+\(\ell=a\zeta_a^2R^{-4\Delta}\)，舍去误差成为
+\(C|p|\zeta_aR^{1/2-2\Delta}\)，保留 rank 同阶。
+记实际向量 \(t_e=d_a\mu[T_a^0(H)E_e]\)，则待控量是
+\[
+ \|P_+\theta T_a^0(H)\|_\theta^2
+  =\sum_{\lambda_j>\ell}\frac{|v_j^*t|^2}{\lambda_j}.
+ \tag{19.4}
+\]
+它保留 BW18 的真实局部 NN 归一化，以及 CF18 的同源外部偏置，
+不能去掉符号或分母改用一个无源概率。
+
+对完整核和全部源导数，一个足够的下一估计为
+\[
+ \limsup_{\substack{a\downarrow0\\a\in\mathcal A}}
+ \sum_\gamma\mathcal N^\gamma_{a,4,+}
+          ((\mathbb H_{\rm rec}^{\epsilon})^\gamma)
+ \le C_{f,g}|p|R^\kappa,\quad
+       \kappa<2\Delta,\quad R\ge R_0(f,g).
+ \tag{19.5}
+\]
+常数不随 \(R\) 变化。原 GT27 尚未证明；\(\kappa=1\) 若能建立，
+即足够支付 \(R^{1-2\Delta}\)。源族版本另需
+\(\limsup_a\sup_{(f,g)\in\mathcal K}\) 和共同常数、起始半径。
+\(O(a^{-1}\log(1/a))\) 个保留模式仍可集体承担旧负网格幂；
+GT29 的 rank-one 例子只证明矩阵接口不足，未声称是 Ising 反例。
+不再以更多普通投影收缩或模式计数充当 (19.5)。
+
+### 19.3 非高斯四点机制是源加权的实际方差侵蚀
+
+在原采样 M0 下，对非负固定 Schwartz \(f\)，令
+\[
+ V_a=\mu[\Phi_a(f)^2],\qquad
+ \nu_a(x,y,h)=
+ \frac{b_a^2f(ax)f(ay)G(x,y)\pi_{x\to y}(h)}{V_a}.
+ \tag{19.6}
+\]
+对角源用空历史，\(K_h\) 包含每个奇、零查询。
+此概率不是 \(\sigma_x\sigma_y\) 自旋后验。第一配对递归与
+HS10 的三附件源求和给
+\[
+ \begin{split}
+ 3V_a^2-\mu\Phi_a(f)^4
+ &=3V_a E_{\nu_a}[V_a-V_{a,K_H}]+\mathcal E_a,\\
+ 0\le\mathcal E_a&\le
+ (48\mathfrak M^3q_a^2+96\mathfrak M^2a^3)\mathcal W(f)^4 .
+ \end{split}
+ \tag{19.7}
+\]
+先命中其他点源已付 \(O(q_a^2)\)，重复标签已付 \(O(a^3)\)；
+剩余项是正的真实删图响应，不能通过预先移去全部删图影响来
+证明四阶累积量缺口的正幅度。两个实际 NN 星形反例分别否掉去掉
+首命中条件和只删除奇边的捷径。
+
+DS9 保留
+\[
+ 0\le V_a-V_{a,K_H}
+ \le \min\{V_a,\ 2\beta_c\mathfrak M^2
+                    q_a^2|K_H|\mathcal W(f)^2\}.
+ \tag{19.8}
+\]
+所以原 M0 与 \(q_a\to0\) 下，实际源加权
+\(q_a^2|K_H|\to0\) 依概率会迫使四点缺口趋零。
+一个正的未归一化四阶缺口反而要求正概率的
+\(|K_H|\ge c q_a^{-2}\)，SP26 给明确常数且不要求均值有限。
+大剂量只是必要条件；下一步要证明同一 \(\nu_a\) 下的正方差损失。
+若使用 Binder 归一化，还须另保留 \(V_a\ge v_->0\)。
+固定格点源完成性不提供移动源的这类概率或下界。
+
+### 19.4 有限局部 C2 余项与完整应力的距离
+
+PV18--PV19 将 \(\mathcal E_a\) 写为非负多重仿射 HT 分子
+除以单个真空分母。碰撞时先精确抵消一个完整配对，再展开
+其余两项；参数变化不改变 first-hit 历史事件。因此对至多
+\(m_0\) 个真实 NN 参数、固定正紧区间，统一有
+\[
+ \sup_\kappa|\partial_\kappa^\alpha\mathcal E_a(\kappa)|
+       \le C_{m_0,\alpha}\mathcal E_a(\beta)
+       \le C(q_a^2+a^3),\qquad |\alpha|\le2 .
+ \tag{19.9}
+\]
+常数对这些边的位置统一，不对 \(m_0\to\infty\) 统一。
+有限参数多项式系数收敛支付了自由外盒极限中的 \(C^2\) 通过。
+正的 \(X^2\)-偏置态还给
+\[
+ \operatorname{Cov}_{X^2\mu/V}(\tau_e,\tau_f)
+       =E_{\nu_a}J_{h,ef}+\operatorname{Cov}_{\nu_a}(m_{h,e},m_{h,f}),
+ \qquad J_{h,ee}=-\operatorname{csch}^2\kappa_e
+                        \text{ on an odd query}.
+ \tag{19.10}
+\]
+方差损失的 Hessian 保留 \(\operatorname{Cov}_{\nu_a}(V_h,J_{h,ef})\)
+和三阶中心项；原 source normalizer 仍在 score 中。
+对 \(O(a^{-3})\) 个局部应力中心直接求绝对和，仅得
+\(O(a^{-3}q_a^2+1)\)，没有支付 (19.5) 或 compact Ward。
+
+下一批投入由这两个量决定：实际保留谱的有符号 NN 响应，
+以及同一源加权历史的正自由方差损失。有限次点源命中、
+固定源终止、普通谱秩、单纯少查询和内部 plaquette 混合已
+各有明确边界，不重复它们而跳过尚缺的宏观估计。
+完整非高斯场、纯幂全网格、OS clustering、一般 Schwartz 尾、
+共同 \(Z_T\ne0\)、trace/Weyl 与全部有限 Möbius 协变仍开放。

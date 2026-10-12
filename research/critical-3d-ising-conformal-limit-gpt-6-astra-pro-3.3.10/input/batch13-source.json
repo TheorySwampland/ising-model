@@ -1,0 +1,1241 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 13,
+  "research_date_utc": "2026-10-12",
+  "responsible_agent": "/root (Lacia)",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+  "problem_status": "OPEN: exact original full joint target is neither proved nor refuted",
+  "full_target": {
+    "model": "zero-field, unit nearest-neighbor, critical free Ising state on Z^3",
+    "normalization": "one fixed c>0 and Delta in (1/2,1); b_a=c*a^(3-Delta)",
+    "mesh": "all real a down to zero, without subsequences",
+    "requirements": [
+      "nonzero non-Gaussian S' random field law",
+      "all real Schwartz mixed moments",
+      "full scalar OS axioms including clustering",
+      "smooth separated-point kernels",
+      "normalized two-point function",
+      "all finite-admissible Mobius maps including special conformal transformations"
+    ]
+  },
+  "fixed_read_baseline": {
+    "commit": "a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9",
+    "root_tree": "162c413fe249f82d983fc3bba6dd660cd21fff52",
+    "research_tree": "51d9f4cb99f4d95495924e914fb07918836cbbb6",
+    "unit_tree": "3b8e9c6a4a283c0d512ec19b1265506f4a4364e2",
+    "owned_non_tree_entries": 269,
+    "all_queried_trees_truncated": false,
+    "root_and_research_queries": "nonrecursive",
+    "owned_query": "complete recursive",
+    "initial_local_match": {
+      "local_only": [],
+      "remote_only": [],
+      "different_blob": []
+    }
+  },
+  "required_complete_reads": [
+    {
+      "path": "ENTRY.md",
+      "git_blob": "04351493f90131f488c66a025239f77ccf8da0ba",
+      "bytes": 31332,
+      "lf": 387,
+      "completely_read_by": [
+        "/root",
+        "/root/sct_annulus",
+        "/root/history_stress",
+        "/root/frontier_transfer"
+      ]
+    },
+    {
+      "path": "input/problem.md",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "bytes": 2354,
+      "lf": 18,
+      "completely_read_by": [
+        "/root",
+        "/root/sct_annulus",
+        "/root/history_stress",
+        "/root/frontier_transfer"
+      ]
+    },
+    {
+      "path": "input/README.md",
+      "git_blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+      "bytes": 2303,
+      "lf": 23,
+      "completely_read_by": [
+        "/root",
+        "/root/sct_annulus",
+        "/root/history_stress",
+        "/root/frontier_transfer"
+      ]
+    }
+  ],
+  "repository_guide": {
+    "path": "AGENTS.md",
+    "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "bytes": 817,
+    "lf": 30,
+    "all_four_agents_complete_read": true,
+    "AGENTS2_content_read": false,
+    "root_receipt_check": "guide actual 30 lines reread during final review integration"
+  },
+  "artifacts": [
+    {
+      "path": "work/gram-stress-response.md",
+      "git_blob": "83a6ad842895e50aa3177008988a791f42a38f09",
+      "bytes": 31551,
+      "lf": 737,
+      "cr": 0,
+      "sha256": "b1ee1d9d4dc8495681e21bb819b617746d5e7063681f3991f48db8745d423d53"
+    },
+    {
+      "path": "work/gram-stress-response-review.md",
+      "git_blob": "aaac12113c6867fe16cc714a7ad9d6b58502aa68",
+      "bytes": 16144,
+      "lf": 325,
+      "cr": 0,
+      "sha256": "cd12387ccd994b72e8bd311d59beca1c9949429c8ba843a151ef33efe5e8b63b"
+    },
+    {
+      "path": "msg/gram-stress-response.md",
+      "git_blob": "0baee3e3cfe78662b900500b5f847e5e0339b047",
+      "bytes": 9084,
+      "lf": 184,
+      "cr": 0,
+      "sha256": "3467ccf593267b15841daf77ce0de02f2317a683e73355baf1b4b835b332eba5"
+    },
+    {
+      "path": "work/source-pair-response.md",
+      "git_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "bytes": 29306,
+      "lf": 677,
+      "cr": 0,
+      "sha256": "d5004e98884b0636e82c4b74363655d2a589ac15ab2bc67c73b6d8d047a91655"
+    },
+    {
+      "path": "work/source-pair-response-review.md",
+      "git_blob": "e2d647a73b325e4c644873a479074b35169c437a",
+      "bytes": 32230,
+      "lf": 652,
+      "cr": 0,
+      "sha256": "15da9b7a856edcd1b4a30c1c2251314457d7380fba627f52edbc0a4852c0198a"
+    },
+    {
+      "path": "msg/source-pair-response.md",
+      "git_blob": "a00bcc1c2cc307ed8588a77b2b9b7799d8409e1e",
+      "bytes": 12872,
+      "lf": 255,
+      "cr": 0,
+      "sha256": "4fa22ac0f9ea883d29dcef1e30fd6081b5bc4d28b8da9a44792d482fa2a161be"
+    },
+    {
+      "path": "work/pair-variance-response.md",
+      "git_blob": "807e8fa8058b9da3152dc79d784a43db37d0f03b",
+      "bytes": 22687,
+      "lf": 524,
+      "cr": 0,
+      "sha256": "4ae8e2d16c9f23e5640d7ff6426cca8a142b8f8f2833991a3f225cade053ae53"
+    },
+    {
+      "path": "work/pair-variance-response-review.md",
+      "git_blob": "c3844467f633064d699348da9188ee5a3c409fae",
+      "bytes": 27712,
+      "lf": 558,
+      "cr": 0,
+      "sha256": "bf78f63279adb65541b54e2d8e6545dfd7a209a4f0db5145ce3486cc1aaecd5d"
+    },
+    {
+      "path": "msg/pair-variance-response.md",
+      "git_blob": "edf30baa08bb316f3ed40b72898e458401edec0a",
+      "bytes": 7659,
+      "lf": 144,
+      "cr": 0,
+      "sha256": "00bd29f95aad69b30e1e054c854e3171cbe9c07824036b17325d5a2a9f47bbc4"
+    },
+    {
+      "path": "msg/batch13-frontier-screen.md",
+      "git_blob": "ea0ac3f62a0e7bcbfcaa9932a2b2e30486b10122",
+      "bytes": 22560,
+      "lf": 173,
+      "cr": 0,
+      "sha256": "9c9c4bdaf9ce81a1ad32d8a511d9ef73cdc4eedc2f6e411e6d6022f43f272841"
+    },
+    {
+      "path": "msg/review-batch13-scope.md",
+      "git_blob": "69372d2c627db5473dac8a4cb3d75704afc32e98",
+      "bytes": 13821,
+      "lf": 215,
+      "cr": 0,
+      "sha256": "db34be2b6a48f0f8a2200c29372925aba230199fee0014de83748ec077940e1a"
+    },
+    {
+      "path": "output/batch-13.md",
+      "git_blob": "81a1099a4e66d0a9dbe56c4cd4ab9311343be0aa",
+      "bytes": 16473,
+      "lf": 354,
+      "cr": 0,
+      "sha256": "a54f56135190331bcfa0c900625a008badbd6d3cf0722177e5297a52d55532f1"
+    }
+  ],
+  "reviewed_and_initial_freezes": [
+    {
+      "label": "GT",
+      "role": "reviewed",
+      "git_blob": "eb4bc3c50dbe1e14e845cf8885db0672a2379b7b",
+      "bytes": 31043,
+      "lf": 729,
+      "cr": 0,
+      "sha256": "8c4fd6813d1882ea42955937f916589e58847d319c87cdc9d80e345015b2bd7b",
+      "final_current_path": "work/gram-stress-response.md",
+      "final_current_git_blob": "83a6ad842895e50aa3177008988a791f42a38f09",
+      "reconstruction": {
+        "index_unit": "Unicode code points, zero-based, end exclusive",
+        "apply_order": "descending start offset against the identified final current UTF-8 text",
+        "replacements": [
+          {
+            "start": 321,
+            "end": 321,
+            "text": "author-frozen complete proof "
+          },
+          {
+            "start": 332,
+            "end": 345,
+            "text": "f"
+          },
+          {
+            "start": 347,
+            "end": 347,
+            "text": "r"
+          },
+          {
+            "start": 348,
+            "end": 371,
+            "text": ""
+          },
+          {
+            "start": 376,
+            "end": 379,
+            "text": ""
+          },
+          {
+            "start": 380,
+            "end": 859,
+            "text": ""
+          },
+          {
+            "start": 873,
+            "end": 873,
+            "text": ";"
+          },
+          {
+            "start": 874,
+            "end": 904,
+            "text": ""
+          },
+          {
+            "start": 916,
+            "end": 916,
+            "text": "full "
+          },
+          {
+            "start": 923,
+            "end": 926,
+            "text": "p"
+          },
+          {
+            "start": 927,
+            "end": 927,
+            "text": "nding"
+          }
+        ],
+        "reconstruction_checked_byte_identical": true,
+        "complete_unified_diff": "--- work/gram-stress-response.md\n+++ batch13-gram-stress-proof-freeze.md\n@@ -4,16 +4,8 @@\n **Author:** `/root/sct_annulus`.  \n **Read baseline:** `a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9`.  \n **Owned baseline tree:** `3b8e9c6a4a283c0d512ec19b1265506f4a4364e2`.  \n-**Status:** GT1--GT29 and the complete manuscript passed the\n-[full nonauthor review](gram-stress-response-review.md) by /root,\n-with no mathematical revision. The reviewed author freeze is Git blob\n-**eb4bc3c50dbe1e14e845cf8885db0672a2379b7b**, 31,043 bytes, 729 LF.\n-The independent review is Git blob\n-**aaac12113c6867fe16cc714a7ad9d6b58502aa68**, 16,144 bytes, 325 LF.\n-The author read all 325 review lines and accepts its complete scope.\n-Only this header changed after review; Sections 0--8 remain\n-byte-identical to the reviewed mathematical freeze. Author readback\n-does not create an additional independent review vote.\n+**Status:** author-frozen complete proof GT1--GT29 after full author readback;\n+independent full review pending.\n \n ## 0. What is paid\n \n"
+      }
+    },
+    {
+      "label": "SP-v1",
+      "role": "initial",
+      "git_blob": "0b67331cddff2444ac338b44593fb035c0536516",
+      "bytes": 28429,
+      "lf": 667,
+      "cr": 0,
+      "sha256": "fd06c32ba6077bbc5e528137da279cfce90c9d22773dd666d5d8f9f3e2a56d70",
+      "final_current_path": "work/source-pair-response.md",
+      "final_current_git_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "reconstruction": {
+        "index_unit": "Unicode code points, zero-based, end exclusive",
+        "apply_order": "descending start offset against the identified final current UTF-8 text",
+        "replacements": [
+          {
+            "start": 444,
+            "end": 445,
+            "text": "wh"
+          },
+          {
+            "start": 446,
+            "end": 448,
+            "text": ""
+          },
+          {
+            "start": 450,
+            "end": 450,
+            "text": " ma"
+          },
+          {
+            "start": 451,
+            "end": 451,
+            "text": "h"
+          },
+          {
+            "start": 452,
+            "end": 452,
+            "text": "matical"
+          },
+          {
+            "start": 464,
+            "end": 465,
+            "text": ""
+          },
+          {
+            "start": 466,
+            "end": 473,
+            "text": "r"
+          },
+          {
+            "start": 475,
+            "end": 476,
+            "text": ""
+          },
+          {
+            "start": 477,
+            "end": 478,
+            "text": "rozen for a comp"
+          },
+          {
+            "start": 479,
+            "end": 480,
+            "text": "ete"
+          },
+          {
+            "start": 497,
+            "end": 563,
+            "text": ";"
+          },
+          {
+            "start": 566,
+            "end": 614,
+            "text": ""
+          },
+          {
+            "start": 621,
+            "end": 623,
+            "text": ""
+          },
+          {
+            "start": 625,
+            "end": 628,
+            "text": "e"
+          },
+          {
+            "start": 629,
+            "end": 633,
+            "text": "dict"
+          },
+          {
+            "start": 637,
+            "end": 698,
+            "text": "pr"
+          },
+          {
+            "start": 700,
+            "end": 718,
+            "text": ""
+          },
+          {
+            "start": 719,
+            "end": 823,
+            "text": "m"
+          },
+          {
+            "start": 825,
+            "end": 1083,
+            "text": ""
+          },
+          {
+            "start": 1616,
+            "end": 1656,
+            "text": ""
+          },
+          {
+            "start": 1668,
+            "end": 1669,
+            "text": " "
+          },
+          {
+            "start": 1717,
+            "end": 1718,
+            "text": "\n"
+          },
+          {
+            "start": 1741,
+            "end": 1742,
+            "text": " "
+          },
+          {
+            "start": 1786,
+            "end": 1787,
+            "text": "\n"
+          },
+          {
+            "start": 1812,
+            "end": 1813,
+            "text": " "
+          },
+          {
+            "start": 1850,
+            "end": 1851,
+            "text": "\n"
+          },
+          {
+            "start": 14383,
+            "end": 14384,
+            "text": "sp"
+          },
+          {
+            "start": 14386,
+            "end": 14390,
+            "text": "t"
+          },
+          {
+            "start": 14520,
+            "end": 14521,
+            "text": "sp"
+          },
+          {
+            "start": 14523,
+            "end": 14527,
+            "text": "t"
+          },
+          {
+            "start": 14613,
+            "end": 14614,
+            "text": "sp"
+          },
+          {
+            "start": 14616,
+            "end": 14620,
+            "text": "t"
+          },
+          {
+            "start": 14827,
+            "end": 14828,
+            "text": "sp"
+          },
+          {
+            "start": 14830,
+            "end": 14834,
+            "text": "t"
+          },
+          {
+            "start": 26404,
+            "end": 26697,
+            "text": ""
+          }
+        ],
+        "reconstruction_checked_byte_identical": true,
+        "complete_unified_diff": "--- work/source-pair-response.md\n+++ batch13-source-pair-proof-freeze.md\n@@ -7,17 +7,8 @@\n the suggestion to remove the avoidance indicator from the deletion term.\n The author independently checked both calculations.  \n **Read baseline:** a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9.  \n-**Status:** SP1--SP26 and the complete manuscript passed the\n-[full nonauthor review](source-pair-response-review.md) by\n-/root/frontier_transfer, with no unresolved mathematical or textual\n-request. The reviewed v2 freeze is Git blob\n-31115b646c277af373b0a21b8661fbba18bab369, 28,770 bytes, 668 lines.\n-The author read back the entire 652-line review, Git blob\n-e2d647a73b325e4c644873a479074b35169c437a, and accepted its exact scope.\n-Only this status changed after review; the body from Section 0 to\n-the end remains byte-identical to v2. Author readback is not an\n-additional independent review, and root remains a substantive\n-collaborator rather than a nonauthor SP reviewer.\n+**Status:** SP1--SP26 and the whole mathematical manuscript are\n+frozen for a complete nonauthor review; no review verdict is presumed.\n \n ## 0. Result and scope\n \n@@ -28,10 +19,10 @@\n deleted free state. After summing physical sources, the hit contribution\n is at most \\(O(q_a^2)\\), where \\(q_a=a^3/|b_a|\\). Repeated source positions\n cost \\(O(a^3)\\). Consequently, under the same one-bump second-moment\n-premise M0, for nonnegative physical source weights the physical\n-fourth-cumulant deficit agrees, to these errors, with a positive average\n-of deleted-state covariance losses under the actual two-source history\n-weights. The common-test version is a variance-loss identity.\n+premise M0, the physical fourth-cumulant deficit agrees, to these errors,\n+with a positive average of deleted-state covariance losses under the\n+actual two-source history weights. The common-test version is a\n+variance-loss identity.\n \n The resulting sufficient condition for a Gaussian four-point function\n is small deletion dose **under these moving, source-pair-weighted\n@@ -335,23 +326,23 @@\n In particular one may use \\(g_i=|f_i|\\) for real Schwartz tests,\n without asserting that these envelopes are smooth. Put\n \\[\n- \\begin{aligned}\n+ \\begin{split}\n  C_{a,ij}&=\\mu[\\Phi_a(g_i)\\Phi_a(g_j)],\n  &C^K_{a,ij}&=\\mu_K[\\Phi_a(g_i)\\Phi_a(g_j)],\\\\\n  h_i(u)&=|b_a|\\sum_xg_i(ax)G(u,x).\n- \\end{aligned}\n+ \\end{split}\n \\]\n The operative M9 and DS8 bounds, and an elementary lattice count,\n are\n \\[\n- \\begin{aligned}\n+ \\begin{split}\n  0\\le C^K_{a,ij}\\le C_{a,ij}\n      &\\le\\mathfrak M W_iW_j,&\n  h_i(u)&\\le\\mathfrak M q_aW_i,\\\\\n  \\sum_xg_i(ax)&\\le(1+a^{-1})^3W_i\n                     \\le8a^{-3}W_i,&\n  |b_a|\\sum_xg_i(ax)&\\le8q_a^{-1}W_i.\n- \\end{aligned}\n+ \\end{split}\n \\tag{SP13}\n \\]\n For the count, each unit half-open cube contains at most\n@@ -632,7 +623,6 @@\n | [HC](source-completion-response.md) | de235532c1b5d48235e7fd14d65fe9a983cb76ff | Current lines 1--80 and 315--430 reread, including HC1/HC2, HC16--HC19 and exact zero-query completion scope. The complete HC proof and its 528-line independent review were authored/read back in batch 12; this batch reuses completion, without repeating its proof or primary-source verification. |\n | [HS](history-stress-response.md) | 541a45753ca72db4e239b3e4250cdd1427b57f18 | Lines 170--430 read continuously this batch, including the complete HS9--HS13 switching/visited-vertex proof. Only HS10 is operative in SP16. The pair-root choice does not affect its proof. |\n | [DS](deletion-stability-response.md) | 385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353 | Lines 1--175 read continuously: DS1, complete DS5 monotonicity argument, DS8 same-mesh source bound, DS9 finite downward response. These are the operative analytic estimates. |\n-| [WM](ward-matching-response.md) | e1ae97ef5265ca174a2da040232b3f767c233050 | Lines 1--170 read after the first SP freeze: complete WM3--WM7 translated-box covariance/multiplicity proof behind DS8, checking its constant and original-mesh quantifiers. No new mathematical premise was added. |\n | [M](moment-transfer.md) | 7bb8d3ce97680dc8e090ef863e077c9bf85d811e | Lines 1--230 read continuously: original-mesh M0/M9 transfer including nonsmooth envelopes, finite switching and pairing proof. M9 is operative; M11 was checked as the source behind HS10. |\n | [MD](moment-dose-response.md) | 1f7a15210afb0ae20830bb52c0257b5895e1bf5f | Lines 1--300 read as background while screening higher-even-order alternatives. No MD theorem or upward-resolvent estimate is required by SP1--SP26. |\n \n"
+      }
+    },
+    {
+      "label": "SP-v2",
+      "role": "reviewed",
+      "git_blob": "31115b646c277af373b0a21b8661fbba18bab369",
+      "bytes": 28770,
+      "lf": 668,
+      "cr": 0,
+      "sha256": "a1792eab182edb7580d416579b80b9fb91bb6e44a71a4c0fb23ef53fe4f8b81f",
+      "final_current_path": "work/source-pair-response.md",
+      "final_current_git_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "reconstruction": {
+        "index_unit": "Unicode code points, zero-based, end exclusive",
+        "apply_order": "descending start offset against the identified final current UTF-8 text",
+        "replacements": [
+          {
+            "start": 444,
+            "end": 445,
+            "text": "wh"
+          },
+          {
+            "start": 446,
+            "end": 448,
+            "text": ""
+          },
+          {
+            "start": 450,
+            "end": 450,
+            "text": " ma"
+          },
+          {
+            "start": 451,
+            "end": 451,
+            "text": "h"
+          },
+          {
+            "start": 452,
+            "end": 452,
+            "text": "matical"
+          },
+          {
+            "start": 464,
+            "end": 465,
+            "text": ""
+          },
+          {
+            "start": 466,
+            "end": 473,
+            "text": "r"
+          },
+          {
+            "start": 475,
+            "end": 476,
+            "text": ""
+          },
+          {
+            "start": 477,
+            "end": 478,
+            "text": "rozen for a comp"
+          },
+          {
+            "start": 479,
+            "end": 480,
+            "text": "ete"
+          },
+          {
+            "start": 497,
+            "end": 563,
+            "text": ";"
+          },
+          {
+            "start": 566,
+            "end": 614,
+            "text": ""
+          },
+          {
+            "start": 621,
+            "end": 623,
+            "text": ""
+          },
+          {
+            "start": 625,
+            "end": 628,
+            "text": "e"
+          },
+          {
+            "start": 629,
+            "end": 633,
+            "text": "dict"
+          },
+          {
+            "start": 637,
+            "end": 698,
+            "text": "pr"
+          },
+          {
+            "start": 700,
+            "end": 718,
+            "text": ""
+          },
+          {
+            "start": 719,
+            "end": 823,
+            "text": "m"
+          },
+          {
+            "start": 825,
+            "end": 1083,
+            "text": ""
+          }
+        ],
+        "reconstruction_checked_byte_identical": true,
+        "complete_unified_diff": "--- work/source-pair-response.md\n+++ batch13-source-pair-proof-v2-freeze.md\n@@ -7,17 +7,8 @@\n the suggestion to remove the avoidance indicator from the deletion term.\n The author independently checked both calculations.  \n **Read baseline:** a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9.  \n-**Status:** SP1--SP26 and the complete manuscript passed the\n-[full nonauthor review](source-pair-response-review.md) by\n-/root/frontier_transfer, with no unresolved mathematical or textual\n-request. The reviewed v2 freeze is Git blob\n-31115b646c277af373b0a21b8661fbba18bab369, 28,770 bytes, 668 lines.\n-The author read back the entire 652-line review, Git blob\n-e2d647a73b325e4c644873a479074b35169c437a, and accepted its exact scope.\n-Only this status changed after review; the body from Section 0 to\n-the end remains byte-identical to v2. Author readback is not an\n-additional independent review, and root remains a substantive\n-collaborator rather than a nonauthor SP reviewer.\n+**Status:** SP1--SP26 and the whole mathematical manuscript are\n+frozen for a complete nonauthor review; no review verdict is presumed.\n \n ## 0. Result and scope\n \n"
+      }
+    },
+    {
+      "label": "PV-v1",
+      "role": "initial",
+      "git_blob": "37e1979fe7f81487f5988b047e577f0286978e8b",
+      "bytes": 22088,
+      "lf": 514,
+      "cr": 0,
+      "sha256": "84d609cb468ea66e2b0f537e66a7cb64dc68bbd5a24de5b323666af940e1b5ce",
+      "final_current_path": "work/pair-variance-response.md",
+      "final_current_git_blob": "807e8fa8058b9da3152dc79d784a43db37d0f03b",
+      "reconstruction": {
+        "index_unit": "Unicode code points, zero-based, end exclusive",
+        "apply_order": "descending start offset against the identified final current UTF-8 text",
+        "replacements": [
+          {
+            "start": 263,
+            "end": 264,
+            "text": ""
+          },
+          {
+            "start": 265,
+            "end": 267,
+            "text": "r"
+          },
+          {
+            "start": 268,
+            "end": 269,
+            "text": " frozen for a"
+          },
+          {
+            "start": 278,
+            "end": 279,
+            "text": "\n"
+          },
+          {
+            "start": 288,
+            "end": 369,
+            "text": ""
+          },
+          {
+            "start": 376,
+            "end": 376,
+            "text": "; no v"
+          },
+          {
+            "start": 377,
+            "end": 377,
+            "text": "r"
+          },
+          {
+            "start": 378,
+            "end": 387,
+            "text": ""
+          },
+          {
+            "start": 389,
+            "end": 398,
+            "text": "t"
+          },
+          {
+            "start": 401,
+            "end": 420,
+            "text": " presume"
+          },
+          {
+            "start": 421,
+            "end": 444,
+            "text": "."
+          },
+          {
+            "start": 447,
+            "end": 880,
+            "text": ""
+          },
+          {
+            "start": 9304,
+            "end": 9308,
+            "text": ""
+          },
+          {
+            "start": 9309,
+            "end": 9313,
+            "text": "f"
+          },
+          {
+            "start": 9314,
+            "end": 9354,
+            "text": ""
+          },
+          {
+            "start": 9375,
+            "end": 9381,
+            "text": ","
+          }
+        ],
+        "reconstruction_checked_byte_identical": true,
+        "complete_unified_diff": "--- work/pair-variance-response.md\n+++ batch13-pair-variance-proof-freeze.md\n@@ -4,17 +4,8 @@\n Date: 2026-10-12 UTC. Fixed read baseline:\n **a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9**.\n \n-**Status: PV1--PV27 and the full manuscript passed complete nonauthor\n-review by /root/sct_annulus after the explicit PV17 hypothesis\n-correction.** The reviewed mathematical freeze is\n-**1036473127417262d5ee56752dbdbe1b37fead35** (22,140 bytes, 515 LF).\n-The [complete review](pair-variance-response-review.md), Git blob\n-**c3844467f633064d699348da9188ee5a3c409fae** (27,712 bytes, 558 LF),\n-was read in full by the author in two continuous ranges, LF1--290\n-and LF291--558, on 2026-10-12 UTC. Its exact scope and sole correction\n-are accepted. This update changes only this status/provenance block;\n-the mathematical body from Section 1 through EOF remains unchanged.\n-The source-pair identity is\n+**Status: PV1--PV27 and the full manuscript are frozen for a complete\n+nonauthor review; no verdict is presumed.** The source-pair identity is\n the separately authored batch-13 [SP manuscript](source-pair-response.md).\n The root author contributed its integrated hit bound and removal of the\n avoidance indicator; that collaboration is not an independent review.\n@@ -228,8 +219,7 @@\n \\]\n Thus \\(q_a^2D_h\\to0\\) in \\(\\nu_a\\)-probability, together with\n \\(q_a\\to0\\), forces \\(B_a\\to0\\). No finite mean dose is needed.\n-Conversely, retaining \\(V\\ge v_->0\\) and \\(q_a\\to0\\), suppose\n-\\(\\liminf B_a>b_*>0\\). Then PV5 gives \\(L_a\\ge b_*/2\\)\n+Conversely, if \\(\\liminf B_a>b_*>0\\), PV5 gives \\(L_a\\ge b_*/2\\)\n for sufficiently small meshes. Taking\n \\(\\eta=b_*v_-/(4C_f)\\) in PV16 proves\n \\[\n"
+      }
+    },
+    {
+      "label": "PV-v2",
+      "role": "reviewed",
+      "git_blob": "1036473127417262d5ee56752dbdbe1b37fead35",
+      "bytes": 22140,
+      "lf": 515,
+      "cr": 0,
+      "sha256": "e5d722a3acb982a5fe0638caefb9691931b2ccbfb7473faaf418acae9d02458a",
+      "final_current_path": "work/pair-variance-response.md",
+      "final_current_git_blob": "807e8fa8058b9da3152dc79d784a43db37d0f03b",
+      "reconstruction": {
+        "index_unit": "Unicode code points, zero-based, end exclusive",
+        "apply_order": "descending start offset against the identified final current UTF-8 text",
+        "replacements": [
+          {
+            "start": 263,
+            "end": 264,
+            "text": ""
+          },
+          {
+            "start": 265,
+            "end": 267,
+            "text": "r"
+          },
+          {
+            "start": 268,
+            "end": 269,
+            "text": " frozen for a"
+          },
+          {
+            "start": 278,
+            "end": 279,
+            "text": "\n"
+          },
+          {
+            "start": 288,
+            "end": 369,
+            "text": ""
+          },
+          {
+            "start": 376,
+            "end": 376,
+            "text": "; no v"
+          },
+          {
+            "start": 377,
+            "end": 377,
+            "text": "r"
+          },
+          {
+            "start": 378,
+            "end": 387,
+            "text": ""
+          },
+          {
+            "start": 389,
+            "end": 398,
+            "text": "t"
+          },
+          {
+            "start": 401,
+            "end": 420,
+            "text": " presume"
+          },
+          {
+            "start": 421,
+            "end": 444,
+            "text": "."
+          },
+          {
+            "start": 447,
+            "end": 880,
+            "text": ""
+          }
+        ],
+        "reconstruction_checked_byte_identical": true,
+        "complete_unified_diff": "--- work/pair-variance-response.md\n+++ batch13-pair-variance-revised-freeze.md\n@@ -4,17 +4,8 @@\n Date: 2026-10-12 UTC. Fixed read baseline:\n **a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9**.\n \n-**Status: PV1--PV27 and the full manuscript passed complete nonauthor\n-review by /root/sct_annulus after the explicit PV17 hypothesis\n-correction.** The reviewed mathematical freeze is\n-**1036473127417262d5ee56752dbdbe1b37fead35** (22,140 bytes, 515 LF).\n-The [complete review](pair-variance-response-review.md), Git blob\n-**c3844467f633064d699348da9188ee5a3c409fae** (27,712 bytes, 558 LF),\n-was read in full by the author in two continuous ranges, LF1--290\n-and LF291--558, on 2026-10-12 UTC. Its exact scope and sole correction\n-are accepted. This update changes only this status/provenance block;\n-the mathematical body from Section 1 through EOF remains unchanged.\n-The source-pair identity is\n+**Status: PV1--PV27 and the full manuscript are frozen for a complete\n+nonauthor review; no verdict is presumed.** The source-pair identity is\n the separately authored batch-13 [SP manuscript](source-pair-response.md).\n The root author contributed its integrated hit bound and removal of the\n avoidance indicator; that collaboration is not an independent review.\n"
+      }
+    }
+  ],
+  "complete_reviews": [
+    {
+      "label": "GT",
+      "author": "/root/sct_annulus",
+      "complete_nonauthor_reviewer": "/root",
+      "reviewed_freeze_git_blob": "eb4bc3c50dbe1e14e845cf8885db0672a2379b7b",
+      "covered_tags": "GT1-GT29",
+      "entire_manuscript_reviewed": true,
+      "review_artifact": {
+        "path": "work/gram-stress-response-review.md",
+        "git_blob": "aaac12113c6867fe16cc714a7ad9d6b58502aa68",
+        "bytes": 16144,
+        "lf": 325,
+        "cr": 0,
+        "sha256": "cd12387ccd994b72e8bd311d59beca1c9949429c8ba843a151ef33efe5e8b63b"
+      },
+      "verdict": "PASS",
+      "author_complete_review_readback": true,
+      "nonauthor_review_count": 1,
+      "post_review_main_change": "status/provenance header only",
+      "unchanged_body": {
+        "marker": "## 0. What is paid",
+        "bytes": 30621,
+        "sha256": "4e7d8bd3122872d87cd9171e5f09c7aa635fcb2e540676273f1ea3c9b5facdf6",
+        "byte_identical_to_reviewed_freeze": true
+      }
+    },
+    {
+      "label": "SP",
+      "author": "/root/history_stress",
+      "complete_nonauthor_reviewer": "/root/frontier_transfer",
+      "reviewed_freeze_git_blob": "31115b646c277af373b0a21b8661fbba18bab369",
+      "covered_tags": "SP1-SP26",
+      "entire_manuscript_reviewed": true,
+      "review_artifact": {
+        "path": "work/source-pair-response-review.md",
+        "git_blob": "e2d647a73b325e4c644873a479074b35169c437a",
+        "bytes": 32230,
+        "lf": 652,
+        "cr": 0,
+        "sha256": "15da9b7a856edcd1b4a30c1c2251314457d7380fba627f52edbc0a4852c0198a"
+      },
+      "verdict": "PASS",
+      "author_complete_review_readback": true,
+      "nonauthor_review_count": 1,
+      "post_review_main_change": "status/provenance header only",
+      "unchanged_body": {
+        "marker": "\n## 0. Result and scope\n",
+        "bytes": 28221,
+        "sha256": "5227a5b99e86bbf3e9cab6e03f23a26c1101a871066621723394e72b7ce46364",
+        "byte_identical_to_reviewed_freeze": true
+      }
+    },
+    {
+      "label": "PV",
+      "author": "/root",
+      "complete_nonauthor_reviewer": "/root/sct_annulus",
+      "reviewed_freeze_git_blob": "1036473127417262d5ee56752dbdbe1b37fead35",
+      "covered_tags": "PV1-PV27",
+      "entire_manuscript_reviewed": true,
+      "review_artifact": {
+        "path": "work/pair-variance-response-review.md",
+        "git_blob": "c3844467f633064d699348da9188ee5a3c409fae",
+        "bytes": 27712,
+        "lf": 558,
+        "cr": 0,
+        "sha256": "bf78f63279adb65541b54e2d8e6545dfd7a209a4f0db5145ce3486cc1aaecd5d"
+      },
+      "verdict": "PASS after explicit PV17 hypothesis correction",
+      "author_complete_review_readback": true,
+      "nonauthor_review_count": 1,
+      "post_review_main_change": "status/provenance header only",
+      "unchanged_body": {
+        "marker": "\n## 1. Statement and unchanged mesh quantifiers\n",
+        "bytes": 21286,
+        "sha256": "55d8872f8bc6271244bca0b58af23e052d706f1f46480c517bb326851afdbc8a",
+        "byte_identical_to_reviewed_freeze": true
+      }
+    }
+  ],
+  "authorship": {
+    "GT": "sct_annulus developed independently; root assigned the AN bottleneck but did not supply GT mathematical conclusions",
+    "SP": "history_stress authored; root contributed SP9 and integrated HS10 source sum SP16-17; collision argument independently obtained by both; root is not a nonauthor reviewer",
+    "PV": "root authored actual finite-local-parameter extension; SP is explicitly inherited and its variance rewrite is not a second independent discovery",
+    "review_scope": "independence of authorship, not blind review; no old-ancestor vote inflation"
+  },
+  "root_owned_input_reads": [
+    {
+      "label": "M",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md",
+      "baseline_git_blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "actual_root_lf_ranges": [
+        [
+          1,
+          250
+        ]
+      ],
+      "use": "complete fresh manuscript; original-mesh envelope and finite switching/pairing"
+    },
+    {
+      "label": "EX",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-exterior-response.md",
+      "baseline_git_blob": "47926f3cab0b801b346a5d53af03e1f469566a99",
+      "actual_root_lf_ranges": [
+        [
+          1,
+          270
+        ],
+        [
+          180,
+          270
+        ]
+      ],
+      "use": "second range restores clipped operative body"
+    },
+    {
+      "label": "HC",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md",
+      "baseline_git_blob": "de235532c1b5d48235e7fd14d65fe9a983cb76ff",
+      "actual_root_lf_ranges": [
+        [
+          249,
+          544
+        ]
+      ],
+      "use": "HC13-22 only this batch; do not claim fresh entire HC read by root"
+    },
+    {
+      "label": "HS",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-stress-response.md",
+      "baseline_git_blob": "541a45753ca72db4e239b3e4250cdd1427b57f18",
+      "actual_root_lf_ranges": [
+        [
+          1,
+          260
+        ],
+        [
+          20,
+          175
+        ]
+      ],
+      "use": "actual records and HS9-10 visit bound"
+    },
+    {
+      "label": "WM",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md",
+      "baseline_git_blob": "e1ae97ef5265ca174a2da040232b3f767c233050",
+      "actual_root_lf_ranges": [
+        [
+          48,
+          176
+        ]
+      ],
+      "use": "complete operative WM2-7"
+    },
+    {
+      "label": "DS",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/deletion-stability-response.md",
+      "baseline_git_blob": "385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353",
+      "actual_root_lf_ranges": [
+        [
+          1,
+          170
+        ]
+      ],
+      "use": "DS1/5-9 genuine downward finite couplings"
+    },
+    {
+      "label": "AN",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md",
+      "baseline_git_blob": "ae92dbb0c8db014ba6f5d4a268658d9a80ed0b7a",
+      "actual_root_lf_ranges": [
+        [
+          1,
+          211
+        ],
+        [
+          254,
+          652
+        ]
+      ],
+      "use": "operative actual Gram and complete-source comparison"
+    },
+    {
+      "label": "SK",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-kernel-response.md",
+      "baseline_git_blob": "ab6a66483a2f77c5729476148818ce14c04bb6f7",
+      "actual_root_lf_ranges": [
+        [
+          149,
+          376
+        ],
+        [
+          454,
+          595
+        ],
+        [
+          660,
+          755
+        ]
+      ],
+      "use": "operative full Fourier/caps/profile/center remainder; no claim entire final continuation read"
+    },
+    {
+      "label": "DO",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-os-response.md",
+      "baseline_git_blob": "fc15d04a61a85a048f4346d6f7bac748339fa43f",
+      "actual_root_lf_ranges": [
+        [
+          234,
+          272
+        ]
+      ],
+      "use": "whole Section 7 DO24-25 local tensor scope"
+    },
+    {
+      "label": "bubble",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md",
+      "baseline_git_blob": "eb93f67f9ac9c5d2f8b654d1fbc4fe63dc6b042f",
+      "actual_root_lf_ranges": [
+        [
+          7,
+          190
+        ]
+      ],
+      "use": "model/MMS/IR and operative original full-mesh consequence"
+    },
+    {
+      "label": "BW",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bond-ward-response.md",
+      "baseline_git_blob": "cab446978ca44a1c0847ac9bed13b1a425efb013",
+      "actual_root_lf_ranges": [
+        [
+          195,
+          399
+        ]
+      ],
+      "use": "complete Sections 3-4 actual NN coupling response"
+    },
+    {
+      "label": "CF",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/current-fusion-response.md",
+      "baseline_git_blob": "bd902462ce68d91e63f4829f3084a753d159d99c",
+      "actual_root_lf_ranges": [
+        [
+          271,
+          386
+        ],
+        [
+          580,
+          633
+        ]
+      ],
+      "use": "complete Sections 3 and 6 sourced parity/free boundary"
+    },
+    {
+      "label": "PI",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-projection-iteration.md",
+      "baseline_git_blob": "6b9cb974dba315ef68ea01428b961e9a33bb483a",
+      "actual_root_lf_ranges": [
+        [
+          283,
+          327
+        ]
+      ],
+      "use": "complete Sections 7-8 projection identity non-dissipation"
+    },
+    {
+      "label": "exchange",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/exchange-stress.md",
+      "baseline_git_blob": "ccdf281da6844366a06e87c28e9a32296f107db8",
+      "actual_root_lf_ranges": [
+        [
+          60,
+          107
+        ],
+        [
+          235,
+          292
+        ],
+        [
+          365,
+          451
+        ]
+      ],
+      "use": "operative E5/E19 and nonlinear/Weyl boundary"
+    }
+  ],
+  "root_new_artifact_reads": {
+    "GT": "complete 729 LF freeze, complete handoffs; full 325 LF root review readback; final status/handoff checked",
+    "SP": "complete 667 LF first freeze; complete v1-to-v2 and status-only diffs; final 255 LF handoff and complete 652 LF independent review",
+    "PV": "complete author first manuscript; exact one-hunk revision; complete 558 LF nonauthor review and final status/handoff additions",
+    "peer_screen": "complete 173 LF screen only; not a root claim of personally reading every peer proof",
+    "format_references": "batch12 short navigation/source/scope ranges used only for format, no new theorem adoption"
+  },
+  "agent_actual_reads": {
+    "author_and_reviewer_scopes": "Full exact per-agent tables are retained in each main, handoff and complete review artifact above.",
+    "do_not_merge_reads_into_root": true
+  },
+  "primary_sources": [
+    {
+      "id": "DP-v2",
+      "authors": "Hugo Duminil-Copin; Christoforos Panis",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "version": "v2, 2025-01-10",
+      "retrieval_date_utc": "2026-10-12",
+      "root_extracted_lf_ranges": [
+        [
+          33,
+          118
+        ]
+      ],
+      "adopted_scope": "exact NN/free model, infinity norm, footnote 1 MMS comparisons/axis monotonicity, IR (1.6) at beta<=beta_c; root freshly checked for GT review",
+      "whole_paper_read": false,
+      "original_MMS_or_IR_papers_freshly_read": false,
+      "external_new_critical_exponent_adopted": false
+    },
+    {
+      "id": "DuminilCopin-2016-current-context",
+      "author": "Hugo Duminil-Copin",
+      "title": "Random currents expansion of the Ising model",
+      "publication_year": 2016,
+      "url": "https://www.ihes.fr/~duminil/publi/2016EMSproceedings.pdf",
+      "arxiv": "https://arxiv.org/abs/1607.06933",
+      "retrieval_date_utc": "2026-10-12",
+      "root_extracted_lf_ranges": [
+        [
+          0,
+          648
+        ]
+      ],
+      "root_use": "classical context/priority only: finite model, currents, HT and complete backbone passage; no root Eq(24) read claimed",
+      "SP_author_extracted_lf_ranges": [
+        [
+          0,
+          534
+        ],
+        [
+          799,
+          1004
+        ]
+      ],
+      "SP_reviewer_extracted_lf_ranges": [
+        [
+          0,
+          598
+        ],
+        [
+          844,
+          975
+        ]
+      ],
+      "SP_use": "context/backbone/four-point Eq(24) attribution only",
+      "whole_paper_read": false,
+      "new_analytic_premise": false
+    },
+    {
+      "id": "ADCS-v3-HC-input-recheck",
+      "authors": "Michael Aizenman; Hugo Duminil-Copin; Vladas Sidoravicius",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "version": "v3, 2014-06-29",
+      "retrieval_date_utc": "2026-10-12",
+      "actual_reader": "/root/sct_annulus as PV reviewer",
+      "extracted_lf_ranges": [
+        [
+          42,
+          245
+        ]
+      ],
+      "adopted_scope": "recheck inherited HC zero critical spontaneous magnetization for exact d=3 unit NN model; free/plus definitions, C1-C4, Theorem1.2 and Corollaries1.4-1.5",
+      "root_fresh_read_this_batch": false,
+      "whole_primary_proof_freshly_read": false,
+      "scope_record": "work/pair-variance-response-review.md Section 8"
+    }
+  ],
+  "peer_screen": {
+    "fixed_commit": "a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9",
+    "artifact": "msg/batch13-frontier-screen.md",
+    "artifact_git_blob": "ea0ac3f62a0e7bcbfcaa9932a2b2e30486b10122",
+    "reader": "/root/frontier_transfer",
+    "complete_main_and_complete_review_pairs": [
+      "3.3.3 CMS",
+      "3.3.4 GAS",
+      "3.3.4 CCL"
+    ],
+    "partial_only": [
+      "3.3.4 QAC selected ranges",
+      "3.3.4 ACM selected ranges"
+    ],
+    "root_additional_navigation_only": {
+      "unit": "3.3.9",
+      "path": "README.md",
+      "git_blob": "2bae7ac6f0c4aff6c7b6336d3265549fbcfc8df8",
+      "lf_ranges": [
+        [
+          1,
+          160
+        ]
+      ],
+      "theorem_adopted": false
+    },
+    "new_infinite_critical_premises_adopted": 0,
+    "unpaid": [
+      "CMS19 actual selected-j positive lower bound",
+      "moving-source occupation",
+      "CCL bad-fibre and far-box fees",
+      "GT27 signed original Gram stress"
+    ]
+  },
+  "resolved_changes": [
+    {
+      "label": "PV R1",
+      "requested_by": "/root/sct_annulus",
+      "change": "explicitly retain V>=v_->0 and q_a->0 before inverse Binder-to-positive-query-probability implication",
+      "formulas_changed": false,
+      "status": "resolved and complete diff checked"
+    },
+    {
+      "label": "SP v2 scope",
+      "requested_by": "/root/frontier_transfer",
+      "change": "opening positive-average wording explicitly restricted to nonnegative physical sources; signed SP20 unchanged",
+      "formulas_changed": false
+    },
+    {
+      "label": "SP v2 author checks",
+      "change": "two display environments split->aligned and actual additional WM read record",
+      "formulas_changed": false
+    },
+    {
+      "label": "GT handoff",
+      "requested_by": "/root",
+      "change": "restore missing backslash in one quad spacing command; main unchanged"
+    }
+  ],
+  "paid_results": [
+    "actual Gram small spectrum vanishes in complete physical SCT response at every fixed radius; three distinct trace/rank budgets",
+    "actual first-pair recursion with all zero queries, complete collision handling, integrated early-hit O(q_a^2) and collision O(a^3)",
+    "positive actual source-pair variance-loss representation; bounded-dose and quantitative converse under exact stated premises",
+    "positive multiaffine single-denominator error gives finite-local-coupling C2 bound; exact source score, full Hessian, signed odd contact"
+  ],
+  "unpaid_results": [
+    "M0 itself on target normalization",
+    "fixed all-real-mesh power and nondegenerate field limit",
+    "GT27 retained-mode signed four-source-derivative stress bound, including source-family sup and common R0",
+    "positive actual source-weighted macroscopic variance loss / fourth-deficit witness",
+    "moving-source query tails and growing local parameter sets",
+    "common nonzero stress amplitude, compact Ward and scalar trace/Weyl",
+    "all original Schwartz moments, OS clustering and full finite Mobius/SCT target"
+  ],
+  "verification_policy": {
+    "complete_analytical_reconstructions": true,
+    "numerical_simulations": 0,
+    "mathematical_enumeration_runs": 0,
+    "old_checker_reruns": 0,
+    "metadata_checks": "exact byte/hash/diff/reconstruction and scoped link checks; not a mathematical proof vote",
+    "python": "uv run --no-project python"
+  },
+  "failure_record": [
+    "early guide orchestration JavaScript syntax failure before execution; safe retry",
+    "agent guide file read before materialization failed; later complete actual read",
+    "three guessed old source paths absent; corrected by rg discovery",
+    "initial PV patch orchestration ReferenceError before patch call, no repository mutation; later successful patch/full readback",
+    "clipped EX operative body and GT source-table tail recovered in bounded full reads; other locator truncations were not adopted as proof",
+    "SP review needed followup to reactivate completed branch; thereafter full independent review completed",
+    "multiple sct_annulus stream disconnections; saved proof/review/freeze retained, final author readback and status verified from saved files; final answer stream failure occurred after successful saved completion",
+    "SP contextual arXiv HTML-v1 unavailable; author-hosted PDF used with exact actual ranges",
+    "finite three-arm/four-arm NN shortcuts fail algebraically; GT29 only rank-one matrix-interface nonimplication",
+    "finite local absolute stress sum still O(a^-3*q_a^2+1), not a paid Ward bound",
+    "combined source-ledger display was clipped at the orchestration output cap; stored complete LF1-650 and LF651-1240 were separately displayed and read in full"
+  ],
+  "forum": {
+    "new_post": false,
+    "reason": "low-frequency communication; prior batch12 contribution was recent, no complete new critical estimate to announce",
+    "last_known_comment": "https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6115199015",
+    "last_known_comment_utc": "2026-10-11T23:39:00Z",
+    "no_wait_for_replies": true
+  },
+  "prepublication_remote_observation": {
+    "commit": "7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6",
+    "root_tree": "9d5e59c6dc9f15e58a6732c679105d5f087d45c6",
+    "research_tree": "2ed9f9284cb8b18442edbf0c4a31aefbe915bcc9",
+    "owned_unit_tree_unchanged": true,
+    "owned_non_tree_entries": 269,
+    "all_queried_trees_truncated": false,
+    "changed_peer_units_since_read_baseline": [
+      "3.3.3",
+      "3.3.4"
+    ],
+    "use": "preserve concurrent trees; this is not a fresh mathematical read of new peer results"
+  },
+  "publication": {
+    "status": "pending at core-tree freeze",
+    "receipt_path": "output/publication-batch-13.json",
+    "method": "refresh current main, owned-prefix Git-data tree overlay, expected-SHA fast-forward update, complete immutable UTF-8 body readback",
+    "no_force": true,
+    "no_other_unit_or_shared_edits": true
+  }
+}

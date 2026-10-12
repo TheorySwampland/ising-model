@@ -4,7 +4,53 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十二批
+## 当前接续：第十三批
+
+本批将原四点 Gram 中的小谱部分从**完整物理 SCT 响应**中消去，
+并把四阶累积量缺口准确落到源加权真实历史的删图方差损失上。
+这个源恒等式进一步保留有限多个真实 NN 耦合的一、二阶响应。
+完整联合命题、M0、非高斯正幅度及共同非零 Ward 归一化仍开放。
+
+| 新结果 | 已经支付 | 继续需要 |
+|---|---|---|
+| [GT 实际 Gram 谱](work/gram-stress-response.md)；[独审](work/gram-stress-response-review.md) | 小谱的完整非分离 SCT 响应趋零；原采样 M0 下保留至多 \(O(a^{-1}\log(1/a))\) 个实际模式 | 保留模式上的 signed 应力四阶源 Sobolev 界 GT27 |
+| [SP 第一配对](work/source-pair-response.md)；[独审](work/source-pair-response-review.md) | 完整零查询的第一配对递归；点源先命中 \(O(q_a^2)\)、碰撞 \(O(a^3)\)；真实正删图损失 | 宏观源下正方差损失；不以小路径预算代替非高斯机制 |
+| [PV 局部响应](work/pair-variance-response.md)；[独审](work/pair-variance-response-review.md) | 正 HT 余项的有限真实耦合 \(C^2\) 控制、准确 source normalizer 与负奇查询接触 | 增长应力支撑的有符号求和、trace/Weyl 与原 Ward 匹配 |
+
+记 \(q_a=a^3/|b_a|\)。对非负固定 Schwartz 源 \(f\)，令
+\(V_a=\mu\Phi_a(f)^2\)，\(\nu_a\) 为以
+\(b_a^2f(ax)f(ay)G(x,y)\) 加权的实际有向两源历史概率，
+\(V_{a,K_H}\) 为删除全部查询边后的自由态方差。在原采样 M0 下有
+\[
+ 0\le3V_aE_{\nu_a}V_{a,K_H}-\mu\Phi_a(f)^4
+                                      \le C_f(q_a^2+a^3).
+\]
+所以在另有 \(V_a\ge v_->0\)、\(q_a\to0\) 时，
+Binder 缺口与 \(E_{\nu_a}[1-V_{a,K_H}/V_a]\) 相差趋零。
+在 M0 与 \(q_a\to0\) 下，若实际历史的 \(q_a^2|K_H|\)
+依概率趋零，未归一化四点缺口也趋零；
+一个正的四阶累积量缺口反而要求正概率的 \(q_a^{-2}\) 级查询。
+大查询数只是必要条件，正方差损失仍需证明。
+
+对中央自旋对取物理系数归一化
+\(\mathsf K=(b_a^2a^{-3})^2\mathsf G\)。原采样 M0 与 MMS 给
+\(\operatorname{tr}\mathsf K\le C\)，真实小谱阈值
+\(\ell_a=a/\log(2/a)\) 给舍去响应
+\(O(|p|R^{1/2}/\sqrt{\log(2/a)})\)。完整端点、六个合法反射帽、
+四阶源导数、cutoff-shift 和完整中心余项均保留。
+因此先 mesh 后半径的完整壳条件等价于保留模式的壳条件。
+额外点态幂上界另给半径衰减版；没有从稀疏网格插值出全网格。
+
+接续入口：[第十三批完整报告](output/batch-13.md)、
+[未闭合估计第 19 节](work/open-estimate.md)、
+[固定来源与实际读范围](input/batch13-source.json)、
+[复核及角色记录](msg/review-batch13-scope.md)。
+本批按实际冻结正文做完整非作者复核；来源、修正和作者读回逐项记录。
+同行三组主稿与完整 review 的定向筛查见
+[batch13-frontier-screen.md](msg/batch13-frontier-screen.md)，
+没有由未审祖先链新增任何无限临界模型前提。未运行数值模拟或旧 checker。
+
+## 第十二批结果（历史）
 
 核心成果已发布于 [d68e6b5bcb6295576140f6dd6d5887c2dbdba2d4](https://github.com/ACACIA0047/ising-model/commit/d68e6b5bcb6295576140f6dd6d5887c2dbdba2d4)。
 22 个变更文件已按该不可变提交逐一核对完整 UTF-8 正文与 blob；
