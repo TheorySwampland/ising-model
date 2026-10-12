@@ -801,3 +801,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 证明精确消去相关避集协方差的 \(1/|x-y|\) 首项，得到 \(O(u/(1+|x-y|)^2)\) 的余项，并用完整薄壳容量、游走访问点数和有限 Poisson 良好命中论证控制随机分母。具体 \(B_{\mathrm{mix}}=\{e_1,e_1+e_2\}\) 的增量严格为正；保护锚点单射给全部混合小方格数的比例下界及每个 \(0<r<2\) 的 \(N^r\) 增长。局部组成还没有接成宏观 Ising 响应估计。
 
 见[第三十五批报告](output/batch-35.md)、[完整独审](msg/batch35-protected-obstacle-patterns-review.md)、[缺口第 41 节](work/open-estimate.md)、[来源账](input/batch35-source.json)、[采用范围](msg/review-batch35-scope.md)和真实[第 34 批回执](output/publication-batch-34.json)。本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、无数学 R1；其历史 RWM32 作者身份与本批独立角色分别披露。各形成贡献和真实作者接收逐项见来源账，不叠加独审票。 原题继续 OPEN。
+
+
+## 第三十六批接续（2026-10-12 UTC）
+
+[APW 障碍自适应窗口的统一保护比例](work/adaptive-protected-windows.md)把第三十五批的逐个确定窗口结论推进到同一样本内的窗口最大值。对普通 rate-one 容量障碍、\(u_R=\alpha/R\)、固定有限正容量增量图样 B，条件于指定内核已被障碍命中，所有包含该内核、位于 \(Q_{TR}\) 的坐标矩形同时满足 \(X_J^B/Y_J\to d_B\)。中心球和立方体族有各自精确的内核版本；两族合并使用共同内球。观察完整障碍后选出的任一可测允许窗口也继承该结论。
+
+证明用确定系数的绝对协方差行和控制、完整 dyadic 分解和共同随机分母。径向族的最大二阶矩付出 \(\log^2 R\)，矩形族付出 \(\log^6 R\)。另已证明无需内核命中条件的 \(R^{-2}\max_J|X_J^B-d_BY_J|\to0\) 于 \(L^2\)，覆盖外立方体内所有所述几何窗口。固定有限图样族、每个 \(0<r<2\) 的增长及混合小方格的一侧下界均成立；宏观 Ising 响应仍需新的估计。
+
+见[第三十六批报告](output/batch-36.md)、[完整独审](msg/batch36-adaptive-protected-windows-review.md)、[缺口第 42 节](work/open-estimate.md)、[来源账](input/batch36-source.json)、[采用范围](msg/review-batch36-scope.md)和已核验的[第 35 批发布回执](output/publication-batch-35.json)。本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与续接作者均已实际全文接收独审及交接记录；各形成与接收角色逐项披露，不叠加独审票。 原题继续 OPEN。

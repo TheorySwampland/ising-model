@@ -4672,3 +4672,59 @@ Schur 补给 \(f-b=(1-h_B(0))^2/[g(0)-v^TG_B^{-1}v]\)。若 B 包含全部六个
 此批是相关障碍局部组成的概率定理。要控制原全 Gaussian 方差 \(V_R\) 的固定正比例，仍须把这些图样与真实 retained-response 或完整恢复贡献建立估计。UMT34 的 raw matching 下证书已经一致退零，局部图样数量不使该下证书变成响应上界。
 
 本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、无数学 R1；其历史 RWM32 作者身份与本批独立角色分别披露。各形成贡献和真实作者接收逐项见来源账，不叠加独审票。 见[第三十五批报告](../output/batch-35.md)、[完整独审](../msg/batch35-protected-obstacle-patterns-review.md)、[来源账](../input/batch35-source.json)、[采用范围](../msg/review-batch35-scope.md)和真实[第 34 批发布记录](../output/publication-batch-34.json)。原题的固定纯幂、全实网格场与 Schwartz 混合矩、非高斯、完整 OS/clustering 及 Möbius/SCT 继续 OPEN。
+
+
+## 42. 第三十六批：同样本窗口最大值已控制，几何计数到响应仍有缺口
+
+### 42.1 确定系数与几何最大值
+
+[APW 主稿](adaptive-protected-windows.md)保留 POP35 的实际 ordinary rate-one 障碍律、固定有限图样和严格容量增量。取 \(D_x=X_x^B-d(u)Y_x\)、\(Z_x=D_x-ED_x\)、\(u=\alpha/R\)。POP 的精确首项消去使外立方体中的绝对协方差行和有界，从而对于每一组确定系数，
+
+\[
+E\left|\sum_{x\in Q_{TR}}c_xZ_x\right|^2\le K\sum_x c_x^2.
+\tag{42.1}
+\]
+
+系数必须先确定。前缀的 dyadic 层分割与平方和给径向最大二阶矩 \(CR^3\log^2(2+R)\)；每个坐标区间拆成至多 \(2(m+1)\) 个 dyadic 块，三维分块与逐层分割给所有坐标矩形最大二阶矩 \(CR^3\log^6(2+R)\)。未中心化均值的最大值为 \(O(R)\)，单独贡献 \(CR^2\)。
+
+### 42.2 共同内核和障碍观察后的选择
+
+矩形比例族要求 \(Q_{\delta R}\subseteq J\subseteq Q_{TR}\)，其条件事件为 \(H_R=\{Y_{Q_{\delta R}}>0\}\)。径向立方体使用同一内立方体；径向球使用内球；合并径向两族使用共同内球。上述命中事件有固定正概率下界。取固定 \(3/2<s<2\)，POP 的正小迹估计给内核占据数至少 \((\delta R)^s\) 的高条件概率；它同时控制所有允许窗口的分母。因此
+
+\[
+P\!\left(H_R,\max_J|X_J^B/Y_J-d_B|>h\right)
+\le\beta_R+C\{R^{3-2s}\log^\lambda(2+R)+R^{2-2s}\}\longrightarrow0,
+\tag{42.2}
+\]
+
+其中 \(\beta_R\to0\) 是相应内核正小迹项，未另声称其衰减速率。只要某个全障碍可测选择规则在 \(H_R\) 上取值于允许族，它的坏事件便包含在同一个最大值坏事件中。这里不使用可选停止，也不把确定系数界套到随机系数。原题所需的所有实数尺度均被覆盖；不同 R 间的共同耦合并非本定理的前提。
+
+固定有限多个图样可合并坏事件。每个 \(0<r<2\) 的保护点增长由取 \(\max(r,3/2)<s<2\) 得到。严格正增量的混合图样仍有对每个有限 J 的路径无关单射 \(X_J^{B_{\mathrm{mix}}}\le M(\mathcal O^u\cap J)\)，故这些同时及自适应下界也传给全部混合小方格数。
+
+### 42.3 无命中条件的归一化计数差
+
+对真实相关占据指示量，singleton/pair 避集式给
+
+\[
+\operatorname{Cov}(Y_x,Y_y)
+=e^{-2u/\gamma}\!\left[
+\exp\!\left(\frac{2u g(x-y)}{\gamma[\gamma+g(x-y)]}\right)-1\right]
+\le \frac{Cu}{1+|x-y|}\quad(x\ne y).
+\tag{42.3}
+\]
+
+对角项另用 \(Cu\)，于是 \(E Y_{Q_{TR}}^2\le CR^4\)。结合 \(|d(u)-d_B|\le Cu\)，常系数校正的最大二阶矩仅为 \(CR^2\)。所以对外立方体内全部坐标矩形或正文指定径向族，
+
+\[
+E\!\left[\left(R^{-2}\max_J|X_J^B-d_BY_J|\right)^2\right]
+\le C\{R^{-1}\log^\lambda(2+R)+R^{-2}\}\longrightarrow0.
+\tag{42.4}
+\]
+
+式(42.4)不需要内核命中或窗口包含内核；式(42.2)的比例和增长范围仍保留内核条件。此处没有任意子集最大值、总变差比较、增长图样族、跨尺度几乎处处事件或计数测度极限分布。
+
+### 42.4 对原问题的作用和未付接口
+
+现在允许观察实际相关障碍后选择上述几何窗口，而保护比例与计数下界仍能同时保留。这提供了处理随机几何选择的可用估计。它本身没有控制真实 retained covariance loss、原全 Gaussian 方差的正比例响应或 native 幅度；UMT34 中 raw matching 下证书退零也没有因此变成响应上界。
+
+本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与续接作者均已实际全文接收独审及交接记录；各形成与接收角色逐项披露，不叠加独审票。 见[第三十六批报告](../output/batch-36.md)、[完整独审](../msg/batch36-adaptive-protected-windows-review.md)、[来源账](../input/batch36-source.json)、[采用范围](../msg/review-batch36-scope.md)与[第 35 批发布回执](../output/publication-batch-35.json)。原题的固定纯幂、全实网格场与 Schwartz 混合矩、非高斯、完整 OS/clustering 和 Möbius/SCT 继续 OPEN。

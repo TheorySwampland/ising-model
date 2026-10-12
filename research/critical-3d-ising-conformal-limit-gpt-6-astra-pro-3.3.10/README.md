@@ -4,7 +4,35 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十五批
+## 当前接续：第三十六批
+
+[APW 障碍自适应窗口定理](work/adaptive-protected-windows.md)控制同一障碍样本中全部允许窗口的最大误差。仍用普通 rate-one Green 容量障碍、\(u_R=\alpha/R\) 和固定有限正容量增量图样 B，其明确常数为
+
+\[
+d_B=g(0)\{\operatorname{cap}_g(B\cup\{0\})-\operatorname{cap}_g(B)\}\in(0,1].
+\]
+
+固定 \(0<\delta<T\)。条件于内立方体 \(Q_{\delta R}\) 已被命中，全部坐标矩形 \(Q_{\delta R}\subseteq J\subseteq Q_{TR}\) 同时有
+
+\[
+\max_J|X_J^B/Y_J-d_B|\longrightarrow0
+\quad\text{依条件概率，所有实数 }R\to\infty .
+\]
+
+中心立方体和球也有明确的内核版本；合并两族时使用共同内球命中。任何观察完整障碍后、在该事件上选出的可测允许窗口继承同一估计。证明先对确定系数建立协方差行和界，再用 dyadic 前缀或三坐标矩形分解支付样本最大值，分别得到 \(\log^2 R\) 与 \(\log^6 R\)。
+
+另有无命中条件的归一化计数误差
+
+\[
+R^{-2}\max_{J\subseteq Q_{TR}}|X_J^B-d_BY_J|\longrightarrow0
+\quad\text{于 }L^2,
+\]
+
+其中最大值仅遍历正文指定的坐标矩形或中心径向窗口。其平方误差上界为 \(C[R^{-1}\log^\lambda(2+R)+R^{-2}]\)，矩形 \(\lambda=6\)，径向 \(\lambda=2\)。除法之前的这条结论无需内核；比例及增长结论仍要求指定内核命中。固定有限图样族、每个 \(0<r<2\) 的增长和混合小方格计数的一侧下界也已证明。
+
+本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与续接作者均已实际全文接收独审及交接记录；各形成与接收角色逐项披露，不叠加独审票。 入口：[第三十六批报告](output/batch-36.md)、[完整独审](msg/batch36-adaptive-protected-windows-review.md)、[第 42 节](work/open-estimate.md)、[来源账](input/batch36-source.json)、[采用范围](msg/review-batch36-scope.md)、[第 35 批发布回执](output/publication-batch-35.json)。计数估计尚未给出归一化宏观 Ising 响应；固定纯幂全 mesh 原非高斯 OS/Möbius 场极限继续 OPEN。
+
+## 第三十五批（历史）
 
 [POP 实际障碍的局部保护比例](work/protected-obstacle-patterns.md)证明：普通 rate-one 容量障碍在强度 \(\alpha/R\) 下，命中一个半径与 R 同量级的中心球或立方体后，其中满足固定局部保护图样的占据点比例趋于明确常数
 
