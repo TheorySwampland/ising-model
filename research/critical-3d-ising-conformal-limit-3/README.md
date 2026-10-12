@@ -2,7 +2,14 @@
 
 研究对象是 [ENTRY](ENTRY.md) 和 [固定题面](input/problem.md) 指定的完整联合命题。**命题仍未证明，也未被严格否定；研究目标保持不变。**
 
-2026-10-12 第十二批得到真正自由半空间的无条件上界 \(\chi_\partial(N)=o(N)\)，并将前批的热质量结论加强到整个 susceptibility 加权谱、端点概率和全部正阶矩相关长度。准确删域律下的非恒定磁似然也已有直接控制。**本批仍未判定 \(A_c\) 的符号，也未解决完整联合命题。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+2026-10-12 第十三批将自由半空间的像比较加强为对所有有符号源成立的矩阵不等式，并把自由 Gaussian tangent 写成 Dirichlet 场加一个独立的局部平方可积修正。实际弱界面稳定窗口、自适应外环与完整探针律也得到进一步控制。**修正尚未证明消失，\(A_c\) 的符号与完整联合命题仍未解决。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+
+* [自由体修正](work/boundary-bulk-response.md)：有符号像比较的余项等于非负的原界面响应积分；正振幅分支的每个自由 Gaussian tangent 都是 Dirichlet 场加独立 \(L^2_{\mathrm{loc}}\) Gaussian 修正。原平面预测子的紧 patch 翻转能量也趋零；内部调和性仍未证明。
+* [实际弱界面传播](work/free-boundary-propagation.md)：立方体在 \(g_N\sqrt{N\chi_\partial(CN)}\to0\)、反射半空间在 \(g_N\chi_\partial(CN)\to0\) 时保留原自由体磁实验，包含准确 normalizer 与参数无关的双向重建。窗口允许 \(Ng_N\to\infty\)，尚未达到固定原耦合。
+* [自适应外环](work/native-adaptive-loop.md)：隐藏方格给出准确的独立超边表示；增长代数的完整可能探索域仍受原容量和质量上界控制。删去该域后，正确归一化的完整 augmented 探针律也以显式 TV 误差逼近原律；宏观几何下界仍缺失。
+* [低频能量障碍](work/low-frequency-energy.md)：原临界态中存在对任意固定带噪体记录不可见的非退化慢偶模，说明已有低频与腔体估计不足以控制特定能量。局部偶插入的非二次响应准确化为一个尚未支付的加权曲率及回归代价。
+
+第十二批的自由表面、热尺度与删域响应：
 
 * [实际自由边界](work/deletion-weighted-response.md)：通过两独立自由半空间的弱原键耦合、准确四阶张量传播和方差微分不等式，证明 \(\chi_\partial(N)=o(N)\)，并使自由域边界势平方预算成为 \(o(N)\)。未识别自由域体协方差为 Dirichlet。
 * [删域权重下的源形状](work/conditional-shape-response.md)：完整辅助边界记录的任意 \(p>1\) 阶 Rényi 散度、双向 KL 与 chi-squared 都由实际自由势平方控制；原磁似然在准确删域律下趋于其真实均值，条件协方差也集中。剩余标量仍含未知自由域协方差。
