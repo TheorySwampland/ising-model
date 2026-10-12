@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 121 — actual small-loss tails and finite-amplitude growing heads
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch121 report](output/batch121-report.md) adopts [GT](work/growing-component-small-loss-and-finite-amplitude-hybrid.md) after complete independent review, actual author acceptance and subsequent reviewer verification. The original measure has a quadratic small-loss bound on the strict range \(\eta<RF_0/(eC_R)\), with exact atom and real-scale conventions. It yields truncated inverse bounds and an upper bound on M's actual saturated remainder; D's actual joint cardinality/loss row retains both near and outer costs.
+
+The actual homogeneous response pays a growing endpoint/component head of mass at most \(A\lambda_R^{-1/2}\) before extending amplitude. Remaining restricted inverse and joint expectations are still open. The explicit five-fee GT23 relaxation has a separate optimization obstruction, restricted to that formula and its stated caps; it supplies no corresponding actual-quantity lower bound. [Batch120](https://github.com/ACACIA0047/ising-model/commit/e723ef71713ae8484b56ef911fda5ffdca3ded3a) is published and fully read back. All thirteen peers and shared files remain preserved.
+
 ### Current continuation: batch 120 — response certificates and the actual microscopic obstruction
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch120 report](output/batch120-report.md) adopts the separately reviewed [RV variance-certificate bound](work/dss-root-variance-certificate-finite-energy-floor.md) and [MO actual-response obstruction](work/actual-localized-response-microscopic-obstruction.md). RV's selected upper certificate retains D_chi sqrt(C_R); MO proves that the actual complete response integral and its optimized layer-cake certificate grow at least as sqrt(C_R)/lambda_R >= c sqrt(R), including after fixed finite joint endpoint/component exclusions. Their lower bounds do not imply divergence of the original inverse-loss row.

@@ -2,6 +2,14 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 121 status — original-measure small-loss estimates and a growing head adopted
+
+**Original proposition: OPEN.** The [batch121 report](batch121-report.md) adopts [GT](../work/growing-component-small-loss-and-finite-amplitude-hybrid.md): complete connected geometry, strict-range quadratic small-loss and truncated inverse estimates, the actual M saturated remainder, the D joint row, and a growing finite-amplitude head of mass at most \(A\lambda_R^{-1/2}\). The all-real scale and threshold/root atoms are retained, and all current counts and induced-hole source terms remain in the original law.
+
+The complete 614-LF main has an independent 446-LF final report, an actual 103-LF author acceptance at 17:03:00 UTC and a subsequent 43-LF reviewer verification at 17:09:24 UTC. Root retained whole main/author-ledger reading and now actually read those three complete records, the 317-LF review source ledger and review freeze. The canonical main has only three reversible status/link changes with all 38 displays and inline mathematics unchanged. Root's formation role and bounded source reception provide no additional independent vote.
+
+GT28 obstructs the specified five numerical fees, with only a positive floor after total-mass capping. It does not cover the optional alternative remainder minimum or reverse an upper bound into an actual lower bound. The remaining restricted inverse/joint rows, a scale-uniform susceptibility-mass bound, positive Binder floor, pure-power normalization, unique full-mesh non-Gaussian law and full conformal/OS/clustering/Möbius package remain open. [Batch120](https://github.com/ACACIA0047/ising-model/commit/e723ef71713ae8484b56ef911fda5ffdca3ded3a) is published and fully read back; actual peer advances are preserved by rebuilding on fresh main.
+
 ## Batch 120 status — separate certificate and actual-response obstructions adopted
 
 **Original proposition: OPEN.** The [batch120 report](batch120-report.md) adopts the exact separately reviewed [RV](../work/dss-root-variance-certificate-finite-energy-floor.md) and [MO](../work/actual-localized-response-microscopic-obstruction.md) bodies. RV gives a finite-energy floor for one upper variance certificate; MO proves an actual unweighted-response integral lower bound of order sqrt(C_R)/lambda_R >= c sqrt(R), with the same obstruction for optimized layer cakes and fixed finite joint exclusions. The coefficient of MO's actual diagonal is 1/lambda_R. No inequality is reversed into divergence of J or a lower bound on the actual small-loss event.

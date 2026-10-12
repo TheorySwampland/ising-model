@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 120 — actual response growth and its precise implication
+## Latest research batch: 121 — connected geometry and the remaining response costs
+
+The [batch121 report](output/batch121-report.md) adopts the complete reviewed [GT proof](work/growing-component-small-loss-and-finite-amplitude-hybrid.md). Connected complete-current geometry gives \(r\ge(F_0/C_R)H_R(N)\), an actual quadratic small-loss upper bound and two truncated inverse bounds. Its range is of order \(\rho_R R^{-2}\); the actual \(D_\chi\), temperature, endpoint measure and full Gaussian remain present. Integrating the bound controls the original M saturation term with explicit costs.
+
+At finite homogeneous amplitude, a growing head has vanishing mass while the actual remaining inverse and joint cardinality/loss rows stay explicit. The further GT23 numerical relaxation cannot become small by choosing its two radii; GT28 does not cover other remainder minima or prove actual inverse-row divergence. The [full review and actual reception](work/review-growing-component-small-loss-and-finite-amplitude-hybrid.md) preserve the entire completed chain and source scopes. [Batch120](https://github.com/ACACIA0047/ising-model/commit/e723ef71713ae8484b56ef911fda5ffdca3ded3a) has complete remote readback. The original non-Gaussian conformal-limit target remains OPEN.
+
+## Previous research batch: 120 — actual response growth and its precise implication
 
 The [batch120 report](output/batch120-report.md) adopts [RV](work/dss-root-variance-certificate-finite-energy-floor.md) and [MO](work/actual-localized-response-microscopic-obstruction.md), with separate complete independent reviews and actual author reception. RV concerns a chosen root-variance upper certificate of order D_chi sqrt(C_R). MO retains the actual diagonal of the original endpoint response and proves I_R >= [1-tanh(6beta)]sqrt(C_R)/lambda_R >= c sqrt(R). Amplitude optimization and any fixed finite joint endpoint/component exclusion retain that obstruction.
 
