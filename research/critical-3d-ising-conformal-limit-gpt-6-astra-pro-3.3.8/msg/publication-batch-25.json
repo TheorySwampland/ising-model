@@ -1,0 +1,200 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 25,
+  "verified_utc": "2026-10-12 13:22:50 UTC",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "commit": "d27c89641bc8c32fdef7d98c9413c7489e3cf028",
+  "actual_parent": "9d1170af23bfab7dde9eedc45d29d91cbf337d49",
+  "parent_root_tree": "aec538d1f62f7debbd4f014981c62ba3da639f0d",
+  "root_tree": "f6b23e0d4440668bff005da7b11487617bb085e0",
+  "research_tree": "f75658a8bb280cf8d5532a4cbeff45fd2c14b44c",
+  "own_unit_tree": "538aabf3c7e39ca3f96cfd8cc9ea829c54cfbe82",
+  "previous_mathematical_commit": "6d6ea09d057b3b1418e4d7be1442cea269163f74",
+  "file_count": 7,
+  "total_bytes": 158450,
+  "total_LF": 2047,
+  "files": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "bytes": 59665,
+      "LF": 318,
+      "sha256": "f9c79dabd6721fe72c7a244ce6613f26565dc5a1a9e14c87740d38a42c607445",
+      "git_blob": "b653ac685590d337afececc19c08022193f3c921",
+      "immutable_content_exact": true,
+      "immutable_blob_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-25-source-ledger.json",
+      "mode": "100644",
+      "type": "blob",
+      "bytes": 21662,
+      "LF": 131,
+      "sha256": "37b68704fb3efe4b202d69d6e0dcde8b2aa147ae6bea4c2aa20eda9b605f1a5c",
+      "git_blob": "75b8f8f59a34e0cf9ec360def3dd8673f1c48b6b",
+      "immutable_content_exact": true,
+      "immutable_blob_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-additive-cavity-geometry-batch-25.md",
+      "mode": "100644",
+      "type": "blob",
+      "bytes": 13297,
+      "LF": 185,
+      "sha256": "4dc72337e7fb22b9539e74255a7ab4a071763a63b60581def3e0f792fb1dcca8",
+      "git_blob": "24c14c182f6d9ff828bdbd27da110a6d8dba4adb",
+      "immutable_content_exact": true,
+      "immutable_blob_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-additive-cavity-geometry-batch-25.md",
+      "mode": "100644",
+      "type": "blob",
+      "bytes": 22298,
+      "LF": 392,
+      "sha256": "1f1470f14becaab3f359a0db827e2627ddfb0bdacf24134c21125c9465adaf65",
+      "git_blob": "56045175311f8cc1bf3cf20b37f9de945524f4dc",
+      "immutable_content_exact": true,
+      "immutable_blob_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/publication-batch-24.json",
+      "mode": "100644",
+      "type": "blob",
+      "bytes": 8450,
+      "LF": 184,
+      "sha256": "c518b08c1d3c490e91e893607c253a3b51a601229d5a1e2b5a2d2faf7a540859",
+      "git_blob": "b3f2fd1ab5544999f5b3d3bb096162d4ef29bb9e",
+      "immutable_content_exact": true,
+      "immutable_blob_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-25.md",
+      "mode": "100644",
+      "type": "blob",
+      "bytes": 10828,
+      "LF": 238,
+      "sha256": "3bdc90f3df71a52a4ab39d1a5c6aa90bc2ac65d406099f0ba8893b74c4d9aa3c",
+      "git_blob": "7291aada6e4ec505658f92916bde376203b6489e",
+      "immutable_content_exact": true,
+      "immutable_blob_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/additive-cavity-geometry-batch-25.md",
+      "mode": "100644",
+      "type": "blob",
+      "bytes": 22250,
+      "LF": 599,
+      "sha256": "b3b9709884bedb11fc3a09152834518dca103c7992a16f2f0feb67ac56637770",
+      "git_blob": "d5b1adf4bd529d0ca29f62eaf790f3b7b6737e26",
+      "immutable_content_exact": true,
+      "immutable_blob_exact": true
+    }
+  ],
+  "verification": {
+    "all_immutable_file_contents_exact": true,
+    "all_immutable_git_blobs_exact": true,
+    "actual_parent_diff_exact_manifest": true,
+    "actual_parent_and_root_verified": true,
+    "root_entries_except_research_unchanged": true,
+    "research_entries_except_own_unit_unchanged": true,
+    "other_unit_tree_count": 13,
+    "shared_and_other_unit_content_writes": 0
+  },
+  "concurrent_preservation": {
+    "previous_commit_to_actual_parent_commits": 5,
+    "compare_paths": 98,
+    "compare_cap_reached": false,
+    "own_unit_changed_before_publication": false,
+    "method": "Fresh actual-parent layered trees after each observed race; explicit own-unit payload reapplied unchanged; all outside root/research entries compared to final actual parent."
+  },
+  "prepublication_metadata": {
+    "preparation_invocations": 2,
+    "first_invocation": "Scratch helper had a missing newline between the explicit path list and --emit branch; Python raised SyntaxError before evaluation. Fixed the helper only; no mathematical or frozen source file changed.",
+    "complete_manifest_check_passed": true,
+    "current_own_ledger_bindings_checked": 13,
+    "relative_links_checked": 281,
+    "full_file_whitespace_check": "Complete for every manifest file; listed EOF warnings accepted",
+    "whitespace_warnings": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/README.md",
+        "message": "/workspace/scratch/bf2f3187f707/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/README.md:318: new blank line at EOF.",
+        "disposition": "Accepted final-file EOF whitespace; reviewed mathematical bytes preserved."
+      }
+    ],
+    "mathematical_program_executions": 0,
+    "scope": "Document identities, JSON, control bytes, relative links, explicit paths and complete file whitespace; all Python via uv run."
+  },
+  "publication_attempts": {
+    "create_tree_calls": 3,
+    "create_commit_calls": 3,
+    "update_ref_calls": 3,
+    "force": false,
+    "failed_or_unknown_attempts": [
+      {
+        "attempt": 1,
+        "parent": "774e457522af712e2ed4eb56d7d2cbe8f9341ff6",
+        "tree": "a7ff552384c77d75e397e8cf1bfa21199eec8051",
+        "candidate": "4dc1dbeaa61fdb60c35c27ea5552330bf4e04d1d",
+        "update_ref": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T13:18:49Z. Please include `B3DC:2535B2:A4FFD0:223EAD9:6ACCDE39` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "refreshed_main": "4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab",
+        "readback_result": "Independent ref and branch reads agreed; compare showed candidate diverged from main with one candidate-only commit. No candidate was an ancestor of that refreshed main.",
+        "compare_status": "diverged",
+        "ahead_by": 1,
+        "behind_by": 1,
+        "disposition": "Retained concurrent main; rebuilt the same seven-file payload on its fresh root. Candidate commit remains unreferenced by main."
+      },
+      {
+        "attempt": 2,
+        "parent": "4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab",
+        "tree": "24780ef8cb76093846939116a757f1707f5560b0",
+        "candidate": "66e64d3392382fe8054f6211bd7731d85f83cb59",
+        "update_ref": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T13:21:29Z. Please include `37F4:7CDDD:13FEBB:419A5B:6ACCDED8` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "refreshed_main": "9d1170af23bfab7dde9eedc45d29d91cbf337d49",
+        "readback_result": "Independent ref and branch reads agreed; compare showed candidate diverged from main with one candidate-only commit. No candidate was an ancestor of that refreshed main.",
+        "compare_status": "diverged",
+        "ahead_by": 1,
+        "behind_by": 1,
+        "disposition": "Retained concurrent main; rebuilt the same seven-file payload on its fresh root. Candidate commit remains unreferenced by main."
+      }
+    ],
+    "final_attempt": {
+      "attempt": 3,
+      "parent": "9d1170af23bfab7dde9eedc45d29d91cbf337d49",
+      "tree": "f6b23e0d4440668bff005da7b11487617bb085e0",
+      "commit": "d27c89641bc8c32fdef7d98c9413c7489e3cf028",
+      "expected_sha": "9d1170af23bfab7dde9eedc45d29d91cbf337d49",
+      "update_ref_result": "Direct successful tool response; full immutable readback and outside-tree verification succeeded."
+    },
+    "blind_retry_writes": 0,
+    "rebuilds_after_fresh_state_inspection": 2,
+    "abandoned_candidates": 2
+  },
+  "review_scope": {
+    "mathematical_manuscript": "599 LF AG main fully independently reviewed by b18_report in the complete 392-LF review, PASS mandatory zero; the author read all 392 LF and accepted. Root received the complete main and later the entire review, without a second AG vote.",
+    "formation": "Root read the original 139-LF formation and the appended 140-185 acceptance segment; no second full 185-LF read is claimed.",
+    "report_and_ledger": "Root fully read report 238 LF and final source ledger 131 LF, then verified their frozen identities. The historical 139-LF formation binding is distinct from the final file.",
+    "source_scope": "Actual reader-specific prior/new ranges and equal peer status are retained in the frozen review and source ledger.",
+    "subsequent_batches": "B26 and later local candidates excluded from this payload and from AG premises."
+  },
+  "forum": {
+    "new_post_for_this_batch": false,
+    "most_recent_post": "https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6124756264",
+    "most_recent_scope": "Combined published B18-B23 update, already recorded in B24."
+  },
+  "plugin_state": {
+    "B25_access": "Two update_ref calls returned GraphQL UNKNOWN errors while independently refreshed main had advanced concurrently. Their candidate ancestry was checked before rebuilding. Third expected-head update and complete immutable verification succeeded.",
+    "cache_clear_performed": false,
+    "capability_boundary": "The available GitHub tool registry was searched for cache-clear/reset/invalidate/refresh/reconnect capabilities; no such operation was exposed. Fresh ref, branch, commit, compare and layered tree reads were used to refresh actual remote state; no reset is claimed."
+  },
+  "original_problem_status": "OPEN",
+  "receipt_storage": "Created after verified B25 publication; intended for B26, not contained in B25 itself."
+}

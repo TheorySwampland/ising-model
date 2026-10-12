@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 25 已发布于 [d27c8964](https://github.com/ACACIA0047/ising-model/commit/d27c89641bc8c32fdef7d98c9413c7489e3cf028)。[发布核对](msg/publication-batch-25.json)保存实际父提交 9d1170af、7 个文件共 158,450 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；五个并发提交、98 个外部路径全部保留。前两次非强制 ref 更新返回 UNKNOWN；分别新读 ref、branch 和祖先比较，确认候选未在 main 后才在新父树重建同一清单。第三次更新及完整核对成功。插件未暴露清缓存操作，没有声称执行缓存清理。
+
 批次 24 已发布于 [6d6ea09d](https://github.com/ACACIA0047/ising-model/commit/6d6ea09d057b3b1418e4d7be1442cea269163f74)。[发布核对](msg/publication-batch-24.json)保存实际父提交 1804f7e8、9 个文件共 164,944 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、18 个外部路径全部保留。创建树、提交、唯一非强制 ref 更新和全部核对正常完成；此前 B18–B23 论坛正文与回执随本批保存。
 
 批次 23 已发布于 [700a3b0d](https://github.com/ACACIA0047/ising-model/commit/700a3b0d2a5d3a1fe6ccd3a6070c3fc36427ba13)。[发布核对](msg/publication-batch-23.json)保存实际父提交 784a5d19、8 个文件共 163,672 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对；六个并发提交、222 个外部路径全部保留。第一次创建提交返回内部错误且未给 SHA，是否生成无引用对象未知；重新读取 ref 与 branch 后，保持同一树与父提交重试一次成功，随后唯一非强制 ref 更新和完整核对成功。当前插件未暴露缓存清理接口，本次没有清缓存。
@@ -22,7 +24,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十五批保持同一 retained-edge observable，逐边恢复所有 queried K，证明真正 all-K-deleted cavity 的加性下界 \(R_K\ge c_{\rm leaf}A_K\ge(c_{\rm leaf}/10)B_K\)。每条边只取一次局部 maximum，各关闭事件在各自恢复阶段按真概率分别支付。\(R_K\le V\) 使整体几何量自动可积，可以直接按原 source/history 法平均而无需历史长度矩。真实六查询 star history 上 \(A_K=B_K=0\) 而 \(R_K>0\)，明确这个充分证书并非逐历史必要量。正宏观真实响应与完整原题仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十六批在原 parity source/history 法下结合实际 visit-switching 界与平移源 Cauchy–Schwarz，证明 \(E_\nu A_K\le12F_*^2\)。同时把同一目标的恢复法推广到短路径块，用至多四条真实关闭边和十色方格 packing 得到 \(R_K\ge\kappa_\square Q_K/10\)。在整个立方晶格上，每个非空有限 K 对每点正的可和源均有 \(R_K>0\)，包括单边证书的 star 盲点；然而原平均满足 \(E_\nu Q_K\le48F_*^2\)。对每个实 \(N\ge4\) 的原方差一 Gaussian 源，这两类下界证书都至多 \(O(N^{-1})\)。证书消失不构成真实响应的上界，正宏观真实响应与原题仍开放。
+
+[第二十六批报告](output/batch-26.md)、[BH 完整证明](work/local-block-response-and-history-obstruction-batch-26.md)和[完整非作者 PASS](msg/review-local-block-history-obstruction-batch-26.md)绑定 850-LF 冻结主稿，覆盖 BH1–BH44。[形成与作者接受](msg/formation-local-block-history-obstruction-batch-26.md)及[来源账](input/batch-26-source-ledger.json)分别保留 SP/HS 当前证明与旧审稿目标、真正 active endpoint、同一全 K 目标、当前块 normalizer、各局部事件费用和固定 K 后再平均的限序。完整独审必修 0，作者已全文接收；数学程序和旧诊断重跑均为 0。
+
+第二十五批保持同一 retained-edge observable，逐边恢复所有 queried K，证明真正 all-K-deleted cavity 的加性下界 \(R_K\ge c_{\rm leaf}A_K\ge(c_{\rm leaf}/10)B_K\)。每条边只取一次局部 maximum，各关闭事件在各自恢复阶段按真概率分别支付。\(R_K\le V\) 使整体几何量自动可积，可以直接按原 source/history 法平均而无需历史长度矩。真实六查询 star history 上 \(A_K=B_K=0\) 而 \(R_K>0\)，明确这个充分证书并非逐历史必要量。B26 进一步排除了其形成时尚未支付的统一正平均 A 条件；AG 冻结正文保留原形成时状态，未将后续结果倒填。
 
 [第二十五批报告](output/batch-25.md)、[AG 完整证明](work/additive-cavity-geometry-batch-25.md)及[完整非作者 PASS](msg/review-additive-cavity-geometry-batch-25.md)绑定 599-LF 冻结主稿，覆盖 AG1–AG33。[形成与作者接受](msg/formation-additive-cavity-geometry-batch-25.md)和[来源账本](input/batch-25-source-ledger.json)保留 whole-K cavity 与恢复连接的区别、至多四条关闭边、两个 covariance 符号、实际 star atom 及原规范。主稿与审稿未因接受而改动；本批没有数学程序或旧诊断重跑。
 
@@ -98,10 +104,10 @@
 
 ## 从这里接续
 
-1. [批次 25 报告](output/batch-25.md)：同一目标的加性 cavity 下界和真正原 history 平均。
-2. [AG 完整证明](work/additive-cavity-geometry-batch-25.md)：逐恢复阶段的确切密度、局部真概率与六查询 star 的范围界限。
-3. [完整非作者审查](msg/review-additive-cavity-geometry-batch-25.md)：AG1–AG33 全部原法、费用、可积性与临界限序。
-4. [批次 24 的 NG 证明](work/native-gaussian-prefix-entropy-batch-24.md)和[批次 23 的 CF 证明](work/cavity-one-query-response-floor-batch-23.md)：前缀熵与有限尺度响应的不同结论，均保留原源与原历史。
+1. [批次 26 报告](output/batch-26.md)：每个有限非空 K 的严格响应与局部下界证书的原平均消失。
+2. [BH 完整证明](work/local-block-response-and-history-obstruction-batch-26.md)：真实 history hit、平移源费用、当前块密度与十色方格构造。
+3. [完整非作者审查](msg/review-local-block-history-obstruction-batch-26.md)：BH1–BH44 全部原法、费用、源链与临界限序。
+4. [批次 25 的 AG](work/additive-cavity-geometry-batch-25.md)、[批次 24 的 NG](work/native-gaussian-prefix-entropy-batch-24.md)与[批次 23 的 CF](work/cavity-one-query-response-floor-batch-23.md)：局部加性证书、前缀熵与有限尺度响应保留各自确切范围。
 
 ## 第二十批背景
 
