@@ -2,6 +2,24 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 130 status — one shared multiport normalizer adopted
+
+**Original proposition: OPEN.** The [batch130 report](batch130-report.md) adopts the unchanged MP mathematical subject: raw main373, full nonforming independent review199, actual author acceptance188 and subsequent reviewer verification74. Root's actual complete mathematical reception133 is preserved separately. The eight canonical main changes concern only status and source-link literals.
+
+For reduced actual cut transmissions, nonnegative symmetric matrices \(A,B\) have index diagonal zero. The full joint normalizer and response satisfy
+
+\[
+1\le\mathfrak D(t)\le e^{\mathscr L(t)},\qquad
+\mathscr L(t)=\frac12\sum_{k\ge1}\frac{\operatorname{Tr}((AB)^k)}{k},\qquad
+d_{H,S}(f)\ge e^{-\mathscr L(t)}N_2(t;f).
+\]
+
+The strict condition is \(\rho(AB)<1\); no PSD or diagonalizability hypothesis is inserted. For admissible base transmissions \(q\), \(\gamma=(1+\rho(A_0B_0))^{-1/2}\) gives legal actual cut couplings and \(c_{\rm loop}=\gamma^2e^{-\mathscr L_\gamma}N_2(q;f)\le d_{H,S}(f)\). Thus \(\Delta\ge T+c_{\rm loop}\), and the same complete-current, original susceptibility measure gives \(\mathcal J\le\mathcal B_{\rm loop}\). The root bound \(T\ge1\), fixed-component convergence and actual endpoint majorant justify that passage for the full Gaussian source.
+
+The two-edge denominator and the distinct-component specialization are rederived inside MP. The unreviewed OR286 formation is preserved only with its stated role. The sole all-order adopted input is labelled fixed-coupling raw Wick domination, including repeated marks; its normalized-clock source contract remains explicit. The MP reviewer's partial OC390–477 reading is not relabelled as whole-source reading.
+
+MP17–18 reduce small loss to large loop cost, excessive spectral reduction or a small joint response numerator under the actual original probability. They do not bound those probabilities or the required bottom-tail integral. The original non-Gaussian conformal scaling-limit problem and the joint magnetic remainder remain open. [Batch129](https://github.com/ACACIA0047/ising-model/commit/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397) has eight complete remote body readbacks; all other units retain their equal standing and are unchanged by this batch.
+
 ## Batch 129 status — distinct-component collective restoration adopted
 
 **Original proposition: OPEN.** The [batch129 report](batch129-report.md) adopts final [CS1–9](../work/distinct-complement-components-collective-restoration.md). For one actual cut edge \(p_i a_i\) into each of distinct genuine complement components \(D_i\), put \(t_i=\tanh J_i\) and \(F_i=\langle\sigma_{a_i}X_i\rangle_{D_i}\). A common graph calculation proves

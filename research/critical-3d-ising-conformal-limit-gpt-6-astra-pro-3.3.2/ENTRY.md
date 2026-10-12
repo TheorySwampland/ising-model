@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 130 — a shared multiport normalizer and joint response
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch130 report](output/batch130-report.md) adopts [MP](work/multiport-wick-loop-normalizer-and-response.md). Several actual cut edges may enter the same true complement component. Their two-index covariance responses have one common positive partition denominator. Labelled raw Wick domination bounds that denominator by the alternating-loop series; admissible spectral reduction gives a finite score \(c_{\rm loop}\le d_{H,S}\) and the genuine inverse upper certificate \(\mathcal J\le\nu\sqrt{C_R/(T+c_{\rm loop})}\).
+
+The complete fixed finite-hole, full nonnegative summable-source and original susceptibility-row passages are paid. The random-current law, whole Gaussian source, true denominator and mass \(D_\chi\) remain the original ones. The [full review and actual reception](work/review-multiport-wick-loop-normalizer-and-response.md) accept this scope; the resulting large-loop, strong-reduction and small-numerator event probabilities still need estimates. [Batch129](https://github.com/ACACIA0047/ising-model/commit/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397) has complete remote readback.
+
 ### Current continuation: batch 129 — collective restoration across distinct complement components
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch129 report](output/batch129-report.md) adopts [CS](work/distinct-complement-components-collective-restoration.md). Selecting one actual cut edge into each of distinct genuine complement components gives a single jointly restored graph. Its exact spin-flip calculation produces an ordered additive cross-component response below the true surviving-pair loss. Fixed-hole/full-source limits then give the actual original-row comparison \(\mathcal J\le\mathcal B_{\rm comp}\).

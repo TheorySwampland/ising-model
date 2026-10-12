@@ -2,6 +2,12 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
+## Latest research batch: 130 — joint multiport response with the true normalizer
+
+The [batch130 report](output/batch130-report.md) adopts the fully reviewed [MP manuscript](work/multiport-wick-loop-normalizer-and-response.md). For distinct actual cut-edge indices, including repeated physical endpoints, all internal Ising couplings are retained. The exact complement density is \(M_t/\mathfrak D(t)\); the jointly retained covariance numerator is divided by the same \(\mathfrak D(t)\). Alternating cycles from two labelled Wick matchings give \(\mathfrak D(t)\le\exp\{\frac12\sum_{k\ge1}\operatorname{Tr}((AB)^k)/k\}\) in the strict spectral range. Index diagonal zero, nonnegative entries and repeated endpoints are all handled without assuming that the matrices are positive semidefinite.
+
+Spectral reduction of genuine comparison couplings makes the bound applicable to every finite cut list. The full infinite-volume fixed-hole passage and original current-row upper certificate are included. The [complete independent review, actual author acceptance and subsequent verification](work/review-multiport-wick-loop-normalizer-and-response.md) are preserved as unedited originals. A scale-adequate lower-tail estimate for the joint response remains unproved; no uniform inverse row, Binder margin or conformal-limit solution follows yet. The previously accepted field-law-to-Schwartz-moment implication remains available.
+
 ## Latest research batch: 129 — a valid additive response across distinct complement components
 
 The [batch129 report](output/batch129-report.md) adopts the final reviewed [CS construction](work/distinct-complement-components-collective-restoration.md). One cut edge is restored into each of distinct true complement components while every internal coupling is retained. Evaluating this one graph preserves the S marginal and each block marginal, and gives an ordered cross-component response sum. Restoring the remaining cut couplings by GKS makes that sum a lower bound on the actual surviving-pair loss. Stabilization of the genuine component partition, full summable-source moments and the exact complete-current passage pay the original inverse-row comparison at fixed parameters.
