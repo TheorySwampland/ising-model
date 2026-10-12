@@ -1,0 +1,584 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "021",
+  "date_utc": "2026-10-12",
+  "assembly_state": "Three complete mathematical reviews and actual author acceptances completed. Final assembly scope is a separate record; remote publication is not pre-recorded.",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "published_batch020_commit": "cfca31fec54b809cc01e42a511132955586356fa",
+    "owned_tree": "f5acb59e6b36f01760624026937e8068264bb2ca",
+    "owned_existing_blobs": 404,
+    "recursive_response_truncated": false,
+    "reading_pin_is_not_future_publication_parent": true
+  },
+  "original_target": {
+    "source": "input/problem.md",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "scope": "One fixed c>0 and Delta in (1/2,1); all positive real meshes; common S-prime law and all real Schwartz mixed moments; non-Gaussian smear; full scalar OS including clustering; smooth separated kernels; normalized Riesz covariance; every finite-image Mobius including SCT."
+  },
+  "new_proofs": [
+    {
+      "key": "FQE",
+      "body": {
+        "path": "work/folded-quadratic-energy-interface.md",
+        "bytes": 28985,
+        "lines": 389,
+        "git_blob": "fe2b452b22fb0021a2004a1072827e9e00377ae7",
+        "sha256": "1110c49f8c880b9f4d34d35cadb10df50d60ebe681788d66273e396393a0ca45"
+      },
+      "author": "audit_response",
+      "mathematical_contributors": [
+        "root",
+        "audit_response"
+      ],
+      "review": {
+        "path": "work/review-folded-quadratic-energy-interface.md",
+        "bytes": 22032,
+        "lines": 275,
+        "git_blob": "db52f809a48019c5e8adcb8312aaa855fea4db16",
+        "sha256": "1b002211505becb78fc1743e70c8848e6a84025f1370abe94b452ce8300f9baf"
+      },
+      "independent_reviewer": "peer032",
+      "verdict": "PASS; no required mathematical changes",
+      "reviewed_handoff": {
+        "path": "msg/folded-quadratic-energy-interface.md",
+        "bytes": 8049,
+        "lines": 58,
+        "git_blob": "0b4d2709fe69a291d707c5992e60c11263673f3b",
+        "sha256": "89ee75748e51f7de79e0da6d2580127264cf0d97a9f6e4a7489c823a1c08f0a9"
+      },
+      "acceptance": {
+        "path": "msg/folded-quadratic-energy-interface.md",
+        "bytes": 11120,
+        "lines": 76,
+        "git_blob": "ec8eaa18572940352f92a617a40729b26cc76d6c",
+        "sha256": "c1957296a3402166ad8b8f14121a8f2ebf1cb072a9da32c27b7551f86872221a"
+      },
+      "review_scope": "All nine author sections, FQE1-37 and every unnumbered proof, complete pre-review handoff. Eleven-section nonblind/noncontributor review. Reviewer had finished its separate CWR formation before first opening FQE.",
+      "author_actual_acceptance": "Review275LF actually read1-105,106-200,201-275; clock after reading2026-10-12 16:17:03UTC. Entire PASS and scope accepted without reservation. Added59-76 actually read back. Pre58LF exactly preserved; main/review unchanged at16:17:51UTC.",
+      "reviewer_acceptance_read": "peer032 actually read59-76 and checked final76LF identity; confirmed no enlarged theorem or review scope.",
+      "root_read": {
+        "main": "fe2b452b22fb0021a2004a1072827e9e00377ae7",
+        "mainRanges": [
+          [
+            1,
+            195
+          ],
+          [
+            196,
+            389
+          ]
+        ],
+        "handoff": "0b4d2709fe69a291d707c5992e60c11263673f3b",
+        "handoffRanges": [
+          [
+            1,
+            58
+          ]
+        ],
+        "readCompleteObserved": "2026-10-12 15:57:50 UTC",
+        "review": {
+          "path": "work/review-folded-quadratic-energy-interface.md",
+          "blob": "db52f809a48019c5e8adcb8312aaa855fea4db16",
+          "bytes": 22032,
+          "lf": 275,
+          "sha256": "1b002211505becb78fc1743e70c8848e6a84025f1370abe94b452ce8300f9baf",
+          "ranges": [
+            [
+              1,
+              140
+            ],
+            [
+              141,
+              275
+            ]
+          ],
+          "clockAfterRead": "2026-10-12 16:12:02 UTC"
+        },
+        "acceptanceRead": {
+          "ranges": [
+            [
+              59,
+              76
+            ]
+          ],
+          "clockAfterRead": "2026-10-12 16:18:42 UTC",
+          "fullHandoffCovered": [
+            [
+              1,
+              58
+            ],
+            [
+              59,
+              76
+            ]
+          ]
+        }
+      },
+      "new_result": "Any common finite unrestricted real folded bilinear domination constant forces original signed quadratic variance control and, by a separate original finite-torus gradient infrared bound, finite original critical energy susceptibility. Exact independent-block-limit criterion and improved two-site constant obstruction.",
+      "assumptions": "Original model and already proved critical plus-magnetization limit; energy conclusion conditional on U(C). No H2, E_Delta, Gaussian branch, expected energy exponent or prior energy susceptibility theorem.",
+      "not_proved": [
+        "U(C) for any finite C",
+        "failure for every finite C",
+        "finite or infinite C_far",
+        "finite or infinite original critical energy susceptibility",
+        "converse from energy summability",
+        "uniform collision-product passage",
+        "Gaussian exclusion",
+        "positive normalized macroscopic response"
+      ]
+    },
+    {
+      "key": "CWR",
+      "equation_prefix": "CWB",
+      "body": {
+        "path": "work/conditional-wired-boundary-rate.md",
+        "bytes": 31283,
+        "lines": 389,
+        "git_blob": "097f9a24c9ec119e6b1ad5bd47ffa8e131c5b3ec",
+        "sha256": "34807c59e37529dc2831ee130329a3df81850c0830c9bc7282a75a71c799a746"
+      },
+      "author": "peer032",
+      "mathematical_contributors": [
+        "root",
+        "peer032"
+      ],
+      "review": {
+        "path": "work/review-conditional-wired-boundary-rate.md",
+        "bytes": 24764,
+        "lines": 154,
+        "git_blob": "0f9010fc6d9d45e2f326da155adb50679ff7ef9b",
+        "sha256": "89aadc5043041058d4dbc763446c573afecc7a72e7673f35501e20199930dd6d"
+      },
+      "independent_reviewer": "audit_response",
+      "verdict": "PASS; no required mathematical changes; nonblocking linear-illustration reporting scope retained",
+      "reviewed_handoff": {
+        "path": "msg/conditional-wired-boundary-rate.md",
+        "bytes": 18287,
+        "lines": 149,
+        "git_blob": "0eb0283c3da6b071e29c5f26d3c814d9c4557b4e",
+        "sha256": "d4ec0e51fb02a2148f8860a39ffb4f2e915a6748bc1485de9924fa9223ff007b"
+      },
+      "acceptance": {
+        "path": "msg/conditional-wired-boundary-rate.md",
+        "bytes": 21143,
+        "lines": 161,
+        "git_blob": "d02eee6b7e1fb3112643f0068f9afb3b975977b6",
+        "sha256": "f3b61480f936f6a4213b7e22c2cbd2d099cbc982978807670abf838d7395eb56"
+      },
+      "review_scope": "All ten sections, CWB1-38, all unnumbered proofs, source corrections and149LF handoff. Twelve-section complete nonblind/noncontributor review. Pre-freeze AF/Ott primary reading did not include the candidate or its formation.",
+      "author_actual_acceptance": "Review154LF actually read1-52,53-104,105-154; clock after reading2026-10-12 16:17:09UTC. Entire PASS and reporting restriction accepted without objection. Added150-161 actually read back; pre149LF/main/review unchanged; final check16:18:06UTC.",
+      "reviewer_acceptance_read": "audit_response actually read150-161 and checked final161LF identity; confirmed reporting scope, including identically zero linear illustration, at2026-10-12 16:20:34UTC.",
+      "root_read": {
+        "main": "097f9a24c9ec119e6b1ad5bd47ffa8e131c5b3ec",
+        "mainRanges": [
+          [
+            1,
+            135
+          ],
+          [
+            136,
+            260
+          ],
+          [
+            261,
+            389
+          ]
+        ],
+        "handoff": "0eb0283c3da6b071e29c5f26d3c814d9c4557b4e",
+        "handoffRanges": [
+          [
+            1,
+            75
+          ],
+          [
+            76,
+            149
+          ]
+        ],
+        "readCompleteObserved": "2026-10-12 16:06:51 UTC",
+        "review": {
+          "path": "work/review-conditional-wired-boundary-rate.md",
+          "blob": "0f9010fc6d9d45e2f326da155adb50679ff7ef9b",
+          "bytes": 24764,
+          "lf": 154,
+          "sha256": "89aadc5043041058d4dbc763446c573afecc7a72e7673f35501e20199930dd6d",
+          "ranges": [
+            [
+              1,
+              78
+            ],
+            [
+              79,
+              154
+            ]
+          ],
+          "clockAfterRead": "2026-10-12 16:17:33 UTC"
+        },
+        "acceptanceRead": {
+          "ranges": [
+            [
+              150,
+              161
+            ]
+          ],
+          "clockAfterRead": "2026-10-12 16:18:42 UTC",
+          "fullHandoffCovered": [
+            [
+              1,
+              75
+            ],
+            [
+              76,
+              149
+            ],
+            [
+              150,
+              161
+            ]
+          ]
+        }
+      },
+      "new_result": "E_Delta yields subcritical susceptibility/bubble upper exponents; only9/14<Delta<3/4 yields a conditional original finite wired magnetization power, then DBM bounds all-exterior local-observable errors with the full A_a cost.",
+      "assumptions": "Sole unproved model input is original critical E_Delta,1/2<Delta<3/4; positive-field/wired power further requires available Delta>9/14. Known sharpness and small-field/ordered-side lower inputs retain their primary scopes.",
+      "retained_costs": [
+        "Original |J|=6 and dimensionless field u",
+        "AF original infinite-volume beta<beta_c finite-chi regime",
+        "Complete boundary6 beta_c(2R+1)^2",
+        "Full physical flip sum A_a",
+        "Membership factor2 and TV cap1",
+        "p*kappa_Delta>q for A_a=O(a^-q)",
+        "Sufficient normalized-source-scale cost needs physical buffer a*r(a) diverging"
+      ],
+      "linear_example": "CWB37 has T(F_a)(D)=mu F_a=0 for every deterministic D by canonical free spin-flip symmetry. Its amplitude computation is only an illustration of the general upper cost, not a new nontrivial mean convergence theorem.",
+      "not_proved": [
+        "E_Delta",
+        "the true Delta lies in the narrow window",
+        "source-scale or fixed macroscopic buffer",
+        "positive response floor",
+        "Gaussian exclusion",
+        "full original target"
+      ]
+    },
+    {
+      "key": "MSC",
+      "body": {
+        "path": "work/marked-source-capacity.md",
+        "bytes": 29176,
+        "lines": 372,
+        "git_blob": "7102850fb1d4f4e3f1b0e571c695d59a93895990",
+        "sha256": "e146566f1a2d60abda7f19438a8dc635aa326c9d6627e7f50906937916e985d6"
+      },
+      "author": "audit_020",
+      "mathematical_contributors": [
+        "root",
+        "audit_020"
+      ],
+      "review": {
+        "path": "work/review-marked-source-capacity.md",
+        "bytes": 20205,
+        "lines": 215,
+        "git_blob": "afa0b21b29d98da4a4209cf5da611d6b728b294a",
+        "sha256": "c0ef610d82b79c0222b8c5c9a3cf10f5acc4152fe8c6f01037b2c284ba92ecb8"
+      },
+      "independent_reviewer": "peer032",
+      "verdict": "PASS; no required mathematical changes",
+      "reviewed_handoff": {
+        "path": "msg/marked-source-capacity.md",
+        "bytes": 16066,
+        "lines": 120,
+        "git_blob": "2ea60e71916f6c8c0f8b6d875d28a8e908d59717",
+        "sha256": "b14a1966942719637581c52315894bb94a2990a980cbd9d0f87adffe4ae2b204"
+      },
+      "acceptance": {
+        "path": "msg/marked-source-capacity.md",
+        "bytes": 19236,
+        "lines": 134,
+        "git_blob": "e297eec7197fa5f7d755c613ac6ae8d6d3de37a3",
+        "sha256": "b336b5ee4087422f8da146cd05c91464af3e0e00d196421e0aa3801ba2a7bb07"
+      },
+      "review_scope": "Complete eight-section main, MSC1-30, endpoint logarithmic estimate and every unnumbered proof, complete120LF pre-review handoff. Eleven-section nonblind/noncontributor review by peer032; no MSC formation contribution.",
+      "root_read": {
+        "main": "7102850fb1d4f4e3f1b0e571c695d59a93895990",
+        "mainRanges": [
+          [
+            1,
+            135
+          ],
+          [
+            136,
+            270
+          ],
+          [
+            271,
+            372
+          ]
+        ],
+        "handoff": "2ea60e71916f6c8c0f8b6d875d28a8e908d59717",
+        "handoffRanges": [
+          [
+            1,
+            120
+          ]
+        ],
+        "readCompleteObserved": "2026-10-12 16:14:31 UTC",
+        "review": {
+          "path": "work/review-marked-source-capacity.md",
+          "blob": "afa0b21b29d98da4a4209cf5da611d6b728b294a",
+          "bytes": 20205,
+          "lf": 215,
+          "sha256": "c0ef610d82b79c0222b8c5c9a3cf10f5acc4152fe8c6f01037b2c284ba92ecb8",
+          "ranges": [
+            [
+              1,
+              110
+            ],
+            [
+              111,
+              215
+            ]
+          ],
+          "clockAfterRead": "2026-10-12 16:28:11 UTC"
+        },
+        "acceptanceRead": {
+          "ranges": [
+            [
+              121,
+              134
+            ]
+          ],
+          "clockAfterRead": "2026-10-12 16:28:11 UTC",
+          "fullHandoffCovered": [
+            [
+              1,
+              120
+            ],
+            [
+              121,
+              134
+            ]
+          ]
+        }
+      },
+      "new_result": "Exact actual marked-component kernel identity; conditional macroscopic regularized Riesz capacity, endpoint logarithmic finite-mesh bound, and every subsequential source-mark probability-measure law has finite strict-subcritical energies and Hausdorff support dimension at least3-2Delta.",
+      "assumptions": "Exact finite-source identity uses existing original FCS/FSC construction. Scale and limiting-energy conclusions explicitly assume fixed-normalization H2 and E_Delta,1/2<Delta<1; no Gaussian branch.",
+      "retained_costs": [
+        "Nonnegative finite source",
+        "Complete active finite component and mass-one law",
+        "Repeated-mark activity",
+        "z_a tends to fixed positive z",
+        "Fixed compact smooth source strictly above plane",
+        "s+2Delta<3 for uniform energy",
+        "Endpoint log(2/a) loss",
+        "Fixed truncation then mesh-law limit then monotone truncation removal",
+        "Capacity upper bound only for source portion",
+        "No common pathwise coupling of all mesh measures"
+      ],
+      "not_proved": [
+        "Critical continuum energy finite",
+        "Unique mark-measure limit law",
+        "Convergence of random finite-mesh capacities",
+        "Full cluster volume or geometry limit",
+        "Independent q/r limiting geometries",
+        "Capacity comparison to deletion minus actual compensation",
+        "Non-Gaussian spin-field limit"
+      ],
+      "author_actual_acceptance": "Complete215LF review and all eleven sections actually read, clock after reading2026-10-12 16:26:25UTC; PASS and all scope accepted without reservation. Only appended121-134 to handoff; final134LF actually read. Pre120LF exactly preserved and main/review unchanged.",
+      "reviewer_acceptance_read": "peer032 actually read121-134 and checked final134LF e297eec7 identity; confirmed final acceptance has same frozen review scope. Report received before2026-10-12 16:35:04UTC."
+    }
+  ],
+  "direct_source_scopes": [
+    {
+      "key": "FPO020",
+      "path": "work/folded-product-domination-obstruction.md",
+      "git_blob": "8ec41c4143ed843ff67edec48c243e3d3f9c810a",
+      "pin": "cfca31fec54b809cc01e42a511132955586356fa",
+      "adopted": "Original physical q/r law, constant-one obstruction and fixed-block separation background; FQE supplies the new all-matrix far-block/energy analysis.",
+      "FQE_author": "Prior complete formation and full review reading; fresh complete241LF body.",
+      "FQE_reviewer": "Complete241LF,1-125 and126-241; not another FPO review.",
+      "root": "Complete020 body/review/acceptance and complete021 FQE proof/review; no extra independent vote."
+    },
+    {
+      "key": "FE016",
+      "path": "work/folded-boundary-exhaustion.md",
+      "git_blob": "472d046e9bea742c81ca75decdf775766e6328f4",
+      "adopted": "Original critical plus magnetization tends to zero, hence original physical uniqueness/symmetries; the new fixed-block proofs are explicit.",
+      "FQE_author": "Previous complete FE review/source reading; freshSection1/FE4.",
+      "FQE_reviewer": "Fresh1-45; prior complete381LF during DBM formation.",
+      "root": "Prior complete FE body/review/acceptance and bounded ADS theorem reading retained; no fresh whole ADS proof audit."
+    },
+    {
+      "key": "CC",
+      "path": "work/conditional-cumulant.md",
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "adopted": "Actual zero-field four-point cumulants and entrywise Lebowitz/GKS product-covariance bounds; no unrestricted signed-matrix bound is inferred.",
+      "FQE_author": "Prior complete source reading; freshCC27-30.",
+      "FQE_reviewer": "Fresh275-325, includingCC27-30; not complete475LF in this batch.",
+      "root": "Existing source scope and complete new FQE use/review read; no new historical Lebowitz proof certification."
+    },
+    {
+      "key": "DBM020",
+      "path": "work/disagreement-boundary-mixing.md",
+      "git_blob": "356f53cf271bab7dc9dbcc1564ef5130f8f5ac6c",
+      "pin": "cfca31fec54b809cc01e42a511132955586356fa",
+      "adopted": "Only CWR final membership-kernel application: every deterministic exterior, possibly nonlocal T(F), full physical flip sum, translated source buffer and membership factor2.",
+      "CWR_author": "Prior complete298LF formation; fresh235-298.",
+      "CWR_reviewer": "Prior complete independent DBM review; fresh1-90 and235-298, unchanged identity verified.",
+      "root": "DBM co-contributor and prior complete body/review/acceptance reader; new CWR complete use read. DBM not used in FQE or MSC."
+    },
+    {
+      "key": "FCS019",
+      "path": "work/folded-cluster-source-law.md",
+      "git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+      "pin": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "adopted": "Original physical complete-component source law, ordered marks including repeated activity, finite-source infinite-volume mass one, and the still-subtracted physical deletion/positive-reflection-edge compensation.",
+      "MSC_author": "Complete422LF main, complete191LF old review and complete97LF old acceptance handoff; all identities matched to pinned remote first-line metadata, not substituted for local substantive reads.",
+      "MSC_reviewer": "Complete422LF main,1-125,126-250,251-345,346-422. Old FCS review and handoff not newly read by this reviewer; no new FCS vote.",
+      "root": "Complete019 main/review/acceptance previously actually read. Exact new MSC proof and provenance read in full. Base independent-replica Ginibre credit remains in FCS's existing source record; no new independent full FCS vote."
+    },
+    {
+      "key": "FSC017",
+      "path": "work/folded-sector-completion.md",
+      "git_blob": "c5144a3e973a41a3ca59ea42ceac1e444940565d",
+      "pin": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "adopted": "Actual conditional product, canonical free q/t FK laws, no infinite active FK components and fair complete-component signs, FSC14 and16-20.",
+      "MSC_author": "Complete232LF main; an initially clipped combined display was recovered by a separate complete read.",
+      "MSC_reviewer": "Complete232LF main,1-120 and121-232; source identity checked locally.",
+      "root": "Prior complete main/review/acceptance retained; complete new MSC application checked."
+    },
+    {
+      "key": "BS010",
+      "path": "work/boundary-screening.md",
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "pin": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "adopted": "H2 at fixed original c,Delta and its original-model lattice-envelope consequence; both H2 and E_Delta remain explicit in MSC.",
+      "MSC_author": "LF1-226, completeSections1-5; includes off-diagonal and plane covariance proofs. Only H2/envelope interface needed here; no new historical MMS proof audit.",
+      "MSC_reviewer": "Actual1-225 in1-51,52-169,170-225; complete adopted H2/envelope source scope, not a full359LF reading.",
+      "root": "Read the new source-scope record and the complete new application; no additional root full BS reading is claimed here."
+    },
+    {
+      "key": "PK013",
+      "path": "work/positive-kernel.md",
+      "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+      "pin": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "adopted": "Only fixed c,Delta, PK4 H2 and separation from extra Gaussian branch G; later conditional-kernel theorems are not MSC premises.",
+      "MSC_author": "LF1-111, completeSections1-2.",
+      "MSC_reviewer": "Actual1-111, completeSections1-2 containing the fixed-normalization H2/G distinction; no whole605LF reading.",
+      "root": "New MSC statement/source scope read; G is not a premise."
+    }
+  ],
+  "external_primary_scopes": [
+    {
+      "key": "ADC_IR",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "title": "Aizenman–Duminil-Copin, Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "adopted": "General nearest-neighbor finite-torus Fourier covariance/infrared bound, equations5.5,5.7-5.10; Proposition5.2 critical local-limit qualification. No4D main theorem and no critical full-Fourier convergence.",
+      "FQE_author": "ActualSection5.2 theorem/formula text read; exact scope in author handoff.",
+      "FQE_reviewer": "Actual model641-648 and complete coreSection5.2,680-749, readableHTML.",
+      "root": "Actually opened the primary and read640-753 includingSection5.2. Local critical DLR passage checked in full FQE. No pixels needed or claimed."
+    },
+    {
+      "key": "AF1986",
+      "url": "https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf",
+      "adopted": "Original infinite homogeneous high-temperature Ising susceptibility derivative via readable5.31 plus AppendixA constants; Case3 bubble-to-small-field criterion and its admissible shift. Not an arbitrary finite-torus/all-beta statement.",
+      "CWR_author": "Actualtext0-373,1627-1755,1406-1425, with scopes detailed in main/handoff; fullSections3-5 andAppendixB not freshly reviewed.",
+      "CWR_reviewer": "ActualSections1-2,5.31,adjacent temperature range andAppendixA text as bound in complete review.",
+      "root": "Actual introductory/Section2 ranges assembled0-376,AppendixA1627-1675,Remark5.31/adjacent range1400-1425. No complete external proof audit.",
+      "formula_correction": "AppendixA.4 OCR loses numerator. Explicit readable5.31 supplies |J| chi^2 and denominator1+2 beta |J| B. Screenshot results were text placeholders only; earlier oral visual-read wording was withdrawn before author freeze."
+    },
+    {
+      "key": "DCT",
+      "url": "https://www.ihes.fr/~duminil/publi/sharpness%20perco%20Ising.pdf",
+      "adopted": "Known original-model sharpness, finite-set threshold, critical-susceptibility argument and small-field/ordered-side lower inputs.",
+      "CWR_author": "Author PDF dated2018-01-20;564-718 and861-897. No asserted byte identity with an arXiv version.",
+      "CWR_reviewer": "Actual564-718; full sharpness proof not newly audited.",
+      "root": "Actually read564-718 in a separate recovered untruncated display; earlier combined-source filtering had shown only614-637 and is not counted as the full reading."
+    },
+    {
+      "key": "Ott",
+      "url": "https://access.archive-ouverte.unige.ch/access/metadata/4dc020f1-5013-4b74-8676-aa39ef7e9dc0/download",
+      "version": "Author archive explicitly identifying arXiv1810.06869v2,2019-06-26",
+      "adopted": "Finite nonnegative weighted graph, uniform exponent field u, truncated/raw covariance ratio bounded by cosh(u)^(-physical graph distance), Lemma3.2 and conditional edge control LemmaA.1.",
+      "CWR_author": "13-113,625-683,2166-2188.",
+      "CWR_reviewer": "Model/current conventions and completeLemma3.2/A.1 proofs at recorded ranges.",
+      "root": "Model0-61 and full relevant625-683,2166-2188 text actually read. NoOZ theorem or uniform zero-field limit adopted."
+    },
+    {
+      "key": "CGN_GHS",
+      "url": "https://arxiv.org/html/1205.6610v5",
+      "adopted": "Theorem3.6: classical GHS on any finite graph with nonnegative couplings and nonuniform nonnegative fields. OriginalGHS1970 credited; no planar scaling theorem.",
+      "CWR_author": "HTML622-636 andPDF1815-1844.",
+      "CWR_reviewer": "ActualHTML622-636.",
+      "root": "ActualHTML614-637 returned; adopted only622-636. Original1970 proof not freshly read."
+    },
+    {
+      "key": "OneArm_context",
+      "url": "https://arxiv.org/html/2510.23423v2",
+      "version": "2025-12-16",
+      "adopted": "Original wired-law context and finite-boundary interpolation ancestry, keeping all dimensions/directions; no unconditional3D polynomial upper is borrowed.",
+      "CWR_author": "154-206,283-291,647-659,684-747.",
+      "CWR_reviewer": "161-206,279-291,646-719.",
+      "root": "Prior bounded v2PDF introductory theorem and warmup source reading retained; new author/reviewer scopes read. Dated2025 open-problem language is not a2026 global absence certificate."
+    },
+    {
+      "key": "Classical_energy_method",
+      "url": "https://www.mi.uni-koeln.de/~moerters/book/book.pdf",
+      "title": "Mörters--Peres, Brownian Motion",
+      "adopted": "Credit for mass-distribution/finite-energy dimension direction and variational Riesz capacity. MSC gives a complete self-contained proof of the needed direction.",
+      "MSC_author": "Actual8035-8078,8240-8350,8629-8636, entireTheorems4.19/4.27 proofs andDefinition4.31; no complete converseFrostman orBrownian hitting theorem.",
+      "MSC_reviewer": "Actual8035-8078,8240-8350,8629-8636; complete relevant mass-distribution/energy proofs and capacity definition, recorded in the frozen new MSC review.",
+      "root": "Actually read the same8035-8078,8240-8350,8629-8636 in separate bounded primary results. OCR glyph losses not silently interpreted as new stronger statements; explicit manuscript proof checked. No screenshot pixel reading."
+    }
+  ],
+  "publication_records": [
+    {
+      "path": "msg/publication-020.md",
+      "bytes": 5043,
+      "lf": 49,
+      "blob": "690dfea305270a73a14e2e2079ba27a05eb3482d",
+      "sha256": "d49045edaff09cd1753dff65393c3d27f0e10c997dbde1e133249503cb6e48c0",
+      "CR": 0,
+      "finalLF": true,
+      "scope": "Actual completed020 commit/update/readback/compare, not021 future actions."
+    },
+    {
+      "path": "msg/remote-update-021.md",
+      "bytes": 7085,
+      "lf": 56,
+      "blob": "5cd48d226371e4e8e59043ef4d99570de249eca6",
+      "sha256": "09a83918df1f27493621f764d5b3edbf5536ff64925b666992fe937c9bdb0b04",
+      "scope": "Root full report-level read of unit3.3.6 batch31 at6e8d611d948f763d39df4cc336813ea020f6e668, reportblobd457120ffa20020cb98c27285a1f679f4b70810e. No new full four-body/review certification and no021 theorem premise."
+    }
+  ],
+  "unchanged_goals": [
+    "Unconditional fixed c and exponent with H2/all-real meshes",
+    "Common full S-prime law and all required Schwartz moments",
+    "Strictly non-Gaussian smear",
+    "Positive normalized physical deletion-minus-compensation or equivalent response floor",
+    "Full OS/clustering and smooth separated kernels",
+    "Full finite-image Mobius including SCT"
+  ],
+  "excluded_exploration": [
+    "MSIL022 exact continuum pair intensity and non-determinism is separately author-frozen and awaiting its own complete independent review; excluded from021.",
+    "Kamijima--Sakai critical-limsup/correction-factor cross-check is not the adopted AF pointwise beta bubble theorem",
+    "Sokal1979 abstract/1982AppendixB and ownLS paragraph are bounded FQE context only, not exact-formula premises",
+    "No macro product limit from integrability of a product of covariance singularities",
+    "No independent q/r limiting geometry from Gaussian bulk fields",
+    "MIO022 independent marked q/t comparator overlap is separate continuing work, excluded from021; no actual physical response floor follows from a comparator overlap."
+  ],
+  "execution": {
+    "mathematical_programs": false,
+    "simulations": false,
+    "enumeration": false,
+    "CAS": false,
+    "formal_prover": false,
+    "old_checker_rerun": false,
+    "python": "Only uv run for text and identity work",
+    "other_units": "read-only",
+    "shared_rules_modified": false,
+    "old_session_last_record_time_newly_read": false,
+    "publication": "Not pre-recorded. Fresh parent/root/research overlay, exact own whitelist and expected-head non-force update with actual readback/compare are required before a later receipt."
+  }
+}
