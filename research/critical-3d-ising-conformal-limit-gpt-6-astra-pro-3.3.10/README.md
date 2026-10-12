@@ -4,7 +4,34 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十九批
+## 当前接续：第二十批
+
+[NSR 原生空间响应](work/native-spatial-response.md)在正确原生奇边
+分量 S 上，给任意非负测试 g 的源一致比较
+\[
+ \left(E_{Q_w}\sum_{x\in S}g_x\right)^2
+ \le E_{Q_w}\frac{\operatorname{Cap}_G(Gw;S)}{w^TGw}\,g^THg
+ \le(2\delta-\delta^2)g^THg,
+ \quad H_{xy}=\frac{2G_{xy}^2}{1+G_{xy}}.
+\]
+实际试探能量中的源势精确消去；H 只用于非负测试，不声称 signed
+PSD。与 ND 的条件补全合成，另得有限两点三重卷积费用的容量
+下界；该费用的尺度一致性尚未支付。
+
+原临界态的全正 Gaussian 源、每个充分大实数 R 下，存在固定
+\(M,c,\eta>0\)，使同一个 S 同时满足
+\(S\subset Q_{MR}\) 与归一化容量至少
+\(c\lambda_R^2/(R^3\mathcal B_R^3)\) 的概率至少 \(\eta\)。
+这个条件分位数保留实际原生律；既有 ND 机制、SPC 的 T 平均
+下界、NA/NT 的数值率与平方根因子保持原归属。容量水平仍可趋零。
+
+接续入口：[第二十批报告](output/batch-20.md)、
+[全文独审](msg/batch20-native-spatial-review.md)、
+[缺口第 26 节](work/open-estimate.md)、[来源账](input/batch20-source.json)、
+[复核范围](msg/review-batch20-scope.md)。原生质量缺口已有明确量化
+推进，正非高斯常数、原 signed OS stress 与完整联合极限继续 OPEN。
+
+## 第十九批（历史）
 
 [NP 非局域平面协方差度量](work/plane-nonlocal-response.md)对任意
 有限次数平面多项式，在原三维有限 NN DLR 规格的任意 Gibbs 态中给
