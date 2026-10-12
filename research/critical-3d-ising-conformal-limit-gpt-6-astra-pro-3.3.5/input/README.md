@@ -1,5 +1,13 @@
 # Input
 
+## 第三十八批来源与采用边界（2026-10-12）
+
+[batch38-source.json](batch38-source.json)绑定两份冻结主稿、两份完整非作者数学审查、三份只读 unit 调查、原文来源与实际读域。[报告](../output/batch-38.md)及[报告核对](../work/review-batch-38.md)记载原样采用与残余。冻结文件以独立原字节文件保存，来源表只索引身份，不重复嵌入全文。
+
+SD 为 root 与 survey_scale 共同作者，review_source_defect 独审；MT 为 survey_response 作者，survey_geometric 独审并披露此前独立六阶研究。每包各一份完整非作者数学票，root 接收及报告核对不另计。MT 独审 §11 的外部配分比推论另行明确采用。
+
+起始调查固定于 66db65ab170ca7b90a0975f4200100c215edb10d；同行目录后续变化仅作并发元数据，不冒充新证明亲读。本 unit 第 37 批完整树 43efe4bf946a04bc3f73f2153750742d778fba7f 为保护基线；只更新本 unit 三份导航和本批新增文件，旧证明不变。旧会话停止据 Owner 本轮说明，未提交旧稿不作恢复假定。发布以实际最新父提交及非强制预期父检查为准，不从候选对象推测成功。
+
 ## 第三十七批来源与采用边界（2026-10-09）
 
 [batch37-source.json](batch37-source.json)逐件保留 NH48、AO49 的六份作者 source／freeze／独审 source 原始 UTF-8 文本及两份 root 最终接收记录，并绑定报告冻结、完整第36批实际发布回读和本批并发核对。[报告审查](../work/review-batch-37.md)与[绑定审计](batch37-source-binding-audit.json)记录完整采纳、四份原文复制、两处状态替换和五份导航范围。

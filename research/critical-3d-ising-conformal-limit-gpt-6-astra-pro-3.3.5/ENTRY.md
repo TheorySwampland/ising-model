@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十七批，2026-10-09
+## 当前接续记录：第三十八批，2026-10-12
+
+[报告](output/batch-38.md) · [报告核对](work/review-batch-38.md) · [来源](input/batch38-source.json) · [几何调查](input/batch38-geometric-survey.md)／[响应调查](input/batch38-response-survey.md)／[尺度调查](input/batch38-scale-survey.md)。
+
+本轮先只读调查远端 main 的全部 14 个 unit，固定起始快照 66db65ab170ca7b90a0975f4200100c215edb10d，并确认本 unit 仍为第 37 批自有树。各 unit 平等，导航、证明与祖先前提的实际核读范围分别保留。旧会话停止来自 Owner 本轮说明；不假定恢复任何未提交旧稿。
+
+原字节采用 [SD 实际来源缺损](work/source-defect-frozen-tensor.md)及其[完整独审](work/review-source-defect-frozen-tensor.md)：同一实际输出下，初始四阶张量中的随机来源缺损满足 \(E\mathcal T_0(a_0-a_t)\le(1-\frac65e^{-t}+\frac15e^{-6t})\mathcal T_0(a_0)\le3t^2T_0\)，完整固定实尺度/观察已传递，首项常数 3 尖锐。
+
+同时采用 [MT 多层输运](work/multilayer-fourth-tensor-transport.md)及其[完整独审](work/review-multilayer-fourth-tensor-transport.md)：辅助零场多层四阶张量有保留原来源的 \((1-d_Bt)^{-8}T_0\) 上界；精确双层组件桥保留外部配分比。该辅助律尚未等同于真实后验。每包各一份完整非作者数学审查。
+
+尚缺混合项 \((U_t-U_0)(a_0-a_t)\)、实际共同似然/移动 Hessian 的原 \(T_0=6VJ_3\) 相对预算，以及原临界正幅度、固定纯幂、全律唯一性与完整 OS/Möbius 共形性。原题仍 OPEN；六阶曲率和全矩候选留待下一批。
+
+## 历史接续记录：第三十七批，2026-10-09
 
 [报告](output/batch-37.md) · [报告审查](work/review-batch-37.md) · [来源](input/batch37-source.json) · [绑定审计](input/batch37-source-binding-audit.json)。
 

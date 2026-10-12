@@ -4,6 +4,14 @@
 
 ## Result
 
+### 第三十八批：实际来源缺损与零场多层输运（2026-10-12）
+
+[报告](output/batch-38.md) · [报告核对](work/review-batch-38.md) · [来源](input/batch38-source.json)。本轮已只读调查固定 main 快照的全部 14 个 unit；原题仍 OPEN。
+
+- [SD](work/source-defect-frozen-tensor.md)及[完整独审](work/review-source-defect-frozen-tensor.md)：实际随机来源缺损在初始四阶张量中的均方至多 \(3t^2T_0\)，时间积分至多 \(T^3T_0\)，保留原完整来源、速率与输出。固定实 \(R\) 的完整观察传递成立，常数 3 的首项尖锐。
+- [MT](work/multilayer-fourth-tensor-transport.md)及[完整独审](work/review-multilayer-fourth-tensor-transport.md)：辅助零场多层四阶张量有原来源相对输运；精确组件指数桥保留外部配分比，不能删比后改成裸 Gram 指数界。
+- 真正的移动张量/随机来源混合项与实际后验的 \(T_0\) 相对预算仍未闭合。零时刻六阶曲率与全矩延伸未在本批采用。
+
 ### 第三十七批：非孤立 Hessian 时间支付与全时间源序边界（2026-10-09）
 
 [报告](output/batch-37.md) · [报告审查](work/review-batch-37.md) · [来源](input/batch37-source.json) · [绑定审计](input/batch37-source-binding-audit.json)。完整原题仍开放。
