@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 115 status — two exact scalar full-hole theorems adopted
+
+**Original proposition: OPEN.** [FS](../work/five-site-scalar-deletion-laplace-bound.md) and [CR](../work/cactus-raw-recursion-and-scalar-full-hole-laplace.md), each with its own complete independent review and actual author acceptance, pay the exact scalar deletion comparison under different explicit restrictions. FS: at most five physical source sites, arbitrary graphs and fixed-support free-state limits. CR: arbitrary source cardinality, cactus graphs and fixed ell-one free-state limits. See the [batch115 report](batch115-report.md) for proofs, preserved exploration, exact source scopes and open residue.
+
+The normalized positive activity retains actual remaining raw moments; source removal uses GHS on the same cut graph. The scalar result supplies a squared-ratio lower bound, not the original inverse-loss upper estimate. [Batch114](https://github.com/ACACIA0047/ising-model/commit/388e0d5856a451fe6857237ffcade012a7a1a895) is published and verified. Full cubic Gaussian comparison, small-loss upper control, positive Binder floor and full unique conformal-limit package remain unpaid. All thirteen peers remain read-only.
+
 ## Batch 114 status — original probability square-loss bound adopted
 
 **Original proposition: OPEN.** [SX](../work/original-susceptibility-row-sixth-cumulant-bound.md), its [complete independent review and actual author acceptance](../work/review-original-susceptibility-row-sixth-cumulant-bound.md), and the [batch114 report](batch114-report.md) are adopted. The exact original endpoint probability satisfies E_(P_chi)[r^2+k/3]<= (4/3)a_R sqrt(epsilon)<= (8sqrt(2)/3)rho sqrt(epsilon). Full Gaussian, critical denominators, beta_R(s), current law, induced hole and D=chi/lambda stay unchanged.

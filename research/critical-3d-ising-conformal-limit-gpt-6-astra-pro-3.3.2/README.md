@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 114 — original susceptibility-row squared loss
+## Latest research batch: 115 — exact scalar deletion by source size and graph structure
+
+The [batch115 report](output/batch115-report.md) adopts two separately reviewed results: [FS](work/five-site-scalar-deletion-laplace-bound.md) for at most five physical source sites on arbitrary graphs, and [CR](work/cactus-raw-recursion-and-scalar-full-hole-laplace.md) for arbitrary nonnegative sources on cacti. Both prove 0<=log L_H-log L_D<=t^2 Delta/2 with the full original source, genuine induced hole and true Laplace denominators. Their fixed-support or fixed ell-one free-state passages and remaining graph/source restrictions are explicit.
+
+Complete independent reports and actual author receptions are linked in the manuscripts; historical formation and all 120 later six-site exploration records are preserved without making numerical nonviolations into proofs. [Batch114](https://github.com/ACACIA0047/ising-model/commit/388e0d5856a451fe6857237ffcade012a7a1a895) is published and verified. The original non-Gaussian conformal-limit target, complete cubic Gaussian comparison and inverse-loss upper estimate remain OPEN. Peer files remain unchanged.
+
+## Previous research batch: 114 — original susceptibility-row squared loss
 
 The [batch114 report](output/batch114-report.md) adopts [SX](work/original-susceptibility-row-sixth-cumulant-bound.md) with its [complete independent report and actual author reception](work/review-original-susceptibility-row-sixth-cumulant-bound.md). A finite coupling derivative of the fourth cumulant and the old fourth matrix give a summable mixed-sixth upper bound. In the unchanged original current row it yields E_(P_chi)[r^2+k/3]<= (4/3)a_R sqrt(epsilon)<= (8sqrt(2)/3)rho sqrt(epsilon), with the true mass chi/lambda and critical normalization retained.
 

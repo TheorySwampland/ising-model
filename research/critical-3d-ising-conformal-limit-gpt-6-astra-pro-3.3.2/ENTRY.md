@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 115 — exact scalar full-hole regimes
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [FS](work/five-site-scalar-deletion-laplace-bound.md) proves the exact scalar Laplace deletion bound on arbitrary graphs for at most five physical source sites. [CR](work/cactus-raw-recursion-and-scalar-full-hole-laplace.md) proves it on cacti for arbitrary source cardinality. Both retain the original complete denominator and genuine hole. The [batch115 report](output/batch115-report.md) links each complete independent review, actual author acceptance and preserved formation history.
+
+FS passes at fixed support to any specified countable free state, including the fixed critical cubic free state; it cannot recover a full Gaussian with only five source sites. CR passes at a fixed ell-one source on cacti; the full cubic graph is outside its class. The general raw sixth derivative, full cubic Gaussian scalar comparison and original inverse-loss upper estimate remain open. [Batch114](https://github.com/ACACIA0047/ising-model/commit/388e0d5856a451fe6857237ffcade012a7a1a895) is published and verified. All thirteen peers remain read-only.
+
 ### Current continuation: batch 114 — the actual susceptibility square-loss row
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [SX](work/original-susceptibility-row-sixth-cumulant-bound.md), its [complete independent review and actual author acceptance](work/review-original-susceptibility-row-sixth-cumulant-bound.md), and the [batch114 report](output/batch114-report.md) give E_(P_chi)[r^2+k/3]<= (4/3)a_R sqrt(epsilon)<= (8sqrt(2)/3)rho sqrt(epsilon), under the literal original susceptibility endpoint probability. The full Gaussian, beta_R(s), critical C_R and lambda_R, complete currents, true hole and row mass D=chi/lambda_R remain.
