@@ -1,6 +1,28 @@
 # 研究智能体团队
 
-## 2026-10-13 原似然端点与必经颜色预算当前入口
+## 2026-10-13 原立方壳条件校准与指数代价当前入口
+
+**Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 本批接在已发表的 EL/MC 后，把路径重复计数的条件分离实现到原三维立方晶格上，同时证明所构造精确事件的指数稀有代价。没有把逐配置分离记为原平均障碍。
+
+主报告：[原立方壳条件校准与指数代价](output/continuation-cubic-shell-and-annealed-cost-2026-10-13.md)；[CS1–24 完整证明](work/cubic-shell-2026-10-13/cubic-shell-separation-and-its-annealed-cost.md)；[形成与失败边界](work/cubic-shell-2026-10-13/formation-source-and-failure.md)。
+
+- **原模型上的条件分离：** 固定 \(J=\beta_c>0\)，用完整立方壳、六个连通中间面区和真实双 vacuum-current 的有限偶计数事件构造 \(E_R\)。每个充分大实 \(R\) 均保留原全部 Gaussian 权重、真实 \(V_R\)、所有外部路径和原物理标记。在 \(E_R\) 上，
+  \[
+  B_0/V_R\ge c_J>0,\qquad
+  E_{\overline P_R}[A_\Omega^2-x_0^2\mid\mathscr D]/V_R
+  \le\widehat B/V_R\le C_JR^{-3}.
+  \]
+- **概率代价也已支付：** 对明确 \(a_J>0\)、\(0<h_J<1\) 及 \(m_R\asymp R^3\)，
+  \[
+  a_J^{2m_R}/V_R\le P_R(E_R)\le h_J^{2m_R}/V_R,\qquad
+  E_{P_R}[(B_0/V_R)1_{E_R}]\le C_Je^{-c_JR^3}.
+  \]
+  生成标记 \(a=b=0\) 使原似然 \(\xi_R=1\)，所以任意原 pre-color 可测 \(0\le j\le\xi_R\) 的未归一化选中费用也指数趋零。没有除去可能趋零的选中质量。
+- **实际审查：** [完整独立检查](input/cubic-shell-2026-10-13/complete-independent-review.md) PASS CS1–24，必改0、阻塞0；[作者实际接收](work/cubic-shell-2026-10-13/author-reception.md) 已完成。Root 属于形成方；[限定报告整合检查](input/cubic-shell-2026-10-13/integration-review.md) 不计第二份完整证明票。
+
+**当前缺口仍在原典型几何与宏观响应：** 这个精确壳层事件的补集没有得到估计；其概率界不推广到所有割集。尚须在同一原尺度族内支付有效几何门或原选中宏观正响应，再闭合同一非 Gaussian 场、固定异常纯幂、全实 mesh 唯一性、全部 Schwartz 矩、OS/clustering 与完整 Möbius/SCT。第一批端点尾与必经颜色预算保留有效，见下方历史入口；第一批19件已发表对象的逐件固定版本核验见 [发布回执](output/publication-endpoint-likelihood-and-colored-geometry-2026-10-13.json)。
+
+## 2026-10-13 原似然端点与必经颜色预算历史入口
 
 **Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 以远端 c7becf63 的实际状态继续；本批 EL、MC 各完成一份完整非形成者审阅和作者实际接收，未把条件接口记为原临界缺口已闭合。
 
