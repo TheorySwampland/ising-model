@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 21 已发布于 [130413dc](https://github.com/ACACIA0047/ising-model/commit/130413dc1ac54ffe59042c6835ab98e9beb8eb7a)。[发布核对](msg/publication-batch-21.json)保存实际父提交 `93a40173`、7 个文件共 144,773 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。三个并发提交、39 个外部路径全部保留。唯一一次 ref 更新返回超时；未重复写入，而是重新读取 ref 与 branch，确认同一提交已生效后完成不可变内容与树核对。当前插件没有暴露清缓存接口，本次没有执行缓存清理。
+
 批次 20 已发布于 [5f203d38](https://github.com/ACACIA0047/ising-model/commit/5f203d389d004a3b26ee9062661041b128a9c924)。[发布核对](msg/publication-batch-20.json)保存实际父提交 `ab244cb6`、10 个文件共 171,286 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十九批之后的三个并发提交、34 个外部路径全部保留；本次 compare 未达到文件上限。
 
 批次 19 已发布于 [604f48fa](https://github.com/ACACIA0047/ising-model/commit/604f48fa9ea582e9ca6f7bfa635d894f74d118e9)。[发布核对](msg/publication-batch-19.json)保存实际父提交 `60dc9066`、10 个文件共 203,005 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十八批之后的四个并发提交均作为祖先保留；compare 达到 300 文件上限，完整外部变更路径总数保持未知。
@@ -12,7 +14,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十一批证明原 source/history 法中的实际一步历史质量，并与同一单边删除的真正 outside 响应相乘。对 unchanged Gaussian 源，每个实 `N>=4` 有 `Rcal_N>=c N³/A_N⁴>=c_*N^(-7)>0`。这个衰减正分母使第一次方差截断的相对损失可由确定 `R=C log N`、`C>28` 控制为趋零；任意指定容差下，两次实际停止给完整响应标记法的 TV 误差界和 `O(log N)` 的 pathwise 总响应上限。该下界没有给正宏观 liminf，也未支付空间紧性、固定纯幂、全序列非高斯场律或完整 OS／Möbius。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十二批将真实 upper-to-lower 前缀熵写成三种原几何费用：开查询簇对开 K 边的接触次数、K 端点的外部连接秩，以及实际混合 pins 下的协方差势。所有界保持原 history、seed、FK 法、全部零查询和真正删边基线，不要求 history 长度矩。最大度六、固定耦合的四环树族在全部实际 histories 与原 source 归一化下具有线性前缀熵，因此一般有限图条件不能自动支付统一次线性熵；原临界 lattice／全 Gaussian 的相应小费用仍未证明。正宏观响应、固定纯幂、全正实网格场与混合矩极限，以及完整 OS／Möbius 仍开放。
+
+[第二十二批报告](output/batch-22.md)、[PG 完整证明](work/prefix-entropy-geometry-batch-22.md)及[完整非作者 PASS](msg/review-prefix-entropy-geometry-batch-22.md)绑定最终 826-LF 修正稿，覆盖 PG1–PG34。[形成与两位作者接受](msg/formation-prefix-entropy-geometry-batch-22.md)和[来源账本](input/batch-22-source-ledger.json)保留唯一 CR 文本修正的旧新身份、逆差重建、真实全文读域和角色。三费用是有待估计的实际量，有限 cactus 例子没有被当成原三维 Gaussian 反例；本批没有数学程序或旧诊断重跑。
+
+第二十一批证明原 source/history 法中的实际一步历史质量，并与同一单边删除的真正 outside 响应相乘。对 unchanged Gaussian 源，每个实 `N>=4` 有 `Rcal_N>=c N³/A_N⁴>=c_*N^(-7)>0`。这个衰减正分母使第一次方差截断的相对损失可由确定 `R=C log N`、`C>28` 控制为趋零；任意指定容差下，两次实际停止给完整响应标记法的 TV 误差界和 `O(log N)` 的 pathwise 总响应上限。该下界没有给正宏观 liminf，也未支付空间紧性、固定纯幂、全序列非高斯场律或完整 OS／Möbius。
 
 [第二十一批报告](output/batch-21.md)、[OF 完整证明](work/one-edge-response-floor-batch-21.md)和[完整非作者 PASS](msg/review-one-edge-response-floor-batch-21.md)绑定同一 655-LF 冻结主稿。[形成与作者接受](msg/formation-one-edge-response-batch-21.md)及[来源账本](input/batch-21-source-ledger.json)保留原第一条可查询邻边、实际历史权重、固定边临界极限、完整原谱输入、两个正分母和一个全局响应规范。已有 PT／RT 截断与 MH／SP 概率法均明确归属，本批零数学程序、零旧诊断重跑。
 

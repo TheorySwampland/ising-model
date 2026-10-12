@@ -1,0 +1,214 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 22,
+  "date_utc": "2026-10-12",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/",
+  "original_problem_status": "OPEN",
+  "original_problem": {
+    "model": "Exact critical zero-field free nearest-neighbor unit-coupling Ising model on Z^3.",
+    "required": "A fixed c>0 and Delta_sigma in (1/2,1); convergence through every positive real mesh without a subsequence, in S' law and every real-Schwartz mixed moment; non-Gaussianity, full OS including clustering, smooth separated-point kernels, normalized two-point function, and full finite-image Mobius/SCT covariance.",
+    "scope": "PG proves entropy bounds and a finite general-hypothesis obstruction. It neither solves nor negates this original problem."
+  },
+  "direct_sources": [
+    {"id": "PG", "path": "work/prefix-entropy-geometry-batch-22.md", "bytes": 40853, "LF": 826, "sha256": "35abddb6c6f028f0f4fe8c7f12358c858a0ed286ecc59486fb82508f82790fa0", "git_blob": "221207ff8aeb52f5889da720c74f64e997e671a0"},
+    {"id": "PG-review", "path": "msg/review-prefix-entropy-geometry-batch-22.md", "bytes": 32093, "LF": 565, "sha256": "b4b8c58c75c48ff3d852fdea391ff51da8a99b696d6a7719038c6d6be9cc80ac", "git_blob": "9c95c310421904f64bcc963dda9606d65664f7d9"},
+    {"id": "PG-formation", "path": "msg/formation-prefix-entropy-geometry-batch-22.md", "bytes": 12290, "LF": 213, "sha256": "fcf3827482623229fe42d1c201e33941646a601c6c41a4cd4a8266b6bf3ea9b3", "git_blob": "2614b5082d65c4c0d258cf365c7c537439b8482a"},
+    {"id": "PG-report", "path": "output/batch-22.md", "bytes": 14448, "LF": 268, "sha256": "c57279f0cab57f1ed8e29be29c1970479d42490d9e8d067322080f5f98afc2c7", "git_blob": "f4e60645b7f278188388eb346155545857cda600"},
+    {"id": "PT", "path": "work/prefix-variance-localization-batch-16.md", "bytes": 23260, "LF": 512, "sha256": "a54e7c34033bad2cbbf87592c8181e51eff45b2119477cfa78703b653c84d621", "git_blob": "ebd2bd6e8fd74cff5d9c2991fd34e123d0f57072"},
+    {"id": "PT-review", "path": "msg/review-prefix-variance-localization-batch-16.md", "bytes": 18486, "LF": 380, "sha256": "07a21139a824291c7b8d38bf38dfbe4c8adeb40bbbb8228f2645cfad15587f0c", "git_blob": "57cc7c34f1e96e3abbd315398d183d1a215fc2f5"},
+    {"id": "PB", "path": "work/pinned-prefix-budget-batch-18.md", "bytes": 32492, "LF": 746, "sha256": "715b95740a00417f86cb901890d257c51479cde511dc091d480289149e3c9406", "git_blob": "90601621a72a9435522d2fb255ba101c73c89f33"},
+    {"id": "PB-review", "path": "msg/review-pinned-prefix-budget-batch-18.md", "bytes": 24453, "LF": 477, "sha256": "a6ef50bf2d47cbd108d242024f3897509118a49fbc5a10943516fd294bf53766", "git_blob": "d76bb404546af5ab469fad98cb97e3ca756232e1"},
+    {"id": "SL", "path": "work/spin-lifted-prefix-budget-batch-19.md", "bytes": 31296, "LF": 707, "sha256": "643f1323f8c5e0401879d0a300feea87eab5b1696d88c7b679536c5a1b199e7a", "git_blob": "af513d9412833c5f0cb9fdd2cd2314482fc7936e"},
+    {"id": "SL-review", "path": "msg/review-spin-lifted-prefix-budget-batch-19.md", "bytes": 27623, "LF": 532, "sha256": "15ada325ceed10d7fdd3318e8d7acb7f5b47ac8f832ed0d12769c6cf37fd423a", "git_blob": "a1f1e7853423b9c80fdbb5167d80a93bb214ef2d"},
+    {"id": "EP", "path": "work/entropy-paid-early-response-batch-20.md", "bytes": 23504, "LF": 519, "sha256": "af0c39901bc15684b2a4c3fb1aac3f6cd8f3e720efa0a6d97a09fd96b8404428", "git_blob": "934932fc5455aa6f951dc22812f95426f55f35b1"},
+    {"id": "EP-review", "path": "msg/review-entropy-paid-early-response-batch-20.md", "bytes": 15429, "LF": 300, "sha256": "f8b63960e0c7b9c032771a1e1a16f3b0b76f7030fd7942844423a0300f0a38f6", "git_blob": "c1e1952b0e11291263a689d88ff8cc2790089bc2"},
+    {"id": "handoff", "path": "msg/author-handoff-batches-18-19.md", "bytes": 9832, "LF": 235, "sha256": "c2bbd652c642d1f166aef96093bb7d3a06789c330be289072238abd68ccc91c1", "git_blob": "e37ae53d6bfb667373d8f39bb0eab4027e4d5fb7"},
+    {"id": "C1-review", "path": "msg/review-posterior-clue-counterexample-batch-19.md", "bytes": 5530, "LF": 131, "sha256": "5c567a57600cc53ef1ca79c391fa0d3b133d70bbb6a090f6ca8826f298e96a1b", "git_blob": "5e60a9bb7aff217f6a67c0f2858b906ccecc017a"},
+    {"id": "B21-publication", "path": "msg/publication-batch-21.json", "bytes": 7174, "LF": 143, "sha256": "6727399915e5315b73a1efbe38e8276bd80564a4845a704ffd424f0cd1e526ae", "git_blob": "f4aa9934876ca93bbf6e9d8f380a7adfa1dcc34b"}
+  ],
+  "mathematical_roles": {
+    "authors": [
+      {
+        "agent": "/root/remote_intake",
+        "contribution": "Finite recursive FK contact coupling and actual K-bit mixture, partition density/rank identity, complete fixed-coupling cactus original-history lower bound, integration and manuscript drafting; checked supplied mixed-pin route.",
+        "initial_PG_read": "Complete old 826 LF, ranges 1-260, 261-540, 541-826.",
+        "corrected_PG_read": "Complete final 826 LF, same ranges, with clipped Section 5.2 recovered continuously by 403-498.",
+        "review_read_and_acceptance": "Complete final review 565 LF in 1-190, 191-380, 381-565, all untruncated; accepted full PG1-PG34 PASS and all conditions/scope; no outstanding mandatory revision.",
+        "extra_independent_votes": 0
+      },
+      {
+        "agent": "/root/linear_response",
+        "contribution": "Supplied the Section 6 mixed-pin covariance/interpolation and enhanced-transcript KL route before manuscript drafting.",
+        "initial_PG_read": "Complete old 826 LF; an initially clipped Section 5.2 was recovered by 403-498.",
+        "corrected_PG_read": "Previously complete old manuscript plus fresh corrected lines 265-280 and inverse-byte identity verification; no fresh complete read of new 826 LF claimed.",
+        "review_read_and_acceptance": "Complete final review 565 LF in 1-285 and 286-565, untruncated; accepted all PG1-PG34, proof, source, limit, scope, and resolved text-fix statements.",
+        "extra_independent_votes": 0
+      }
+    ],
+    "independent_reviewer_and_report_writer": {
+      "agent": "/root/b18_report",
+      "independence": "No B22 mathematical formation contribution. Earlier PB/SL/EP report and ledger writing did not supply PG formulas or proofs.",
+      "initial_PG_read": "Complete old 826 LF: 1-275, 276-550, 551-826.",
+      "corrected_PG_read": "Complete final 826 LF: 1-285, 286-560, 561-826, all displays complete.",
+      "review_verdict": "Complete corrected manuscript PG1-PG34 PASS within stated hypotheses; one mandatory text correction resolved; zero outstanding substantive revisions.",
+      "review_readback": "Complete final 565 LF: 1-240, 241-430, 431-565; final bytes and git hash-object checked.",
+      "report_readback": "Complete final 268 LF, no clipped output; final bytes and git hash-object checked.",
+      "formation_read": "Complete 124-LF initial, 143-LF coauthor, 181-LF corrected, and final 213-LF author-acceptance snapshots.",
+      "B22_independent_votes": 1,
+      "additional_votes_for_prior_or_peer_results": 0
+    },
+    "root": {
+      "role": "Task framing, scope requirements, publication coordination, and complete reception; no new derivation or additional PG independent vote.",
+      "corrected_PG_read_and_reception": "Complete final 826 LF in 1-300, 301-600, 601-826; received stated original-law bounds, cactus law and EP interface, as directly messaged to reviewer.",
+      "review_read": "Complete final 565 LF in 1-285 and 286-565; received full review, as directly messaged after B21 publication verification. No extra independent vote.",
+      "report_read_and_reception": "Complete final 268-LF report, SHA256 c57279f0cab57f1ed8e29be29c1970479d42490d9e8d067322080f5f98afc2c7, read and accepted without requested revision; no extra mathematical vote.",
+      "formation_read": "Fresh final Section 9, lines 182-213, read and received. This entry does not assert a new complete read of all 213 LF by root.",
+      "extra_independent_votes": 0
+    }
+  },
+  "source_read_domains": {
+    "remote_intake": {
+      "complete_direct": "PB main 746 LF; SL main 707; EP main 519; current handoff 235; finite C1 review 131.",
+      "limited_direct": "PT main 150-275 only; EX main 1-300; MH main 1-184 and 810-914 at the stated immutable commit. No complete EX/MH main/review reading assigned to this author.",
+      "DSS": "Specific arbitrary-field comparison inherited through fully read SL; no new full primary-paper reading claimed."
+    },
+    "linear_response": "Only the explicit B22 main/review reading above is assigned here. The other author's source-reading list is not transferred to this coauthor; earlier EP source history remains in its own records.",
+    "independent_reviewer": {
+      "complete_own_sources": "PT main 512/review 380 newly read for B22. PB 746/review 477, SL 707/review 532, EP 519/review 300, handoff 235 and finite C1 review 131 had been read completely during earlier report work and were adopted with their existing scopes.",
+      "complete_peer_sources": "EX current main 670/review 276 and MH current main 914/review 709, all full returned files read continuously at immutable commit f448e5b75fcc51c72009b23e40c09a26c3532a05; four returned blobs independently recomputed.",
+      "not_claimed": "No new independent review vote for entire EX/MH/PT/PB/SL/EP, no fetch-and-byte-diff of older peer mathematical freezes, and no new complete HC or external critical-magnetization-paper reading."
+    },
+    "historical_C1_scope": "The finite C1 review's own historical handoff reading remains its reported old 190-LF version; it is not changed to the present 235-LF version read by this B22 author/reviewer."
+  },
+  "peer_sources": [
+    {"id": "EX", "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-exterior-response.md", "immutable_commit": "f448e5b75fcc51c72009b23e40c09a26c3532a05", "bytes": 27957, "LF": 670, "sha256": "b9d2848bf3843dbf59b0d2733c5fd03ec7644e083fe18a92b5f9abbc439f87fb", "git_blob": "47926f3cab0b801b346a5d53af03e1f469566a99", "plugin_returned_blob": "47926f3cab0b801b346a5d53af03e1f469566a99", "retrieval": "GitHub plugin read-only fetch; complete returned text", "reviewer_read": "complete current file"},
+    {"id": "EX-review", "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-exterior-response-review.md", "immutable_commit": "f448e5b75fcc51c72009b23e40c09a26c3532a05", "bytes": 12519, "LF": 276, "sha256": "0e62bf9e4308c8d6889c72bc520dfaba8074d73694b31c78a3912195f763a33b", "git_blob": "869f063e0776dd3d2f98564595e0a074a68bf30f", "plugin_returned_blob": "869f063e0776dd3d2f98564595e0a074a68bf30f", "retrieval": "GitHub plugin read-only fetch; complete returned text", "reviewer_read": "complete current file"},
+    {"id": "MH", "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md", "immutable_commit": "f448e5b75fcc51c72009b23e40c09a26c3532a05", "bytes": 39049, "LF": 914, "sha256": "9cfd7015ea8631f0ff6c7232e0bfb1664b5821ce2f7641fd27d6bc7f39a94df7", "git_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2", "plugin_returned_blob": "b6c3f672efa74661a22e5d0118b1b03fe135aea2", "retrieval": "GitHub plugin read-only fetch; complete returned text", "reviewer_read": "complete current file"},
+    {"id": "MH-review", "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md", "immutable_commit": "f448e5b75fcc51c72009b23e40c09a26c3532a05", "bytes": 29918, "LF": 709, "sha256": "84365f582abea49537cf8af343f127c3e135272075bc95da6f322a6e8e8def4d", "git_blob": "50d392284cd4d9df9b257c3a17f9844662a659a0", "plugin_returned_blob": "50d392284cd4d9df9b257c3a17f9844662a659a0", "retrieval": "GitHub plugin read-only fetch; complete returned text", "reviewer_read": "complete current file"}
+  ],
+  "peer_review_binding_boundary": {
+    "EX": "Existing 276-LF review identifies the older 664-LF/27590-byte mathematical freeze. Current 670-LF main includes later status/provenance as stated in the source; current full proof and existing full review read, without separately comparing old raw bytes.",
+    "MH": "Existing 709-LF review identifies the older 876-LF/36990-byte mathematical freeze. Current 914-LF main includes later status/provenance as stated in the source; current full proof and existing full review read, without separately comparing old raw bytes.",
+    "gate": "EX supplies actual source cylinders, all zero queries, and finite completion, not infinite critical termination by itself. Adopted full PT/MH and existing reviews supply fixed-mesh free critical passage and proper finite terminal history via the documented HC/zero-critical-magnetization argument, without rates.",
+    "unit_status": "All units have equal standing; adoption follows hypotheses, proof and source, not the unit number or a report status word."
+  },
+  "classical_external_sources": [
+    {
+      "authors": "Jian Ding, Jian Song, Rongfeng Sun",
+      "title": "A new correlation inequality for Ising models with external fields",
+      "url": "https://arxiv.org/pdf/2107.09243",
+      "observed_version": "arXiv:2107.09243v3, PDF header 28 March 2022",
+      "reviewer_actual_read": "Extracted text: model and boundary interpretation, Theorem 1.1, Corollary 1.3, Remark 1.4, and both Section 3 deductions of Corollary 1.3.",
+      "adopted": "Finite arbitrary-signed-field covariance is at most the same graph's free zero-field two-point function; apply on the graph with pins removed, then zero-field monotonicity to original G.",
+      "limits": "Text extraction only, no displayed PDF-page inspection and no full induction/paper reread. No signed-field-ray monotonicity or critical exponential decay follows.",
+      "downloaded_file_hash": null
+    }
+  ],
+  "proof_packet": {
+    "object": "PG1-PG34, complete Sections 0-8 of final PG manuscript.",
+    "PG1_PG10": "True deleted lower Q and original upper F-marginal P; conditional Bernoulli KL chain; recursively proved contact-supported FK coupling mixed under actual conditional K-bits; H_K,m <= log(2) E_phi N_K,m, including common bounded stopping and original nu/rho averaging.",
+    "PG11_PG17": "Exact D_K = Z_K^0 2^rank mu_K^0(E_partition); 2^-rank <= equality probability <= 1 by ferromagnetic quotient equalities; H <= log(2) E_phi rank; rank uses actual outside endpoint connections, and min(m,E rank) retained before history averaging.",
+    "PG18_PG26": "Maximum-degree-six binary-tree four-cycle family at one fixed finite coupling t=sqrt(sqrt(2)-1); leaf source V=2^(n-1)(n+2); every actual terminal zero-query history retains one protected f per descending block; exact upper Ber(s4) versus deleted lower Ber(t) block laws give average H_m >= kappa*m/2 for n>=2m.",
+    "PG27_PG33": "Actual mixed-pin interpolation and binary covariance coupling, specified DSS comparison, lower finite-energy denominator, shared independent uniforms and actual enhanced pin transcript yield H <= s^-1 E_upper sum_fresh min(4,T_K(z)^2), with at most 2m fresh endpoints.",
+    "PG34": "Insert actual mean entropy into frozen EP, retaining min(total response/V,4m^2/n_eff,8m*(log(2)/2+log(2)*C_m)/(s^2*n_eff)); true V_K start and original FK future filtration retained.",
+    "critical_passage": "First finite K, seed, finite query tree and fixed source scale; free-box prefix and finite-pin limits, finite-path witnessed contacts, bounded rank/capped potentials; only then average proper original finite histories. No E_nu|K| or unpaid joint scale/box/history limit.",
+    "Gaussian": "Inherited full Gaussian normalization at every real N>=4, V_N=1 and n_eff,N=A_N^2/Gamma_N^2>=cN; no new exact exponent or all-mesh field theorem.",
+    "unpaid": "Original critical Gaussian C_m=O(1), m(1+C_m)=o(n_eff), small rank/potential averages, and the required uniform positive macroscopic response remain unproved here.",
+    "stopping": "EP requires a deterministic cap at each fixed history/seed. Keep E_nu,rho[a_h*(c0+log(2)*E_phi N_tau)] inside the original average; never insert an expected random cap into the exponential estimate.",
+    "nonimplications": "The finite graph family is not critical Z^3 or full Gaussian; general linear entropy does not refute a linear early-response bound because EP's entropy route is sufficient, not proved necessary. The prior C1 cross-law posterior-norm example has q identically zero and does not refute early response."
+  },
+  "single_text_correction": {
+    "discovered_by": "/root/linear_response during B23 document metadata work; communicated through root and disclosed by author",
+    "prior_visual_miss": "Authors and reviewer had fully visually read the old manuscript without identifying its CR byte; this is retained, not backdated.",
+    "offset_zero_based": 12421,
+    "LF_line": 274,
+    "location": "iid-fair expectation subscript defining Z_K^0 before PG13",
+    "old_segment_decimal": [
+      13,
+      109,
+      32,
+      105,
+      105,
+      100
+    ],
+    "new_segment_decimal": [
+      92,
+      114,
+      109,
+      32,
+      105,
+      105,
+      100
+    ],
+    "unchanged_prefix_bytes": 12421,
+    "unchanged_suffix_bytes": 28425,
+    "old_historical_identity": {
+      "bytes": 40852,
+      "LF": 826,
+      "CR": 1,
+      "sha256": "b2d0ae17cee73e50c09b5a9fe95d3310c2d309341c3cae5eddec22564c197721",
+      "git_blob": "2b09bbd10adcdbb97ecdcb5efcb2578360474f73"
+    },
+    "final_identity_source_id": "PG",
+    "final_CR": 0,
+    "repair": "Author performed one byte-level replacement; all remaining manuscript bytes and mathematics unchanged; final length +1 byte.",
+    "reviewer_check": "No old independent saved copy existed. Reviewer reversed the disclosed replacement from new complete bytes and exactly reproduced old SHA256 and Git blob, then fully read corrected 826 LF. This is reconstruction verification, not possession of an independent old copy.",
+    "verdict_order": "Mandatory textual repair was resolved before final complete PASS; final vote binds corrected PG, not old CR-containing bytes."
+  },
+  "historical_formation_snapshot_read_by_review": {
+    "historical_source_path": "msg/formation-prefix-entropy-geometry-batch-22.md",
+    "bytes": 10280,
+    "LF": 181,
+    "sha256": "50b524631370874a417b2a67d105ec70b9ffd4e7f301cb08ecaa23afe7091fdf",
+    "git_blob": "2452823ec95e05e011ded8e909156d6c2143eb19",
+    "role": "Historical snapshot bound by frozen review, before later author acceptance. Current complete 213-LF formation is independently bound in direct_sources.",
+    "verification": "Exact first 181 LF of the current append-only 213-LF formation reproduces this complete historical SHA256/blob; this prefix check is document metadata."
+  },
+  "execution": {
+    "B22_mathematical_programs": 0,
+    "B22_mathematical_program_runs": 0,
+    "reviewer_diagnostic_reruns": 0,
+    "report_writer_diagnostic_reruns": 0,
+    "metadata": "uv-only Python read bytes, hashes, LF/control bytes, git hash-object, scratch source copies and the exact disclosed reversible text correction/reconstruction; these are not mathematical programs.",
+    "EP_diagnostic": "Earlier EP one-program/two-run diagnostic is not rerun or counted in B22.",
+    "scope": "Only own-unit review, report and this ledger written by this reviewer/report branch; scratch metadata helpers/copies outside repo; other units/shared/README/frozen main and prior reviews unchanged by this branch. AGENTS2 unread. No commit or forum action by this branch.",
+    "GitHub": "Reviewer source fetches worked normally. No cache-clear call or remote mutation performed by reviewer branch."
+  },
+  "identity_scope": {
+    "direct": "Every direct_sources entry binds actual complete local bytes/LF/SHA256 and git hash-object. No historical identity is passed off as a current-file binding.",
+    "peer": "Four complete immutable GitHub plugin returns, whose scratch bytes reproduce returned Git blobs; reader ranges are separately stated.",
+    "self": "This ledger's own identity is to be reported after full readback, not recursively embedded.",
+    "nonpremises": "Later unreviewed candidates and postfreeze peer navigation do not become PG mathematical premises. Previous publication receipt is provenance only."
+  },
+  "publication_policy": {
+    "branch": "main",
+    "B22_actual_parent": null,
+    "B22_commit": null,
+    "status": "Root will publish and independently verify the actual parent/commit in a later receipt; no candidate or stale cached head is asserted here.",
+    "outside_scope": "Other units and shared files read-only; concurrent main work must be retained."
+  },
+  "continuation": {
+    "previous_verified_unit_mathematical_commit": "130413dc1ac54ffe59042c6835ab98e9beb8eb7a",
+    "meaning": "This is the completed B21 publication, not a promised B22 actual parent. B22 publication fields remain null pending root's fresh publication/verification."
+  },
+  "previous_publication_saved_now": {
+    "receipt_source_id": "B21-publication",
+    "writer_read": "Complete final 143-LF receipt read directly and local bytes/hash/blob checked. Remote verification facts below are root's explicit recorded results, not a duplicate immutable-remote audit by this writer.",
+    "commit": "130413dc1ac54ffe59042c6835ab98e9beb8eb7a",
+    "actual_parent": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+    "root_tree": "14d5275e95d78665c3991641bf202dbc2526046c",
+    "research_tree": "565d761e2c2e276b1c45999dc362cb2a3db687eb",
+    "own_unit_tree": "f0837aa68c073b9b87d0795399117f76d3272a96",
+    "verified_file_count": 7,
+    "verified_total_bytes": 144773,
+    "verified_total_LF": 1988,
+    "immutable_verification": "All seven immutable contents and blobs exact; actual-parent diff exactly seven own-unit files; all root entries outside research and all research entries outside this unit unchanged, including 13 peer unit trees.",
+    "concurrent_work_preserved": "Three commits from previous unit mathematical commit to actual parent; 39 compared external paths, cap not reached; own unit unchanged before publication.",
+    "metadata_warning": "One final README EOF blank-line warning was explicitly accepted; no frozen mathematical bytes were changed.",
+    "ref_timeout_and_recovery": "Single non-force update_ref returned ReadTimeout/UNKNOWN. Before any retry, fresh plugin git/ref/heads/main and branches/main GETs both returned exact candidate commit; branch data confirmed parent/root. Then immutable contents, actual-parent diff and layered trees all passed. No retry write or abandoned candidate.",
+    "cache_capability": "Root precisely searched exposed GitHub tool names/descriptions for cache/refresh/reset/reconnect; none was callable. No cache-clear was claimed. Fresh state endpoints and subsequent immutable reads recovered consistent state; no browser/credential fallback.",
+    "proof_boundary": "Receipt is publication provenance only. This ledger writer did not thereby read or review B21 OF1-OF39, and no B21 or later candidate is inserted as a PG proof premise.",
+    "storage_boundary": "Receipt was created after B21 and is saved by B22; it is not claimed to be inside the B21 commit."
+  }
+}
