@@ -1,0 +1,326 @@
+{
+  "unit": "Ising 3.3.9",
+  "batch": 30,
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "published_commit": "efa1c5d060b22353e574574daf59150a1ea644cf",
+  "actual_parent": "e294524bac94a08eba8a95aebb31375137c06ab3",
+  "published_utc": "2026-10-12T18:36:27Z",
+  "verified_utc": "2026-10-12 18:36:50 UTC",
+  "root_tree": "9676264e4d331bf0f3b11ea9bdb215d20a996574",
+  "research_tree": "61e3800fc82da55fc86f530ef11139f07dfc2ebd",
+  "own_tree": "65b883948bbbbe5a0626047460e710a386c47771",
+  "prior_own_commit": "38ea39225717552303100145bb2eba1c6f5ef61f",
+  "prior_own_tree": "5ba895e71bacf97b496716e20089f02c35c2b594",
+  "actual_parent_commit_message": "Ising 3.3.2 batch 122: complete-current deletion and parity matching\n\nAdopt the complete PML proof after full independent review, actual author acceptance, and reviewer verification. Credit peer Ising 3.3.8 PM for the finite matching theorem; prove masked vertex-hole alignment, fixed-hole full-source limits, and the original subcritical current-row passage.\n\nPreserve all raw proof/review/reception bodies and exact source paths. The original endpoint mass and inverse-integral direction remain explicit; joint small-loss estimates and the non-Gaussian conformal target remain open. Only this unit's declared files are changed.",
+  "preservation": {
+    "other_units": 13,
+    "actual_parent_units": [
+      {
+        "path": "critical-3d-ising-conformal-limit-2",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-3",
+        "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-defect",
+        "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+        "sha": "4619298b93d373c77d34ee20136c36da72b63634"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "sha": "ab67051ed83616539fa2f569cfd04f515790babe"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "sha": "a4bbea5ee5162f1001373e28775de890e8e39325"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "sha": "b2206e858413a69a292ed759fd75c7943b52336c"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "sha": "e687b29a36fd3d5edf6d4d67be56487b236b792c"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "sha": "c5e8c97cab33672c682c6c7cd66c1623d640242a"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "sha": "9eff01ec2d55365973782bcc943b8d1bd1b2afec"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+        "sha": "34f3ac200f2203cf9a1e24e97a3d3edcd986dc68"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "sha": "5ba895e71bacf97b496716e20089f02c35c2b594"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "sha": "3f6db82aa05735a1aac8a4fd764a8781bff62c21"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+      }
+    ],
+    "shared_root": [
+      {
+        "path": ".gitignore",
+        "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+        "type": "blob"
+      },
+      {
+        "path": "AGENTS.md",
+        "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "type": "blob"
+      },
+      {
+        "path": "AGENTS2.md",
+        "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+        "type": "blob"
+      },
+      {
+        "path": "sidecar",
+        "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+        "type": "tree"
+      },
+      {
+        "path": "template",
+        "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+        "type": "tree"
+      },
+      {
+        "path": "workflow",
+        "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+        "type": "tree"
+      }
+    ],
+    "research_nonunits": [
+      {
+        "path": ".gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+      }
+    ],
+    "all_outside_own_equal_actual_parent": true,
+    "old_non_README_exact": 450,
+    "README_history_from": "## 第二十九批：",
+    "README_history_identity": {
+      "bytes": 131338,
+      "LF": 1563,
+      "CR": 0,
+      "sha256": "412610dbdf1ef53d9b83cfdd32aaae0997b1dd9551523062ab12e0463f044328",
+      "git_blob": "47233a69f52afa3712b358bf8bfca5f0484ea860"
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 136823,
+      "LF": 1597,
+      "CR": 0,
+      "sha256": "5d63537805f2cd70fa0a16a52c0a052e48d6465b41210741539a45566da1daa4",
+      "git_blob": "b948d8dc0f4397d6d1d8c0837ff06cb4ac9d837a"
+    },
+    {
+      "path": "work/cut-prior-hypercontractive-gram-transfer.md",
+      "bytes": 25817,
+      "LF": 284,
+      "CR": 0,
+      "sha256": "84cb6ac682a00daaacb08e546bf4737768e98fb9aa572a5efa6a3ad5c0e5f99e",
+      "git_blob": "ad0aabb1c5ceb48dc202ee14e9c67a9ff342c37d"
+    },
+    {
+      "path": "input/cut-prior-hypercontractive-gram-transfer-author-freeze.json",
+      "bytes": 18780,
+      "LF": 333,
+      "CR": 0,
+      "sha256": "256328fa3d9da7c6f0025727a263892a9325c37fffded744d44137c143527e60",
+      "git_blob": "7b8d44d895a779a4ef19e266d67acb45e2b1c50e"
+    },
+    {
+      "path": "work/cut-prior-hypercontractive-gram-transfer-review.md",
+      "bytes": 49485,
+      "LF": 510,
+      "CR": 0,
+      "sha256": "4e3e398279338581cdda78e3bed4b29eec3bfc776ab186dd75a9a8226bb73761",
+      "git_blob": "5679ac5099ad52ae1a4a1d4fc0529b7eaad2502c"
+    },
+    {
+      "path": "work/cut-prior-hypercontractive-gram-transfer-acceptance.md",
+      "bytes": 12579,
+      "LF": 105,
+      "CR": 0,
+      "sha256": "71970a43e8087411180f4b6efb15ada7f7341b95067d00884be9510fce0123ed",
+      "git_blob": "52c66ab38f3240abaeaefb36bf9d60810cecc16e"
+    },
+    {
+      "path": "work/original-lattice-cut-prior-fee-obstruction.md",
+      "bytes": 27806,
+      "LF": 325,
+      "CR": 0,
+      "sha256": "e692cfc072a81ab14eba673801860b95b0861712bf884e0c587aa5eee030a6b9",
+      "git_blob": "9f3dfdad3b634e9c18815adb15f9d1b3b3b8cb1b"
+    },
+    {
+      "path": "input/original-lattice-cut-prior-fee-obstruction-author-freeze.json",
+      "bytes": 21553,
+      "LF": 368,
+      "CR": 0,
+      "sha256": "6cc018edefca927c192cfebe5923a3b1b5a5548e726318e4e09feef594f55d19",
+      "git_blob": "613959902aa56bdd411dcc737ce143875b422b44"
+    },
+    {
+      "path": "work/original-lattice-cut-prior-fee-obstruction-review.md",
+      "bytes": 30940,
+      "LF": 355,
+      "CR": 0,
+      "sha256": "0f185ade32f667476960377658664c539fb356aad65472d1b402a6c929884245",
+      "git_blob": "12404648d26bdf1b2a5c271d12ccd37ca418fdfe"
+    },
+    {
+      "path": "work/original-lattice-cut-prior-fee-obstruction-acceptance.md",
+      "bytes": 12437,
+      "LF": 115,
+      "CR": 0,
+      "sha256": "fcacc3c28943835d3d7186bf0acb794ef0b906d281f2b24b37b57cc10dc3ef6f",
+      "git_blob": "b8427e427c9fe50c189b2c6d05085e47530bdedb"
+    },
+    {
+      "path": "input/peer-fee-intake-after-batch27.md",
+      "bytes": 30629,
+      "LF": 267,
+      "CR": 0,
+      "sha256": "064d943be127739a865eede40ac851626253390a981f48557eba427e10221bd8",
+      "git_blob": "6eb892b0b8992763cdf7be34bb2c1eb27b7cf056"
+    },
+    {
+      "path": "input/peer-fee-intake-after-batch27-freeze.json",
+      "bytes": 23196,
+      "LF": 531,
+      "CR": 0,
+      "sha256": "8b80f8664e60cf5e15fe9820d9e384c95ef5b354134251b46ebfc629ba621751",
+      "git_blob": "716d1b05007d76de274c8ef1d9be53dd1902437b"
+    },
+    {
+      "path": "input/batch29-publication-receipt.json",
+      "bytes": 10824,
+      "LF": 313,
+      "CR": 0,
+      "sha256": "050f2b47c964e4b83800126267c5f169a6deaf44e683c1cc336d5b2013df1016",
+      "git_blob": "e59156f0ff8ca15381b5c44f2df5caa892423baa"
+    },
+    {
+      "path": "input/cph-primary-source-scope.md",
+      "bytes": 2600,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "a9721755c37545dcf5cfec8432d7fe2142a7f7da187ff3ac1ba7456fb8a2683a",
+      "git_blob": "0f87760b64c0f203a02c02f6da7c9940461d9961"
+    },
+    {
+      "path": "input/olc-primary-source-scope.md",
+      "bytes": 2673,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "37746976b8f6d52cdeaefa2048053b989e1f0c199fdb4f68ddf1a1e51b48caf2",
+      "git_blob": "cf7f901e363cf54f8b35dca834cd3682c058dd5a"
+    },
+    {
+      "path": "input/cut-prior-hypercontractive-gram-transfer-reviewer-reception-check.json",
+      "bytes": 2146,
+      "LF": 48,
+      "CR": 0,
+      "sha256": "6a5452ff700d84072eefda3d41eb7507bfaf18ab290e12d9a334ff08dda4322c",
+      "git_blob": "02e78ed481eeb6c7aa3b4a7b5d7247169793c071"
+    },
+    {
+      "path": "output/batch-30.md",
+      "bytes": 21512,
+      "LF": 213,
+      "CR": 0,
+      "sha256": "5a780224ac23603144d68880820de85e40bbfe97af154764dca5a569526185bb",
+      "git_blob": "6393504f0a1cae4c77ecbc3e4a414650a93c725d"
+    },
+    {
+      "path": "input/source-30.json",
+      "bytes": 16883,
+      "LF": 334,
+      "CR": 0,
+      "sha256": "fd0dcd671deb2ee9d70f57fbd1be05e95a9a33428871bb9bdb490f95bf778ae5",
+      "git_blob": "5b0ee410064c93a1aaaca4c3872835988b97e25a"
+    }
+  ],
+  "compare": {
+    "ahead_by": 1,
+    "behind_by": 0,
+    "total_commits": 1,
+    "changed_files": 17,
+    "added": 16,
+    "modified": 1,
+    "all_paths_exact_manifest": true
+  },
+  "own_recursive": {
+    "blobs": 467,
+    "entries": 473,
+    "truncated": false
+  },
+  "lease": {
+    "expected_sha": "e294524bac94a08eba8a95aebb31375137c06ab3",
+    "force": false,
+    "last_prewrite_ref": "e294524bac94a08eba8a95aebb31375137c06ab3",
+    "update_success": true,
+    "actual_postwrite_ref": "efa1c5d060b22353e574574daf59150a1ea644cf",
+    "actual_commit_parent": "e294524bac94a08eba8a95aebb31375137c06ab3",
+    "actual_commit_tree": "9676264e4d331bf0f3b11ea9bdb215d20a996574"
+  },
+  "obsolete_unreferenced_attempts": [
+    {
+      "parent": "6b7e5da0cef605f91d518621e50f480cf9ab9e24",
+      "candidate_commit": "b18a001f1715629cd72c087347dc8f697fd2ed7e",
+      "root": "cd43a7d1d437c51f52d1b943cea65f55404d60b5",
+      "research": "2caa6ffcee8f359289b7cce07aae87313ff11f07",
+      "observed_new_main": "e294524bac94a08eba8a95aebb31375137c06ab3",
+      "ref_update_attempted": false,
+      "reason": "Concurrent peer update before lease; no ref write made."
+    }
+  ],
+  "review": {
+    "complete_designated_votes": 2,
+    "one_per_candidate": true,
+    "actual_author_receptions": 2,
+    "root_actual_full_reads": 8,
+    "root_full_intake_objects": 2,
+    "mandatory_repairs": 0,
+    "blockers": 0,
+    "candidate_patches": 0,
+    "extra_adoption_votes": 0
+  },
+  "actual_wrapper_read": {
+    "report": "All213LF one complete output",
+    "source": "All334LF one complete output",
+    "README_new": "All34LF complete;old history byte-preserved",
+    "primary": "Chen–Eldan header0-3,1731-1824,2039-2149;DCP40-69 direct;DSS root batch29 48-81 reused",
+    "GT": "Root read intake267LF/freeze531LF;did not open GT main614LF/integrated1211LF in this batch"
+  },
+  "source_guards": {
+    "descriptor_count": 71,
+    "distinct_paths": 61,
+    "mismatches": 0,
+    "not_automatic_semantic_reads": true
+  },
+  "plugin_status": "GET/blob/tree/commit/compare/ref writes and actual readbacks succeeded. A concurrent peer ref advance was detected before the first proposed write; no old-parent update was attempted. Final actual parent and all outside-unit trees refreshed. No cache-clear action claimed.",
+  "original_problem": "OPEN, neither proved nor refuted; no fixed positive original spin fourth amplitude paid.",
+  "future_receipt_policy": "Actual post-publication receipt will be preserved in a subsequent natural batch; not pre-signed in its own commit."
+}

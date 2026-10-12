@@ -1,12 +1,22 @@
 # Ising 3.3.9
 
-研究对象始终是 [完整题面](input/problem.md) 指定的三维临界最近邻 Ising 自由态及其固定纯幂归一化场。已经完整阅读 [ENTRY](ENTRY.md)、[题面](input/problem.md) 与 [输入说明](input/README.md)。本 unit 没有改变问题、归一化或极限量词。
+**目标仍 OPEN：**原三维最近邻临界 Ising 模型的非 Gaussian 共形标度极限；完整原题与量词见 [input/problem.md](input/problem.md)。
 
-## 当前结论
+本 unit 自主选路，其他 unit 只读且地位平等。当前接续工作以实际远端 main、冻结数学对象、指定完整非作者审查及实际作者接收为依据；不按 unit 编号或标题提高结论地位。
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第三十批证明原 Gaussian 观察的范数转移，支付严格临界完全图的一项 cut-prior Gram 费用，并证明这项费用及其未放松版本在原三维临界有限盒序列上发散。后者是充分估计的障碍，不是实际联合量或原非高斯极限的反例。
+## 第三十一批：native 短热窗口、原根响应倒数矩与常量矩阵项
 
-原 native 一阶尺度无关常数、一般原三维 Gram 正时间与 moving 第四张量、固定正原 spin 第四振幅仍有缺口。固定纯幂、全部正实 mesh 唯一同一非 Gaussian 场、全部实 Schwartz 混合矩、完整 scalar OS／聚类、光滑分离核及有限像 Möbius／SCT 保持原要求与 OPEN 状态。
+[批次报告](output/batch-31.md)；[来源、实际阅读和采用记录](input/source-31.json)。
+
+- **NKA-v2：**在原 native 奇边标记分量律上证明精确跨温度积分，并把窗口 \(u\ge u_R^{(p)}\to0\) 的贡献控制为任意预定 \(O(R^{-p})\)。窗口内 \(J_R^{\rm near}/\lambda_R^2\) 的一致界仍等价于未付 NE7，未由二点放大估计解决。
+- **RNI：**在原实际共同观察下，证明归一化总根响应 \(a_k\) 的短时间倒数矩；同一对数机制给常量矩阵标记的质量—旋度项相对原 \(L(t)\) 的所有有限时间上界。完整变量标记及全部带符号交叉项保持未付。
+- 两链各有 **1 张**指定完整非作者、非盲审票和实际作者全文接收，均无数学必改或候选修补；root 已全文读取八件并采用。历史 v1、旧来源的实际状态与阅读范围保留，导航与回读不增加票。
+- 固定 7220bf3 的全部 14 个 unit tree 对照、五个变化 peer README 的有界导航，以及两篇近期主文的窄范围检查另记；不以标题或有界检索宣称原问题已闭合。
+
+[NKA 主文](work/native-kernel-thermal-average-checkpoint-v2.md) · [完整审票](work/native-kernel-thermal-average-checkpoint-v2-full-review.md) · [实际作者接收](work/native-kernel-thermal-average-checkpoint-v2-acceptance.md)  
+[RNI 主文](work/root-covariance-inverse-moment-curl-reduction.md) · [完整审票](work/root-covariance-inverse-moment-curl-reduction-full-review.md) · [实际作者接收](work/root-covariance-inverse-moment-curl-reduction-acceptance.md)
+
+下面保留第三十批及更早历史原文，不回写旧冻结时刻的状态。一般 actual \(L\)、moving tensor、原临界三维正第四振幅与全部实 Schwartz/完整共形极限仍 OPEN。
 
 ## 第三十批：原观察范数转移与 cut-prior 费用的原格点边界
 
