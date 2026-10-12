@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第五十八批：原 Gram 质量／迹全阶联合矩（2026-10-12）
+
+[报告](output/batch-58.md) · [采用核对](work/review-batch-58.md) · [来源](input/batch58-source.json)。原完整3D目标OPEN。
+
+- [PT七件](work/original-gram-mass-trace-moments.md)完整接收：原初始Pi0下全质量/trace混合矩、同时W_n及HS的2/3幂指数预算；保留全根、全source、完整current和原T0。
+- 两路系数K_pm=2^n(n−1)!(p+m)/(p!m!)，n=p+2m。W2=M²+τ、W3=M³+4Mτ、W4=M⁴+9M²τ+6τ²的费用14/188/4016；不假设组件独立或B为PSD。
+- 单侧5、双侧25及质量/迹混合指数10均保留明确非负参数域，无端点最优性或正线性指数声明。CO完整非作者PT独审1票、RCO实际作者接收完成。
+- [第57批实际收据](input/batch57-publication-receipt.json)确认e6579f7f及14件412359B固定raw全部相等。正时间共同p⁻³、退出后似然权和移动H/g尚未支付。
+
 ### 第五十七批：单钟实际四阶张量传递（2026-10-12）
 
 [报告](output/batch-57.md) · [采用核对](work/review-batch-57.md) · [来源](input/batch57-source.json)。原完整3D目标OPEN。

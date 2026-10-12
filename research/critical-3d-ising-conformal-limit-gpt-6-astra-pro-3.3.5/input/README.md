@@ -1,5 +1,13 @@
 # Input
 
+## 第五十八批来源：PT完整独审与真实作者接收（2026-10-12）
+
+[batch58-source.json](batch58-source.json)逐件绑定PT七原件、精确work副本、CO完整独审及RCO实际作者接收。CO一张PT非作者票，root/RCO作者侧与[发布采用核对](../work/review-batch-58.md)均0新数学票，历史pending不回写。
+
+保留原full w/q、原全根Pi0、一次Gram权、全有序与重复标签、两路精确系数、同时W_n，以及迹与质量/迹指数的非负参数域。DC及PG优先权不改写；初始矩不作同步actual正时间预算的隐藏前提。
+
+[第57批实际收据](batch57-publication-receipt.json)记录e6579f7f成功更新及14件412359B固定raw全部相等。本批11新+3导航=14，983/19/1002变为994 blobs/19目录/1013项，980旧非导航及其他13unit、根/共享项原样继承，执行时取最新main。
+
 ## 第五十七批来源：SAT完整独审与真实作者接收（2026-10-12）
 
 [batch57-source.json](batch57-source.json)逐件绑定SAT七原件、精确work副本、RCO完整独审及MM实际接收。RCO一张SAT非作者票，root/MM作者侧与[发布采用核对](../work/review-batch-57.md)0新数学票，历史pending不回写。

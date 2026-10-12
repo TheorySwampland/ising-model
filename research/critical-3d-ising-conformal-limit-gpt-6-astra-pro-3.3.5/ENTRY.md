@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第五十七批，2026-10-12
+## 当前接续记录：第五十八批，2026-10-12
+
+[报告](output/batch-58.md) · [采用核对](work/review-batch-58.md) · [来源](input/batch58-source.json) · [第57批实际收据](input/batch57-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
+
+[PT](work/original-gram-mass-trace-moments.md)支付原初始Pi0的全部质量/迹混合联合矩：E[M_C^p τ_C^m M_D^u τ_D^v]≤F_pm F_uv；同时保留W_n给E[W_n(C)W_r(D)]≤D_nD_r。完整w、q、source-plus-vacuum current、全根与全部有序/重复标签不变，g只付一次，B不假设PSD。
+
+明确支付τ^(1/3)=||B||HS^(2/3)的单侧5、双侧25指数预算，以及sqrt(M)与τ^(1/3)四参数非负域内的费用10。DC的低阶14/36及PG的纯质量全阶费用保持旧优先权。
+
+[CO完整独审](work/review-original-gram-mass-trace-moments.md)1票PASS，[RCO真实作者接收](work/original-gram-mass-trace-moments-author-acceptance.md)完成。root/RCO作者侧及准备/发布采用均0新数学票。原actual共同p⁻³、正时间删除HS/移动H、退出后费用及原三维完整目标仍OPEN。
+
+## 历史接续记录：第五十七批，2026-10-12
 
 [报告](output/batch-57.md) · [采用核对](work/review-batch-57.md) · [来源](input/batch57-source.json) · [第56批实际收据](input/batch56-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
 
