@@ -1,0 +1,447 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "023",
+  "original_target": "OPEN",
+  "baseline": {
+    "commit": "642607fbbe859fd6a0005ef652a55f56a6e8b486",
+    "own_tree": "1d6ee2574525466fc95f3050ffd29cb5bc1d5688",
+    "own_blobs": 434,
+    "receipt": "msg/publication-022.md"
+  },
+  "file_inputs": [
+    {
+      "path": "work/coupling-downward-gaussian-transfer.md",
+      "bytes": 27397,
+      "lf": 283,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "d79a0f9308011357501dc687887009c14515d17e",
+      "sha256": "1c59c902d2e828a07d2b68e89a8e78a2dff3ede33f35805d27d41f278cd2c63f"
+    },
+    {
+      "path": "work/review-coupling-downward-gaussian-transfer.md",
+      "bytes": 34718,
+      "lf": 258,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "43053ed822b7051e921174e701ebc74414f214d3",
+      "sha256": "482bad55c5e5edcc59e6c5df1e350bd9ac2d3ce744e8350c74264ef9bf86f971"
+    },
+    {
+      "path": "msg/coupling-downward-gaussian-transfer.md",
+      "bytes": 18664,
+      "lf": 106,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "92f45d1870a1e06fdd9b242b26a2d282e6bc3b79",
+      "sha256": "1943d4a55c5c5ff59bfaf94a3f2958fccdcf4d855807a91c3f1cc76570b6848c"
+    },
+    {
+      "path": "msg/publication-022.md",
+      "bytes": 6933,
+      "lf": 58,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "fb8935aa27e012646cd899d4f7206f132bdc208f",
+      "sha256": "1071914446bfb8f0082b8385c2fcf9b49303cddb782340438bce3eaf1a81fd5f"
+    },
+    {
+      "path": "msg/remote-update-023.md",
+      "bytes": 12168,
+      "lf": 62,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "e5c6f87a060a587aebb869b53cbdc0249f366b12",
+      "sha256": "efdd813012dcc9b4dddde9d7172d70d0ff2f642429cee7d2669eaea454802a53"
+    }
+  ],
+  "mathematical_object": {
+    "id": "CDG",
+    "main": "work/coupling-downward-gaussian-transfer.md",
+    "review": "work/review-coupling-downward-gaussian-transfer.md",
+    "accepted_handoff": "msg/coupling-downward-gaussian-transfer.md",
+    "full_scope": "Eight main sections, CDG1–24, all unnumbered proofs and exclusions; fixed countable canonical free lower models, signed mixed moments, complex entire transforms, scalar ratios, single-amplitude sufficient input, uniform fixed-m BL, H2+G branch and actual conditional kernels.",
+    "model": "Original zero-field NN critical free reference; lower0<=J_e<=beta_c on the same original NN edges; every fixed-mesh reference source nonnegative l1; all sources/couplings/holes fixed during free passage.",
+    "assumptions": {
+      "finite_exact": "No H2/E_Delta/G needed for exact comparison inequalities at each fixed source.",
+      "vanishing_errors": "Bounded reference variance, plus either one fixed positive-amplitude B_a(T0)->0 or fourth deficit K_a->0.",
+      "bulk_specialization": "Exactly original fixed-c, fixed-Delta H2 plus separate G;1/2<Delta<1, compact smooth positive envelope; fourth-moment UI paid.",
+      "random_kernels": "Actual conditional law must separately be identified as a measurable canonical free lower kernel."
+    },
+    "conclusions": [
+      "Each actual lower covariance C gives mixed-moment error<=d_(a,k) and entire-transform error<=F_a(sum|z_j|).",
+      "A single positive reference amplitude suffices; scalar full-hole ratio retains the whole actual variance loss.",
+      "Uniform bounded-Lipschitz approximation for fixed finite dimension, allowing singular moving actual covariances.",
+      "Random-kernel comparison preserves bounded environment tests; annealed limits can be covariance mixtures."
+    ],
+    "nonclaims": [
+      "No proof of H2 or G, no Gaussian-branch exclusion or critical rate.",
+      "No arbitrary signed scalar deficit positivity, no higher-Ursell sign claim, no replacement of signed variance by its absolute-source counterpart.",
+      "No common endpoint covariance, variance-retention floor, growing-dimensional or total-variation Gaussian approximation.",
+      "No automatic actual random-kernel identification; no physical plane-trace specialization.",
+      "Actual FCS positive reflection rungs add edges absent from the reference; folded hidden2beta_c couplings are not admitted by this order.",
+      "No original deletion-minus-compensation floor or complete non-Gaussian real-mesh Schwartz/OS/Mobius/SCT limit."
+    ],
+    "attribution": "WI supplies the existing labeled all-order comparison; CP supplies the existing scalar order/positive integral/quartic bound. CDG is a uniform matching-actual-covariance application, not a priority claim for those results.",
+    "roles": {
+      "contributors": [
+        "root / Lacia",
+        "audit_response"
+      ],
+      "new_independent_reviewer": "peer032",
+      "verdict": "PASS, no required correction; complete new13-section review",
+      "reviewer_prior_roles": "DBM/CWR/MIO formation; FQE/MSC/MSIL independent reviews. None is a CDG premise or formation role.",
+      "root_receiving_role": "Contributor acceptance after actual complete reads; no additional independent mathematical vote."
+    },
+    "exact_pre_review_handoff": {
+      "bytes": 14374,
+      "lf": 90,
+      "CR": 0,
+      "git_blob": "5b9b0c8e58b8a86b0728ce39fc147f4287281ae3",
+      "sha256": "11716c93d070fbd485a2be584d8f6ee8ddb2d470ec2f8375c6b9bfde943adce9"
+    },
+    "completed_chronology": {
+      "author_main_full_read": "Final1–283, clock2026-10-12 17:07:37 UTC.",
+      "author_prehand_full_read": "Final1–90 and identities, clock2026-10-12 17:09:10 UTC.",
+      "reviewer_final_full_self_read": "Review1–90/91–180/181–258, clock2026-10-12 17:25:09 UTC.",
+      "author_full_review_read_and_acceptance": "Review1–90/91–180/181–258 actually read before clock17:26:08 UTC; full acceptance subsequently appended only91–106.",
+      "author_appended_acceptance_readback": "Actual91–106 and all frozen identities/prefix verified before clock17:26:50 UTC.",
+      "reviewer_acceptance_scope_readback": "Actual91–106 and exact unchanged prehand/main/review, clock17:29:30 UTC; no new vote.",
+      "root_main_prehand_read": {
+        "main": "d79a0f9308011357501dc687887009c14515d17e",
+        "mainRanges": [
+          "1–145",
+          "146–283"
+        ],
+        "prehand": "5b9b0c8e58b8a86b0728ce39fc147f4287281ae3",
+        "prehandRanges": [
+          "1–90"
+        ],
+        "PK": {
+          "path": "work/positive-kernel.md",
+          "blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+          "range": "1–111",
+          "adopted": "H2 and G definitions only; no later conditional kernel theorem"
+        },
+        "afterReadClock": "2026-10-12 17:20:32 UTC",
+        "status": "complete contributor reading, no new independent mathematical vote"
+      },
+      "root_review_and_actual_acceptance_read": {
+        "review": [
+          "1–90",
+          "91–180",
+          "181–258"
+        ],
+        "acceptance": [
+          "91–106"
+        ],
+        "after_read_clock": "2026-10-12 17:31:01 UTC",
+        "status": "Full conditional argument accepted by a contributor."
+      },
+      "root_document_identity_check": {
+        "after_check_clock": "2026-10-12 17:32:21 UTC",
+        "checked": "Frozen CDG main/review/finalhand and exact90LF prehand, plus CP reverse-map objects."
+      }
+    }
+  },
+  "repository_primary_sources": [
+    {
+      "id": "CP",
+      "cache_path": "/workspace/scratch/9106bc15cc36/cdg023-sources/cp-e723ef71.md",
+      "bytes": 21406,
+      "lf": 522,
+      "CR": 0,
+      "git_blob": "afc00bb9a1d5d7a8c0d76261ff0f61f71360d2af",
+      "sha256": "9868cb623cd8eefd704508da32bf23d764f56bd3986da64ecb2c5a991b6c70ed",
+      "pin": "e723ef71713ae8484b56ef911fda5ffdca3ded3a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md",
+      "adopted": "CP1–15: normalized scalar order, positive-clock integral, quartic bound, fixed-l1 countable free passage. CP16–22 were read but are not adopted premises.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e723ef71713ae8484b56ef911fda5ffdca3ded3a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md"
+    },
+    {
+      "id": "CP_review_wrapper",
+      "cache_path": "/workspace/scratch/9106bc15cc36/cdg023-sources/cp-review-e723ef71.md",
+      "bytes": 56586,
+      "lf": 530,
+      "CR": 0,
+      "git_blob": "99ab4d6af4a62401d9c7c7fb00b627b423ac4cf7",
+      "sha256": "b1cb4a0d19da27195b3ec6536c7c6e8dbd5b53251ff011f83933d0fa22d469a6",
+      "pin": "e723ef71713ae8484b56ef911fda5ffdca3ded3a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-clock-positive-integral-scalar-deletion-bound.md",
+      "adopted": "Complete review/actual acceptance/canonical correspondence source record, not a new CP vote.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e723ef71713ae8484b56ef911fda5ffdca3ded3a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-clock-positive-integral-scalar-deletion-bound.md"
+    },
+    {
+      "id": "WI",
+      "cache_path": "/workspace/scratch/9106bc15cc36/cdg023-sources/wi-070dcdf0.md",
+      "bytes": 17165,
+      "lf": 305,
+      "CR": 0,
+      "git_blob": "8adf595f9eb316e9908855e0260afdfddfed08c1",
+      "sha256": "7b5ba93b5eca62cfcf38e7c35c34d876277e7de94e107fab28d1a7bae787ad3c",
+      "pin": "070dcdf05c3784093e896738009e50a0c6670f56",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md",
+      "adopted": "Existing all-even labeled remainder order WI(3), including repeated physical positions; complete finite proof checked. CDG pays its own countable and l1 passage.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md"
+    },
+    {
+      "id": "WI_review",
+      "cache_path": "/workspace/scratch/9106bc15cc36/cdg023-sources/wi-review-070dcdf0.md",
+      "bytes": 22393,
+      "lf": 188,
+      "CR": 0,
+      "git_blob": "c5624f91197540a29925b60f4021c6f42074e220",
+      "sha256": "c64a0673729fe7b8a478b17483d0ec50ff04bd8ee6bd6ceb1f14be4ad554dd9a",
+      "pin": "070dcdf05c3784093e896738009e50a0c6670f56",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/wick-increment-comparison-review.md",
+      "adopted": "Complete review and canonical/status receipt; no newly manufactured historical reception.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/msg/wick-increment-comparison-review.md"
+    },
+    {
+      "id": "SEP",
+      "cache_path": "/workspace/scratch/9106bc15cc36/cdg023-sources/root-clock-070dcdf0.md",
+      "bytes": 11241,
+      "lf": 303,
+      "CR": 1,
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "pin": "070dcdf05c3784093e896738009e50a0c6670f56",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "adopted": "1–180: complete normalized arbitrary-integer-charge finite clock proof and replica identity, not the whole303LF applications.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md"
+    },
+    {
+      "id": "MR",
+      "cache_path": "/workspace/scratch/9106bc15cc36/cdg023-sources/root-mr-bc175f5b.md",
+      "bytes": 24531,
+      "lf": 398,
+      "CR": 0,
+      "git_blob": "656b67288e43c8fc86d6941276f735e669c8e25b",
+      "sha256": "0325b79f5b61f358f6d1fdab30d575b72dff853bc34b4a6fc194c36474a3cb16",
+      "pin": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md",
+      "adopted": "1–180: entire finite Lemma2.1 positive-real-weight disk-contraction/Hadamard proof. No later magnetization/random-domain claims.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md"
+    }
+  ],
+  "root_actual_source_reading": {
+    "CP": {
+      "path": "/workspace/scratch/9106bc15cc36/cdg023-sources/cp-e723ef71.md",
+      "ranges": [
+        "1–180",
+        "181–350",
+        "351–522"
+      ],
+      "adopted": "CP1–15 and fixed-l1/countable-free passage only; CP16–22 actually read but EFNR ancestry not newly reviewed/adopted"
+    },
+    "CP_wrapper": {
+      "ranges": [
+        "1–105",
+        "106–210",
+        "211–320",
+        "321–425",
+        "426–530"
+      ],
+      "scope": "complete wrapper, complete379LF preserved review, complete83LF actual acceptance and reversible status map"
+    },
+    "WI": {
+      "ranges": [
+        "1–155",
+        "156–305"
+      ],
+      "adopted": "full finite labeled WI(3) and explicit proof; CDG pays countable/l1 passage independently"
+    },
+    "WI_review": {
+      "ranges": [
+        "1–94",
+        "95–188"
+      ],
+      "scope": "complete review and canonical correspondence/status supplements, no new WI vote"
+    },
+    "clock": {
+      "path": "/workspace/scratch/9106bc15cc36/cdg023-sources/root-clock-070dcdf0.md",
+      "bytes": 11241,
+      "lf": 303,
+      "CR": 1,
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "ranges": [
+        "1–180"
+      ],
+      "adopted": "complete finite group positivity and normalized arbitrary integer-charge comparison plus two-replica identity; not full303LF signed-energy applications"
+    },
+    "MR": {
+      "path": "/workspace/scratch/9106bc15cc36/cdg023-sources/root-mr-bc175f5b.md",
+      "bytes": 24531,
+      "lf": 398,
+      "CR": 0,
+      "git_blob": "656b67288e43c8fc86d6941276f735e669c8e25b",
+      "sha256": "0325b79f5b61f358f6d1fdab30d575b72dff853bc34b4a6fc194c36474a3cb16",
+      "ranges": [
+        "1–180"
+      ],
+      "adopted": "complete finite Lemma2.1 real-positive-source disk-contraction/Hadamard proof; no magnetic-domain/Binder theorem adoption"
+    },
+    "afterCompleteReadsClock": "2026-10-12 17:19:01 UTC"
+  },
+  "root_CP_exact_text_restoration": {
+    "method": "Read complete canonical wrapper, then reverse its three stated editorial replacements once each in reverse order, in memory. Extract original review wrapper41–419 and acceptance424–506. No source file modified.",
+    "originals": {
+      "main": {
+        "bytes": 21296,
+        "lf": 522,
+        "CR": 0,
+        "git_blob": "d672225695cf09bb814de8f6e96ecfd10dbc0a0b",
+        "sha256": "348d1db2ce2f2d7b89e2bc8a03998af8d8b78c45cc0f703500d27983943c6d62"
+      },
+      "review": {
+        "bytes": 39945,
+        "lf": 379,
+        "CR": 0,
+        "git_blob": "2043a3881315c1b8939a328a9c6e88ac89d2ee35",
+        "sha256": "a3db26f05dda0b3a7432ce679f8b98479938ce9f8570cd0eec1b5d8966e5b5b6"
+      },
+      "acceptance": {
+        "bytes": 9136,
+        "lf": 83,
+        "CR": 0,
+        "git_blob": "9d739926a866a44d1214f306c3c46c5c6b5e2132",
+        "sha256": "0d3c52d47ff9ceea0780b7f09e2902ead0f33a5d227d5c737c2d667c497bac3e"
+      }
+    },
+    "after_check_clock": "2026-10-12 17:32:21 UTC",
+    "scope": "Byte preservation verification, not another participant's historical receiving act or a new CP review vote."
+  },
+  "author_source_reading": {
+    "record": "msg/coupling-downward-gaussian-transfer.md §§4–6, unchanged pre-review90LF",
+    "CP": [
+      "1–180",
+      "181–360",
+      "361–522"
+    ],
+    "CP_wrapper": [
+      "1–160",
+      "161–320",
+      "321–480",
+      "481–530"
+    ],
+    "WI": [
+      "1–165",
+      "166–305"
+    ],
+    "WI_review": [
+      "1–180",
+      "181–188"
+    ],
+    "SEP": [
+      "1–180"
+    ],
+    "MR": [
+      "1–180"
+    ],
+    "HF": {
+      "pin": "388e0d5856a451fe6857237ffcade012a7a1a895",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md",
+      "git_blob": "4b5d8b43f4bfac1e6010df8b04f6fe68e7f70ddf",
+      "bytes": 26741,
+      "lf": 682,
+      "sha256": "749bc26bb553d5fa8039bbc2124cc0e7f794990b3de58702349896ec5e565a1b",
+      "ranges": [
+        "1–100",
+        "350–682"
+      ],
+      "scope": "Bounded credit/comparison, includesHF18–20; middle/review unread. Root and new reviewer did not newly read HF. No priority claim or hidden adopted premise."
+    },
+    "PK": "Fresh1–111 definitions; prior complete FCS authorship/source/review reading retained.",
+    "restoration": "Author's separate complete raw retrieval and exact CP reverse-map/restoration checks before16:54:49 UTC, recorded in handoff."
+  },
+  "reviewer_source_reading": {
+    "record": "work/review-coupling-downward-gaussian-transfer.md §§1–2",
+    "CP": [
+      "1–180",
+      "181–360",
+      "361–522"
+    ],
+    "CP_wrapper": [
+      "1–110",
+      "111–220",
+      "221–330",
+      "331–420",
+      "421–530"
+    ],
+    "WI": [
+      "1–155",
+      "156–305"
+    ],
+    "WI_review": [
+      "1–100",
+      "101–188"
+    ],
+    "SEP": [
+      "1–180"
+    ],
+    "MR": [
+      "1–180"
+    ],
+    "own_inputs": "Earlier PK1–111 and complete FCS retained; fresh PK32–53 and FCS1–44/101–167/225–295; exact identities checked.",
+    "preservation": "Independently reversed CP3 edits, extracted exact379LF review/83LF acceptance and matched original identities; raw SEP CR retained.",
+    "limits": "No new HF, EFNR or every historical primary paper audit; full reading of CP16–22 did not adopt those current-row premises."
+  },
+  "own_definition_inputs": [
+    {
+      "id": "PK",
+      "path": "work/positive-kernel.md",
+      "bytes": 35888,
+      "lf": 605,
+      "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+      "sha256": "19dbc0d738cb83221d864d0d72de4a7b1bb6dbddd0719b392ffcd09feb962548",
+      "root_new_read": "1–111, adopted H2/G definitions only."
+    },
+    {
+      "id": "FCS",
+      "path": "work/folded-cluster-source-law.md",
+      "bytes": 37217,
+      "lf": 422,
+      "git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+      "sha256": "1f9809d26e2a380bf40b3a95272726d56a9a2747ee71f256e12ca0b8cf33b1be",
+      "published_commit": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "root_read": "Prior completed full main/review/adoption retained; no fresh whole vote claimed."
+    }
+  ],
+  "administrative_records": {
+    "publication022": {
+      "path": "msg/publication-022.md",
+      "actual_commit": "642607fbbe859fd6a0005ef652a55f56a6e8b486",
+      "actual_parent": "bf5f6372efc682f9750bb1edd30637e33632f56f",
+      "committer_date": "2026-10-12T17:31:24Z",
+      "verification_clock": "2026-10-12 17:31:34 UTC",
+      "paths": 15,
+      "blobs": 434,
+      "too_large_returned": null,
+      "root_full_receipt_read": "1–58 before2026-10-12 17:35:01 UTC"
+    },
+    "peer_intake": {
+      "path": "msg/remote-update-023.md",
+      "author": "audit_020",
+      "snapshots": [
+        "bf5f6372efc682f9750bb1edd30637e33632f56f",
+        "4286cb6dc07f85934a8f1e381a9a30d622f36933"
+      ],
+      "author_read": "Both README1–69 only; full CMU122LF and full b32report250LF. Complete README raw bytes metadata-only.",
+      "author_source_read_clock": "2026-10-12 17:36:50 UTC",
+      "author_final_record_full_read_and_identity_clock": "2026-10-12 17:40:47 UTC",
+      "root_full_record_read": "1–62, all five sections; clock 2026-10-12 17:41:32 UTC",
+      "limits": "Root's record read is not a new direct read of these four peer sources. No CMU/HC/CN/TG/KR main/review/acceptance/ancestor adoption or CDG premise."
+    }
+  },
+  "root_report_full_read": {
+    "path": "output/batch-023.md",
+    "ranges": [
+      "1–90",
+      "91–163"
+    ],
+    "after_read_clock": "2026-10-12 17:41:32 UTC"
+  },
+  "unexecuted_work": "MCI024 and later actual-joint marked-law work are separate and excluded; no023 publication or Forum action is pre-recorded.",
+  "execution": "GitHub access via plugin only. Python via uv run solely for documents and identities; no mathematical program, simulation, enumeration, CAS, formal checker, old diagnostic, peer/shared edit or newly read stopped-session last-record time."
+}
