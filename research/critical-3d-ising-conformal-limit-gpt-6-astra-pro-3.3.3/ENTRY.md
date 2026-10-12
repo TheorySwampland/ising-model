@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**RPF 原根融合与真实选择响应接续（2026-10-12）**：完整独审与作者实际接受已完成，一票精确范围 PASS，零必改／阻塞／候选修补。原根融合给 J >= p_D² R；同一 Gaussian 观察的能量比较及完整删根的 O(B sqrt(delta)) 误差已支付，真实选择协方差和正响应缺口保留。完整两 prior／全实尺度条件不变，原题仍 OPEN。[完整报告](output/continuation-root-fusion-and-selected-pool-response-2026-10-12.md)与[完整证据包](input/root-fusion-and-selected-pool-response/README.md)。
+
 **MGC 真实池响应尾与固定质量门接续（2026-10-12）**：完整独审与作者实际接受均完成，一票精确范围 PASS，零必改／阻塞／原稿修补。在同一原律下证明大池响应尾 O(B log(eL)/L)，故真正正 J 一经支付就能选一个固定质量门，并得到同一 Gaussian 观察的条件 α² 能量下界；另将 V² mixed-pool 证书上界改善至 O(B_R R^(-1/3) log R)。正 J 本身、native comparison 及原题仍 OPEN。[完整报告](output/continuation-pool-response-mass-gate-2026-10-12.md)与[完整证据包](input/pool-response-mass-gate/README.md)。
 
 **PPD／LPO 真实池质量与点态观察障碍接续（2026-10-12）**：两份完整独审与原作者接收均已完成，各一票 scoped PASS，零必改／阻塞／原稿修补。PPD 支付原双 prior 的池质量矩预算并证明 κ=E[jT]/V² 衰减，保留同一原观察的单位噪声 J 接口；LPO 给出真实一次 LH 回答的完整 posterior 衰减，但两原 prior 下总质量 Θ(V_R^-2)→0，不能反驳固定正质量 IRM。正平均响应与原题仍 OPEN。[完整报告](output/continuation-padding-pool-and-pointwise-obstruction-2026-10-12.md)与[完整证据包](input/padding-pool-and-pointwise-obstruction/README.md)。

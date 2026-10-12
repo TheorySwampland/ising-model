@@ -1,0 +1,119 @@
+{
+  "schema": "ising-3.3.4-mwa-independent-review-final-identities-v1",
+  "reviewer": "/root/frontier_review",
+  "frozen_at_utc": "2026-10-12 04:26:41 UTC",
+  "review_started_at_utc": "2026-10-12 04:13:58 UTC",
+  "substantive_review_completed_at_utc": "2026-10-12 04:20:17 UTC",
+  "verdict": "PASS for MWA v1 within explicitly adopted AEV/CK/P58 contracts",
+  "mandatory_issues": 0,
+  "optional_amendments_requested": 0,
+  "author_revisions": 0,
+  "new_MWA_independent_votes": 1,
+  "new_ancestor_votes": 0,
+  "original_problem": "OPEN",
+  "author_pair": [
+    {
+      "id": "MWA-v1-main",
+      "identity": {
+        "bytes": 28560,
+        "LF": 364,
+        "CR": 0,
+        "git_blob": "ffee6d2fa77bdf662142507af2e94702b12a94b0",
+        "sha256": "5df7ba37001d06e2f209af7d5f7f1e0675724d08a937af56d2d491fa750eb41c"
+      },
+      "received_original_still_equal": true,
+      "preserved_local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/MWA-v1-frozen-main.md"
+    },
+    {
+      "id": "MWA-v1-author-sources",
+      "identity": {
+        "bytes": 17648,
+        "LF": 258,
+        "CR": 0,
+        "git_blob": "af92866d13c1e6ea2be35fdbc27d9f510240be33",
+        "sha256": "24937346b54bd43b5fb6329d85c4cee95976a44068788b28cd0fd264db930837"
+      },
+      "received_original_still_equal": true,
+      "preserved_local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/MWA-v1-frozen-author-sources.json"
+    }
+  ],
+  "reviewer_artifacts": [
+    {
+      "id": "complete-review",
+      "local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-physical-multi-witness-reliability-budget.md",
+      "logical_path": "work/review-physical-multi-witness-reliability-budget.md",
+      "identity": {
+        "bytes": 26645,
+        "LF": 234,
+        "CR": 0,
+        "git_blob": "0b39a1ca7b07b5b893ae5e965676618775dcc14c",
+        "sha256": "f5c08cd536ae61cfa3f0ee34cb400bde7abf3a283d150374598eff594ac88a84"
+      },
+      "self_reading": {
+        "complete_distinct_LF": 234,
+        "full_ranges": [
+          [
+            1,
+            120
+          ],
+          [
+            121,
+            234
+          ]
+        ],
+        "changed_lines_reread_after_pre_freeze_copyediting": [
+          43,
+          230
+        ],
+        "display_truncations": 0
+      }
+    },
+    {
+      "id": "review-source-ledger",
+      "local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/physical-multi-witness-reliability-budget-review-sources.json",
+      "logical_path": "input/physical-multi-witness-reliability-budget-review-sources.json",
+      "identity": {
+        "bytes": 24350,
+        "LF": 491,
+        "CR": 0,
+        "git_blob": "ec7768709a4d89609eda07124d817dc7a57e156c",
+        "sha256": "07504721cabdf291df26b6c7803566a130debeec00c21e0a924cf9cc8e6b9815"
+      },
+      "self_reading": {
+        "complete_distinct_LF": 491,
+        "full_ranges": [
+          [
+            1,
+            491
+          ]
+        ],
+        "changed_ranges_reread_after_pre_freeze_clarification": [
+          [
+            449,
+            455
+          ],
+          [
+            477,
+            491
+          ]
+        ],
+        "display_truncations": 0
+      }
+    }
+  ],
+  "final_reverification": {
+    "both_author_objects_unchanged": true,
+    "report_identity_matches_ledger": true,
+    "all_six_direct_source_five_identities_equal": true,
+    "P58_carrier_five_identities_equal": true,
+    "P58_both_raw_text_pointers_equal": true,
+    "scope": "Reviewer-authored byte/JSON/hash checks only; no mathematical program or remote mutation."
+  },
+  "preserved_history": {
+    "v1_copies": "frontier/mwa-v1-review/MWA-v1-frozen-main.md and MWA-v1-frozen-author-sources.json",
+    "local_copy_failure_and_exact_recovery": "frontier/mwa-v1-review/source-copy-newline-recovery.json",
+    "old_AEV_v1_repair_and_P58_review_v1_supersession": "Preserved in the exact fully read old complete review bodies, not counted as new MWA revisions or votes."
+  },
+  "receipt_identity": "This receipt intentionally has no circular self-hash. Its actual bytes/LF/CR/Git blob/SHA-256 are supplied by the later reviewer delivery message.",
+  "publication": "No repository file, tree, commit or ref was mutated by this reviewer; these are local frozen reviewer artifacts for root integration."
+}

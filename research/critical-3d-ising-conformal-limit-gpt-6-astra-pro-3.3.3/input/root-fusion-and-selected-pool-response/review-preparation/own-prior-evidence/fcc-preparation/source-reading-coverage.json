@@ -1,0 +1,961 @@
+{
+  "kind": "FCC candidate-before-receipt old-source coverage",
+  "preparer": "/root/main_frontier_audit",
+  "compiled_at_UTC": "2026-10-12T01:53:08.000217+00:00",
+  "FCC_candidate_body_formula_or_proof_received": false,
+  "topic_blindness_claimed": false,
+  "source_objects": 31,
+  "mathematical_objects": 29,
+  "instruction_or_role_metadata_objects": 2,
+  "first_complete_old_mathematical_sources_this_phase": 2,
+  "first_complete_old_mathematical_LF": 484,
+  "already_complete_mathematical_objects_full_reread_this_phase": 4,
+  "already_complete_mathematical_LF_full_reread_this_phase": 1228,
+  "current_complete_mathematical_LF": 1712,
+  "other_mathematical_objects_reused_from_own_full_scope": 23,
+  "all_source_object_LF_in_retained_bytes": 6756,
+  "hashing_or_copying_is_semantic_reading": false,
+  "author_or_root_or_other_agent_reading_inherited": false,
+  "records": [
+    {
+      "id": "AGENTS",
+      "retained_copy": "retained-sources/AGENTS.md",
+      "bytes": 817,
+      "LF": 30,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "current_semantic_category": "complete_instruction_reread",
+      "current_actual_body_read_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 1,
+        "previous_semantic_category": "current_complete",
+        "actual_previous_scope": "LF 1–30; complete root instruction body reread; no AGENTS2 body.",
+        "earlier_own_evidence": null
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "AGENTS.md",
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Root instruction identity, uv-only Python and exploration no-AGENTS2 boundary; not a mathematical source.",
+      "role": "Repository exploration subagent subject to the fixed root instructions.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "GM-main",
+      "retained_copy": "retained-sources/GM-main.md",
+      "bytes": 15140,
+      "LF": 201,
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+      "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 3,
+        "previous_semantic_category": "current_complete",
+        "actual_previous_scope": "LF 1–201; complete new GM main; then identical fixed-f6 whole GET verified.",
+        "earlier_own_evidence": null
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md",
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Only the old positive-spectrum Gaussian convolution bound F_x<=lambda is relevant here; no adaptive IIC mass conclusion or new GM theorem is imported.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "GM-review",
+      "retained_copy": "retained-sources/GM-review.md",
+      "bytes": 18212,
+      "LF": 114,
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+      "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 4,
+        "previous_semantic_category": "current_complete",
+        "actual_previous_scope": "LF 1–114; complete new GM review; then identical fixed-f6 whole GET verified.",
+        "earlier_own_evidence": null
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-root-mass-in-the-original-current-iic.md",
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Only the old positive-spectrum Gaussian convolution bound F_x<=lambda is relevant here; no adaptive IIC mass conclusion or new GM theorem is imported.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "SWQ-main",
+      "retained_copy": "retained-sources/SWQ-main.md",
+      "bytes": 25709,
+      "LF": 327,
+      "sha256": "89b9bbcc4f1490212fdd979c9249241663d537bd833bf0de8fd25793babba6ed",
+      "git_blob": "e84aedb9860394d2237231dd60ce509bdad7ff3b",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 7,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete SWQ327 source reading before MPC; fixed de7 same blob. Fixed deterministic support/original-mu contract only.",
+        "earlier_own_evidence": "same-pool-physical-preparation/source-coverage.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/observation-supported-quadratic-prediction-and-source-windows.md",
+        "git_blob": "e84aedb9860394d2237231dd60ce509bdad7ff3b",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Original fixed-support Gaussian profile and same-prior response contracts; current-selected natural spin density is not silently replaced by the unweighted original law.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "SWQ-review",
+      "retained_copy": "retained-sources/SWQ-review.md",
+      "bytes": 24231,
+      "LF": 153,
+      "sha256": "f7d71a2ee1ac3760f411ceb503987a1232179ad53f8a67aceb23ff84f26be1f8",
+      "git_blob": "a684a900b337f5e8d5beef75f9d884e64473611d",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 8,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete SWQ153 review reading before MPC; not my old vote and not an MPC vote.",
+        "earlier_own_evidence": "same-pool-physical-preparation/source-coverage.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-observation-supported-quadratic-prediction-and-source-windows.md",
+        "git_blob": "a684a900b337f5e8d5beef75f9d884e64473611d",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Original fixed-support Gaussian profile and same-prior response contracts; current-selected natural spin density is not silently replaced by the unweighted original law.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "PT-main",
+      "retained_copy": "retained-sources/PT-main.md",
+      "bytes": 19428,
+      "LF": 241,
+      "sha256": "be5bb8983baa2acb4712899459051ad18fad4468134a089de82aede881531edf",
+      "git_blob": "5586b35a10d8bdb0cb18f779bf27400ae2d91c76",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 9,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete PT241 source reading before MPC; one-current positive component with independent original physical spins.",
+        "earlier_own_evidence": "same-pool-physical-preparation/source-coverage.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md",
+        "git_blob": "5586b35a10d8bdb0cb18f779bf27400ae2d91c76",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Single-current positive component plus independent original physical spin is a separate experiment, with single-current augmentation parameter; it does not identify the two-current natural physical kernel.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "PT-review",
+      "retained_copy": "retained-sources/PT-review.md",
+      "bytes": 27200,
+      "LF": 220,
+      "sha256": "478b5fa0bf6e57eb8ca94d794e3995a2d83917eb44a6f723e1c5dc654baf193c",
+      "git_blob": "bb12222d516babfd6ba623ff1992ef5279d01492",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 10,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete PT220 review reading before MPC; scope only, no ancestor vote.",
+        "earlier_own_evidence": "same-pool-physical-preparation/source-coverage.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-single-current-positive-component-prediction.md",
+        "git_blob": "bb12222d516babfd6ba623ff1992ef5279d01492",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Single-current positive component plus independent original physical spin is a separate experiment, with single-current augmentation parameter; it does not identify the two-current natural physical kernel.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "SG-main",
+      "retained_copy": "retained-sources/SG-main.md",
+      "bytes": 9815,
+      "LF": 202,
+      "sha256": "8d2b8321f90f1905d38bf985f73ece95c7eceff0cd23596d1ff2683139648ecf",
+      "git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 17,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete SG202 before MPC, fixed de7 same leaf; actual infinite critical weak all-integer growth and IR only.",
+        "earlier_own_evidence": "same-pool-physical-preparation/source-coverage.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+        "git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Actual infinite critical free-state all-integer susceptibility lower bound and IR passage underlying MPC all-real decay; no unread strict refinement is adopted.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "SG-review",
+      "retained_copy": "retained-sources/SG-review.md",
+      "bytes": 8468,
+      "LF": 164,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob": "22771a99697143861cf82558d14db4f56ecc305f",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 18,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete peer332 SG164 review before MPC; its broader strict-refinement scope not adopted from review alone.",
+        "earlier_own_evidence": "same-pool-physical-preparation/source-coverage.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+        "git_blob": "22771a99697143861cf82558d14db4f56ecc305f",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Actual infinite critical free-state all-integer susceptibility lower bound and IR passage underlying MPC all-real decay; no unread strict refinement is adopted.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "NFK-main",
+      "retained_copy": "retained-sources/NFK-main.md",
+      "bytes": 24570,
+      "LF": 246,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80",
+      "current_semantic_category": "prior_own_complete_plus_current_complete_reread",
+      "current_actual_body_read_ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          246
+        ]
+      ],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 19,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete NFK246 prior reading and retained own source. Exact natural physical density and original prefix kernel.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json; fresh-terminal-preparation/reused-source-byte-and-scope.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": null,
+        "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Specified natural FK and physical-spin input densities, exact one-G normalization, original proper-prefix obstruction with four marks retained; its unweighted obstruction does not settle an arbitrary selected completed submeasure.",
+      "role": "Old-source reader; no new vote from this reread.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "NPF-main",
+      "retained_copy": "retained-sources/NPF-main.md",
+      "bytes": 15201,
+      "LF": 136,
+      "sha256": "6bd74cfdea820388ae47e4822346a0d948c1b13e556978dd0e6e6955fa3ff23f",
+      "git_blob": "7e4f05c563318ef147954c1c366c64bcb58b18b4",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 20,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete NPF136 prior reading, including subsequent full reread. Original full-pool hard/fresh and j<=B budget, not natural posterior identification.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json; fresh-terminal-preparation/retained-own-sources/NPF-main.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": null,
+        "git_blob": "7e4f05c563318ef147954c1c366c64bcb58b18b4",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Original loss budget and genuinely fresh terminal full-pool prediction, with original marks and completed weighting; no transfer by identifying the fresh spin law with the natural same-pool law.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "LH-main",
+      "retained_copy": "retained-sources/LH-main.md",
+      "bytes": 19570,
+      "LF": 209,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 21,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete LH209 prior reading at fixed10ca. True loss decrements, original continuation and normalized auxiliary-hit lift.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": null,
+        "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Actual answered mismatch decrements, complete original continuation, source-hit restriction and retained source normalizers; no conversion of its auxiliary hit into physical response.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "CFK-main",
+      "retained_copy": "retained-sources/CFK-main.md",
+      "bytes": 26387,
+      "LF": 350,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "current_semantic_category": "prior_own_complete_plus_current_complete_reread",
+      "current_actual_body_read_ranges": [
+        [
+          1,
+          155
+        ],
+        [
+          156,
+          350
+        ]
+      ],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 22,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete CFK350 prior reading. Current targeted reread LF155–350; genuine F17–19 and F21–23 contract adopted.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json; fresh-terminal-preparation/retained-own-sources/CFK-main.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+        "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Original augmentation parameters, hidden-mark rho density and L2 ceiling, finite-current PGF, complete current/root-record TV and fixed summable-source restoration; preserve its explicitly credited typed-FK nonpercolation input.",
+      "role": "Old-source reader; no new vote from this reread.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "IH-main",
+      "retained_copy": "retained-sources/IH-main.md",
+      "bytes": 26198,
+      "LF": 420,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 24,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My first full IH420 read was in my own antic preparation; manifest explicitly records LF1–420 and original nominal/proper/ordinary integer contracts.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+        "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Original marks, proper versus ordinary NS records, actual source/parity constraints and residual finite-deletion currents; complete main is reused from this preparer own earlier full reading.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "CFK-review",
+      "retained_copy": "retained-sources/CFK-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "current_semantic_category": "prior_own_complete_plus_current_complete_reread",
+      "current_actual_body_read_ranges": [
+        [
+          1,
+          211
+        ]
+      ],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 25,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete CFK211 review prior reading. Current targeted reread LF105–211; no claim to nonexistent LF212–226.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json; fresh-terminal-preparation/retained-own-sources/CFK-review.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+        "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Original augmentation parameters, hidden-mark rho density and L2 ceiling, finite-current PGF, complete current/root-record TV and fixed summable-source restoration; preserve its explicitly credited typed-FK nonpercolation input.",
+      "role": "Old-source reader; no new vote from this reread.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "NFK-review",
+      "retained_copy": "retained-sources/NFK-review.md",
+      "bytes": 19627,
+      "LF": 108,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 27,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete NFK108 review prior reading, no new ancestor vote.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json; fresh-terminal-preparation/retained-own-sources/NFK-review.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-fk-input-and-original-prefix-kernel.md",
+        "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Specified natural FK and physical-spin input densities, exact one-G normalization, original proper-prefix obstruction with four marks retained; its unweighted obstruction does not settle an arbitrary selected completed submeasure.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "NPF-review",
+      "retained_copy": "retained-sources/NPF-review.md",
+      "bytes": 16021,
+      "LF": 67,
+      "sha256": "756f7c5944f4c235a54f58d426ab51eaea380d30fcbf323edae4eafc2b6d23f1",
+      "git_blob": "5fc9cdcc1061b263021d7a2d7e56924454aefda3",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 28,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete NPF67 review prior reading, no new ancestor vote.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json; fresh-terminal-preparation/retained-own-sources/NPF-review.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-terminal-full-pool-contact-and-prediction.md",
+        "git_blob": "5fc9cdcc1061b263021d7a2d7e56924454aefda3",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Original loss budget and genuinely fresh terminal full-pool prediction, with original marks and completed weighting; no transfer by identifying the fresh spin law with the natural same-pool law.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "LH-review",
+      "retained_copy": "retained-sources/LH-review.md",
+      "bytes": 13131,
+      "LF": 83,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 29,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete LH83 review prior reading, no new ancestor vote.",
+        "earlier_own_evidence": "antic-preparation/fixed-source-manifest.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+        "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Actual answered mismatch decrements, complete original continuation, source-hit restriction and retained source normalizers; no conversion of its auxiliary hit into physical response.",
+      "role": "Old-source reader only; no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "SSG-main",
+      "retained_copy": "retained-sources/SSG-main.md",
+      "bytes": 38355,
+      "LF": 421,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "current_semantic_category": "prior_own_complete_plus_current_complete_reread",
+      "current_actual_body_read_ranges": [
+        [
+          18,
+          143
+        ],
+        [
+          144,
+          274
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          275,
+          421
+        ]
+      ],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 30,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete SSG421 prior reading; supplemental pre-candidate targeted source rereads retained. Current further LF333–395 reread; actual selected kernel, natural density and original profile.",
+        "earlier_own_evidence": "same-pool-physical-preparation/reused-own-source-contracts.json; fresh-terminal-preparation/retained-own-sources/SSG-main.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Exact original graph physical kernel, retained integer answers, conditional residual law versus fresh terminal law, completed j and Bayes future weight, physical Gaussian observables and unchanged lambda/alpha profile.",
+      "role": "This preparer fully read the old main and another current reviewer complete review; not its author or independent reviewer.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "SSG-role-ledger",
+      "retained_copy": "retained-sources/SSG-role-ledger.md",
+      "bytes": 6565,
+      "LF": 36,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd",
+      "current_semantic_category": "prior_complete_role_metadata",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 31,
+        "previous_semantic_category": "current_complete",
+        "actual_previous_scope": "LF 1–36; complete original frozen SSG attribution ledger reread.",
+        "earlier_own_evidence": null
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Author/source/execution disclosure only; this ledger does not prove the physical-kernel identities.",
+      "role": "Read author/source disclosure; not an SSG author or independent reviewer.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "SSG-review",
+      "retained_copy": "retained-sources/SSG-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 34,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My personally complete SSG261 review reading after its formal delivery in my earlier QAC/ACM task; source uptake, not my SSG vote.",
+        "earlier_own_evidence": "same-pool-physical-preparation/reused-own-source-contracts.json; fresh-terminal-preparation/retained-own-sources/SSG-review.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Exact original graph physical kernel, retained integer answers, conditional residual law versus fresh terminal law, completed j and Bayes future weight, physical Gaussian observables and unchanged lambda/alpha profile.",
+      "role": "This preparer fully read the old main and another current reviewer complete review; not its author or independent reviewer.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "CMS-main",
+      "retained_copy": "retained-sources/CMS-main.md",
+      "bytes": 22534,
+      "LF": 233,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 35,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete CMS233 source reading and rereading before MPC. Broad current-only full-N theorem distinguished from record-only ordinary bubble contract.",
+        "earlier_own_evidence": "same-pool-physical-preparation/source-coverage.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Full actual N component-square lower certificate valid with current-only nonnegative j; ordinary residual-vacuum bubble/loss certificate additionally needs record-measurable j.",
+      "role": "This preparer fully read the old main and another current reviewer complete review; not its author or independent reviewer.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "CMS-review",
+      "retained_copy": "retained-sources/CMS-review.md",
+      "bytes": 34316,
+      "LF": 207,
+      "sha256": "56f5cf1684a9a3ab1e0cfc35e7759b2d7086f75e674bac5aae387470b77139ee",
+      "git_blob": "1c36a6318d4cf39d91bd36fb48ebcbc53fd76ef8",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 37,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My complete CMS207 review reading in immediately preceding supplemental prep; not my CMS vote.",
+        "earlier_own_evidence": "same-pool-physical-preparation/source-coverage.json"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "1c36a6318d4cf39d91bd36fb48ebcbc53fd76ef8",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Full actual N component-square lower certificate valid with current-only nonnegative j; ordinary residual-vacuum bubble/loss certificate additionally needs record-measurable j.",
+      "role": "This preparer fully read the old main and another current reviewer complete review; not its author or independent reviewer.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "QAC-main",
+      "retained_copy": "retained-sources/QAC-main.md",
+      "bytes": 16017,
+      "LF": 170,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 40,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "I independently full-reviewed the exact QAC170 earlier. Here compatibility context only; no QAC premise in MPC.",
+        "earlier_own_evidence": "antic-review/qac-review-freeze.json; fresh-terminal-preparation/retained-own-sources/QAC-main.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Quantitative Lee-Yang scalar small-ball and selected moment interface using natural density L2, fixed/growing B and actual j; conclusions remain conditional on its stated finite-scale and limit hypotheses.",
+      "role": "This preparer previously completed the full independent nonauthor review of QAC; reuse produces no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "QAC-review",
+      "retained_copy": "retained-sources/QAC-review.md",
+      "bytes": 26370,
+      "LF": 225,
+      "sha256": "b2a84cf62bb66f10856a4816f9a96a10c13f1c86a40095ee200ae1242a955c15",
+      "git_blob": "a0f2df8047ddc7531f97b2a0ec8024b9c9d7009a",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 41,
+        "previous_semantic_category": "prior_own_complete_reused",
+        "actual_previous_scope": "My unchanged own complete QAC225 review; genuine prior role, not another vote.",
+        "earlier_own_evidence": "antic-review/qac-review-freeze.json; fresh-terminal-preparation/retained-own-sources/QAC-review.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "a0f2df8047ddc7531f97b2a0ec8024b9c9d7009a",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Quantitative Lee-Yang scalar small-ball and selected moment interface using natural density L2, fixed/growing B and actual j; conclusions remain conditional on its stated finite-scale and limit hypotheses.",
+      "role": "This preparer previously completed the full independent nonauthor review of QAC; reuse produces no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "MPC-main",
+      "retained_copy": "retained-sources/MPC-main.md",
+      "bytes": 35224,
+      "LF": 390,
+      "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+      "git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 42,
+        "previous_semantic_category": "current_complete",
+        "actual_previous_scope": "First complete LF 1–100, 101–205, 206–310, 311–390; second complete LF 1–130, 131–260, 261–390.",
+        "earlier_own_evidence": null
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "contract": "Complete mixed-source same-pool kernel proof, actual critical complete-connectivity passage and all-real raw-current certificate decay; vanishing lower certificate is not an upper bound on actual physical response.",
+      "role": "This preparer previously completed the full independent nonauthor review of MPC; reuse produces no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "MPC-review",
+      "retained_copy": "retained-sources/MPC-review.md",
+      "bytes": 31209,
+      "LF": 298,
+      "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+      "git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+        "review_main": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/complete-independent-review.md",
+        "review_freeze_sha256": "bea7b2c8b4c64db420866855a0e7090a790c581fb583ee89dc51fa47d4374c0b"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e",
+        "provenance": "Own full frozen MPC review, delivered before this new preparation."
+      },
+      "contract": "Complete mixed-source same-pool kernel proof, actual critical complete-connectivity passage and all-real raw-current certificate decay; vanishing lower certificate is not an upper bound on actual physical response.",
+      "role": "This preparer previously completed the full independent nonauthor review of MPC; reuse produces no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "ACM-main",
+      "retained_copy": "retained-sources/ACM-main.md",
+      "bytes": 19771,
+      "LF": 244,
+      "sha256": "0d79591776326344b5ce20e6b9b15d29995c79d84b65c28f0bf1e833895cf974",
+      "git_blob": "55c9dd0d7164e5353f22eaa93e4c08a0bef09ce8",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/fresh-terminal-preparation/reused-newer-source-selection.json",
+        "id": "ACM-main",
+        "previous_role": "This agent's complete independent nonauthor review completed before this new preparation; root and selected are coauthors.",
+        "prior_own_copy": "antic-review/received-acm/selected-moment-anti-concentration-and-gaussian-response.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "55c9dd0d7164e5353f22eaa93e4c08a0bef09ce8",
+        "provenance": "Own received frozen candidate / own full review; no independent current publication GET claimed."
+      },
+      "contract": "Conditional selected moment anti-concentration and original Gaussian-response consequences; true completion, fixed sector/cap, same corridor and m versus 1/m are retained. Root and selected were coauthors; this preparer was a nonauthor reviewer.",
+      "role": "This preparer previously completed the full independent nonauthor review of ACM; reuse produces no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "ACM-review",
+      "retained_copy": "retained-sources/ACM-review.md",
+      "bytes": 39674,
+      "LF": 305,
+      "sha256": "92f1d4cdda69e6f1d82395af9c4b96e16c9552e75ff63c736a72295fa3c3982e",
+      "git_blob": "e7f772397ba1b034d3eee005071b1e7c10d39232",
+      "current_semantic_category": "prior_own_complete_reused_without_current_body_reread",
+      "current_actual_body_read_ranges": [],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/fresh-terminal-preparation/reused-newer-source-selection.json",
+        "id": "ACM-review",
+        "previous_role": "This agent's own complete frozen review; no new vote from reuse.",
+        "prior_own_copy": "antic-review/acm-complete-independent-review.md"
+      },
+      "fixed_source_binding": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "e7f772397ba1b034d3eee005071b1e7c10d39232",
+        "provenance": "Own received frozen candidate / own full review; no independent current publication GET claimed."
+      },
+      "contract": "Conditional selected moment anti-concentration and original Gaussian-response consequences; true completion, fixed sector/cap, same corridor and m versus 1/m are retained. Root and selected were coauthors; this preparer was a nonauthor reviewer.",
+      "role": "This preparer previously completed the full independent nonauthor review of ACM; reuse produces no new vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "CCS-main",
+      "retained_copy": "retained-sources/CCS-main.md",
+      "bytes": 16496,
+      "LF": 289,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+      "current_semantic_category": "first_complete_old_source_read_this_preparation",
+      "current_actual_body_read_ranges": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          289
+        ]
+      ],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 23,
+        "previous_semantic_category": "byte_identity_only",
+        "actual_previous_scope": "CCS main289 is an author-retained ancestor binding. No independent claim of my full CCS reading is established in these prep records. The required finite joint and actual critical kernel are checked through my fully read CFK/NFK/SSG; no direct extra CCS theorem adopted.",
+        "earlier_own_evidence": null
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md",
+        "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+        "provenance": "This preparer independently fetched complete UTF-8 at this exact fixed ref this phase; byte equality to the previously received copy verified."
+      },
+      "contract": "Original two-current integer splitting, ordered-mark normalization, fair complete-component colors; finite output identities and limited critical output-law passage. This phase first reads the complete old main and review; no new CCS review vote.",
+      "role": "Old-source reader only; no CCS vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    },
+    {
+      "id": "CCS-review",
+      "retained_copy": "retained-sources/CCS-review.md",
+      "bytes": 12860,
+      "LF": 195,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780",
+      "current_semantic_category": "first_complete_old_source_read_this_preparation",
+      "current_actual_body_read_ranges": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          195
+        ]
+      ],
+      "cumulative_complete_body_understanding": true,
+      "prior_personal_identity": {
+        "manifest": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/source-object-coverage.json",
+        "index": 26,
+        "previous_semantic_category": "byte_identity_only",
+        "actual_previous_scope": "CCS review195 byte identity only in this review. No borrowed reading, review status or vote.",
+        "earlier_own_evidence": null
+      },
+      "fixed_source_binding": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-color-source-review.md",
+        "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780",
+        "provenance": "This preparer independently fetched complete UTF-8 at this exact fixed ref this phase; byte equality to the previously received copy verified."
+      },
+      "contract": "Original two-current integer splitting, ordered-mark normalization, fair complete-component colors; finite output identities and limited critical output-law passage. This phase first reads the complete old main and review; no new CCS review vote.",
+      "role": "Old-source reader only; no CCS vote.",
+      "new_candidate_or_ancestor_vote": false,
+      "bytes_verified_in_this_preparation": true
+    }
+  ],
+  "not_adopted": [
+    "FCC or root MCE new candidate bodies/formulas/proofs: not delivered, not accessed.",
+    "AE main/review: prior MPC byte-only, unused and not copied here.",
+    "TPG-v2: only parent publication update received; body not delivered or read.",
+    "TPG-v1: prior MPC full context-only reading is not a premise here; no TPG vote.",
+    "HJK complete paper and PDF: only specified HTML sections used; no entire-paper claim.",
+    "Defect colored-FK primary manuscript and full Burton-Keane ancestry: no new entire-body review this phase; the named typed-FK input is adopted at the exact CFK theorem scope.",
+    "SG strict refinement main: unread and unadopted.",
+    "CCS query-bridge ancestor: no new body reading or independent review of that separate physical-source theorem."
+  ],
+  "earlier_own_relative_evidence_base_directory": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit",
+  "previous_phase_wording_note": "Text nested under prior_personal_identity quotes this same agent previous MPC scope. Any word current inside that prior quote refers to that previous MPC phase, not to FCC preparation.",
+  "ref_scope_note": "Ref/path fields retain exact prior source bindings. They do not claim fresh publication checks or a new whole-body GET in this preparation. Only the CCS pair has a new whole-body repository GET here; explicit original own reading/GET scope is preserved in the prior evidence."
+}

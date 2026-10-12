@@ -1,0 +1,84 @@
+{
+  "kind": "Root actual RPF preparation intake identity verification",
+  "checked_utc": "2026-10-12T04:29:58.814051+00:00",
+  "preparation_freeze": {
+    "bytes": 21546,
+    "LF": 679,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "edaa10f4b23540192a1d6827608b1ae543a0442c735762e48fcb0b8ea6ddf32c",
+    "git_blob": "377d1f17d799ed7daea2db6449614bc9d71cb095"
+  },
+  "bound_count": 72,
+  "bound_identity_differences": [],
+  "fileset_count": 73,
+  "undeclared": [],
+  "missing": [],
+  "copy_count": 61,
+  "copy_differences": [],
+  "source_records": 41,
+  "reuse_source_records": 40,
+  "intake_vs_read_coverage": [
+    {
+      "intake_field": "retained_PPD_review_evidence",
+      "coverage_field": "new_PPD_review_metadata",
+      "all_intake_fields_equal": true,
+      "rows": 9
+    },
+    {
+      "intake_field": "own_prior_evidence",
+      "coverage_field": "retained_own_prior_evidence",
+      "all_intake_fields_equal": true,
+      "rows": 12
+    },
+    {
+      "intake_field": "immutable_freeze_checks",
+      "coverage_field": "immutable_freeze_checks",
+      "all_intake_fields_equal": true,
+      "rows": 5
+    }
+  ],
+  "old_freeze_identity_checks": [
+    {
+      "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ppd-review/review-freeze.json",
+      "identity_differences": [],
+      "child_bindings_recomputed_by_root_this_pass": false
+    },
+    {
+      "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/lpo-review/review-freeze.json",
+      "identity_differences": [],
+      "child_bindings_recomputed_by_root_this_pass": false
+    },
+    {
+      "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/lpo-review-preparation/freeze.json",
+      "identity_differences": [],
+      "child_bindings_recomputed_by_root_this_pass": false
+    },
+    {
+      "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/fcc-preparation/freeze.json",
+      "identity_differences": [],
+      "child_bindings_recomputed_by_root_this_pass": false
+    },
+    {
+      "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/same-pool-physical-preparation/freeze.json",
+      "identity_differences": [],
+      "child_bindings_recomputed_by_root_this_pass": false
+    }
+  ],
+  "SP_return_checks": [
+    {
+      "id": "SP-main",
+      "full_return_body_and_blob_equal_local_copy": true,
+      "root_new_remote_GET": false
+    },
+    {
+      "id": "SP-review",
+      "full_return_body_and_blob_equal_local_copy": true,
+      "root_new_remote_GET": false
+    }
+  ],
+  "agent_old_242_child_checks_are_not_claimed_as_root_new_checks": true,
+  "root_new_mathematical_programs": 0,
+  "received_helper_execution_or_import": false,
+  "original_problem": "OPEN"
+}

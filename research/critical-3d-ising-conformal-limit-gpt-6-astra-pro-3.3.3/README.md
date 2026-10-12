@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## RPF 接续：原根融合、真实选择与完整删根
+
+2026-10-12：selected 的 RPF-v1 已获 main_frontier 一份完整独立非作者精确范围 PASS，作者完整接受，零必改／阻塞／候选修补。原补边核的根融合式给 J_R >= p_D² R_R，并在同一 Gaussian 观察上得到保留真实质量 m_R 的条件 α² 能量下界。完整 K 数据下的删根分解给 R_R = X_R + D_R、0 <= D_R <= (sqrt(2) B/p_D) sqrt(delta_R)；实际 Cov(j W_E/lambda_R,Y_N) 保留，正 X_R／R_R 或全池 J_R 仍未证明。两组原 marks priors、全部查询整数、第二残源与全实尺度限序完整保留。MWA 七份 peer 原件只读接入；FNC／BCR 仍按各自审查阶段单独处理。原始固定纯幂、唯一全 mesh 非 Gaussian 共形极限仍 OPEN。
+
+[完整证明](work/root-fusion-and-parity-measurable-irm-pool-response.md) · [完整独审](work/review-root-fusion-and-parity-measurable-irm-pool-response.md) · [研究报告](output/continuation-root-fusion-and-selected-pool-response-2026-10-12.md) · [完整证据](input/root-fusion-and-selected-pool-response/README.md)。37／72／62／7／10 项原冻结与13项作者接受的精确原绑定均保留；root 接收和作者接受不增加第二票。
+
 ## MGC 接续：真实响应尾、固定质量门与密度成本
 
 2026-10-12：root 的 MGC-v1 已获 source_response_route 一份完整独立非作者精确范围 PASS，作者实际接受，零必改／阻塞／候选修补。原 P_R 的真实池响应尾统一为 O(B log(eL)/L)；若同一族上真正正 J 已由别处证明，则某一个固定质量门保留正响应，且同一 Gaussian 观察给出条件 α² 能量下界。另以未选择的 parity 条件平均和 MCE 矩，把 V² mixed-pool 证书上界改善至 O(B_R R^(-1/3) log R)，并明确密度增长成本。κ 衰减不推出 J 衰减，也不构成最优观察上界；q>2 尾与 q>1 成本分开保留。实际正 J、原 native comparison、Binder floor 和原完整共形极限仍 OPEN。

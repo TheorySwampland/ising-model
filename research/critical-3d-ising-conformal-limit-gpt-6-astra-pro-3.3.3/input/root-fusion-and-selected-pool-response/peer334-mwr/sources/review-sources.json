@@ -1,0 +1,491 @@
+{
+  "schema": "ising-3.3.4-mwa-complete-independent-review-v1",
+  "reviewer": "/root/frontier_review",
+  "verdict": {
+    "subject_version": "MWA v1",
+    "decision": "PASS within explicit adopted AEV/CK/P58 scope",
+    "mandatory_issues": 0,
+    "optional_amendments_requested": 0,
+    "author_revisions_received": 0,
+    "new_complete_MWA_votes": 1,
+    "new_ancestor_votes": 0,
+    "original_problem": "OPEN"
+  },
+  "review_lifecycle": {
+    "author_freeze_at_utc": {
+      "value": "2026-10-12 04:08:17 UTC",
+      "attribution": "Author source ledger; not reviewer action"
+    },
+    "review_started_at_utc": "2026-10-12 04:13:58 UTC",
+    "complete_substantive_review_finished_at_utc": "2026-10-12 04:20:17 UTC",
+    "review_thread": "One continuous review of this exact v1, with no author revision and no prior v1 rejection relabelled as acceptance.",
+    "artifact_self_read_and_final_freeze": "Actual later completion and final identities are recorded in physical-multi-witness-reliability-budget-review-identities.json after complete artifact self-reading; no circular self-hash here."
+  },
+  "independence": {
+    "candidate_author": "/root/explore_activation",
+    "root_role": "Root assigned the question, supplied source locators and contributed disclosed pre-freeze formation feedback according to the complete author ledger. Root is not an independent voter.",
+    "reviewer_before_handoff": "Only an assigned read-only audit of already published other-unit frontiers. No MWA candidate, proof, repair, Gram formula, reliability construction or threshold argument supplied before the freeze.",
+    "post_freeze_contact": "Only internal review-progress reports to root; no amendment or diagnosis requiring an author repair.",
+    "reading_inheritance": "Root or author reading this report/ledger does not inherit the reviewer's direct-source reads; the reviewer does not inherit any author or old reviewer's reading claims."
+  },
+  "subjects": [
+    {
+      "id": "MWA-v1-main",
+      "logical_path": "work/physical-multi-witness-reliability-budget.md",
+      "received_local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/physical-multi-witness-reliability-budget.md",
+      "preserved_local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/MWA-v1-frozen-main.md",
+      "identity": {
+        "bytes": 28560,
+        "LF": 364,
+        "CR": 0,
+        "git_blob": "ffee6d2fa77bdf662142507af2e94702b12a94b0",
+        "sha256": "5df7ba37001d06e2f209af7d5f7f1e0675724d08a937af56d2d491fa750eb41c"
+      },
+      "reading": {
+        "status": "fresh_complete_semantic_read",
+        "ranges": [
+          [
+            1,
+            182
+          ],
+          [
+            183,
+            364
+          ]
+        ],
+        "LF": 364,
+        "display_truncation": false
+      }
+    },
+    {
+      "id": "MWA-v1-author-sources",
+      "logical_path": "input/physical-multi-witness-reliability-budget-sources.json",
+      "received_local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/physical-multi-witness-reliability-budget-sources.json",
+      "preserved_local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/MWA-v1-frozen-author-sources.json",
+      "identity": {
+        "bytes": 17648,
+        "LF": 258,
+        "CR": 0,
+        "git_blob": "af92866d13c1e6ea2be35fdbc27d9f510240be33",
+        "sha256": "24937346b54bd43b5fb6329d85c4cee95976a44068788b28cd0fd264db930837"
+      },
+      "reading": {
+        "status": "fresh_complete_semantic_read",
+        "ranges": [
+          [
+            1,
+            140
+          ],
+          [
+            141,
+            258
+          ]
+        ],
+        "LF": 258,
+        "display_truncation": false
+      }
+    }
+  ],
+  "review_report": {
+    "local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-physical-multi-witness-reliability-budget.md",
+    "identity": {
+      "bytes": 26645,
+      "LF": 234,
+      "CR": 0,
+      "git_blob": "0b39a1ca7b07b5b893ae5e965676618775dcc14c",
+      "sha256": "f5c08cd536ae61cfa3f0ee34cb400bde7abf3a283d150374598eff594ac88a84"
+    },
+    "scope": "Complete review of every numbered formula and all unnumbered subject claims; exact artifact self-reading is recorded in the later receipt.",
+    "pre_freeze_self_copyediting": {
+      "author_candidate_changed": false,
+      "review_outcome_changed": false,
+      "changes": [
+        "Report LF43 distinguishes p from both tanh(beta_c) and the actual heavy-answer probability, without describing tanh(beta_c) as that query probability.",
+        "Report LF230 says symbolic program runs rather than symbolic calculations, to distinguish zero program execution from the analytic mathematical reasoning actually performed."
+      ],
+      "reading": "Complete report LF1-120 and 121-234 self-read; the two changed lines reread after these reviewer-only pre-freeze edits."
+    }
+  },
+  "direct_sources": [
+    {
+      "id": "AEV-main",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "e7ac6a699f3cf6bf3d5c5ded392327cae8baad10",
+      "local_exact_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/AEV-main.md",
+      "identity": {
+        "bytes": 23680,
+        "LF": 301,
+        "CR": 0,
+        "git_blob": "78a3b414abf42d4a9ca6921908da1369306292d6",
+        "sha256": "f3ea3edc3bd4c6d8e9016df685f5849f230bfd10e66b9267f5bbb33abce8cfcd"
+      },
+      "reading": {
+        "status": "fresh_complete_semantic_read",
+        "LF_ranges": [
+          [
+            1,
+            301
+          ]
+        ],
+        "LF_count": 301,
+        "all_numbered_and_unnumbered_text": true,
+        "display_truncation": false
+      },
+      "use": "AEV1-6 original law, precise densities and coarse projection; corrected h+; AEV7 finite magnitude proof; AEV8-12 depth and restoration; AEV Section 5 component-level combination, sources and limits.",
+      "body_modified": false,
+      "other_actor_readings_inherited": false,
+      "new_ancestor_vote": false,
+      "location": {
+        "type": "canonical_file_at_immutable_ref",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-unread-edge-activation-budget.md"
+      },
+      "binding": "Reviewer independently used GitHub fetch_file at the exact immutable ref and complete path; returned Git blob and independently computed complete local identities match."
+    },
+    {
+      "id": "AEV-review",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "e7ac6a699f3cf6bf3d5c5ded392327cae8baad10",
+      "local_exact_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/AEV-review.md",
+      "identity": {
+        "bytes": 24457,
+        "LF": 144,
+        "CR": 0,
+        "git_blob": "6b5e064b5192ebc81295ef5377101a8fb0ec2372",
+        "sha256": "d20600c7b3b242fd862221d592798689d1f895ff9e49ddf030cea75d1a815ee2"
+      },
+      "reading": {
+        "status": "fresh_complete_semantic_read",
+        "LF_ranges": [
+          [
+            1,
+            144
+          ]
+        ],
+        "LF_count": 144,
+        "all_numbered_and_unnumbered_text": true,
+        "display_truncation": false
+      },
+      "use": "Complete historical AEV review, including one mandatory v1 supported-loss defect and its v2 repair; current exact binding and adopted ancestry scope. No new ancestor vote.",
+      "body_modified": false,
+      "other_actor_readings_inherited": false,
+      "new_ancestor_vote": false,
+      "location": {
+        "type": "canonical_file_at_immutable_ref",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-unread-edge-activation-budget.md"
+      },
+      "binding": "Reviewer independently used GitHub fetch_file at the exact immutable ref and complete path; returned Git blob and independently computed complete local identities match."
+    },
+    {
+      "id": "CK-main",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "8cf43680076945bcad620cf42f4b7826650024b9",
+      "local_exact_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/CK-main.md",
+      "identity": {
+        "bytes": 19731,
+        "LF": 215,
+        "CR": 0,
+        "git_blob": "f273bec454e0d0542f28bcdbd86ccc6eacd58d4b",
+        "sha256": "e6fe739cb60abf8bd7a0d13bc60fcb090bb72ac3343be1753c504fd300139976"
+      },
+      "reading": {
+        "status": "fresh_complete_semantic_read",
+        "LF_ranges": [
+          [
+            1,
+            215
+          ]
+        ],
+        "LF_count": 215,
+        "all_numbered_and_unnumbered_text": true,
+        "display_truncation": false
+      },
+      "use": "Only CK4-9 fixed feasible-source kernel and finite-count-vector TV are necessary mathematical inputs. CK1 critical-spin estimate remains adopted. Other sections fully read for scope, not used to infer nonlocal component facts.",
+      "body_modified": false,
+      "other_actor_readings_inherited": false,
+      "new_ancestor_vote": false,
+      "location": {
+        "type": "canonical_file_at_immutable_ref",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md"
+      },
+      "binding": "Reviewer independently used GitHub fetch_file at the exact immutable ref and complete path; returned Git blob and independently computed complete local identities match."
+    },
+    {
+      "id": "CK-review",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "8cf43680076945bcad620cf42f4b7826650024b9",
+      "local_exact_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/CK-review.md",
+      "identity": {
+        "bytes": 20336,
+        "LF": 97,
+        "CR": 0,
+        "git_blob": "14c7f41e5d2d023e27729fd0a5a3e5478b9f9cc4",
+        "sha256": "fa1b6b9c2465980512b52320c5e6732ecc22c65ccb0f79476b273832981729bd"
+      },
+      "reading": {
+        "status": "fresh_complete_semantic_read",
+        "LF_ranges": [
+          [
+            1,
+            97
+          ]
+        ],
+        "LF_count": 97,
+        "all_numbered_and_unnumbered_text": true,
+        "display_truncation": false
+      },
+      "use": "Complete historical CK review and all source/limit restrictions. No inheritance of its UC/FE/AR/ID or primary-paper reading.",
+      "body_modified": false,
+      "other_actor_readings_inherited": false,
+      "new_ancestor_vote": false,
+      "location": {
+        "type": "canonical_file_at_immutable_ref",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-current-kernels-and-iic-exterior-disintegration.md"
+      },
+      "binding": "Reviewer independently used GitHub fetch_file at the exact immutable ref and complete path; returned Git blob and independently computed complete local identities match."
+    },
+    {
+      "id": "P58-main",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "daa9de820bce9fc90b2a2e055a5bd7ec77c19199",
+      "local_exact_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/P58-main.md",
+      "identity": {
+        "bytes": 47113,
+        "LF": 593,
+        "CR": 0,
+        "git_blob": "5edaec4130f08b05e44561f0d01b9fb644ada01e",
+        "sha256": "4047acbcb34f105ee96ac12c1f316b1975ae4c2579b087165bac060a96b12ce9"
+      },
+      "reading": {
+        "status": "fresh_complete_semantic_read",
+        "LF_ranges": [
+          [
+            1,
+            200
+          ],
+          [
+            201,
+            400
+          ],
+          [
+            401,
+            593
+          ]
+        ],
+        "LF_count": 593,
+        "all_numbered_and_unnumbered_text": true,
+        "display_truncation": false
+      },
+      "use": "PEF6 exact auxiliary hit definition; PEF12-14 magnitude kernel credit; PEF15 root access; PEF18 first-path support implication. Remaining full body read for distinction from g, finite-Gamma filling, PEF27a and stronger near collar.",
+      "body_modified": false,
+      "other_actor_readings_inherited": false,
+      "new_ancestor_vote": false,
+      "location": {
+        "type": "embedded_raw_text",
+        "carrier_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+        "pointer": "/p58_reviewed_research_delivery/complete_author_archives/0/raw_text",
+        "standalone_main_path_asserted": false
+      },
+      "binding": "Reviewer independently fetched whole carrier with GitHub fetch_blob at f906bdaaf5d01b28160087b1c275925923b26e0a; parsed exact raw_text pointer; exact UTF-8 bytes and all five hashes/counts verified."
+    },
+    {
+      "id": "P58-review",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "daa9de820bce9fc90b2a2e055a5bd7ec77c19199",
+      "local_exact_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/P58-review.md",
+      "identity": {
+        "bytes": 49983,
+        "LF": 347,
+        "CR": 0,
+        "git_blob": "9c04b6d8aec5c6b7e68a8c49dde76e0d261eb759",
+        "sha256": "9c09d3a322d0b9ea0c46cf8debb35ab1363665997876a2e5a2710e0d550360b2"
+      },
+      "reading": {
+        "status": "fresh_complete_semantic_read",
+        "LF_ranges": [
+          [
+            1,
+            120
+          ],
+          [
+            121,
+            235
+          ],
+          [
+            236,
+            347
+          ]
+        ],
+        "LF_count": 347,
+        "all_numbered_and_unnumbered_text": true,
+        "display_truncation": false
+      },
+      "use": "Complete final v2 review: exact corrected U, allocation and fibre definitions, inherited source boundaries, old v1 report supersession and unchanged author pair. No new P58 or ancestor vote.",
+      "body_modified": false,
+      "other_actor_readings_inherited": false,
+      "new_ancestor_vote": false,
+      "location": {
+        "type": "embedded_raw_text",
+        "carrier_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+        "pointer": "/p58_reviewed_research_delivery/frozen_review_archives/0/raw_text",
+        "standalone_main_path_asserted": false
+      },
+      "binding": "Reviewer independently fetched whole carrier with GitHub fetch_blob at f906bdaaf5d01b28160087b1c275925923b26e0a; parsed exact raw_text pointer; exact UTF-8 bytes and all five hashes/counts verified."
+    }
+  ],
+  "P58_carrier_metadata": {
+    "repository": "ACACIA0047/ising-model",
+    "ref": "daa9de820bce9fc90b2a2e055a5bd7ec77c19199",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+    "local_exact_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/P58-carrier.json",
+    "identity": {
+      "bytes": 1389196,
+      "LF": 7203,
+      "CR": 0,
+      "git_blob": "f906bdaaf5d01b28160087b1c275925923b26e0a",
+      "sha256": "9cc161e83afe52ac6580ac48dafb6575cfe505ca8a72c538618d9bcab8dfd726"
+    },
+    "remote_operation": "Successful complete GitHub fetch_blob addressed by f906bdaaf5d01b28160087b1c275925923b26e0a; full returned string parsed.",
+    "semantic_full_read": false,
+    "metadata_scope": "Whole JSON parse, complete five-field identity, both exact selected raw_text pointer equalities, and exact carrier leaf equality in fixed-main snapshot.",
+    "main_pointer": "/p58_reviewed_research_delivery/complete_author_archives/0/raw_text",
+    "review_pointer": "/p58_reviewed_research_delivery/frozen_review_archives/0/raw_text",
+    "both_pointer_bytes_equal": true,
+    "fixed_main_snapshot": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-remote-snapshot.json",
+    "no_current_head_recertification": true
+  },
+  "retained_own_reading": {
+    "guide": {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "daa9de820bce9fc90b2a2e055a5bd7ec77c19199",
+      "path": "AGENTS.md",
+      "local": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/guide.md",
+      "identity": {
+        "bytes": 817,
+        "LF": 30,
+        "CR": 0,
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25"
+      },
+      "actual_reading": "Retained complete own LF1-30 reading during the preceding finished frontier audit, before receiving MWA. It is not a fresh MWA reread or another actor's reading."
+    },
+    "old_frontier_audit": "Disclosed preceding role only. Its LY/HV/PK/CC or other proof-body reads are not adopted mathematical inputs to this MWA review and are not added to MWA fresh-source counts."
+  },
+  "reading_totals": {
+    "fresh_subject_main_LF": 364,
+    "fresh_complete_author_source_ledger_LF": 258,
+    "fresh_direct_math_and_review_files": 6,
+    "fresh_direct_math_and_review_LF": 1697,
+    "fresh_direct_math_and_review_bytes": 185300,
+    "retained_guide_LF": 30,
+    "P58_carrier_metadata_LF_not_semantic_full_read": 7203,
+    "fresh_subject_plus_direct_sources_LF": 2319,
+    "copied_or_hashed_text_is_not_automatic_semantic_reading": true
+  },
+  "adopted_contracts": [
+    {
+      "id": "physical-coarse-law",
+      "source": "AEV1-6",
+      "requirements": "Original critical free zero-field NN measure, supported legal heavy branch, ordered generating and target marks including collisions, actual completion mixture, exact G^{2,q1} and zero-before-division rules."
+    },
+    {
+      "id": "supported-loss-restoration",
+      "source": "AEV11 corrected v2",
+      "requirements": "Keep h+ on every supported-history conditional integration; h may be positive off the fee domain; sum h+ <= sum h <= Lambda; same completed Bad_L event at every index."
+    },
+    {
+      "id": "finite-current-kernel",
+      "source": "CK4-9 using adopted CK1",
+      "requirements": "D,A,F fixed, finite feasible even source, actual positive source denominator and eventual finite-free-box feasibility. No uniform growing-F TV or normalized zero-denominator extension."
+    },
+    {
+      "id": "component-paid-budget",
+      "source": "AEV Section 5",
+      "requirements": "Use old component attachment bounds and actual-union split bound; change only the coarse threshold payment; one ordinary comparison on the full new paid complement."
+    },
+    {
+      "id": "root-access-and-hit",
+      "source": "P58 PEF6, PEF15, PEF18",
+      "requirements": "Every heavy first source vertex has queried-count root access; T_L is a finite positive first-current path from A intersect U to target, with U the union of both auxiliary endpoint components."
+    }
+  ],
+  "mathematical_checks": [
+    {
+      "subject": "MWA1-5 and all scope",
+      "result": "Exact coefficient, actual second source, inverse normalizer and excess order retained; only bounded coarse mean is used; h+ repair persists."
+    },
+    {
+      "subject": "MWA6",
+      "result": "Parity-conditioned product uniforms give coordinatewise domination for all finite increasing tests; fixed-source finite-vector TV passes that bounded test only."
+    },
+    {
+      "subject": "MWA7-8",
+      "result": "Countable finite-path measurability, monotone finite Bernoulli products, original recompleted root connection, and p^depth lower bound hold without infinite-component finiteness or nonlocal finite-box passage."
+    },
+    {
+      "subject": "MWA9-11",
+      "result": "Project density first, apply original conditional connection probability, restore disjoint supported histories with h+, then apply one common-event cap; threshold and subscore bounds are separate for each carrier."
+    },
+    {
+      "subject": "MWA12-13",
+      "result": "Overlap matrix is the second-moment Gram matrix; Cauchy-Schwarz and compact simplex give the stated capacity bound, including duplicates, empty family and empty witness conventions; countable supremum is measurable."
+    },
+    {
+      "subject": "MWA14-15",
+      "result": "Independence belongs only to disjoint missing-edge comparison Bernoulli events; exact energy minimizer, packing-score threshold and stipulated-family rate are valid; no physical coverage or uniform packing is asserted."
+    },
+    {
+      "subject": "MWA16-17",
+      "result": "Component-level union replacement produces exact displayed budget with no doubled visible/split/ordinary charge; u=p^M gives new remainder inclusion and identical numerical error."
+    },
+    {
+      "subject": "MWA18",
+      "result": "Finite deterministic A-to-target distance implies positive reliability; infinite distance makes the exact first-current hit empty; finite fee mass gives fixed-R threshold exhaustion without any uniform scale tail."
+    },
+    {
+      "subject": "Remaining unnumbered claims",
+      "result": "Common bottleneck only bounds chosen family unless universal; calibration networks are not physical examples; no tilt/finer-field/native-capacity substitution or original-goal closure."
+    }
+  ],
+  "unread_or_not_adopted": [
+    "No fresh direct whole P57, GAS, FJA, PLR, NPR, AB, CCL, SG, KS, FE, UC or deeper primary-paper review in this MWA thread. Their explicit operative contracts enter through the fully read direct AEV/CK/P58 sources.",
+    "P58 author ledger, reviewer source-audit body and superseded v1 review were not read as separate bodies. The fully read final v2 report preserves that historical scope.",
+    "The AEV author-source ledger and its deeper ancestor source-copy/read-log packet were not newly read as direct bodies merely because they appear inside the MWA author ledger. The AEV main and complete review were freshly read as recorded above.",
+    "CK's IIC exterior theorem is not used; no arbitrary-subgraph pair-component finiteness is inferred from CK.",
+    "P58's stronger auxiliary-pair component finiteness and unrestricted path-family exhaustion PEF27a are not used for MWA18.",
+    "No complete-repository novelty search, proof audit or latest-head certification was performed in this review."
+  ],
+  "execution": {
+    "GitHub_complete_file_reads": 4,
+    "GitHub_complete_blob_reads": 1,
+    "remote_fetch_failures": 0,
+    "mathematical_programs": 0,
+    "symbolic_programs": 0,
+    "finite_model_enumerations": 0,
+    "simulations": 0,
+    "formal_checker_runs": 0,
+    "received_helpers_executed": 0,
+    "git_cli_calls": 0,
+    "remote_mutations": 0,
+    "author_frozen_files_modified": 0,
+    "existing_repository_files_modified": 0,
+    "external_messages": 0,
+    "AGENTS2_read": false,
+    "allowed_local_program_scope": "Reviewer-authored text/JSON parsing, exact raw-pointer checks, source copies, complete byte/LF/CR/Git-blob/SHA-256 and source-tree metadata only. Every Python invocation used uv run --no-project python.",
+    "internal_parent_messages": "Status of independent reading and scope only; no new author formation or requested repair.",
+    "writes": "New reviewer artifacts and exact frozen/source copies only under the parent-authorized frontier directory."
+  },
+  "failure_and_recovery": [
+    {
+      "event": "An auditor-generated apply_patch copy added one terminal LF to each of seven independently retrieved source copies.",
+      "detected_by": "Initial five-field assertion failed for AEV-main before any of the six new mathematical source bodies was semantically read.",
+      "affected": "Own scratch AEV-main/review, CK-main/review, P58-main/review and P58 carrier copies only.",
+      "diagnosis": "Each copy was exactly one byte and one LF too long; remote objects and received author files were unchanged.",
+      "recovery": "Require all five expected identities to match after deleting exactly one final LF, then write those exact bytes; all seven passed. Independently check P58 raw_text equality and fixed-main leaf.",
+      "resolved": true,
+      "record": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/mwa-v1-review/source-copy-newline-recovery.json",
+      "recovery_verification_call_observed_at_utc": "2026-10-12 04:16:10 UTC"
+    }
+  ],
+  "display_truncations_in_this_MWA_review": [],
+  "identity_receipt_to_follow": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/physical-multi-witness-reliability-budget-review-identities.json"
+}
