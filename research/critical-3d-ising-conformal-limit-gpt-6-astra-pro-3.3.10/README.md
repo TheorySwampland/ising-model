@@ -4,7 +4,23 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十三批
+## 当前接续：第二十四批
+
+[FSP 原剪切源与折叠平面预测器](work/folded-source-next.md)证明原 OS 源费用的表面积阶控制
+
+\[
+\mathfrak c_L(V,x)\le e^{2\beta b_L}\tau^{-t_L}
+\le \exp\{(144\beta+79|\log\tau|)L^2\},\qquad
+\tau=\tanh\beta,
+\]
+
+其中 \(b_L=72L^2-72L+20\)、\(t_L=48L^2+16L+15\)。内部自旋积分得到的边界代表元，使真实边缘律与 HT 参考律之间的配分函数因子精确相消；上界直接在原 OS Gram 商空间成立。实际 annular channel 的显式 minorization 给严格收缩，但沿尺度累乘得到的保证不趋零，仍需额外机制支付 FSP33 的 \(L^{-6}\) 平方预算。
+
+在 site reflection 平面上，对非零非负重复源，同一实际折叠律给全预测器 \(v=2z_w(d\pi_P^w/d\pi_P-1)\)。源分量删除与新增正反射边的补偿均保留。有限折叠核可在原平面边缘律的 \(L^2\) 中逼近有限观测的预测器，并直接给原 \(\Gamma_E^{-1}\) 误差界。对网格 \(a\)，充分误差为 \(Ca^{-(4\Delta+2)}M(r)\)，其中只有 \(M(r)\downarrow0\) 已知；可为所有实 \(a\downarrow0\) 选取适当 \(r(a)\)，没有声称速率。全平面观测尾与二次观测之外的余项仍未付。
+
+唯一非贡献者 /root/fsp_independent_review 全文核对 FSP1–33 和九份直接数学主源，给初冻无修订 PASS；作者 /root/native_review 已实际全文接收 682 LF 审票。直接论文核对深度与祖先边界逐项记录，没有把来源元数据当证明。接续入口：[第二十四批报告](output/batch-24.md)、[完整独审](msg/batch24-folded-source-review.md)、[缺口第 30 节](work/open-estimate.md)、[来源账](input/batch24-source.json)、[采用范围](msg/review-batch24-scope.md)、[第二十三批发布记录](output/publication-batch-23.json)。原 Ising 障碍比较、正非高斯幅度、共同 Ward 幅度及完整题面继续 OPEN。
+
+## 第二十三批（历史）
 
 [WOV 同源 walk 障碍方差](work/walk-obstacle-variance.md)对 NCO 的同一障碍边缘律、每方向跳跃率一的三维 walk 和完整源 \(w_R(x)=e^{-|x|^2/(2R^2)}\) 证明
 

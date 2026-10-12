@@ -3370,3 +3370,116 @@ e^{-u\operatorname{cap}_g(\{x,y\})}.
 接续需控制 retained endpoints 之间实际 Ising correlation 的内域响应，
 或寻找不依赖该幅度分支的原生几何机制；第 27 节原 signed stress、
 共同 Ward 幅度及原题完整非高斯 OS/Möbius 联合命题继续 OPEN。
+
+
+## 30. 第二十四批：表面积阶源费用与实际平面预测器
+
+### 30.1 原 OS 源费用中的配分函数相消
+
+[FSP1–33](folded-source-next.md)继续使用 SSH 的实际自由态、盒边界奇偶参考律与原 OS Gram。设 \(L\ge1\) 为整数，\(\tau=\tanh\beta\)，则
+
+\[
+ b_L=72L^2-72L+20,\qquad
+ t_L=48L^2+16L+15,\qquad
+ n_L=24L^2-16L+4.
+ \tag{30.1}
+\]
+
+内部自旋积分把旧的体内函数化为边界函数 \(S_h=N_h/B_L\)。其平方范数以原边界边缘律积分；该边缘律含有的 \(B_L\) 与 exterior 配分函数，正好抵消 HT 参考律转换产生的对应因子。内部能量比较付 \(e^{2\beta b_L}\)，外部 collar 的奇偶树路由付 \(\tau^{-t_L}\)，得到
+
+\[
+ \|S_h\|_{L^2(\mu)}^2\le {\cal C}_L\|h\|_{\pi_L}^2,
+ \qquad {\cal C}_L=e^{2\beta b_L}\tau^{-t_L}.
+ \tag{30.2}
+\]
+
+原 OS Cauchy–Schwarz 使完整源映射满足 Gram 不等式，因而在原零空间商上得到
+
+\[
+ \mathfrak c_L(V,x)\le{\cal C}_L
+ \le \exp\{[144\beta+79|\log\tau|]L^2\}.
+ \tag{30.3}
+\]
+
+不需要先假定原 Gram 的最小特征值下界，也不额外付 \(\pi_{\min}^{-1}\)。有限盒必须保留完整 exterior collar；该 collar 可接触反射面，内盒仍位于正半空间。表面积估计适用于主稿指定的 site 与 bond reflection；后面的平面条件分解只用于 site reflection。固定内盒后可取外体积极限，先通过有界代表元和 Gram 不等式，再在极限中取商，不交换奇异伪逆与极限。
+
+### 30.2 真实 annular channel 的收缩尚不足以给幂衰减
+
+同一内外奇偶路由为实际 channel 给出
+
+\[
+ K_{L,L'}(b,a)\ge\varepsilon_L
+ =2^{-(24L^2-16L+3)}\tau^{72L^2+18}>0.
+ \tag{30.4}
+\]
+
+保留真实 \(\pi_{L'}K=\pi_L\) 与源的伴随输运，有
+
+\[
+ \eta_{L,L'}\le1-\varepsilon_L,\qquad
+ \mathfrak c_L\le\eta_{L,L'}^2\mathfrak c_{L'}.
+ \tag{30.5}
+\]
+
+每个 annulus 仅计一次。沿 dyadic 尺度，\(\varepsilon_L\) 可求和，故这些显式保证相乘仍为正；不能由严格单步收缩自动获得任意幂衰减。实际剪切所需条件仍为
+
+\[
+ \left(\prod_{j=0}^{m-1}\eta_{L_j,L_{j+1}}\right)^2
+ \mathfrak c_{L_m}(V,x)\le C L_m^{-6}.
+ \tag{30.6}
+\]
+
+原容量上界的 \(L^3\) 因子和非对角组合因子保持不变；(30.3)–(30.5) 尚未支付 (30.6)。
+
+### 30.3 实际平面源的完整预测器和反射补偿
+
+在 site reflection 的实际折叠律下，条件于 \(D=\{q^2=1\}\)，两核 \(q,t\) 独立；半空间边加倍，平面内部边只计一次。原 OS 空间可用对物理平面自旋的条件期望实现。对 NP 的中心化 \(F=2Q_UQ_V\)，全平面预测器是 \(v=E(F-EF\mid\sigma_P)\)。
+
+以下密度表示专用于非零非负重复源 \(w=\widetilde w\)，即 \(F=2Q_w^2\)。同行 FCS 的真实源分量律及其 exterior 被明确保留：删除 \(C\cup\theta C\) 后，还必须加入正的反射补偿边。该新 exterior 上不能继续使用原条件半空间乘积分解。以 \(\pi_P\) 为原物理平面边缘律、\(\pi_P^w\) 为相应源倾斜平面律、\(z_w=E Q_w^2\)，FSP21–22 给
+
+\[
+ v=2z_w\left(\frac{d\pi_P^w}{d\pi_P}-1\right),\qquad
+ \|v\|_2^2=4z_w^2\chi^2(\pi_P^w\Vert\pi_P),
+ \tag{30.7}
+\]
+
+以及对有限不同平面点对族 \(E\)，
+
+\[
+ \|\Pi_Ev\|_2^2=4z_w^2\,\delta g^T\Gamma_E^{-1}\delta g.
+ \tag{30.8}
+\]
+
+\(\delta g\) 保留“删除损失加反射补偿”的原带符号和；\(z_w\) 不是 SSH 的 OS Gram。这里的 FCS 来源结论均有明确归属，FSP 的新增连接是其与完整预测器及有限核误差的关系。
+
+### 30.4 有限核误差已经支付，两个真实余项仍在
+
+有限实验首先使用实际 \(D\) 边缘律的限制，再按正确有限自由 \(q,t\) 核采样。用极端边界单调耦合控制指定支持上的失配，并用有界 Bayes 风险比较，可得
+
+\[
+ \|v_T-\widehat v_{R,T}\|_2^2
+ \le {\cal E}_{R,F,T}
+ :=8B\sum_x\alpha_x(F)m_R(x)
+       +8B^2\min\left\{1,\sum_{z\in T}m_R(z)\right\}.
+ \tag{30.9}
+\]
+
+这里 \(B\) 是 \(|F|\) 的上界，\(\alpha_x(F)\) 是单自旋翻转的有界变化量，\(m_R\) 是原临界有限体积 plus 磁化；\(\widehat v\) 在原 \(\pi_P\) 下重新中心化。对尺度为 \(a\)、系数 \(ca^{3-\Delta}f(ax)\) 的指定局部源与平面观测集，FSP29 给充分误差
+
+\[
+ {\cal E}_{R,F,T}\le C a^{-(4\Delta+2)}M(r),
+ \qquad M(r)\downarrow0.
+ \tag{30.10}
+\]
+
+因此可为所有实 \(a\downarrow0\) 选取 \(r(a)\) 使误差趋零；未推出任何多项式半径或临界衰减率。正交投影还直接给
+
+\[
+ (r_E-\widehat r_E)^T\Gamma_E^{-1}(r_E-\widehat r_E)
+ \le{\cal E}_{R,F,T},
+ \tag{30.11}
+\]
+
+无须用错误的谱底下界替换原度量。另一方面，\(\delta_T^2=\|v-v_T\|_2^2\) 的全平面观测尾，以及 \(\|(I-\Pi_E)\widehat v_{R,T}\|_2^2\) 的二次观测外余项仍未支付。固定源的 martingale 收敛不能直接给随源尺度变化的一致尾界。FSP32 的密度 \(L^p\) 控制也保留为额外前提。
+
+本稿经唯一非贡献者 [完整独审](../msg/batch24-folded-source-review.md)；作者已完整读取并接受全部 682 LF 审票，初冻无需数学修订。主稿首尾两处状态变化可逆恢复精确数学冻结，记录于[来源账](../input/batch24-source.json)。[报告](../output/batch-24.md)和[采用范围](../msg/review-batch24-scope.md)区分新证明、同行直接输入、论文陈述核对与未递归重读的祖先。原应力平方预算、Ward 幅度、非高斯幅度以及固定纯幂全实网格 OS/Möbius 联合问题继续 OPEN。

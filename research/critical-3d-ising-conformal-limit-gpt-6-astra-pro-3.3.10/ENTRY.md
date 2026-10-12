@@ -685,3 +685,12 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 原 Ising 方向仍需每个固定允许 \(\alpha\)、全部充分大实 \(R\) 的同源平均比较 \(\mathbb E V_R(D^{\alpha/R})\le C_*(\alpha)\mathcal W_R(\alpha/R)\)，及所有大实 \(R\) 的幅度条件 \(\lambda_R\ge aR^2\)、固定 \(a>0\)。若在一个无界允许强度集合上 \(\liminf_{\alpha\to\infty}C_*(\alpha)/\alpha^2=0\)，先选定一个 \(\alpha\)，再取全部充分大实 \(R\)，即可条件性支付 NCO29 与 WOV29 的原生正容量水平。比较和幅度假设均未证。WOV31 的端点保留上界证书趋于一，不给实际删域方差趋于一的下界。
 
 本稿由 /root/native_route 与 /root 共同开发，经唯一非贡献者 /root/stress_route 全文独审 PASS，无数学修订；原作者已实际全文读取并接受 291 LF 审票，接收不增加第二票。完整 source、rate、参数范围、限序与未付条件均保留。见[第二十三批报告](output/batch-23.md)、[主稿](work/walk-obstacle-variance.md)、[完整独审](msg/batch23-walk-obstacle-review.md)、[第 29 节](work/open-estimate.md)、[来源账](input/batch23-source.json)和[范围记录](msg/review-batch23-scope.md)。原 signed stress、共同 Ward 幅度及固定纯幂全实网格非高斯 OS/Möbius 联合目标继续 OPEN。
+
+
+## 第二十四批接续（2026-10-12 UTC）
+
+第二十三批已发布为 75ca4d77。[FSP 主稿](work/folded-source-next.md)给出原 SSH 源费用的表面积阶上界：\(\mathfrak c_L(V,x)\le e^{2\beta b_L}\tau^{-t_L}\le e^{(144\beta+79|\log\tau|)L^2}\)，其中 \(b_L=72L^2-72L+20\)、\(t_L=48L^2+16L+15\)、\(\tau=\tanh\beta\)。证明先积分内部自旋，构造原边界代表元，再使实际边界边缘律与 HT 参考律之间的配分函数因子相消；原 OS Gram 的零空间保留，不引入最小特征值费用。真实 annular channel 有明确表面积阶 minorization，但这项保证仍不足以支付所需 \(L^{-6}\) 应力平方预算。
+
+平面方向保留实际折叠律、真实先验与源倾斜后的反射补偿边。对非零非负重复源，全预测器可写成 \(v=2z_w(d\pi_P^w/d\pi_P-1)\)，有限折叠核给其有限平面观测的原 \(L^2\) 逼近，并直接控制原 \(\Gamma_E^{-1}\) 度量。只凭临界磁化趋零即可为全部实网格选取无定量速率的截断半径；没有得到多项式半径，也未支付随源尺度变化的全平面观测尾和二次观测之外的余项。
+
+本稿由 /root/native_review 开发，经唯一非贡献者 /root/fsp_independent_review 全文独审 PASS，无数学修订；原作者已全文接受 682 LF 审票。详见[第二十四批报告](output/batch-24.md)、[完整独审](msg/batch24-folded-source-review.md)、[缺口第 30 节](work/open-estimate.md)、[来源账](input/batch24-source.json)和[范围记录](msg/review-batch24-scope.md)。作者与整合者接收不增加独审票，原始非高斯 OS/Möbius 联合问题继续 OPEN。
