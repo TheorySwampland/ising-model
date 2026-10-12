@@ -1,0 +1,575 @@
+{
+  "packet": "WMJ-v1",
+  "author": "/root/positive_response_recovery",
+  "captured_utc": "2026-10-12T21:43:27.440675+00:00",
+  "method": "Own fully read text metadata script; no mathematical evaluation.",
+  "source_spec_identity": {
+    "path": "oct12-query-restoration-positive-floor/source-spec.json",
+    "bytes": 6458,
+    "lf": 157,
+    "cr": 0,
+    "final_lf": true,
+    "sha256": "b2364d4dba41fb78177a8ed2fc685369d5e01b421e7b99db540fede1046290f7",
+    "git_blob": "666630c1e9308ab3ad137cfe32b0bc453b76611f"
+  },
+  "sources": [
+    {
+      "source": {
+        "id": "MPC-main",
+        "role": "direct proof",
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-main.md",
+        "expected_sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+        "expected_lf": 390,
+        "pair": "MPC-review"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-main.md",
+        "bytes": 35224,
+        "lf": 390,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+        "git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706"
+      }
+    },
+    {
+      "source": {
+        "id": "MPC-review",
+        "role": "paired complete source review",
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-review.md",
+        "expected_sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+        "expected_lf": 298,
+        "pair": "MPC-main"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-review.md",
+        "bytes": 31209,
+        "lf": 298,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+        "git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e"
+      }
+    },
+    {
+      "source": {
+        "id": "CFK-main",
+        "role": "direct complete-critical-kernel contract",
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+        "expected_sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+        "expected_lf": 350,
+        "pair": "CFK-review"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+        "bytes": 26387,
+        "lf": 350,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+        "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+      }
+    },
+    {
+      "source": {
+        "id": "CFK-review",
+        "role": "paired complete source review",
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+        "expected_sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+        "expected_lf": 211,
+        "pair": "CFK-main"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+        "bytes": 21413,
+        "lf": 211,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+        "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+      }
+    },
+    {
+      "source": {
+        "id": "RPF-main",
+        "role": "direct genuine retained-row contract",
+        "path": "oct11-selected-spin-route/next-irm-minimum-hit-response/root-fusion-and-parity-measurable-irm-pool-response.md",
+        "expected_sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+        "expected_lf": 294,
+        "pair": "RPF-review"
+      },
+      "actual": {
+        "path": "oct11-selected-spin-route/next-irm-minimum-hit-response/root-fusion-and-parity-measurable-irm-pool-response.md",
+        "bytes": 34247,
+        "lf": 294,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+        "git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45"
+      }
+    },
+    {
+      "source": {
+        "id": "RPF-review",
+        "role": "paired complete source review",
+        "path": "oct11-main-frontier-audit/rpf-review/complete-independent-review.md",
+        "expected_sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+        "expected_lf": 200,
+        "pair": "RPF-main"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review/complete-independent-review.md",
+        "bytes": 25601,
+        "lf": 200,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+        "git_blob": "8a35abad160599534f412b67961ba9d708d480d0"
+      }
+    },
+    {
+      "source": {
+        "id": "IRM-main",
+        "role": "direct fixed-corridor and actual retained-mask contract",
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-main.md",
+        "expected_sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+        "expected_lf": 198,
+        "pair": "IRM-review"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-main.md",
+        "bytes": 18056,
+        "lf": 198,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+        "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+      }
+    },
+    {
+      "source": {
+        "id": "IRM-review",
+        "role": "paired complete source review",
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-review.md",
+        "expected_sha256": null,
+        "expected_lf": 95,
+        "pair": "IRM-main"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-review.md",
+        "bytes": 18760,
+        "lf": 95,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+        "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+      }
+    },
+    {
+      "source": {
+        "id": "CMU-main",
+        "role": "direct paid same-corridor mixed moments and original scalar",
+        "path": "oct11-main-frontier-audit/post-qsr-original-pool-response-route/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+        "expected_sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+        "expected_lf": 280,
+        "pair": "CMU-review"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/post-qsr-original-pool-response-route/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+        "bytes": 23980,
+        "lf": 280,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+        "git_blob": "8db784d19087441bbf6d270010073eaace32a3c7"
+      }
+    },
+    {
+      "source": {
+        "id": "CMU-review",
+        "role": "paired complete source review",
+        "path": "oct11-source-response-route/cmu-review/complete-independent-review.md",
+        "expected_sha256": null,
+        "expected_lf": 120,
+        "pair": "CMU-main"
+      },
+      "actual": {
+        "path": "oct11-source-response-route/cmu-review/complete-independent-review.md",
+        "bytes": 27398,
+        "lf": 120,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c",
+        "git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c"
+      }
+    },
+    {
+      "source": {
+        "id": "WD-main",
+        "role": "direct actual selected matrix and original weak-dose observer",
+        "path": "oct12-query-restoration-positive-floor/sources/WD-main.md",
+        "expected_sha256": "3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5",
+        "expected_lf": 405,
+        "pair": "WD-review",
+        "remote": {
+          "repository_full_name": "ACACIA0047/ising-model",
+          "requested_ref": "248d8ff0f6960e05850fb4d1ad5e43ac1554837c",
+          "requested_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md",
+          "returned_blob": "ecece08fe888d15f623b4dfa7db3f624e2c0b8e3",
+          "successful_file_gets": 1
+        }
+      },
+      "actual": {
+        "path": "oct12-query-restoration-positive-floor/sources/WD-main.md",
+        "bytes": 31917,
+        "lf": 405,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5",
+        "git_blob": "ecece08fe888d15f623b4dfa7db3f624e2c0b8e3"
+      }
+    },
+    {
+      "source": {
+        "id": "WD-review",
+        "role": "paired complete source review",
+        "path": "oct12-query-restoration-positive-floor/sources/WD-review.md",
+        "expected_sha256": null,
+        "expected_lf": 268,
+        "pair": "WD-main",
+        "remote": {
+          "repository_full_name": "ACACIA0047/ising-model",
+          "requested_ref": "248d8ff0f6960e05850fb4d1ad5e43ac1554837c",
+          "requested_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch35-whole-pool-weak-dose/independent-review.md",
+          "returned_blob": "3a7e7ee69003d63b56bf280e55b51dee2055b0fa",
+          "successful_file_gets": 1
+        }
+      },
+      "actual": {
+        "path": "oct12-query-restoration-positive-floor/sources/WD-review.md",
+        "bytes": 38607,
+        "lf": 268,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "fc9428833ec7d92e37ec48059bf7c79ca2072ab18d81367ee53bdb1505ab886e",
+        "git_blob": "3a7e7ee69003d63b56bf280e55b51dee2055b0fa"
+      }
+    },
+    {
+      "source": {
+        "id": "LH-main",
+        "role": "personally read early restoration context; no added WMJ proof premise",
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/LH-main.md",
+        "expected_sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+        "expected_lf": 209,
+        "pair": "LH-review"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/LH-main.md",
+        "bytes": 19570,
+        "lf": 209,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+        "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+      }
+    },
+    {
+      "source": {
+        "id": "LH-review",
+        "role": "paired complete contextual source review",
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/LH-review.md",
+        "expected_sha256": null,
+        "expected_lf": null,
+        "pair": "LH-main"
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/LH-review.md",
+        "bytes": 13131,
+        "lf": 83,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+        "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+      }
+    },
+    {
+      "source": {
+        "id": "CQA-checkpoint",
+        "role": "later personally read unreviewed parallel-actor checkpoint; no WMJ premise",
+        "path": "oct12-original-surplus-variance-route/cqa-formation-checkpoint.md",
+        "expected_sha256": "d6ed05b487502033df23995c9bccf806d9c09a05068098611f4bafe18ddcd575",
+        "expected_lf": 68,
+        "pair": null
+      },
+      "actual": {
+        "path": "oct12-original-surplus-variance-route/cqa-formation-checkpoint.md",
+        "bytes": 6587,
+        "lf": 68,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "d6ed05b487502033df23995c9bccf806d9c09a05068098611f4bafe18ddcd575",
+        "git_blob": "44c6c6f3be863586035eed38cec83fe475e4e45e"
+      }
+    },
+    {
+      "source": {
+        "id": "QRC-main",
+        "role": "own earlier frozen context, not a WMJ positive-floor premise or new source vote",
+        "path": "oct12-positive-response-recovery/query-restoration-variance-and-paid-terminal-clearing.md",
+        "expected_sha256": "3bfd455e248213bcf7b2e3e0639d786302d9d03dd32bd3d0d17e66dbb87b96e9",
+        "expected_lf": 315,
+        "pair": null
+      },
+      "actual": {
+        "path": "oct12-positive-response-recovery/query-restoration-variance-and-paid-terminal-clearing.md",
+        "bytes": 27447,
+        "lf": 315,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "3bfd455e248213bcf7b2e3e0639d786302d9d03dd32bd3d0d17e66dbb87b96e9",
+        "git_blob": "b99e2443c661100d9b901390ad00c6d6bd27f633"
+      }
+    },
+    {
+      "source": {
+        "id": "AGENTS",
+        "role": "personally read old governance text",
+        "path": "oct11-main-frontier-audit/same-pool-physical-preparation/source-copies/AGENTS.md",
+        "expected_sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+        "expected_lf": 30,
+        "pair": null
+      },
+      "actual": {
+        "path": "oct11-main-frontier-audit/same-pool-physical-preparation/source-copies/AGENTS.md",
+        "bytes": 817,
+        "lf": 30,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "source_id": "MPC-main",
+      "field": "sha256",
+      "expected": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+      "actual": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+      "ok": true
+    },
+    {
+      "source_id": "MPC-main",
+      "field": "lf",
+      "expected": 390,
+      "actual": 390,
+      "ok": true
+    },
+    {
+      "source_id": "MPC-review",
+      "field": "sha256",
+      "expected": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+      "actual": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+      "ok": true
+    },
+    {
+      "source_id": "MPC-review",
+      "field": "lf",
+      "expected": 298,
+      "actual": 298,
+      "ok": true
+    },
+    {
+      "source_id": "CFK-main",
+      "field": "sha256",
+      "expected": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "actual": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "ok": true
+    },
+    {
+      "source_id": "CFK-main",
+      "field": "lf",
+      "expected": 350,
+      "actual": 350,
+      "ok": true
+    },
+    {
+      "source_id": "CFK-review",
+      "field": "sha256",
+      "expected": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "actual": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "ok": true
+    },
+    {
+      "source_id": "CFK-review",
+      "field": "lf",
+      "expected": 211,
+      "actual": 211,
+      "ok": true
+    },
+    {
+      "source_id": "RPF-main",
+      "field": "sha256",
+      "expected": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+      "actual": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+      "ok": true
+    },
+    {
+      "source_id": "RPF-main",
+      "field": "lf",
+      "expected": 294,
+      "actual": 294,
+      "ok": true
+    },
+    {
+      "source_id": "RPF-review",
+      "field": "sha256",
+      "expected": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+      "actual": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+      "ok": true
+    },
+    {
+      "source_id": "RPF-review",
+      "field": "lf",
+      "expected": 200,
+      "actual": 200,
+      "ok": true
+    },
+    {
+      "source_id": "IRM-main",
+      "field": "sha256",
+      "expected": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "actual": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "ok": true
+    },
+    {
+      "source_id": "IRM-main",
+      "field": "lf",
+      "expected": 198,
+      "actual": 198,
+      "ok": true
+    },
+    {
+      "source_id": "IRM-review",
+      "field": "lf",
+      "expected": 95,
+      "actual": 95,
+      "ok": true
+    },
+    {
+      "source_id": "CMU-main",
+      "field": "sha256",
+      "expected": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "actual": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "ok": true
+    },
+    {
+      "source_id": "CMU-main",
+      "field": "lf",
+      "expected": 280,
+      "actual": 280,
+      "ok": true
+    },
+    {
+      "source_id": "CMU-review",
+      "field": "lf",
+      "expected": 120,
+      "actual": 120,
+      "ok": true
+    },
+    {
+      "source_id": "WD-main",
+      "field": "sha256",
+      "expected": "3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5",
+      "actual": "3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5",
+      "ok": true
+    },
+    {
+      "source_id": "WD-main",
+      "field": "lf",
+      "expected": 405,
+      "actual": 405,
+      "ok": true
+    },
+    {
+      "source_id": "WD-main",
+      "field": "fixed_remote_blob",
+      "expected": "ecece08fe888d15f623b4dfa7db3f624e2c0b8e3",
+      "actual": "ecece08fe888d15f623b4dfa7db3f624e2c0b8e3",
+      "ok": true
+    },
+    {
+      "source_id": "WD-review",
+      "field": "lf",
+      "expected": 268,
+      "actual": 268,
+      "ok": true
+    },
+    {
+      "source_id": "WD-review",
+      "field": "fixed_remote_blob",
+      "expected": "3a7e7ee69003d63b56bf280e55b51dee2055b0fa",
+      "actual": "3a7e7ee69003d63b56bf280e55b51dee2055b0fa",
+      "ok": true
+    },
+    {
+      "source_id": "LH-main",
+      "field": "sha256",
+      "expected": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "actual": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "ok": true
+    },
+    {
+      "source_id": "LH-main",
+      "field": "lf",
+      "expected": 209,
+      "actual": 209,
+      "ok": true
+    },
+    {
+      "source_id": "CQA-checkpoint",
+      "field": "sha256",
+      "expected": "d6ed05b487502033df23995c9bccf806d9c09a05068098611f4bafe18ddcd575",
+      "actual": "d6ed05b487502033df23995c9bccf806d9c09a05068098611f4bafe18ddcd575",
+      "ok": true
+    },
+    {
+      "source_id": "CQA-checkpoint",
+      "field": "lf",
+      "expected": 68,
+      "actual": 68,
+      "ok": true
+    },
+    {
+      "source_id": "QRC-main",
+      "field": "sha256",
+      "expected": "3bfd455e248213bcf7b2e3e0639d786302d9d03dd32bd3d0d17e66dbb87b96e9",
+      "actual": "3bfd455e248213bcf7b2e3e0639d786302d9d03dd32bd3d0d17e66dbb87b96e9",
+      "ok": true
+    },
+    {
+      "source_id": "QRC-main",
+      "field": "lf",
+      "expected": 315,
+      "actual": 315,
+      "ok": true
+    },
+    {
+      "source_id": "AGENTS",
+      "field": "sha256",
+      "expected": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "actual": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "ok": true
+    },
+    {
+      "source_id": "AGENTS",
+      "field": "lf",
+      "expected": 30,
+      "actual": 30,
+      "ok": true
+    }
+  ],
+  "check_count": 31,
+  "difference_count": 0
+}

@@ -1,0 +1,214 @@
+{
+  "packet": "WMJ-v1 complete nonauthor review",
+  "reviewer": "/root/p70_source_recovery",
+  "candidate_sha256": "433d1f90fd610ec9032fae3a1bfcb0d5e175044159e2bdab82f6455db57ce671",
+  "whole_main_lf_read": [1, 251],
+  "method": "All mathematical checks manual; this JSON records coverage, not program verification.",
+  "verdict": "PASS within the stated scope; unchanged candidate",
+  "mandatory_findings": [],
+  "blockers": [],
+  "unresolved_mathematical_objections": [],
+  "optional_author_repairs": [],
+  "displays": [
+    {
+      "id": "WMJ1",
+      "review_sections": [3],
+      "check": "Full Gaussian and original finite positive W,V,lambda; U retains original V; repeated physical labels not duplicated as observations.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ2",
+      "review_sections": [3],
+      "check": "Two independent ordered original priors and initially sourced-plus-vacuum integer law; xi is not mean-one and live second residual sources evolve genuinely.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ3",
+      "review_sections": [3],
+      "check": "RPF2 actual answered-decrement chi/minimum-hit rows and masks obey the fixed-sector bound; CMU25 whole-prior versions retain xi bound; no selector replacement.",
+      "status": "verified at the exact source scopes"
+    },
+    {
+      "id": "WMJ4",
+      "review_sections": [3, 8],
+      "check": "Actual stopped pool, one original Gaussian noise per physical site/replica, original lambda and fixed j experiment as alpha varies.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ5",
+      "review_sections": [3, 6],
+      "check": "Actual hidden-j Bayes quotient, dnu mass m, all V/lambda/WE factors, and beta-measurable-pool tower to CMU8 J.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ6",
+      "review_sections": [4],
+      "check": "f_uv is plus path minus minus path at fixed complete N and coins; it and b are odd increasing, b has nonnegative coefficients but can be signed; countable association is justified.",
+      "status": "verified; old MPC mechanism credited"
+    },
+    {
+      "id": "WMJ7",
+      "review_sections": [4],
+      "check": "Independent epsilon expansion: same-component q_D b; distinct-component WD_u WD_v(1+q_Du q_Dv); no missing factor two.",
+      "status": "verified by direct expansion"
+    },
+    {
+      "id": "WMJ8",
+      "review_sections": [4],
+      "check": "First summand nonnegative after the independent raw-q average at each fixed coin realization, second pointwise nonnegative; V cancels U normalization; no fixed-colored-field sign claimed.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ9",
+      "review_sections": [5],
+      "check": "Precolor nonnegative j and the actual conditional tower preserve the full-kernel sign; simultaneous countable-pair versions precede restriction to random E.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ10",
+      "review_sections": [6],
+      "check": "Eta is the original ordered-coordinate-pair probability, including diagonals once; Lambda has mass m; g=XC is nonnegative; no resampled source or extra observation.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ11",
+      "review_sections": [6],
+      "check": "First and second moments are exactly J and whole H; conditional Jensen yields integral g^4 <= E[j U^4 X^4] with the actual hidden-j quotient.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ12",
+      "review_sections": [6, 11],
+      "check": "Holder exponents 3/2,3 on g^(2/3)g^(4/3); no mass factor in the upper inequality; Cauchy gives J^2 <= m H; zero cases verified separately.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ13",
+      "review_sections": [6],
+      "check": "P=e tensor e has unit Hilbert-Schmidt norm and projection k; WD decomposition exact; whole H upper genuinely controls the previously separate orthogonal remainder.",
+      "status": "verified; WD projection credited"
+    },
+    {
+      "id": "WMJ14",
+      "review_sections": [7],
+      "check": "CMU7 applies on the same fixed IRM corridor with a<2 and all separately fixed finite b,c; original field marginal is not a hidden-current density.",
+      "status": "verified source application"
+    },
+    {
+      "id": "WMJ15",
+      "review_sections": [7],
+      "check": "Rademacher eighth moments dominated by Gaussian eighth moment 105; replica Cauchy at fixed full pre-sign field; no selected replica independence.",
+      "status": "verified by even-multiplicity argument"
+    },
+    {
+      "id": "WMJ16",
+      "review_sections": [7],
+      "check": "j<=xi and fixed (1,4,4) mixed moment pay uniform K_D, including uncapped actual rows; empty corridor vacuous, off-corridor only actual finite K_R.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ17",
+      "review_sections": [8],
+      "check": "B uses actual conditional matrix; Fquad only observed beta and original Y; reference gamma coefficient is not a new observation; countable series uses WD actual-output version.",
+      "status": "verified source application"
+    },
+    {
+      "id": "WMJ18",
+      "review_sections": [8],
+      "check": "WD7/9 exact errors 36e M(1,3,2) alpha and 2 M(1,2,1) alpha; same corridor, law and fixed j; no exponential-X or hidden normalization fee.",
+      "status": "verified source application"
+    },
+    {
+      "id": "WMJ19",
+      "review_sections": [9],
+      "check": "Recordwise Gaussian L4<=9 H^2 gives L1>=sqrt(H)/3; k>=0 and <=sqrt(H) give J/3<=B; finite-measure Cauchy and m<=3 give upper.",
+      "status": "verified"
+    },
+    {
+      "id": "WMJ20",
+      "review_sections": [9],
+      "check": "Both directions of all five strict positive liminf equivalences use same supplied corridor family, deterministic positive alpha_R->0, fixed-in-alpha j_R and vanishing absolute errors; no mass division.",
+      "status": "verified; every positivity premise remains open"
+    },
+    {
+      "id": "WMJ21",
+      "review_sections": [10],
+      "check": "Substitution of exact CMU9 full-colored-surplus upper yields powers 2 kappa/3 and 2(1-kappa)/3, with zero branch from CMU; alpha error retained for energy.",
+      "status": "verified"
+    }
+  ],
+  "unnumbered_main_coverage": [
+    {
+      "scope": "Title, opening and Section 1 prose",
+      "check": "Limited new application, original full law and normalizers, complete kernel, actual process rows, alpha-independent selection, no positive original floor or conformal claim.",
+      "review_sections": [1, 2, 3]
+    },
+    {
+      "scope": "Section 2 prose",
+      "check": "Standard Borel conditional versions, null records, supported WE>0, fixed-R summability and E_N fixes full precolor data.",
+      "review_sections": [3]
+    },
+    {
+      "scope": "Section 3 continuous proof",
+      "check": "All coordinate monotonicity cases, fair global oddness, finite last-bit covariance, countable conditional L2 extension, exact epsilon terms and complete critical construction; q|Omega not replaced.",
+      "review_sections": [4, 5]
+    },
+    {
+      "scope": "Section 4 continuous proof",
+      "check": "No changed pair prior; true finite-measure first/second/fourth moments; Holder/Cauchy; m=0, K=0, J=0; full positive pool weights; no eigenvalue sign needed; orthogonal and scalar fluctuations bounded.",
+      "review_sections": [6]
+    },
+    {
+      "scope": "Section 5 continuous proof",
+      "check": "Fixed D/SQ/image, exact original moment and pre-sign conditioning; no forbidden likelihood endpoint, growing order, new scale intersection or uncharged whole-prior row.",
+      "review_sections": [7]
+    },
+    {
+      "scope": "Section 6 continuous proof and four extra response bounds",
+      "check": "Actual Gaussian observer/measurability, countable output, imported exact remainders, lower/upper energy and quadratic/optimal response implications, signed finite-alpha caveat, five liminf directions, J->0 implication and normalized-mass caveat.",
+      "review_sections": [8, 9]
+    },
+    {
+      "scope": "Section 7 continuous prose",
+      "check": "Full vacuum colored s and original deficit, zero branch, no deficit-to-variance substitution, no fixed-strength nonlinear ceiling, no positive retained-mass-to-J shortcut, restoration remains sufficient only.",
+      "review_sections": [10]
+    },
+    {
+      "scope": "Section 8 attribution and execution prose",
+      "check": "MPC/CFK/RPF/IRM/CMU/WD credited accurately; peer root distinct from current parent; CQA not premise; author/reader/reviewer roles and mathematical-code boundary retained.",
+      "review_sections": [2, 11, 12]
+    }
+  ],
+  "review_request_risks": [
+    {"id": 1, "coverage": "Whole fixed-complete-current/fixed-coin entry proof, same/different epsilon cases, infinite summable source and q conditioning", "review_sections": [4, 5], "finding": "none"},
+    {"id": 2, "coverage": "Actual hidden-j tower, original two priors/integer law/record/masks/future; no color-dependent selector", "review_sections": [3, 5], "finding": "none"},
+    {"id": 3, "coverage": "Ordered weighted-pair probability, J/H/fourth moments, V/lambda/WE and all mass factors", "review_sections": [6], "finding": "none"},
+    {"id": 4, "coverage": "CMU fixed (1,4,4) payment, original law, exact corridor and first-sign eighth moments", "review_sections": [7], "finding": "none"},
+    {"id": 5, "coverage": "Imported actual WD matrix/observer/errors/countable limits and distinct peer author roles", "review_sections": [2, 8], "finding": "none"},
+    {"id": 6, "coverage": "Whole H and orthogonal bound, B/J, all lower-limit equivalences, surplus upper, zero/countable/fixed-alpha-selection limits", "review_sections": [6, 7, 8, 9, 10], "finding": "none"},
+    {"id": 7, "coverage": "All positive actual J/matrix/restoration and original conformal obligations explicitly left open; CQA and early exploration not premises", "review_sections": [10, 11], "finding": "none"},
+    {"id": 8, "coverage": "Actual delivered formation/source/code records; byte-verifiable statements independently checked, author historical operations not falsely claimed as reviewer-witnessed", "review_sections": [2, 11, 12], "finding": "none"}
+  ],
+  "supporting_prose_coverage": [
+    {"object": "author-analytic-selfcheck.md", "lf": 45, "check": "Whole table and prose checked against main; all three finite calibrations manually reconstructed; source and zero/countable qualifications retained."},
+    {"object": "formation-checkpoint-2118.md", "lf": 33, "check": "Whole early restoration exploration read; exact same-color probability, deletion comparison, cross-mass identity and unpaid density/scale cost retained; not a WMJ premise."},
+    {"object": "post-wd-matrix-formation.md", "lf": 31, "check": "Whole new matrix checkpoint read; later than CQA and full WD intake, earlier than full new CMU verification; same mathematical derivation as final WMJ."},
+    {"object": "post-cmu-contract-check.md", "lf": 15, "check": "Whole actual contract reception read; no preclaimed earlier reading; fixed original moment payment matches fully read CMU."},
+    {"object": "opening-and-formation.md", "lf": 11, "check": "Whole historical opening read; old QRC read-only, original positive research scope and early navigation clipping disclosed."},
+    {"object": "sources-and-contributions.md", "lf": 42, "check": "Whole direct/context/role/deduplication ledger read; six source pairs bound, ancestors not inherited, current root and peer root distinct."},
+    {"object": "contact-and-execution-ledger.md", "lf": 40, "check": "Whole ordered contacts and declared executions read; only actual independently checkable history claimed by reviewer; old QRC/CQA and navigation metadata kept distinct."},
+    {"object": "author-final-readback.md", "lf": 19, "check": "Whole final author reading/seal account read; prefreeze author notation changes not review repairs; historical texts unchanged."},
+    {"object": "complete-independent-review-request.md", "lf": 22, "check": "Whole request read; every risk plus whole main/prose reviewed; no preselected verdict or focused-only substitution."},
+    {"object": "source-spec.json", "lf": 157, "check": "Whole metadata object read, including all direct/context roles and fixed WD remote pins."},
+    {"object": "source-identities.json", "lf": 575, "check": "Whole source receipt read, including all 17 records, 31 declared checks and expected/actual fields."},
+    {"object": "wmj-freeze.json", "lf": 545, "check": "Whole freeze read; current original member, file-set and source identities independently checked before proof reading."},
+    {"object": "wmj_text_metadata.py", "lf": 146, "check": "Whole received source read inertly; never executed/imported/sourced/adapted."}
+  ],
+  "open_obligations": [
+    "Positive J for the actual original retained rows on the required family",
+    "Equivalent positive actual whole-matrix and original weak-dose response floors",
+    "A paid sufficient positive query-restoration contribution, without calling it necessary",
+    "Quantitative original full-colored-variance structure beyond small fourth deficit",
+    "Original critical non-Gaussian unique all-real-mesh conformal scaling-limit objective"
+  ]
+}

@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**CWM 原条件颜色与全矩阵原池系数接续（2026-10-12）**：CQA 明确原条件反铁磁颜色律、外部均值方差费用及已付小分量界，大分量坏事件预算仍未付；WMJ 以同一原标量 J 控制整个条件矩阵（含正交余项），并给同固定走廊的实际弱观察正下极限等价。两篇各有一份完整非作者审查及实际作者接受；正 J、方差消失族和原非高斯共形联合目标仍 OPEN。 [完整批次](input/original-conditional-colors-and-whole-matrix-response/index.md) · [报告](output/continuation-original-conditional-colors-and-whole-matrix-response-2026-10-12.md)
+
 **QRC 原查询恢复与已支付终端清除接续（2026-10-12）**：固定有界原可测选择下，QRC 原查询恢复差的负部与完整终端清除已由 O(sqrt(delta)) 支付，原根响应由恢复差正部定位；初始分量最大值证书消失不控制最终完整响应。QRC已获一份完整非作者PASS和实际作者接受；F5/FQE、QF45、WD按各自原合同接收。正恢复下界、固定纯幂、唯一全实网格非高斯共形场仍OPEN。 [完整批次](input/original-query-restoration-and-paid-terminal-clearing/index.md) · [报告](output/continuation-original-query-restoration-and-paid-terminal-clearing-2026-10-12.md)
 
 **GEO 原池根几何与响应定位接续（2026-10-12）**：[报告](output/continuation-original-pool-root-geometry-and-response-localization-2026-10-12.md) · [完整包](input/original-pool-root-geometry-and-response-localization/index.md)。RCE小根/粗指数证书界、BPT桥条件化与完整路径根尾、BLC局部正回路丰度及低丰度原贡献衰减。三篇各有完整独审；RCE/BPT原作者接受，BLC明确为续接接受且保留未完成旧回应。真实正响应与原题仍OPEN。

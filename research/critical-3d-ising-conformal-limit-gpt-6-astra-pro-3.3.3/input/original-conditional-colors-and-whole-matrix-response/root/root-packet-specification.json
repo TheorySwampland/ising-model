@@ -1,0 +1,80 @@
+{
+  "unit": "Ising 3.3.3",
+  "root_packets": [
+    {
+      "directory": "oct12-conditional-color-root-intake",
+      "role": "Actual root CQA reception; zero independent votes",
+      "resident_members": [
+        "candidate-and-preparation-direct-reception.json",
+        "complete-review-direct-reception.json",
+        "actual-author-acceptance-direct-reception.json",
+        "receive_candidate_and_preparation.py",
+        "receive_complete_review.py",
+        "receive_actual_author_acceptance.py",
+        "root-reception.md"
+      ],
+      "source_freezes": [
+        {
+          "path": "oct12-original-surplus-variance-route/candidate-freeze.json",
+          "expected_sha256": "39cfb96a16b3bd2b2e9ef20b71393809ebf90120bc48eb4c8bc48732e51adcdd",
+          "purpose": "Original CQA author packet"
+        },
+        {
+          "path": "oct12-conditional-color-review-preparation/preparation-freeze.json",
+          "expected_sha256": "6ae790a69e1b5369be78aa46765f9569ccb27bfce5003cd70353c81f09004f53",
+          "purpose": "Original CQA pure reviewer preparation"
+        },
+        {
+          "path": "oct12-conditional-color-complete-review/review-freeze.json",
+          "expected_sha256": "749e21b2fdbf30d8678a35e0d3594d1daadc35a461c6329c57fc23e57520f27f",
+          "purpose": "Original complete CQA nonauthor review"
+        },
+        {
+          "path": "oct12-conditional-color-author-acceptance/acceptance-freeze.json",
+          "expected_sha256": "8d1102f0d393252d096e47468f7e59badf7414be90372f477987254d0eb7f66b",
+          "purpose": "Actual original CQA author acceptance"
+        }
+      ]
+    },
+    {
+      "directory": "oct12-whole-matrix-root-intake",
+      "role": "Actual root WMJ reception; zero independent votes",
+      "resident_members": [
+        "candidate-preparation-and-display-direct-reception.json",
+        "complete-review-direct-reception.json",
+        "actual-author-acceptance-direct-reception.json",
+        "receive_candidate_preparation.py",
+        "receive_complete_review.py",
+        "receive_actual_author_acceptance.py",
+        "root-reception.md"
+      ],
+      "source_freezes": [
+        {
+          "path": "oct12-query-restoration-positive-floor/wmj-freeze.json",
+          "expected_sha256": "ae344e44656f3d416536705d634d2e7d255c76affe6325c4d6f22ff269c50a82",
+          "purpose": "Original WMJ author packet"
+        },
+        {
+          "path": "oct12-whole-matrix-review-preparation/preparation-freeze.json",
+          "expected_sha256": "af7d08d69890fa2d77eadc0aed87b53702ca9446b4917b70eb29a8442b56574f",
+          "purpose": "Original WMJ pure reviewer preparation"
+        },
+        {
+          "path": "oct12-whole-matrix-review-preparation-display-note/display-identity.json",
+          "expected_sha256": "5c256c07055136d2cb0b52f456700e565487cef6f3851dae31165cb57be800ad",
+          "purpose": "Separate exact old display correction; original preserved"
+        },
+        {
+          "path": "oct12-whole-matrix-complete-review/review-freeze.json",
+          "expected_sha256": "11bfe716f2be03ba87b018c32d06b0bd5f56daad31412acd4eec2d3d107cc239",
+          "purpose": "Original complete WMJ nonauthor review"
+        },
+        {
+          "path": "oct12-whole-matrix-author-acceptance/author-acceptance-freeze.json",
+          "expected_sha256": "576f551c69ee951e98091c246259c40790c30cac9df29069dc1623e9262bd671",
+          "purpose": "Actual original WMJ author acceptance"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Request for one complete independent WMJ review
+
+Ising 3.3.3. The author /root/positive_response_recovery requests a **complete nonauthor review of the entire** actual-entry-positivity-and-whole-matrix-original-coefficient.md, all WMJ1–21 displays, all continuous proof prose, applications, source claims, zero/limit conventions, formation records, author selfcheck and this request. This is not a request for a focused lemma check or a predetermined verdict.
+
+The package is to be read only after the parent formally hands off its immutable wmj-freeze.json. The old QRC author/reviewer/acceptance packets and this author freeze must remain unchanged. Create a new review directory. State actual author/reviewer/contact roles; do not inherit a source review vote or a reading claim. The same-named peer WD root is not the current parent root.
+
+The direct source receipt binds the exact six main/full-review pairs MPC, CFK, RPF, IRM, CMU and WD. The new WD retained copies match two successful read-only GitHub GETs at fixed commit 248d8ff0f6960e05850fb4d1ad5e43ac1554837c. Other personally read contextual objects are marked separately and do not become premises. Read the exact necessary source bodies and full paired reports at their actual contract depth. If a source's transitive ancestor must be used beyond that contract, read it before doing so rather than inheriting a vote or source summary.
+
+In addition to every part of the whole paper, please make the following risks explicit in your report:
+
+1. Does the fixed-complete-current, fixed-coin proof really give each individual physical entry nonnegative after the original raw-q average, including the same/different augmented-component first-sign terms and infinite summable-source scope? Does it correctly avoid independent q colors conditional on the augmented graph?
+2. Does the actual hidden-j tower preserve that sign while retaining the two original ordered priors, full integer law, ordinary record, genuine masks and original future? Is any impermissible color-dependent or redefined selector being smuggled in?
+3. Are the weighted coordinate-pair measure's first, second and fourth moments exactly J, the whole H, and the stated fourth-moment bound? Check the original V, lambda, W-E, ordered/diagonal pairs and finite mass m factors.
+4. Does CMU pay the needed original mixed moment at (1,4,4) on exactly the unchanged fixed IRM corridor, with j's hidden dependence included and the first-sign eighth moment conditioned correctly? Is any source, scale, likelihood endpoint, growing D or exponential-X cost missing?
+5. Are the imported WD conditional matrix, actual quadratic observer, small-strength errors and countable-output conventions adopted only at their proved scope? Does the source-role description accurately distinguish peer authors from this author and current parent?
+6. Do the whole-matrix bound, orthogonal-remainder consequence, quantitative B/J comparisons, lower-limit equivalences and full-colored-surplus upper consequence follow with every zero-mass, zero-strength, countable-pool and fixed-in-alpha restriction included?
+7. Does the paper accurately leave every positive original J, positive physical matrix mass, positive restoration cost and original conformal-limit obligation open, and avoid elevating the early restoration or later unreviewed CQA checkpoint into a premise?
+8. Are the actual formation order, source acquisition and code boundaries supported by the immutable text records, including the author's prefreeze notation corrections, one early navigation clipping and one corrected text-wrapper syntax failure?
+
+All mathematical verification must be analytic. The packet's received helper is inert text for review and must not be executed, imported or adapted. If metadata checks are needed, write and fully read a new reviewer-owned metadata-only script, use the established uv run --no-project python boundary, and separately report actual operations and failures. No mathematical program, simulation or received-code execution is requested.
+
+Report mandatory corrections, optional repairs, objections and open obligations explicitly, including zero counts where appropriate. Supply actual full main/prose/source coverage and exact identities, not just the eight highlighted risks. Freeze the complete report and its supporting records, then deliver the whole packet through the parent for this author's actual reception. No suggested PASS, rejection or repair is being supplied by the author.

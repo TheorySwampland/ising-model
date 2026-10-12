@@ -1,0 +1,11 @@
+# Preparation readback before sealing
+
+Actor `/root/p70_source_recovery`, Ising 3.3.3. The main preparation is 112 LF / 17,580 bytes; personal reading/formation/execution is 35 LF / 7,911 bytes; opening is 13 LF / 2,376 bytes. These counts were read directly in 180de0.
+
+The initial whole saved main and personal ledger were read in 9fae00. I then clarified one main sentence to distinguish the nonnegative orthogonal remainder from an unproved strictly positive limiting remainder, and clarified the failed metadata locator's actual execution versus subsequent inspection. No old source was changed. The final whole main112 was read completely in b7a071. The ledger's unchanged LF1–24 remain its complete 9fae00 read; the final LF25–35 were fully read in b9f118. An earlier requested main range111–140 only displayed its actual final two lines; no nonexistent lines or changed sentence were counted as read in that range.
+
+The complete source register193 and complete selected-binding extract532 were read in 5bb199. The entire intake-verification777 was read in d566c6. The twelve source bodies were fully read before copying at the exact personal ranges in the source register; their copies retain those exact bytes. The corrected selfwritten metadata helper161 was fully read in 5d1baa before successful intake. The opening13 was fully read in 5c4188. These saved readbacks leave no missing main/review passage in the claimed scope.
+
+There are no mathematical changes or review votes in this preparation. All candidate/formation files in the prohibited live directory remain unread, and no inquiry about their conclusions was sent. The earlier CQA package remains unchanged after the explicit 35-file preservation check. Both earlier uv attempts and all display/navigation incidents are reported in the personal ledger.
+
+The next operation is the already fully read helper's `seal` mode, which may only bind this completed preparation and recheck its exact source copies and metadata. Its actual invocation, freeze time, final identity and subsequent freeze readback will be stated only after those actions occur, in the seal output and handoff. This readback itself is to be displayed completely before that invocation. The resulting 20 listed members plus seal should be 21 files; the actual inventory in the seal governs the count.

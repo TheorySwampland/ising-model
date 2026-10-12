@@ -1,0 +1,78 @@
+{
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "source_unit": "Ising 3.3.6",
+  "fixed_ref": "248d8ff0f6960e05850fb4d1ad5e43ac1554837c",
+  "files": [
+    {
+      "path": "source-main.md",
+      "source_url": "https://github.com/ACACIA0047/ising-model/blob/248d8ff0f6960e05850fb4d1ad5e43ac1554837c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md",
+      "returned_git_blob": "ecece08fe888d15f623b4dfa7db3f624e2c0b8e3",
+      "expected_bytes": 31917,
+      "expected_LF": 405,
+      "expected_sha256": "3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5",
+      "reading": "complete main; root read 1–210 and 211–405"
+    },
+    {
+      "path": "source-review.md",
+      "source_url": "https://github.com/ACACIA0047/ising-model/blob/248d8ff0f6960e05850fb4d1ad5e43ac1554837c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch35-whole-pool-weak-dose/independent-review.md",
+      "returned_git_blob": "3a7e7ee69003d63b56bf280e55b51dee2055b0fa",
+      "expected_bytes": 38607,
+      "expected_LF": 268,
+      "expected_sha256": "fc9428833ec7d92e37ec48059bf7c79ca2072ab18d81367ee53bdb1505ab886e",
+      "reading": "complete whole nonauthor review; root read 1–136 and 137–268"
+    },
+    {
+      "path": "source-writing-author-acceptance.md",
+      "source_url": "https://github.com/ACACIA0047/ising-model/blob/248d8ff0f6960e05850fb4d1ad5e43ac1554837c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch35-whole-pool-weak-dose/author-review-acceptance.md",
+      "returned_git_blob": "57d87b6bc398dc7992d10f4a4490f854b1f9a37c",
+      "expected_bytes": 12259,
+      "expected_LF": 56,
+      "expected_sha256": "7404099bb0eb46e235aee4a11a81411b9a3587b29cacdc8de5403fdaba993f4d",
+      "reading": "complete actual writing-author reception; root read 1–56"
+    },
+    {
+      "path": "source-author-acceptance-identity.json",
+      "source_url": "https://github.com/ACACIA0047/ising-model/blob/248d8ff0f6960e05850fb4d1ad5e43ac1554837c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch35-whole-pool-weak-dose/author-review-acceptance-identity.json",
+      "returned_git_blob": "76f527c96bef209017ecea676f377df3daf7dfcb",
+      "expected_bytes": 30567,
+      "expected_LF": 845,
+      "expected_sha256": null,
+      "reading": "metadata only: root read top role/decision/review/author identity/time/execution/scope fields and selected matching source bindings; not a complete semantic reading of all 845 lines"
+    }
+  ],
+  "role_disambiguation": "The /root named as a WD coauthor is the source unit 3.3.6 session's root, not this Ising 3.3.3 receiving actor. No authorship or review vote transfers between sessions.",
+  "source_original_whole_votes": 1,
+  "root_new_votes": 0,
+  "root_fresh_direct_dependency_reading": "No fresh full CMU/UB/P64/deeper ancestor reading in this WD-only reception; the complete main/review delimit the adopted dependencies.",
+  "additional_navigation": "Root read peer336 ENTRY in full, selected README batch35 lines 11/13/15/17/19, and full msg-directory name/size/SHA list. JP/NW proof bodies not read.",
+  "source_selected_acceptance_metadata": {
+    "formed_at_utc": "2026-10-12T20:49:02.406987+00:00",
+    "accepted_review": {
+      "reviewer": "/root/native_covariance_development",
+      "scope": "Whole WD1–30, every unnumbered assertion and all 12 requests.",
+      "whole_independent_votes": 1,
+      "extra_author_votes": 0,
+      "extra_root_votes": 0,
+      "extra_source_or_historical_votes": 0,
+      "required_revisions": 0,
+      "optional_revisions": 0,
+      "blockers": 0,
+      "unresolved_asserted_scope_issues": 0,
+      "author_proof_repairs": 0,
+      "receipt_sealed_at_utc": "2026-10-12T20:37:30.292623+00:00",
+      "external_record_created_at_utc": "2026-10-12T20:38:49.287224+00:00",
+      "reviewer_final_external_handoff_at_utc": "2026-10-12T20:39:05.354247+00:00"
+    },
+    "author_acceptance": {
+      "path": "whole-pool-weak-dose-investigation/author-review-acceptance.md",
+      "bytes": 12259,
+      "LF": 56,
+      "CR": 0,
+      "sha256": "7404099bb0eb46e235aee4a11a81411b9a3587b29cacdc8de5403fdaba993f4d",
+      "git_blob": "57d87b6bc398dc7992d10f4a4490f854b1f9a37c"
+    }
+  },
+  "mathematical_programs": 0,
+  "original_problem": "OPEN"
+}

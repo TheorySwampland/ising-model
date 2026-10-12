@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## CWM 接续：原条件颜色与全矩阵原池系数
+
+CQA 明确原条件反铁磁颜色律、外部均值方差费用及已付小分量界，大分量坏事件预算仍未付；WMJ 以同一原标量 J 控制整个条件矩阵（含正交余项），并给同固定走廊的实际弱观察正下极限等价。两篇各有一份完整非作者审查及实际作者接受；正 J、方差消失族和原非高斯共形联合目标仍 OPEN。
+
+[完整批次](../input/original-conditional-colors-and-whole-matrix-response/index.md) · [报告](continuation-original-conditional-colors-and-whole-matrix-response-2026-10-12.md)
+
 ## QRC 接续：原查询恢复与已支付终端清除
 
 固定有界原可测选择下，QRC 原查询恢复差的负部与完整终端清除已由 O(sqrt(delta)) 支付，原根响应由恢复差正部定位；初始分量最大值证书消失不控制最终完整响应。QRC已获一份完整非作者PASS和实际作者接受；F5/FQE、QF45、WD按各自原合同接收。正恢复下界、固定纯幂、唯一全实网格非高斯共形场仍OPEN。

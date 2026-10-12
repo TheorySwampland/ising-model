@@ -1,0 +1,11 @@
+# CQA-v1 author acceptance: final pre-seal readback
+
+Actor `/root/p70_source_recovery` is the original CQA-v1 proof author. The new CQA review reception began only after this actor's separate WMJ complete review was frozen and handed back. Root's earlier reported CQA PASS was not an author acceptance; this response follows complete actual reading of the received independent review and all ten supporting resident files, together with a new full reading of the unchanged 358-LF candidate.
+
+All 26 numbered displays, every unnumbered argument, all eight request groups, true probability/partition/observer contracts, source roles and exact mappings have been considered in the actual author response. The author agrees with the complete review's stated scope and every retained limit. There are zero candidate changes, required repairs, new proof steps or unresolved author objections. The single nonauthor review vote belongs to `/root/blc_adoption_recovery`; this author acceptance adds zero independent votes.
+
+The original large-component comparison budget, original colored-variance collapse, positive selected response and full conformal-limit objective remain open. No local finite-energy lower bound, comparison upper bound or metadata check is used as their substitute. All claimed source-reading depths remain those of their actual actors.
+
+The new intake's 100 direct checks succeeded with zero differences. Its entire structured result has been actually read in the three exhaustive partitions identified in `reading-and-execution.md`. The sole new metadata helper, including its seal branch, was read in full before execution; all received and older helpers remain inert. No current acceptance display was truncated, no current command failed, and no remote or mathematical operation occurred.
+
+This note, the full author response and the reading/execution record are to be displayed in full before running the already read metadata-only seal branch. The resulting actual freeze will contain the final unchanged-source checks and exact member identities. No future execution is pre-counted here. The old candidate/review and the completed new acceptance are to remain immutable after that seal.

@@ -1,0 +1,815 @@
+{
+  "packet": "WMJ-v1 independent support binding",
+  "reviewer": "/root/p70_source_recovery",
+  "formed_utc": "2026-10-12T22:13:05.614204+00:00",
+  "scope": "Metadata only; mathematical judgments are manual and separate.",
+  "check_count": 103,
+  "difference_count": 0,
+  "checks": [
+    {
+      "label": "source specification matches receipt: MPC-main",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: MPC-main",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: MPC-review",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: MPC-review",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: CFK-main",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: CFK-main",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: CFK-review",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: CFK-review",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: RPF-main",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: RPF-main",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: RPF-review",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: RPF-review",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: IRM-main",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: IRM-main",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: IRM-review",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: IRM-review",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: CMU-main",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: CMU-main",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: CMU-review",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: CMU-review",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: WD-main",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: WD-main",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: WD-review",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: WD-review",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: LH-main",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: LH-main",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: LH-review",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: LH-review",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: CQA-checkpoint",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: CQA-checkpoint",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: QRC-main",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: QRC-main",
+      "ok": true
+    },
+    {
+      "label": "source specification matches receipt: AGENTS",
+      "ok": true
+    },
+    {
+      "label": "source receipt actual bytes: AGENTS",
+      "ok": true
+    },
+    {
+      "label": "source specification actual identity",
+      "ok": true
+    },
+    {
+      "label": "independent pin: MPC-main/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: MPC-main/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: MPC-review/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: MPC-review/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CFK-main/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CFK-main/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CFK-review/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CFK-review/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: RPF-main/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: RPF-main/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: RPF-review/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: RPF-review/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: IRM-main/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: IRM-main/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: IRM-review/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CMU-main/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CMU-main/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CMU-review/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: WD-main/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: WD-main/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: WD-main/fixed_remote_blob",
+      "ok": true
+    },
+    {
+      "label": "independent pin: WD-review/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: WD-review/fixed_remote_blob",
+      "ok": true
+    },
+    {
+      "label": "independent pin: LH-main/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: LH-main/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CQA-checkpoint/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: CQA-checkpoint/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: QRC-main/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: QRC-main/lf",
+      "ok": true
+    },
+    {
+      "label": "independent pin: AGENTS/sha256",
+      "ok": true
+    },
+    {
+      "label": "independent pin: AGENTS/lf",
+      "ok": true
+    },
+    {
+      "label": "own earlier preparation freeze",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: final-readback.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: intake-verification.json",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: metadata-binding-extract.json",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: old-contract-preparation.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: opening-and-prior-contacts.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: prepare_metadata.py",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: reading-formation-and-execution.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: source-register.json",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/CMU-author-acceptance.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/CMU-main.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/CMU-review.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/MPC-author-acceptance.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/MPC-main.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/MPC-review.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/PPD-author-acceptance.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/PPD-main.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/PPD-review.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/WD-author-acceptance.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/WD-main.md",
+      "ok": true
+    },
+    {
+      "label": "old preparation member: sources/WD-review.md",
+      "ok": true
+    },
+    {
+      "label": "complete old preparation file set",
+      "ok": true
+    },
+    {
+      "label": "display note identity anchor",
+      "ok": true
+    },
+    {
+      "label": "display member: correct_display_metadata.py",
+      "ok": true
+    },
+    {
+      "label": "display member: display-correction.md",
+      "ok": true
+    },
+    {
+      "label": "display member: old-contract-preparation-readable.md",
+      "ok": true
+    },
+    {
+      "label": "unchanged original CR-bearing preparation prose",
+      "ok": true
+    },
+    {
+      "label": "complete display note file set",
+      "ok": true
+    },
+    {
+      "label": "own prior whole-read copy matches current source: MPC-main",
+      "ok": true
+    },
+    {
+      "label": "own prior whole-read copy matches current source: MPC-review",
+      "ok": true
+    },
+    {
+      "label": "own prior whole-read copy matches current source: CMU-main",
+      "ok": true
+    },
+    {
+      "label": "own prior whole-read copy matches current source: CMU-review",
+      "ok": true
+    },
+    {
+      "label": "own prior whole-read copy matches current source: WD-main",
+      "ok": true
+    },
+    {
+      "label": "own prior whole-read copy matches current source: WD-review",
+      "ok": true
+    },
+    {
+      "label": "all declared display coverage labels",
+      "ok": true
+    },
+    {
+      "label": "actual manuscript display-label inventory",
+      "ok": true
+    },
+    {
+      "label": "all eight explicit risk requests covered",
+      "ok": true
+    }
+  ],
+  "external_bindings": [
+    {
+      "path": "oct11-main-frontier-audit/post-qsr-original-pool-response-route/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+      "bytes": 23980,
+      "lf": 280,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "git_blob": "8db784d19087441bbf6d270010073eaace32a3c7"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+      "bytes": 26387,
+      "lf": 350,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+      "bytes": 21413,
+      "lf": 211,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-main.md",
+      "bytes": 18056,
+      "lf": 198,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-review.md",
+      "bytes": 18760,
+      "lf": 95,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/LH-main.md",
+      "bytes": 19570,
+      "lf": 209,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/LH-review.md",
+      "bytes": 13131,
+      "lf": 83,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-main.md",
+      "bytes": 35224,
+      "lf": 390,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+      "git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-review.md",
+      "bytes": 31209,
+      "lf": 298,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+      "git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e"
+    },
+    {
+      "path": "oct11-main-frontier-audit/rpf-review/complete-independent-review.md",
+      "bytes": 25601,
+      "lf": 200,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+      "git_blob": "8a35abad160599534f412b67961ba9d708d480d0"
+    },
+    {
+      "path": "oct11-main-frontier-audit/same-pool-physical-preparation/source-copies/AGENTS.md",
+      "bytes": 817,
+      "lf": 30,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "path": "oct11-selected-spin-route/next-irm-minimum-hit-response/root-fusion-and-parity-measurable-irm-pool-response.md",
+      "bytes": 34247,
+      "lf": 294,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+      "git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45"
+    },
+    {
+      "path": "oct11-source-response-route/cmu-review/complete-independent-review.md",
+      "bytes": 27398,
+      "lf": 120,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c",
+      "git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c"
+    },
+    {
+      "path": "oct12-original-surplus-variance-route/cqa-formation-checkpoint.md",
+      "bytes": 6587,
+      "lf": 68,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "d6ed05b487502033df23995c9bccf806d9c09a05068098611f4bafe18ddcd575",
+      "git_blob": "44c6c6f3be863586035eed38cec83fe475e4e45e"
+    },
+    {
+      "path": "oct12-positive-response-recovery/query-restoration-variance-and-paid-terminal-clearing.md",
+      "bytes": 27447,
+      "lf": 315,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "3bfd455e248213bcf7b2e3e0639d786302d9d03dd32bd3d0d17e66dbb87b96e9",
+      "git_blob": "b99e2443c661100d9b901390ad00c6d6bd27f633"
+    },
+    {
+      "path": "oct12-query-restoration-positive-floor/source-spec.json",
+      "bytes": 6458,
+      "lf": 157,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "b2364d4dba41fb78177a8ed2fc685369d5e01b421e7b99db540fede1046290f7",
+      "git_blob": "666630c1e9308ab3ad137cfe32b0bc453b76611f"
+    },
+    {
+      "path": "oct12-query-restoration-positive-floor/sources/WD-main.md",
+      "bytes": 31917,
+      "lf": 405,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5",
+      "git_blob": "ecece08fe888d15f623b4dfa7db3f624e2c0b8e3"
+    },
+    {
+      "path": "oct12-query-restoration-positive-floor/sources/WD-review.md",
+      "bytes": 38607,
+      "lf": 268,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "fc9428833ec7d92e37ec48059bf7c79ca2072ab18d81367ee53bdb1505ab886e",
+      "git_blob": "3a7e7ee69003d63b56bf280e55b51dee2055b0fa"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation-display-note/correct_display_metadata.py",
+      "bytes": 1694,
+      "lf": 21,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "1b325f0303deffbcc470392d2a4a0d9cb573b3633070d9531273f0c9d7537962",
+      "git_blob": "b7e81515f455d0339682350378b7c18a533ab97e"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation-display-note/display-correction.md",
+      "bytes": 1818,
+      "lf": 9,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "26bb14ec702bd9641275c0c74e684ac6fae2f9ac666851f9d294805e85f16304",
+      "git_blob": "4b2cd4348f93de8959a8188daa1bd3fc22f79d35"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation-display-note/display-identity.json",
+      "bytes": 1939,
+      "lf": 56,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "5c256c07055136d2cb0b52f456700e565487cef6f3851dae31165cb57be800ad",
+      "git_blob": "63fe2b7278da92b54960ff98a379d6f92f3c9dd0"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation-display-note/old-contract-preparation-readable.md",
+      "bytes": 17581,
+      "lf": 112,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "9ef1b9815a106ae28da7bd6827b99db444ba4a3a1b3bfed2ff6fa2e926cd3c09",
+      "git_blob": "ee5f1c308208baccfd002fa53c156ab7b1fd433d"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/final-readback.md",
+      "bytes": 2345,
+      "lf": 11,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "2aaeb6d2538f3135972c6141caf2c9cf801adae24595b8b23e4263223ef9406d",
+      "git_blob": "e643dc1b7ce824d1601da9f4a796c4a84c4969be"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/intake-verification.json",
+      "bytes": 14953,
+      "lf": 777,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "d29de47f7d9ef7d99b08d86867017ba00365e6d25bd88bc7bc3b7917035cfabe",
+      "git_blob": "bfb7e44a06214ad2ad8b9bf6946f7408401c1d33"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/metadata-binding-extract.json",
+      "bytes": 21205,
+      "lf": 532,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "2341f5bdd8f211a93f74053807c5da0a30da797767d62226ed85f9c1c9d2dde6",
+      "git_blob": "66f9cee5a8b517cd10dfdd1e41063803f671149f"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/old-contract-preparation.md",
+      "bytes": 17580,
+      "lf": 112,
+      "cr": 1,
+      "final_lf": true,
+      "sha256": "68e712cbc1167ee4fa6ee7f940f689a7f0c9139f28c125433dd485746584bc27",
+      "git_blob": "f3d9fd3b11fc53d6192db93eff7ef3a67589cbda"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/opening-and-prior-contacts.md",
+      "bytes": 2376,
+      "lf": 13,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "934eed3a3427759409d412340cc716e20732d7dc83db3a2be871ddc03dccce58",
+      "git_blob": "18cc97aa9c1fe6326c3132b4c554ffc9f3485620"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/preparation-freeze.json",
+      "bytes": 14902,
+      "lf": 672,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "af7d08d69890fa2d77eadc0aed87b53702ca9446b4917b70eb29a8442b56574f",
+      "git_blob": "36413d7d00687a3797906a91e0fc6b535569c563"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/prepare_metadata.py",
+      "bytes": 12846,
+      "lf": 161,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "02d787346610aec064a409f6e0401b977aa09221263c89df7483dcb31537e262",
+      "git_blob": "9c7572a68919f86de0d6eb6ae80b9a4fd0a28979"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/reading-formation-and-execution.md",
+      "bytes": 7911,
+      "lf": 35,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "011dd42947e76d4898332b3c87f80faade1b12c2e037848f6c3172317d6e82aa",
+      "git_blob": "e8c23cb32c19ab40f98e90c4e1c5fece3cd29eb5"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/source-register.json",
+      "bytes": 7537,
+      "lf": 193,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "55912ba12ddda3a0605b3c0edf3bd93e04fbde7e55e10f0cb9711a45e36e5cc7",
+      "git_blob": "715fd9c332cfa0fb80b5ba71ead027aae5a3e4ce"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/CMU-author-acceptance.md",
+      "bytes": 14760,
+      "lf": 92,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "43c25ddc06811c9a1643c0524f7f7c0772f62cafadded87e873541de87c540f2",
+      "git_blob": "955e65405a5d3813c0da5179877bab5b6efa048b"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/CMU-main.md",
+      "bytes": 23980,
+      "lf": 280,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "git_blob": "8db784d19087441bbf6d270010073eaace32a3c7"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/CMU-review.md",
+      "bytes": 27398,
+      "lf": 120,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c",
+      "git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/MPC-author-acceptance.md",
+      "bytes": 4350,
+      "lf": 15,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "16e8ce2c762cc6abb3a92ef0eb9f8b3a2106ef7bbded3c0d2e4be880a4ec40e1",
+      "git_blob": "d567f854d60de9c3ce7f3ff8ae0695a1da44e289"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/MPC-main.md",
+      "bytes": 35224,
+      "lf": 390,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+      "git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/MPC-review.md",
+      "bytes": 31209,
+      "lf": 298,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+      "git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/PPD-author-acceptance.md",
+      "bytes": 2523,
+      "lf": 11,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "be65f4a37aa1d53b895bd29531a562480271f958a327f0b18322234031761eda",
+      "git_blob": "c06b19d7562f6122cfb2b3f0b2101a168cb9c849"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/PPD-main.md",
+      "bytes": 28613,
+      "lf": 296,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+      "git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/PPD-review.md",
+      "bytes": 31709,
+      "lf": 197,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad",
+      "git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/WD-author-acceptance.md",
+      "bytes": 12259,
+      "lf": 56,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "7404099bb0eb46e235aee4a11a81411b9a3587b29cacdc8de5403fdaba993f4d",
+      "git_blob": "57d87b6bc398dc7992d10f4a4490f854b1f9a37c"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/WD-main.md",
+      "bytes": 31917,
+      "lf": 405,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5",
+      "git_blob": "ecece08fe888d15f623b4dfa7db3f624e2c0b8e3"
+    },
+    {
+      "path": "oct12-whole-matrix-review-preparation/sources/WD-review.md",
+      "bytes": 38607,
+      "lf": 268,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "fc9428833ec7d92e37ec48059bf7c79ca2072ab18d81367ee53bdb1505ab886e",
+      "git_blob": "3a7e7ee69003d63b56bf280e55b51dee2055b0fa"
+    }
+  ],
+  "external_binding_count": 43,
+  "old_preparation_files": 21,
+  "display_note_files": 4,
+  "new_mathematical_source_votes": 0
+}

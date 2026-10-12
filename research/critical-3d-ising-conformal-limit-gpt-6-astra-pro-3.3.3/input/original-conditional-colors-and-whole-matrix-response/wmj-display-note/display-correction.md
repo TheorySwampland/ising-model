@@ -1,0 +1,9 @@
+# Frozen preparation: one TeX transport character
+
+Actor `/root/p70_source_recovery`, Ising 3.3.3. After reading all 672 LF of the just-created preparation-freeze.json (f6f0b3), I observed that the old-contract-preparation.md identity truthfully records one CR byte. A direct read-only `rg` located it at LF45 (672346), in the raw-component subscript label of the already sourced MPC inequality: the intended backslash-r of the TeX command `\rm` had become a carriage-return character during text transport. The saved equation's surrounding prose already says raw components, and the MPC original source text is unchanged.
+
+The complete original preparation remains immutable: 20 members plus its seal, 21 files, frozen at 2026-10-12T21:48:21.404104+00:00. Its seal SHA256 is af7d08d69890fa2d77eadc0aed87b53702ca9446b4917b70eb29a8442b56574f. The original 112-LF preparation has 17,580 bytes, SHA256 68e712cbc1167ee4fa6ee7f940f689a7f0c9139f28c125433dd485746584bc27. No original file or old source is edited to conceal this formation incident.
+
+This separate display copy replaces precisely that single CR byte by the two literal bytes backslash and r, restoring the intended `\rm raw` label. It changes no mathematical assertion, source contract, review scope or vote. The twelve received old bodies remain exact CR0 copies. The helper is newly selfwritten metadata/text transport only, read completely before uv execution. The corrected whole display text and its metadata will be read before root handoff; their actual later identities are recorded separately.
+
+The preparation-stage and independence restrictions are unchanged. No live whole-matrix candidate or formation body was read or requested. No new mathematical proof, positive-response floor or solution of the original conformal-limit problem is asserted.
