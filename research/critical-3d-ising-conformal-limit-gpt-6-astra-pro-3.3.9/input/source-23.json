@@ -1,0 +1,777 @@
+{
+  "unit": "Ising 3.3.9",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "batch": 23,
+  "research_date_utc": "2026-10-12",
+  "original_target": "Unchanged full conjunction in input/problem.md. Original critical free nearest-neighbor Z3 state; fixed pure-power c and Delta_sigma in (1/2,1); unique full real-mesh field limit; all real Schwartz mixed moments; non-Gaussianity; full scalar OS and clustering; separated smooth kernels; full finite-image Mobius/SCT covariance. OPEN, not disproved.",
+  "previous_batch_commit": "11224d58b3d1d1daa37a2b10122e0019422e4188",
+  "previous_unit_tree": "f924fc33403ce5303619cdcd1efcede88f7980a0",
+  "previous_own_blob_count": 325,
+  "previous_publication_verification": {
+    "commit": "11224d58b3d1d1daa37a2b10122e0019422e4188",
+    "parent": "d394b468641caeaa31a61717b5d155dcf876d1f5",
+    "root_tree": "9f830aaac8367410955019ae95a8bc23a2bfc8cc",
+    "unit_tree": "f924fc33403ce5303619cdcd1efcede88f7980a0",
+    "own_blobs": 325,
+    "publication_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-22.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-22.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/same-source-overlap-revisit-acceptance.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/same-source-overlap-revisit-review.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/same-source-overlap-revisit.md"
+    ],
+    "verification": "Exact six-path one-parent commit; root/research sibling entries equal; all 319 previous nonREADME blobs preserved; complete README21 history exact; expected-head nonforce update and exact head readback. Fresh concurrent parent d394b468 preserved all peer work. Three frozen SOR objects unchanged; only packaging status of separately frozen TPA corrected."
+  },
+  "fresh_remote_readonly_base": "f448e5b75fcc51c72009b23e40c09a26c3532a05",
+  "fresh_remote_own_tree": "f924fc33403ce5303619cdcd1efcede88f7980a0",
+  "AGENTS_full_read_blob_and_fresh_unchanged_identity": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+  "adoption_status": "Separate complete designated nonauthor nonblind PASS and actual-author reception for TPA and TPS. TPS1-7 unconditional; TPS8-9 use the separately completed TPA dependency. No mathematical repair. All six frozen objects unchanged.",
+  "frozen_publication_identities": {
+    "work/two-port-overlap-bound-attempt.md": {
+      "git_blob": "86525e222a20595249b556535ab1c679c0ffaf00",
+      "sha256": "e7a666322e4b239ec8290c5e788ab8333e71a59c5b5f716988e7109153f51b46",
+      "bytes": 26042
+    },
+    "work/two-port-overlap-bound-review.md": {
+      "git_blob": "13e03b73d5df36d06631c5946cd44c84a79c872c",
+      "sha256": "041e44e6ebfef8d403ea43ef9b69c5d08abd8035c19285d3a3e1d89ba8f89430",
+      "bytes": 44697
+    },
+    "work/two-port-overlap-bound-acceptance.md": {
+      "git_blob": "a647bbdd9f6b9f4ae6ca5c4547da36b490bc3ab1",
+      "sha256": "5956620b4609b5bb6cb39f5ef4a931bf57bdedf91c09db1d202a039f8e0d6262",
+      "bytes": 6709
+    },
+    "work/two-port-seed-size-bound.md": {
+      "git_blob": "2f76eac03c7b550f6ce8b26c5b3e43753863f1d9",
+      "sha256": "cc2c2af4ebfc8c366afd92c21647cfc4620dfd760290eb2b97d654188795a64a",
+      "bytes": 14514
+    },
+    "work/two-port-seed-size-bound-review.md": {
+      "git_blob": "57c7be6fb2691427a053b46990e982bbfff8b6ae",
+      "sha256": "98c2c6680f32be2c15e42d6eaacda9044cfafc57ddc9b770d81fe4c07ce61183",
+      "bytes": 15832
+    },
+    "work/two-port-seed-size-bound-acceptance.md": {
+      "git_blob": "63d941e4aaeb3fa4a02c928a123f66246f2bfd1d",
+      "sha256": "01c0978419f80e8b76eaa9467a26aa0d8f29030ad1f6fbe1ec933cf14d990cc9",
+      "bytes": 7124
+    }
+  },
+  "root_actual_reading": "Root personally read all six exact formal objects. TPA main and complete 44697-byte review were fully read as adoption reader; both actual-author receptions were fully read after exact freeze. Root is the designated nonauthor nonblind TPS reviewer and reconstructed all TPS1-9 under its declared dependency boundary. Root then read the complete 24116-byte report draft and 6046-byte index draft in one untruncated return, and the full 35753-byte / 645-LF preparation JSON in one further untruncated return before preparing publication.",
+  "root_source_reading_boundary": "For TPS root freshly displayed DG lines 1-215 including its complete finite DG5 coloring proof; this is not a fresh complete DG or external-ancestry review. Earlier own SOR/CO/DG/VR/CY source contracts remain those explicitly bound by main, designated reviews and receptions. Root current independent ALB and coupling-paper intake is exploratory for a later research batch and supplies no premise to this batch23.",
+  "roles": {
+    "author_TPA_and_TPS": "/root/repeated_sector_bounds",
+    "TPA_designated_reviewer": "/root/source_split_review; one complete nonauthor nonblind review of frozen TPA1-17",
+    "TPS_designated_reviewer": "Lacia /root; one complete nonauthor nonblind review of frozen TPS1-9, with separate TPA dependency",
+    "actual_author_receptions": "/root/repeated_sector_bounds personally read both complete reviews before separate receptions; TPS acceptance binds the completed TPA three-object chain",
+    "root_on_TPA": "Direction and progress synopsis only, no new formation proof step; full adoption reader and publisher, no second TPA review",
+    "root_on_TPS": "Received envelope synopsis and assigned question without supplying formulas, optimization or proof steps; first read main after exact freeze; designated complete TPS reviewer",
+    "TPA_bounded_algebra_check": "/root/source_split_review/tpa_algebra_check; post-freeze Sections 4-5 with stated current recurrences supplied; no second complete review and no formation contribution",
+    "packager": "/root/source_split_review after its designated TPA review; TPS and receptions read for adoption/packaging only",
+    "new_designated_votes": {
+      "TPA": 1,
+      "TPS": 1
+    },
+    "packaging_author_reception_or_extra_adoption_votes": 0
+  },
+  "adopted_results": {
+    "normalization": "D=-kappa4(M_w)/2, delta=D/V^2=K4/2; old direction delta<=I_w retained.",
+    "auxiliary_law": "Finite simple zero-field free ferromagnet, finite nonnegative couplings, distinct terminals, four independent vacuum currents in two separately closed double-current experiments, complete positive support including positive even counts.",
+    "closed_denominator": "(1-q^2)^2>0; q=0 implies literal alpha=0. No q=1 conditional experiment.",
+    "parallel": "Full global even/odd port sectors retained. Only after global double closure do branch currents become independent local closed double vacua. q_parallel=tanh(sum atanh q_i); alpha_parallel=1-product(1-alpha_i).",
+    "series": "Exact four incoming-root cases, all closing factors retained; q=q1*q2 and TPA8 recurrence. Positive-q additive L and finite-chain recovery.",
+    "constant_preservation": "For every common C>=1, alpha_i<=C*q_i is preserved by the specified finite series and parallel operations. Constant independent of depth and number of seeds.",
+    "TTSP": "Defined single-edge generated class has alpha<=q, with legitimate one-port vacuum decorations. Constant 1 sharp only through K2,m at q tending to 1; not a weak-transmission divergent family.",
+    "seed_bound": "M internal vertices gives alpha<=min(1,M*q^2/(1-q^2)^2). For M>=1, alpha/q<=c_M=(sqrt(M)+sqrt(M+4))/2. This is the optimum of the displayed envelope, not a proved sharp network constant. For M=0 alpha=0; c0=1 is only a composition constant.",
+    "inverse_and_composition": "R>=1 implies M>=(R-1/R)^2. With separately completed TPA input, same c_M controls supplied admissible compositions of seeds of internal size at most M. Only valid one-port vacuum decorations may be removed before counting; not arbitrary internal-edge substitution or a graph-minor classification.",
+    "SOR_transfer": "Matching transmission, zero new internal source and original source law maintained. Coefficient 1+C*max_contributing(q^(-1)-q), with empty and zero conventions; a q0 floor gives 1+C*(q0^(-1)-q0). No missing coarse comparison paid.",
+    "excluded_mechanism": "Uniformly bounded retained seed sizes and their specified finite compositions cannot furnish the divergent alpha/q required by the sufficient SOR countermechanism. Growing seeds are necessary within this route, not sufficient.",
+    "open": "No arbitrary-network uniform alpha/q theorem or divergent network family, no universal CO1 or its actual counterexample, no positive original critical amplitude, no complete original field/conformal limit."
+  },
+  "adoption_interpretations": {
+    "program_rule": "Frozen TPA main attribution is interpreted through designated review Section 10 and actual-author reception Section 3: AGENTS/ENTRY have no blanket mathematical-program ban. The sentence records this task actual non-execution and route choice only. No frozen byte changed.",
+    "conditional_history": "Original pending-review and TPS conditional sentences remain unchanged; current TPA dependency is separately paid by its exact review/reception and TPS acceptance Section 3.",
+    "bounded_review": "Algebra-only corroboration does not establish current-law premises or count as a second full TPA review.",
+    "probe": "Full positive Gaussian is a selected nonnegative Schwartz probe only. Entire original real-Schwartz quantifier and positive lattice weights remain unchanged."
+  },
+  "frozen_packaging_inputs": {
+    "batch23-report-draft.md": {
+      "git_blob": "43fbb5ff2f3a6d5102a444771e42c0d8623a2f67",
+      "sha256": "5778127426eaf5cf9993c64a060ed5322711a9a89f5829d5e36af7f7c60e5d59",
+      "bytes": 24116
+    },
+    "batch23-index-draft.md": {
+      "git_blob": "f7057845d091d777dd4887be62e32e052c92103f",
+      "sha256": "7a2d19fc79a11d23d06d2e09b19fc73c12cba88b792778c6c23dc0ee166e204c",
+      "bytes": 6046
+    },
+    "batch23-preparation.json": {
+      "git_blob": "3f1fdd3986a742571c49d8fdd2d049df495d9d46",
+      "sha256": "5818480e2cf654c1a7261582d9c1a438f295d33d3cbcead6022ae70387ca6ba3",
+      "bytes": 35753
+    }
+  },
+  "root_packaging_only_changes": "Report and index copied verbatim from frozen drafts. Root writes the current README introduction and source-23.json; no mathematical alteration to any frozen object.",
+  "frozen_preparer_snapshot": {
+    "schema_version": 1,
+    "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+    "batch": 23,
+    "date_utc": "2026-10-12",
+    "status": "FROZEN_PACKAGING_DRAFTS_FOR_ROOT_FULL_READ_AND_PUBLICATION",
+    "preparer": "/root/source_split_review",
+    "current_role": "packaging adoption reader and report/index author following one completed designated TPA review; not another TPS reviewer",
+    "new_review_votes_in_packaging_phase": 0,
+    "completed_designated_reviews_in_batch": {
+      "TPA": 1,
+      "TPS": 1,
+      "total": 2,
+      "bounded_algebra_additional_complete_reviews": 0
+    },
+    "formal_objects": [
+      {
+        "basename": "two-port-overlap-bound-attempt.md",
+        "scratch_path": "/workspace/scratch/8adc72944d9b/two-port-overlap-bound-attempt.md",
+        "published_unit_relative_path": "work/two-port-overlap-bound-attempt.md",
+        "published_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-overlap-bound-attempt.md",
+        "publication_path_is_plan": true,
+        "bytes": 26042,
+        "lf": 343,
+        "sha256": "e7a666322e4b239ec8290c5e788ab8333e71a59c5b5f716988e7109153f51b46",
+        "git_blob": "86525e222a20595249b556535ab1c679c0ffaf00",
+        "unexpected_control_characters": [],
+        "role": "original TPA mathematical manuscript",
+        "author": "/root/repeated_sector_bounds",
+        "scope": "TPA1-TPA17, exact finite closed-port recurrences, finite C>=1 composition preservation, defined two-terminal series-parallel class, high-transmission sharpness and SOR substitution",
+        "historical_status_sentence_preserved": true,
+        "designated_review_status": "PASS TPA1-TPA17; no mathematical repair; rule-attribution clarification separately accepted",
+        "preparer_actual_reading": "Entire exact main first opened only after author/root freeze notices; complete independent reconstruction in designated TPA review role, reused for packaging without another vote."
+      },
+      {
+        "basename": "two-port-overlap-bound-review.md",
+        "scratch_path": "/workspace/scratch/8adc72944d9b/two-port-overlap-bound-review.md",
+        "published_unit_relative_path": "work/two-port-overlap-bound-review.md",
+        "published_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-overlap-bound-review.md",
+        "publication_path_is_plan": true,
+        "bytes": 44697,
+        "lf": 537,
+        "sha256": "041e44e6ebfef8d403ea43ef9b69c5d08abd8035c19285d3a3e1d89ba8f89430",
+        "git_blob": "13e03b73d5df36d06631c5946cd44c84a79c872c",
+        "unexpected_control_characters": [],
+        "role": "designated nonauthor nonblind complete TPA proof review",
+        "author": "/root/source_split_review",
+        "reviewed_sha256": "e7a666322e4b239ec8290c5e788ab8333e71a59c5b5f716988e7109153f51b46",
+        "reviewed_git_blob": "86525e222a20595249b556535ab1c679c0ffaf00",
+        "scope": "All Sections 1-12 and TPA1-TPA17, including Sections 10-11 attribution and bounded-checker limits",
+        "preparer_actual_reading": "Authored this complete designated review and read the complete final object in untruncated parts for integrity; not an independent review of own review.",
+        "original_author_actual_reading": "All 12 sections personally read; initially truncated combined output recovered with untruncated overlapping lines 238-385 before reception.",
+        "root_actual_reading_record": "Root explicitly reports complete 44,697-byte / 537-LF single untruncated reading.",
+        "designated_vote_count": 1
+      },
+      {
+        "basename": "two-port-overlap-bound-acceptance.md",
+        "scratch_path": "/workspace/scratch/8adc72944d9b/two-port-overlap-bound-acceptance.md",
+        "published_unit_relative_path": "work/two-port-overlap-bound-acceptance.md",
+        "published_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-overlap-bound-acceptance.md",
+        "publication_path_is_plan": true,
+        "bytes": 6709,
+        "lf": 38,
+        "sha256": "5956620b4609b5bb6cb39f5ef4a931bf57bdedf91c09db1d202a039f8e0d6262",
+        "git_blob": "a647bbdd9f6b9f4ae6ca5c4547da36b490bc3ab1",
+        "unexpected_control_characters": [],
+        "role": "actual TPA author reception",
+        "author": "/root/repeated_sector_bounds",
+        "bound_manuscript_sha256": "e7a666322e4b239ec8290c5e788ab8333e71a59c5b5f716988e7109153f51b46",
+        "bound_review_sha256": "041e44e6ebfef8d403ea43ef9b69c5d08abd8035c19285d3a3e1d89ba8f89430",
+        "scope": "All TPA1-TPA17 and review Sections 10-11 accepted; no mathematical edit",
+        "preparer_actual_reading": "All 38 LF read in a complete untruncated return after exact author freeze notification, with byte/LF/SHA/Git identity matching.",
+        "new_independent_review_vote": false
+      },
+      {
+        "basename": "two-port-seed-size-bound.md",
+        "scratch_path": "/workspace/scratch/8adc72944d9b/two-port-seed-size-bound.md",
+        "published_unit_relative_path": "work/two-port-seed-size-bound.md",
+        "published_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound.md",
+        "publication_path_is_plan": true,
+        "bytes": 14514,
+        "lf": 194,
+        "sha256": "cc2c2af4ebfc8c366afd92c21647cfc4620dfd760290eb2b97d654188795a64a",
+        "git_blob": "2f76eac03c7b550f6ce8b26c5b3e43753863f1d9",
+        "unexpected_control_characters": [],
+        "role": "original TPS mathematical manuscript",
+        "author": "/root/repeated_sector_bounds",
+        "scope": "TPS1-TPS7 unconditional finite size-envelope and inverse bound; TPS8-TPS9 explicitly use separately frozen exact TPA composition input",
+        "historical_status_sentence_preserved": true,
+        "designated_review_status": "PASS TPS1-TPS7 unconditionally; PASS TPS8-TPS9 with stated TPA input; no mathematical repair",
+        "preparer_actual_reading": "All 194 LF read in one complete untruncated return after exact freeze, in this packaging role only; zero new vote."
+      },
+      {
+        "basename": "two-port-seed-size-bound-review.md",
+        "scratch_path": "/workspace/scratch/8adc72944d9b/two-port-seed-size-bound-review.md",
+        "published_unit_relative_path": "work/two-port-seed-size-bound-review.md",
+        "published_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound-review.md",
+        "publication_path_is_plan": true,
+        "bytes": 15832,
+        "lf": 157,
+        "sha256": "98c2c6680f32be2c15e42d6eaacda9044cfafc57ddc9b770d81fe4c07ce61183",
+        "git_blob": "57c7be6fb2691427a053b46990e982bbfff8b6ae",
+        "unexpected_control_characters": [],
+        "role": "designated nonauthor nonblind complete TPS proof review",
+        "author": "Lacia /root",
+        "reviewed_sha256": "cc2c2af4ebfc8c366afd92c21647cfc4620dfd760290eb2b97d654188795a64a",
+        "reviewed_git_blob": "2f76eac03c7b550f6ce8b26c5b3e43753863f1d9",
+        "scope": "All Sections 1-8: TPS1-TPS7 unconditional PASS and TPS8-TPS9 PASS with exact TPA input",
+        "preparer_actual_reading": "All 157 LF read in one complete untruncated return; adoption reading, not another designated TPS review.",
+        "original_author_actual_reading": "All eight sections and complete displayed reconstruction personally read in one untruncated return before reception.",
+        "designated_vote_count": 1
+      },
+      {
+        "basename": "two-port-seed-size-bound-acceptance.md",
+        "scratch_path": "/workspace/scratch/8adc72944d9b/two-port-seed-size-bound-acceptance.md",
+        "published_unit_relative_path": "work/two-port-seed-size-bound-acceptance.md",
+        "published_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound-acceptance.md",
+        "publication_path_is_plan": true,
+        "bytes": 7124,
+        "lf": 48,
+        "sha256": "01c0978419f80e8b76eaa9467a26aa0d8f29030ad1f6fbe1ec933cf14d990cc9",
+        "git_blob": "63d941e4aaeb3fa4a02c928a123f66246f2bfd1d",
+        "unexpected_control_characters": [],
+        "role": "actual TPS author reception and separate completed TPA dependency adoption",
+        "author": "/root/repeated_sector_bounds",
+        "bound_manuscript_sha256": "cc2c2af4ebfc8c366afd92c21647cfc4620dfd760290eb2b97d654188795a64a",
+        "bound_review_sha256": "98c2c6680f32be2c15e42d6eaacda9044cfafc57ddc9b770d81fe4c07ce61183",
+        "bound_TPA_dependency_objects": [
+          {
+            "basename": "two-port-overlap-bound-attempt.md",
+            "sha256": "e7a666322e4b239ec8290c5e788ab8333e71a59c5b5f716988e7109153f51b46",
+            "git_blob": "86525e222a20595249b556535ab1c679c0ffaf00"
+          },
+          {
+            "basename": "two-port-overlap-bound-review.md",
+            "sha256": "041e44e6ebfef8d403ea43ef9b69c5d08abd8035c19285d3a3e1d89ba8f89430",
+            "git_blob": "13e03b73d5df36d06631c5946cd44c84a79c872c"
+          },
+          {
+            "basename": "two-port-overlap-bound-acceptance.md",
+            "sha256": "5956620b4609b5bb6cb39f5ef4a931bf57bdedf91c09db1d202a039f8e0d6262",
+            "git_blob": "a647bbdd9f6b9f4ae6ca5c4547da36b490bc3ab1"
+          }
+        ],
+        "scope": "TPS1-TPS7 accepted; TPS8-TPS9 adopted within supplied-decomposition restrictions with independent TPA dependency now paid; historical conditional sentences unchanged",
+        "preparer_actual_reading": "All 48 LF read in one complete untruncated return after exact completed/frozen identity was exposed in author status; author also directly supplied matching freeze; byte/LF/SHA/Git identities checked.",
+        "new_independent_review_vote": false
+      }
+    ],
+    "drafts": [
+      {
+        "scratch_path": "/workspace/scratch/8adc72944d9b/batch23-report-draft.md",
+        "intended_destination": "output/batch-23.md",
+        "bytes": 24116,
+        "lf": 405,
+        "sha256": "5778127426eaf5cf9993c64a060ed5322711a9a89f5829d5e36af7f7c60e5d59",
+        "git_blob": "43fbb5ff2f3a6d5102a444771e42c0d8623a2f67",
+        "unexpected_control_characters": [],
+        "role": "packaging draft, not new proof manuscript or independent review",
+        "links": [
+          "batch-22.md",
+          "https://github.com/ACACIA0047/ising-model/commit/11224d58b3d1d1daa37a2b10122e0019422e4188",
+          "../work/two-port-overlap-bound-attempt.md",
+          "../work/two-port-seed-size-bound.md",
+          "../input/source-23.json",
+          "../work/two-port-overlap-bound-attempt.md",
+          "../work/two-port-overlap-bound-review.md",
+          "../work/two-port-overlap-bound-acceptance.md",
+          "../work/two-port-seed-size-bound.md",
+          "../work/two-port-seed-size-bound-review.md",
+          "../work/two-port-seed-size-bound-acceptance.md"
+        ]
+      },
+      {
+        "scratch_path": "/workspace/scratch/8adc72944d9b/batch23-index-draft.md",
+        "intended_destination": "README.md (new batch23 section only, not complete README)",
+        "bytes": 6046,
+        "lf": 96,
+        "sha256": "7a2d19fc79a11d23d06d2e09b19fc73c12cba88b792778c6c23dc0ee166e204c",
+        "git_blob": "f7057845d091d777dd4887be62e32e052c92103f",
+        "unexpected_control_characters": [],
+        "role": "packaging draft, not new proof manuscript or independent review",
+        "links": [
+          "output/batch-22.md",
+          "output/batch-23.md",
+          "input/source-23.json",
+          "work/two-port-overlap-bound-attempt.md",
+          "work/two-port-overlap-bound-review.md",
+          "work/two-port-overlap-bound-acceptance.md",
+          "work/two-port-seed-size-bound.md",
+          "work/two-port-seed-size-bound-review.md",
+          "work/two-port-seed-size-bound-acceptance.md"
+        ]
+      }
+    ],
+    "predecessor": {
+      "batch": 22,
+      "published_commit": "11224d58b3d1d1daa37a2b10122e0019422e4188",
+      "commit_link": "https://github.com/ACACIA0047/ising-model/commit/11224d58b3d1d1daa37a2b10122e0019422e4188",
+      "unit_tree": "f924fc33403ce5303619cdcd1efcede88f7980a0",
+      "own_blobs": 325,
+      "old_nonREADME_blobs": 324,
+      "README": {
+        "path": "README.md",
+        "git_blob": "0f695ca63315834c9eeaa2d05fc1dbe33508477d",
+        "sha256": "50d5bd368d38b38fc1614cd18b669c31a11985af3a2ed1b435dcd705d1ed5f24",
+        "bytes": 102551
+      },
+      "report_link": "batch-22.md",
+      "metadata_basis": "Root notice, full local receipt and published manifest, plus saved nontruncated remote-tree metadata; no fresh remote refetch or full published README22 text reading by this packager."
+    },
+    "role_ledger": [
+      {
+        "agent": "/root/repeated_sector_bounds",
+        "role": "Actual original mathematical author of TPA and TPS; actual receiving author of both complete designated reviews",
+        "new_review_vote": false,
+        "formation_boundary": "Both source chains record root direction/synopsis involvement without new formulas, optimization or derivation steps supplied to author."
+      },
+      {
+        "agent": "/root/source_split_review",
+        "role": "Single designated nonauthor nonblind TPA reviewer, now packaging reader",
+        "TPA_designated_vote": 1,
+        "TPS_designated_vote": 0,
+        "packaging_new_votes": 0,
+        "formation_boundary": "Exact TPA freeze before first opening; no formation proof supplied. TPS read here only after separate freeze and designated review."
+      },
+      {
+        "agent": "Lacia /root",
+        "role": "Single designated nonauthor nonblind TPS reviewer; TPA adoption reader, research lead and eventual publisher",
+        "TPS_designated_vote": 1,
+        "TPA_designated_vote": 0,
+        "packaging_and_publication_votes": 0,
+        "formation_boundary": "Received size-envelope synopsis and assigned follow-up without a new proof step; no retroactive second TPA review."
+      },
+      {
+        "agent": "/root/source_split_review/tpa_algebra_check",
+        "role": "Post-freeze bounded analytic corroboration inside designated TPA review",
+        "complete_designated_votes": 0,
+        "actual_reading": "TPA Sections 4-5, lines 173-272; title/headings and narrative hits at 305/341 incidentally exposed by navigation, not used as premises.",
+        "inputs": "Explicit TPA8 supplied by main reviewer; stated parallel recurrence and single-edge input stipulated rather than reconstructed from current laws.",
+        "result": "Bounded PASS; full report read by main reviewer, whose own complete review reconstructs the current laws.",
+        "formation_contribution": false
+      },
+      {
+        "agent": "/root/overlap_subdivision_review",
+        "role": "Previously designated SOR reviewer; old attribution preserved",
+        "new_batch23_votes": 0
+      }
+    ],
+    "root_adoption_reading_record": {
+      "TPA_main_and_review": "Root reports complete frozen main and complete 44,697-byte review readings.",
+      "TPS_main_and_review": "Root is designated full TPS reviewer, with exact reading and reconstruction recorded in frozen review.",
+      "both_receptions": "Root explicitly notified packager that both receptions were read completely and identities checked before this final packaging freeze.",
+      "packaging_drafts": "Root will read the final frozen packaging after delivery; this preparation does not pre-claim that future read or publication."
+    },
+    "source_ledger": [
+      {
+        "source": "work/same-source-overlap-revisit.md",
+        "bytes": 33577,
+        "lf": 528,
+        "sha256": "d1a78146d5979570206f6c40c5aa07d9880ab5fa508063af727c464065e426c0",
+        "git_blob": "79851db16751bad231740225e0c1405f0baaf86b",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "complete SOR1-SOR33 personally read in full before first opening TPA; reused as existing adoption reading, not another SOR review.",
+        "new_review_vote": false
+      },
+      {
+        "source": "work/same-source-overlap-revisit-review.md",
+        "bytes": 28793,
+        "lf": 307,
+        "sha256": "c628268551a3bddf478882f14efc9c78b448e3be1cdc843b8f6fdfe8fb553e48",
+        "git_blob": "7682b7200faa8dae713b7f199523344eee3ad9b6",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "complete designated review Sections 1-13 personally read in full before first opening TPA; reused as existing adoption reading, not another SOR review.",
+        "new_review_vote": false
+      },
+      {
+        "source": "work/same-source-overlap-revisit-acceptance.md",
+        "bytes": 3647,
+        "lf": 29,
+        "sha256": "94ce0617e771140930319d0e75c2e129da8f53a01972216cd191b8a5bb6640a1",
+        "git_blob": "77f340b75f73d9eff8bcec983af39f5ed3fce64a",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "complete actual-author reception with both adoption interpretations personally read in full before first opening TPA; reused as existing adoption reading, not another SOR review.",
+        "new_review_vote": false
+      },
+      {
+        "source": "work/deletion-geometry.md",
+        "git_blob": "6588e76bc55a0061e3d1ac96c1085ee57b11a698",
+        "reading_actor": "Lacia /root as TPS reviewer",
+        "actual_reading_record": "TPS review records freshly displayed lines 1-215 including complete finite DG5 coloring proof.",
+        "preparer_boundary": "Read this scope in the complete TPS review; did not freshly reopen DG or transfer root reading into a new full personal audit."
+      },
+      {
+        "source": "AGENTS.md",
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "preparer_actual_reading": "Personally read in full earlier in this continuing assignment via GitHub fetch_blob; no new rule or blanket mathematical-program ban invented.",
+        "AGENTS2_read": false,
+        "written": false
+      },
+      {
+        "source": "Own ENTRY.md, input/README.md and input/problem.md",
+        "preparer_actual_reading": "All previously read in full in this continuing unit assignment; no repeat rule reading for packaging.",
+        "adoption": "Unit-only writes, uv instruction and complete original all-real-Schwartz scaling-limit problem retained."
+      }
+    ],
+    "context_and_administrative_sources": [
+      {
+        "source": "/workspace/scratch/8adc72944d9b/batch22-report-draft.md",
+        "bytes": 16950,
+        "lf": 335,
+        "sha256": "979c3dba15b8f51ea8ed394073bfd9e4807751a4ff5ffb71677fd753758c76bd",
+        "git_blob": "7ac53cc61fc4c3a00341d397e7bb72705212c75e",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "Complete scratch report read for context and structure only; not claimed byte-identical with published report.",
+        "new_mathematical_premise": false
+      },
+      {
+        "source": "/workspace/scratch/8adc72944d9b/batch22-index-draft.md",
+        "bytes": 4592,
+        "lf": 76,
+        "sha256": "7869209efb15d41ee58abaccd6c9404d3c740070120be0efd03e767ddfced9db",
+        "git_blob": "bc610a1c9069c950f496af67e3364a3209e1e4d1",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "Complete scratch index read for format only; no new proof premise.",
+        "new_mathematical_premise": false
+      },
+      {
+        "source": "/workspace/scratch/8adc72944d9b/batch22-receipt.json",
+        "bytes": 1266,
+        "lf": 16,
+        "sha256": "98ce0cba5006656bb84a58160f31941d7ddb859edf4a1d4eaae586643432afd1",
+        "git_blob": "a532b2d6a2f0b3bb3d6a3887a0e396900cded4d0",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "Complete administrative receipt read and checked against saved tree and manifest.",
+        "new_mathematical_premise": false
+      },
+      {
+        "source": "/workspace/scratch/8adc72944d9b/batch22-manifest.json",
+        "bytes": 1289,
+        "lf": 38,
+        "sha256": "fc87bde9d934e5ed8eee1776f3821cefdffb5cf24a9130a3befc393928a2a404",
+        "git_blob": "9f62adc93550818e68052f5473c9086e17c4ddeb",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "Complete six-entry published metadata read; not proof contents.",
+        "new_mathematical_premise": false
+      },
+      {
+        "source": "/workspace/scratch/8adc72944d9b/batch22-remote-tree.json",
+        "bytes": 98756,
+        "lf": 2649,
+        "sha256": "c8a2e7459e29ab2799fd29725bb9dbff8960341a51c9a1dc2eea674eccd83e13",
+        "git_blob": "fd840d3e4a2e501fbba6034059989dfea88a3ee4",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "Entire saved nontruncated tree parsed administratively; all blob metadata counted, README identity checked, eight new-path collisions excluded; no old proof bodies reread.",
+        "new_mathematical_premise": false
+      },
+      {
+        "source": "/workspace/scratch/8adc72944d9b/batch22-preparation.json",
+        "bytes": 23216,
+        "lf": 429,
+        "sha256": "259c2ee408f601741c6f3531264155625527a311d3df5b1b58f8c7f7646b10fc",
+        "git_blob": "3f524686d6902816a9c777ed689820699300c7dd",
+        "unexpected_control_characters": [],
+        "preparer_actual_reading": "Selected schema and fields inspected; source-ledger display contained a small truncation, so no complete textual reading claimed and no new mathematical premise adopted.",
+        "new_mathematical_premise": false
+      }
+    ],
+    "external_reading_boundary": {
+      "basis": "Author provenance in full TPA main, review and reception; not a fresh packager audit",
+      "Klausen_ALEA": "Complete extracted-text author reading including coupling proof and Appendix A.3; figures and numerical plots not independently checked.",
+      "Hansen_Jiang_Klausen_v1": "Author reading of abstract, Proposition 2.1, A.1-A.2, B.2 and nearby navigation; not full-paper reading.",
+      "new_TPA_or_TPS_proof_input": false,
+      "current_publication_or_open_question_status_certified": false
+    },
+    "conditional_dependency_resolution": {
+      "TPS1_TPS7": "Unconditional finite-network PASS and actual author reception complete.",
+      "TPS8_TPS9_historical_scope": "Frozen manuscript and review retain explicit TPA14 composition and one-port input.",
+      "current_TPA_dependency_status": "Separate exact TPA1-TPA17 review and actual author reception complete; TPS acceptance Section 3 binds all three TPA objects and pays this input for adoption.",
+      "no_retroactive_vote": "TPS review is not counted as another designated TPA review.",
+      "all_six_frozen_objects_unchanged": true
+    },
+    "adoption_interpretations": [
+      {
+        "object": "TPA main Section 8",
+        "binding_records": [
+          "TPA review Section 10",
+          "TPA reception Section 3",
+          "TPS reception Section 4"
+        ],
+        "interpretation": "AGENTS/ENTRY impose no general mathematical-program ban. Candidate sentence records actual non-execution and this round route choice; assigned review restriction was task-specific. Frozen bytes unchanged."
+      },
+      {
+        "object": "TPA review Section 11",
+        "interpretation": "Bounded post-freeze algebra check is not a second complete review or formation contribution; full current-law review is by main designated reviewer."
+      },
+      {
+        "object": "TPA16",
+        "interpretation": "Constant one is sharp through q tending to one in the stated finite class; no weak-q sharpness or divergent alpha/q family."
+      },
+      {
+        "object": "TPS1/TPS6",
+        "interpretation": "c_M optimizes the displayed union-envelope, not asserted to be the sharp network constant; M=0 has alpha=0 and c_0=1 only as common allowed composition constant."
+      },
+      {
+        "object": "TPS7/TPS9",
+        "interpretation": "Inverse bounds require R>=1. Growth is necessary only. TPS9 uses a supplied admissible decomposition after only justified single-port vacuum removals."
+      },
+      {
+        "object": "Original pending-review and conditional sentences",
+        "interpretation": "Preserved exactly. Later adoption recorded in separate receptions and batch ledger; formation history is not rewritten."
+      }
+    ],
+    "scope": {
+      "normalization": "D=-kappa4(M_w)/2; delta=D/V^2=K4/2; existing delta<=I_w direction retained.",
+      "auxiliary_law": "Finite simple zero-field free ferromagnetic graph, finite nonnegative couplings, distinct physical terminals; four independent vacua in two separately closed double-vacuum components; positive even counts retained.",
+      "closure_normalizer": "(1-q^2)^2>0; q=0 gives literal alpha=0; no q=1 conditional law.",
+      "TPA": "Exact complete parity/closure series-parallel laws, finite C>=1 preservation, constructive class alpha<=q, one-port vacuum invariance, q-to-one sharpness and SOR coefficient.",
+      "TPS": "For M>=1, alpha/q <= (sqrt(M)+sqrt(M+4))/2 uniformly over topology/couplings at that size; zero q and zero M handled literally; union-envelope optimum only; inverse condition for R>=1; bounded-seed closure through completed TPA input.",
+      "same_source_law": "Original two independent sourced-plus-vacuum samples with identical ordered w_a w_b G(a,b)/V prior; diagonal physical roots and complete supports preserved; no replacement by fixed vacuum roots or Qresp.",
+      "SOR_replacement": "Matching transmissions; exactly two ports, disjoint new interiors, no additional entrance; every new internal source weight zero; original retained weights unchanged.",
+      "SOR_coefficient": "1+C max_contributing(q_e^(-1)-q_e), empty/zero convention; q0 floor gives 1+C(q0^(-1)-q0). No missing coarse bound supplied.",
+      "excluded_mechanism": "Uniformly bounded seed ratios, including uniformly bounded retained seed sizes, cannot yield divergent alpha/q through permitted finite compositions and one-port decorations.",
+      "not_claimed": [
+        "Universal arbitrary-network alpha/q bound",
+        "Actual divergent alpha/q family",
+        "Necessity of the sufficient SOR mechanism for all CO1 failures",
+        "Sufficiency of growing seed size for divergence",
+        "Graph-minor classification or arbitrary interior-edge replacement theorem",
+        "Current-support FKG, FK domination or Bernoulli/current interchange",
+        "Deletion of nonzero original lattice source weights"
+      ],
+      "general_two_port_comparison": "OPEN",
+      "CO1": "OPEN",
+      "original_problem": "OPEN, not disproved",
+      "unpaid_original_requirements": [
+        "Critical positive fourth amplitude",
+        "Fixed pure-power c>0 and Delta_sigma in (1/2,1)",
+        "Unique full real-mesh limit without subsequences",
+        "All real Schwartz mixed moments",
+        "Non-Gaussian limiting field",
+        "Same-field complete scalar OS and clustering",
+        "Separated smooth kernels",
+        "Complete finite-image Mobius and SCT covariance"
+      ],
+      "Gaussian_probe": "Selected nonnegative Schwartz probe only; all-real-Schwartz quantifiers and original normalization unchanged.",
+      "no_limit_relabeling": "Finite graph and coupling in every theorem application; TPA16 only explicit auxiliary scalar limits, not infinite current laws or original real-mesh interchange."
+    },
+    "excluded_objects": [
+      {
+        "name": "two-port-size-and-core-notes.md",
+        "contents_opened": false,
+        "adopted": false,
+        "reason": "Unreviewed four-vertex notes excluded by TPS; no covered class imported."
+      },
+      {
+        "name": "peer-positive-amplitude-intake.md",
+        "contents_opened": false,
+        "incidental_completed_status_synopsis_seen": true,
+        "adopted": false,
+        "reason": "Agent-status inventory exposed a completed intake synopsis while locating author reception; no peer file or theorem used in this package."
+      }
+    ],
+    "administrative_checks": {
+      "all_six_formal_identities_match": true,
+      "formal_objects_unchanged": true,
+      "unexpected_controls_in_formal_objects_and_markdown_drafts": false,
+      "math_programs_run": 0,
+      "administrative_python": "uv run python",
+      "baseline_tree_not_truncated": true,
+      "baseline_blob_count": 325,
+      "baseline_nonREADME_count": 324,
+      "new_path_collisions": [],
+      "expected_unit_blobs": 333,
+      "relative_link_plan": [
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "batch-22.md",
+          "resolved_unit_relative_path": "output/batch-22.md",
+          "classification": "existing baseline path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "https://github.com/ACACIA0047/ising-model/commit/11224d58b3d1d1daa37a2b10122e0019422e4188",
+          "classification": "known predecessor commit URL; not fresh remote verification"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../work/two-port-overlap-bound-attempt.md",
+          "resolved_unit_relative_path": "work/two-port-overlap-bound-attempt.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../work/two-port-seed-size-bound.md",
+          "resolved_unit_relative_path": "work/two-port-seed-size-bound.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../input/source-23.json",
+          "resolved_unit_relative_path": "input/source-23.json",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../work/two-port-overlap-bound-attempt.md",
+          "resolved_unit_relative_path": "work/two-port-overlap-bound-attempt.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../work/two-port-overlap-bound-review.md",
+          "resolved_unit_relative_path": "work/two-port-overlap-bound-review.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../work/two-port-overlap-bound-acceptance.md",
+          "resolved_unit_relative_path": "work/two-port-overlap-bound-acceptance.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../work/two-port-seed-size-bound.md",
+          "resolved_unit_relative_path": "work/two-port-seed-size-bound.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../work/two-port-seed-size-bound-review.md",
+          "resolved_unit_relative_path": "work/two-port-seed-size-bound-review.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-report-draft.md",
+          "target": "../work/two-port-seed-size-bound-acceptance.md",
+          "resolved_unit_relative_path": "work/two-port-seed-size-bound-acceptance.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "output/batch-22.md",
+          "resolved_unit_relative_path": "output/batch-22.md",
+          "classification": "existing baseline path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "output/batch-23.md",
+          "resolved_unit_relative_path": "output/batch-23.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "input/source-23.json",
+          "resolved_unit_relative_path": "input/source-23.json",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "work/two-port-overlap-bound-attempt.md",
+          "resolved_unit_relative_path": "work/two-port-overlap-bound-attempt.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "work/two-port-overlap-bound-review.md",
+          "resolved_unit_relative_path": "work/two-port-overlap-bound-review.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "work/two-port-overlap-bound-acceptance.md",
+          "resolved_unit_relative_path": "work/two-port-overlap-bound-acceptance.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "work/two-port-seed-size-bound.md",
+          "resolved_unit_relative_path": "work/two-port-seed-size-bound.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "work/two-port-seed-size-bound-review.md",
+          "resolved_unit_relative_path": "work/two-port-seed-size-bound-review.md",
+          "classification": "planned batch23 path"
+        },
+        {
+          "draft": "batch23-index-draft.md",
+          "target": "work/two-port-seed-size-bound-acceptance.md",
+          "resolved_unit_relative_path": "work/two-port-seed-size-bound-acceptance.md",
+          "classification": "planned batch23 path"
+        }
+      ],
+      "link_method": "Line-bounded ordinary Markdown links ending .md/.json or known HTTPS are resolved at intended destinations; TeX bracket products are not treated as links.",
+      "link_boundary": "Targets checked against baseline plus eight planned paths, not asserted already present in stale local snapshot or remote.",
+      "pending_placeholders_removed": true,
+      "no_publication_or_snapshot_mutation": true
+    },
+    "publication_plan_for_root": {
+      "publisher": "/root",
+      "performed_by_preparer": false,
+      "expected_changed_unit_relative_paths": [
+        "README.md",
+        "input/source-23.json",
+        "output/batch-23.md",
+        "work/two-port-overlap-bound-attempt.md",
+        "work/two-port-overlap-bound-review.md",
+        "work/two-port-overlap-bound-acceptance.md",
+        "work/two-port-seed-size-bound.md",
+        "work/two-port-seed-size-bound-review.md",
+        "work/two-port-seed-size-bound-acceptance.md"
+      ],
+      "expected_changed_repository_paths": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-23.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-23.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-overlap-bound-attempt.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-overlap-bound-review.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-overlap-bound-acceptance.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound-review.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound-acceptance.md"
+      ],
+      "expected_path_count": 9,
+      "expected_unit_blob_count": 333,
+      "preserve_previous_nonREADME_blobs": 324,
+      "README_history": "Preserve complete README22 historical content from exact blob 0f695ca63315834c9eeaa2d05fc1dbe33508477d; add batch23 section and update current summary separately without removing or rewriting previous history.",
+      "other_units_and_rules": "Read-only; preserve unrelated concurrent root/research entries.",
+      "root_pending_steps": [
+        "Read all three frozen packaging artifacts completely",
+        "Construct source-23.json and final README from verified predecessor with all history retained",
+        "Refresh actual remote parent and preserve concurrent work",
+        "Publish exact nine paths, then verify identities, 333 blobs, all 324 old nonREADME blobs and complete README22 history"
+      ],
+      "freeze_policy": "After final external identity delivery, preparer leaves these three drafts unchanged; root owns subsequent adoption and publication. Packaging adds no new proof-review ticket."
+    },
+    "writes_by_this_packaging_task": [
+      "/workspace/scratch/8adc72944d9b/batch23-report-draft.md",
+      "/workspace/scratch/8adc72944d9b/batch23-index-draft.md",
+      "/workspace/scratch/8adc72944d9b/batch23-preparation.json"
+    ],
+    "self_identity": "Preparation byte count, SHA256 and Git blob supplied externally after serialization, avoiding a self-referential hash."
+  },
+  "mathematical_programs_run_in_batch23": 0,
+  "administrative_checks": "uv-run Python for exact identities, unexpected controls, local links, old-file/history/path preservation. No mathematical test run for this batch.",
+  "publication_paths": [
+    "README.md",
+    "work/two-port-overlap-bound-attempt.md",
+    "work/two-port-overlap-bound-review.md",
+    "work/two-port-overlap-bound-acceptance.md",
+    "work/two-port-seed-size-bound.md",
+    "work/two-port-seed-size-bound-review.md",
+    "work/two-port-seed-size-bound-acceptance.md",
+    "input/source-23.json",
+    "output/batch-23.md"
+  ],
+  "publication_contract": "Nine paths in this unit only; 333 total blobs; preserve all 324 previous nonREADME blobs and entire README22 history. Fresh remote parent and every root/research sibling preserved, expected-head nonforce update and exact readback.",
+  "peer_policy": "All other units, shared rules and templates remain read-only. AGENTS2 contents never read."
+}
