@@ -1,0 +1,304 @@
+{
+  "candidate": "CWS-author-v1",
+  "unit": "Ising 3.3.9",
+  "title": "Critical Curie-Weiss obstruction to the original soft cut-field fee",
+  "mathematical_author": "/root/repeated_sector_bounds",
+  "author_freeze_utc": "2026-10-12T16:58:58.179267+00:00",
+  "status": "Frozen author candidate; zero complete independent reviews at this freeze. The actual author must later read a final designated nonauthor review and separately record reception.",
+  "main": {
+    "path": "/workspace/scratch/8adc72944d9b/critical-curie-weiss-soft-fee-obstruction.md",
+    "bytes": 28998,
+    "LF": 327,
+    "CR": 0,
+    "sha256": "2b21c501eb55f10c37c9c6e265b822e10f4cfa90f44464cbae373cad8bd86fb1",
+    "git_blob": "bc3abeea25453860d6e4af44984a4c46ae8dda6b"
+  },
+  "actual_author_self_read": {
+    "final_complete_main_ranges": [
+      "LF 1-180, untruncated final main output",
+      "LF 181-327, untruncated final main output"
+    ],
+    "completed_no_later_than_utc": "2026-10-12 16:57:37 UTC",
+    "changes_after_these_final_complete_readings": "None.",
+    "earlier_prefreeze_notation_and_source_clarifications": [
+      "Explicit unordered edge sums, F_k=chi_N, scalar M_n spin sum and n>=2 range.",
+      "Full original current, one-power Gram and common actual P^-3 contract added after checkpoint.",
+      "Exact source ledger, direct first-moment consequence and SCF post-checkpoint review/reception status added.",
+      "Source table whitespace joined before the final two-range whole-main reading."
+    ],
+    "checkpoint_actual_reading": "LF 1-180 and 181-219, both complete; protected unchanged."
+  },
+  "theorem_coverage": {
+    "numbered": "All CWS1-CWS18",
+    "all_unnumbered_proofs_source_and_scope_sections": true,
+    "model": "Complete graph K_N, every unordered pair coupling 1/N, w_i=1, original q_i=1/chi_N; q_i F_i=w_i, full rho=1, all physical sources/rates/roots positive.",
+    "law": "Original endpoint prior w_x G(x,k)/F_k, sourced-plus-vacuum complete integer-current root component, same source in both Q factors, one-power g and complete T0.",
+    "positive_original_gram_event": "There are fixed p_*,c_*>0 and N0 such that Pi0(1/2<=q_N|C|<=8 and 1/2<=q_N|D|<=8)>=p_* for N>=N0, and soft fee on each component in that event is at least c_* N^(1/6).",
+    "fee_obstruction": "For every fixed t>0 and every N>=N0, original E_Pi0 exp[3t(E_C+E_D)] >= p_* exp[6 c_* t N^(1/6)] -> infinity. Original E_Pi0(E_C+E_D) >=2 p_* c_* N^(1/6).",
+    "actual_mass_comparison": "Old OGM19-20, not a new CWS theorem: L_N(t)<=exp{(3/16)(log 2-1/2)} for all N>=2 and 0<=t<=1/16.",
+    "limits": "Only finite Gaussian integrals; uniform integer m/sqrt(N) in compact intervals. Every deletion keeps edge denominator N and original q_N; no component-law weak limit is substituted."
+  },
+  "proof_dependency_boundaries": [
+    "RP and the finite QTM7/QTM23 identities give the original first/second occupation traces; their prior attribution is retained. QTM third/fourth moments are not used.",
+    "Finite zero-field entrywise GKS free-domain comparison is explicit. No covariance Loewner deletion order or current-support FKG is used.",
+    "Scalar Gaussian transform, quartic critical zero-field asymptotics, strict v derivative and positive-field Laplace concentration are proved in the main with uniform tail controls.",
+    "SCF supplies the exact deterministic fee definition. Its independently completed likelihood theorem is not needed to prove this lower bound.",
+    "CGE is only a comparison of different quantities and order of limits; it is not a critical beta=1 moment premise.",
+    "OGM actual bound retains the original same output and inverse third density power. The new fee lower bound does not lower-bound actual L."
+  ],
+  "no_claims": [
+    "No failure of a graph-uniform small-time bound for the actual original L is proved.",
+    "No new actual complete-graph L theorem; that whole finite uniform-coupling class was already paid in OGM19-20.",
+    "No full critical Curie-Weiss component-size law, critical-window exponential occupation theorem, or original-Q infinite-volume current law is asserted.",
+    "No original cubic nearest-neighbor critical counterexample, original lambda_R passage, moving fourth-tensor estimate, positive non-Gaussian amplitude, or solution of the all-real-Schwartz conformal-limit conjunction.",
+    "No claim of global literature or latest-remote nonexistence. De-duplication is restricted to the exact direct sources personally read."
+  ],
+  "direct_sources": [
+    {
+      "path": "/workspace/scratch/8adc72944d9b/peer_alb_upstream/root-pair-posterior-budget.md",
+      "bytes": 15923,
+      "LF": 266,
+      "CR": 0,
+      "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+      "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "label": "RP main",
+      "actual_personal_reading_and_use": "Earlier complete personal main read, retained at this identity; original complete Q_k, field response and root-Gram convention."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/peer_two_terminal_reference/review-root-pair-posterior-budget.md",
+      "bytes": 18961,
+      "LF": 217,
+      "CR": 0,
+      "sha256": "a63c11701a0c4354c7388bb1624d78883837b2adc1a903385cc0aef39e83128d",
+      "git_blob": "d8ba732cb9a75395b695a3120ae7a3bfea6b6e9e",
+      "label": "RP complete review",
+      "actual_personal_reading_and_use": "Earlier complete personal review read, retained at this identity; no new ancestor vote."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/weighted-current-third-moment.md",
+      "bytes": 29924,
+      "LF": 446,
+      "CR": 0,
+      "sha256": "37cdc5f14a86a0e1ad866f43e321bb73a9e2dc68534e111660db81b21c93052c",
+      "git_blob": "d2c2d13b9574f837e7350e869320bfdd1e511b44",
+      "label": "QTM main",
+      "actual_personal_reading_and_use": "Current complete personal read in LF 1-155, 156-280 and 281-446; final latter range separately reread. Operative QTM7 and QTM23; third moment not needed."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/weighted-current-third-moment-author-freeze.json",
+      "bytes": 9120,
+      "LF": 166,
+      "CR": 0,
+      "sha256": "45e4117ed706ed1a5b7eab777db59929481b5cb31d8a55626ff9c0abcf2800de",
+      "git_blob": "7c097fdb17801b8f475dbbe68586c9654bc9f690",
+      "label": "QTM author freeze",
+      "actual_personal_reading_and_use": "Current complete personal read, all 166 LF; roles and exact inherited source bounds."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/weighted-current-third-moment-review.md",
+      "bytes": 18723,
+      "LF": 240,
+      "CR": 0,
+      "sha256": "0fbc12e303b1ac567ef94f9cf36a4e5c40fa6360bcaabd99c4b47dde4e253db3",
+      "git_blob": "d250e1d21f5105cfa13088205fc750c2783a40de",
+      "label": "QTM complete review",
+      "actual_personal_reading_and_use": "Current complete personal read in LF 1-120 and 121-240. Earlier combined return was truncated and is not counted as complete."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/weighted-current-third-moment-acceptance.md",
+      "bytes": 9883,
+      "LF": 84,
+      "CR": 0,
+      "sha256": "8c2e3f4750837e65a84919e0e502462bf4071e2f50bf70eac4fe88acadedeee3",
+      "git_blob": "4ed7b59f5d5b1e4e9725e43ba892fb92c4e6be71",
+      "label": "QTM actual acceptance",
+      "actual_personal_reading_and_use": "Current complete personal read, all 84 LF. Source author reception does not replace this author reading the proof."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/off-diagonal-gram-mass-payment.md",
+      "bytes": 33458,
+      "LF": 470,
+      "CR": 0,
+      "sha256": "010fbe8794ed4482507d10467ee5faf95a454bd8a61b2f6954ecf5236b098172",
+      "git_blob": "83b12715ebba64c18abbe823cb5ba09babc3a01c",
+      "label": "OGM main",
+      "actual_personal_reading_and_use": "This author earlier formed and fully self-read OGM; current targeted rereads LF 1-115, 210-263 and 340-365. OGM19-20 already pay actual L on every uniform complete graph."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/off-diagonal-gram-mass-payment-author-freeze.json",
+      "bytes": 13422,
+      "LF": 273,
+      "CR": 0,
+      "sha256": "200e99248aee3b004aa482081dd78f9842e0eedd05964a8e6af690f49553eeb1",
+      "git_blob": "755854128820bfee433f90d61c475c7f7e138bcd",
+      "label": "OGM author freeze",
+      "actual_personal_reading_and_use": "Earlier complete personal author freeze read, retained unchanged; no new theorem vote."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/off-diagonal-gram-mass-payment-review.md",
+      "bytes": 43249,
+      "LF": 494,
+      "CR": 0,
+      "sha256": "13491a264687177bf5b298c9ab5ace681e8db7d13b2ceda53697c86ade48805d",
+      "git_blob": "c93ac695535a7690f18f32748facfd0d11d1b71f",
+      "label": "OGM complete review",
+      "actual_personal_reading_and_use": "Earlier complete personal final-review read before actual author reception, retained unchanged."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/off-diagonal-gram-mass-payment-acceptance.md",
+      "bytes": 12656,
+      "LF": 126,
+      "CR": 0,
+      "sha256": "f4403b9e648a136ce2a065f7a082b9033df8d539dd74d51b3dc017f7b72aa67c",
+      "git_blob": "a9c1c6e22255ab6a4a83eaf793974d04d9c771c1",
+      "label": "OGM actual acceptance",
+      "actual_personal_reading_and_use": "This author wrote after personally reading the final review and fully self-read its 126 LF; no new review."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/curie-weiss-original-gram-mass-exponential-bound.md",
+      "bytes": 31388,
+      "LF": 518,
+      "CR": 0,
+      "sha256": "cf753d42722a2f5c6416ca053a647cf4eee1b4633904de366786cc0fa954a726",
+      "git_blob": "a06298faf4e068ee72e43cc67cc532f8966310bb",
+      "label": "CGE main",
+      "actual_personal_reading_and_use": "Earlier complete personal 518-LF reading and independent reconstruction as designated nonauthor reviewer; now used only for its exact scope comparison."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/curie-weiss-original-gram-mass-exponential-bound-author-freeze.json",
+      "bytes": 18660,
+      "LF": 286,
+      "CR": 0,
+      "sha256": "c05e36f72e26ebc995a80dfe0b9fa41fef820658f2352c235eff4a3fe42e4a95",
+      "git_blob": "fed98664676d4ca0cfd1446a024ee729414c4cfa",
+      "label": "CGE author freeze",
+      "actual_personal_reading_and_use": "Earlier complete personal 286-LF reading in that review; source author reading is not inherited."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/curie-weiss-original-gram-mass-exponential-bound-review.md",
+      "bytes": 25776,
+      "LF": 374,
+      "CR": 0,
+      "sha256": "83109b432d08c1eca938600380387b64c89a87328fdb325af2e083b4f4245fee",
+      "git_blob": "2bc52c3dea38ff5e6306f2421bc8d73c68bd17c1",
+      "label": "CGE complete review",
+      "actual_personal_reading_and_use": "This author wrote the one complete nonauthor review and fully self-read LF 1-185 and 186-374 before final handoff."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/curie-weiss-original-gram-mass-exponential-bound-acceptance.md",
+      "bytes": 13551,
+      "LF": 90,
+      "CR": 0,
+      "sha256": "425a45a11e25793e1b122b653f6c4a97c00937a8192a6b0be1e306e94165894d",
+      "git_blob": "1de8e0a00367fbd1f8704a54ca634962c4353ee0",
+      "label": "CGE actual acceptance",
+      "actual_personal_reading_and_use": "Personally read all final 90 LF after source author handoff, before 16:11:57 UTC; no extra review vote."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/soft-cut-field-gram-fee.md",
+      "bytes": 29010,
+      "LF": 395,
+      "CR": 0,
+      "sha256": "39978f1c039a920516d9eb04a59a24ce55ddc8141e809f3c5d882d6d85feed8f",
+      "git_blob": "edc993fdb464068a06657668f63cb5d4d5bd30fb",
+      "label": "SCF main",
+      "actual_personal_reading_and_use": "This author formed and fully self-read final LF 1-200 and 201-395; current targeted reread LF 1-100. The exact fee definition is used; the SCF likelihood theorem is not a proof premise."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/soft-cut-field-gram-fee-author-freeze.json",
+      "bytes": 34049,
+      "LF": 499,
+      "CR": 0,
+      "sha256": "d0c27083304baf344527c32f5b6ba93d078214ae58e530aaa606b2531a396f94",
+      "git_blob": "6c9ae83bbb4d49c2df3f36a809217175a0c34739",
+      "label": "SCF author freeze",
+      "actual_personal_reading_and_use": "This author fully read LF 1-230, 231-460 and 461-499; protected author objects retained; the exact later completed review and reception are individually bound below."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/soft-cut-field-gram-fee-review.md",
+      "bytes": 34702,
+      "LF": 438,
+      "CR": 0,
+      "sha256": "04d4ea7e42cb860a9c184095d22ca77ceec9a456cd2b0ad503244af86b68f239",
+      "git_blob": "689a78854753aec06fe2959f71c3c81903754e99",
+      "label": "SCF complete review",
+      "actual_personal_reading_and_use": "Newly personally read all final 438 LF in 1–150, 151–300 and 301–438, before 16:53:43 UTC; after the CWS checkpoint. No additional review of SCF is created."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/soft-cut-field-gram-fee-acceptance.md",
+      "bytes": 10448,
+      "LF": 84,
+      "CR": 0,
+      "sha256": "84de418bb5527f7707320bdd3ce82a3e35d39dfb15d723e5c44ca97ee5c880fb",
+      "git_blob": "388e5a8dcb02ac9491eded029cd7f576e31a226a",
+      "label": "SCF actual acceptance",
+      "actual_personal_reading_and_use": "Actually authored after full final review reading; fully self-read all 84 LF before 16:55:45 UTC and identity-frozen 16:55:56.786591 UTC."
+    }
+  ],
+  "source_stage_chronology": {
+    "SCF": "CWS checkpoint proof formed before the exact SCF final review arrived. The present author then paused CWS, actually read SCF review438 in 1-150/151-300/301-438, authored and fully read acceptance84, and froze that reception before this full CWS author freeze. All four SCF objects are now bound, no dependency on its likelihood theorem added.",
+    "CGE": "CGE exact main/freeze reviewed by the present CWS author, then actual source-author acceptance was personally read in full before CWS formation. CGE author /root/source_split_review supplied no new CWS proof step.",
+    "CIG": "Root final CIG review was never formally handed off before its session interruption; its draft is not opened, hashed, completed, counted or accepted here. Protected author objects only.",
+    "BIP": "Actual BIP acceptance was completed before CWS formation; protected as history, not a new mathematical premise."
+  },
+  "preservation_guards": [
+    {
+      "path": "/workspace/scratch/8adc72944d9b/critical-curie-weiss-soft-fee-checkpoint.md",
+      "bytes": 14187,
+      "LF": 219,
+      "CR": 0,
+      "sha256": "168361cefcd3360df512d49a4ff8689456692c2277972cd88c720d2f7981dafd",
+      "git_blob": "1df63cea045b6041b2d6c399a9cc8df29d6988b9",
+      "purpose": "Historical 219-LF author checkpoint; fully read by this author; zero independent reviews, protected unchanged."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/cut-interaction-actual-gram-fee.md",
+      "bytes": 24653,
+      "LF": 352,
+      "CR": 0,
+      "sha256": "666c594bc096d973c6f83af43ac0dae994d2dae8851c81569575ec2306e27622",
+      "git_blob": "9f57c0dc0a3f013a4c87699d4c864150f3fd37ad",
+      "purpose": "Protected CIG author main; no CIG review opened, completed or counted."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/cut-interaction-actual-gram-fee-author-freeze.json",
+      "bytes": 19297,
+      "LF": 274,
+      "CR": 0,
+      "sha256": "998f1ccb60389090870c6917981a512db5f4ebad726602c64168ebfee4d43ff2",
+      "git_blob": "5e0c39f35e76f8a6e79ad7df02a1b63997ba1f41",
+      "purpose": "Protected CIG author freeze, not a CWS mathematical premise."
+    },
+    {
+      "path": "/workspace/scratch/8adc72944d9b/joint-boundary-influence-gram-fee-acceptance.md",
+      "bytes": 10910,
+      "LF": 102,
+      "CR": 0,
+      "sha256": "677d0d949daf03cc713551cd902b3533384fe686a6ff09fcaa0a62a1566c4a68",
+      "git_blob": "f16ab7e9d1585bf70e5b57584e55c6030cbc350b",
+      "purpose": "Protected BIP actual author acceptance, completed before the CWS derivation; no BIP theorem used here."
+    }
+  ],
+  "roles": {
+    "sole_new_author": "/root/repeated_sector_bounds",
+    "parent": "Previously assigned continuing original actual Gram/moving-fee research, allowed genuine finite calibrations and requested independently formed proof. No CWS formula, size window, Gram bound, scalar asymptotic or repair supplied. Root has not newly read or adopted this candidate.",
+    "siblings": "No new CWS proof steps, repairs, numerical results or current comparison supplied. Earlier bibliographic and scope exchanges retain their actual scope.",
+    "future_review": "A designated reviewer must first read these exact full frozen objects; author-side calculations, old reviews, source adoption and later acceptance add zero independent votes. A reviewer who authored QTM/CGE must disclose that source relationship and remain a nonauthor of CWS."
+  },
+  "methods": {
+    "mathematical_programs_run": 0,
+    "numerical_scans_run": 0,
+    "simulations_run": 0,
+    "quadrature_or_CAS_run": 0,
+    "symbolic_or_legacy_checkers_run": 0,
+    "python_use": "Administrative text saving, source ledger assembly, byte/control-character/hash and JSON checks only. No mathematical numerical program or experiment.",
+    "main_proof_check": "Manual finite identities, moment inequalities, exact source normalization and analytic one-dimensional uniform asymptotics."
+  },
+  "actions": {
+    "write_scope": "New scratch CWS main and this author freeze only; earlier CWS checkpoint, all frozen sources and reception objects protected.",
+    "repository_peer_remote_mutations": 0,
+    "unfinished_review_mutations": 0,
+    "AGENTS2_read": false,
+    "original_problem_status": "OPEN"
+  }
+}

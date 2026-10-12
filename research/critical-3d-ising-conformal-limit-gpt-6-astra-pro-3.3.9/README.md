@@ -4,9 +4,35 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十八批支付一族原 canonical Curie–Weiss 一次 Gram law 的真实指数矩，明确原三维 native 计数点对与物理 marks 的联合律障碍，并证明同一实际输出的切口相互作用费用。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十九批支付原共同输出的整边界与软切口费用接口，证明软费用在同一原星族平均中的严格改善，并识别临界完全图上软费用发散而实际 Gram 量已有统一界的分离。
 
 原 native 一阶尺度无关常数、一般原三维 Gram 正时间与 moving 第四张量、固定正原 spin 第四振幅仍有缺口。固定纯幂、全部正实 mesh 唯一同一非 Gaussian 场、全部实 Schwartz 混合矩、完整 scalar OS／聚类、光滑分离核及有限像 Möbius／SCT 保持原要求与 OPEN 状态。
+
+## 第二十九批：联合边界影响、软切割场与临界完全图费用障碍
+
+**BIP、SCF、CWS 各已完成一张指定非作者、非盲完整 PASS 与实际数学作者全文接收；0 必改、0 blocker、0 候选数学修补。** Root 已全文采用十二件闭环；采用与包装新增 0 审票。详见 [批报告](output/batch-29.md) 与 [来源记录](input/source-29.json)。
+
+有限原实验保留 \(q_iF_i\le w_i\)、完整 \(\rho=\lVert\sqrt QG_0\sqrt Q\rVert_{\rm op}\le1\)、原 sourced-plus-vacuum 完整分量、一次 \(g_k\)/完整 \(T_0\)，以及共同实际输出中的 \(p_t^{-3}\)。率总和不假定有界。
+
+| 结果 | 已付内容 | 必须保留的限制 |
+| --- | --- | --- |
+| [BIP](work/joint-boundary-influence-gram-fee.md) | 联合 plus-pinned profile \(\Gamma(C)\le\rho\min\{r^2,2r\log2\}\)；\(\mathcal L(t)\le E_{\Pi_0}e^{(26t+4\rho t^2)(\Gamma_C+\Gamma_D)}\) | 包含 pins 的观察费用；一般原指数矩未付 |
+| [SCF](work/soft-cut-field-gram-fee.md) | 按实际跨边半场的 \(\mathscr E_C\)，给 \(\mathcal L(t)\le E_{\Pi_0}e^{3t(\mathscr E_C+\mathscr E_D)}\)；\(\mathscr E_C\le K_C\) | 无普遍 \(\mathscr E_C\le\Gamma(C)\) 结论；仍需支付原平均 |
+| [CWS](work/critical-curie-weiss-soft-fee-obstruction.md) | 临界 \(J=1/N,w=1,q=1/\chi_N\) 的真实原 Gram 好窗上，软费用每个固定 \(t>0\) 至少 \(p_*e^{6c_*tN^{1/6}}\to\infty\) | 同一模型的 actual \(\mathcal L_N\) 已由旧 OGM 统一控制；这是充分费用障碍 |
+
+SCF 的同一全正星族上，硬 profile 与线性耦合指数费在原 \(\Pi_0\) 下发散，而软费夹于 \(1\) 和 \(e^{72q_nt}\) 之间并在紧时间区间趋一。星图 actual \(\mathcal L\le1\) 仍归旧 GL；不由新费用趋一声称 actual \(\mathcal L\to1\)。
+
+CWS 的补域保持原耦合 \(1/N\) 和原率，不按剩余尺寸重新临界化。其软费用发散与旧 [OGM](work/off-diagonal-gram-mass-payment.md) 的
+\[
+ \mathcal L_N(t)\le
+ \exp\!\left[\frac3{16}\left(\log2-\frac12\right)\right],
+ \qquad0\le t\le1/16
+\]
+同时成立，未构成 actual joint-Gram 反例。
+
+闭环原件：[BIP 审票](work/joint-boundary-influence-gram-fee-review.md)／[作者接收](work/joint-boundary-influence-gram-fee-acceptance.md)；[SCF 审票](work/soft-cut-field-gram-fee-review.md)／[作者接收](work/soft-cut-field-gram-fee-acceptance.md)；[CWS 审票](work/critical-curie-weiss-soft-fee-obstruction-review.md)／[作者接收](work/critical-curie-weiss-soft-fee-obstruction-acceptance.md)。
+
+原三维的原 \(\Pi_0\) 费用、moving 第四张量、非高斯正振幅及 [完整题面](input/problem.md) 要求的所有实 Schwartz／全正网格／纯幂／共形极限仍 **OPEN**。Gaussian 只是当前所选探针，各 unit 地位平等，结论仍按实际假设、证明与来源判断。
 
 ## 第二十八批：原 Gram 指数矩、计数点对法则与切口费用
 
