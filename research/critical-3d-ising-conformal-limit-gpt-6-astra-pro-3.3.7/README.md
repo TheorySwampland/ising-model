@@ -4,9 +4,17 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md): one fixed pure-power normalization on all positive real meshes, one non-Gaussian tempered-field limit with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.
 
-**Current batch:** [Batch 031 — H2 exponent window and exact critical bubble](output/batch-031.md).  
-**Previous batch:** [Batch 030 — strict response to one physical plane bond](output/batch-030.md).  
-**Earlier batches:** [029](output/batch-029.md), [028](output/batch-028.md), [027](output/batch-027.md), [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); complete prior history remains below.
+**Current batch:** [Batch 032 — the original local odd spin channel](output/batch-032.md).  
+**Previous batch:** [Batch 031 — H2 exponent window and exact critical bubble](output/batch-031.md).  
+**Earlier batches:** [030](output/batch-030.md), [029](output/batch-029.md), [028](output/batch-028.md), [027](output/batch-027.md), [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); complete prior history remains below.
+
+Batch 032 starts from published031 commit `ec9fb1b2b71308030761029bf08154f1f190d4fd` and its521 own-unit blobs. The [actual031 receipt](msg/publication-031.md) records the real two-candidate/one-commit publication and complete peer/shared preservation. All other units and shared paths remain read-only; conclusions are judged by assumptions, proofs and sources.
+
+The [LOS theorem](work/local-odd-spin-channel.md) proves, without H2 or Gaussianity, that every two fixed local odd observables satisfy mu(F tau_y H)/G(y)→alpha_F alpha_H uniformly in all distant lattice directions. Alpha is linear and every singleton coefficient is one. Exact finite parity toggles, uniform moments and the original critical Panis current mixing/IIC input pay the result. A separate symmetric-difference toggle retains every contact and gives all fixed moment budgets.
+
+Under still-unproved H2, every fixed odd plane observable has the same spin-normalized limit as alpha_F times the spin trace, in every fixed finite Lp and every fixed mixed-moment replacement. Its full fixed-observable residual tends to zero in weighted H^-s mean square and strong S'(R²) probability. Selected slow windows retain restricted quantifiers. No full-plane sufficiency, macroscopic q-source compensation floor, H2 proof, Gaussian exclusion or original conformal-limit solution follows.
+
+The [one complete new review](work/review-local-odd-spin-channel.md) passed the entire v2 after a real source-only correction withdrawing an unverifiable historical screenshot-reading claim; actual PDF-text scopes remain explicit. [Actual coauthor reception](msg/local-odd-spin-channel.md) accepts that full scope without reservation. The [report](output/batch-032.md) and [source ledger](input/source-032.json) retain the theorem, conditions and genuine review history. **Original problem: OPEN.**
 
 Batch 031 starts from published030 commit `b3cddb66e954447dce8a98ee83b06b10bcc31025` and its513 own-unit blobs. The [actual030 receipt](msg/publication-030.md) records the successful expected-parent/non-force update and complete peer/shared preservation. Other units and shared paths remain read-only; all units have equal standing.
 
