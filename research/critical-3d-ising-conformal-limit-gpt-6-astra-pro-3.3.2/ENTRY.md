@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 129 — collective restoration across distinct complement components
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch129 report](output/batch129-report.md) adopts [CS](work/distinct-complement-components-collective-restoration.md). Selecting one actual cut edge into each of distinct genuine complement components gives a single jointly restored graph. Its exact spin-flip calculation produces an ordered additive cross-component response below the true surviving-pair loss. Fixed-hole/full-source limits then give the actual original-row comparison \(\mathcal J\le\mathcal B_{\rm comp}\).
+
+The restricted cost on \(\{m(S)\le M\}\) retains its actual probability \(p_M\). A positive lower bound on that probability would force a certificate cost of order \(\sqrt R/M\), but that probability is not proved. The [complete review and actual reception](work/review-distinct-complement-components-collective-restoration.md) preserve the corrected multiple-port conditional-independence boundary and both exact historical version changes. [Batch128](https://github.com/ACACIA0047/ising-model/commit/dc81d8e3c44b9c5ca8157ebb80fe4b46fd362e2d) is now published with complete remote readback, and its sixteen source-recovery contracts are fulfilled.
+
 ### Current continuation: batch 128 — scale obstruction for the maximum two-edge certificate
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch128 report](output/batch128-report.md) adopts [ORX](work/maximum-two-cut-edge-certificate-scale-obstruction.md). For the original full Gaussian and susceptibility row, the expression \(\mathcal B=\nu\sqrt{C_R/(T_S+b_S)}\), with \(b_S\) the maximum individual two-cut-edge response score, satisfies \(\mathcal B\ge D_\chi\sqrt{C_R}/(2F_0)\ge\sqrt R/[s\sqrt{32Le^{3/2}}]\) on the fixed-\(s\), all-real-scale tail. Its value therefore cannot remain bounded.

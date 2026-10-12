@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 128 — the largest individual two-edge score is insufficient
+## Latest research batch: 129 — a valid additive response across distinct complement components
+
+The [batch129 report](output/batch129-report.md) adopts the final reviewed [CS construction](work/distinct-complement-components-collective-restoration.md). One cut edge is restored into each of distinct true complement components while every internal coupling is retained. Evaluating this one graph preserves the S marginal and each block marginal, and gives an ordered cross-component response sum. Restoring the remaining cut couplings by GKS makes that sum a lower bound on the actual surviving-pair loss. Stabilization of the genuine component partition, full summable-source moments and the exact complete-current passage pay the original inverse-row comparison at fixed parameters.
+
+The result also identifies a conditional cost involving the actual mass of configurations with few complement components. It proves neither that mass nor an actual inverse-row lower bound. The final method boundary correctly preserves conditional independence of distinct blocks given S when multiple ports are present; the one-edge density and its marginal argument do not generally extend. The [full reception](work/review-distinct-complement-components-collective-restoration.md) retains the real scope correction and separate reviewer byte repair. Original small-loss tails, Binder and the full non-Gaussian conformal target remain open. [Batch128](https://github.com/ACACIA0047/ising-model/commit/dc81d8e3c44b9c5ca8157ebb80fe4b46fd362e2d) has complete remote readback.
+
+## Previous research batch: 128 — the largest individual two-edge score is insufficient
 
 The [batch128 report](output/batch128-report.md) adopts the completely reviewed [ORX proof](work/maximum-two-cut-edge-certificate-scale-obstruction.md). Positive-definite Fourier inversion gives the full Gaussian potential maximum. The fourth-order sign bounds each true-hole two-edge score by \(2F_0^2\), and the exact original one-visit identity gives \(E_QT_S\le2F_0^2\). Jensen then proves a lower bound of order \(\sqrt R\) for the defined maximum-score certificate, with \(D_\chi=\chi/\lambda_R\), the prescribed temperature and critical normalization retained. The susceptibility estimate \(D_\chi\ge1/s\) is justified by finite degree-six integration and the actual critical limiting argument.
 

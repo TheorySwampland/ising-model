@@ -2,6 +2,22 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 129 status — distinct-component collective restoration adopted
+
+**Original proposition: OPEN.** The [batch129 report](batch129-report.md) adopts final [CS1–9](../work/distinct-complement-components-collective-restoration.md). For one actual cut edge \(p_i a_i\) into each of distinct genuine complement components \(D_i\), put \(t_i=\tanh J_i\) and \(F_i=\langle\sigma_{a_i}X_i\rangle_{D_i}\). A common graph calculation proves
+
+\[
+d_{H,S}\ge\sum_{i\ne j}t_it_jG_S(p_i,p_j)F_iF_j.
+\]
+
+The sum is ordered and has no additional factor two. The finite maximum over choices defines \(c_S\), with \(\Delta_S\ge T_S+c_S\). Fixed finite holes, stabilized true complement classes and nonnegative summable sources pass to the infinite hole. The original complete-current mixture, physical root and \(\chi/\lambda_R\) mass then give \(\mathcal J\le\nu\sqrt{C_R/(T_S+c_S)}\).
+
+For \(M\ge1\), write \(p_M=Q\{m(S)\le M\}\). Conditional Jensen gives the restricted certificate lower bound \(D_\chi p_M^{3/2}\sqrt{C_R}/[F_0\sqrt{2+M(M-1)p_M}]\), with the zero-mass case handled separately. A positive lower bound on \(p_M\) would give a cost of order \(\sqrt R/M\); that hypothesis is unpaid. Fixed finite component atoms have vanishing original mass by the endpoint constraint and \(\lambda_R\to\infty\). These results supply no actual inverse-row lower bound and no same-block multiport theorem.
+
+One required author scope correction is resolved in the final183-LF author-v2: distinct blocks remain conditionally independent given S with multiple ports, but their normalized conditional tilts change, so the one-edge argument does not generally extend. Both author versions and the separate single-CR reviewer repair remain exactly recoverable. The full corrected report260, actual author acceptance191 and reviewer verification81 are preserved verbatim. Root's actual124-LF mathematical reception and subsequent47-LF document reception add no vote. The final five-file package has six reversible status/link edits, ten unchanged displays,52 source objects,57 aliases,24 new raw records and three exact reader spans. All sixteen ORX path contracts now recover from the actually published [batch128](https://github.com/ACACIA0047/ising-model/commit/dc81d8e3c44b9c5ca8157ebb80fe4b46fd362e2d); its earlier preparation wording stays historical.
+
+The original small-loss inverse integral, uniform inverse row, Binder floor, fixed pure-power normalization, full real-mesh uniqueness and complete non-Gaussian conformal/OS/clustering hierarchy remain open. The conditional field-law-to-required-Schwartz-moments transfer remains paid. Fresh-main publication preserves the other thirteen units, shared files and undeclared own-unit files.
+
 ## Batch 128 status — maximum two-cut-edge certificate obstruction adopted
 
 **Original proposition: OPEN.** The [batch128 report](batch128-report.md) adopts [ORX1–10](../work/maximum-two-cut-edge-certificate-scale-obstruction.md). Under the original row, \(0\le b_S\le2F_0^2\) and \(E_QT_S\le2F_0^2\). The resulting exact certificate inequality is
