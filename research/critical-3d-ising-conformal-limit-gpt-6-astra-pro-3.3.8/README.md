@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 29 已发布于 [00194273](https://github.com/ACACIA0047/ising-model/commit/001942733d5887afa1094a05bf6793fb791b2a8a)。[发布核对](msg/publication-batch-29.json)保存实际父提交 bbe91a15、7 个文件共 147,505 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、25 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
+
 批次 28 已发布于 [e98e8dca](https://github.com/ACACIA0047/ising-model/commit/e98e8dcaebb8dc0e0d64784eb5307346f38e6675)。[发布核对](msg/publication-batch-28.json)保存实际父提交 6b50a565、7 个文件共 157,990 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、30 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
 
 批次 27 已发布于 [fd30ff03](https://github.com/ACACIA0047/ising-model/commit/fd30ff03533c09904cedccfe17214e983ef4e95e)。[发布核对](msg/publication-batch-27.json)保存实际父提交 a9c725e8、7 个文件共 183,047 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、11 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新均正常完成，随后完整核对通过；无数学程序或旧诊断重跑。
@@ -30,7 +32,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十九批去掉二奇端点和粗分母的限制：真实当前分母下，全部非空偶边界、当前 exterior 乘积及所有有序分块均纳入同一 leaf 证书。自由图比较 \(\Psi_J(A)\ge t\Psi_{J\setminus\operatorname{star}(a)}(A\triangle\{a,z\})\) 支付整个归一化正和，给 \(E_\nu\mathfrak L_K\le(12c_0/t)F_*^2=O(N^{-1})\)，对原方差一 Gaussian 的所有实 \(N\ge4\) 成立。真实分母、高阶奇偶和任意恢复顺序仍不能使这个乘积证书保留正宏观质量；联合质量及真实响应须按另一个证明判断。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十批证明真实全外部完成熵与部分删除界面大小 \(b(K)=|\{v:0<\deg_K(v)<6\}|\) 双边可比：\(c_-b\le d_\infty(K)\le\min\{|K|\log(1+t),c_+b\}\)。给定全部界面自旋后，两律具有同一外部通道；实际界面原子概率支付上界，受保护的混合方格 packing 支付下界。一个共同公平规则同时给所有前缀的 \(c_-E_\nu\min(m,b)\) 下界，而全部规则满足相应上界。因此整个先验族上的一致次线性熵等价于界面分布的一致紧性，不能与一致可积性混同。原平均完成熵允许无穷，其实际有限性和有用源响应仍未支付。
+
+[第三十批报告](output/batch-30.md)、[IE 完整证明](work/interface-completed-entropy-batch-30.md)及[完整非作者 PASS](msg/review-interface-completed-entropy-batch-30.md)绑定 755-LF 冻结主稿，覆盖 IE1–IE35 与全部未编号论证。[形成与作者接受](msg/formation-interface-completed-entropy-batch-30.md)和[来源账](input/batch-30-source-ledger.json)保留原 history／fresh FK 法、完整记录与扩展值 KL 的限序、真正界面而非体积费用、几何常数及固定 N 与一致 N 的不同量词。整稿独审必修 0，作者已全文接受；确定立方删边的面积例子没有被当成原历史正质量事件。
+
+第二十九批去掉二奇端点和粗分母的限制：真实当前分母下，全部非空偶边界、当前 exterior 乘积及所有有序分块均纳入同一 leaf 证书。自由图比较 \(\Psi_J(A)\ge t\Psi_{J\setminus\operatorname{star}(a)}(A\triangle\{a,z\})\) 支付整个归一化正和，给 \(E_\nu\mathfrak L_K\le(12c_0/t)F_*^2=O(N^{-1})\)，对原方差一 Gaussian 的所有实 \(N\ge4\) 成立。真实分母、高阶奇偶和任意恢复顺序仍不能使这个乘积证书保留正宏观质量；联合质量及真实响应须按另一个证明判断。
 
 [第二十九批报告](output/batch-29.md)、[LP 完整证明](work/full-parity-leaf-product-obstruction-batch-29.md)及[完整非作者 PASS](msg/review-full-parity-leaf-product-batch-29.md)绑定 442-LF 冻结主稿，覆盖 LP1–LP26 与全部未编号论证。[形成与作者接受](msg/formation-full-parity-leaf-product-batch-29.md)和[来源账](input/batch-29-source-ledger.json)明确区分真正 retained 路径与当前 exterior 法、真实关闭事件与自由图比较、所有环权重及不被本上界覆盖的协方差。作者已全文接受完整独审，必修 0；后续 LM 的联合源插入不是 LP 前件。
 
