@@ -1,0 +1,162 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "016",
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "published_batch015_commit": "9921f2377e06a65dd0df670765f5842311d1b6fe",
+    "owned_tree": "95bac73bb20382a4ea7a5c1f29b7312cd32780ad",
+    "owned_existing_blobs": 349,
+    "recursive_response_truncated": false,
+    "reading_pin_is_not_future_publication_parent": true
+  },
+  "original_target": {
+    "source": "input/problem.md",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "scope": "exact original fixed c and Delta, all real meshes, common S-prime law and all Schwartz moments, non-Gaussian, complete OS including clustering, smooth separated kernels, normalized Riesz two-point and all finite-image Mobius/SCT"
+  },
+  "new_proof": {
+    "key": "FE",
+    "body": {
+      "path": "work/folded-boundary-exhaustion.md",
+      "bytes": 29642,
+      "lines": 381,
+      "git_blob": "472d046e9bea742c81ca75decdf775766e6328f4",
+      "sha256": "458cc6fae23cef8abe55f2e8b5390586b4c4e6ea866f09ae365980610d8f1d88"
+    },
+    "mathematical_contributors": [
+      "root",
+      "audit_geometry"
+    ],
+    "author": "audit_geometry",
+    "version": "credit v2; FE1-35 mathematics identical to v1",
+    "review": {
+      "path": "work/review-folded-boundary-exhaustion.md",
+      "bytes": 20177,
+      "lines": 204,
+      "git_blob": "0384c53cbac44f8f30c4db7947c8de780c244759",
+      "sha256": "39250b925739cce0918f8a40385263348c1a349a4b620cbea3e90e22669f8a82"
+    },
+    "independent_reviewer": "audit_response",
+    "review_verdict": "PASS; zero required mathematical changes",
+    "review_scope": "complete final v2 and unnumbered proofs; noncontributor, not a claimed blind review",
+    "acceptance": {
+      "path": "msg/folded-boundary-exhaustion.md",
+      "bytes": 8654,
+      "lines": 67,
+      "git_blob": "eaa9a286f3dddb47ee5180e76f09af4785bea3cb",
+      "sha256": "597fdffd6b0a30a932212df3a3a1d8d69ddd5b924dbc0d7978b838e6760ac0ea"
+    },
+    "acceptance_scope": "geometry actually read the full 204-LF review and accepted all limits; no second mathematical vote"
+  },
+  "source_audit": {
+    "path": "msg/folded-boundary-source-audit-016.md",
+    "bytes": 16522,
+    "lines": 152,
+    "git_blob": "4d344a579337cb5adaa53112b3fdbc9115409ea6",
+    "sha256": "e7663618e6f59c80200abd91e4a234b1a007f0554cc2e945783b608e0f4286a4"
+  },
+  "audit_limits": "Targeted source-scope check, not repository-wide or external priority certification. Source authors, reviewers and root retain separate actual reading scopes.",
+  "external_sources": [
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin; Vladas Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "version": "arXiv:1311.1937v3, 2014-06-29",
+      "used": "fixed-root plus-boundary magnetization tends to zero in the original three-dimensional critical nearest-neighbor model",
+      "read_scope": "root, geometry and response each opened primary PDF and read returned first-nine-page text, definitions and named Theorem1.2/Corollaries1.4-1.5; no new complete random-current proof review",
+      "not_imported": [
+        "magnetization decay rate",
+        "doubled random-domain uniqueness",
+        "power-law scaling limit"
+      ]
+    }
+  ],
+  "inherited_inputs": [
+    {
+      "path": "work/conditional-cumulant.md",
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "used": "finite physical folding with once-counted plane edges, base D-law FKG, conditional response and finite-history signs",
+      "read_scope": "authors inherited actual readings; reviewer reread full Sections1-5; no new complete old-proof vote"
+    },
+    {
+      "path": "work/disagreement-reveal.md",
+      "git_blob": "01372e4e49b8c54ce205ad510bd96064ff9000af",
+      "published_commit": "9921f2377e06a65dd0df670765f5842311d1b6fe",
+      "used": "complete residual decomposition, admissible adaptive/stopped scope, masks and finite conditional DLR",
+      "read_scope": "root/geometry contributors; response full independent batch015 review; scale fetched actual published complete file and verified matching identity after prior A/B 404 observations"
+    },
+    {
+      "path": "work/information-flow.md",
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "commit": "700a3b0d2a5d3a1fe6ccd3a6070c3fc36427ba13",
+      "credited_prior": "actual original-plane conditional product and original beta_c uniqueness on any deterministic induced graph with fixed complementary spins",
+      "read_scope": "scale full; geometry and response full Section2 including final extension paragraph; root reads their exact source records, not relabeled a new root original-file read"
+    },
+    {
+      "unit": "3.3.3",
+      "path": "work/reflection-plane-erasure-deletion-bound.md",
+      "git_blob": "3498b8ee86eee79952b88f864f65129b56d11132",
+      "commit": "1804f7e859f8b826ba9716b6400ff9e972ef1d8d",
+      "credited_prior": "full original-plane product, uniform fixed-target remote-boundary comparison and common-uniform finite coupling",
+      "read_scope": "scale, geometry, response full Section2 / PD7-11; no complete ancestry review"
+    },
+    {
+      "unit": "3.3.3",
+      "path": "work/full-plane-hilbert-reconstruction.md",
+      "git_blob": "a84a78414aac3d7feddc5125631ea4afad59d1ac",
+      "commit": "700a3b0d2a5d3a1fe6ccd3a6070c3fc36427ba13",
+      "credited_prior": "existing original plane theorem; its deterministic half-space D differs from random disagreement D",
+      "read_scope": "scale intro/Section1, Section5 IHR22-23a and sources; geometry complete Section5 and initial finite-replica algebra; response did not directly read IHR this batch"
+    }
+  ],
+  "primary_methods_credit": [
+    "classical finite ferromagnetic monotonicity",
+    "positive-field GKS in the q sector only",
+    "grand monotone heat-bath coupling",
+    "Gibbs-state plus/minus sandwich",
+    "conditional martingale convergence"
+  ],
+  "peer_refresh": {
+    "record": "msg/remote-update-016.md",
+    "commit": "9921f2377e06a65dd0df670765f5842311d1b6fe",
+    "scope": {
+      "audit_scale": "3.3.1/P66, 3.3.2/112-113 and 3.3.5/49: four reports and seven mathematical bodies read fully; not new proof certification",
+      "audit_geometry": "3.3.3 LTS full and 3.3.4 report plus IFM/RPC/QSR full; no new ancestry review",
+      "root": "3.3.8 reports21-24 and 3.3.9 report24 full, corresponding README new portions; no new full main-proof review"
+    }
+  },
+  "paid": [
+    "FE7 actual-domain averaged shell comparison",
+    "FE23 absolute bounded-local conditional-covariance remainder",
+    "rho-almost-every q Gibbs uniqueness at 2 beta_c",
+    "FE27 actual conditional sector product",
+    "FE29 complete nonnegative CC reveal equality",
+    "FE30-35 finite error and explicit growing-source cost"
+  ],
+  "not_paid": [
+    "agreement Gibbs uniqueness",
+    "absence of infinite disagreement site components",
+    "uniform conclusion for every deterministic D",
+    "quantitative magnetization rate or source-scale reveal radius",
+    "positive normalized macroscopic response",
+    "original full non-Gaussian conformal-limit proposition"
+  ],
+  "programs": {
+    "new_mathematical": 0,
+    "old_checker_reruns": 0,
+    "simulation": 0,
+    "CAS": 0,
+    "administrative": "uv document construction, text and exact-byte identity checks only"
+  },
+  "publication": {
+    "status": "not yet published at source freeze",
+    "only_owned_unit": true,
+    "preserve_old_non_readme_blobs": 348,
+    "preserve_readme_tail_from": "Batch 015 starts from remote main",
+    "expected_head_non_force": true,
+    "actual_result": "to be recorded after success, not prefilled"
+  }
+}
