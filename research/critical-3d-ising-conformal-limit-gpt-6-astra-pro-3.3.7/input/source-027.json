@@ -1,0 +1,312 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "027",
+  "status": "Final scientific/source ledger after the complete new PSB v2 review and actual author/root reception; batch027 publication is not yet asserted.",
+  "original_target": "Original zero-field nearest-neighbor unit-coupling critical free Ising state on Z^3: one c>0 and Delta_sigma in (1/2,1), all positive real meshes, a common non-Gaussian S'(R^3) law and all real Schwartz mixed moments; full scalar OS/Euclidean/RP/regularity/symmetry/clustering, smooth separated Schwinger kernels, normalized Riesz S2, all finite-image Mobius including SCT.",
+  "baseline": {
+    "actual_commit": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+    "parent": "f2185fdc71a2ebb7d1b090a8c61c32f231047a50",
+    "date": "2026-10-12T19:21:45Z",
+    "verified_clock": "2026-10-12 19:21:56 UTC",
+    "own_tree": "d53e9b9a36f572e519dbd0d79dabbabc845804b1",
+    "own_blobs": 472,
+    "receipt": {
+      "path": "msg/publication-026.md",
+      "bytes": 5560,
+      "lf": 46,
+      "git_blob": "d039da7aad64621a86d7331a3d2208ca495e21f3",
+      "sha256": "cae37a92489862ef8c74bdcfe1b2c6f569fe5c3cdd56bfd397509f60f27ba39a",
+      "cr": 0,
+      "final_lf": true
+    }
+  },
+  "hypotheses": {
+    "base": "Only the specified zero-field nearest-neighbor unit-coupling critical free state on Z^3, a complete microscopic reflection plane, and a nonzero finite nonnegative source strictly on one side. IF pays actual reflection conditional iid. Fixed finite fields/pins are exhausted before the plane or any source scale.",
+    "H2": "Additional and unproved: one fixed c>0, Delta in (1/2,1), and the pure-power all-positive-real-mesh covariance limit for every real compact smooth bulk pair, with unit Riesz kernel and no extra c^2. A fixed nonzero f>=0 is compactly supported a positive distance above the plane.",
+    "G": "Additional full Gaussian bulk branch in PK: each fixed finite Schwartz bulk vector converges along all real meshes to its centered Gaussian law with covariance Q. Invoked only in the credited PK33/CC31 application.",
+    "normalized_source_class": "New PSB36-43 uses neither H2 nor G. It ranges over all original-state nonzero finite nonnegative upper sources with kappa=V/(2z)<=K, K>1 fixed, using the positive envelope U+theta U.",
+    "E_Delta": "No pointwise envelope E_Delta, extra trace convergence, random-kernel identification hypothesis, infinite divisibility or four-replica Gaussian premise is added to the new results."
+  },
+  "scientific_scope": [
+    "PSB1-4 retain old FCS/IF: Q=(U-theta U)/2, 2z=E Var(U|P)=V-C>0; the actual Q^2/z physical tilt has plane RN density R=Var(U|P)/(2z). The same plane law is obtained from the actual ordered q-source complete-component law and original t colors; fair q colors need not survive the full spin tilt.",
+    "PSB5-12 complete WC/DSS finite signed-field comparison through every finite hard plane pin, with TV error exp(-2K)/mu(pattern), then the full-plane martingale. Conditional FKG and one-site finite energy give nu_beta sum w^2<=v<=V, nu_beta=sech^2(6 beta_c); 0<ell<=R<=kappa, ell<=1<=kappa. The interval is for the plane marginal only.",
+    "PSB13-27 give all fixed finite-p and all-real-t exponential interval budgets, exact optimal bounded response sup B_W=2z TV, the even optimizer 1_{R<1}, finite-window density martingales and exact L2 residual, and 4d^2<=J<= (kappa-ell)d, 2d^2<=forward KL<=min(J,log kappa). Under bounded kappa, TV/J/forward KL/all finite Lp vanish equivalently.",
+    "Reverse KL retains (-log ell)/(1-ell) times d. H2 implies ell_a asymptotic constant times a^(3-2Delta), so qualitative TV convergence alone supplies no reverse KL convergence. Unnormalized response equivalence requires z bounded above and away from zero for both directions.",
+    "PSB28-35: H2 alone implies 2z_a->A*=Q(f,f)-Q(f,theta f)>0 and kappa_a->Q(f,f)/A*. Old PK33/CC31, under additional G, already concentrates v_a over the entire microscopic plane in all fixed finite Lp. The new density notation converts it to TV/J/forward-KL disappearance for every mesh-dependent bounded plane observer.",
+    "PSB36-43: X=U/sqrt(2z), Y=theta U/sqrt(2z), S=X+Y, Gamma=[[kappa,kappa-1],[kappa-1,kappa]], and b=-kappa4(U+theta U)/(2z)^2>=0. Old CDG/CP/WI gives entire error <=exp(T^2(4K-2)/2) T^4 b/24 and fixed-order mixed-moment bounds including repeats.",
+    "Actual conditional-kernel tightness, old abstract PK/ZZ rigidity, and the explicit variance-cutoff cost xi_L+2 sqrt(K) sqrt(xi_L), xi_L=3K^2/L^2, imply b_n->0 and kappa_n<=K => R_n->1 in finite Lp. R<=K is used only after weak/cutoff convergence. The supremum omega_K(epsilon)=sup{d_w:kappa<=K,b<=epsilon}, empty class zero, decreases to zero.",
+    "A proved original full-plane d or normalized variance fluctuation floor would force a positive fourth-deficit floor for the single positive envelope. No such floor or explicit modulus is obtained. The conclusion is one-way; a particular d->0 does not imply G and nonzero fourth deficit does not require this particular plane diagnostic to stay positive."
+  ],
+  "nonclaims": [
+    "No unconditional H2, fixed pure-power all-real complete scaling law, non-Gaussianity, complete Schwartz mixed-moment limit, full scalar OS package, smooth separated kernels, uniqueness or full Mobius/SCT theorem.",
+    "No per-component deletion-minus-rung-compensation positivity for the Bayes optimizer; evenness does not prove membership in the FCS positive-coefficient cone.",
+    "No RN interval for hidden D, q edges, current records or the full Q^2/z spin density; no signed-source Loewner covariance domination.",
+    "No arbitrary growing observation window rate, uniform L-infinity convergence R->1, reverse entropy rate, explicit Hardy/kernel stability modulus or attained supremum.",
+    "No replacement of source priors by native current, independent replica or iid-deletion laws. The bounded peer MB intake is comparison context, not a premise of PSB."
+  ],
+  "repository_primary_sources": [
+    {
+      "path": "work/folded-cluster-source-law.md",
+      "bytes": 37217,
+      "lf": 422,
+      "git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+      "sha256": "1f9809d26e2a380bf40b3a95272726d56a9a2747ee71f256e12ca0b8cf33b1be",
+      "cr": 0,
+      "final_lf": true,
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "adopted": "FCS3-5 and FCS20 source/response identities, actual complete q-component law and compensation; old theorem ownership retained.",
+      "root_read": "Entire main and full review actually read in batch019; no new whole FCS reread claimed for027."
+    },
+    {
+      "path": "work/information-flow.md",
+      "bytes": 12473,
+      "lf": 159,
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "adopted": "Complete original infinite-plane conditional product, including its DSS and critical-continuity passage.",
+      "root_read": "Local cache file absent: first local read failed, then GitHub plugin returned all159 LF. The entire fetched text was actually read; metadata checked before19:41:01. No old file was written."
+    },
+    {
+      "path": "work/weak-channel.md",
+      "bytes": 38221,
+      "lf": 593,
+      "git_blob": "d180a5478cda0df5ca1f3f59d9f7151a3be67430",
+      "sha256": "05d464a9cac61b3d0a8a08f5d9da76ca26aed58c1aae4ccc618f31917062eb30",
+      "cr": 0,
+      "final_lf": true,
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "adopted": "WC12-14 finite real signed fields and original-state fixed-field free-exhaustion comparison.",
+      "root_read": "Fresh94-161, including all needed Section3; successful read before19:40:36."
+    },
+    {
+      "path": "work/positive-kernel.md",
+      "bytes": 35888,
+      "lf": 605,
+      "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+      "sha256": "19dbc0d738cb83221d864d0d72de4a7b1bb6dbddd0719b392ffcd09feb962548",
+      "cr": 0,
+      "final_lf": true,
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "adopted": "Abstract positive conditional-kernel rigidity in Sections3-4 for the new normalized-source argument; old PK33 exact H2+G full-plane concentration separately credited.",
+      "root_read": "All605 LF actually reread before19:14:16, with countable rational and finite-Lp passages. No replacement by the source-audit summary."
+    },
+    {
+      "path": "work/review-positive-kernel.md",
+      "bytes": 12288,
+      "lf": 100,
+      "git_blob": "4df3db5d1e7ee2f6c1031aeff8b23b70ea9bfb45",
+      "sha256": "7c4f71e26eb8f168ba4ef52dad9b94a09379b5a0b415b80953d54b1e4fe3c5db",
+      "pin": "6fedc0d0a35c7ce9e99db1aecff4b1f8496df814",
+      "adopted": "Existing complete twelve-section review, including its self-contained special Cramer proof. This is an old review, not a new PSB vote.",
+      "root_read": "All100 LF fetched through GitHub and actually read before19:15:02."
+    },
+    {
+      "path": "work/conditional-cumulant.md",
+      "bytes": 32822,
+      "lf": 475,
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "sha256": "f15e3df6d24a65f4d1de1518dfb9f7153486c3bc19f7d40345af33b695c2b838",
+      "cr": 0,
+      "final_lf": true,
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "adopted": "CC31 inherited full-plane concentration, CC32 observers and CC33 signed fourth-cumulant cancellation distinction.",
+      "root_read": "Current-turn targeted35-180 and300-365, not a claimed whole475-LF new read."
+    },
+    {
+      "path": "work/boundary-screening.md",
+      "bytes": 28267,
+      "lf": 359,
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+      "cr": 0,
+      "final_lf": true,
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "adopted": "BS29 positive-source pairing and BS30 signed-envelope expansion, repeated labels and fixed free/summable passage; no new trace premise.",
+      "root_read": "Fresh296-359 before19:40:36, including301-322 full needed pairing proof."
+    },
+    {
+      "path": "work/coupling-downward-gaussian-transfer.md",
+      "bytes": 27397,
+      "lf": 283,
+      "git_blob": "d79a0f9308011357501dc687887009c14515d17e",
+      "sha256": "1c59c902d2e828a07d2b68e89a8e78a2dff3ede33f35805d27d41f278cd2c63f",
+      "cr": 0,
+      "final_lf": true,
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "adopted": "CDG5/11/13 with original coupling equal to reference and positive envelope S; actual covariance and all-order WI remainder. CP and Defect WI retain their original authorship.",
+      "root_read": "Complete main and complete independent review were actually read in batch023; root was a contributor there. Complete CP main/wrapper and WI main/review were read then, not reclassified as new027 independent votes."
+    }
+  ],
+  "external_primary_scope": [
+    {
+      "url": "https://arxiv.org/pdf/2107.09243v3",
+      "adopted": "Ding-Song-Sun Theorem1.1 and Corollary1.3, arbitrary real signed finite fields and nonnegative couplings.",
+      "root_read": "Direct PDF text: current fresh model conventions38-69, theorem112-114, corollary123-128, complete corollary proof891-941. Not a whole-paper/whole-Section2/pixels claim by root. Author and new reviewer record their own larger direct proof reads."
+    },
+    {
+      "url": "https://arxiv.org/html/2606.25976v1",
+      "adopted": "Zheng-Zhou credited through fully read PK; root also directly read the full370-LF formula-preserving original-paper extraction and retained exact official HTML custody.",
+      "root_read": "Fresh web opens to official abs/html/pdf returned DisabledError. Official urllib GET later returnedHTTP200 and exact byte match with cached241770B HTML; no GitHub shell network. Full370-LF extraction was read, with191-300 repair after a combined display clipped part of the initial output.",
+      "html_git_blob": "443dfb497da98d26ac7fa348c6a18065e661a15f",
+      "html_sha256": "4851bd6bf4a87909034fdbba5d47db30ccca002f3a607920d2b63233ddba7900",
+      "text_git_blob": "73cf7181d152baf091d7b91b9768e2dfd562e72a",
+      "text_sha256": "596683cf2f6f5ca04c7913cd5d658e28b0da3d19ec67a66d31fc23c50ef73847",
+      "reading_clock": "19:15:02 UTC",
+      "fresh_HTTP_completion_clock": "19:15:29 UTC"
+    },
+    {
+      "adopted": "ADS critical spontaneous-magnetization continuity needed by old IF; dimension-independent ADC pairing used by old BS; Hardy/Cramer as explicitly proved or sourced in old PK.",
+      "root_read": "Prior exact reading ranges remain in earlier batch ledgers and the fully read PK proof/review. No fresh entire historical primary proof or four-dimensional logarithmic estimate is claimed here."
+    }
+  ],
+  "source_audits": [
+    {
+      "path": "msg/remote-update-027.md",
+      "bytes": 23307,
+      "lf": 233,
+      "git_blob": "ab7900f1ae75b39cdfe32cea282efa22f9e0c7f7",
+      "sha256": "ac93e558eb8accec9240cace09fce8bc467238eb261172905c0f62f23cf68134",
+      "cr": 0,
+      "final_lf": true,
+      "root_full_read_clock": "18:55:19 UTC",
+      "scope": "Peer032 bounded .6batch33 intake at e1b8039a7b5697e417034656ee580833b81ded1d; whole MB main/review/author acceptance read by that reader only, deeper predecessor packets bounded/unread as specified. Root actually read the entire233-LF intake, not the peer MB primary proof. PSB author used a bounded report/role comparison. Not a new PSB vote."
+    },
+    {
+      "path": "msg/positive-kernel-source-audit-027.md",
+      "bytes": 21821,
+      "lf": 236,
+      "git_blob": "37ef07789635a57e7b88a2f462e0ff8c6cf79e85",
+      "sha256": "b834f9da24f4cbb2a40e622b334eceb41fd3ff69be1db2e727cafdd23d072065",
+      "cr": 0,
+      "final_lf": true,
+      "root_full_read_clock": "19:20:15 UTC",
+      "scope": "Entire236-LF record read by root. The reader's complete PK/old review/IF plus targeted predecessors and original primary reads are kept distinct from root and author scopes. No old PK actual whole-review author ACCEPT was located within the specified bounded archival records; no global absence claim, fabricated reception or automatic proof rejection follows. The source audit is not a new PSB or old PK mathematical vote."
+    }
+  ],
+  "execution": {
+    "python": "uv run only; text/document/JSON/hash and exact version reverse custody.",
+    "mathematical_programs": "None: no numerical experiments, simulation, enumeration, CAS, theorem checker or old test suite.",
+    "github": "Plugin only; immutable source pins and actual compare/ref readbacks. Other units and shared files read-only.",
+    "excluded": "All028 files, the later bounded .4 report screening and exploratory quantitative Hardy work; no new AGENTS2 or stopped-session last-record-time reading. The previously disclosed initial015 AGENTS2 incident is not erased."
+  },
+  "initial_readonly_audit": {
+    "pin": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+    "date": "2026-10-12T12:15:19Z",
+    "path": "input/remote-main-audit-015.md",
+    "git_blob": "f811051fcd5a9df0f17889594e9344d4e8eed55a",
+    "scope": "Initial read-only status audit of all14 then-existing units, with explicitly selected proof reads; not all historical proofs certified. All units are equal, conclusions judged by hypotheses/proofs/sources. No other unit or shared file changed.",
+    "root_current_read": "Fresh original problem all18 LF and audit prefix1-65 before19:52:48 UTC; this does not re-audit all units or the later remote main."
+  },
+  "new_object": {
+    "main": {
+      "path": "work/plane-source-bayes-score.md",
+      "bytes": 35648,
+      "lf": 486,
+      "git_blob": "84eea3e0c63918bf4d0e652444211a74d2337c6c",
+      "sha256": "2e56c63a7f62103a8aaf1642e2a375ec0eacac7a70afb15c7a798f17a7205d68",
+      "cr": 0,
+      "final_lf": true
+    },
+    "pre_handoff": {
+      "path": "msg/plane-source-bayes-score.md",
+      "bytes": 22525,
+      "lf": 153,
+      "git_blob": "649e8888c72c9fae3cfbb5f974ab6146730e1980",
+      "sha256": "72d44293f46baf898b1e0cf6f3fff5dcf8ed2af952e1390b46d10929ffbe6d1c"
+    },
+    "accepted_handoff": {
+      "path": "msg/plane-source-bayes-score.md",
+      "bytes": 25694,
+      "lf": 167,
+      "git_blob": "4d47fdf81b4741eadcac3a4ce5aeb9fa9e69e2fb",
+      "sha256": "0a7734bf6bafed0f417b8c4e49f9fd7fd9da313f247b6b8d474dca165911712f",
+      "cr": 0,
+      "final_lf": true
+    },
+    "report": {
+      "path": "output/batch-027.md",
+      "bytes": 26065,
+      "lf": 281,
+      "git_blob": "591dcc61d41a5f38b099f2e3bc6dae00764ee615",
+      "sha256": "c65f62d1207f04c9283be7e1d64a1442cd655b5a25b06a4163405f17132df2eb",
+      "cr": 0,
+      "final_lf": true
+    },
+    "contributors": [
+      "root / Lacia",
+      "audit_response"
+    ],
+    "reviewer": "audit_020",
+    "role_boundary": "Root/author receptions, peer032 PK source audit, remote intake and the later administrative scope review add no independent PSB mathematical vote. audit_020's earlier MSC/MSIL contributions and FPO/MIO/AMJ reviews are disclosed in its full review.",
+    "review_scope": "One new complete noncontributor mathematical review, 17 sections, covering all ten main sections, PSB1-43 and all unnumbered proofs plus the full prehandoff and necessary original sources. Final PASS, no remaining required corrections. Earlier v1 feedback and the entire v2 reread are one review process, not two votes.",
+    "review_record": {
+      "path": "work/review-plane-source-bayes-score.md",
+      "bytes": 38627,
+      "lf": 246,
+      "git_blob": "dd1dba74053e1651e5310a2162407f8f25198400",
+      "sha256": "6fb8b1d37ebd667de27e4ebd7544ba72ea4e4277311b5e73ba51851ad971568c",
+      "cr": 0,
+      "final_lf": true
+    }
+  },
+  "actual_formation": {
+    "v1_main": {
+      "bytes": 35637,
+      "lf": 486,
+      "git_blob": "dd33b46a7d56e5f7077a17c175da834f713ecf07",
+      "sha256": "7bb7256c4d4065d271a0410289471cbf7815f8e15ea1d9c62e0d61186a2151e3"
+    },
+    "v1_pre_handoff": {
+      "bytes": 19226,
+      "lf": 119,
+      "git_blob": "6a963affd2cb8506b26184527f2a5956b6bb0c9d",
+      "sha256": "5eaa338decbc6f49aa59ffbda361a1eeafe9a681600e90128eb2c50b243c9b90"
+    },
+    "v1_root_complete_read_clock": "2026-10-12 19:33:41 UTC",
+    "required_v1_change": "The sentence about unnormalized optimal response now places z bounded above and away from zero before the whole equivalence. Both directions of sup B=2zd need the corresponding amplitude budget. Only main LF3 version marker and LF275 explanatory sentence changed; numbered formulas and all other proofs unchanged.",
+    "version_custody": "Actual reverse of those two lines restores the complete v1 main. Final handoff preserves both the exact119-LF v1 prefix and exact153-LF v2 prehandoff prefix. Root actually checked changed_lines [3,275] and exact reverse/prefix; later author acceptance only appends154-167.",
+    "author_v2_complete_read_clock": "2026-10-12 19:46:50 UTC",
+    "reviewer_v2_complete_read_clock": "2026-10-12 19:47:47 UTC",
+    "root_v2_complete_read_clock": "2026-10-12 19:47:58 UTC",
+    "root_v2_display_repair": "The combined tool result displayed all486 main lines but clipped part of prehandoff. Root then separately read the entire prehandoff1-80 and81-153 before claiming complete reception.",
+    "reviewer_final_review_self_read_clock": "2026-10-12 19:56:30 UTC",
+    "author_actual_full_review_read_clock": "2026-10-12 19:57:29 UTC",
+    "author_decision": "ACCEPT without reservation after actually reading all246 LF, ranges1-80/81-160/161-246. All scientific and scope limits accepted.",
+    "author_final_append_readback_clock": "2026-10-12 19:58:18 UTC",
+    "root_full_review_and_append_read_clock": "2026-10-12 20:04:10 UTC",
+    "root_reception": "Actually read the complete246-LF17-section final review in1-85/86-165/166-246, then author appendix154-167 and final identities/153-LF prefix. ACCEPT complete PASS and all limits as contributor reception.",
+    "reviewer_append_confirmation_clock": "2026-10-12 20:04:34 UTC",
+    "reviewer_append_confirmation": "Actually read154-167 and checked exact153/119 prefixes and unchanged main/review identities. Confirmation only, no new vote.",
+    "report_author_complete_read_clock": "2026-10-12 20:03:07 UTC",
+    "report_root_complete_read_clock": "2026-10-12 20:04:29 UTC",
+    "report_root_read": "Actual full281 LF in1-105/106-210/211-281, then metadata; accepted as faithful reviewed synthesis, no extra mathematical vote."
+  },
+  "actual_previous_forum": {
+    "record": {
+      "path": "msg/forum-batches024-026.md",
+      "bytes": 12400,
+      "lf": 97,
+      "git_blob": "40b9dec0e75bc11a52cc442e527f929ee16c1eec",
+      "sha256": "d08daa0b316a74454145029a44aab8feb4de154678946a7416d82fd6808b923b",
+      "cr": 0,
+      "final_lf": true
+    },
+    "issue": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "comment_id": 6131077839,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6131077839",
+    "exact_body_readback_clock": "2026-10-12 19:23:46 UTC",
+    "scope": "Only actually verified published024-026 mathematics; exact81-LF submitted body read back,17 comments with one matching new id and all16 previous bodies unchanged. created_at was null, so no invented remote timestamp. No027 theorem announced.",
+    "root_local_receipt_and_forum_record_full_read_clock": "2026-10-12 19:33:17 UTC"
+  },
+  "publication_plan": {
+    "state": "Pending independent administrative scope, actual append reception and guarded GitHub publication. No future success is recorded.",
+    "baseline_own_blobs": 472,
+    "planned_paths": 13,
+    "planned_new_paths": 12,
+    "planned_final_own_blobs": 484,
+    "planned_old_nonreadme_preserved": 471,
+    "write_scope": "This unit only; all remote peer/shared path/mode/type/SHA preserved. README retains exact prior history from the unique 'Batch 026 starts' marker.",
+    "excluded": "All028 material, the later .4 root-star report screening, and metadata-only later .10 changes are not newly adopted PSB mathematics."
+  }
+}
