@@ -71,3 +71,12 @@ The [complete archive](batch35-source-bodies.json) retains unchanged UTF-8 bodie
 | three-terminal-native-refinement.md | [Open](https://github.com/ACACIA0047/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-three-terminal/three-terminal-native-refinement.md) | 9df21f703fee2e96de3ff4d696c64c76322138dd5fe78699bd358bf93018f5e9 |
 
 NW retains one required prose correction and its complete original v1 report; the separate v2 is accepted by the same continuing whole reviewer. Earlier source PASS labels and author receptions add no new review votes. The bounded peer intake is report-level only; AW guards and later GRM work are not B35 adopted proofs. Historical sandbox links remain literal, with their exact path aliases in the archive.
+
+## Complete archive pages
+
+The source archive is paged so every complete body can be retrieved through the GitHub plugin. The [index](batch35-source-bodies.json) maps all 338 unchanged objects to the following complete pages. The original single-container bytes remain at the initial B35 commit; this publication repair changes only packaging.
+
+* [Page 01](batch35-source-bodies-part01.json): 108 unchanged objects; SHA256 cb75e3be29d253b97373031b0db198eec95f789ff277d9ce9a256f4f2b0772e6.
+* [Page 02](batch35-source-bodies-part02.json): 109 unchanged objects; SHA256 13efea17d18c0f5c12b3f929f3d11a170203eb42dd5008fd178b557d5bd1a73c.
+* [Page 03](batch35-source-bodies-part03.json): 96 unchanged objects; SHA256 a36ac5b03b26c4faf215d48e480b98454e3161a9d51ec5069c8c14b292f8596f.
+* [Page 04](batch35-source-bodies-part04.json): 25 unchanged objects; SHA256 37fa81c2b112dc704cc0bdfb67d179961b59b0c0a1bf20cc3cca5666ad7b34c2.
