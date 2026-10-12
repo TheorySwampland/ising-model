@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 34 已发布于 [8bf5e2c6](https://github.com/ACACIA0047/ising-model/commit/8bf5e2c6f47bfe2047300fd19d7754fe9d7fb713)。[发布核对](msg/publication-batch-34.json)保存实际父提交 3d596fcf、9 个文件共 246,023 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；七个并发提交、113 个外部路径全部保留。本批接续保存这份发表后生成的回执。
+
 批次 33 已发布于 [b3cf5840](https://github.com/ACACIA0047/ising-model/commit/b3cf5840c4451cf56be5a3ac657eeb318d304360)。[发布核对](msg/publication-batch-33.json)保存实际父提交 ec5fbe1d、12 个文件共 229,752 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；六个并发提交、241 个外部路径全部保留。第一次文档检查在已冻结报告的有意空白处停止，明确核对这些 Markdown、TeX 与 EOF 格式后通过第二次检查；一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
 
 批次 32 已发布于 [da95b042](https://github.com/ACACIA0047/ising-model/commit/da95b0429269775d7b7aa3119791f7d595e0b2fa)。[发布核对](msg/publication-batch-32.json)保存实际父提交 d7b3d603、7 个文件共 157,557 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；这两批之间没有并发提交。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
@@ -42,7 +44,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十四批将完整正奇偶和合并为同一次真实全图 FK 样本中的“全图连接、保留图断开”事件，得到带完整保留双簇源质量的响应下界。另一方面，精确比较不接触删边端点的簇概率，给出整个方差损失的全图簇命中上界。原历史平均满足 \(E_\nu R_K\le E_\nu L_K\le\mathcal Q_w\le V\)，保留全部零查询、独立原 FK 法和完整空间势。对所有实 \(N\ge4\)，簇大小截断给 \(E_{\nu_N}R_{K_h}(w_N)\le7M/(c_{\rm eff}N)+\mathcal T_{w_N}(M)\)；正响应所要求的簇尾只是必要条件，尚不支付宏观正下界。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十五批证明原零查询历史的避开比较，并对独立普通 FK 簇平均，得到 \((\mathcal M_4+\mathcal W_4)/(3V)-d_w\le\mathcal J_w\le\mathcal Q_w\le V\)。原 Gaussian 的对角费用为 \(d_N=O(N^{-4/3})\)，但交会下界不能转写为外部响应下界。整个粗簇大小截断的优化上界证书趋于 1，说明该证书不能支付空间势的小量；这不推出 \(\mathcal Q_N\) 或真实响应趋于 1。标量 Gaussian 判据仍保留未付的空间势前提，完整原题继续开放。
+
+[第三十五批报告](output/batch-35.md)、[HI 完整证明](work/history-avoidance-cluster-budget-batch-35.md)及[完整非作者 PASS](msg/review-history-avoidance-cluster-budget-batch-35.md)绑定 508-LF 冻结主稿，覆盖 HI1–HI27 与全部未编号论证，必修 0。[交审形成](msg/formation-history-avoidance-cluster-budget-batch-35.md)、[会合形成](msg/formation-convergent-history-domain-after-batch-34.md)和[来源账](input/batch-35-source-ledger.json)保留实际作者范围；[共同作者完整接收与接续记录](msg/reception-history-avoidance-cluster-budget-batch-35-linear-response.md)记录 linear_response 的全文接受及临时发布接续。root 的运行连接中断，个人收审仍如实 pending；既有 report/ledger 的草案文字保留其形成时状态，没有代填 root 接受或原题闭合。
+
+第三十四批将完整正奇偶和合并为同一次真实全图 FK 样本中的“全图连接、保留图断开”事件，得到带完整保留双簇源质量的响应下界。另一方面，精确比较不接触删边端点的簇概率，给出整个方差损失的全图簇命中上界。原历史平均满足 \(E_\nu R_K\le E_\nu L_K\le\mathcal Q_w\le V\)，保留全部零查询、独立原 FK 法和完整空间势。对所有实 \(N\ge4\)，簇大小截断给 \(E_{\nu_N}R_{K_h}(w_N)\le7M/(c_{\rm eff}N)+\mathcal T_{w_N}(M)\)；正响应所要求的簇尾只是必要条件，尚不支付宏观正下界。
 
 [第三十四批报告](output/batch-34.md)、[FH 完整证明](work/full-fk-cluster-response-batch-34.md)及[完整非作者 PASS](msg/review-full-fk-cluster-response-batch-34.md)绑定 544-LF 冻结主稿，覆盖 FH1–FH32 与全部未编号论证。[形成与作者接受](msg/formation-full-fk-cluster-response-batch-34.md)和[来源账](input/batch-34-source-ledger.json)保留真正条件新边法、同一目标的各恢复阶段、避免簇的真实概率比较、七点零查询邻域以及无限限序。整稿独审必修 0，作者已全文接受。[完成簇探测探索](msg/exploration-completed-cluster-probes-after-batch-34.md)与[3.3.9 current/Gram 只读摄取](msg/peer-current-occupation-gram-intake-c3c95387.md)保存后续未独审推导及逐人读域，均不作为 FH 前件或新增审票。
 
