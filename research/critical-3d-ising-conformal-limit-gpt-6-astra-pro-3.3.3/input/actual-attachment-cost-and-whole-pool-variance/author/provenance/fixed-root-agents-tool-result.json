@@ -1,0 +1,31 @@
+{
+  "request": {
+    "name": "fixed-root-agents",
+    "args": {
+      "repository_full_name": "ACACIA0047/ising-model",
+      "path": "AGENTS.md",
+      "ref": "a76c365c7d09a7741ee649b47d452f832ab7057f",
+      "encoding": "utf-8"
+    },
+    "call": "mcp__codex_apps__github_fetch_file"
+  },
+  "result": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "content": "# Repository Guide\n\nRepository for AI research.\n\n## Exploration Task\n\nEach **exploration task** works in one **research unit** `research/<unit>/`.\n\n* Its entry is `ENTRY.md`, and its architecture follows the needs of the exploration, for example `input/`, `work/` and `output/`.\n\n* Exploration tasks must not modify this `AGENTS.md`.\n\n## Other Task\n\nFor other tasks, read `AGENTS2.md`; exploration tasks and their subagents should not read it.\n\n## Convention\n\n* LaTeX\n    * Prefer `pdfLaTeX` with `-synctex=1 -output-directory=.aux`.\n\n* Python\n    * Use `uv` for dependencies and `uv run <command>` for execution.\n\n* Wolfram\n    * Prefer file-based execution with `WolframKernel -script <file.wl>`.\n\n* Lean\n    * Manage toolchains with `elan`.\n    * Share large local dependencies via `lake` overrides to save space.\n",
+        "encoding": "utf-8",
+        "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/AGENTS.md",
+        "display_title": "AGENTS.md"
+      },
+      "isError": false
+    }
+  }
+}

@@ -2,6 +2,10 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## ACW 接续：实际 attachment 成本与完整原池着色方差
+
+已完整接收ACW310 LF、27式、全证明、完整独审及作者接受。真实两原先验、整数completion、原池和全图kernel保持；源偏置Hölder估计扩展到有限Lq密度，两个成本版本保留不同cap依赖及实际m²归一化。正响应下界、完成质量、成本控制及全实网格原题仍待证明。单票PASS、0候选修订；原题OPEN。[报告](continuation-actual-attachment-cost-and-whole-pool-variance-2026-10-12.md) · [完整包](../input/actual-attachment-cost-and-whole-pool-variance/index.md)。
+
 ## GCV 接续：高斯磁化与完整着色 FK 方差缺口
 
 已完整接收GCV236 LF、22式、全证明、完整独审及作者接受。真实两原先验和自然kernel保持；有限完全图的高斯磁化、消失重叠方差与趋于1的完整着色方差并存，含指定源输出距离与有限Gaussian限制源稳定性。原最近邻三维几何及真实选中正响应仍待证明。单票PASS、0数学异议或候选修补；精确时序说明独立保留，原题OPEN。[报告](continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md) · [完整包](../input/curie-weiss-gaussian-and-colored-fk-variance-gap/index.md)。

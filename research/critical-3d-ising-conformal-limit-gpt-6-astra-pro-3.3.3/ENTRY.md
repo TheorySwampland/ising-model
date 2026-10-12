@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**ACW 实际 attachment 成本与完整原池方差接续（2026-10-12）**：[报告](output/continuation-actual-attachment-cost-and-whole-pool-variance-2026-10-12.md) · [完整包](input/actual-attachment-cost-and-whole-pool-variance/index.md)。原完成密度的有限Lq估计与同原P池矩给出两种真实成本约束；同族正归一化响应与方差坍缩才迫使成本增长。完整非作者PASS、作者逐项接受、0数学修补；原题OPEN。
+
 **GCV 高斯磁化与完整着色 FK 方差缺口接续（2026-10-12）**：[报告](output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md) · [完整包](input/curie-weiss-gaussian-and-colored-fk-variance-gap/index.md)。真实有限 Curie–Weiss 族中磁化及全部固定阶矩趋于高斯、较小颜色方差消失而完整方差趋于1；排除一般铁磁图上的无额外几何比较。一份完整非作者PASS、作者接受、0数学修补；原题OPEN。
 
 **EIV 偶重叠方差与原四标记成本接续（2026-10-12）**：[报告](output/continuation-even-overlap-variance-and-original-four-mark-cost-2026-10-12.md) · [完整包](input/even-overlap-variance-and-original-four-mark-cost/index.md)。逆相关偶测试的精确协方差、完整原四标记成本的空间判据和同H族的衰减方差下界；一票完整非作者PASS、作者接受、0修补。原一致空间比率及真实选中正响应未支付，原题OPEN。

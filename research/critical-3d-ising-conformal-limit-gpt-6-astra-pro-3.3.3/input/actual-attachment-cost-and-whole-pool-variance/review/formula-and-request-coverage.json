@@ -1,0 +1,657 @@
+{
+  "kind": "Complete ACW-v1 analytic formula, unnumbered-prose and request coverage",
+  "actor": "/root/source_response_route",
+  "created_utc": "2026-10-12T09:31:43.183828+00:00",
+  "main_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/acw-review/received-author/actual-attachment-cost-and-whole-pool-variance.md",
+  "main_identity": {
+    "bytes": 26087,
+    "LF": 310,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "d473115c78a028e7922e7a6e0fa96a18fa5929082df3bd70a29efc7e43c44e3c",
+    "git_blob": "cd8a62fcce214b1eae8f87f5dade191779e21ec0"
+  },
+  "all_tagged_formulas": [
+    {
+      "tag": "ACW1",
+      "tag_LF": 17,
+      "complete_reviewed_context": [
+        11,
+        19
+      ],
+      "analytic_check": "Nonnegative source, V>0, original complete ordered prior and original Binder deficit; arbitrary positive comparison lambda in the finite theorem.",
+      "source_and_new_step": "WPV2",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW2",
+      "tag_LF": 31,
+      "complete_reviewed_context": [
+        25,
+        33
+      ],
+      "analytic_check": "Entire original coefficient with lambda V W_E; nonnegative pre-color j, actual m; fixed-source absolute bound W^3 j/(lambda V); zero pool quotient first.",
+      "source_and_new_step": "WPV5,31-32; new unbounded-j scope",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW3",
+      "tag_LF": 41,
+      "complete_reviewed_context": [
+        35,
+        43
+      ],
+      "analytic_check": "All complete augmented component masses and their pool intersections; isolates and zero-weight components kept; no raw/augmented component substitution.",
+      "source_and_new_step": "WPV6",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW4",
+      "tag_LF": 50,
+      "complete_reviewed_context": [
+        45,
+        58
+      ],
+      "analytic_check": "Hidden-output source bias only, full-field factorial moments, pointwise d/a_star/T4 bounds; target retained in selected factors.",
+      "source_and_new_step": "WPV12-14; CFK/BFV/CCS ancestry",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW5",
+      "tag_LF": 56,
+      "complete_reviewed_context": [
+        52,
+        58
+      ],
+      "analytic_check": "Independent base-replica fourth-sign identities give s=upsilon+delta, t=3upsilon/2+delta, s<=1 and s<=t<=3s/2.",
+      "source_and_new_step": "WPV15-16",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW6",
+      "tag_LF": 68,
+      "complete_reviewed_context": [
+        60,
+        70
+      ],
+      "analytic_check": "Four-sign expansion and same-q pair sum; possibly negative first term retained; absolute bound through sum a_C b_C <= sqrt(V a_star) W_E.",
+      "source_and_new_step": "WPV7-9 plus analytic extension to integrable j",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW7",
+      "tag_LF": 79,
+      "complete_reviewed_context": [
+        74,
+        80
+      ],
+      "analytic_check": "Finite q in (1,2], r>q conjugate, positive Holder gap; p>2 and same-P norms; no endpoint or parameter-uniformity claim.",
+      "source_and_new_step": "New ACW exponent selection",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW8",
+      "tag_LF": 88,
+      "complete_reviewed_context": [
+        81,
+        89
+      ],
+      "analytic_check": "n=ceil(p+1) handles fractional p; explicit A_p, Gamma_p and function with separate s=0 definition.",
+      "source_and_new_step": "New constants from old exponential cutoff method",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW9",
+      "tag_LF": 94,
+      "complete_reviewed_context": [
+        90,
+        96
+      ],
+      "analytic_check": "Three-factor same-law theorem, after source-biased moment estimates; actual finite graph norms do not imply family-uniform norms.",
+      "source_and_new_step": "New ACW theorem",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW10",
+      "tag_LF": 104,
+      "complete_reviewed_context": [
+        98,
+        106
+      ],
+      "analytic_check": "Nonnegative factorial series and binomial series at 1/2; rho^(p+1)<=1+rho^n; A_p=2+2^(n+1)n!.",
+      "source_and_new_step": "New fractional-p extension of WPV moment cutoff",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW11",
+      "tag_LF": 116,
+      "complete_reviewed_context": [
+        108,
+        118
+      ],
+      "analytic_check": "Extra source-bias rho preserved; low-rho d^2/T4 bounds use p-2>=0; high-rho integrands <=rho^(p+1); exponential remainder exact.",
+      "source_and_new_step": "New p-moment estimate",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW12",
+      "tag_LF": 125,
+      "complete_reviewed_context": [
+        120,
+        127
+      ],
+      "analytic_check": "Holder q,r,p on full extended P before marginalization; pre-color kernel extension preserves j/H norms; no conditional independence.",
+      "source_and_new_step": "New law-specific Holder application",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW13",
+      "tag_LF": 133,
+      "complete_reviewed_context": [
+        129,
+        135
+      ],
+      "analytic_check": "L=2 log(A_p/s), tail=s, t<=3s/2, factor-2 log envelope; zero s/density/pool handled without division and fixed p limit.",
+      "source_and_new_step": "New quantitative theorem closure",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW14",
+      "tag_LF": 146,
+      "complete_reviewed_context": [
+        139,
+        148
+      ],
+      "analytic_check": "Exact strict GRC records with j>=1, initial index zero, half-open real intervals; distinct upper/lower log-density quantifiers.",
+      "source_and_new_step": "GRC; OPRM28-30",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW15",
+      "tag_LF": 159,
+      "complete_reviewed_context": [
+        150,
+        161
+      ],
+      "analytic_check": "Original-P one-path root moment and original-mark likelihood moment on same E_eta; target inert only for unselected root norm; strict ceilings.",
+      "source_and_new_step": "OPRM31, GRC11 and PRT4",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW16",
+      "tag_LF": 170,
+      "complete_reviewed_context": [
+        163,
+        172
+      ],
+      "analytic_check": "Actual p_D=tanh^2 beta_c padding on unselected H_par, T subset K_a; Jensen for fixed r before selection; norm factor p_D^-1.",
+      "source_and_new_step": "PPD3-4; RGT4-5; PRT9",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW17",
+      "tag_LF": 182,
+      "complete_reviewed_context": [
+        176,
+        184
+      ],
+      "analytic_check": "Original supported positive loss, k<nu, one allocation m_k, hit score, admitted finite cap and zero-before-division conventions.",
+      "source_and_new_step": "ICT23; adopted AD2/AGO",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW18",
+      "tag_LF": 189,
+      "complete_reviewed_context": [
+        184,
+        191
+      ],
+      "analytic_check": "Actual j_F and Y_f under same completed P; deterministic f dominates F^2; genuine finite kappa and mass; future-dependent masks remain pre-color.",
+      "source_and_new_step": "ICT24",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW19",
+      "tag_LF": 198,
+      "complete_reviewed_context": [
+        193,
+        200
+      ],
+      "analytic_check": "Weighted Cauchy min(xi,Lambda)Y_f; Holder with ell+1 and (ell+1)/ell; low-q and L2 cap branches; no infinite cap.",
+      "source_and_new_step": "ICT25-27 and stated AD2 L2 input",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW20",
+      "tag_LF": 208,
+      "complete_reviewed_context": [
+        202,
+        210
+      ],
+      "analytic_check": "Nonempty strict ell/r windows equivalent to (3-eta)^2<3eta and eta>eta_c within allowed range; constants fixed before R.",
+      "source_and_new_step": "PRT5-7 plus ACW Holder exponent",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW21",
+      "tag_LF": 218,
+      "complete_reviewed_context": [
+        210,
+        220
+      ],
+      "analytic_check": "Same-family low-q norm and pool norm; exact likelihood power 1/(2ell), no explicit cap factor but actual finite-cap density and cap-dependent kappa remain.",
+      "source_and_new_step": "ACW9+16+19, old paid source inputs",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW22",
+      "tag_LF": 230,
+      "complete_reviewed_context": [
+        222,
+        232
+      ],
+      "analytic_check": "q=2 branch requires r>2 and yields p2=2r/(r-2); real sqrt(Lambda kappa) retained and no dominance claim for arbitrary families.",
+      "source_and_new_step": "ACW9+16+19",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW23",
+      "tag_LF": 242,
+      "complete_reviewed_context": [
+        236,
+        244
+      ],
+      "analytic_check": "Hand-checked eta=13/10, ell=3/2, r=8, density 1/51 and 2/17, root ceiling 17/2, likelihood 30/17, fixed n=93, p=24 and p2=8/3.",
+      "source_and_new_step": "PRT fixed family; ACW21-22",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW24",
+      "tag_LF": 252,
+      "complete_reviewed_context": [
+        244,
+        253
+      ],
+      "analytic_check": "Apply exact factor-2 envelope to both branches; powers 1/24,23/24 and 3/8,5/8, real cap and kappa retained.",
+      "source_and_new_step": "ACW13+23",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW25",
+      "tag_LF": 263,
+      "complete_reviewed_context": [
+        254,
+        265
+      ],
+      "analytic_check": "For m>0,s>0 invert both squared bounds to maximum of reciprocal costs; actual m^2 and Lambda^-1; divergence needs positive liminf response ratio.",
+      "source_and_new_step": "New normalized necessary cost",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW26",
+      "tag_LF": 272,
+      "complete_reviewed_context": [
+        267,
+        276
+      ],
+      "analytic_check": "Each separate balance is sufficient, not equivalent or claimed paid; normalized version includes m^-2; kappa<=C lambda insufficient alone; all zero cases.",
+      "source_and_new_step": "New sufficient vanishing balances",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "tag": "ACW27",
+      "tag_LF": 286,
+      "complete_reviewed_context": [
+        280,
+        288
+      ],
+      "analytic_check": "Unchanged Gaussian profile and unit-noise coefficients; conditional independent normal noises; alpha J identity and fixed-source integrability for unbounded j.",
+      "source_and_new_step": "WPV31-32, PPD statistic; ACW density extension",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    }
+  ],
+  "all_main_prose": [
+    {
+      "range": [
+        1,
+        8
+      ],
+      "complete_unnumbered_scope": "Opening, role independence, motivation, bounded new contribution and nonconclusions.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        9,
+        23
+      ],
+      "complete_unnumbered_scope": "Finite setup, original priors, real residual sources and complete kernel.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        24,
+        43
+      ],
+      "complete_unnumbered_scope": "Pre-color density, signed integrability, original quotient and all-component definitions.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        44,
+        70
+      ],
+      "complete_unnumbered_scope": "Full-field source bias, s/t identities, exact four-sign proof and original-j extension.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        71,
+        97
+      ],
+      "complete_unnumbered_scope": "General finite-exponent theorem, constants, actual norm scope.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        98,
+        106
+      ],
+      "complete_unnumbered_scope": "Complete factorial-series and noninteger-power proof.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        107,
+        118
+      ],
+      "complete_unnumbered_scope": "Complete low/high-rho source-biased proof.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        119,
+        127
+      ],
+      "complete_unnumbered_scope": "Same-law Holder argument and absence of independence.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        128,
+        135
+      ],
+      "complete_unnumbered_scope": "Cutoff optimization, all zero cases, log envelope and fixed-parameter limits.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        136,
+        161
+      ],
+      "complete_unnumbered_scope": "Critical Gaussian profile, strict record family and both real source norm contracts.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        162,
+        172
+      ],
+      "complete_unnumbered_scope": "Genuine parity padding and conditional Jensen before selection.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        173,
+        191
+      ],
+      "complete_unnumbered_scope": "Actual finite-cap loss, allocation, heavy/ordinary completion and true masks/cost.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        192,
+        200
+      ],
+      "complete_unnumbered_scope": "Weighted Cauchy, Holder norm arithmetic and no cap-limit construction.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        201,
+        220
+      ],
+      "complete_unnumbered_scope": "Low-q parameter window and first actual-cost theorem.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        221,
+        232
+      ],
+      "complete_unnumbered_scope": "Cap-retaining L2 theorem and comparison boundary.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        233,
+        253
+      ],
+      "complete_unnumbered_scope": "Completely fixed example and both explicit powers/constants.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        254,
+        276
+      ],
+      "complete_unnumbered_scope": "Normalized necessary costs, liminf, sufficient balances and all zero branches.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        277,
+        290
+      ],
+      "complete_unnumbered_scope": "Original Gaussian unit-noise statistic, intensity and prediction-direction boundary.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        291,
+        296
+      ],
+      "complete_unnumbered_scope": "Complete critical, source, actual-law and real-scale order; original problem OPEN.",
+      "verdict": "PASS within scope"
+    },
+    {
+      "range": [
+        297,
+        310
+      ],
+      "complete_unnumbered_scope": "All direct citations, actual authorship/read domains and bounded novelty/execution claims.",
+      "verdict": "PASS within scope"
+    }
+  ],
+  "complete_request_groups": [
+    {
+      "group": 1,
+      "request_LF": 5,
+      "complete_original_request": "1. **Full object and formation.** Verify the actual frozen bytes, all 27 formula tags and all prose. Preserve my prior WPV nonauthor role versus present ACW sole authorship, parent root's bounded coordination/overlap contact, and each peer source's own author/reviewer history. Do not inherit any source-reading identity or deep metadata check.",
+      "reviewed_formula_tags": [
+        "ACW1",
+        "ACW27"
+      ],
+      "disposition_and_scope": "Report sections 1-2 and 9; all 34 direct objects and formation scope.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 2,
+      "request_LF": 6,
+      "complete_original_request": "2. **Original probability and completion.** Check both unchanged ordered π priors, all coincident physical marks, two actual integer sources, proper-prefix second residual source, heavy/ordinary completion and the exact original pool E. No new stop, source re-pairing, fresh deletion kernel or selected resampling is permitted.",
+      "reviewed_formula_tags": [
+        "ACW1",
+        "ACW2",
+        "ACW3",
+        "ACW16",
+        "ACW17"
+      ],
+      "disposition_and_scope": "Report sections 3,6-7; original priors, sources and completion.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 3,
+      "request_LF": 7,
+      "complete_original_request": "3. **Full physical coefficient.** Check ACW2–6 with every pre-color argument fixed, the true augmentation coins and physical first-spin signs, all augmented components and possible negative conditional F. Verify the complete coefficient has denominator λVW_E, and that the extension to an unbounded nonnegative pre-color j has a valid signed-integral majorant.",
+      "reviewed_formula_tags": [
+        "ACW2",
+        "ACW3",
+        "ACW6"
+      ],
+      "disposition_and_scope": "Report section 3; exact full coefficient and signed majorant.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 4,
+      "request_LF": 8,
+      "complete_original_request": "4. **Source bias and full-field budget.** Independently check exactly where P̄_(q,Ω)=ρB is used, that it is not a full-current Radon–Nikodym law, and that targets stay inside jH. Check the adopted full-field factorial budget and s/t identities, including s≤1, t≤3s/2 and a_*²≤T₄≤ρ².",
+      "reviewed_formula_tags": [
+        "ACW4",
+        "ACW5",
+        "ACW10",
+        "ACW11"
+      ],
+      "disposition_and_scope": "Report section 4; full field, source bias and identities.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 5,
+      "request_LF": 9,
+      "complete_original_request": "5. **General Lq theorem.** Check every exponent in ACW7, all noninteger-p steps and the integer ceiling in A_p, both factorial series, the low/high ρ split with the extra source-bias ρ, the L choice, Γ_p, Ψ_p, its factor-2 logarithmic envelope and all zero cases. An endpoint or different norm range must not be silently substituted.",
+      "reviewed_formula_tags": [
+        "ACW7",
+        "ACW8",
+        "ACW9",
+        "ACW10",
+        "ACW11",
+        "ACW12",
+        "ACW13"
+      ],
+      "disposition_and_scope": "Report section 5; every constant, exponent and zero branch.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 6,
+      "request_LF": 10,
+      "complete_original_request": "6. **Same measure and unbounded density.** Check the three-factor Hölder chain before any marginal integration, the unchanged pre-color norms after appending the kernel, absence of j/H independence, and the distinction between analytic truncation j∧n and a new cap-limited process. Check fixed-source signed limits separately from uniform scale bounds.",
+      "reviewed_formula_tags": [
+        "ACW2",
+        "ACW6",
+        "ACW7",
+        "ACW12",
+        "ACW16",
+        "ACW19"
+      ],
+      "disposition_and_scope": "Report sections 3,5-7; actual original norms and conditioning order.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 7,
+      "request_LF": 11,
+      "complete_original_request": "7. **Actual root moments and scale family.** Check the exact GRC record selector and lower/upper logarithmic densities, original-P OPRM one-path normalization, all source coincidences and Gaussian tails, and the strict η/ℓ/r windows. Verify the same E_η supplies both norms; no prescribed collapse-family intersection or all-real norm outside it is assumed.",
+      "reviewed_formula_tags": [
+        "ACW14",
+        "ACW15",
+        "ACW20",
+        "ACW23"
+      ],
+      "disposition_and_scope": "Report section 6-7; exact family and strict moment windows.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 8,
+      "request_LF": 12,
+      "complete_original_request": "8. **Genuine pool transfer.** Check H_par=σ(β̄,x,y), its exact original fields, T⊂K_a, actual p_D and the r-th conditional Jensen step before selection. The integer answers and j must not be added to that conditional law. Review whether the actual attachment completion and pool meet these same original contracts.",
+      "reviewed_formula_tags": [
+        "ACW16",
+        "ACW17",
+        "ACW18"
+      ],
+      "disposition_and_scope": "Report section 6; actual padding, original integer law and matching completion.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 9,
+      "request_LF": 13,
+      "complete_original_request": "9. **Two true cost versions.** Check ICT's actual h⁺, single allocation factor, hit score, supported zero convention, original k<ν and pre-color F_k with deterministic f_R. Verify j_F²≤min(ξ,Λ)Y_f and both norm bounds. The low-q version still has an admitted finite cap and true κ_f; the q=2 version retains √Λ and requires r>2. No uniform cost or infinite-cap existence is supplied.",
+      "reviewed_formula_tags": [
+        "ACW17",
+        "ACW18",
+        "ACW19",
+        "ACW20",
+        "ACW21",
+        "ACW22"
+      ],
+      "disposition_and_scope": "Report section 7; both real finite-cap costs.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    },
+    {
+      "group": 10,
+      "request_LF": 14,
+      "complete_original_request": "10. **Consequences and physical scope.** Check all fixed η=13/10, ℓ=3/2, r=8 constants, p=24 and p₂=8/3, the exact max of necessary costs, actual m and m², explicit liminf coefficient floor for divergence, and merely sufficient vanishing balances. Check the original Gaussian statistic and α factor, complete critical/source/real-R order, no reciprocal-pool gap, and no reversed optimal-prediction or positive-response conclusion.",
+      "reviewed_formula_tags": [
+        "ACW23",
+        "ACW24",
+        "ACW25",
+        "ACW26",
+        "ACW27"
+      ],
+      "disposition_and_scope": "Report sections 7-8; mass/scale/intensity and full limit boundaries.",
+      "verdict": "PASS within scope",
+      "required_revision": null
+    }
+  ],
+  "formula_count": 27,
+  "prose_group_count": 20,
+  "request_count": 10,
+  "all_main_LF_covered": 310,
+  "text_indexing_only": "No formula value or exponent was evaluated by this metadata script.",
+  "current_verdict": "PASS within stated scope",
+  "required_revisions": 0,
+  "original_problem": "OPEN"
+}
