@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 125 — original occupation moments and a matching-certificate window
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch125 report](output/batch125-report.md) adopts the completely reviewed [OT manuscript](work/original-occupation-moments-and-matching-certificate-window.md). Under the unchanged original susceptibility endpoint probability \(Q\), the full sourced-plus-vacuum component satisfies \(E_QN=\chi\) and \(E_QN^2\le2\chi^2-\chi\sum_xG(0,x)^2\). Its actual finite-volume moments pass by summable label bounds. The full Gaussian touch satisfies \(E_QT\le2F_0^2\), giving original mass at least \(D_\chi/16\) to the stated large-component, low-touch window.
+
+This pays MD33's event-mass premise for one explicit threshold choice. The touch upper certificate diverges unconditionally, and the matching upper certificate has a conditional divergence bound. The actual order stays \(J\le J_{\rm match}\le J_{\rm touch}\); these certificate lower bounds do not lower-bound or upper-control the true inverse loss. The [complete review and actual author reception](work/review-original-occupation-moments-and-matching-certificate-window.md) retain every original role and source boundary. [Batch124](https://github.com/ACACIA0047/ising-model/commit/d7aad22846483ec9fbb38654e55f32421440c4bb) is published with complete body readback. Only this unit's declared files are changed.
+
 ### Current continuation: batch 124 — exact lost-variance spectrum and fourth-defect retention
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch124 report](output/batch124-report.md) adopts the complete reviewed [CK theorem](work/clock-spectrum-and-square-root-defect-deletion-bound.md). Genuine ordered ferromagnetic models admit a positive clock comparison measure of exact mass \(\Delta=V_1-V_0\). Its two complementary kernels represent the normalized Laplace gap and the Gaussian-deficit gap. Along an actual ordered coupling/source path, \(\sqrt{K_1}-\sqrt{K_0}\le\sqrt{3\pi}\,\Delta\).

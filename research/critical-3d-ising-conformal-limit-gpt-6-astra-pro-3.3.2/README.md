@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 124 — a positive spectral comparison for actual Ising deletions
+## Latest research batch: 125 — actual occupation moments in the original current row
+
+The [batch125 report](output/batch125-report.md) adopts [OT](work/original-occupation-moments-and-matching-certificate-window.md) after full independent review, actual sole-author acceptance and the reviewer's actual reception verification. All repeated marked labels, positive even current counts, the physical root, the original endpoint mass \(\chi/\lambda\), and the full Gaussian are retained. The one/two-visit identities preserve the vacuum subtraction and pay actual first and second occupation moments, including their finite-volume limit. A joint event of original mass at least \(D_\chi/16\) has \(N\ge\chi/2\) and the stated small touch cost, so the earlier matching-dilution comparison now has one proved event window.
+
+The degree-six finite susceptibility argument gives \(D_\chi\ge1/s\). Together with the Gaussian source bounds this proves divergence of the touch upper certificate. Matching-certificate divergence additionally requires \(W/(\lambda\chi^{2/3})\to0\), with sufficient condition \(\lambda/R^{9/5}\to\infty\); these scale inputs remain unproved. The actual inverse loss, positive Binder floor, fixed pure-power normalization and unique non-Gaussian conformal/OS/clustering/Mobius limit remain open. The [full review and reception](work/review-original-occupation-moments-and-matching-certificate-window.md) preserve the source credits and exact accepted bodies. [Batch124](https://github.com/ACACIA0047/ising-model/commit/d7aad22846483ec9fbb38654e55f32421440c4bb) has complete remote readback.
+
+## Previous research batch: 124 — a positive spectral comparison for actual Ising deletions
 
 The [batch124 report](output/batch124-report.md) adopts [CK](work/clock-spectrum-and-square-root-defect-deletion-bound.md) after full independent review, actual author acceptance, reviewer verification and root reception. The positive measure \((4/\pi)\log(\Phi_1/\Phi_0)\,dv/v^3\) has exact lost-variance mass. It gives the ordered estimate \(K_1-K_0\le\sqrt{12\pi}\sqrt{K_1}\Delta\) and, by actual path integration, \(\sqrt{K_1}-\sqrt{K_0}\le\sqrt{3\pi}\Delta\). The source-only sharp constant \(\sqrt2\) cannot be imported into general coupling changes; an exact two-spin example forces a constant at least2.
 
