@@ -2,9 +2,13 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十五批把 HC 窗口内的比较落实到实际 canonical 轴谱：令 `S_N=S_c(N^-2)`，相对冷却误差为 `O((h S_N)^(1/8)+1/S_N)`，并传递任意固定阶谱矩和固定温度的尺度对数导数。观察谱与 susceptibility 谱有精确换测度关系；稀有尾／对数熵下界仍保留实际谱形状条件。另一条完整证明在原临界耦合和正 Gaussian 源下，只删五条固定键，即排除完整端点源场乘积的统一逐边响应下界。原 history 的宏观质量、临界谱形状选择、有符号尺度原函数、固定纯幂及全序列场律，以及完整 OS／Möbius 仍待支付。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十六批证明原 source-history 与独立普通 FK 样本下的前缀方差截断：超过阈值 R 后的整个未来反馈，按原方差归一化，成本至多 `min(1,sqrt(2)(R+4)exp(-R/4))`，常数不依赖删边数或查询次数。配套四环构造证明，固定可比的两个 cavity 均值仍可来自同一大 core，不能替代真正分离两簇的共同质量。实际保留前缀中的正响应下界仍未证明；临界谱形状、有符号幅度原函数、固定纯幂及全序列场律、非高斯性和完整 OS／Möbius 也仍待支付。
+
+[第十六批报告](output/batch-16.md)给出准确的原概率法、条件未来恒等式、完整指数尾预算及两侧质量障碍。两份主证明各有完整非作者检查；[来源账本](input/batch-16-source-ledger.json)和[形成与接受](msg/formation-and-acceptance-batch-16.md)绑定冻结版本及实际阅读范围。固定方差截断局部化正反馈的推论保留另有正下界的条件，没有把绝对尾界升级为衰减响应下的相对尾界。
 
 [第十五批报告](output/batch-15.md)保存原题全部量词、十四 unit 的平等只读审计和新结果的来源范围。三份主稿各有绑定冻结正文的完整非作者复核；[来源账本](input/batch-15-source-ledger.json)保留实际形成与接收身份。初始权威快照为 `e2b23524`，旧会话未提交内容没有被当作已保存成果。
+
+批次 15 已发布于 [b96a788d](https://github.com/ACACIA0047/ising-model/commit/b96a788d685a148098bc7e8d2ace5613a2ad3a88)。[发布核对](msg/publication-batch-15.json)保存实际父提交 `bac7dc71`、16 个文件共 220,134 字节的逐字回读，以及其他十三个 unit 子树不变的核对；初始审计后的五个并发提交、299 个外部路径全部保留。[论坛回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6120454535)同步已发表的 AX/SJ/ER 结果和原题缺口，正文已精确回读。
 
 批次 14 已发布于 [50995466](https://github.com/ACACIA0047/ising-model/commit/50995466855ae1aaa31b31546934121e8e78037e)。[第十四批发布核对](msg/publication-batch-14.json)保存实际父提交 `94495e6d`、24 个文件共 450,166 字节的完整逐字回读与 Git blob 核对；其他 13 个 unit 子树与实际父提交完全相同，初始审计后的 8 个并发提交均作为祖先保留。四份主稿各有匹配最终正文的完整非作者复核；[总报告](output/batch-14.md)、[形成与接受核对](msg/coauthor-check-batch-14.md)和[来源账本](input/batch-14-source-ledger.json)绑定实际角色、来源与适用条件。
 
@@ -37,6 +41,13 @@
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
+
+1. [批次 16 报告](output/batch-16.md)：原 FK 前缀的条件方差和全部未来响应的统一指数截断，明确尚缺的原历史正质量。
+2. [实际前缀方差局部化](work/prefix-variance-localization-batch-16.md)：同一上方法下的条件未来恒等式、公平自适应扫描、无限 Gaussian 源及原历史平均；真实两簇证书保留正确概率权重。
+3. [平衡 cavity 均值的障碍](work/cavity-mean-obstruction-batch-16.md)：原临界耦合和正 Gaussian 源下，固定四环装饰的完整分解与 121 边 FK 比较；真正分离簇乘积只有线性大源量级。
+4. [冻结后并发摄取](msg/postfreeze-concurrent-intake-batch-15.md)及 [BFV 概率法识别](msg/bfv-law-boundary-batch-16.md)：区分 AN/GO、DR、双复制 colored-FK 和本批普通 FK 的实际对象，保留条件与去重边界。
+
+## 第十五批背景
 
 1. [批次 15 报告](output/batch-15.md)：实际轴谱的定量稳定、固定阶谱导数转移、两种谱偏置与明确的原题缺口。
 2. [实际轴谱冷却](work/axis-cooling-batch-15.md)：完整 Gaussian 动量分辨、三维零点奇性、保留 Fourier 温度响应符号的 `1/8` 模数，以及谱稀有尾的条件性熵界。
