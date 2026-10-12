@@ -1,5 +1,9 @@
 # Ising 3.3.8
 
+批次 32 已发布于 [da95b042](https://github.com/ACACIA0047/ising-model/commit/da95b0429269775d7b7aa3119791f7d595e0b2fa)。[发布核对](msg/publication-batch-32.json)保存实际父提交 d7b3d603、7 个文件共 157,557 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；这两批之间没有并发提交。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
+
+[B24–B32 论坛更新](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6126468841)已发布并精确回读；[正文](msg/forum-batches-24-32-body.md)和[回执](msg/forum-batches-24-32.json)保存前缀熵与完整界面熵、整类叶点源证书上界、真正增长邻域 near 响应，以及原 far 双簇质量缺口。这是已发布成果的交流记录，不是 BP 的证明前件。
+
 批次 31 已发布于 [d7b3d603](https://github.com/ACACIA0047/ising-model/commit/d7b3d603acfa1a0afe953de783a9897f02f95e9f)。[发布核对](msg/publication-batch-31.json)保存实际父提交 1e65502c、7 个文件共 155,877 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；这两批之间没有并发提交。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
 
 批次 30 已发布于 [1e65502c](https://github.com/ACACIA0047/ising-model/commit/1e65502c8c5b6bf57a2168e2866f05122307ddc8)。[发布核对](msg/publication-batch-30.json)保存实际父提交 a83ffde3、7 个文件共 196,264 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；三个并发提交、144 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
@@ -36,7 +40,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十二批控制完整真实响应与方差损失的近源部分。按测试端点是否落在原访问路径的整数半径 \(r\) 邻域内划分，原 history 法保持不变；路径连通性将覆盖费用拆为 root 的体积项和访问的球面项。对全部实 \(N\ge4\) 的原方差一 Gaussian，两种真实 near 误差均至多 \(2[|B_{r-1}|/(c_GN^3)+(4r^2+2)/(c_{\rm eff}N)]\)，并可截为 1。因此确定整数 \(r_N=o(\sqrt N)\) 允许邻域增长而误差消失。全部固定实可和测试源另有明确绝对值包络费用。far 的正宏观质量仍未证明，邻域外的簇也仍可通过邻域相互作用。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十三批用预先选定的保留绕路，在实际当前 FK 法下支付完整的 retained 双簇源质量。共同 essential 边可以在不同 pivotal 环境中翻转两个事件，真实条件概率给出明确常数；恰有两个奇簇的限制保留。单删边得到外部反馈对完整方差损失的正比例下界；多删边则始终保持同一个全 K 删除目标，使用实际恢复图和完整奇偶分母求和。有界长度绕路的串联模块说明，单边比例不能直接推广为任意多删边的图一致比例。新证书适用于原 history 权重下的真正 far 源，仍未得到正宏观原平均。
+
+[第三十三批报告](output/batch-33.md)、[BP 完整证明](work/retained-bypass-source-mass-batch-33.md)及[完整非作者 PASS](msg/review-retained-bypass-source-mass-batch-33.md)绑定 564-LF 冻结主稿，覆盖 BP1–BP31 与全部未编号论证。[形成与作者接受](msg/formation-retained-bypass-source-mass-batch-33.md)和[来源账](input/batch-33-source-ledger.json)保存实际完整源质量、两种条件协方差的符号、非单调奇簇事件的无限限序，以及四奇簇和串联模块的准确范围。整稿独审必修 0，作者已全文接受。[后置探索](msg/exploration-far-source-after-batch-32.md)、[P67 只读摄取](msg/p67-collective-boundary-intake-after-batch-32.md)与[公开来源导航](msg/public-primary-navigation-after-batch-32.md)分别保存实际读域及未审探索，均未回填为 BP 前件。
+
+第三十二批控制完整真实响应与方差损失的近源部分。按测试端点是否落在原访问路径的整数半径 \(r\) 邻域内划分，原 history 法保持不变；路径连通性将覆盖费用拆为 root 的体积项和访问的球面项。对全部实 \(N\ge4\) 的原方差一 Gaussian，两种真实 near 误差均至多 \(2[|B_{r-1}|/(c_GN^3)+(4r^2+2)/(c_{\rm eff}N)]\)，并可截为 1。因此确定整数 \(r_N=o(\sqrt N)\) 允许邻域增长而误差消失。全部固定实可和测试源另有明确绝对值包络费用。far 的正宏观质量仍未证明，邻域外的簇也仍可通过邻域相互作用。
 
 [第三十二批报告](output/batch-32.md)、[MB 完整证明](work/mesoscopic-history-buffer-batch-32.md)及[完整非作者 PASS](msg/review-mesoscopic-history-buffer-batch-32.md)绑定 408-LF 冻结主稿，覆盖 MB1–MB20 与全部未编号论证。[形成与作者接受](msg/formation-mesoscopic-history-buffer-batch-32.md)和[来源账](input/batch-32-source-ledger.json)保留原 root 边际、全部零查询、对角空历史、逐项核比较而非矩阵正定、变化测试源所需费用和真实 LM 近源包含。整稿独审必修 0，作者已全文接受；没有加入条件独立、纯幂标度或历史长度矩假设。
 
