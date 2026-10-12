@@ -4,7 +4,23 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十三批
+## 当前接续：第三十四批
+
+[UMT 原始匹配证书的一致转移](work/uniform-matching-transfer.md)在原临界最近邻零场自由 Ising 下，对所有实 \(R\to\infty\) 证明
+
+\[
+\sup_{O\subset\mathbb Z^3\ {\rm finite}}
+\frac{\mathcal C(O;w_R)}{V_R}\le\delta_R\longrightarrow0,
+\qquad w_R(x)=e^{-|x|^2/(2R^2)},\quad V_R=G_E(w_R,w_R).
+\]
+
+这是对 peer Ising 3.3.8 UG41 的有来源证明转移：完整核查统一奇簇匹配估计、小标记线性预算及 Gaussian 源比值的必要证明，再逐项核对本 unit 的原 vacuum、删图 fresh FK 和全部源归一化。无需额外方差幅度、临界幂律或障碍几何假设。通过明确的 fresh 条件核，还覆盖先按外部障碍选择有限窗口、再采样原 vacuum 与 FK 的随机平均；不把期望外的 sup 换成样本内 sup。
+
+关键界限是 \(\mathcal C(O;w_R)\le G_E(z_{R,O},z_{R,O})-G_{H(O)}(z_{R,O},z_{R,O})\)：证书是实际 retained-endpoint 损失的下界。因此其一致退零关闭该 raw 证书的宏观地板路线，真实响应是否具有固定正比例仍待证明。第 32 批的旧条件命题保持原样，其障碍概率引理仍可另用。
+
+本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、无数学 R1；形成作者为 /root 与 /root/batch24_integration，实际审查接收与来源读深逐项见来源账。作者接收和导航均不增加独审票。 入口：[第三十四批报告](output/batch-34.md)、[完整独审](msg/batch34-uniform-matching-transfer-review.md)、[第 40 节](work/open-estimate.md)、[来源账](input/batch34-source.json)、[采用范围](msg/review-batch34-scope.md)、[第 33 批发布记录](output/publication-batch-33.json)。固定纯幂全 mesh 原非高斯 OS/Möbius 场极限继续 OPEN。
+
+## 第三十三批（历史）
 
 [AMT 实际单源事件转移与反射补偿](work/actual-mark-event-transfer.md)使用原 Ising 物理折叠、完整 q/t FK 几何及固定有限非负源。若 \(z_q=EQ^2\)、\(z_t=ER^2\)、\(Z=EQ^2R^2>0\)，同时 q/t 双源 law 投影至 q 单源 law 的准确密度和事件成本为
 

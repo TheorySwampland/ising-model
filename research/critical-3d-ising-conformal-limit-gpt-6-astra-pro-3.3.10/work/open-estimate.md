@@ -4547,3 +4547,69 @@ G_h=\frac{\cosh(4\kappa)-1}{\cosh(4\kappa)+1+2e^{-2h}},
 实际 FCS 路线需要的仍是原单 q 源 law 下 \(E_{\pi_q}(d_W-c_W)\) 的归一化正下界（AMT30）；原 Gaussian odd-current / ordinary 或 fractional 独立障碍路线则还需把 (39.5) 接到真实 \(\mathcal I_R/V_R\) 的比较（AMT32）。两套源、分量、耦合图与法不同，未被事件转移统一。连续交叠只控制 \(s<3-4\Delta<1\) 的能量，不支付 ordinary 1-capacity 或 fractional \(2\Delta>1\) 的成本；高阶能量期望发散也不证明 a.s. 发散或 capacity 为零。
 
 本批唯一完整非贡献者独审由 /root 完成，scoped PASS、无数学 R1；唯一形成作者 /root/native_response_continuation 已实际全文接收 195 LF 审票及 254 LF handoff，接受全部范围。作者接收与本导航增加零张独审票。 见[第三十三批报告](../output/batch-33.md)、[完整独审](../msg/batch33-actual-mark-event-transfer-review.md)、[来源账](../input/batch33-source.json)、[采用范围](../msg/review-batch33-scope.md)和真实[第 32 批回执](../output/publication-batch-32.json)。原题的固定纯幂全 mesh 场与 Schwartz 混合矩、非高斯、完整 OS/clustering、光滑分离核、完整 Möbius/SCT 继续 OPEN。
+
+
+## 40. 第三十四批：raw 匹配证书对全部有限障碍一致退零，真实响应方向不反转
+
+### 40.1 原对象、原真空权重与统一估计
+
+[UMT 主稿](uniform-matching-transfer.md)令 \(K(O)\) 为接触有限障碍 O 的全部最近邻边，\(H(O)=E\setminus K(O)\) 保留所有格点，\(z=w_R\mathbf1_{O^c}\)。对有限偶标记 A，\(m_A^H(\omega;z)\) 是全部 A-奇簇源质量的最小完美匹配成本，系数为 2；标记奇簇即使源质量为零仍保留。实际原 vacuum 在有限 K 上的边缘是
+
+\[
+q_K(B)=\frac{t^{|B|}\langle\sigma_{\partial B}\rangle_H^{\rm f}}
+ {\sum_{B'\subset K}t^{|B'|}\langle\sigma_{\partial B'}\rangle_H^{\rm f}},
+\quad B\subset K,\qquad t=\tanh\beta_c,
+\quad \sum_Bq_K(B)=1.
+\tag{40.1}
+\]
+
+分母至少为 1。固定有限 K 的自由体积极限先完成，不能对无限边集合写配分函数比。证书是 \(\mathcal C(O;w_R)=\sum_Bq_K(B)E_{\varphi_H}m_{\partial B}^H(z)\)，不是源偏置 current 的同名量。
+
+UG41 对任意固定 spanning subgraph H 和有限偶 A 给
+
+\[
+\sup_H\sup_A\frac{E_{\varphi_H}m_A^H(w)}{G_E(w,w)}
+\le\min\!\left\{1,
+C_{\rm lin}m\lambda(w)+2M\epsilon(w)
+ +\sqrt3\sqrt{e^{-\kappa m}+p_M/\zeta}\right\},
+\tag{40.2}
+\]
+
+其中 \(\lambda=F_*^2/V\)、\(\epsilon=w_*W/V\)、\(F_*=\sup_x(G_Ew)(x)\)、\(W=\sum w\)、\(V=G_E(w,w)\)，m,M 是任意正整数。\(p_M=P(|C_0|>M)\downarrow0\) 是原全图临界 FK 簇基数尾；\(\tau=e^{-12\beta_c}\)、\(C_{\rm lin}=2/\tau\)、\(\zeta=\tau/4\)、\(\kappa=\tau(1-\log2)/4\)。
+
+小标记端的线性 m 成本来自 PMB 的两个精确簇条件化、奇簇数倒数预算和分数标记计数。大标记端用顺序条件闭星产生单点奇簇，将大簇逐一配给它们；剩余成本由 \(2Mw_*W\) 控制。坏事件由实际 \(E(\sum_C M_w(C)^2)^2\le3V^2\) 支付。未假设 FK 星独立，也未将 matching 最小值视为 bond 单调量。固定有限源/标记先用连接分区稳定传递自由体积，再移除可和源截断，最后才取确定性 sup。
+
+### 40.2 精确 Gaussian 转换和全部实尺度
+
+PB 的 \(g_N(x)=e^{-|x|^2/N^2}\) 在 \(N=\sqrt2R\) 时精确等于本 unit 的 \(w_R\)，其 \(A_N^2\) 精确等于 \(V_R\)。通过经典红外界、临界唯一性与完整协方差的非负谱密度，Gaussian Poisson 公式给 \(F_*=\Gamma_N=\sum_xg_N(x)G_E(0,x)\)。Gaussian 自卷积的格点下界及红外积分给
+
+\[
+A_N^2\ge c_GN^3\Gamma_N,\qquad
+\Gamma_N\le CN^2,\qquad
+\lambda(g_N)\le C/N,\qquad
+\epsilon(g_N)\le C'/\Gamma_N\longrightarrow0.
+\tag{40.3}
+\]
+
+最后一步仅用临界 susceptibility 发散和 \(g_N\uparrow1\)，未添加发散速率或 Ising 位置空间幂律。对 (40.2) 在 m,M 取下确界定义 \(\delta_R\)；固定 m,M 先让全部实 \(R\to\infty\)，再增大 m,M，得到 \(\delta_R\to0\)。每个真实 vacuum 标签都适用同一界；因 \(0\le z\le w_R\)，同一奇簇列表上的匹配最小成本满足 \(m_A(z)\le m_A(w_R)\)。准确的权重和为 1 遂给
+
+\[
+\sup_{O\ \mathrm{finite}}\mathcal C(O;w_R)/V_R\le\delta_R\longrightarrow0.
+\tag{40.4}
+\]
+
+无需有限障碍的基数矩、形状、位置或 RWM32 的幅度假设。图和标签的可数值空间给可测条件核；若它们在 fresh FK 之前选择且条件法准确为 \(\varphi_{H(O)}\)，对应 raw 成本的条件期望也不超过 \(\delta_RV_R\)。要识别成实际证书，vacuum 还须在选 O 后具有 (40.1) 的权重。观察同一 FK 后选择 O/A 或在期望内部取所有选择的 sup，不在此定理内。
+
+### 40.3 尚未支付的是真实保留损失
+
+PMB 与 MCD 的真实 Edwards–Sokal 限制混合证明的方向是
+
+\[
+0\le\mathcal C(O;w_R)
+\le G_E(z,z)-G_{H(O)}(z,z).
+\tag{40.5}
+\]
+
+源奇簇的最便宜配对仅记录全响应的一部分。下界一致退零不构成真实响应的衰减上界；下一步应控制完整 parity 倾斜、当前图恢复贡献或其他保留宏观信息的量。第 32 批旧条件命题不修改；其实际游走/容量概率引理也不因证书路线被更强结果覆盖而失效。
+
+本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、无数学 R1；形成作者为 /root 与 /root/batch24_integration，实际审查接收与来源读深逐项见来源账。作者接收和导航均不增加独审票。 见[第三十四批报告](../output/batch-34.md)、[完整独审](../msg/batch34-uniform-matching-transfer-review.md)、[来源账](../input/batch34-source.json)、[采用范围](../msg/review-batch34-scope.md)及真实[第 33 批发布记录](../output/publication-batch-33.json)。原题的固定纯幂全实 mesh 极限、全部 Schwartz 混合矩、非高斯性、完整 OS/clustering 与 Möbius/SCT 继续 OPEN。
