@@ -3614,3 +3614,138 @@ E V_R^{\rm Ising}(D_s^{\alpha/R^p})
 先从 liminf 选择一个强度，再取相应全实尺度尾部；不令强度随 \(R\) 偷换。原 Ising 的 (31.9)、(31.10) 或 (31.13) 均未付。
 
 本稿作者 /root 已全文接收 [436 LF 唯一非贡献者独审](../msg/batch25-fractional-obstacle-review.md)，初冻无数学修订；状态版只改两处接收信息，可逆恢复完整冻结。[来源账](../input/batch25-source.json)、[范围记录](../msg/review-batch25-scope.md)与[报告](../output/batch-25.md)保留 NCO/NSR/CT 直接读深及两份 primary 的确切范围，不递归升级祖先审查。接续集中于原相关性响应与原生几何；第 30 节应力缺口及完整非高斯 OS/Möbius 题面继续 OPEN。
+
+
+## 32. 第二十六批：原源 Gram 能量的实际均匀温度积分
+
+### 32.1 原齐次态、完整源与两个阈值分支
+
+[IT1–30](native-temperature-response.md)保持 \(\mu_\beta^{\mathrm f}\) 为原三维最近邻、零外场、齐次 interaction \(\beta\) 的无限自由态，\(0\le\beta\le\beta_c\)。固定每个实 \(R\ge1\)，在全部温度处使用完全相同的源
+
+\[
+w_R(x)=e^{-|x|^2/(2R^2)},\qquad U_R=\sum_xw_R(x)\sigma_x,
+\quad V_\beta=E_\beta U_R^2,
+\quad D_\beta=-\kappa_{4,\beta}(U_R,U_R,U_R,U_R),
+\quad\varepsilon_\beta=D_\beta/V_\beta^2.
+\tag{32.1}
+\]
+
+源在每个固定 \(R\) 有界，所有相关矩有限；中间温度不重新归一化或永久截掉 Gaussian 尾部。固定 \(0<\beta_*\le\beta_c\)，以星号表示终点值。存在与 \(R,\beta_*\) 无关的正常数，使所有允许 \(0\le h\le\beta_*\) 满足
+
+\[
+\boxed{
+\frac{V_{\beta_*-h}}{V_*}
+\le\max\left\{
+\sqrt{\frac{\varepsilon_*}{\varepsilon_0}},\quad
+\left[1+\frac{chV_*}{R^5\varepsilon_*^{2/3}}\right]^{-3/7}
+\right\}.}
+\tag{32.2}
+\]
+
+此处变化方向明确为 \(\beta_*\mapsto\beta_*-h\)，即齐次减小逆温度与每条边的 interaction。第一项是退出 small-deficit 区域的阈值分支；第二项来自在该区域内积分。不能把 max 改成 min。\(h=0\)、\(\beta_*-h=0\) 和阈值等号均包括。\(D_\beta>0\) 由实际 Gram 对角项证明，所有分母有定义；当 \(\varepsilon_*\ge\varepsilon_0\) 时第一项使结论成为合法的单调性上界。
+
+### 32.2 已付的 source-fixed Gram 与原图能量
+
+DSS Corollary 1.3 在同一个有限 ferromagnetic graph 上比较任意 signed external field 的 spin covariance 和零场值。固定非负源 \(U\)，在零场最大点取 field Hessian，得到普通 kernel
+
+\[
+K_U(i,j)=-\kappa_4(U,U,\sigma_i,\sigma_j)\succeq0,
+\qquad K_U(i,i)=2F_i^2,\quad F_i=E(U\sigma_i).
+\tag{32.3}
+\]
+
+另以两个固定点源应用同一 theorem，可得逐项 \(K_U(i,j)\ge0\)。这不是任意 pair-space coefficient 的 PSD。相应 unit Gram vectors 满足
+
+\[
+K_U(i,j)=2F_iF_j(n_i\cdot n_j),\quad0\le n_i\cdot n_j\le1,
+\quad \operatorname{Cov}(U^2,\sigma_i\sigma_j)
+=F_iF_j\|n_i-n_j\|^2.
+\tag{32.4}
+\]
+
+重复 labels 保留；\(i=j\) 的 response 正好为零。取 \(q_i=w_R(i)F_\beta(i)/V_\beta\) 后，\(\sum_iq_i=1\)，真实全源 deficit 给 \(\|\sum_iq_in_i\|^2=\varepsilon_\beta/2\)。无限 Gram 通过固定源有限测试的 PSD 极限构造，Hilbert 向量和由 \(\sum_iq_i=1\) 绝对收敛。
+
+令 \(F_\beta=G_\beta*w_R\)、\(\lambda_\beta=F_\beta(0)\)。原齐次协方差的正谱测度与 Gaussian Fourier 正性、cosh 恒等式给
+
+\[
+w_R(x)\lambda_\beta\le F_\beta(x)\le\lambda_\beta,
+\qquad V_\beta\asymp R^3\lambda_\beta.
+\tag{32.5}
+\]
+
+在 \(Q_R=[-\lfloor R\rfloor,\lfloor R\rfloor]^3\cap\mathbb Z^3\) 上有 \(q_i\ge cR^{-3}\)，所以非负 Gram 双和受 \(C\varepsilon_\beta R^6\) 控制。反射边界的有限图 heat kernel 满足 \(p_t^Q(i,j)\le C[(1+t)^{-3/2}+R^{-3}]\)。在时间 \(t=M\varepsilon_\beta^{2/3}R^2\) 用有限 spatial spectral calculus，得到
+
+\[
+\sum_{\{i,j\}\in E_R}\|n_i-n_j\|^2
+\ge cR\varepsilon_\beta^{-2/3}
+\quad(0<\varepsilon_\beta\le\varepsilon_0),
+\tag{32.6}
+\]
+
+其中 \(E_R\) 是 \(Q_R\) 内无向最近邻边。没有 killed exterior diagonal，没有漏掉边方向因子，也没有假设 \(t\ge1\) 或 Gram rank 有限。由原 source platform 和 (32.4) 得真实 coupling response
+
+\[
+T_\beta:=\sum_{\{i,j\}\in E_R}
+\operatorname{Cov}_\beta^{\mathrm f}(U_R^2,\sigma_i\sigma_j)
+\ge c\lambda_\beta^2R\varepsilon_\beta^{-2/3}
+\ge\frac{cV_\beta^{10/3}}{R^5D_\beta^{2/3}}
+\quad(0<\varepsilon_\beta\le\varepsilon_0).
+\tag{32.7}
+\]
+
+NH/GE 的开发归属保留，主稿完整重现了以上必要 Gram 与 spatial 证明。这里源仍覆盖全格点，只有 coupling insertion 限制在 \(E_R\)。
+
+### 32.3 用原未归一化 deficit 积分，无无限体积导数
+
+CJN Theorem 1 适用于包括重复 labels 在内的有限零场 pair-interaction Ising。对同一正源求和再过固定源自由盒极限，得到
+
+\[
+0<D_\beta\le D_*\qquad(0\le\beta\le\beta_*).
+\tag{32.8}
+\]
+
+这只比较未归一化 \(D\)；\(\varepsilon_\beta\) 没有被声称单调。在有限自由盒先对 \(V_\beta^\Lambda\) 作 Gibbs differentiation，GKS 使各无向边 covariance 非负；仅保留 \(E_R\)，沿 \([a,b]\) 积分后再令外盒趋于无穷。固定 \(R\) 时有限 response sum 由 \(2|E_R|\|w_R\|_1^2\) 支配，给
+
+\[
+V_b-V_a\ge\int_a^bT_s\,ds.
+\tag{32.9}
+\]
+
+外体积极限没有穿过全部无限边导数，也不需要 \(V_\beta\) 绝对连续。若 \(V_a>(D_*/\varepsilon_0)^{1/2}\)，GKS 的 \(V\) 单调性与 (32.8) 保证 \([a,\beta_*]\) 全段处在 small-deficit 区域。(32.7)–(32.9) 因而在所有子区间给 \(V_v-V_u\ge c(R^5D_*^{2/3})^{-1}\int_u^vV_s^{10/3}ds\)。
+
+对正的单调函数，通过 partition、\(y^{-10/3}\) 的单调性及 almost-everywhere continuity，得到
+
+\[
+V_a^{-7/3}\ge V_*^{-7/3}
++\frac{c(\beta_*-a)}{R^5D_*^{2/3}}.
+\tag{32.10}
+\]
+
+分割证明保留 jumps 与 singular variation。若 \(V_a\) 已降到阈值以下，则用 (32.2) 的第一项；否则 (32.10) 给第二项。
+
+给定固定 \(0<\theta<1\)，允许的严格下降条件为
+
+\[
+\varepsilon_*\le\theta^2\varepsilon_0,
+\qquad h\ge C_\theta R^5\varepsilon_*^{2/3}/V_*,
+\qquad0\le h\le\beta_*.
+\tag{32.11}
+\]
+
+满足这些条件才有 \(V_{\beta_*-h}\le\theta V_*\)。一般温度与尺度下，存在这样的 \(h\) 不是自动结论。若在原临界态另有固定 \(a>0\) 的 \(\lambda_{\beta_c,R}\ge aR^2\) 对全部充分大实 \(R\) 成立，并另有 \(\varepsilon_{\beta_c,R}\to0\)，可选择
+
+\[
+h_R=C_\theta R^5\varepsilon_{\beta_c,R}^{2/3}/V_{\beta_c,R}
+\le C_{\theta,a}\varepsilon_{\beta_c,R}^{2/3},
+\tag{32.12}
+\]
+
+最终满足 \(h_R\le\beta_c\) 与其余 threshold 条件。这仍是幅度及 small-deficit 两项额外前提下的结论。所有固定源外体积极限先完成，才变动全部实 \(R\)；不需要 growing \(R\) 的统一外体积逼近阈值，也未据此证明原场的全实网格极限。
+
+### 32.4 真正的下一步仍在原相关障碍响应
+
+(32.2) 付出了有限齐次减耦合响应，但尚未建立它与 NCO/WOV/FOC 相关随机删除的任何比较。原 source platform (32.5) 使用平移不变性；successively punctured graphs 不自动具备同一相对下界。实际 star deletion 还使用删除顶点后域中的 surviving-neighbor pairs，这些不是 (32.7) 的原图最近邻边，Gram vectors、\(F_i\) 与其 normalizer 都随剩余图变化。不能乘一个 one-site obstacle probability 就得到真实剩余域响应。
+
+后续需要控制同一个完整 Gaussian 源在实际 joint obstacle geometry 下的剩余域 response，或证明一个保留正确归一化和域律的温度—障碍比较。原 NCO29/FOC7、正容量、非高斯正幅度及第 30 节 signed stress 预算均未因 (32.2) 自动解决。
+
+本稿经唯一非贡献者 /root/batch24_integration 全文核对全部 IT1–30、三个数学 scratch 共 528 LF 与旧 GE review 206 LF，给初冻无数学修订 PASS；作者 /root/native_response_continuation 已实际全文接收 298 LF 审票。DSS/CJN 采用范围、开发归属及非递归来源边界见[来源账](../input/batch26-source.json)、[范围记录](../msg/review-batch26-scope.md)、[报告](../output/batch-26.md)与[完整独审](../msg/batch26-native-temperature-review.md)。作者接收和导航整合不增加票数，原始固定纯幂、全部 Schwartz 混合矩、非高斯 OS/Möbius 联合题面继续 OPEN。

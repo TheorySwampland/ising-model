@@ -703,3 +703,12 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 与原临界 NN Ising 的精确联系只通过独立障碍实现，保持原有序 marks、完整奇边分量 \(S\)、原 Gaussian 源与归一化。原容量 Laplace transform 由实际删域方差比上界。若另有原 \(G(x)\le C(1+|x|)^{-p}\)、\(\lambda_R\ge aR^{3-p}\) 和固定强度的严格方差下降，才得到全部充分大实 \(R\) 的原生正容量事件及条件性第四累积量幅度。幂律、幅度与实际障碍响应均未证明；\(p\) 是探测参数，未被宣布为原 Ising 指数。
 
 本稿作者为 /root，经唯一非贡献者 /root/fsp_independent_review 全文独审 PASS，无数学修订；作者已实际全文读完并接受 436 LF 审票，首尾状态变化可逆恢复原冻结。见[第二十五批报告](output/batch-25.md)、[完整独审](msg/batch25-fractional-obstacle-review.md)、[缺口第 31 节](work/open-estimate.md)、[来源账](input/batch25-source.json)与[范围记录](msg/review-batch25-scope.md)。固定纯幂全实网格非高斯 OS/Möbius 原始联合目标继续 OPEN。
+
+
+## 第二十六批接续（2026-10-12 UTC）
+
+第二十五批已发布为 c2698152。[IT 原 Ising 均匀温度响应](work/native-temperature-response.md)在同一个完整 Gaussian 源 \(U_R=\sum_xe^{-|x|^2/(2R^2)}\sigma_x\) 下，把原图上的 source-fixed Gram 能量下界积分为实际均匀减小逆温度 \(\beta_*\mapsto\beta_*-h\) 的有限方差损失。记 \(V_\beta=E_\beta U_R^2\)、\(D_\beta=-\kappa_{4,\beta}(U_R,U_R,U_R,U_R)>0\)、\(\varepsilon_\beta=D_\beta/V_\beta^2\)，星号表示在 \(\beta_*\) 取值。对所有实 \(R\ge1\)、\(0<\beta_*\le\beta_c\) 和 \(0\le h\le\beta_*\)，已证 \(V_{\beta_*-h}/V_*\le\max\{\sqrt{\varepsilon_*/\varepsilon_0},[1+chV_*/(R^5\varepsilon_*^{2/3})]^{-3/7}\}\)。两分支必须保留；CJN 只给未归一化 \(D_\beta\) 的单调性，未声称 \(\varepsilon_\beta\) 单调。
+
+有限盒 Gibbs 响应先沿温度积分，再将有限内部边的 response sum 传到原无限态；最后的单调函数分割论证允许跳跃及奇异变差，无需对无限体积方差求导。若另有原临界 Coulomb 幅度 \(\lambda_{\beta_c,R}\ge aR^2\)（固定 \(a>0\)，全部充分大实 \(R\)）以及 \(\varepsilon_{\beta_c,R}\to0\)，才可条件性选取允许的 \(h_R\le C_{\theta,a}\varepsilon_{\beta_c,R}^{2/3}\) 使方差比不超过固定 \(0<\theta<1\)。幅度与 small-deficit 均为额外前提；均匀减耦合尚未与相关随机障碍删除建立比较，不能把此结论当作原生正容量或非高斯幅度。
+
+本稿作者 /root/native_response_continuation，经唯一非贡献者 /root/batch24_integration 全文独审 PASS，无数学修订；作者已实际全文读完并接受 298 LF 审票。NH/GE 的开发归属及两份 primary 的准确采用深度保留；作者接收、导航和报告整合不增加票数。见[第二十六批报告](output/batch-26.md)、[完整独审](msg/batch26-native-temperature-review.md)、[缺口第 32 节](work/open-estimate.md)、[来源账](input/batch26-source.json)与[范围记录](msg/review-batch26-scope.md)。固定纯幂、全实网格、全部 Schwartz 混合矩、非高斯 OS/Möbius 原始联合目标继续 OPEN。

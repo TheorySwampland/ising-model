@@ -1,0 +1,409 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 26,
+  "date_utc": "2026-10-12",
+  "purpose": "Exact proof-status, source-depth, sole-review and author-reception ledger for the integrated actual temperature response. Author documentation and root integration add no independent vote.",
+  "original_problem": {
+    "source": "input/problem.md",
+    "bytes": 2354,
+    "LF": 18,
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+    "fixed_upstream": "https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/problems/13-three-dimensional-ising-limit.md",
+    "status": "OPEN",
+    "scope": "Actual zero-field unit-coupling NN critical 3D infinite free Ising; existential fixed c>0 and Delta_sigma in (1/2,1); all-real-mesh non-subsequence S-prime law convergence; every real Schwartz mixed moment; non-Gaussian limit; full scalar OS including clustering; smooth off-diagonal correlators, prescribed two-point normalization and all admissible finite-image Mobius/SCT maps."
+  },
+  "manuscript": {
+    "path": "work/native-temperature-response.md",
+    "title": "Integrated temperature response from the actual source Gram energy",
+    "author": "/root/native_response_continuation",
+    "mathematical_contributions": {
+      "prior_NH_GE_development": "/root/native_route",
+      "present_temperature_integration": "/root/native_response_continuation",
+      "root": "Coordinator and publication owner; no independent vote."
+    },
+    "mathematical_freeze": {
+      "bytes": 20535,
+      "LF": 290,
+      "git_blob": "e1448a6006978be591865fbd9ecf8d724c61d8a8",
+      "sha256": "57a3e4ed752e63ff067ced85044bdd8b1e05c9ca55226f92e3d163104a9ddc93"
+    },
+    "canonical_status_version": {
+      "bytes": 21602,
+      "LF": 290,
+      "git_blob": "45a20db26c280f154ae5a694d0a7eafa8b69ae7d",
+      "sha256": "2d0bc8657061ade19c0dd61389e19b04e73a9f9d9d1dfffd12c443a29e3e56aa"
+    },
+    "independent_review_status": "One complete noncontributor PASS, without mathematical revision; actual full author reception completed.",
+    "status_only_changes": {
+      "count": 2,
+      "exact_changes": [
+        {
+          "old": "**Candidate awaiting one complete independent noncontributor review.**",
+          "new": "**One complete independent noncontributor PASS, personally received and accepted by the author after reading the entire report.** The reviewed mathematical freeze is 20,535 UTF-8 bytes / 290 LF, Git blob e1448a6006978be591865fbd9ecf8d724c61d8a8, SHA256 57a3e4ed752e63ff067ced85044bdd8b1e05c9ca55226f92e3d163104a9ddc93. The sole reviewer is `/root/batch24_integration`; the [complete report](../msg/batch26-native-temperature-review.md) is 25,809 bytes / 298 LF, Git blob 21cd1312cfa04866cc505339f80a0f1bbfa26e52, SHA256 c3e3e26130e66a7ada23ebefefeb1a2fd7705df333efccc09cf1aa96d06e3d57. Author reception and root integration are not additional independent votes."
+        },
+        {
+          "old": "A new noncontributor must review this entire manuscript before adoption.",
+          "new": "The sole assigned noncontributor has now reviewed this entire mathematical freeze, with PASS and no requested mathematical revision. The author has personally read all 298 LF, Sections 1--14 of that report, and accepts every model, fixed-source, repeated-label, limit-order, source-depth and application restriction, including the unpaid correlated-obstacle comparison. Only review-status prose changed after the freeze; the entire mathematical text is unchanged. The original problem remains OPEN. This author reception is not another review vote."
+        }
+      ],
+      "temporary_diff_identity": {
+        "bytes": 4946,
+        "LF": 19,
+        "git_blob": "1be0634e966a461c2cd99aacec7846360a96aec1",
+        "sha256": "82af8f441bba7932d817a4eb59cacdaba155c554ed35fe5a06abdf0264acd0d4"
+      },
+      "byte_increase": 1067,
+      "LF_change": 0,
+      "frozen_identity_reproduced_without_writing": true,
+      "comparison_against_initial_frozen_copy": true,
+      "verification_scope": "Author read both exact replacements, reversed them in memory, recovered the initial byte/LF/blob/SHA256 identities, and compared restored bytes with the untouched initial scratch freeze. Only manuscript status prose changed. The exact old/new replacements here remain sufficient without temporary diff availability."
+    }
+  },
+  "sole_independent_review": {
+    "path": "msg/batch26-native-temperature-review.md",
+    "reviewer": "/root/batch24_integration",
+    "bytes": 25809,
+    "LF": 298,
+    "git_blob": "21cd1312cfa04866cc505339f80a0f1bbfa26e52",
+    "sha256": "c3e3e26130e66a7ada23ebefefeb1a2fd7705df333efccc09cf1aa96d06e3d57",
+    "binds_mathematical_blob": "e1448a6006978be591865fbd9ecf8d724c61d8a8",
+    "verdict": "PASS",
+    "mathematical_revision_requested": false,
+    "REQUEST_CHANGES_occurred": false,
+    "independent_vote_count": 1,
+    "actual_main_read": "All 290 LF, all eight sections and IT1--IT30 of the exact initial freeze; complete analytic reconstruction.",
+    "actual_provenance_read_total_LF": 734,
+    "actual_mathematical_scratches_read_LF": 528,
+    "prior_GE_review_read_LF": 206,
+    "independence_disclosure": "Reviewer states no formation, supply or editing of the current temperature argument before its freeze. Its earlier batch24 document integration concerned a distinct plane-route manuscript and is not a contribution or vote here.",
+    "not_additional_votes": [
+      "Prior GE review of its different frozen object",
+      "NH/GE contributor development",
+      "Current author development, complete reception and this documentation",
+      "Root reconstruction, source reading and publication integration"
+    ]
+  },
+  "actual_author_reception": {
+    "reader": "/root/native_response_continuation",
+    "complete": true,
+    "returned_ranges": "LF1--155 and LF156--298, covering all 298 LF and Sections 1--14",
+    "exact_review_identity_verified": true,
+    "accepted": true,
+    "accepts": [
+      "Actual homogeneous infinite free zero-field NN Ising with unchanged full Gaussian source at every temperature",
+      "Only fixed-positive-source ordinary slice PSD plus separate entrywise sign; repeated-label identities retained; no pair-space PSD",
+      "Gaussian platform uses homogeneous translation invariance, not a random punctured domain",
+      "All-real R constants follow after fixed-R source and temperature interval limits",
+      "CJN applies to unnormalized D with repeated labels; normalized Binder monotonicity is not assumed",
+      "Finite-volume integration precedes free-state limits; the monotone integration keeps jumps and singular variation without an AC premise",
+      "IT3 uses maximum of threshold and integrated branches; fixed-fraction IT4 includes a realizable h<=beta_* condition",
+      "Positive Coulomb amplitude and vanishing critical deficit are explicit additional premises of the conditional application",
+      "No correlated-obstacle comparison, native-capacity floor, non-Gaussian field, full moment, OS or conformal conclusion is paid",
+      "Each reader keeps their own recorded primary depth; no full DSS Thm1.1 or CJN combinatorial-proof audit is inferred"
+    ],
+    "mathematical_changes_after_review": false,
+    "independent_vote": false
+  },
+  "root_role_and_reported_reads": {
+    "role": "Coordinator, proof-integration reader and publication owner; not an independent IT reviewer.",
+    "reported_complete_reads": [
+      "Initial mathematical manuscript, all 290 LF",
+      "Sole independent report, all 298 LF; reconstructed IT6--IT30",
+      "Complete two-hunk manuscript status diff, with exact in-memory reverse restoring all initial mathematical bytes; complete report 136 LF, source ledger 409 LF, scope 75 LF and every new navigation block."
+    ],
+    "reported_mathematical_correction_needed": false,
+    "primary_read_details_recorded_separately_below": true,
+    "new_full_scratch_read_claimed": false,
+    "batch26_documentation_integration_status": "Completed: root actually read the complete report 136 LF, ledger 409 LF in contiguous ranges, and scope 75 LF; accepted the source/application boundaries and read back the status-only integration updates. No extra independent vote."
+  },
+  "author_documentation_role_and_actual_reads": {
+    "integrator": "/root/native_response_continuation",
+    "same_person_as_mathematical_author": true,
+    "independent_mathematical_vote": false,
+    "actual_read_scopes": [
+      "Initial mathematical freeze, all 290 LF, actual contiguous author readback before submission for review",
+      "Sole independent report, all 298 LF and Sections 1--14, freshly read after review completion",
+      "All four exact provenance scratches, 734 LF in total",
+      "Applicable repository AGENTS.md, all 30 LF; AGENTS2 not read",
+      "Original input/problem.md, all 18 LF",
+      "Current actual output/publication-batch-25.json, all 41 LF, including consolidated Forum 23--25 receipt",
+      "Both exact old/new status replacements and reversible identity verification"
+    ],
+    "integration_documents_actual_author_readback": "Completed by the author: every LF1--136 of output/batch-26.md and LF1--75 of msg/review-batch26-scope.md; complete ledger LF1--205 and LF206--409. After those actual reads, only this reception field was updated and its complete replacement was read back. At the time of that author reception, root integration was still pending; its subsequent completed read is recorded above.",
+    "source_depth_attribution": "Reviewer depths are transcribed from the completed sole report; root depths from its explicit completion message; neither is represented as the current author own deeper primary read.",
+    "bookkeeping_only": "uv run Python for exact identities, reversible status and JSON/link checks; no simulation, enumeration, CAS or numerical test serves as mathematical proof.",
+    "assigned_repo_paths_written": [
+      "work/native-temperature-response.md (two status-only strings after its initial freeze)",
+      "output/batch-26.md",
+      "input/batch26-source.json",
+      "msg/review-batch26-scope.md"
+    ],
+    "navigation_modified": false,
+    "review_modified": false,
+    "other_unit_modified": false,
+    "remote_or_forum_write": false
+  },
+  "development_provenance_sources": [
+    {
+      "name": "native-retained-star-response-scratch.md",
+      "bytes": 8441,
+      "LF": 117,
+      "git_blob": "c6f75b6b6f1a12c83e7e667f203e00929bdee069",
+      "sha256": "d5e25cc1bacd976e89c1d13b956c8d0c2a1e671f40c7a6a5064402b73312d71c",
+      "repository_path_asserted": false,
+      "role": "Development provenance and actual deletion-law distinction; not an IT3 mathematical premise.",
+      "adopted_scope": "The actual star is evaluated after removing its center, with retained-neighbor pairs and its own domain/source law. IT Section 7 states this distinction; it does not claim to reprove all RS consequences.",
+      "author_actual_read": {
+        "reader": "/root/native_response_continuation",
+        "complete": true,
+        "scope": "RS1--RS9 and all 117 LF"
+      },
+      "sole_reviewer_actual_read": {
+        "reader": "/root/batch24_integration",
+        "complete": true,
+        "scope": "RS1--RS9 and all 117 LF"
+      },
+      "root_new_full_scratch_read_claimed": false
+    },
+    {
+      "name": "nonnegative-fourth-holder-scratch.md",
+      "bytes": 18302,
+      "LF": 270,
+      "git_blob": "fa0d9805078d1422a4f4bc8eb8bddf18ee4ab430",
+      "sha256": "12c68db72e930af9ea8152b6bbb0c742e7eb735d915b1c261feb4f97309bed70",
+      "repository_path_asserted": false,
+      "role": "Operative positive-source slice and Gram development, credited to /root/native_route.",
+      "adopted_scope": "Only NH4 and NH12--NH16 are needed; their full arguments are reproduced in IT6--IT10. The additional mixed fourth Holder theorem and its coarse per-site estimate are not premises.",
+      "author_actual_read": {
+        "reader": "/root/native_response_continuation",
+        "complete": true,
+        "scope": "NH1--NH27 and all 270 LF"
+      },
+      "sole_reviewer_actual_read": {
+        "reader": "/root/batch24_integration",
+        "complete": true,
+        "scope": "NH1--NH27 and all 270 LF"
+      },
+      "root_new_full_scratch_read_claimed": false
+    },
+    {
+      "name": "native-gram-energy-scratch.md",
+      "bytes": 7925,
+      "LF": 141,
+      "git_blob": "4665767a69aab53f421ffbcb037d47b3e9571f9e",
+      "sha256": "644bfc962ea33af3ad29156bc1380a7ac26e16bd5d65d6963e94e99a2b2521f9",
+      "repository_path_asserted": false,
+      "role": "Operative source platform and spatial energy development, credited to /root/native_route.",
+      "adopted_scope": "The entire required spatial proof is reproduced in IT11--IT23, now for each homogeneous temperature. Its separate obstacle gap remains.",
+      "author_actual_read": {
+        "reader": "/root/native_response_continuation",
+        "complete": true,
+        "scope": "GE1--GE15 and all 141 LF"
+      },
+      "sole_reviewer_actual_read": {
+        "reader": "/root/batch24_integration",
+        "complete": true,
+        "scope": "GE1--GE15 and all 141 LF"
+      },
+      "root_new_full_scratch_read_claimed": false
+    },
+    {
+      "name": "native-gram-energy-scratch-review.md",
+      "bytes": 14679,
+      "LF": 206,
+      "git_blob": "bc736894cef49d1187873fa1e8cdfdd8d2cec09c",
+      "sha256": "1b07f9abbab5a2103aad0e83504556096e52a7f9991356f68210408383ed56bb",
+      "repository_path_asserted": false,
+      "role": "Prior GE review provenance, not a present IT review vote.",
+      "adopted_scope": "Author and sole IT reviewer used it as source-comparison material; the current manuscript was reconstructed directly. No second IT vote is inherited.",
+      "author_actual_read": {
+        "reader": "/root/native_response_continuation",
+        "complete": true,
+        "scope": "Sections 1--8 and all 206 LF"
+      },
+      "sole_reviewer_actual_read": {
+        "reader": "/root/batch24_integration",
+        "complete": true,
+        "scope": "Sections 1--8 and all 206 LF"
+      },
+      "root_new_full_scratch_read_claimed": false
+    }
+  ],
+  "raw_provenance_submission_decision": {
+    "required_for_mathematical_reviewability": false,
+    "reason": "IT contains every local step needed for IT3: the operative NH slice and exact Gram proof plus the entire GE Gaussian-platform/heat/energy argument. RS is only the genuine star-law distinction, and the additional NH Holder consequences are not needed. The named primary theorems remain explicit external inputs.",
+    "exact_identity_preserved": true,
+    "already_remote_paths_claimed": false,
+    "all_RS_and_NH_optional_results_reproved_in_IT": false,
+    "scratch_review_counts_as_IT_vote": false
+  },
+  "named_primary_inputs": [
+    {
+      "name": "Ding--Song--Sun",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "immutable_revision": "v3, 2022-03-28",
+      "used": "Corollary 1.3 signed-field connected two-spin covariance bound on the same finite zero-field ferromagnetic graph; finite analytic Hessian yields the needed positive-source slice.",
+      "author_actual_read": {
+        "reader": "/root/native_response_continuation",
+        "scope": "Actual finite setup, Theorem 1.1 and Corollary 1.3 with signed-field/free-boundary qualifications; returned HTML through the initial Section 2. Statement-and-applicability adoption, not full proof audit.",
+        "full_primary_proof_read": false
+      },
+      "reviewer_actual_read": {
+        "reader": "/root/batch24_integration",
+        "scope": "Complete operative finite setup, Theorem 1.1, Corollary 1.3 and relevant remarks at returned HTML42--84, and both complete Corollary 1.3 proofs at HTML263--286. Underlying Theorem 1.1 accepted by name.",
+        "full_Thm1_1_proof_audit": false
+      },
+      "root_reported_actual_read": {
+        "reader": "/root",
+        "scope": "Directly opened immutable v3; complete finite setup, Theorem 1.1/Corollary 1.3/remarks HTML42--84 and both complete Corollary 1.3 proofs HTML263--286.",
+        "full_Thm1_1_proof_audit": false
+      },
+      "raw_primary_hash_claimed": false
+    },
+    {
+      "name": "Camia--Jiang--Newman",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "immutable_revision": "v2, 2023-03-07",
+      "used": "Theorem 1 at k=2: unnormalized negative fourth cumulant increases in each nonnegative pair interaction, expressly allowing repeated labels.",
+      "author_actual_read": {
+        "reader": "/root/native_response_continuation",
+        "scope": "Finite pair-interaction setup and Theorem 1, including repeated labels; returned introduction and initial-current opening. Statement-and-applicability adoption.",
+        "full_combinatorial_proof_audit": false
+      },
+      "reviewer_actual_read": {
+        "reader": "/root/batch24_integration",
+        "scope": "Complete returned Ursell/setup/Theorem 1/repeated-label range HTML30--70.",
+        "full_combinatorial_proof_audit": false
+      },
+      "root_reported_actual_read": {
+        "reader": "/root",
+        "scope": "Directly opened immutable v2; complete returned Ursell/setup/Theorem 1/repeated-label HTML30--70.",
+        "full_combinatorial_proof_audit": false
+      },
+      "raw_primary_hash_claimed": false
+    }
+  ],
+  "standard_background": "GKS; fixed-source free-state construction; Herglotz positive spectral measure for the homogeneous covariance; Gaussian Poisson summation; finite spectral calculus; almost-everywhere continuity of monotone functions. HTML ranges above are returned-page ranges, not raw LF identities.",
+  "theorem": {
+    "equations": "IT1--IT30; main conclusion IT3 and threshold consequence IT4--IT5",
+    "actual_model": "Homogeneous beta in [0,beta_c], zero-field unit-coupling NN Ising on Z3 with infinite free-state prescription.",
+    "source": "Identical full w_R(x)=exp(-|x|^2/(2R^2)) for each beta and every real R>=1.",
+    "positivity": "D_beta>0 at each fixed R follows from the unit Gram diagonal and nonnegative entries; this is only used to define denominators, not an improved critical Binder floor.",
+    "IT3": "V_(beta_*-h)/V_* <= max{ sqrt(epsilon_*/epsilon_0), [1+c h V_*/(R^5 epsilon_*^(2/3))]^(-3/7) } for every 0<beta_*<=beta_c and 0<=h<=beta_*.",
+    "IT4": "For 0<theta<1, epsilon_*<=theta^2 epsilon_0 and C_theta R^5 epsilon_*^(2/3)/V_*<=h<=beta_* imply V_(beta_*-h)<=theta V_*. The allowed h must exist.",
+    "IT5": "V_beta comparable to R^3 lambda_beta, uniformly for all real R>=1 and beta in [0,beta_c], so the sufficient cooling scale is comparable to (R^2/lambda_*)epsilon_*^(2/3).",
+    "local_response": "For epsilon_beta<=epsilon_0, T_beta=sum over internal Q_R NN bonds Cov_beta(U_R^2,sigma_i sigma_j)>=c V_beta^(10/3)/(R^5 D_beta^(2/3)).",
+    "conditional_critical_application": "If additionally lambda_beta_c>=a R^2 for all sufficiently large real R and epsilon_beta_c tends to zero on that full tail, there are allowed h_R=O_(theta,a)(epsilon_beta_c^(2/3)) with V_(beta_c-h_R)<=theta V_beta_c. Neither extra premise is proved."
+  },
+  "limit_and_integration_ledger": [
+    "Fix real R and the same summable source before every volume limit.",
+    "Use finite truncations and free boxes to pass moments, fixed kernel entries and finite PSD tests; remove source tails by uniform l1 control.",
+    "For each homogeneous beta apply the original-state Gaussian Fourier/cosh platform and finite reflecting-cube heat calculation.",
+    "Apply CJN to the unchanged finite source before taking free-state limits; compare unnormalized D_beta to D_*.",
+    "Differentiate and integrate finite-box variance first; GKS retains the fixed finite insertion set E(Q_R); bounded convergence passes only that restricted sum.",
+    "Above V=(D_*/epsilon_0)^(1/2), obtain the nonlinear integral inequality on every temperature subinterval.",
+    "Use partitions and monotone-function a.e. continuity to integrate the power inequality, retaining jumps/singular variation and requiring no infinite-volume derivative or AC.",
+    "Only after fixed-R conclusions may R vary over all real scales using the numerical constants."
+  ],
+  "bounded_overlap_checks_not_premises": {
+    "fixed_read_commit": "70b71b85b207307ffb5df0e468de5aba52c4839e",
+    "objects": [
+      {
+        "unit": "unit-2",
+        "path": "msg/native-thermal-stability.md",
+        "git_blob": "061dd86b6e29d1aa0fbcb857847657b730da735a",
+        "author_fresh_scope": "Displayed finite attenuation and compact thermal-window sections, with terminal scope; no whole-document or ancestral full-read claim."
+      },
+      {
+        "unit": "peer 3.3.2",
+        "path": "work/native-thermal-response-and-even-remainder.md",
+        "git_blob": "4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241",
+        "author_fresh_scope": "Complete finite NT1--NT15 derivations; not a whole-document or ancestral audit."
+      },
+      {
+        "unit": "Ising 3.3.10",
+        "path": "work/native-spatial-response.md",
+        "author_fresh_scope": "All LF1--233, NSR1--NSR18; its native-law mass upper estimate is not used in IT3."
+      }
+    ],
+    "mathematical_premises_of_IT3": false,
+    "new_recursive_or_exhaustive_peer_audit_claimed": false
+  },
+  "excluded_postfreeze_work": [
+    "Root obstacle-response-measure manuscript and its pending review",
+    "Postfreeze peer parity-matching intake and obstacle-comparison scratch",
+    "Later possible iid dilution calibration or any new correlated-obstacle theorem"
+  ],
+  "unpaid_original_targets": [
+    "Actual homogeneous-cooling versus correlated-obstacle retained-source comparison",
+    "Any positive fixed native-capacity level or unconditional non-Gaussian fourth-deficit floor from this argument",
+    "Actual critical source lower power amplitude, exponent and fixed existential pure-power normalization",
+    "All-real-mesh non-subsequence S-prime law convergence and every original real Schwartz mixed moment",
+    "Non-Gaussian limiting law and full scalar OS including clustering",
+    "Smooth separated correlators, prescribed two-point normalization, and all finite-image Mobius/SCT covariance"
+  ],
+  "publication_scope": {
+    "preparation_state": "Reviewed IT mathematics, actual full author reception and root complete documentation integration finished; exact final publication preflight and remote write pending.",
+    "future_batch26_commit_recorded": false,
+    "batch26_remote_or_forum_completion_claimed": false,
+    "author_navigation_or_remote_writes": false,
+    "remaining_root_operations": [
+      "Finish exact owned-unit navigation and natural-batch preflight after reading the added blocks",
+      "Refresh actual main and retain all out-of-unit and shared entries",
+      "Perform permitted nonforce expected-parent update and actual immutable commit/tree/main readback"
+    ],
+    "previous_actual_receipt": {
+      "path": "output/publication-batch-25.json",
+      "bytes": 1666,
+      "LF": 41,
+      "git_blob": "b4ee75ea4f2ea786bd7079c74c3dec15e617d4d1",
+      "sha256": "5d70ef3402d22d061b871206df1b06c25d38203adc235732b988b97110ce7ff1",
+      "actual_contents": {
+        "unit": "Ising 3.3.10",
+        "batch": 25,
+        "repository": "ACACIA0047/ising-model",
+        "branch": "main",
+        "commit": "c2698152aa6d648c332b891771cff280bd55b8e2",
+        "parent": "4c14d330620cd5d8a42b44c25f04377767e7d44c",
+        "root_tree": "afb86fee20d6ac8b8bb71748cb1572bbd435fd59",
+        "research_tree": "0a2571cc86ae4ba33bebe1942a402231a2c2fbed",
+        "owned_tree": "9c9d8c12d22170c740be97e14f74a858c6651e31",
+        "owned_files": 387,
+        "changed_files": 9,
+        "changed_bytes": 426465,
+        "committed_at": "2026-10-12T17:55:48Z",
+        "main_readback": "c2698152aa6d648c332b891771cff280bd55b8e2",
+        "verified_at": "2026-10-12 17:56:00 UTC",
+        "preserved_other_unit_trees": 13,
+        "verification_scope": "Actual immutable commit and main readback; nonforce expected-parent update. All 13 peer unit subtrees and all shared entries preserved. This prior-batch receipt does not assert a future batch26 publication.",
+        "forum_consolidated_batches_23_25": {
+          "batches": [
+            23,
+            24,
+            25
+          ],
+          "comment_id": 6129714841,
+          "url": "https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6129714841",
+          "created_at": "2026-10-12T17:57:40Z",
+          "updated_at": "2026-10-12T17:57:40Z",
+          "verified_at": "2026-10-12 17:57:58 UTC",
+          "exact_body_readback": true,
+          "readme_blob": "793a55b5dc387c9eea16e2fb21ff6326303dfcfe",
+          "published_commits": [
+            "75ca4d77c33feefd50261e66f6e2ef10d378ba1d",
+            "ac74e3002f425b522a0f48041e188390f34f3bf0",
+            "c2698152aa6d648c332b891771cff280bd55b8e2"
+          ],
+          "body_sha256": "dc1c49ee15f2b4131cf7709ec67c1604324e3a0a35c1c742dbc77770b1958bb3",
+          "body_utf8_bytes": 7401,
+          "body_unicode_characters": 7330
+        }
+      },
+      "reader": "/root/native_response_continuation",
+      "actual_read": "Complete current 41 LF, including Forum consolidated batches 23--25 receipt.",
+      "remote_reverification_by_this_author_claimed": false,
+      "scope": "Completed predecessor publication facts reported by root and read from its actual receipt; not a future batch26 publication or a mathematical premise."
+    }
+  }
+}

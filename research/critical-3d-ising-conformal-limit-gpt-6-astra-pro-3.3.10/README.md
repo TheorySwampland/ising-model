@@ -4,7 +4,24 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十五批
+## 当前接续：第二十六批
+
+[IT 原 Ising 温度响应](work/native-temperature-response.md)在实际齐次零场自由态、同一个完整 Gaussian 源 \(U_R=\sum_xe^{-|x|^2/(2R^2)}\sigma_x\) 下证明有限均匀减耦合估计。令 \(V_\beta=E_\beta U_R^2\)、\(D_\beta=-\kappa_{4,\beta}(U_R,U_R,U_R,U_R)>0\)、\(\varepsilon_\beta=D_\beta/V_\beta^2\)，星号表示固定 \(\beta_*\) 下的值，则
+
+\[
+\frac{V_{\beta_*-h}}{V_*}
+\le\max\left\{\sqrt{\frac{\varepsilon_*}{\varepsilon_0}},
+\left[1+\frac{chV_*}{R^5\varepsilon_*^{2/3}}\right]^{-3/7}\right\},
+\quad R\ge1\text{ real},\quad0<\beta_*\le\beta_c,\quad0\le h\le\beta_*.
+\]
+
+DSS 的固定正源 slice 及非负 Gram 元素，在 \(0<\varepsilon_\beta\le\varepsilon_0\) 时使真实局部 coupling response 满足 \(T_\beta\ge cV_\beta^{10/3}/(R^5D_\beta^{2/3})\)。CJN 的 repeated-label 定理控制的是未归一化 \(D_\beta\)，没有假设 normalized deficit 单调。有限体积先积分，再取原态极限；单调函数分割法保留跳跃与奇异变差，得到上式的两个分支，无需无限体积导数。
+
+若另有 \(\lambda_{\beta_c,R}\ge aR^2\) 和 \(\varepsilon_{\beta_c,R}\to0\)，可条件性在全部充分大实 \(R\) 选择 \(h_R\le C_{\theta,a}\varepsilon_{\beta_c,R}^{2/3}\)，满足 \(h_R\le\beta_c\) 并使方差比至多固定 \(0<\theta<1\)。这些幅度与 small-deficit 前提未证；齐次逆温度变化与相关随机删域的响应尚无比较。原图 Gaussian platform 和最近邻插入不能直接转为删除后域中的 surviving-neighbor star energy，原生容量及非高斯幅度继续未付。
+
+作者 /root/native_response_continuation 已全文接收唯一非贡献者 /root/batch24_integration 的 298 LF 审票并接受全部范围限制，初冻无需数学修订；作者接收和整合不增加独审票。接续入口：[第二十六批报告](output/batch-26.md)、[完整独审](msg/batch26-native-temperature-review.md)、[缺口第 32 节](work/open-estimate.md)、[来源账](input/batch26-source.json)、[采用范围](msg/review-batch26-scope.md)、[第二十五批发布记录](output/publication-batch-25.json)。完整非高斯 OS/Möbius 原题继续 OPEN。
+
+## 第二十五批（历史）
 
 [FOC 分数阶障碍校准](work/fractional-obstacle-calibration.md)把 walk 探针调整到固定 \(1<p<3/2\)。令 \(\nu=3-p\)、\(s=\nu/2\)，先在全空间构造 \((-\Delta)^s\) 的长跳 Markov 过程与 Green 核 \(g_s(x)\asymp_p(1+|x|)^{-p}\)，再杀死离开原删域的路径。独立障碍的避集概率为 \(e^{-u\operatorname{cap}_{g_s}(E)}\)，没有遗漏总跳率因子。
 
