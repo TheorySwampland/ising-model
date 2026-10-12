@@ -4,7 +4,29 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十一批
+## 当前接续：第二十二批
+
+[NCO 确定性补全估计与随机障碍](work/native-capacity-next.md)证明，在原三维临界自由态和全部充分大实 Gaussian 尺度下，第二十批的全部确定性非负测试即使联合优化位置、支持与权重，也满足
+
+\[
+\sup_{h\ge0}\frac{(h\cdot r_R)^2}{(Kh)^TH(Kh)}
+\le C\frac{\lambda_R^2}{R^3B_R^3}\longrightarrow0.
+\]
+
+这是该类容量下界证书的上限，不是原生容量的上界。证明结合同行 VO/GO 已有全空间 observer 定理、新 Gaussian midpoint 比较及有限/无限 bubble 两分支，完全不需额外幂律。继续优化这个 h 不能得到正幅度，后续需要真正保留原生随机几何。
+
+同稿建立原源、原 current 律的精确比较
+
+\[
+E_{Q_R}e^{-u\operatorname{cap}_g(S)}
+\le\frac{\mathbb E V_R(\mathbb Z^3\setminus\mathcal O^u)}{V_R}.
+\]
+
+独立 walk 障碍只作容量探针；右侧仍是原温度、原 Gaussian 源在自由删域上的 Ising 方差。NCO29 的严格下降及额外 \(\lambda_R\ge c_*R^2\) 尚未证明。原 NN 直段只否定所有域上的逐点 killed-Green 支配；同一例子存在统一 PSD 比较，独审 R1 已明确修正边界。
+
+接续入口：[第二十二批报告](output/batch-22.md)、[完整独审](msg/batch22-native-capacity-review.md)、[缺口第 28 节](work/open-estimate.md)、[来源账](input/batch22-source.json)、[采用范围](msg/review-batch22-scope.md)。完整非高斯共形标度极限继续 OPEN。
+
+## 第二十一批（历史）
 
 [SSH 实际剪切源的环域传递](work/stress-source-halforder.md)在原临界自由态、单个第三法向帽的真实 Q12 上建立内核向外 K、原源向内 K* 的精确关系。局部自旋代表证明原 OS 零范数源严格映为零，故 reciprocal exterior partition 的源矩阵确实定义在原 OS quotient 上。
 

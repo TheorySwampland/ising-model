@@ -3164,3 +3164,74 @@ m in\ cap}}\mathfrak X_m(V,x)\le C L_m^{-6},\qquad L_m\asymp R/a.
 固定内盒、源和系数时，局部代表给 π_L 和 π_LJ_B,L 的原自由态极限，严格正分母由固定更大盒 minorization 保留。先取该外体积，再在无限原自旋态重证 null/range、形成有限 M 的伪逆，最后取原 a 和 R 限序。没有传递变秩伪逆或额外假设无限 HT tail-state 唯一性。
 
 完整[独审](../msg/batch21-stress-source-review.md)与作者接收覆盖全部 SSH1–30，单盒 collar 已按真实零分母反例修正。同行 MCC48 只按已核查的边/三角单割点图范围接收；后续并发主稿没有凭提交标题被采用。下一步需要直接改善 (27.3) 的真实 χ 扇区与源范数，或原生容量的实际随机几何。完整张量、其他帽、四个源导数、共同 Ward 幅度和原非高斯共形联合问题继续 OPEN。
+
+
+## 28. 第二十二批：确定性补全证书的消失与随机障碍
+
+### 28.1 整个非负确定测试通道的上限
+
+[NCO1–NCO35](native-capacity-next.md)使用第 26 节的原完整 Gaussian 源、实际原生奇边分量 S、K=G²、H=2G²/(1+G) 和 r_R=F_R²/V_R。令
+
+\[
+\mathfrak M_R=\sup_{h\ge0,\ 0<h\cdot r_R<\infty}
+\frac{(h\cdot r_R)^2}{(Kh)^TH(Kh)}.
+\tag{28.1}
+\]
+
+无穷分母时商为零。新 NCO5 在原态对全体确定性测试给
+
+\[
+\mathfrak M_R\le C\frac{\lambda_R^2}{R^3B_R^3}\longrightarrow0.
+\tag{28.2}
+\]
+
+同行3.3.6 VO14/GO5 已有任意位置、任意有限支持的非负 observer 上界。新 Gaussian midpoint 恒等式给 Kr_R≥b_Rr_R，b_R=B_(R/2) 与 B_R 可比；以 a=Kh 代入旧上界，先单调截断再传无限非负和，得到 (28.2) 的尺度。此组合不宣称重新发现旧 observer 最优性。
+
+若 B_R 发散，Gaussian 加权 Cauchy 给 λ_R²≤CR³B_R，右侧至多 C/B_R²；若 B_R 有限，则 G∈ℓ²，先固定空间截断再取 R 极限可得 λ_R/R^(3/2)→0。两者均趋零，不需 bubble 发散或幂律前提。额外 literal Coulomb 两侧界下，KHK 的每个核值甚至发散，每个非零非负 h 都有无限全空间能量。
+
+(28.2) 只控制 (26.2)–(26.3) 这类容量下界证书的最优值。原生平均容量可能大得多；原始非高斯性未被否定。换成依赖 S 的测试必须重新处理实际 joint law，不能把它直接放入确定性不等式。
+
+### 28.2 原生 confinement 的原源比较
+
+对原有限 current 的完整标记奇边记录，物理 prior 正好消去 sourced-current 的两点 normalizer，剩余原权重含 Y_(Λ\S)/Y_Λ。原 GKS 插值给同一完整 S 的删域比率比较；逐记录求和得到
+
+\[
+Q_{\Lambda,w}(S\subset D)\le\frac{V_{D,w1_D}}{V_{\Lambda,w}}.
+\tag{28.3}
+\]
+
+此有限 confinement 结果来自 unit-3 NCG，NCO 逐项重建并保留重复物理 marks 和零源情况。固定 R 先用原 full-lattice complete-record TV 传有界事件，再用自由删域相关的单调极限及可求和源，得到对每个确定无限 D 的 Q_R(S⊂D)≤V_R(D)/V_R。不要求所有随机删域 current 的 TV。
+
+### 28.3 独立 walk 障碍与还需证明的下降
+
+取每条有向 NN 跳跃 rate 为一的 walk，g=(-Δ)^(-1)。有限盒中按外出边数注入 Poisson 条 walk，避开有限集 A 的概率恰为 exp[-u cap_g(A)]；有限窗口 inclusion–exclusion 构造相应无限障碍边缘律 O^u。这是经典 interlacement 避集律的明确归一化，未作为新 walk 模型。
+
+先固定原 native law，再条件于独立障碍、应用确定 D 的 (28.3)，最后积分，得到
+
+\[
+E_{Q_R}e^{-u\operatorname{cap}_g(S)}
+\le\mathcal A_R(u):=\frac{\mathbb E V_R(\mathbb Z^3\setminus\mathcal O^u)}{V_R}\le1.
+\tag{28.4}
+\]
+
+未通过局部障碍极限交换随机删域 Ising 协方差。若能证明固定 α>0、θ<1 下所有大实 R 满足 A_R(α/R)≤θ，便得 cap_g(S)≥cR 的固定正概率。原 G≤C g 的正电荷比较及 CT 包含事件将其传为
+
+\[
+Q_R(S\subset Q_{MR},\ c_R(S)\ge c\lambda_R/R^2)\ge\eta>0.
+\tag{28.5}
+\]
+
+这两步都明确条件于尚未证明的 NCO29。常数容量水平还需 λ_R≥c_*R²；不能把它作为一般3D临界态的已证纯幂。右侧原 Ising 平均方差不能直接换成 killed-walk、Gaussian 条件方差或独立 site dilution。
+
+### 28.4 一个有限反例的准确边界
+
+原临界 NN 自旋在诱导直段 D_n 上有 G_D(0,n)=t_c^n，t_c≥1/5；同域 ambient killed walk 为 (6I−Adj)^(-1)，端点按 q^n 衰减，q=3−√8<1/5。因此所有域统一的逐点 G_D≤Cg_D 不成立，纯 massless 及有限正质量混合也不能修复这个逐点结论。
+
+但同一直段满足
+
+\[
+G_{D_n}\preceq8\frac{1+t_c}{1-t_c}\,g_{D_n},
+\tag{28.6}
+\]
+
+常数与 n 无关。因此该例不排除一般 PSD、同源方差或障碍平均比较。独审 R1 要求收窄初稿的过强措辞并补入此反向边界；修订全文已独审并由原作者完整接收。下一步应直接估计 (28.4) 的原同源方差，或寻求更强随机几何机制；第 27 节实际剪切条件亦保持未付。完整原问题继续 OPEN。

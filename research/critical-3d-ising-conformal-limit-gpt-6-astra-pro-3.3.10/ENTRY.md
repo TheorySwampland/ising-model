@@ -667,3 +667,12 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 有限能量目前只给指数尺度费用；统一 L^{-6} 平方预算的 SSH29 仍未支付。若该条件成立，SSH30 给一个第三法向帽的 Q12 raw stress 统一投影范数；不能据此宣称完整 SF16/CS33 或原临界半阶收益。完整外体积先行、原态伪逆重建及原实 mesh 限序均明确。
 
 主稿经完整非贡献者独审，单盒 exterior collar 的 R1 已修订并全文复读；原作者全文接收审票。详见[第二十一批报告](output/batch-21.md)、[独审](msg/batch21-stress-source-review.md)、[第 27 节](work/open-estimate.md)、[来源账](input/batch21-source.json)和[范围记录](msg/review-batch21-scope.md)。原生正容量、真实有符号应力、共同非零 Ward 幅度及原固定纯幂全网格非高斯 OS/Möbius 联合目标继续 OPEN。
+
+
+## 第二十二批接续（2026-10-12 UTC）
+
+第二十一批已发布为 00814c60。NCO 证明原态第二十批 NSR19 的所有确定性非负 h 下界证书，其全空间最优值至多 Cλ_R²/(R³B_R³)，且无须任何幂律假设便趋零。实际容量未被上界；被排除的是继续优化该确定性补全证书以得到正幅度。同行 VO/GO 的全 observer 上界与 helper 的 Gaussian midpoint 比较保留明确归属。
+
+新的原生 confinement—walk obstacle 比较保持实际有序源 prior 和自由删域 Ising 方差，得到容量 Laplace transform 的精确上界。要由此给正容量，仍须 NCO29 的 annealed 方差下降及明示源幅度条件。实际 NN 直段证明所有删域上的逐点 Gaussian 支配失败；同一例子保留统一二次型支配，不能用它排除方差路线。完整独审提出并关闭了这项 R1 范围修订，原作者全文接收审票。
+
+见[第二十二批报告](output/batch-22.md)、[完整独审](msg/batch22-native-capacity-review.md)、[第 28 节](work/open-estimate.md)、[来源账](input/batch22-source.json)、[范围记录](msg/review-batch22-scope.md)。接续集中于实际随机删域后的同源平均方差和原 signed stress，原始固定纯幂、全部实网格、非高斯 OS/Möbius 联合命题继续 OPEN。

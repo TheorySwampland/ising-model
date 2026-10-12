@@ -1,0 +1,311 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 22,
+  "date_utc": "2026-10-12",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "math_source_checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+  "owned_baseline_commit": "00814c60580fdac332a0b2c98de19b45b03b2a58",
+  "owned_baseline_tree": "96201d94f826297a80c702b8047a51b9ceeed278",
+  "owned_baseline_blobs": 363,
+  "owned_baseline_publication_time_utc": "2026-10-12T15:03:09Z",
+  "original_problem_status": "OPEN. NCO29 and the additional source-amplitude lower bound remain unpaid; no complete non-Gaussian conformal scaling-limit theorem.",
+  "author": "/root/native_route",
+  "development_contributors": [
+    {
+      "agent": "/root/native_route/native_geo_intake",
+      "contribution": "Exact VO/GO overlap and Gaussian midpoint inequality NCO11–12; later straight-domain constant checks after discussion; bounded source intake.",
+      "independent_review_vote": false
+    }
+  ],
+  "formation": "The existing full-observer optimization is credited to VO14/GO5. The unconditional two-branch certificate-vanishing combination, original native-law obstacle comparison and exact straight-domain entrywise obstruction were developed in this continuation. The classical interlacement avoidance marginal is credited, not claimed new.",
+  "initial_freeze": {
+    "bytes": 35641,
+    "lf": 453,
+    "git_blob": "904b5d4a5672bb5778cd40e13982bbbd9853784e",
+    "sha256": "f94b25bd692e8703556be77a81fe891eaa068e05971037500e21b8d62a45bd87",
+    "verdict": "REQUEST CHANGES: R1"
+  },
+  "reviewed_revised_freeze": {
+    "bytes": 36961,
+    "lf": 462,
+    "git_blob": "402feb59cb84cd2e1e0c5c4fb1ccf1283e16631a",
+    "sha256": "b0df59781ec8556d5d3517ee243520e448273157d3d4e2f10f132dbf6496428f",
+    "verdict": "PASS AFTER R1"
+  },
+  "final_main": {
+    "path": "work/native-capacity-next.md",
+    "bytes": 37756,
+    "lf": 462,
+    "git_blob": "bf5f42cc22f1237ab6aac4946ca192d583b8768f",
+    "sha256": "ee094d5b955af7ef037787af04105dec6678c8c0a32b78ce7e283c4fd2cc677a",
+    "status": "Only three reversible status/reception statements differ from the independently reviewed mathematical freeze."
+  },
+  "independent_review": {
+    "path": "msg/batch22-native-capacity-review.md",
+    "bytes": 33911,
+    "lf": 300,
+    "git_blob": "166446d369d70fc129e183111d72ff3ccb9a84b7",
+    "sha256": "dd8a3f594efa779022cbbc7c24b33be3c28a3f7932ad7a14b3518551df8371fc",
+    "reviewer": "/root/native_route/nco_independent_review",
+    "role": "Sole complete independent noncontributor mathematical review",
+    "decision": "PASS AFTER R1; initial freeze retains REQUEST CHANGES",
+    "read_scope": "Entire initial 453 LF; entire revised 462 LF reread; complete independent diff and all NCO1–35 plus unnumbered arguments, including the added PSD scope countercheck.",
+    "vote_count": 1
+  },
+  "closed_revisions": [
+    {
+      "id": "R1",
+      "detail": "Restrict the straight-segment obstruction to constant entrywise domination on every induced domain. The same segments admit a length-uniform PSD/source-variance comparison, so the example cannot reject those routes to NCO29. Numbered NCO1–35 remain unchanged; the unnumbered operator bound and introduction/Section7/source-scope/provenance were corrected.",
+      "countercheck_origin": "Independent reviewer during first frozen review; accepted and reconstructed by author.",
+      "initial_freeze_retains_request_changes": true
+    }
+  ],
+  "author_reception": "Original author completely read all 300 LF of the final 33,911-byte report and accepted every law, normalization, source-read, limiting-order and unpaid-target boundary. Reception is recorded in final main Section8 and adds no independent vote.",
+  "root_reception": "Parent /root reports complete reads of final main and full review and independent verification of the complete R1 diff and status inverse hashes. This integration preserves that receipt without counting another mathematical review.",
+  "integration": {
+    "agent": "/root/stress_route",
+    "role": "Report/source/scope integration only; not a new mathematical review",
+    "main_read_scope": "Complete final 462 LF",
+    "review_read_scope": "Complete 300 LF; initially truncated large-output middle was recovered by contiguous LF1–105,106–210,211–300 reads.",
+    "other_reads": "Prior batch21 report/scope for format; actual batch21 publication receipt; metadata/identities of R1 and status records. Complete source ledger is attributed to the author/reviewer, not relabeled as this integrator's own source reads.",
+    "independent_review_vote": false,
+    "written_paths": [
+      "output/batch-22.md",
+      "input/batch22-source.json",
+      "msg/review-batch22-scope.md"
+    ]
+  },
+  "provenance_records": {
+    "r1_diff": {
+      "local_evidence_filename": "native-capacity-next-r1-diff.json",
+      "bytes": 14222,
+      "lf": 18,
+      "git_blob": "a48d24efb3adde2f7c7420441e276338ef2ba897",
+      "sha256": "a18eb20349d986f98ae38b73101be8c82f95bdfeeee9ab404890a69089bd80f9",
+      "scope": "Metadata read by integrator; full diff equality and R1 reconstruction certified in the independent report and separately checked by root."
+    },
+    "r1_patch": {
+      "local_evidence_filename": "native-capacity-next-r1.patch",
+      "bytes": 13280,
+      "lf": 78,
+      "git_blob": "ceb1ff5a51ad840f24b86700026d3035905d2023",
+      "sha256": "9a88cf47957586ea68cb66a7e0bfa4800535bce4db2b9e3bb38a2c7072ada2c5"
+    },
+    "status_inverse": {
+      "local_evidence_filename": "batch22-nco-status-diff.json",
+      "bytes": 2256,
+      "lf": 37,
+      "git_blob": "de74376273e2587589c1f2ab84f901165ab2812b",
+      "sha256": "005e5b2930f07ee0670d0db382ece7ada8dbb4c639a4257c52f4257f45fbddcd",
+      "replacements": 3,
+      "reverse_exact": true,
+      "forward_roundtrip_exact": true,
+      "restores_reviewed_freeze": "402feb59cb84cd2e1e0c5c4fb1ccf1283e16631a"
+    }
+  },
+  "direct_repository_sources": [
+    {
+      "id": "NSR",
+      "filename": "native-spatial-response.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md",
+      "checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "bytes": 40742,
+      "lf": 499,
+      "git_blob": "9c8cc1e49bb6b2d27d25e730c8225e567921865b",
+      "sha256_verified_by_independent_reviewer": "37205c561924a868ccb33556cd8b978d5d2ae8bdf85c792f43aee8007aa6c06c",
+      "author_read_scope": "Entire direct document. Actual marked law, NCO4, original capacity upper bound, source inequalities, CT9 containment and Section 6 complete-record passage. Its mathematical freeze and completed independent review remain the ones recorded there.",
+      "independent_reviewer_read_scope": "Complete. Native law and capacity definitions, NSR2/19, source factors, Gaussian bounds, containment, and Section 6 complete-record passage checked; the rest was also read."
+    },
+    {
+      "id": "VO",
+      "filename": "batch11-positive-linear-optimization.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md",
+      "checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "bytes": 19101,
+      "lf": 293,
+      "git_blob": "4c0e23e42904fc76ae544f16e34d6f2901fab9be",
+      "sha256_verified_by_independent_reviewer": "fb3a172b9bb4442633a90827d2aceb3453db63c3ab8be39ce745699e925d7373",
+      "author_read_scope": "Entire direct document. VO1–VO14 including support/zero-coordinate issues and finite positive-matrix proof; only the upper half of VO14 is needed here.",
+      "independent_reviewer_read_scope": "Complete VO1–VO14, including support, zero coordinates, matrix feasibility, source passage, and unbudgeted global quantifiers."
+    },
+    {
+      "id": "GO",
+      "filename": "batch11-spatial-global-observers.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-global-observers.md",
+      "checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "bytes": 17994,
+      "lf": 386,
+      "git_blob": "7bb4501c27e558f635fb9bba41cf1cb03a17b10a",
+      "sha256_verified_by_independent_reviewer": "ae91d66afb3af76438ad4ba5e76dfdab04c6bb6251fee23a99250deff8918081",
+      "author_read_scope": "Entire direct document. GO1–GO25, especially source-relative spatial tail and every finite observer set; its trace-budget statements are not transferred to this different test class.",
+      "independent_reviewer_read_scope": "Complete GO1–GO25. Actual source-relative tail, Fourier reconstruction, local Gram control, all finite sets, and trace-budget boundary checked."
+    },
+    {
+      "id": "NCG",
+      "filename": "native-current-geometry.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md",
+      "checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "bytes": 15091,
+      "lf": 323,
+      "git_blob": "ef3e016a706d5c04d61b245cf7d3bebd049e6db7",
+      "sha256_verified_by_independent_reviewer": "86aaeb7af82782631bf6fe969ae0c633068e4343491c85402ea742ea839606bd",
+      "author_read_scope": "Entire direct document. Full parity factorization and confinement proof; prescribed-tube and paid-probe results read for overlap. The finite confinement proof is reconstructed in Section 4.",
+      "independent_reviewer_read_scope": "Complete. Native parity factorization/confinement adopted and reconstructed; prescribed tubes and paid probes read for exact overlap and limitations."
+    },
+    {
+      "id": "DF",
+      "filename": "green-localization-critical-flux.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md",
+      "checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "bytes": 18070,
+      "lf": 418,
+      "git_blob": "0ee68f1b3872c0d65120749bebb7ef6cfe340a3a",
+      "sha256_verified_by_independent_reviewer": "698229120b6ef7200dd29cc923ca8b6ad1c5191f0e96e0822ad14bc4896b939a",
+      "author_read_scope": "Entire direct document. Exact walk generator and cut flux; all atomless-mixture, normalization and Neumann qualifications read. The path calculation supplies an all-domain entrywise obstruction also for pure massless kernels; it does not exclude a quadratic-form comparison.",
+      "independent_reviewer_read_scope": "Complete. Generator, cut flux, atomless mixture, normalization and Neumann qualifications checked. No general Gaussian free-domain identification adopted."
+    },
+    {
+      "id": "NC",
+      "filename": "native-coulomb-geometry.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-coulomb-geometry.md",
+      "checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "bytes": 14201,
+      "lf": 278,
+      "git_blob": "e978dd3dd168885a3f257e24ed914b4a752756a3",
+      "sha256_verified_by_independent_reviewer": "2740ea11226df12b8b035044cb7ae519f97b1dfda94e3fe39850ee20c1202db1",
+      "author_read_scope": "Entire direct document. Full actual-capacity tube/path examples, record probabilities, surgery cost and missing free-domain upper comparison. Its earlier momentum/radiality theorem is not an adopted premise of this paper.",
+      "independent_reviewer_read_scope": "Complete. Actual-capacity examples, exact record probabilities, surgery multiplicity and missing free-domain upper comparison read. Its earlier momentum/radiality chain is not a premise here."
+    },
+    {
+      "id": "NSP",
+      "filename": "native-spreading-response.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-spreading-response.md",
+      "checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "bytes": 14585,
+      "lf": 225,
+      "git_blob": "a04631105c6ce1f99c0b38dcda7ec7bcff082f7a",
+      "sha256_verified_by_independent_reviewer": "e0a55fb34d3ac7e5a6a35b873c74c2b21d5afb9cc40f2739e835ce77827bab17",
+      "author_read_scope": "Entire direct document. Complete actual plaquette fibre argument, inverse multiplicity and unproved exterior-capacity event; not a premise of NCO5 or NCO7.",
+      "independent_reviewer_read_scope": "Complete. Original-law plaquette fibres, inverse load, thinning and the unproved exterior-capacity event read. No such event is supplied as a NCO premise."
+    },
+    {
+      "id": "CBP",
+      "filename": "cavity-backbone-pair-bound.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md",
+      "checkpoint": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+      "bytes": 25936,
+      "lf": 277,
+      "git_blob": "55d49a839bad679dda7143491164ddcba90411d3",
+      "sha256_verified_by_independent_reviewer": "caf3e7a3de786988bef3ae3f2e20c45df6f8274f23c4e103c6a658ba280bc842",
+      "author_read_scope": "Entire direct document. Complete stopped-pair/current normalizers and fixed-window passage; its FK-root-biased average is not the native law and is not used here.",
+      "independent_reviewer_read_scope": "Complete. Stopped-pair normalizers, inspection domains, fixed-window passage and the original FK root-mass bias read. That FK law is not substituted for native S."
+    }
+  ],
+  "source_scope_note": "The original author and the sole independent reviewer each read all eight direct documents completely. Per-reader adopted scopes are recorded separately. Their full direct reads do not become recursive full-chain audits of NP/ND/CT/FE/ID/B10 or deeper references. Source status labels and prior votes are not proof substitutes.",
+  "primary_source_ledger": [
+    {
+      "source": "Aizenman–Duminil-Copin",
+      "version": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/pdf/1912.07973v4",
+      "author_actual_scope": "Section5.1, Proposition5.2, Proposition5.3 spectral statements, complete Proposition5.4/Corollary5.5 proof, and Theorem5.6 with its complete proof and d>2 scope.",
+      "independent_reviewer_actual_scope": "Used contents of Sections5.1–5.3: MMS statement; Proposition5.2; Proposition5.3 spectral statements and displayed application; full Proposition5.4 and Corollary5.5 proofs; Theorem5.6 with complete proof and d>2 scope.",
+      "boundary": "GO's Gaussian reconstruction retains L^3 and r^3 factors absent from printed intermediate conversion (5.35). No use of a four-dimensional triviality theorem in dimension three. Full transfer-matrix theorem and deeper MMS/infrared sources are credited, not recursively freshly audited.",
+      "raw_file_sha256_obtained": false
+    },
+    {
+      "source": "Sznitman",
+      "version": "arXiv:0704.2560v3",
+      "url": "https://arxiv.org/html/0704.2560v3",
+      "author_actual_scope": "Introductory model/avoidance law; Section1 definitions (1.5)–(1.9); Proposition1.5 with complete proof through (1.64); displayed normalization remarks.",
+      "independent_reviewer_actual_scope": "Introductory model/avoidance definitions; (1.5)–(1.9); relevant normalization remark; Proposition1.5 complete proof through (1.64), including final screening argument.",
+      "boundary": "g_disc=6g and manuscript intensity u corresponds to level6u. Full trajectory-space Theorem1.1 and later percolation proofs not completely read or adopted. NCO constructs the needed obstacle marginal directly.",
+      "raw_file_sha256_obtained": false
+    }
+  ],
+  "helper_bounded_source_intake": [
+    {
+      "source": "unit-3 native-momentum-response.md",
+      "git_blob": "a3c6a10b5f751081fe46129fb742319fb6c7ab23",
+      "read_scope": "Helper complete direct read",
+      "adoption": "No author's personal full-read claim or adoption of its earlier ancestor chain."
+    },
+    {
+      "source": "unit-3 classical-field-limit.md",
+      "git_blob": "401ad40f725993d3e8e2463690066c9fb600aef8",
+      "read_scope": "Helper complete direct read",
+      "adoption": "No author's personal full-read claim or adoption of its earlier ancestor chain."
+    },
+    {
+      "source": "unit-3 native-loop-capacity.md",
+      "git_blob": "cff6c0ebf1cecd16f8fcead21452be028469d660",
+      "read_scope": "Helper complete direct read",
+      "adoption": "No unproved predetermined-plaquette positive-capacity event assumed."
+    },
+    {
+      "source": "peer3.3.8 native-gaussian-prefix-entropy",
+      "checkpoint": "774e457522af712e2ed4eb56d7d2cbe8f9341ff6",
+      "git_blob": "40aa216ccb1204a75c02ac9e8e2ee65904be72ff",
+      "read_scope": "Helper complete specified new manuscript read",
+      "adoption": "Deliberately selected fresh FK-query KL cost; not a premise of NCO5 or NCO7."
+    }
+  ],
+  "concurrent_metadata_checkpoint": {
+    "commit": "774e457522af712e2ed4eb56d7d2cbe8f9341ff6",
+    "commits_after_math_checkpoint": 15,
+    "aggregate_compare_files_returned": 300,
+    "compare_file_list_complete": false,
+    "peer_3_3_6_commits_in_this_interval": 0,
+    "use": "Bounded author/helper intake recorded in NCO Section8; no exhaustive tree/priority claim and no adoption of unread new peer mathematics. Empty incomplete code searches are not absence proofs."
+  },
+  "adopted_results": [
+    "NCO5: the whole deterministic nonnegative NSR19 certificate optimization is <= C lambda_R^2/(R^3 B_R^3) -> 0, including finite and divergent bubble branches, for real R with moving supports. This is not an upper bound on actual native capacity.",
+    "NCO11–12: full Gaussian midpoint comparison and K r_R >= B_(R/2) r_R, combined with credited VO14/GO5.",
+    "NCO16–17: infinite whole-space completion denominator only under the additional literal two-sided Coulomb premise.",
+    "NCO18–22: exact original-source native confinement with zero-term interpretation and fixed-R complete-record/free-domain limit.",
+    "NCO6–7 and NCO23–27: normalized independent walk-obstacle marginal and original-law Laplace <= original free-deleted-domain annealed source variance.",
+    "NCO28–32: stated unconditional comparisons and the explicit positive-capacity implication conditional on NCO29; constant native level also needs lambda_R >= aR^2.",
+    "NCO33–35: exact induced-path obstruction to all-domain constant entrywise killed-Green comparison, with diagonal normalizations and finite positive mass mixtures; PSD/variance routes are not excluded."
+  ],
+  "unpaid_conditions": [
+    "NCO29: actual unchanged-temperature Ising annealed deletion variance A_R(alpha/R) <= theta < 1 for all large real R.",
+    "Additional source amplitude lambda_R >= aR^2 for a fixed a>0 when claiming a constant positive native-capacity level.",
+    "Uniform positive native-capacity amplitude, actual signed stress/Ward bounds, common nonzero Ward amplitude, full-mesh normalization/uniqueness and complete non-Gaussian conformal/OS limit."
+  ],
+  "navigation_updates": [
+    "ENTRY.md",
+    "README.md",
+    "work/open-estimate.md"
+  ],
+  "report": "output/batch-22.md",
+  "scope_record": "msg/review-batch22-scope.md",
+  "prior_publication_receipt": {
+    "path": "output/publication-batch-21.json",
+    "bytes": 1013,
+    "lf": 20,
+    "git_blob": "a2ed5591fe33dafa9b3640a0651376fdc2ad7125",
+    "sha256": "b779d5b916b06bd325b7be21e1dcae9ab206704dad9d624cc049bc265cf30690",
+    "commit": "00814c60580fdac332a0b2c98de19b45b03b2a58",
+    "parent": "b3cf5840c4451cf56be5a3ac657eeb318d304360",
+    "owned_tree": "96201d94f826297a80c702b8047a51b9ceeed278",
+    "owned_blobs": 363,
+    "committed_at": "2026-10-12T15:03:09Z",
+    "verified_at": "2026-10-12 15:03:20 UTC",
+    "preserved_other_unit_trees": 13
+  },
+  "planned_manifest": [
+    "ENTRY.md",
+    "README.md",
+    "work/open-estimate.md",
+    "work/native-capacity-next.md",
+    "msg/batch22-native-capacity-review.md",
+    "output/batch-22.md",
+    "input/batch22-source.json",
+    "msg/review-batch22-scope.md",
+    "output/publication-batch-21.json"
+  ],
+  "planned_manifest_count": 9,
+  "publication_status": "Prepared for root integration; no batch22 remote commit or Forum action is claimed by these documents.",
+  "publication_contract": "Refresh actual latest remote parent, require owned baseline unchanged, verify complete owned tree equals baseline plus the explicit nine paths, preserve all thirteen peer unit trees and shared entries, use expected-SHA nonforce update and immutable commit/main readback.",
+  "verification": "Existing complete independent mathematical review after closed R1; actual author full reception; root full diff/status inverse verification; integrator full main/review read and document identities. No extra review vote, simulation, mathematical enumeration, old-checker rerun, or GitHub Actions computation."
+}
