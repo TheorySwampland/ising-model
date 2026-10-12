@@ -814,3 +814,145 @@ AEV 的有限可测证书选择不付候选数，是已经存在的具体结果�
 后继 P59 的全新正文及来源账现已冻结并交独立审查。它研究更细的辅助双流条件记录，通过保持补边选择不变的纤维分割，将原命中分数比较到已付分裂；保留原归一化，并将有限能量、记录选择和免候选数的已有思路归属 AB／AEV。P59 的核验与采用另成自然批次，本 P58 不预先采用其结果，也不宣称其包含 P58 或 AEV 的全部区域。旧未上传草稿已丢失，新稿按重新撰写处理，没有假称恢复其字节或存在未发布冻结成果。
 
 原 NS 的统一尺度尾部、完整源费用、正捕获与非附着余项仍然未解决。主路线继续为原 NS stopped capture/source-response；唯一挑战路线仍是 fixed-\(L\)、参考测度不变的原平面 fine-count KL。所有 O1–O5 保持 OPEN。本次没有本地执行恢复证据，未运行一致性检查、数学程序或形式化验证；字节与 Git 树检查只核验保存内容和写入范围。
+
+## 14. P59：记录选择的正偶数补边与原命中费用比较
+
+本批采用重新撰写、实际冻结的 P59 正文和完整来源账。root 与 current_ns_peer_intake 为共同作者；p59_nonauthor_review 在没有参与方向、证明、措辞或修复的情况下，完成一次连续、范围明确的独立复核。它覆盖 P59.1–32、全部未编号推导及完整来源账，结论为 stated adopted-source scope 下 PASS；强制问题、未解决的范围内问题及作者修订均为零。root 已全文阅读实际保存的五件对象，核验身份绑定及两个传输树的完整写入边界，于实际 2026-10-12 03:49:58 UTC 接受。root 的作者阅读不算独立审票，同行来源的既有审稿不算新祖先票。
+
+前一自然批次 P58 已实际发布为 [daa9de8](https://github.com/ACACIA0047/ising-model/commit/daa9de820bce9fc90b2a2e055a5bd7ec77c19199)，父提交为 130f3e61688ddd472afa8d188106836ecd306800，提交时间 2026-10-12T03:42:57Z。远端引用与实际提交在 03:43:14 UTC 核验。它只修改本 unit 的两件已有输出，没有新增、删除或修改其他 unit 文件。本批 JSON 保留其全部旧字段和历史状态，并追加这份实际回执；没有事后改写 P58 当时的 pending 记录。
+
+### 14.1 冻结对象与读取范围
+
+以下路径是归档对象的逻辑路径；本次不创建这些 canonical work/input 文件。五件原文完整、逐字嵌入同名 JSON 的 p59_reviewed_research_delivery.exact_frozen_archives，不能把摘要当作完整论文或审稿。
+
+| 冻结对象 | Git blob | UTF-8 bytes / LF |
+|---|---|---:|
+| work/p59-record-selected-positive-even-connectors.md | 4379105f2fca339ea84494994905730105d98b4c | 36557 / 466 |
+| input/sources/p59-record-selected-positive-even-connectors.json | 629929d03de81d01bb7fc2dfd6c6b3e2cc5742f0 | 32773 / 819 |
+| work/review-p59-record-selected-positive-even-connectors.md | 4625ef1795447db79736ca3f4a128ad4113bb7eb | 27892 / 187 |
+| input/peer-audits/p59-record-selected-positive-even-review.json | 28325b558719f3ddbb156d4f160f56ac693a14bb | 28063 / 220 |
+| input/peer-audits/p59-record-selected-positive-even-review-identities.json | 28cd3a5ac7b0cb6a906df6e44f54600b41fba197 | 6678 / 249 |
+
+所有对象均为零 CR、末尾 LF；JSON 另存每件完整 SHA256、作者及复核者的实际全文读取范围、root 的接受记录。独审新读十六件来源正文或审稿，共 3814 个不重复 LF，其中十三件全文、三件明确部分阅读，并包括所用七份完整审稿。SG 只读 LF1–165，AB 只读 LF1–88 与 264–329，FPC 只读 LF1–244 与 268–363；AB 和 FPC 的完整所用审稿均已读。更深 KS/ADS、CK／临界 spin、GN/SP、PAK/PRJ 与 P57 链条保持声明的继承范围，未声称递归重审。
+
+旧未上传 P59 草稿丢失后，本批按全新替代稿冻结；没有恢复旧字节、旧审票或旧会话未发布成果的主张。作者与独审各自的 unattached 传输树仅传输准确对象，均以旧 P57 树为容器；它们不是可覆盖最新 main 的发布树。
+
+### 14.2 在命中发生前确定补边选择
+
+固定原索引 \(\lambda\)，保留第一流 \(\alpha_\lambda=P_D^A\) 及辅助流 \(\beta_\lambda=P_D^C\)。这里 \(\beta_\lambda\) 不是实际第二流。令
+\[
+ \mathscr R_\lambda
+ =\sigma\!\left(\mathfrak b_f,\ n_f\bmod2,\
+       \mathbf1_{\{\mathfrak b_f=0\}}n_f:\ f\in D\right).
+\]
+此记录确定完整辅助双流正支撑，以及查询两根的两个完整辅助分量。\(U\) 始终是这两个完整分量的并；原事件 \(T_L\) 是从 \(A\cap U\) 出发、留在同一 \(U\) 中的第一流路径命中 \(B_L\)。没有将其改成查询根自己的分量或丢弃外部源平方因子。
+
+补边候选在所有有限根分量的 \(\mathcal B^+\) 记录上定义，先于施加 \(T_L\)。SG 的临界有限两源分量构造和实际源的对称差保证所需有限连接；局部计数 TV 本身不被当作有限完整分量的证明。对退化标签、零长路径及无效记录使用正文的明确约定。
+
+两族候选均取辅助根分量内部的有限路径对。已有第一流奇数边，以及辅助流为零而已知第一流为正的边，成本为零；辅助流为正而第一流为偶数的边成本为一，隐藏的正偶数边也计算在内。按成本、长度和固定可数顺序选取，得到 \(\Gamma_j\) 与 \(\kappa_j=|\Gamma_j|\)。
+
+目标 \(\mathsf F_1\) 为两侧第一流根分量都命中 \(B_L\)。目标 \(\mathsf F_G\) 再并入 GAS 的单侧命中、另一侧含固定原根 \(a/b\) 区域。在固定分裂辅助分量内，
+\[
+ \mathsf F_G=
+ [H_u\cap(H_v\cup A_v)]\cup[H_v\cap(H_u\cup A_u)] .
+\]
+这个并集随第一流支撑增加而保持成立；GAS 的单侧部分单独并不具有该单调性。两族候选的包含关系给出 \(\kappa_G\le\kappa_1\)，没有推出它们包含 AEV 或 P58 的别种证书。
+
+### 14.3 不变的条件分组消除候选数代价
+
+对每个固定有限集合 \(F\)，事件 \(\{\Gamma_j=F\}\) 只需辅助流、\(F\) 外第一流计数及 \(F\) 上奇偶信息。任意改变这些被选中边的偶数幅度都不改变记录和选中的 \(F\)。CCL 的固定计数向量临界极限与两次单调类延拓，给出这里所需的有限条件偶数阶乘核；可数多个 \(F\) 可共用一个零测集。
+
+设
+\[
+ a_\beta=1-\operatorname{sech}\beta_c.
+\]
+在每个这样的条件分组上，全部被选边同时为正的概率为 \(a_\beta^{|F|}\)。原命中在该组内可由填正后的事件比较，而填正强制得到指定已付目标。逐组求和使用互不相交的分组，因此没有对全部候选取并集产生的数量因子：
+\[
+ \begin{aligned}
+ E_{\alpha_\lambda\otimes\beta_\lambda}
+   [\mathbf1_{\mathsf E_\lambda}a_\beta^{\kappa_j}]
+   &\le P_{\alpha_\lambda\otimes\beta_\lambda}
+       (\mathsf E_\lambda\cap\mathsf F_j),\\
+ a_\beta^r P_{\alpha_\lambda\otimes\beta_\lambda}
+       (\mathsf E_\lambda,\kappa_j\le r)
+   &\le P_{\alpha_\lambda\otimes\beta_\lambda}
+       (\mathsf E_\lambda\cap\mathsf F_j),
+ \end{aligned}
+ \qquad \mathsf E_\lambda=\mathcal B^+\cap T_L .
+\]
+证明未对无限计数配置取正概率原子，也未使用错误的统一“加二”似然比。有限能量、按记录选择证书与免候选数的思路已有 AB／AEV 成果；本批增加的是此特定辅助记录上的不变分组、原命中传输以及 BSP／GAS 目标接口。
+
+AEV 的“全部真实第二流＋已查询第一流”粗信息，与这里的辅助记录并非字面上的嵌套信息。放进共同扩大的物理空间后，新增未读第一流信息不能自动继承 AEV 的粗条件界。本批使用自己的条件分组证明，不作这种替换。
+
+### 14.4 返回原测度后的支付
+
+以原辅助命中概率 \(\mathfrak t_\lambda(n)\) 定义
+\[
+ \begin{aligned}
+ g_{r,j,\lambda}(n)
+ &=\frac{\beta_\lambda[
+       \mathbf1_{\mathsf E_\lambda}\mathbf1_{\{\kappa_j\le r\}}]}
+       {\mathfrak t_\lambda(n)},\\
+ g_{\exp,j,\lambda}(n)
+ &=\frac{\beta_\lambda[
+       \mathbf1_{\mathsf E_\lambda}a_\beta^{\kappa_j}]}
+       {\mathfrak t_\lambda(n)} ,
+ \end{aligned}
+\]
+在分母为零处先赋零。这是原物理样本上的有界第一流分数。原密度中的命中分母精确消去；真正第二流和全部查询整数计数仍保留在原核中，只因这些分数不依赖它们，才在这一步积分为一。
+
+沿用 BSP／GAS 的
+\[
+ \varepsilon_{\rm split}=a_\beta^{-1}\Lambda h_Lq_*,
+ \qquad q_*=\lambda_R^2/V\le8\delta_R,\qquad
+ \iota_1=1,\quad\iota_G=2 ,
+\]
+对正文允许的原索引限制 \(q\)，得到
+\[
+ \begin{aligned}
+ \mathcal C(qg_{r,j}),\ \mathcal E(qg_{r,j})
+ &\le\iota_j a_\beta^{-r}\varepsilon_{\rm split},\\
+ \mathcal K(qg_{r,j})
+ &\le\iota_j a_\beta^{-r}\varepsilon_{\rm split}
+       +t^{-2}\ell_R .
+ \end{aligned}
+\]
+指数分数 \(g_{\exp,j}\) 的界删去 \(a_\beta^{-r}\)。普通修正不乘补边成本，也不因并用多个区域而重复计入。对任何已经付费的原物理分数 \(U^{\rm old}\)，取 \(q=1\) 的新分数 \(g\)，再用
+\(V^{\rm paid}=1-(1-U^{\rm old})(1-g)\)，即可由正性得到
+\(\mathcal C(V^{\rm paid})\le\mathcal C(U^{\rm old})+\mathcal C(g)\)。
+旧分数即使依赖实际第二流和未来查询，也是在新界完成之后使用该不等式；不能将它固定在补边条件核内部。
+
+### 14.5 可支付的成本窗与仍未支付的精确余项
+
+在正文明确假定的正缺陷塌缩族上，保持原 \(L=O(\log(1/\delta_R))\) 与 \(\Lambda=\delta_R^{-\theta}\)。若
+\[
+ r_R=\lfloor c_\kappa\log(1/\delta_R)\rfloor,\qquad
+ 0<c_\kappa<(1-\theta)/|\log a_\beta|,
+\]
+则已付部分为
+\[
+ O\!\left(
+ \delta_R^{1-\theta-c_\kappa|\log a_\beta|}
+ \log^2(1/\delta_R)\right)=o(1).
+\]
+这没有改变物理停止规则、查询期限、源律或原半径，也没有构造这样的塌缩族。固定 \(R\) 时，\(g_{r,j}\) 在费用支撑上递增至一，故三类有限费用 \(\mathcal X(qg_{r,j})\uparrow\mathcal X(q)\)。在 \(\mathfrak t=0\) 的整个完成空间上不能宣称该极限为一。
+
+仍需控制的是
+\[
+ \begin{aligned}
+ \operatorname{Tail}_{R,j}(r;q)
+ &=\mathcal C(q(1-g_{r,j}))\\
+ &=\sum_{\lambda\in\mathscr I_+}
+   \mathcal W_\lambda|\mathfrak d|\,q_\lambda
+   \frac{\omega_\lambda}{\varpi_\lambda}
+   E_{\alpha_\lambda\otimes\beta_\lambda}
+      [\mathbf1_{\mathsf E_\lambda}\mathbf1_{\{\kappa_j>r\}}].
+ \end{aligned}
+\]
+它保留完整原源分母和物理权重。固定 \(R\) 后令 \(r\to\infty\) 可使它趋零；当 \(R\) 同时变化且 \(r\) 被上述对数窗限制时，本批没有给出统一尾界。尚无 \(\kappa_j\) 与欧氏长度、查询数、Gaussian 时钟、源大小、AEV 深度或 collar 的可用比较，也没有统一正捕获比例或额外正费用的断言。
+
+### 14.6 下一项原测度问题
+
+下一批 P60 研究未命中目标的第一流分量质量，检验能否直接支付 OSMP 留下的一部分双端未命中区域。其作者形成、冻结、完整独审和采用另行记录；本 P59 不采用未完成的 P60。
+
+原 NS stopped capture/source-response 仍为主路线；唯一挑战路线保持 fixed-\(L\)、参考测度不变的原平面 fine-count KL 及原极限顺序。统一加权尾部、完整源费用、正捕获、非附着余项，以及原题 O1–O5 均保持 OPEN。本次只追加两件已有输出；formal ENTRY／plan／catalog 保持 P51，完整文件集维护待可执行环境恢复后完成。没有本地执行恢复证据，未运行一致性检查、zero-repack、数学程序或形式化验证。字节、JSON 与 Git 树核验只说明准确保存和写入范围。
