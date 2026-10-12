@@ -1,0 +1,737 @@
+{
+  "schema": "ising-3.3.4-mwa-root-adoption-2026-10-12-v1",
+  "unit": "Ising 3.3.4",
+  "root_adoption_record_at_utc": "2026-10-12 04:41:59 UTC",
+  "original_problem": {
+    "status": "OPEN, neither proved nor refuted",
+    "source": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/problem.md",
+    "identity": {
+      "bytes": 2498,
+      "LF": 18,
+      "CR": 0,
+      "git_blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+      "sha256": "4e4fdad365832edd608c6d980e585b3edfd988cb9ff686f8f71e085203d7dec8"
+    },
+    "full_read_LF": 18,
+    "exact_scope": "Critical free zero-field unit nearest-neighbor Z^3 Ising; fixed c>0 and Delta_sigma in (1/2,1); every positive real mesh without subsequence, unique real S' field and all real Schwartz mixed moments; non-Gaussian; scalar OS including clustering; smooth separated normalized Riesz kernels; full finite-admissible Mobius including SCT."
+  },
+  "initial_readonly_state": {
+    "observed_at_utc": "2026-10-12 03:53:32 UTC",
+    "main": "daa9de820bce9fc90b2a2e055a5bd7ec77c19199",
+    "root_tree": "1ed410f5862841e09106169f87930d63d6b949f2",
+    "entries": 19213,
+    "leaves": 17401,
+    "unit_count": 14,
+    "untruncated_responses": 19,
+    "directories_hash_checked": 1813,
+    "own_leaves": 1066,
+    "own_tree": "fa730b1456133c4beb26281f4957300631d178a8",
+    "previous_own_receipt": "7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6",
+    "all_own_previous_leaves_equal": true,
+    "AGENTS": {
+      "blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "bytes": 817,
+      "LF": 30,
+      "complete_fresh_root_read": true,
+      "AGENTS2_read": false
+    },
+    "source_delta": {
+      "previous_root": "9d5e59c6dc9f15e58a6732c679105d5f087d45c6",
+      "current_root": "1ed410f5862841e09106169f87930d63d6b949f2",
+      "changed_leaves": 1097,
+      "changed_by_unit": {
+        "research/critical-3d-ising-conformal-limit-3": 24,
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro": 2,
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10": 32,
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3": 931,
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7": 41,
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8": 48,
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9": 19
+      },
+      "source_identities": {
+        "own-ENTRY.md": {
+          "bytes": 36100,
+          "LF": 187,
+          "CR": 0,
+          "git_blob": "5c85529c7a4d411159ccce656b16a838ae05e75b",
+          "sha256": "01edb8e5133450bf782373589dbec27a047605e31925dde8ca11ae2dd27094d6"
+        },
+        "problem.md": {
+          "bytes": 2498,
+          "LF": 18,
+          "CR": 0,
+          "git_blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+          "sha256": "4e4fdad365832edd608c6d980e585b3edfd988cb9ff686f8f71e085203d7dec8"
+        },
+        "input-README.md": {
+          "bytes": 53920,
+          "LF": 355,
+          "CR": 0,
+          "git_blob": "2e261461cd62b2410fc61efe1df2724af2c92b47",
+          "sha256": "6d5a6e7d3123d85aac7ff4069a2d3a27abde4861c65f8b9ccb18b421bd218ea5"
+        },
+        "plain-ENTRY.md": {
+          "bytes": 64774,
+          "LF": 326,
+          "CR": 0,
+          "git_blob": "8c88a1808b15e811f107bb63d505c73f8e325b16",
+          "sha256": "addba95794da80f752e34d583f0e1ab156bbd4c509c0278992bf0b4f1d34e716"
+        }
+      }
+    }
+  },
+  "late_readonly_state": {
+    "observed_at_utc": "2026-10-12 04:31:18 UTC",
+    "main": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+    "root_tree": "7ad88eb173a164507091d0a05707b294b0e7f8b9",
+    "guard": {
+      "initial_tree": "1ed410f5862841e09106169f87930d63d6b949f2",
+      "parent_tree": "7ad88eb173a164507091d0a05707b294b0e7f8b9",
+      "child_tree": "7ad88eb173a164507091d0a05707b294b0e7f8b9",
+      "own_baseline_leaves": 1066,
+      "own_parent_leaves": 1066,
+      "own_parent_unchanged": true,
+      "selected_paths": [],
+      "other_unit_changes_since_intake": 462,
+      "all_parent_unselected_leaves_preserved": true,
+      "tree_verification": {
+        "initial": {
+          "root_tree": "1ed410f5862841e09106169f87930d63d6b949f2",
+          "entries": 19213,
+          "leaves": 17401,
+          "directories_checked": 1813,
+          "failures": []
+        },
+        "parent": {
+          "root_tree": "7ad88eb173a164507091d0a05707b294b0e7f8b9",
+          "entries": 19713,
+          "leaves": 17858,
+          "directories_checked": 1856,
+          "failures": []
+        },
+        "child": {
+          "root_tree": "7ad88eb173a164507091d0a05707b294b0e7f8b9",
+          "entries": 19713,
+          "leaves": 17858,
+          "directories_checked": 1856,
+          "failures": []
+        }
+      },
+      "failures": []
+    },
+    "changed_leaves_since_initial": 462,
+    "by_unit": {
+      "plain 3.3.1": 2,
+      "3.3.3": 460
+    },
+    "status": "Observed read-only state, not a claim of eventual publication parent or CAS success"
+  },
+  "formation_and_review": {
+    "mathematical_author": "/root/explore_activation",
+    "root_formation": "Assigned route and immutable locators; pre-freeze family-versus-complete bottleneck and root-access scope reminders; integration and author-side contribution, not an independent vote",
+    "nonauthor_reviewer": "/root/frontier_review",
+    "review_started_at_utc": "2026-10-12 04:13:58 UTC",
+    "review_frozen_at_utc": "2026-10-12 04:26:41 UTC",
+    "verdict": "PASS within exact AEV/CK/P58 contracts and stated scope",
+    "mandatory": 0,
+    "optional": 0,
+    "unresolved": 0,
+    "author_repairs": 0,
+    "new_MWA_independent_votes": 1,
+    "new_ancestor_votes": 0,
+    "root_new_independent_votes": 0,
+    "reviewer_direct_sources": {
+      "complete_bodies": 6,
+      "distinct_LF": 1697,
+      "classification": "Reviewer own readings only; not inherited by root"
+    },
+    "author_acceptance_frozen_at_utc": "2026-10-12 04:37:49 UTC",
+    "author_acceptance_reading_LF": {
+      "review": 234,
+      "review_sources": 491,
+      "review_receipt": 119
+    },
+    "frozen_unreviewed_and_null_fields": "Preserved as exact historical author-stage declarations; later acceptance is recorded here rather than retrospectively editing them"
+  },
+  "frozen_artifacts": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/physical-multi-witness-reliability-budget.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-multi-witness-reliability-budget.md",
+      "identity": {
+        "bytes": 28560,
+        "LF": 364,
+        "CR": 0,
+        "git_blob": "ffee6d2fa77bdf662142507af2e94702b12a94b0",
+        "sha256": "5df7ba37001d06e2f209af7d5f7f1e0675724d08a937af56d2d491fa750eb41c"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/physical-multi-witness-reliability-budget-sources.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-sources.json",
+      "identity": {
+        "bytes": 17648,
+        "LF": 258,
+        "CR": 0,
+        "git_blob": "af92866d13c1e6ea2be35fdbc27d9f510240be33",
+        "sha256": "24937346b54bd43b5fb6329d85c4cee95976a44068788b28cd0fd264db930837"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-physical-multi-witness-reliability-budget.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-multi-witness-reliability-budget.md",
+      "identity": {
+        "bytes": 26645,
+        "LF": 234,
+        "CR": 0,
+        "git_blob": "0b39a1ca7b07b5b893ae5e965676618775dcc14c",
+        "sha256": "f5c08cd536ae61cfa3f0ee34cb400bde7abf3a283d150374598eff594ac88a84"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/physical-multi-witness-reliability-budget-review-sources.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-review-sources.json",
+      "identity": {
+        "bytes": 24350,
+        "LF": 491,
+        "CR": 0,
+        "git_blob": "ec7768709a4d89609eda07124d817dc7a57e156c",
+        "sha256": "07504721cabdf291df26b6c7803566a130debeec00c21e0a924cf9cc8e6b9815"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/physical-multi-witness-reliability-budget-review-identities.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-review-identities.json",
+      "identity": {
+        "bytes": 4363,
+        "LF": 119,
+        "CR": 0,
+        "git_blob": "21d2b6b50f42b782eb3c9c299f3873b53e33e5a0",
+        "sha256": "9501c3e04c2f70834ff6383d77df4c99f0a744cd9bd44d6c3475ff4a32e0a9fa"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/frontier-source-audit-2026-10-12.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-source-audit-2026-10-12.md",
+      "identity": {
+        "bytes": 29249,
+        "LF": 312,
+        "CR": 0,
+        "git_blob": "ba21a4c25a53acb2c1e0039b15955e9cf5205934",
+        "sha256": "aa9e5f762fe5970fd94af808b8a63852ce0630f792263c4c0bde0d86fc7a35a9"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/frontier-source-audit-2026-10-12.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-source-audit-2026-10-12.json",
+      "identity": {
+        "bytes": 59905,
+        "LF": 1553,
+        "CR": 0,
+        "git_blob": "130cfa5e2e02c826984ff0a07b27eb41b141f7fe",
+        "sha256": "749726b5c943586211b8e39f717018de98c4c7826c1f8150f830aeb55921613b"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/frontier-leaf-comparison-2026-10-12.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-leaf-comparison-2026-10-12.json",
+      "identity": {
+        "bytes": 51136,
+        "LF": 1577,
+        "CR": 0,
+        "git_blob": "143f70106d77a5042eb6b59a014294d941e5433f",
+        "sha256": "eead5d602a3b045637995e28b9a05937f504ddb1bcfc9ba8fe53b9d53fea4fc9"
+      }
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/physical-multi-witness-reliability-budget-author-acceptance.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-author-acceptance.md",
+      "identity": {
+        "bytes": 4172,
+        "LF": 22,
+        "CR": 0,
+        "git_blob": "b1223a7d649642781e8b1928fcbce0e42ad5f709",
+        "sha256": "bce91f7d1d311a75df48d4951cf24b72e5c9fbadcf02eeb0119ca61116f0015b"
+      }
+    }
+  ],
+  "adopted_new_scope": [
+    "Complete coarse Bernoulli reliability under actual N2 and all queried N1 counts, original h+ fee transfer and thresholds",
+    "Overlap Gram-energy lower bound and disjoint missing-edge packing score",
+    "AEV depth remainder replaced by a contained low-reliability remainder at the same numerical budget",
+    "Fixed-R positive-reliability exhaustion only"
+  ],
+  "credited_existing_scope": [
+    "Finite increasing-event magnitude comparison already follows from P58/AEV/CK; no new general critical finite-energy theorem",
+    "P58 root access and same-first-current hit support; no new uniform component or source-parity theorem"
+  ],
+  "root_reading": {
+    "current_navigation": {
+      "problem": "full 18 LF",
+      "own_ENTRY": [
+        [
+          1,
+          32
+        ]
+      ],
+      "plain_ENTRY": [
+        [
+          1,
+          24
+        ]
+      ],
+      "input_README": [
+        [
+          1,
+          24
+        ]
+      ],
+      "input_readme_prior_display": "Full response retrieval and save; the first printed full body was truncated, so not counted as a new complete semantic read.",
+      "own_entry": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            75
+          ],
+          [
+            76,
+            150
+          ],
+          [
+            151,
+            187
+          ]
+        ],
+        "role": "Read current own ENTRY in full before adding a new current section; no ancestor source-reading inheritance."
+      },
+      "peer333_entry": {
+        "ranges": [
+          [
+            1,
+            28
+          ]
+        ],
+        "full_file_retrieved_and_identity_checked": true,
+        "complete": false
+      },
+      "peer333_latest_report": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            126
+          ]
+        ],
+        "scope": "Current published report only; source theorem/review reading is not inherited."
+      },
+      "plain_late_report": {
+        "ref": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+        "ranges": [
+          [
+            818,
+            949
+          ],
+          [
+            950,
+            1070
+          ],
+          [
+            1071,
+            1190
+          ]
+        ],
+        "scope": "Complete appended P59/P60 report material; not a fresh direct reading of embedded mathematical authors or reviews"
+      },
+      "peer333_late_entry": {
+        "ref": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+        "ranges": [
+          [
+            13,
+            18
+          ]
+        ],
+        "changed_prose": [
+          [
+            15,
+            16
+          ]
+        ],
+        "complete": false
+      },
+      "peer333_late_report": {
+        "ref": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+        "ranges": [
+          [
+            1,
+            153
+          ]
+        ],
+        "complete": true,
+        "scope": "Full PPD/LPO report only; source authors/reviews not inherited"
+      }
+    },
+    "mathematical_and_review": {
+      "AEV_main": [
+        [
+          1,
+          301
+        ]
+      ],
+      "CCL_main": [
+        [
+          1,
+          205
+        ]
+      ],
+      "CCL_review": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            39
+          ],
+          [
+            40,
+            120
+          ]
+        ],
+        "display_recovery": "Prior combined display truncated within CCL review; LF40–120 reread separately to cover the affected middle."
+      },
+      "LC_v2_local": [
+        [
+          1,
+          197
+        ]
+      ],
+      "LC_review_local": {
+        "ranges": [
+          [
+            1,
+            108
+          ]
+        ],
+        "identity_matches_current_tree": true
+      },
+      "OQ_main": [
+        [
+          1,
+          192
+        ]
+      ],
+      "OQ_review": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            165
+          ],
+          [
+            55,
+            115
+          ]
+        ],
+        "display_recovery": "The earlier combined main+review display omitted 322 tokens; LF55–115 was separately reprinted and read at 2026-10-12 04:13:10 UTC to recover the affected sections 4–6."
+      },
+      "MWA_v1_main": {
+        "ranges": [
+          [
+            1,
+            165
+          ],
+          [
+            166,
+            364
+          ]
+        ],
+        "complete": true,
+        "role": "root integration and coformation, not an independent reviewer"
+      },
+      "MWA_v1_sources": {
+        "ranges": [
+          [
+            1,
+            258
+          ]
+        ],
+        "complete": true
+      },
+      "frontier_memo": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            165
+          ],
+          [
+            166,
+            312
+          ]
+        ],
+        "scope": "Secondary source audit by frontier_review; root does not inherit its direct source readings or author verdicts."
+      },
+      "frontier_sources": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            420
+          ],
+          [
+            421,
+            825
+          ],
+          [
+            826,
+            1220
+          ],
+          [
+            1221,
+            1553
+          ]
+        ],
+        "scope": "Full metadata source ledger read. No inheritance of auditor's direct theorem-source readings."
+      },
+      "MWA_review": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            128
+          ],
+          [
+            129,
+            234
+          ]
+        ],
+        "role": "root integration reads independent noncontributor review; this is not a second review vote"
+      },
+      "MWA_review_sources": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            253
+          ],
+          [
+            254,
+            491
+          ]
+        ],
+        "scope": "Independent review metadata, not a new root mathematical vote"
+      },
+      "MWA_review_identity_receipt": {
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            119
+          ]
+        ],
+        "scope": "Metadata-only receipt, not mathematical review"
+      },
+      "MWA_author_acceptance": {
+        "ranges": [
+          [
+            1,
+            22
+          ]
+        ],
+        "complete": true,
+        "role": "Author acceptance record; no new review vote"
+      }
+    },
+    "retained_AEV_review": "Root's prior complete reading remains recorded from the preceding AEV phase; current exact identity checked, not claimed as a fresh 144-LF read this phase",
+    "P58_direct_body_scope": "Root parsed/rehashed the carrier and exact two raw_text bodies but did not personally reread complete P58 mathematical main/review; MWA author and new reviewer did",
+    "frontier_diff_scope": "Whole metadata parsed/hash checked, not treated as another whole mathematical body",
+    "frontier_source_bytes": {
+      "cache_files_independently_checked": 29,
+      "identity_components": [
+        "bytes",
+        "LF",
+        "CR",
+        "Git blob",
+        "SHA256"
+      ],
+      "matched_fixed_tree_blobs": true,
+      "failures": 0,
+      "semantic_reading_inheritance": false
+    },
+    "outside_batch": "AGO and later AD2 are separately formed/reviewed; any root readings in those phases do not issue a MWA or ancestor vote"
+  },
+  "late_source_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+      "ref": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+      "identity": {
+        "bytes": 95708,
+        "LF": 1190,
+        "CR": 0,
+        "git_blob": "9b5936137d41110ff98bc983338ec28e0e78cafb",
+        "sha256": "93b8f4d6c9f09b84349fecce87a89b9db4619f5056dc231c6a769cda1a76e791"
+      },
+      "root_read_ranges": [
+        [
+          818,
+          949
+        ],
+        [
+          950,
+          1070
+        ],
+        [
+          1071,
+          1190
+        ]
+      ],
+      "whole_report_semantic": false,
+      "scope": "Complete appended P59/P60 report sections only, not embedded author/reviewer bodies"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "ref": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+      "identity": {
+        "bytes": 174211,
+        "LF": 436,
+        "CR": 0,
+        "git_blob": "229d1f8c1c7a4c89ab394a840a98b7eb9505fe80",
+        "sha256": "fe60958a116002b1bd940672fe9d1c98fc894f81ccba9b23ea6d73ba2f5ce158"
+      },
+      "root_read_ranges": [
+        [
+          13,
+          18
+        ]
+      ],
+      "changed_prose_ranges": [
+        [
+          15,
+          16
+        ]
+      ],
+      "whole_semantic": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-padding-pool-and-pointwise-obstruction-2026-10-12.md",
+      "ref": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+      "identity": {
+        "bytes": 11305,
+        "LF": 153,
+        "CR": 0,
+        "git_blob": "1c8a9752129acd6251d780802ce289a78ebe55bc",
+        "sha256": "974fa834cdda779834588f04e8d377aa219704770f28db40f8bf8fb6ae1c59a0"
+      },
+      "root_read_ranges": [
+        [
+          1,
+          153
+        ]
+      ],
+      "whole_semantic": true,
+      "scope": "Report only, no direct PPD/LPO proof/review reading inherited"
+    }
+  ],
+  "preserved_failures_and_recoveries": [
+    {
+      "event": "P58 canonical fetch returned correct blob tag but empty full body",
+      "recovery": "Full immutable blob recovered; entire carrier and exact main/review raw_text five identities checked",
+      "state": {
+        "operation": "whole canonical file retrieval of P58 carrier",
+        "ref": "daa9de820bce9fc90b2a2e055a5bd7ec77c19199",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+        "tree_blob": "f906bdaaf5d01b28160087b1c275925923b26e0a",
+        "tree_bytes": 1389196,
+        "returned_sha": "f906bdaaf5d01b28160087b1c275925923b26e0a",
+        "returned_content_chars": 0,
+        "isError": false,
+        "structured_keys": [
+          "content",
+          "encoding",
+          "sha",
+          "display_url",
+          "display_title"
+        ],
+        "parse_error": "SyntaxError: Unexpected end of JSON input",
+        "semantic_read": false
+      }
+    },
+    {
+      "event": "P58 recovery script parse failure before any execution",
+      "recovery": "Corrected root-authored metadata syntax; no side effect",
+      "state": {
+        "error": "SyntaxError: Invalid regular expression flags",
+        "stage": "JavaScript parse before any statement/tool call in the prior cell",
+        "recovery": "Use suffix comparisons instead of a regex containing an escaped slash",
+        "external_effects": 0
+      }
+    },
+    {
+      "event": "Combined source displays truncated",
+      "recovery": "Root CCL review LF40–120 and OQ review LF55–115 separately fully read; author/reviewer distinct display recoveries retained in their original ledgers"
+    },
+    {
+      "kind": "root metadata identity command supplied second path, interpreted as output destination; local peer333 late ENTRY cache overwritten by identity JSON, remote and stored exact raw response unchanged",
+      "observed_at_utc": "2026-10-12 04:38:01 UTC",
+      "overwritten_local_identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/sources/peer333_late_entry.md",
+        "identity": {
+          "bytes": 308,
+          "LF": 10,
+          "CR": 0,
+          "git_blob": "e4e27f58fbbc59222d6bbe0fb0644d00dc883052",
+          "sha256": "866c8bb3f150a1a8351a94b06245c77bea202958664ac3e421a768f5b5a06685"
+        }
+      },
+      "canonical_sha": "229d1f8c1c7a4c89ab394a840a98b7eb9505fe80",
+      "recovery": "restore complete UTF-8 from unmodified canonical response then independently hash; changed-lines reading came from the stored full canonical response, not overwritten cache"
+    },
+    {
+      "scope": "Local prepublication assembly",
+      "failed_assumption": "Expected second-level old ENTRY heading not found; report had been written locally, ENTRY and remote untouched",
+      "resolution": "Read exact existing heading, then prepend current navigation preserving all old body except explicitly renamed old current heading."
+    },
+    {
+      "event": "MWA reviewer source copies with one extra terminal LF",
+      "scope": "Seven reviewer-local source copies; exact recovery only after all declared identities matched",
+      "record": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-review-sources.json",
+      "root_did_not_replay_recovery": true
+    },
+    {
+      "event": "Frontier fixed frozen-source retrieval and reconstruction history",
+      "scope": "Read-only exact-source recovery recorded by auditor; root independently rehashed recovered cached bytes but did not inherit source semantic reading",
+      "record": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-source-audit-2026-10-12.json"
+    }
+  ],
+  "unpaid": [
+    "Actual scale-uniform low-reliability or joint light-component/large-filling-cost fee tail",
+    "Unweighted full-space source cost, spatial escape and protected-core coverage/occupation where required",
+    "Positive same-law macroscopic response/non-Gaussian amplitude",
+    "All original normalization, full-mesh uniqueness, field/moment and OS/clustering/conformal obligations"
+  ],
+  "execution": {
+    "python": "uv run --no-project python",
+    "program_scope": "Root-authored text/JSON/hash/tree metadata only",
+    "mathematical_programs": 0,
+    "numerical_experiments": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "formal_checkers": 0,
+    "received_helpers_executed": 0,
+    "Git_CLI_calls": 0,
+    "other_unit_writes": 0,
+    "external_messages": 0
+  },
+  "publication_contract": {
+    "only_writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+    "existing_file_change": "ENTRY.md: prepend a new current section; rename only the preceding AEV current marker as historical; preserve all remaining bytes",
+    "old_entry_identity": {
+      "bytes": 36100,
+      "LF": 187,
+      "CR": 0,
+      "git_blob": "5c85529c7a4d411159ccce656b16a838ae05e75b",
+      "sha256": "01edb8e5133450bf782373589dbec27a047605e31925dde8ca11ae2dd27094d6"
+    },
+    "all_unchanged_parent_leaves_must_be_preserved": true,
+    "ref_update": "main, force false, actual expected parent; reread after any rejected lease",
+    "status": "Pending at assembly; actual commit/ref/full raw readback stored later in separate publication receipt"
+  }
+}

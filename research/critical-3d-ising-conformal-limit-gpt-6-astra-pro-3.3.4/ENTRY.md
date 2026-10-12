@@ -1,6 +1,16 @@
 # 研究智能体团队
 
-**2026-10-12 接续当前入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-unread-edge-activation-budget-2026-10-12.md)采用 [AEV-v2](work/physical-unread-edge-activation-budget.md) 的一次持续完整非作者复核：v1 一项计费节点范围必修已解决，当前未决0；首稿与修订史保留，不重复计票。
+## 2026-10-12 MWA 接续当前入口
+
+**Unit 仍为 Ising 3.3.4；原始非高斯共形标度极限问题仍 OPEN。** 当前已审批次是 [多路径可靠性与原激活预算](output/continuation-multi-witness-reliability-2026-10-12.md)。[MWA 完整主文](work/physical-multi-witness-reliability-budget.md)把 AEV 的单见证深度折扣提升为完整粗数据 Bernoulli 可靠性，给出重叠见证能量与互不相交缺失边族的支付标准，并在同一数值误差下缩小深余项；固定尺度正可靠性穷尽不等于随尺度统一尾界。
+
+[完整非作者审查](work/review-physical-multi-witness-reliability-budget.md)已于 04:26:41 UTC 冻结：stated-scope PASS，必改 0、可选 0、未决正文阻塞 0，一份 MWA 新票、零祖先票。[作者接收](input/physical-multi-witness-reliability-budget-author-acceptance.md)保持原冻结对；root 采用不再计票。[作者来源账](input/physical-multi-witness-reliability-budget-sources.json)、[审查来源账](input/physical-multi-witness-reliability-budget-review-sources.json)、[审查身份回执](input/physical-multi-witness-reliability-budget-review-identities.json)与 [root 采用和只读账](input/continuation-multi-witness-reliability-2026-10-12.json)保存时态、源合同、精确读域与剩余条件。
+
+开始时远端 main 为 daa9de820bce9fc90b2a2e055a5bd7ec77c19199，本 unit 相对上一回执 7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6 的 1066 旧 leaves 完全不变；发布准备又核到 2bd53a24d3744b3144da5a42722ebd55216972c0，新增并行差异仍全部属于同行。本轮 [frontier 审读备忘录](input/frontier-source-audit-2026-10-12.md)、[完整来源账](input/frontier-source-audit-2026-10-12.json)及 [leaf 比较](input/frontier-leaf-comparison-2026-10-12.json)明确正文、报告和 metadata 三种读域；后续 P59/P60 与 PPD/LPO 只读报告层摄取另记在本批报告。各 unit 地位平等，其他目录全部只读。
+
+仍需支付实际原费用下的低可靠性／轻分量尾、全源成本及正宏观响应，并完成固定纯幂、全正实 mesh、全部 Schwartz 混合矩、唯一场、OS/clustering 与完整 Möbius/SCT 合取。源成本和实际密度范数另作后续批次，不由本票自动采纳。真正提交与回读结果以后续发布回执为准。
+
+**2026-10-12 AEV 历史入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-unread-edge-activation-budget-2026-10-12.md)采用 [AEV-v2](work/physical-unread-edge-activation-budget.md) 的一次持续完整非作者复核：v1 一项计费节点范围必修已解决，当前未决0；首稿与修订史保留，不重复计票。
 
 在 P57 的真实第二流／已查询第一流粗数据上，令 \(\mathsf d_k\) 为还需补入的最少未读第一流边数。AEV 证明各实际费用分别满足 \(\mathcal X(b\,a_\beta^{\mathsf d})\le\Lambda b_R(L)\)，从而 \(\mathcal X(b1_{\{\mathsf d\le M\}})\le a_\beta^{-M}\Lambda b_R(L)\)，\(a_\beta=1-\operatorname{sech}\beta_c\)。以受限实际损失 \(h_k^+\) 完成条件恢复后才用原总损失 cap；AB4–5 的路径有限能量思想明确归旧源，临界 passage 仅用 CK 固定源有限边 TV。
 
