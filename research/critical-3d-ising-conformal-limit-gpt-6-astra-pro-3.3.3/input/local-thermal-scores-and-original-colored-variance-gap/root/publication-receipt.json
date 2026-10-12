@@ -1,0 +1,1877 @@
+{
+  "kind": "Actual LTS natural-batch publication and complete fixed-commit readback",
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "original_problem": "OPEN",
+  "recorded_after_complete_readback_utc": "2026-10-12 12:42:04 UTC",
+  "research_commit": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+  "parent": "98f37b05873e97ff457be2a0fc96af92c1b45ddc",
+  "root_tree": "851691e0a85c123041aad51dd62771017decba52",
+  "own_tree": "6dff844e1923a5af3a770c7201359a7a1b695dff",
+  "actual_research_commit": {
+    "sha": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+    "node_id": "C_kwDOUxwH_toAKDMzZjFhMjExMjhkZjc4OGI0NTY1ZTMwZmZiYTFiYTdkZmQzOTU3YjE",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T12:41:25Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T12:41:25Z"
+    },
+    "tree": {
+      "sha": "851691e0a85c123041aad51dd62771017decba52",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/851691e0a85c123041aad51dd62771017decba52"
+    },
+    "message": "Ising 3.3.3: local thermal scores and the original colored variance gap\n\nProve finite local-tilt score identities, the exact auxiliary noise budget, the overlap projection correction and physical-spin lower certificates in the original joint law. Pay the nearest-neighbor O(R^3) noise estimate while retaining the unproved same-family thermal response and noise-to-energy inputs.\n\nPreserve the full author, independent preparation, complete nonauthor review and actual author acceptance; one scoped PASS with no candidate repair. Keep all original source roles and exact publication bindings. No original terminal-pool response floor or non-Gaussian conformal scaling limit is claimed. Only Ising 3.3.3 changes.",
+    "parents": [
+      {
+        "sha": "98f37b05873e97ff457be2a0fc96af92c1b45ddc",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/98f37b05873e97ff457be2a0fc96af92c1b45ddc",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/98f37b05873e97ff457be2a0fc96af92c1b45ddc"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "actual_branch_after_publication": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main",
+    "object": {
+      "sha": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "type": "commit",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/33f1a21128df788b4565e30ffba1ba7dfd3957b1"
+    }
+  },
+  "counts": {
+    "changed_paths": 110,
+    "new_paths": 107,
+    "exact_additive_navigation": 3,
+    "unique_blobs": 91,
+    "new_create_blob_calls": 86,
+    "reused_published_blobs": 5,
+    "total_path_bytes": 4485769,
+    "original_packet_bindings": 275,
+    "original_packet_resident_files": 70,
+    "root_bound_files": 24,
+    "root_resident_files": 25,
+    "complete_utf8_readbacks": 110
+  },
+  "staging_manifest": {
+    "path": "oct12-lts-publication-v1/staging-manifest.json",
+    "bytes": 114544,
+    "LF": 1576,
+    "sha256": "7ec2be7503559ed219b201eb24b0e17d0c27895e7098c019db59dbbb8b18b1e3",
+    "git_blob": "0eb2c3a21826b84afa69ba79da5c2f354a0eeed4"
+  },
+  "root_reception_freeze": {
+    "bytes": 10892,
+    "LF": 272,
+    "sha256": "d1b60f29239bc2a5279a9e0242e16aa4d603799852f71ffbeeba1fa0cb4a1179",
+    "git_blob": "2d6aa3ed9df81e8707e1df7586e507775805777f"
+  },
+  "initial_attempt": {
+    "commit": "c32b640ba9404860d89bc81554597d4e69c223b4",
+    "parent": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+    "root_tree": "9b41853660a69469cc1783c3cf4d914d4d660e63",
+    "actual_update_response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T12:39:30Z. Please include `5D7C:252489:4C416:F80C2:6ACCD500` when reporting this issue.'}]"
+        }
+      ],
+      "structuredContent": {
+        "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-12T12:39:30Z. Please include `5D7C:252489:4C416:F80C2:6ACCD500` when reporting this issue.'}]",
+        "error_code": "UNKNOWN"
+      },
+      "isError": true
+    },
+    "followup_actual_ref": {
+      "ref": "refs/heads/main",
+      "node_id": "REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main",
+      "object": {
+        "sha": "98f37b05873e97ff457be2a0fc96af92c1b45ddc",
+        "type": "commit",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/98f37b05873e97ff457be2a0fc96af92c1b45ddc"
+      }
+    },
+    "followup_actual_commit": {
+      "sha": "98f37b05873e97ff457be2a0fc96af92c1b45ddc",
+      "node_id": "C_kwDOUxwH_toAKDk4ZjM3YjA1ODczZTk3ZmY0NTdiZTJhMGZjOTZhZjkyYzFiNDVkZGM",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/98f37b05873e97ff457be2a0fc96af92c1b45ddc",
+      "html_url": "https://github.com/ACACIA0047/ising-model/commit/98f37b05873e97ff457be2a0fc96af92c1b45ddc",
+      "author": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-12T12:38:43Z"
+      },
+      "committer": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-12T12:38:43Z"
+      },
+      "tree": {
+        "sha": "2478b9dd545b2662074c0e08557b508c78a56ef7",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2478b9dd545b2662074c0e08557b508c78a56ef7"
+      },
+      "message": "Ising 3.3.8 batch 22: prove original prefix-entropy geometry costs and full-history obstruction",
+      "parents": [
+        {
+          "sha": "4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/4df1a13a71a6d8f7d496d51d2186f4be167560b3",
+          "html_url": "https://github.com/ACACIA0047/ising-model/commit/4df1a13a71a6d8f7d496d51d2186f4be167560b3"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "own_tree_still_original": "6eaf3ef444ff62667b11beee2d69ae9cecb989be",
+    "scope": "The first update returned a GitHub UNKNOWN server error. The subsequent actual main was a sibling-unit commit directly on the old parent, with the own tree unchanged. This is not evidence of automatic approval rejection and no force was used."
+  },
+  "root_orchestration_recovery": {
+    "initial_error": "Create-commit tool response exposes no message field; root assumed it did and stopped before retry commit creation.",
+    "recovery": "Actual read-only GET of created original commit supplied its exact message; reused unchanged.",
+    "candidate_bytes_modified": false
+  },
+  "successful_update_response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "success": true
+    },
+    "isError": false
+  },
+  "publication_error_counts": {
+    "GitHub_update_UNKNOWN": 1,
+    "root_missing_response_field_guard": 1,
+    "blob_create_errors": 0,
+    "complete_readback_errors": 0,
+    "candidate_repairs": 0
+  },
+  "concurrency": {
+    "actual_retry_parent_root": {
+      "sha": "2478b9dd545b2662074c0e08557b508c78a56ef7",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2478b9dd545b2662074c0e08557b508c78a56ef7",
+      "tree": [
+        {
+          "path": ".gitignore",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+          "size": 47,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+        },
+        {
+          "path": "AGENTS.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+          "size": 817,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+        },
+        {
+          "path": "AGENTS2.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+          "size": 427,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+        },
+        {
+          "path": "research",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "ca67773b326710eda7e43961e2693cca26fe0e4f",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/ca67773b326710eda7e43961e2693cca26fe0e4f"
+        },
+        {
+          "path": "sidecar",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+        },
+        {
+          "path": "template",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+        },
+        {
+          "path": "workflow",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+        }
+      ],
+      "truncated": false
+    },
+    "actual_retry_parent_research": {
+      "sha": "ca67773b326710eda7e43961e2693cca26fe0e4f",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/ca67773b326710eda7e43961e2693cca26fe0e4f",
+      "tree": [
+        {
+          "path": ".gitkeep",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "size": 1,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-defect",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "f01e2787521a482b4f4a629bf6de6cde9031422f",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f01e2787521a482b4f4a629bf6de6cde9031422f"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "899ce1b3f4af44190f4acc0582bf8e9e1f87964d",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/899ce1b3f4af44190f4acc0582bf8e9e1f87964d"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "6eaf3ef444ff62667b11beee2d69ae9cecb989be",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/6eaf3ef444ff62667b11beee2d69ae9cecb989be"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "7e98dc74dd9529169d58ce5e1d268184e3a8b990",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7e98dc74dd9529169d58ce5e1d268184e3a8b990"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5dd01b7487670ff01cfb5a25cc59f4bc500ff2b5",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5dd01b7487670ff01cfb5a25cc59f4bc500ff2b5"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "4eb2ad998e6fc96d702507a7b704c21368913006",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/4eb2ad998e6fc96d702507a7b704c21368913006"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b1f06e0e27d17d958ede7993356122f1b10a198"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "9b984138f6c87631ebaeb3a440e6691c73ac4903",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b984138f6c87631ebaeb3a440e6691c73ac4903"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2f9b13357ab2f3c8d3ad6e410cb9b2494d54fe1d",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2f9b13357ab2f3c8d3ad6e410cb9b2494d54fe1d"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2dc7001d08185d185eea5bd68a7a73a7211cd07b",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2dc7001d08185d185eea5bd68a7a73a7211cd07b"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+        }
+      ],
+      "truncated": false
+    },
+    "actual_result_root": {
+      "sha": "851691e0a85c123041aad51dd62771017decba52",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/851691e0a85c123041aad51dd62771017decba52",
+      "tree": [
+        {
+          "path": ".gitignore",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+          "size": 47,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+        },
+        {
+          "path": "AGENTS.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+          "size": 817,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+        },
+        {
+          "path": "AGENTS2.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+          "size": 427,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+        },
+        {
+          "path": "research",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "27997522742d0c1e7f55db7aa824f8c286500a22",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/27997522742d0c1e7f55db7aa824f8c286500a22"
+        },
+        {
+          "path": "sidecar",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+        },
+        {
+          "path": "template",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+        },
+        {
+          "path": "workflow",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+        }
+      ],
+      "truncated": false
+    },
+    "actual_result_research": {
+      "sha": "27997522742d0c1e7f55db7aa824f8c286500a22",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/27997522742d0c1e7f55db7aa824f8c286500a22",
+      "tree": [
+        {
+          "path": ".gitkeep",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "size": 1,
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-defect",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "f01e2787521a482b4f4a629bf6de6cde9031422f",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f01e2787521a482b4f4a629bf6de6cde9031422f"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "899ce1b3f4af44190f4acc0582bf8e9e1f87964d",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/899ce1b3f4af44190f4acc0582bf8e9e1f87964d"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "6dff844e1923a5af3a770c7201359a7a1b695dff",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/6dff844e1923a5af3a770c7201359a7a1b695dff"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "7e98dc74dd9529169d58ce5e1d268184e3a8b990",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7e98dc74dd9529169d58ce5e1d268184e3a8b990"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "5dd01b7487670ff01cfb5a25cc59f4bc500ff2b5",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5dd01b7487670ff01cfb5a25cc59f4bc500ff2b5"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "4eb2ad998e6fc96d702507a7b704c21368913006",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/4eb2ad998e6fc96d702507a7b704c21368913006"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b1f06e0e27d17d958ede7993356122f1b10a198"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "9b984138f6c87631ebaeb3a440e6691c73ac4903",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b984138f6c87631ebaeb3a440e6691c73ac4903"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2f9b13357ab2f3c8d3ad6e410cb9b2494d54fe1d",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2f9b13357ab2f3c8d3ad6e410cb9b2494d54fe1d"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2dc7001d08185d185eea5bd68a7a73a7211cd07b",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2dc7001d08185d185eea5bd68a7a73a7211cd07b"
+        },
+        {
+          "path": "critical-3d-ising-conformal-limit",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+        }
+      ],
+      "truncated": false
+    },
+    "same_verified_own_tree_after_rebase": true,
+    "all_other_13_units_and_shared_files_unchanged": true,
+    "old_own_existing_non_navigation_files_unchanged": true,
+    "old_backend_fully_stopped": "UNKNOWN",
+    "unconfirmed_oct8_continuation_credited": false
+  },
+  "exact_blob_creation": [
+    {
+      "expected": "00b6c1ca69a6d6c6370b0977ccc71c1893ffbd93",
+      "returned": "00b6c1ca69a6d6c6370b0977ccc71c1893ffbd93"
+    },
+    {
+      "expected": "0341ca205b505aecad67c9c602ce653ef2580c79",
+      "returned": "0341ca205b505aecad67c9c602ce653ef2580c79"
+    },
+    {
+      "expected": "04d5cf2bb1cb7cd55880551abf721d8cbea7cf13",
+      "returned": "04d5cf2bb1cb7cd55880551abf721d8cbea7cf13"
+    },
+    {
+      "expected": "0980e5e4b1d19d26dad357a0f5447a07619ed607",
+      "returned": "0980e5e4b1d19d26dad357a0f5447a07619ed607"
+    },
+    {
+      "expected": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "returned": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c"
+    },
+    {
+      "expected": "0e929c8e7451d94cc4132bddcd10a102a38fe654",
+      "returned": "0e929c8e7451d94cc4132bddcd10a102a38fe654"
+    },
+    {
+      "expected": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "returned": "0f12d27ea09eae4597d030bfe1104fa65e853765"
+    },
+    {
+      "expected": "0f6bb8590d12f1b5daad4daf0181f608081c188c",
+      "returned": "0f6bb8590d12f1b5daad4daf0181f608081c188c"
+    },
+    {
+      "expected": "18042177d04738fd4328d23e4f5b832c61866fa9",
+      "returned": "18042177d04738fd4328d23e4f5b832c61866fa9"
+    },
+    {
+      "expected": "19d6de30e1022f8dd1fe990f8fec7da323706061",
+      "returned": "19d6de30e1022f8dd1fe990f8fec7da323706061"
+    },
+    {
+      "expected": "1f8f3eaa75c7fe16780547ca67c1db6004b1d5b2",
+      "returned": "1f8f3eaa75c7fe16780547ca67c1db6004b1d5b2"
+    },
+    {
+      "expected": "2554930e7fa3f7af542d42252b6960a38f1bb2c6",
+      "returned": "2554930e7fa3f7af542d42252b6960a38f1bb2c6"
+    },
+    {
+      "expected": "2974cdd870b9a5b9c373d8afaba7fd8ce92624b5",
+      "returned": "2974cdd870b9a5b9c373d8afaba7fd8ce92624b5"
+    },
+    {
+      "expected": "2d6aa3ed9df81e8707e1df7586e507775805777f",
+      "returned": "2d6aa3ed9df81e8707e1df7586e507775805777f"
+    },
+    {
+      "expected": "2ddc55035a36639a03d3315d8a667f845972bd22",
+      "returned": "2ddc55035a36639a03d3315d8a667f845972bd22"
+    },
+    {
+      "expected": "31d0f828870f12e00937fa6128fe0882dbfab338",
+      "returned": "31d0f828870f12e00937fa6128fe0882dbfab338"
+    },
+    {
+      "expected": "381d20f369717f78acfb6fd07c14d8c16375d3ff",
+      "returned": "381d20f369717f78acfb6fd07c14d8c16375d3ff"
+    },
+    {
+      "expected": "3ca885e7286815bb2ff272b75b16fcdd8227bbc3",
+      "returned": "3ca885e7286815bb2ff272b75b16fcdd8227bbc3"
+    },
+    {
+      "expected": "3efee17c87122d7f838a465dd157c93a28400dd5",
+      "returned": "3efee17c87122d7f838a465dd157c93a28400dd5"
+    },
+    {
+      "expected": "4092c46e6f8a6eae6efeb27735a355bd4db21cc9",
+      "returned": "4092c46e6f8a6eae6efeb27735a355bd4db21cc9"
+    },
+    {
+      "expected": "456eae7089c3a7fa590b07559c985d5272a101c9",
+      "returned": "456eae7089c3a7fa590b07559c985d5272a101c9"
+    },
+    {
+      "expected": "45ad39b7b276d7cb9362bf9a1ce82c1b13e27885",
+      "returned": "45ad39b7b276d7cb9362bf9a1ce82c1b13e27885"
+    },
+    {
+      "expected": "473ae08c6bff88c244d92409ba018f818a420e09",
+      "returned": "473ae08c6bff88c244d92409ba018f818a420e09"
+    },
+    {
+      "expected": "478116dda5023361986c52292589c7add2888394",
+      "returned": "478116dda5023361986c52292589c7add2888394"
+    },
+    {
+      "expected": "4a9cba4ae01ab151b4e794b37c0dacdb8bea79f9",
+      "returned": "4a9cba4ae01ab151b4e794b37c0dacdb8bea79f9"
+    },
+    {
+      "expected": "4cc66baff1a9e11efefe57bed11332d70ed4f1c7",
+      "returned": "4cc66baff1a9e11efefe57bed11332d70ed4f1c7"
+    },
+    {
+      "expected": "4e516e7984955e0fd1ee100895da7dc85fb7648b",
+      "returned": "4e516e7984955e0fd1ee100895da7dc85fb7648b"
+    },
+    {
+      "expected": "56bcb6f47f94cd979cff52995cae49a16a2624c7",
+      "returned": "56bcb6f47f94cd979cff52995cae49a16a2624c7"
+    },
+    {
+      "expected": "5790f74eb9e35d305903433acda9a26fb3197b81",
+      "returned": "5790f74eb9e35d305903433acda9a26fb3197b81"
+    },
+    {
+      "expected": "59f758530584f0eb75157c431d464693b435f8c9",
+      "returned": "59f758530584f0eb75157c431d464693b435f8c9"
+    },
+    {
+      "expected": "5a029273d128a18b5f11d6121acba44403a9025d",
+      "returned": "5a029273d128a18b5f11d6121acba44403a9025d"
+    },
+    {
+      "expected": "5d515f9f79426b2db42ecff9ff87e831eba2eb4e",
+      "returned": "5d515f9f79426b2db42ecff9ff87e831eba2eb4e"
+    },
+    {
+      "expected": "623185d94ca9ede4aa126fb7cf71f98b6c726910",
+      "returned": "623185d94ca9ede4aa126fb7cf71f98b6c726910"
+    },
+    {
+      "expected": "64bdc7fb4625fe1a331c3320a8866af23c9861a0",
+      "returned": "64bdc7fb4625fe1a331c3320a8866af23c9861a0"
+    },
+    {
+      "expected": "6ccf4afe47a4e75b9e18304e0ba8228b7c70f537",
+      "returned": "6ccf4afe47a4e75b9e18304e0ba8228b7c70f537"
+    },
+    {
+      "expected": "6fad0aea168608db764455dfdd19bb29f650ec28",
+      "returned": "6fad0aea168608db764455dfdd19bb29f650ec28"
+    },
+    {
+      "expected": "71a6c21907e1dc6cefc130912b3a6e2cecba3139",
+      "returned": "71a6c21907e1dc6cefc130912b3a6e2cecba3139"
+    },
+    {
+      "expected": "7365152ce5851e4b7a5b463fa0d0cc5286f8eca1",
+      "returned": "7365152ce5851e4b7a5b463fa0d0cc5286f8eca1"
+    },
+    {
+      "expected": "74096eb8dd067688c001fe99aca0a53f855f9445",
+      "returned": "74096eb8dd067688c001fe99aca0a53f855f9445"
+    },
+    {
+      "expected": "783a62fe2bb27f2db4e3949a046ed41449d0e895",
+      "returned": "783a62fe2bb27f2db4e3949a046ed41449d0e895"
+    },
+    {
+      "expected": "7fe5e6d5297659742e555e8655828466eb1f2256",
+      "returned": "7fe5e6d5297659742e555e8655828466eb1f2256"
+    },
+    {
+      "expected": "8231bf503d3aee724723ce273d2190afcbd1cbdc",
+      "returned": "8231bf503d3aee724723ce273d2190afcbd1cbdc"
+    },
+    {
+      "expected": "828ab9fa48478cfc8872b0e8742e3cf343facc9e",
+      "returned": "828ab9fa48478cfc8872b0e8742e3cf343facc9e"
+    },
+    {
+      "expected": "830910f975813ecbdb1bd854dcf24a2257e1b5e9",
+      "returned": "830910f975813ecbdb1bd854dcf24a2257e1b5e9"
+    },
+    {
+      "expected": "854ea51ae7841a6c95d9342be6f9132c1354703c",
+      "returned": "854ea51ae7841a6c95d9342be6f9132c1354703c"
+    },
+    {
+      "expected": "8862303702452f1ffae772dae4e0fec384ed8c85",
+      "returned": "8862303702452f1ffae772dae4e0fec384ed8c85"
+    },
+    {
+      "expected": "89442bdfe8608468b96c19f30a6980910a79aa67",
+      "returned": "89442bdfe8608468b96c19f30a6980910a79aa67"
+    },
+    {
+      "expected": "8d8bfbcfa5883c65cd8b9906a849e51d803b18b7",
+      "returned": "8d8bfbcfa5883c65cd8b9906a849e51d803b18b7"
+    },
+    {
+      "expected": "8f7ea224427e9f0f1deafa1c247a206e4087ffa4",
+      "returned": "8f7ea224427e9f0f1deafa1c247a206e4087ffa4"
+    },
+    {
+      "expected": "9141ad6ce6725e136cf6b22a85ea9753c345f694",
+      "returned": "9141ad6ce6725e136cf6b22a85ea9753c345f694"
+    },
+    {
+      "expected": "946474ae2ba86fdacc1a13f1aaa0a0c2cfa835d1",
+      "returned": "946474ae2ba86fdacc1a13f1aaa0a0c2cfa835d1"
+    },
+    {
+      "expected": "982c50c3fc9e0c98406f6bb55a66fd7d391416a3",
+      "returned": "982c50c3fc9e0c98406f6bb55a66fd7d391416a3"
+    },
+    {
+      "expected": "9a05b2a264c1e54be5056e100c6aca4bfbadc69e",
+      "returned": "9a05b2a264c1e54be5056e100c6aca4bfbadc69e"
+    },
+    {
+      "expected": "9a35f42824aae0f355f6bf8196c3963b1ad56644",
+      "returned": "9a35f42824aae0f355f6bf8196c3963b1ad56644"
+    },
+    {
+      "expected": "9c72d2f6b6f9505df363a5b05487713ec4a34423",
+      "returned": "9c72d2f6b6f9505df363a5b05487713ec4a34423"
+    },
+    {
+      "expected": "9fa5eee26cb46cb14d0406d2ce08896ab3154df3",
+      "returned": "9fa5eee26cb46cb14d0406d2ce08896ab3154df3"
+    },
+    {
+      "expected": "a53ee3ce42b25e5f4a0e9c9767c0945d453fbfe6",
+      "returned": "a53ee3ce42b25e5f4a0e9c9767c0945d453fbfe6"
+    },
+    {
+      "expected": "a7e44fcf8532ce8a730a6229106ce0b493eb5955",
+      "returned": "a7e44fcf8532ce8a730a6229106ce0b493eb5955"
+    },
+    {
+      "expected": "a834b9cc7190b3588c5f6a4bba8783e04c8e9f8f",
+      "returned": "a834b9cc7190b3588c5f6a4bba8783e04c8e9f8f"
+    },
+    {
+      "expected": "aa65c07b6bb19bfa8bd1d7348bb3395ab447db68",
+      "returned": "aa65c07b6bb19bfa8bd1d7348bb3395ab447db68"
+    },
+    {
+      "expected": "ab988da8c52c5d366edab351c8ff078f020fa3c1",
+      "returned": "ab988da8c52c5d366edab351c8ff078f020fa3c1"
+    },
+    {
+      "expected": "b2bb46d57fd5027427bf682e8129b93ebe3d6263",
+      "returned": "b2bb46d57fd5027427bf682e8129b93ebe3d6263"
+    },
+    {
+      "expected": "b7a3856fd23f35d2f1e2120306fc561cab06d147",
+      "returned": "b7a3856fd23f35d2f1e2120306fc561cab06d147"
+    },
+    {
+      "expected": "b898fad8151b8926bcc8f143a2b4d35482307fd0",
+      "returned": "b898fad8151b8926bcc8f143a2b4d35482307fd0"
+    },
+    {
+      "expected": "bb36be8664095cef03c28992adcfeb591e348710",
+      "returned": "bb36be8664095cef03c28992adcfeb591e348710"
+    },
+    {
+      "expected": "c22b1f077da6c35b0966f07477273f5817a0a7dc",
+      "returned": "c22b1f077da6c35b0966f07477273f5817a0a7dc"
+    },
+    {
+      "expected": "c44f3bcf904e77fa7bc65525d26497c67f93bf30",
+      "returned": "c44f3bcf904e77fa7bc65525d26497c67f93bf30"
+    },
+    {
+      "expected": "c507c5898fc77ceb588c660acd8bda51b2eac7ea",
+      "returned": "c507c5898fc77ceb588c660acd8bda51b2eac7ea"
+    },
+    {
+      "expected": "c59d4570c77634ba9116fd4ec8a819e469b59dd2",
+      "returned": "c59d4570c77634ba9116fd4ec8a819e469b59dd2"
+    },
+    {
+      "expected": "d715aa21f731a847a24f36dac38163172786dc4d",
+      "returned": "d715aa21f731a847a24f36dac38163172786dc4d"
+    },
+    {
+      "expected": "d918471a930aadda8d897925062d1a2f64b55302",
+      "returned": "d918471a930aadda8d897925062d1a2f64b55302"
+    },
+    {
+      "expected": "e581ef5c2751ebc3367fd37119dee7d9de64526c",
+      "returned": "e581ef5c2751ebc3367fd37119dee7d9de64526c"
+    },
+    {
+      "expected": "e72d189f724b90bd3c5daecb75f9c41f7c5f34c8",
+      "returned": "e72d189f724b90bd3c5daecb75f9c41f7c5f34c8"
+    },
+    {
+      "expected": "e85fbc39b93c4034f1393230c8426d9eed65bb4f",
+      "returned": "e85fbc39b93c4034f1393230c8426d9eed65bb4f"
+    },
+    {
+      "expected": "e9dded6529c0e8efe39a6c084593b61802b5928d",
+      "returned": "e9dded6529c0e8efe39a6c084593b61802b5928d"
+    },
+    {
+      "expected": "ea8d47a9ab14e3ac89ff064135d1b0b9a13848fb",
+      "returned": "ea8d47a9ab14e3ac89ff064135d1b0b9a13848fb"
+    },
+    {
+      "expected": "ea8f7de15127d29c63ce9f48839edd09c0621ed8",
+      "returned": "ea8f7de15127d29c63ce9f48839edd09c0621ed8"
+    },
+    {
+      "expected": "ec30019c1ac33cd9a89eb8d02987823bf6fd0cde",
+      "returned": "ec30019c1ac33cd9a89eb8d02987823bf6fd0cde"
+    },
+    {
+      "expected": "eda66548aec640bdbd47b3aa797df34a5c87f944",
+      "returned": "eda66548aec640bdbd47b3aa797df34a5c87f944"
+    },
+    {
+      "expected": "f18089d09c46602bb3724ca5ae79626c079aefc1",
+      "returned": "f18089d09c46602bb3724ca5ae79626c079aefc1"
+    },
+    {
+      "expected": "f78b2bc028d713ea8662eba68fe84f775e6e3927",
+      "returned": "f78b2bc028d713ea8662eba68fe84f775e6e3927"
+    },
+    {
+      "expected": "f82858927e320ce4823e5548a75a768e0722bdc8",
+      "returned": "f82858927e320ce4823e5548a75a768e0722bdc8"
+    },
+    {
+      "expected": "fbda10aee753e83dc2b94fbaa4c0a1dfa308ccbe",
+      "returned": "fbda10aee753e83dc2b94fbaa4c0a1dfa308ccbe"
+    },
+    {
+      "expected": "fe77acdd9bfa3816ff4569dfd284ef2bd1ee39fc",
+      "returned": "fe77acdd9bfa3816ff4569dfd284ef2bd1ee39fc"
+    },
+    {
+      "expected": "fe950d5615b61e3f3e3d09d6a34655af6b0a5d42",
+      "returned": "fe950d5615b61e3f3e3d09d6a34655af6b0a5d42"
+    },
+    {
+      "expected": "ff11c80a6e88146c209fc90b25bb3107618757b7",
+      "returned": "ff11c80a6e88146c209fc90b25bb3107618757b7"
+    }
+  ],
+  "complete_fixed_commit_body_checks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "2974cdd870b9a5b9c373d8afaba7fd8ce92624b5",
+      "returned_blob": "2974cdd870b9a5b9c373d8afaba7fd8ce92624b5",
+      "expected_sha256": "4a2a235dc4c4a790007edb6ec28d0967a3d0ba640adda0e4b5500767a10470ca",
+      "expected_bytes": 179736,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "7365152ce5851e4b7a5b463fa0d0cc5286f8eca1",
+      "returned_blob": "7365152ce5851e4b7a5b463fa0d0cc5286f8eca1",
+      "expected_sha256": "8d35f6afe98ce7fb98f06b218b08ee4535cd0158bcd339bc1a930875c7ca3812",
+      "expected_bytes": 440050,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/acceptance-freeze.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0341ca205b505aecad67c9c602ce653ef2580c79",
+      "returned_blob": "0341ca205b505aecad67c9c602ce653ef2580c79",
+      "expected_sha256": "da083bb0310030f8cf4317f22439b4663706e83a82ffa76adc46ae7439d6dc60",
+      "expected_bytes": 66741,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/author-acceptance.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "e581ef5c2751ebc3367fd37119dee7d9de64526c",
+      "returned_blob": "e581ef5c2751ebc3367fd37119dee7d9de64526c",
+      "expected_sha256": "8a3e390280c145ca3da73185e883fcda353fc079752574d9b579bc6b819e2460",
+      "expected_bytes": 10814,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/check_coverage_and_projection.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "623185d94ca9ede4aa126fb7cf71f98b6c726910",
+      "returned_blob": "623185d94ca9ede4aa126fb7cf71f98b6c726910",
+      "expected_sha256": "b6d16c2fdcbb7067152537cd79be350bb3872a55c6096a9d1d9e93097b252637",
+      "expected_bytes": 7684,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/coverage-and-projection-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "fe950d5615b61e3f3e3d09d6a34655af6b0a5d42",
+      "returned_blob": "fe950d5615b61e3f3e3d09d6a34655af6b0a5d42",
+      "expected_sha256": "35345ba9f09694971fdb883cdb54273d770b66cedd079b37c2073bfe3c529dda",
+      "expected_bytes": 808,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/failure-and-recovery.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "1f8f3eaa75c7fe16780547ca67c1db6004b1d5b2",
+      "returned_blob": "1f8f3eaa75c7fe16780547ca67c1db6004b1d5b2",
+      "expected_sha256": "4a9f59a154e399675dd60aef4ad40ac3ede347188465273455b25cf58df50d1d",
+      "expected_bytes": 1982,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/final-readback.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "ec30019c1ac33cd9a89eb8d02987823bf6fd0cde",
+      "returned_blob": "ec30019c1ac33cd9a89eb8d02987823bf6fd0cde",
+      "expected_sha256": "adffaa252aa2d8a551c21769b8231a5a4466827bdb7a114ecd272028948bacbd",
+      "expected_bytes": 4347,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/freeze_author_response.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "4092c46e6f8a6eae6efeb27735a355bd4db21cc9",
+      "returned_blob": "4092c46e6f8a6eae6efeb27735a355bd4db21cc9",
+      "expected_sha256": "acd6dea9458050cdb3bb0e9a2a9681e6ccb0e1f82d4baffcfff187508b1a235d",
+      "expected_bytes": 8629,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/opening-contact.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "2554930e7fa3f7af542d42252b6960a38f1bb2c6",
+      "returned_blob": "2554930e7fa3f7af542d42252b6960a38f1bb2c6",
+      "expected_sha256": "64ff8ba873dd3e41a6e1a38e6a689692ffde8960e86891ac02552d232bbcab46",
+      "expected_bytes": 1028,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/prefreeze-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "ea8d47a9ab14e3ac89ff064135d1b0b9a13848fb",
+      "returned_blob": "ea8d47a9ab14e3ac89ff064135d1b0b9a13848fb",
+      "expected_sha256": "bcf4e689ae67b09a7cd58ca64c1d96c3ada666ef312e4738f0b9c7fdd0171ea8",
+      "expected_bytes": 62233,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/reading-and-execution.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "2ddc55035a36639a03d3315d8a667f845972bd22",
+      "returned_blob": "2ddc55035a36639a03d3315d8a667f845972bd22",
+      "expected_sha256": "1f854fd55ab8324b2977b33765cd0e908335b2bc20098ef42a83e7e24a9ec1ec",
+      "expected_bytes": 8918,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/received-review-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "783a62fe2bb27f2db4e3949a046ed41449d0e895",
+      "returned_blob": "783a62fe2bb27f2db4e3949a046ed41449d0e895",
+      "expected_sha256": "6672edf0a9bdd4cc1413cba390aae9bba021bdd7cb83f4d71bc19aa6d1094757",
+      "expected_bytes": 108827,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/review-intake-semantic-reading.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "e9dded6529c0e8efe39a6c084593b61802b5928d",
+      "returned_blob": "e9dded6529c0e8efe39a6c084593b61802b5928d",
+      "expected_sha256": "cac1b66d821a8f6aa44cc3747a6d176b1f5dd8d836a3558ad711d651f1c5238a",
+      "expected_bytes": 105540,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/acceptance/verify_received_review.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "d918471a930aadda8d897925062d1a2f64b55302",
+      "returned_blob": "d918471a930aadda8d897925062d1a2f64b55302",
+      "expected_sha256": "d8e77aff03b957ed2061a341acc34063cd44ed0c674412a5db04763a6d2e3286",
+      "expected_bytes": 4959,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/author-analytic-readback.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "3efee17c87122d7f838a465dd157c93a28400dd5",
+      "returned_blob": "3efee17c87122d7f838a465dd157c93a28400dd5",
+      "expected_sha256": "d49b25096c1ff0af5fbf9a54af2a3028f9f14871b0e41798e32637b048f67816",
+      "expected_bytes": 5167,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/build_source_records.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "7fe5e6d5297659742e555e8655828466eb1f2256",
+      "returned_blob": "7fe5e6d5297659742e555e8655828466eb1f2256",
+      "expected_sha256": "37cf5cc47c76dfc84fa049ccbc5de85f3fd0c97e33666a0b9ce51957c7b0396d",
+      "expected_bytes": 12744,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/complete-independent-review-request.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "b7a3856fd23f35d2f1e2120306fc561cab06d147",
+      "returned_blob": "b7a3856fd23f35d2f1e2120306fc561cab06d147",
+      "expected_sha256": "c07f2a771dd01a6a697b1a2f8c540fe7f0a87212910d2a13fa9b0684475abc51",
+      "expected_bytes": 4798,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/execution-and-contact.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "b2bb46d57fd5027427bf682e8129b93ebe3d6263",
+      "returned_blob": "b2bb46d57fd5027427bf682e8129b93ebe3d6263",
+      "expected_sha256": "956fdde99b6cb13dc14c249002316e967e289ea711ec83bd1bcbfc858b7ea507",
+      "expected_bytes": 6607,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/exploration-notes.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "381d20f369717f78acfb6fd07c14d8c16375d3ff",
+      "returned_blob": "381d20f369717f78acfb6fd07c14d8c16375d3ff",
+      "expected_sha256": "70885a84dc09a232f83e11da78c56b811b3ad0fa2502570b2e6675773b6480d3",
+      "expected_bytes": 10806,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/final-readback.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "5790f74eb9e35d305903433acda9a26fb3197b81",
+      "returned_blob": "5790f74eb9e35d305903433acda9a26fb3197b81",
+      "expected_sha256": "da48875d2e8b613b4b972d87595160bb0fb37461ca0834c8849947df4baf15a9",
+      "expected_bytes": 3153,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/freeze_lts.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "3ca885e7286815bb2ff272b75b16fcdd8227bbc3",
+      "returned_blob": "3ca885e7286815bb2ff272b75b16fcdd8227bbc3",
+      "expected_sha256": "b76ae62d610cca5420197b4fc17f0a69dd1a9e47f3e694a99e6300597a155add",
+      "expected_bytes": 8849,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/local-thermal-scores-and-the-original-colored-variance-gap.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "returned_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "expected_sha256": "bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27",
+      "expected_bytes": 20706,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/lts-freeze.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "9a05b2a264c1e54be5056e100c6aca4bfbadc69e",
+      "returned_blob": "9a05b2a264c1e54be5056e100c6aca4bfbadc69e",
+      "expected_sha256": "bbf4198a1572ebd7f7010e81ea5ba2b0d9ae63a1c655861abd4081333a66aeb5",
+      "expected_bytes": 22336,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/old-source-locators.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "f78b2bc028d713ea8662eba68fe84f775e6e3927",
+      "returned_blob": "f78b2bc028d713ea8662eba68fe84f775e6e3927",
+      "expected_sha256": "2248c2a8165e114ac4352bde4c417054d5bc56c50ea290dde62ba9157aabc0fa",
+      "expected_bytes": 15471,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/opening-contact.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "8231bf503d3aee724723ce273d2190afcbd1cbdc",
+      "returned_blob": "8231bf503d3aee724723ce273d2190afcbd1cbdc",
+      "expected_sha256": "d328170e07dfa991f4bafb112c8fdcd0440f0cda2b2d365e335d1bb13440e7ed",
+      "expected_bytes": 1205,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/pause-for-acw-author-response.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "b421f7eece1782018b15440cb1c3589e04e9095e",
+      "returned_blob": "b421f7eece1782018b15440cb1c3589e04e9095e",
+      "expected_sha256": "03d1024170525e9e91a801803ff7825b9b9097c0632112f594a7470dc0b7de77",
+      "expected_bytes": 1575,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/prefreeze-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "946474ae2ba86fdacc1a13f1aaa0a0c2cfa835d1",
+      "returned_blob": "946474ae2ba86fdacc1a13f1aaa0a0c2cfa835d1",
+      "expected_sha256": "e984124c7fae1662de858bf0a4d7136fba7b84f88c5cf166968715c3eebf05e8",
+      "expected_bytes": 27411,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/resume-after-acw-author-acceptance.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "e85fbc39b93c4034f1393230c8426d9eed65bb4f",
+      "returned_blob": "e85fbc39b93c4034f1393230c8426d9eed65bb4f",
+      "expected_sha256": "bb2a30b95ae0386b0bdb57d707df3a37692ec4ec6c2adf8e57ebe0560cab27b4",
+      "expected_bytes": 2725,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/source-identity-and-reuse.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "4a9cba4ae01ab151b4e794b37c0dacdb8bea79f9",
+      "returned_blob": "4a9cba4ae01ab151b4e794b37c0dacdb8bea79f9",
+      "expected_sha256": "dba059e8931edacbdfe431181a76a723d4686be0ed8eb655405dc68f2c3fed9e",
+      "expected_bytes": 39266,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/author/source-reading-and-contributions.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "59f758530584f0eb75157c431d464693b435f8c9",
+      "returned_blob": "59f758530584f0eb75157c431d464693b435f8c9",
+      "expected_sha256": "b31b156db51e02f9e12ca7b67ae04981cc794414c2ac61f066e2c863941a7ae1",
+      "expected_bytes": 9270,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/index.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "456eae7089c3a7fa590b07559c985d5272a101c9",
+      "returned_blob": "456eae7089c3a7fa590b07559c985d5272a101c9",
+      "expected_sha256": "8df5300e8365efc85dacffde863e95ae3ea3fa998a1270b83f424bee576036b2",
+      "expected_bytes": 2291,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/author-readback.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "a7e44fcf8532ce8a730a6229106ce0b493eb5955",
+      "returned_blob": "a7e44fcf8532ce8a730a6229106ce0b493eb5955",
+      "expected_sha256": "71793fa76bf16bb0cb807c17d0d73ae02d3d18a109fc4a6860485ab7f8aa57f3",
+      "expected_bytes": 3619,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/execution-and-contact.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "6ccf4afe47a4e75b9e18304e0ba8228b7c70f537",
+      "returned_blob": "6ccf4afe47a4e75b9e18304e0ba8228b7c70f537",
+      "expected_sha256": "87f8a79907c279898c11d935c29d33137aabd6d1a0a777a6049c2e44ac136cd5",
+      "expected_bytes": 4306,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/lts_prep_metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "8862303702452f1ffae772dae4e0fec384ed8c85",
+      "returned_blob": "8862303702452f1ffae772dae4e0fec384ed8c85",
+      "expected_sha256": "86763b33a3e2805d03bad02a074b7073027e1eb45b0c245f48932035d77545ea",
+      "expected_bytes": 10115,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/metadata/opening.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "fe77acdd9bfa3816ff4569dfd284ef2bd1ee39fc",
+      "returned_blob": "fe77acdd9bfa3816ff4569dfd284ef2bd1ee39fc",
+      "expected_sha256": "5804977d9948317886419e9a4fa63b2121b45d3770a735508541b5104aac981b",
+      "expected_bytes": 668,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/metadata/qpf-priority-handoff.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "4cc66baff1a9e11efefe57bed11332d70ed4f1c7",
+      "returned_blob": "4cc66baff1a9e11efefe57bed11332d70ed4f1c7",
+      "expected_sha256": "ae7c9d82aaa8473919fe031f9cf81bb216bd6dac8693d34197a49c1cd13abe26",
+      "expected_bytes": 434,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/metadata/qpf-resumption.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "d715aa21f731a847a24f36dac38163172786dc4d",
+      "returned_blob": "d715aa21f731a847a24f36dac38163172786dc4d",
+      "expected_sha256": "ecc5ee444c370849e579b3b328322630ba4a0b3f3d178132a6811ed02e195a72",
+      "expected_bytes": 2814,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/metadata/source-object-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "ea8f7de15127d29c63ce9f48839edd09c0621ed8",
+      "returned_blob": "ea8f7de15127d29c63ce9f48839edd09c0621ed8",
+      "expected_sha256": "221d57726cb0a3ba98b3e804476b0da57c417bac2183094866a2696e38f29b41",
+      "expected_bytes": 29196,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/old-mathematical-scope.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "c507c5898fc77ceb588c660acd8bda51b2eac7ea",
+      "returned_blob": "c507c5898fc77ceb588c660acd8bda51b2eac7ea",
+      "expected_sha256": "f81d7b394a6e81b14f5dba16f9faf4b6a6113b9dab50821156f17eed82c29e0d",
+      "expected_bytes": 6830,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/old-source-locators.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "f78b2bc028d713ea8662eba68fe84f775e6e3927",
+      "returned_blob": "f78b2bc028d713ea8662eba68fe84f775e6e3927",
+      "expected_sha256": "2248c2a8165e114ac4352bde4c417054d5bc56c50ea290dde62ba9157aabc0fa",
+      "expected_bytes": 15471,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/preparation-freeze.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "854ea51ae7841a6c95d9342be6f9132c1354703c",
+      "returned_blob": "854ea51ae7841a6c95d9342be6f9132c1354703c",
+      "expected_sha256": "771f37a0729325fa1ce89215e5e37f575f59e5bc86cd831ee823b88b36f64c9e",
+      "expected_bytes": 16479,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/preparation/source-reading-and-roles.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "c59d4570c77634ba9116fd4ec8a819e469b59dd2",
+      "returned_blob": "c59d4570c77634ba9116fd4ec8a819e469b59dd2",
+      "expected_sha256": "a71ac1ea4c7d16b8d52be84d23b05fb781fd3fa2ca22f824f229795f43f555ef",
+      "expected_bytes": 8988,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/publication-metadata/assemble_batch.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "cc68f959c060addea75c2009999f95e63ca115bf",
+      "returned_blob": "cc68f959c060addea75c2009999f95e63ca115bf",
+      "expected_sha256": "fa4e788ee68e1e0cc39136ec395a177d194d26ad731615b9940633804d5ca34a",
+      "expected_bytes": 6598,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/publication-metadata/discover_lts_mapping_metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "a834b9cc7190b3588c5f6a4bba8783e04c8e9f8f",
+      "returned_blob": "a834b9cc7190b3588c5f6a4bba8783e04c8e9f8f",
+      "expected_sha256": "2bf5119782c73db0df9fedcea54842f07b35c918db16d1a946b2bbde83cd1e99",
+      "expected_bytes": 5190,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/publication-metadata/finalize_lts_mapping_metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "9141ad6ce6725e136cf6b22a85ea9753c345f694",
+      "returned_blob": "9141ad6ce6725e136cf6b22a85ea9753c345f694",
+      "expected_sha256": "3d20bea4e55d7e4e619e9a77466ab1ccd6e061c75b0c7e5102d3b2d0a0ddf03f",
+      "expected_bytes": 4842,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/publication-metadata/lts-packet-specs.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "c44f3bcf904e77fa7bc65525d26497c67f93bf30",
+      "returned_blob": "c44f3bcf904e77fa7bc65525d26497c67f93bf30",
+      "expected_sha256": "7bde98638bdaf821793f1d6c82492b0155a2d29adcb4bb870bc31fadd276207b",
+      "expected_bytes": 1290,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/publication-metadata/prepare_additive_batch.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e",
+      "returned_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e",
+      "expected_sha256": "bd602dcb5688faef46b2609d0ef2041f0095bf1387af0da7e229c3a678e8c23e",
+      "expected_bytes": 7202,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/publication-metadata/prepare_lts_seed_metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "b898fad8151b8926bcc8f143a2b4d35482307fd0",
+      "returned_blob": "b898fad8151b8926bcc8f143a2b4d35482307fd0",
+      "expected_sha256": "93f3d4688d272b05b238950f94fcb47eb5898427479f783ae3ce4c50c0773bc7",
+      "expected_bytes": 7502,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/publication-metadata/verify_lts_preparation_metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "ff11c80a6e88146c209fc90b25bb3107618757b7",
+      "returned_blob": "ff11c80a6e88146c209fc90b25bb3107618757b7",
+      "expected_sha256": "f3f19b53ff20e663a64a0aec03307a88ee3588de4eee50ab7382bec6dbf84e95",
+      "expected_bytes": 3934,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/author-analytic-readback.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "3efee17c87122d7f838a465dd157c93a28400dd5",
+      "returned_blob": "3efee17c87122d7f838a465dd157c93a28400dd5",
+      "expected_sha256": "d49b25096c1ff0af5fbf9a54af2a3028f9f14871b0e41798e32637b048f67816",
+      "expected_bytes": 5167,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/build_source_records.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "7fe5e6d5297659742e555e8655828466eb1f2256",
+      "returned_blob": "7fe5e6d5297659742e555e8655828466eb1f2256",
+      "expected_sha256": "37cf5cc47c76dfc84fa049ccbc5de85f3fd0c97e33666a0b9ce51957c7b0396d",
+      "expected_bytes": 12744,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/complete-independent-review-request.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "b7a3856fd23f35d2f1e2120306fc561cab06d147",
+      "returned_blob": "b7a3856fd23f35d2f1e2120306fc561cab06d147",
+      "expected_sha256": "c07f2a771dd01a6a697b1a2f8c540fe7f0a87212910d2a13fa9b0684475abc51",
+      "expected_bytes": 4798,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/execution-and-contact.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "b2bb46d57fd5027427bf682e8129b93ebe3d6263",
+      "returned_blob": "b2bb46d57fd5027427bf682e8129b93ebe3d6263",
+      "expected_sha256": "956fdde99b6cb13dc14c249002316e967e289ea711ec83bd1bcbfc858b7ea507",
+      "expected_bytes": 6607,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/exploration-notes.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "381d20f369717f78acfb6fd07c14d8c16375d3ff",
+      "returned_blob": "381d20f369717f78acfb6fd07c14d8c16375d3ff",
+      "expected_sha256": "70885a84dc09a232f83e11da78c56b811b3ad0fa2502570b2e6675773b6480d3",
+      "expected_bytes": 10806,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/final-readback.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "5790f74eb9e35d305903433acda9a26fb3197b81",
+      "returned_blob": "5790f74eb9e35d305903433acda9a26fb3197b81",
+      "expected_sha256": "da48875d2e8b613b4b972d87595160bb0fb37461ca0834c8849947df4baf15a9",
+      "expected_bytes": 3153,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/freeze_lts.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "3ca885e7286815bb2ff272b75b16fcdd8227bbc3",
+      "returned_blob": "3ca885e7286815bb2ff272b75b16fcdd8227bbc3",
+      "expected_sha256": "b76ae62d610cca5420197b4fc17f0a69dd1a9e47f3e694a99e6300597a155add",
+      "expected_bytes": 8849,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/local-thermal-scores-and-the-original-colored-variance-gap.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "returned_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "expected_sha256": "bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27",
+      "expected_bytes": 20706,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/lts-freeze.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "9a05b2a264c1e54be5056e100c6aca4bfbadc69e",
+      "returned_blob": "9a05b2a264c1e54be5056e100c6aca4bfbadc69e",
+      "expected_sha256": "bbf4198a1572ebd7f7010e81ea5ba2b0d9ae63a1c655861abd4081333a66aeb5",
+      "expected_bytes": 22336,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/old-source-locators.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "f78b2bc028d713ea8662eba68fe84f775e6e3927",
+      "returned_blob": "f78b2bc028d713ea8662eba68fe84f775e6e3927",
+      "expected_sha256": "2248c2a8165e114ac4352bde4c417054d5bc56c50ea290dde62ba9157aabc0fa",
+      "expected_bytes": 15471,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/opening-contact.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "8231bf503d3aee724723ce273d2190afcbd1cbdc",
+      "returned_blob": "8231bf503d3aee724723ce273d2190afcbd1cbdc",
+      "expected_sha256": "d328170e07dfa991f4bafb112c8fdcd0440f0cda2b2d365e335d1bb13440e7ed",
+      "expected_bytes": 1205,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/pause-for-acw-author-response.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "b421f7eece1782018b15440cb1c3589e04e9095e",
+      "returned_blob": "b421f7eece1782018b15440cb1c3589e04e9095e",
+      "expected_sha256": "03d1024170525e9e91a801803ff7825b9b9097c0632112f594a7470dc0b7de77",
+      "expected_bytes": 1575,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/prefreeze-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "946474ae2ba86fdacc1a13f1aaa0a0c2cfa835d1",
+      "returned_blob": "946474ae2ba86fdacc1a13f1aaa0a0c2cfa835d1",
+      "expected_sha256": "e984124c7fae1662de858bf0a4d7136fba7b84f88c5cf166968715c3eebf05e8",
+      "expected_bytes": 27411,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/resume-after-acw-author-acceptance.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "e85fbc39b93c4034f1393230c8426d9eed65bb4f",
+      "returned_blob": "e85fbc39b93c4034f1393230c8426d9eed65bb4f",
+      "expected_sha256": "bb2a30b95ae0386b0bdb57d707df3a37692ec4ec6c2adf8e57ebe0560cab27b4",
+      "expected_bytes": 2725,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/source-identity-and-reuse.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "4a9cba4ae01ab151b4e794b37c0dacdb8bea79f9",
+      "returned_blob": "4a9cba4ae01ab151b4e794b37c0dacdb8bea79f9",
+      "expected_sha256": "dba059e8931edacbdfe431181a76a723d4686be0ed8eb655405dc68f2c3fed9e",
+      "expected_bytes": 39266,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/candidate/source-reading-and-contributions.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "59f758530584f0eb75157c431d464693b435f8c9",
+      "returned_blob": "59f758530584f0eb75157c431d464693b435f8c9",
+      "expected_sha256": "b31b156db51e02f9e12ca7b67ae04981cc794414c2ac61f066e2c863941a7ae1",
+      "expected_bytes": 9270,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/complete-independent-review.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "returned_blob": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "expected_sha256": "a87ad84fd5dd8cf7ea03c31a30f44a03047fb350662e61fbe15b7345e2c35c7a",
+      "expected_bytes": 23647,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/execution-and-contact.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "89442bdfe8608468b96c19f30a6980910a79aa67",
+      "returned_blob": "89442bdfe8608468b96c19f30a6980910a79aa67",
+      "expected_sha256": "92534054a422ba07c35882f032356d650da58102fd3fc8c9b89b59748ce83ab6",
+      "expected_bytes": 7736,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/final-readback.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "45ad39b7b276d7cb9362bf9a1ce82c1b13e27885",
+      "returned_blob": "45ad39b7b276d7cb9362bf9a1ce82c1b13e27885",
+      "expected_sha256": "826fad6a3c6b2d8c9242bbd7944e016d5ddc3e6648517ffae079d1cf6eef2901",
+      "expected_bytes": 3889,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/formula-and-request-coverage.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "c22b1f077da6c35b0966f07477273f5817a0a7dc",
+      "returned_blob": "c22b1f077da6c35b0966f07477273f5817a0a7dc",
+      "expected_sha256": "0fecc98f05dc2ef3b9a8282863ba9735d55466a9fb747c16d11727738607a71a",
+      "expected_bytes": 37063,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/metadata/candidate-intake.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0e929c8e7451d94cc4132bddcd10a102a38fe654",
+      "returned_blob": "0e929c8e7451d94cc4132bddcd10a102a38fe654",
+      "expected_sha256": "2046c5cef5635d2de912bd946b4f18a307796f86d38d4036991057cd35ae73fd",
+      "expected_bytes": 138234,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/metadata/final-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "19d6de30e1022f8dd1fe990f8fec7da323706061",
+      "returned_blob": "19d6de30e1022f8dd1fe990f8fec7da323706061",
+      "expected_sha256": "7b7ad771c8f2b155137df8ba69946c48d8774800fa4c52f4447b22134baa4ace",
+      "expected_bytes": 5765,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/metadata/intake-reading-projection.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "5d515f9f79426b2db42ecff9ff87e831eba2eb4e",
+      "returned_blob": "5d515f9f79426b2db42ecff9ff87e831eba2eb4e",
+      "expected_sha256": "d5c4d5b15a53b75aaddb7db1488e0dba2f32f80fbeb357ca5f431588f7e79d23",
+      "expected_bytes": 109117,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/metadata/opening-contact.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "18042177d04738fd4328d23e4f5b832c61866fa9",
+      "returned_blob": "18042177d04738fd4328d23e4f5b832c61866fa9",
+      "expected_sha256": "070edecdae18d9541414f39f6e19dd4288c6b197976c660ff69c06f587070b71",
+      "expected_bytes": 1725,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/metadata/source-history-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "830910f975813ecbdb1bd854dcf24a2257e1b5e9",
+      "returned_blob": "830910f975813ecbdb1bd854dcf24a2257e1b5e9",
+      "expected_sha256": "64d8603829f97c57a35e329d378e376e209d1fbf4d7925c553f38be3b840692e",
+      "expected_bytes": 15199,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/review-coverage-notes.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "00b6c1ca69a6d6c6370b0977ccc71c1893ffbd93",
+      "returned_blob": "00b6c1ca69a6d6c6370b0977ccc71c1893ffbd93",
+      "expected_sha256": "cb2d7ec24dcc231b5b548f029311564cc5f5b9f1cc1693d0bfbca3a55e8ed968",
+      "expected_bytes": 11740,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/review-freeze.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "982c50c3fc9e0c98406f6bb55a66fd7d391416a3",
+      "returned_blob": "982c50c3fc9e0c98406f6bb55a66fd7d391416a3",
+      "expected_sha256": "837379a449f94a9931d5ec2fa4435c57cb47a76214e84707c7702e59781f7548",
+      "expected_bytes": 55008,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/review_metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "f82858927e320ce4823e5548a75a768e0722bdc8",
+      "returned_blob": "f82858927e320ce4823e5548a75a768e0722bdc8",
+      "expected_sha256": "75a4286dbee0a83bffb8a1479d4ee1e2a1b7e4067f4af4a152f9e14b38825a09",
+      "expected_bytes": 35119,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/source-and-object-scope.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "ab988da8c52c5d366edab351c8ff078f020fa3c1",
+      "returned_blob": "ab988da8c52c5d366edab351c8ff078f020fa3c1",
+      "expected_sha256": "ea19e986e7e652a56c143adba71446e899b42c129bd688fd3144e713500aee34",
+      "expected_bytes": 44594,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/review/source-reading-and-scope.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "478116dda5023361986c52292589c7add2888394",
+      "returned_blob": "478116dda5023361986c52292589c7add2888394",
+      "expected_sha256": "2a070af381da21c66137a54d048050f0517649959fc329a47af3df4ae3ed0814",
+      "expected_bytes": 10327,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/acceptance-reception.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "56bcb6f47f94cd979cff52995cae49a16a2624c7",
+      "returned_blob": "56bcb6f47f94cd979cff52995cae49a16a2624c7",
+      "expected_sha256": "bf94b0acb96876a1f4b3e231fa972677452393117524f92fc7822faded739119",
+      "expected_bytes": 5397,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/acceptance-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "e72d189f724b90bd3c5daecb75f9c41f7c5f34c8",
+      "returned_blob": "e72d189f724b90bd3c5daecb75f9c41f7c5f34c8",
+      "expected_sha256": "267a74c0154b5e09d3ae1e3a7d5df1dc3829cafde8f14597988db8ffa472b08d",
+      "expected_bytes": 182798,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/author-response-handoff.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "8f7ea224427e9f0f1deafa1c247a206e4087ffa4",
+      "returned_blob": "8f7ea224427e9f0f1deafa1c247a206e4087ffa4",
+      "expected_sha256": "7f698e886615101d0e35de33fdc1d4cef433a1eda70643cf442ec8a8b127ac04",
+      "expected_bytes": 780,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/candidate-reception.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "9a35f42824aae0f355f6bf8196c3963b1ad56644",
+      "returned_blob": "9a35f42824aae0f355f6bf8196c3963b1ad56644",
+      "expected_sha256": "8d1192e2b5f8d64523085667c1b9ab0aa454aea9fb283335806c26de8e619b1a",
+      "expected_bytes": 5611,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/candidate-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "04d5cf2bb1cb7cd55880551abf721d8cbea7cf13",
+      "returned_blob": "04d5cf2bb1cb7cd55880551abf721d8cbea7cf13",
+      "expected_sha256": "b944c1e75e0193b2ff329880023dad7dd1f9a8a224b0affdadaf7aeb0abc00b2",
+      "expected_bytes": 68538,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/final-readback.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "f18089d09c46602bb3724ca5ae79626c079aefc1",
+      "returned_blob": "f18089d09c46602bb3724ca5ae79626c079aefc1",
+      "expected_sha256": "56cd83e28b22a3703404bdd995a06f60e12173e6b3596e6d1297b7ebbce8188c",
+      "expected_bytes": 3905,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/freeze-root-intake-metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0980e5e4b1d19d26dad357a0f5447a07619ed607",
+      "returned_blob": "0980e5e4b1d19d26dad357a0f5447a07619ed607",
+      "expected_sha256": "64f26a6bd2a081962d3eea136ea4c48a1804f64437b2aeb35c965486eb7e7024",
+      "expected_bytes": 3177,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/original-binding-publication-map.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "4e516e7984955e0fd1ee100895da7dc85fb7648b",
+      "returned_blob": "4e516e7984955e0fd1ee100895da7dc85fb7648b",
+      "expected_sha256": "bc64f6bedc02d6a03e4327fdd251527880b69d97d06f7ee1bc37ad38110b9693",
+      "expected_bytes": 429387,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/preparation-reception.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "eda66548aec640bdbd47b3aa797df34a5c87f944",
+      "returned_blob": "eda66548aec640bdbd47b3aa797df34a5c87f944",
+      "expected_sha256": "42bd1bfd801a3ecb2f2818ee7888606cda6c5cb3aefa63765c0c287925cb82f1",
+      "expected_bytes": 3877,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/preparation-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "fbda10aee753e83dc2b94fbaa4c0a1dfa308ccbe",
+      "returned_blob": "fbda10aee753e83dc2b94fbaa4c0a1dfa308ccbe",
+      "expected_sha256": "1d81efc72ba4868581c871dae3ddf3df45c357c406dcd1d6482c31ec3c7b46e8",
+      "expected_bytes": 66438,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/publication-preparation-observation.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "473ae08c6bff88c244d92409ba018f818a420e09",
+      "returned_blob": "473ae08c6bff88c244d92409ba018f818a420e09",
+      "expected_sha256": "6ff557e507d45d1d1d669b776eaf5f20b23cba6a9ffdc2001daa7e3023d426f7",
+      "expected_bytes": 533357,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/reception-freeze.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "2d6aa3ed9df81e8707e1df7586e507775805777f",
+      "returned_blob": "2d6aa3ed9df81e8707e1df7586e507775805777f",
+      "expected_sha256": "d1b60f29239bc2a5279a9e0242e16aa4d603799852f71ffbeeba1fa0cb4a1179",
+      "expected_bytes": 10892,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/referenced-objects/09b9d37763014f644685a5c5b5d214c4178e4ace-augmentation-certificate-decay-and-four-component-pool-response.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "09b9d37763014f644685a5c5b5d214c4178e4ace",
+      "returned_blob": "09b9d37763014f644685a5c5b5d214c4178e4ace",
+      "expected_sha256": "87df3bba44528c8fd59e8b8869d4f9fbc03f65b89ef89d8d695c7d22407d0a1e",
+      "expected_bytes": 25935,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/referenced-objects/3dca8f4d4ece7fd8412a2f57f3af99c7295edfd5-selected-author-acceptance.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "3dca8f4d4ece7fd8412a2f57f3af99c7295edfd5",
+      "returned_blob": "3dca8f4d4ece7fd8412a2f57f3af99c7295edfd5",
+      "expected_sha256": "fbb7705aba6dfd324cbc77e84563ff70e564f875a6fe6e5f1f5e762e6fd54399",
+      "expected_bytes": 2978,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/referenced-objects/5a029273d128a18b5f11d6121acba44403a9025d-pause-for-lts-author-response.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "5a029273d128a18b5f11d6121acba44403a9025d",
+      "returned_blob": "5a029273d128a18b5f11d6121acba44403a9025d",
+      "expected_sha256": "84cdf43790cee4b29d9306fd22f864c6d38411e9ee6bbdf8ee373c6bb63f6328",
+      "expected_bytes": 6437,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/referenced-objects/9fa5eee26cb46cb14d0406d2ce08896ab3154df3-source-object-coverage.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "9fa5eee26cb46cb14d0406d2ce08896ab3154df3",
+      "returned_blob": "9fa5eee26cb46cb14d0406d2ce08896ab3154df3",
+      "expected_sha256": "a34c99434552df9294e83bc1aa0c9cfac427423a991045440e9fe05478bdebde",
+      "expected_bytes": 80888,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/review-reception.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "aa65c07b6bb19bfa8bd1d7348bb3395ab447db68",
+      "returned_blob": "aa65c07b6bb19bfa8bd1d7348bb3395ab447db68",
+      "expected_sha256": "3069bcce911cbd2dde28a0011879c98dad01462b5de3f436c6d49833309be4e7",
+      "expected_bytes": 6311,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/review-verification-run1-failure.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "64bdc7fb4625fe1a331c3320a8866af23c9861a0",
+      "returned_blob": "64bdc7fb4625fe1a331c3320a8866af23c9861a0",
+      "expected_sha256": "f54aea276a006cbca2a7cd5a3f1b2b877bd477545d0b981edeaaed2cc9636558",
+      "expected_bytes": 1095,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/review-verification.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "8d8bfbcfa5883c65cd8b9906a849e51d803b18b7",
+      "returned_blob": "8d8bfbcfa5883c65cd8b9906a849e51d803b18b7",
+      "expected_sha256": "5b6b7446cbe20f2f54909d014b67fa9fb28f0982543a4282b7928212461d89d3",
+      "expected_bytes": 269810,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/verify-acceptance-metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0f6bb8590d12f1b5daad4daf0181f608081c188c",
+      "returned_blob": "0f6bb8590d12f1b5daad4daf0181f608081c188c",
+      "expected_sha256": "5ea4610185bb47ef17dab8f031693a8b1808b9093a3f56464cfcf6d217f39dc4",
+      "expected_bytes": 7011,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/verify-candidate-metadata.initial.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "828ab9fa48478cfc8872b0e8742e3cf343facc9e",
+      "returned_blob": "828ab9fa48478cfc8872b0e8742e3cf343facc9e",
+      "expected_sha256": "bd3b1d1445dcafdbc3a9d9b96d52a3106fb2df910598a03ad907a4b735714514",
+      "expected_bytes": 5259,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/verify-candidate-metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "74096eb8dd067688c001fe99aca0a53f855f9445",
+      "returned_blob": "74096eb8dd067688c001fe99aca0a53f855f9445",
+      "expected_sha256": "8e9a43d63938830f26aa72d3a3365f8f2496cb712f7f1426a8ee51f227d88543",
+      "expected_bytes": 5417,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/verify-preparation-metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "9c72d2f6b6f9505df363a5b05487713ec4a34423",
+      "returned_blob": "9c72d2f6b6f9505df363a5b05487713ec4a34423",
+      "expected_sha256": "13c49b8faf7a3f1031d709033b2be72ae87d65d8fd2c7cf9c0d0ce40061790a0",
+      "expected_bytes": 4949,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/verify-review-metadata.initial.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "31d0f828870f12e00937fa6128fe0882dbfab338",
+      "returned_blob": "31d0f828870f12e00937fa6128fe0882dbfab338",
+      "expected_sha256": "dcac148e5f1510106ec64ab387dfca90387dab94080c011684625e9fe3db2786",
+      "expected_bytes": 8727,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/root/verify-review-metadata.py",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "6fad0aea168608db764455dfdd19bb29f650ec28",
+      "returned_blob": "6fad0aea168608db764455dfdd19bb29f650ec28",
+      "expected_sha256": "1444bebfcc6a933f468d1c7cd70b3555f57099e6892fac729be626e18c18b1cd",
+      "expected_bytes": 8780,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-scores-and-original-colored-variance-gap/source-manifest.json",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "a53ee3ce42b25e5f4a0e9c9767c0945d453fbfe6",
+      "returned_blob": "a53ee3ce42b25e5f4a0e9c9767c0945d453fbfe6",
+      "expected_sha256": "435541c3e5de97f3d3d20dfc9387ce72c5feaa595c1b867efc5bf73179a5a24f",
+      "expected_bytes": 76126,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-local-thermal-scores-and-original-colored-variance-gap-2026-10-12.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "71a6c21907e1dc6cefc130912b3a6e2cecba3139",
+      "returned_blob": "71a6c21907e1dc6cefc130912b3a6e2cecba3139",
+      "expected_sha256": "c0551dda2505c4fde4fb73cccbfeb5a36a38fd691658baf4f60939ec787d41f3",
+      "expected_bytes": 7304,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "bb36be8664095cef03c28992adcfeb591e348710",
+      "returned_blob": "bb36be8664095cef03c28992adcfeb591e348710",
+      "expected_sha256": "a7d82701f5bedc8d2c28b60d766a13c4c071e1ef6c068c9dbd59281006cfa591",
+      "expected_bytes": 576826,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "returned_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "expected_sha256": "bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27",
+      "expected_bytes": 20706,
+      "complete_utf8_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-thermal-scores-and-the-original-colored-variance-gap.md",
+      "ref": "33f1a21128df788b4565e30ffba1ba7dfd3957b1",
+      "expected_blob": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "returned_blob": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "expected_sha256": "a87ad84fd5dd8cf7ea03c31a30f44a03047fb350662e61fbe15b7345e2c35c7a",
+      "expected_bytes": 23647,
+      "complete_utf8_equal": true
+    }
+  ],
+  "validation_scope": "All 110 full UTF-8 responses exactly equal assembled bodies, with matching returned Git blob IDs; assembly compared actual SHA256/byte identities and all original packets. Metadata checks do not replace the already received full mathematical proofs.",
+  "roles": {
+    "sole_author": "/root/main_frontier_audit",
+    "complete_nonauthor_reviewer": "/root/selected_spin_route",
+    "independent_votes": 1,
+    "review": "PASS within stated scope",
+    "complete_author_acceptance": true,
+    "mandatory": 0,
+    "optional": 0,
+    "unresolved_objections": 0,
+    "candidate_repairs": 0,
+    "root_new_proof": 0,
+    "root_new_independent_votes": 0
+  },
+  "unpaid": "Critical same-family positive thermal response and negligible noise/energy ratio; original selected terminal-pool response and native variance floors; the full original non-Gaussian conformal scaling-limit theorem.",
+  "receipt_publication": "This receipt records completed research publication events. Its own later single-file publication is not asserted here."
+}
