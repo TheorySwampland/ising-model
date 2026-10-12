@@ -1,6 +1,29 @@
 # Ising 3.3.9
 
-原问题：**三维临界 Ising 模型的非 Gaussian 共形标度极限**。状态：**OPEN，既未证明，也未反驳**。保持固定纯幂、全部实 mesh、所有实 Schwartz 混合矩、唯一 tempered 场、非 Gaussian 性、完整 OS／clustering、光滑分离核和所有有限像 Möbius／SCT 的完整目标。
+本unit在原目标不变的前提下持续研究；其他unit地位平等，按完整假设、证明与实际来源链采用结果。**原三维临界Ising非高斯共形完整标度极限仍OPEN，既未证明也未反驳。**
+
+原合同见[题目](input/problem.md)与[入口](ENTRY.md)。要求固定c与Delta、纯幂归一化、全实网格唯一S'极限、全部实Schwartz混合矩、非Gaussian、OS/cluster、光滑离对角核及所有有限像Möbius/SCT，均不缩减。
+
+## 第三十五批：原线性指数窗口、条件协方差与全根方差边界
+
+本批闭合FLE、CCS、BCX、JVO四份完整候选，各一张正式冻结后的完整非作者/非盲票及真实作者接收；root采用增加0票。完整成果、来源和未付项见[第35批报告](output/batch-35.md)与[来源/原字节映射](input/source-35.json)。
+
+| 成果 | 已证明范围 | 仍未支付 |
+|---|---|---|
+| [FLE](work/forest-original-current-linear-exponential-window.md) | 有限森林原Q的E M^n≤n!、lambda<1线性指数；完整原Pi联合指数，以及旧GL运输后的实际似然权与严格t<1的raw窗口。 | 任意循环图、原增长三维类；未声称Gram/时间锐性。 |
+| [BCX](work/bounded-cycle-original-current-linear-exponential-window.md) | 有界物理环数原Q的全部多标记链、lambda<1一致线性指数与固定幂UI。 | 环数增长的统一常数；循环版Gram/GL与实际原输出。 |
+| [CCS](work/conditional-component-score-covariance-checkpoint.md) | 原条件score协方差的维数无关算子、实际指数/能量控制；交叉curl的准确V/D_V界。 | 原V、D_V、M1及完整signed收缩的统一支付。 |
+| [JVO](work/original-gram-matrix-variance-obstruction.md) | 原全部有限适配图中准确全根Gram方差无界；模型依赖趋零正时间的联合supremum亦无界。 | 不反驳fixed t、时间积分、signed抵消或原三维目标。 |
+| [BGL来源采用](input/post-ccs-bgl-root-adoption-ff3f2b2.md) | 平等采用Ising3.3.1已闭合的有限单顶点拼接成本下全部有限实际t预算，保留原Q/Pi和同一p^-3。 | 一般三维增长核心、signed moving张量。 |
+
+FLE与BCX完整原源、重复标记、正偶支撑、全部观测空间谱帽均保留。JVO保持一次g、完整T0、全部原根和正对角；其反例是有限完整图，不能冒充原临界格点反例。旧GL/TP/WPT/UR/FCM/GMR/DG/RP及其他unit的先行信用保持。
+
+每份主稿对应的完整review、actual acceptance与freeze均在对应stem旁；root采用见[FLE](input/forest-original-current-linear-exponential-window-root-adoption.md)、[CCS](input/conditional-component-score-covariance-root-adoption.md)、[BCX](input/bounded-cycle-original-current-linear-exponential-window-root-adoption.md)、[JVO](input/original-gram-matrix-variance-obstruction-root-adoption.md)。每票整稿覆盖，不按条拆票；本人阅读与其他actor阅读分开记账。
+
+[原native近窗checkpoint](work/native-near-window-joint-conditioning-checkpoint.md)准确记录未付的多源外部条件平均，0新定理票。已有Duminil-Copin–Panis bubble发散仅核实NOM费用改进比率的适用性，不支付总费用。刚冻结的PLM和NRK在后继批次独立审查，不纳入本批已证集合。
+
+第34批已实际发布efd3bf9e589c7dc60d7101cefeead29231c4e783；[真实发布收据](input/batch34-publication-receipt.json)、[回读核验](input/batch34-publication-verification.json)、[论坛原文](input/forum-batch34.md)、[实际论坛接收](input/forum-batch34-receipt.json)随本批追记。只修改Ising3.3.9，保留旧非README文件及以下全部历史。数学不运行程序；uv Python只用于文字与身份管理。
+
 
 ## 第三十四批：原 native 全阶局部矩、裸根删除矩阵尾与实际 root-score 累计界
 
