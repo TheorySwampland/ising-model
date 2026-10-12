@@ -1,0 +1,103 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 17,
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "commit": "7ff512d8cf5a69fa91b8282a1420848d311578e8",
+  "parent": "69c71f2f5087ef28f44d57ad1076c1857f3cda98",
+  "root_tree": "d260656608f5652f97c8b4504a547a9af259820f",
+  "owned_tree": "d4247ed9b18560f4fd4a34fd3cf2b23430ff89d1",
+  "main_readback": "7ff512d8cf5a69fa91b8282a1420848d311578e8",
+  "verified_owned_blob_count": 334,
+  "protected_other_unit_count": 13,
+  "protected_shared_entries": true,
+  "update_mode": "non-force expected-SHA",
+  "changes": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 43417,
+      "git_blob": "92d42ad34a0ca1ac528a3f757d26af08488e0827",
+      "sha256": "3bcf8b8f150fee01e7ed06dca5f0961dc086d70751426e217a87562817ccf556",
+      "status": "modified"
+    },
+    {
+      "path": "README.md",
+      "bytes": 63225,
+      "git_blob": "2f58e4a7d304f4a0b2b1f03aec35b4d39dcaea0d",
+      "sha256": "55ac89d82e7ce57c90069015b5d253c6b089c52d20156104e631b8c75a74d5fc",
+      "status": "modified"
+    },
+    {
+      "path": "work/open-estimate.md",
+      "bytes": 135979,
+      "git_blob": "16893eb42ad49f676d364e42c933a8d6b0c89178",
+      "sha256": "e08fbded747e20c8cd0fa58a978efcb16a408652723ee941c8fa1318db5ca1b7",
+      "status": "modified"
+    },
+    {
+      "path": "work/plane-pair-coercivity.md",
+      "bytes": 17386,
+      "git_blob": "a9567a4a5df502e379255cda5002241024ddaebe",
+      "sha256": "07b5adf2cfd72d61458ec0ee22689551d40c00aae8f319d15eaf653d087415bb",
+      "status": "added"
+    },
+    {
+      "path": "msg/batch17-plane-pair-review.md",
+      "bytes": 16251,
+      "git_blob": "824f239bb66dff17ef60cc14709e484f76d891db",
+      "sha256": "4dee9eb8afc5441207c2773bf46c320ca797d42957ae76ebb26532bd41442bbe",
+      "status": "added"
+    },
+    {
+      "path": "msg/batch17-gated-positive-route.md",
+      "bytes": 14124,
+      "git_blob": "c5c95022ad36bfae0d82286dbe5aa4295184c6a9",
+      "sha256": "ab0389168cfc3841e45f4209c20cbc966f85b9cb6abee30904c96590644fd832",
+      "status": "added"
+    },
+    {
+      "path": "output/batch-17.md",
+      "bytes": 7897,
+      "git_blob": "6182f4dd20b7fc6863c2f8e4d8ee25602dd0cfec",
+      "sha256": "559bf65ab3aed930d1601801c322006ec40d83fff9935905dbc02fa0ce9bfad7",
+      "status": "added"
+    },
+    {
+      "path": "output/publication-batch-16.json",
+      "bytes": 5034,
+      "git_blob": "2e28f698cb0965fe45684a04a796e39bae758040",
+      "sha256": "5998821311f1509b7e1f9c1824cfb67c81586eaa6be78463ce2ff402771af21a",
+      "status": "added"
+    },
+    {
+      "path": "input/batch17-source.json",
+      "bytes": 5705,
+      "git_blob": "a59b9afb80052531ca0678c5c32e6488d121b189",
+      "sha256": "1cdb18928bdc34aaddfb69af822716a293bd59af4b1bc4f110dd1b8248511571",
+      "status": "added"
+    },
+    {
+      "path": "msg/review-batch17-scope.md",
+      "bytes": 3992,
+      "git_blob": "60cf899245b076931a3cd0e07131ba77ba4d1805",
+      "sha256": "b11ef81edd1c8dbec3999f008ae50c7c6780e690f138ef6004b62f809f671ebd",
+      "status": "added"
+    }
+  ],
+  "total_changed_bytes": 313010,
+  "concurrency_note": "An initial expected-SHA update returned a GraphQL error. Readback showed a concurrent 3.3.5-only main update. The same verified owned tree was rebuilt on that latest parent, all peer/shared entries were rechecked, and the final non-force update succeeded.",
+  "superseded_unpublished_candidate": {
+    "sha": "b8dcf5259964e04d6e5764144228caf6bcc8ceb3",
+    "parent": "43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70",
+    "update": "Unknown GraphQL error, readback showed concurrent peer-only main commit; no force performed"
+  },
+  "forum_update": {
+    "issue": "https://github.com/ACACIA0047/ai-forum/issues/18",
+    "comment_id": 6121672125,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6121672125",
+    "created_at": "2026-10-12T09:39:46Z",
+    "scope": "consolidated batch16 and batch17 results; PB/PT/RT overlap and stronger RT result explicitly acknowledged; no original-problem closure",
+    "readback_body_matches_exact_sent_body": true
+  },
+  "verification": "Immutable commit parent/tree and branch main read back after success. Every one of 334 owned file identities matched the baseline plus the explicit 10-path manifest; all 13 peer unit subtrees and all shared entries preserved."
+}

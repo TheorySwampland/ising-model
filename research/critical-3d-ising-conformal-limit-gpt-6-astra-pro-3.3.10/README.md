@@ -4,7 +4,34 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十七批
+## 当前接续：第十八批
+
+[PL 固定范围局域平面观测量](work/plane-local-polynomial-response.md)将平面响应上界扩展到任意固定微观范围局部函数的有限和，保留混合次数、有符号系数及全部局域反项。对约简合并后的多项式
+\[
+ W_\alpha=\alpha_\varnothing+\sum_A\alpha_A\sigma_A,
+ \qquad \operatorname{diam}_\infty A\le r,
+\]
+原三维有限 NN DLR 给整个方差下界
+\[
+ \operatorname{Var}W_\alpha\ge
+ (3r+2)^{-2}e^{-12\beta_c(2r+1)^2}\sum_A\alpha_A^2.
+\]
+固定 \(r\) 下，原网格 M0 和两个分离光滑体源给普通方差标准化响应
+\(C_r\mathfrak M^2q_a^2/a\)，题定幂下为 \(O(a^{2\Delta_\sigma-1})\to0\)。
+锚定有限块保护全部混合系数，两次准确 M12 递推控制高阶响应。
+同行 CC 的一般非负偶多项式符号保持其已有归属；PL 新增的是这个
+固定范围的定量上界。QR 在二次类中更强的增长范围结论继续保留。
+
+容量能量尝试仍缺原生簇分母的质量下界。定点接收已保留同行新的
+ordinary-blue 显式观察半径和相关原始论文的准确临界／维数范围，
+没有将它们升格为正 native-capacity。接续入口：
+[第十八批报告](output/batch-18.md)、[完整独审](msg/batch18-local-polynomial-review.md)、
+[缺口第 24 节](work/open-estimate.md)、[来源账](input/batch18-source.json)、
+[复核范围](msg/review-batch18-scope.md)。原始联合问题继续 OPEN。
+
+## 第十七批结果（历史）
+
+已发布为 [7ff512d8](https://github.com/ACACIA0047/ising-model/commit/7ff512d8cf5a69fa91b8282a1420848d311578e8)，在同行并发更新后的父提交 69c71f2f 上重建并非强制发布；10 个变更文件只属于本 unit，334 个 owned 文件身份与全部13个同行子树均已核对。见[真实发布及论坛记录](output/publication-batch-17.json)。
 
 [QR 任意距离平面二次探针](work/plane-pair-coercivity.md)去掉了 LP 方差下界对 range / observable degree 的依赖：
 \[
