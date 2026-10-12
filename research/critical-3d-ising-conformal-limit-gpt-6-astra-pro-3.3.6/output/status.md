@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Complete finite-cycle native coefficient property | Original free zero-field replicas and exact native 2J: full original-product weak box, all even-even tests, inhomogeneous finite cycles and complete fixed-cycle exterior multiplier. No arbitrary intermediate-exterior ordering or overlapping-core theorem. | [CE](../work/batch30-single-lower-cycle-endpoints.md), [CM](../work/batch30-complete-cycle-coefficient.md), [CM review](../msg/batch30-review-complete-cycle.md) |
+| Actual canonical projected response and conditional variance | Ungated pre-color bounded selection, unchanged observer and original Gaussian dose: projected response O_B(alpha^(3/2)+alpha sqrt(lambda/W)); conditional-variance response main term without relative speed. Strong-norm sufficiency separately requires lambda/W=o(alpha). | [SR1–25](../work/batch30-conditional-response-residual.md), [complete review](../msg/batch30-review-conditional-response.md) |
+| Cactus native Gaussian retention ceiling | Free cactus covariance is bounded by a summable graph-uniform lattice kernel at bounded couplings. Under the ordinary critical disagreement law, any retained cactus has expected native variance/C_R tending to zero; the relative mean loss tends to one. | [CB1–21](../work/batch30-cactus-native-mass-ceiling.md), [complete review](../msg/batch30-review-cactus-mass.md) |
 | Articulation closure and square-cactus exterior baseline | Full even-even native coefficient property closes under single-vertex gluing. Any finite bridge/uniform-square cactus supports arbitrary exterior attachments and a fixed critical loss corollary; the latter keeps GS. Dense cores and intermediate-exterior order are unpaid. | [BG1–30](../work/batch29-articulation-native-baseline.md), [complete review](../msg/batch29-review-articulation.md) |
 | One strict shared-edge theta coefficient | Exact positive rational lower bound and full original-marginal collision decomposition for the stated uniform six-vertex core, roots and character pair. All other coefficients and the complete exterior multiplier sum remain open. | [TH1–19](../work/batch29-theta-cross-coefficient.md), [complete review](../msg/batch29-review-theta.md) |
 | General-cycle character class and exact endpoint equivalence | All root-boundary characters on inhomogeneous finite cycles; unrestricted positivity iff sixteen explicit endpoint functions are nonnegative, with quantitative finite realizations. The all-upper sign is paid and fifteen signs remain jointly open. | [GC1–32](../work/batch29-general-cycle-coefficient-reduction.md), [complete review](../msg/batch29-review-general-cycle.md) |
@@ -131,7 +134,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 29
+## Next estimate after batch 30
+
+The complete finite-cycle signs are now paid. Continue with exact original-pair comparisons that can handle overlapping loops; direct bounded-total-mass cactus retention cannot retain the original critical Gaussian variance. For the actual observation route, use SR's canonical-response limitation when selecting a different pool test, and certify a genuine original-record response before relative cutoff normalization. The fixed exponent/amplitude, full-mesh field, continuum non-Gaussian amount and complete OS/conformal package remain open. [B30 report](batch-30.md), [intake](../input/batch30-intake.md), [formation](../input/batch30-review-and-formation.json).
+
+### Historical next estimate after batch 29
 
 Continue the remaining general-cycle endpoint signs and the shared-edge/dense-core coefficient comparison. Keep the same-law selected conditional-mean residual separate from the response-orthogonal Gaussian noise. New peer deletion/composition reports are routes for full source adoption, not automatic changes to the probability law. The positive continuum amount, full-mesh field and conformal package remain open. [B29 report](batch-29.md), [intake](../input/batch29-intake.md), [formation](../input/batch29-review-and-formation.json).
 

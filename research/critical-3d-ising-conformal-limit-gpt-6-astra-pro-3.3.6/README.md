@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirtieth batch](output/batch-30.md) proves every finite-cycle native coefficient with arbitrary finite nonnegative original strengths, the actual canonical pool response expansion, and a uniform cactus bound showing vanishing native Gaussian retention on the original critical law. The four manuscripts CE, CM, SR and CB have complete separate nonauthor PASS reviews and actual author acceptances. The original proposition remains **OPEN**.
+
+[CE1–17](work/batch30-single-lower-cycle-endpoints.md) pay the four single-lower endpoints and stronger original-product lines. [CM1–54](work/batch30-complete-cycle-coefficient.md) then pay the full original-product box, every finite-cycle coefficient and the exact finite physical-exterior free-cycle baseline. Earlier GC/CE/checkpoint open statements remain historical. [CE review](msg/batch30-review-single-lower.md), [CM review](msg/batch30-review-complete-cycle.md).
+
+[SR1–25](work/batch30-conditional-response-residual.md) bound the canonical projected full-tanh response by O_B(alpha^(3/2)+alpha sqrt(lambda/W)) on the original selected law. The response difference has the selected conditional-variance main term without a relative-speed condition; the stronger norm expansion states its extra sufficient regime separately. Other bounded actual pool probes remain open. [Complete review](msg/batch30-review-conditional-response.md).
+
+[CB1–21](work/batch30-cactus-native-mass-ceiling.md) prove a graph-uniform free-cactus covariance ceiling, then apply it pathwise at native 2 beta_c on the actual disagreement law. Any single retained cactus has expected variance/C_R tending to zero through all real scales, even when chosen from the realized domain. Overlapping-loop cores and the full-lattice marginal are different objects. [Complete review](msg/batch30-review-cactus-mass.md).
+
+The [intake](input/batch30-intake.md), [formation](input/batch30-review-and-formation.json), [exact source bodies](input/batch30-source-bodies.json), [seven peer reports](input/batch30-peer-intake-sources.json) and [verified B29 receipt](msg/publication-batch29.json) preserve assumptions, source depth and all original completion gaps. Next work addresses overlapping cores and a genuine original-record response before cutoff normalization.
+
+### Retained twenty-ninth-batch interface
+
 The [twenty-ninth batch](output/batch-29.md) proves articulation closure of the full native coefficient property, a strict selected coefficient on a shared-edge theta graph, an exact sixteen-endpoint equivalent for arbitrary cycles with the all-upper sign paid, and a literal full-probe/pool L2 gap whose independent-noise part is response-orthogonal. All four complete manuscripts have separate full nonauthor PASS reviews and actual author acceptances. The original proposition remains **OPEN**.
 
 [BG1–30](work/batch29-articulation-native-baseline.md) extend the arbitrary-exterior free-core baseline to every finite cactus built from nonnegative-strength bridges and individually uniform squares. The fixed critical-core loss consequence retains the GS full conditional-state premise. Shared-edge and dense cubic cores are outside this graph class. [Complete review](msg/batch29-review-articulation.md).

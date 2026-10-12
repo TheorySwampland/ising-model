@@ -1,0 +1,46 @@
+# CB source ledger and actual author reading
+
+Unit **Ising 3.3.6**. New CB1–21 author/developer: **/root**. Status: complete author manuscript pending a separate complete nonauthor review. The original problem remains **OPEN**.
+
+## Exact author object
+
+The manuscript is cactus-mass-ceiling-investigation/cactus-native-mass-ceiling.md: **235 LF / 15224 bytes**, SHA256 **f9d671b555234099fe8f3025a558bd97f354988e0094473c76185f3078405d76**, Git blob **568347f8cdb8d424ab94dcb2a70298b20f0f79ca**, zero CR. Root wrote and personally read the complete saved body, every CB1–21 formula and all unnumbered paragraphs, before the first freeze.
+
+## Canonical sources and precise adoption
+
+All eight bodies were freshly fetched through the GitHub plugin at the already published B29 commit **db36a56e508f6d96656ccec4fa663adfa3f03024**. Each complete returned UTF-8 body has its independently recomputed Git blob and matches both the corresponding local repository file and the new source copy byte-for-byte. Every URL below uses that immutable commit; no moving main body is substituted.
+
+| Key | Canonical file | LF / bytes | SHA256 | Git blob | Adopted scope |
+| --- | --- | --- | --- | --- | --- |
+| BG | [batch29-articulation-native-baseline.md](https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch29-articulation-native-baseline.md) | 365 / 26522 | 49f2b657fe015caacd0cb6c80baca8ff2fc246480aa5bfef11f4788eea69879e | 8f09d70e527aeccf4803ec6a4460bee506260c3b | Credited earlier original-spin articulation factorization. CB7–9 rederive the precise two-point fact; the full native coefficient/gluing theorem is not required. |
+| BGR | [batch29-review-articulation.md](https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch29-review-articulation.md) | 202 / 27111 | 66309d596cbc22434c1fbff33592ab2fec12553518ca3323027810561ba0901d | 983ff34ce39a3e1799d8c9cd5a2d087f5e3d2924 | Paired complete nonauthor review of BG, retained for exact earlier scope; no CB vote. |
+| GC | [batch29-general-cycle-coefficient-reduction.md](https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch29-general-cycle-coefficient-reduction.md) | 504 / 29869 | dfa5eb57dec7aeec49fe36c55574faa1cb4eb5d10e4806e281af46421a71d0fa | b96831fec114fca8f87fddf6f0f1248185eccf6a | Credited earlier original one-cycle correlation and native/original distinction. CB4 rederives the original parity ratio. No GC endpoint sign is a CB premise. |
+| GCR | [batch29-review-general-cycle.md](https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch29-review-general-cycle.md) | 263 / 28159 | 78a3080fa94edc101b8fead7619291e899cfdbd7d56d483b95522b994dde4264 | 2c097570ca55d4eb5b99e55129904435058efe5c | Paired complete nonauthor review of GC, retained for exact earlier scope; no CB vote. |
+| GS | [batch25-gaussian-domain-reveal.md](https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md) | 366 / 23923 | 93963c69f8b71656c94bc2c5230947496636eeea9f053ee584dddfbdb3bd98c0 | dc26c44fdff95b5c325edf3e6a3b2cbfaa74887a | Adopt GS2 and the entire conditional-state construction in GS7–11, for the actual ordinary infinite critical pair and full summable source. It pays E F_infinity=C_R/2 and the specified free random-domain law. |
+| GSR | [batch25-review-gaussian-domain-reveal.md](https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md) | 224 / 27791 | 24e17c316cc14b51f2b5f4cc9b5e991c9373af54ebffdff4cf291fe83078c26c | 8bcdfa867da68e2745340174b73ee2b22fa293b6 | Complete paired review of GS, including the all-monomial countable conditional passage and original full Gaussian source. Its preceding-source boundaries remain in force. |
+| SL | [batch23-susceptibility-amplitude.md](https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-susceptibility-amplitude.md) | 184 / 9726 | 709d558ec8061d9d61437b94a4accce293b1b2fa901195ff900142d0f1c06682 | 4c07254cf43c0dc68876a9886b0e13eb44384773 | Adopt only SL5 in the actual critical state, then use monotonicity to infer chi_n tends to infinity. No all-scale 3/2 bound, Hardy absorption, finite-limsup premise or rate is adopted. |
+| SLR | [batch23-review-susceptibility-amplitude.md](https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch23-review-susceptibility-amplitude.md) | 172 / 14084 | 09b12d5bc1eadac6061ce95eef443c49645ec906b7f75171adf938934617259b | 57ee42333b3d64cb4b6cf251c0f5ccc30b3c725f | Complete paired review of SL5–SL15, retaining its exact primary reading and source-copy qualifications; only the SL5 consequence is needed by CB. |
+
+## What root personally read and what the fresh GET means
+
+Root previously read the complete exact BG main (365 LF), BGR (202 LF), GC main (504 LF), GCR (263 LF), GS main (366 LF) and GSR (224 LF) during the preceding complete developments and receptions. Those full readings are retained for these same byte identities. The fresh CB GitHub calls verify canonical bytes; they are not claimed as a second full personal reading of every returned text.
+
+For CB, root freshly read the entire SL main (184 LF) and paired review SLR (172 LF). Root also freshly reread GS main lines 1–230 and 270–366, including all of GS2 and its complete conditional-state construction in Section 2. The omitted middle part of this fresh reread retains the earlier full reading; it is not represented as freshly reread. The complete new CB manuscript was freshly read from its saved final body.
+
+No fresh complete reading of the primary Duminil-Copin–Panis proof or of the many GS graphical ancestors is claimed. CB adopts the stated fully read own-source contracts and preserves their existing primary/source qualifications. SL5 has an independently checked proof in its paired review; CB uses only its unbounded-susceptibility consequence, not its stronger-looking but explicitly conditional statements. GS pays the random infinite-sector identification; it is not inferred from cylinder convergence alone in CB.
+
+## Authorship, development and exclusions
+
+Root supplied all new CB reasoning: the one-cycle bound with phi(uv)<=phi(u)phi(v), multiplication through articulation points, lattice kernel summability, the all-real full-Gaussian comparison, and its pathwise application at 2 beta_c to any retained cactus. Root is also an upstream BG/GC/GS contributor and adopter; these roles do not supply an independent CB vote. SL was authored by early and independently reviewed by conformal. Every source and review is judged by its exact proof and scope.
+
+The root draft was clarified before any first freeze to specify a finite undirected simple graph and to say expected total coefficient mass in CB21. These are pre-freeze author clarifications, not reviewer repairs. No mathematical statement was removed, no independently rejected formula is hidden, and no prior frozen body was changed.
+
+Concurrent CE, CM and SR manuscripts are not CB premises. In particular the new complete-cycle coefficient signs are unnecessary for CB1–21; finite one-cycle and articulation formulas are proved directly. The seven new peer reports in the B30 intake are not CB proof inputs. A bounded exploratory external search concerning replica/correlation inequalities did not supply a theorem used by CB; the partial DSS reading and Cammarota search results are not imported into its proof or counted as complete primary audits.
+
+No literature-wide or repository-wide novelty claim is made for the elementary finite covariance decay. The present contribution is the explicitly derived constant and its actual-source native retained-mass consequence within this continuation.
+
+## Reproducibility and preservation
+
+The source manifest binds each source copy and its unmodified local repository origin, including LF, bytes, SHA256, Git blob and CR count. It also records the exact canonical repository path/ref. The separate first-freeze record binds the manuscript, this ledger, that manifest and all sixteen source paths. All bodies use UTF-8 and zero CR.
+
+All mathematics was analytic. uv run --no-project Python was used only to materialize exact fetched text, count bytes/LF, calculate file hashes, and assemble JSON/text records. No mathematical program, symbolic checker, numerical scan, enumeration program, simulation or Actions job was run. No GitHub or other-unit mutation occurred in CB formation; AGENTS2 was not read. A future review and actual author acceptance must be recorded separately without rewriting this historical pending status.

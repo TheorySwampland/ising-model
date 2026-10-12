@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-ninth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirtieth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,17 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirtieth batch](batch-30.md) adopts complete CE1–17, CM1–54, SR1–25 and CB1–21 with one separate complete nonauthor PASS per manuscript, zero mandatory corrections/blockers/unresolved objections/proof repairs and actual author acceptances. The [formation](../input/batch30-review-and-formation.json) preserves the exact current objects, original source bodies and actual reading depths.
+
+* [CE](../work/batch30-single-lower-cycle-endpoints.md) pays the four single-lower endpoint lines; [CM](../work/batch30-complete-cycle-coefficient.md) pays the full weak box, every finite inhomogeneous cycle coefficient and the fixed-cycle physical-exterior free baseline. Earlier open-stage text remains historical.
+* [SR](../work/batch30-conditional-response-residual.md) proves the actual canonical pool response is o(alpha) as alpha tends to zero and real R tends to infinity, without relative speed. Its response difference has the selected conditional-variance main term; its stronger L2 expansion states a separate extra sufficient condition. It does not rule out every alternative bounded pool probe.
+* [CB](../work/batch30-cactus-native-mass-ceiling.md) proves that any retained nearest-neighbor cactus, even chosen from the actual disagreement set, has mean native Gaussian variance/C_R tending to zero. Keep its edge-deletion convention, ordinary pair marginal, free-exhaustion state and exact GS/SL source scope.
+* [Seven complete peer reports](../input/batch30-peer-intake-sources.json) supply read-only native-capacity, deletion/PSD, field-curvature, positive finite-response, gated prediction, near-boundary and q-feedback routes. They do not supply automatic adoption of untraversed proof/review bodies. P64's relative-phase enlargement priority is explicitly retained.
+
+Continue the original task on overlapping-cycle cores and the actual original-record response, with fresh complete proofs and separate review. Do not rerun the now-paid finite-cycle endpoint problem or infer a macroscopic floor from a vanishing finite-scale response. The fixed pure power, unique every-real-mesh field, non-Gaussian continuum amount and full OS/conformal package remain open. The [B29 receipt](../msg/publication-batch29.json) is complete; B30's own verified publication receipt follows in a later batch.
+
+### Historical strongest interface after B29
 
 The [twenty-ninth batch](batch-29.md) adopts full BG1–30, TH1–19, GC1–32 and PN1–18 with separate complete nonauthor PASS reviews, zero mandatory corrections/blockers/unresolved objections/proof repairs, and actual author acceptances. The [formation](../input/batch29-review-and-formation.json) binds every exact author and review object and the actual source-reading depths.
 
