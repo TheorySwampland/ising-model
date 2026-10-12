@@ -4,9 +4,72 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第十八批把有限图的任意源定量首零锥精确归约到无割点块，并采用非均匀 star 的全阶张量公式；共享边或共享面的拼接仍未解决。第十七批已经直接在原临界态上证明实际磁响应接触的增长下界和全部源点的相对位置截取，尺度一致的正接触／四阶连通幅度仍缺。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第十九批在原临界态的完整磁响应记录中支付全部计数的重复源误差，并识别首个小场接触系数与经典四阶亏损之间的非负额外 vacuum 连接成本。变耦合路径族证明弥散源和非高斯标量极限不足以反推一般 single-current 接触；该族不否定原三维固定临界模型。
 
-第十六批的全耦合自由 cube 任意源定理与第十五批的全正 Schwartz 亏损比较继续可用。固定纯幂、全部实网格的唯一场与混合矩极限、非高斯见证、同一目标场的完整 OS／聚类及 Möbius 协变保持 OPEN。
+第十七批的实际接触增长下界与全部源点的相对位置截取、第十八批的有限块精确首零锥归约、第十六批的自由 cube 任意源定理和第十五批的全正 Schwartz 亏损比较继续可用。尺度一致的原接触或另一项非高斯响应幅度、固定纯幂、全部实网格的唯一场与混合矩极限、同一场完整 OS／聚类和 Möbius 协变保持 OPEN。
+
+## 第十九批：全部计数重合剥离、四异源系数与 vacuum 连接成本
+
+**RSC1–RSC28、DCR1–DCR51 均已完整指定非作者 PASS，作者分别全文接受；原始三维临界非高斯共形标度极限仍 OPEN。** 接续 [第十八批](output/batch-18.md)。
+
+在原临界自由态和完整 Gaussian 源上，保留真实 response-root Palm law、全部偶数 ghost count \(J\)、物理正偶边、原 \(V_N\) 及分母。设 \(W_{2,N}=\sum_xw_N(x)^2\)、\(\lambda_N=V_N/W_{2,N}\)，\(q_N\) 为原接触，\(q_N^{\rm dis}\) 为 complete ghost record 全部位置互异的实际接触子事件。RSC 证明
+
+\[
+\boxed{
+0\le q_N-q_N^{\rm dis}
+\le(1-e^{-u^2/(2\lambda_N)})q_N
++\frac{u^2e^{u^2/2}}{2W_{2,N}}.
+}
+\]
+
+第一项来自 residual 重复的 contact-relative 成本，第二项来自 marked-root 重复接触的全 \(J\) 上界。两个事件不必互斥。差在每个固定 \(0<u\le U\) 上统一趋零，且
+
+\[
+\int_0^U(q_N-q_N^{\rm dis})\frac{du}{u}
+\le\frac{U^2}{4\lambda_N}
++\frac{e^{U^2/2}-1}{2W_{2,N}}\longrightarrow0.
+\]
+
+因此正接触幅度及正积分幅度可等价地在同一 law 的全异子事件中寻找，尚未支付任一正幅度。由该误差估计得到相对保留趋一的一个充分输入是 \(q_NW_{2,N}/u^2\to\infty\)；当前 CPG 下界不能推出该前提，也未声称它是相对保留的必要条件。
+
+DCR 识别 exact first-field coefficient：
+
+\[
+\lim_{u\downarrow0}\frac{q_N(u)}{u^2}
+=\frac16\mathfrak c_{N,\ne}+\mathfrak r_N,
+\qquad
+\left|\frac{q_N(u)}{u^2}
+-\frac16\mathfrak c_{N,\ne}-\mathfrak r_N\right|
+\le C_Uu^2.
+\]
+
+\(\mathfrak c_{N,\ne}\) 是四个 ordered 互异源在原 single current 中全连的加权收缩；\(\mathfrak r_N\) 是既有 CPG repeated-root 系数。\(J\ge6\) 全部余项和首场分母均已计入；两稿分别形成的 \(J=4\) 碰撞分类只计同一成果一次。
+
+经典半 Lebowitz 亏损的准确分解为
+
+\[
+\boxed{\tfrac12\mathfrak d_{N,\ne}
+=\mathfrak c_{N,\ne}+\mathfrak e_{N,\ne},\qquad
+\mathfrak e_{N,\ne}\ge0.}
+\]
+
+有限图的 \(\mathfrak e\) 是一个独立 vacuum 额外连接原 source 组件的成本。原无限态中的定义是固定源外盒极限／对应标量差，未未经证明地改称无限双 current 非局部事件概率。第四亏损的下界仍不能省略该成本反推接触下界。
+
+一个变耦合自由路径族进一步给出严谨边界：\(L\) 点路径取 \(\beta_L=(3/4)\log L\)、同一个 uniform source、实际 \(X_L=M_L/\sqrt{V_L}\)。则 \(X_L\) 连同每个固定矩趋于非高斯 Rademacher，\(L/V_L\to0\)，但完整实际接触满足
+
+\[
+q_L(u)\le12\cosh(\sqrt2U)u^2L^{-1/4},\qquad0<u\le U,
+\]
+
+其全部计数和 field integral 均趋零，distinct-source 第四亏损仍趋于二，额外 vacuum 成本趋于一。该路径族不是原固定 \(\beta_c\) 三维模型的反例；它说明弥散源与非高斯性本身不使接触充分准则成为一般必要条件。
+
+- [完整本批报告](output/batch-19.md)、[精确版本和来源](input/source-19.json)。
+- [RSC 主稿](work/repeated-source-contact-ceiling.md)、[完整非作者审查](work/repeated-source-contact-review.md)、[作者接收](work/repeated-source-contact-acceptance.md)。
+- [DCR 主稿](work/distinct-contact-route.md)、[完整 root 非作者审查](work/distinct-contact-route-review.md)、[作者接收](work/distinct-contact-route-acceptance.md)。
+
+RSC 作者 `/root/repeated_sector_bounds`，审者 `/root/batch18_prepare`；DCR 作者 `/root/distinct_contact_route`，审者 Lacia `/root`，非盲审。冻结字节与原稿历史状态句保留，DCR 的四处 CR-only 排版修复由审者和作者独立核对。没有数学程序运行，其他 unit 只读。原正幅度、固定纯幂、全实网格场和全部 Schwartz 混合矩、同一场 OS／聚类与完整 Möbius／SCT 协变仍待证明。
+
+下列第十八批及更早历史保持原字节；本批冻结版本、审查、作者接收与来源边界列于 source-19.json。
 
 ## 第十八批：单顶点块充要归约与 star 全阶张量
 
