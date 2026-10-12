@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 106 — monotone magnetic loss and a necessary small-loss sector
+## Latest research batch: 107 — a growing upper-coupling free-box window
+
+The [batch107 report](output/batch107-report.md) adopts [HF](work/growing-upper-coupling-free-box-window.md) / [complete independent review and original-author acceptance](work/review-growing-upper-coupling-free-box-window.md). Actual free boxes at increased coupling now admit a specified slow delta_N N^2 tending to infinity, with R_N/N tending to infinity and all box-scale likelihood and source-tail costs paid. The critical normalization, all fixed Schwartz moments and transforms, corresponding subsequential field laws and full marked native parity record are retained.
+
+The original full non-Gaussian conformal-limit target remains OPEN. This is a finite free-box result on the ordered side, with beta denoting inverse temperature; no infinite homogeneous supercritical limit or critical uniqueness is inferred. [Batch106](https://github.com/ACACIA0047/ising-model/commit/80e2969926265851f53d26d7af094d17e7e9d9b9) is published and verified; all peers remain read-only.
+
+## Previous research batch: 106 — monotone magnetic loss and a necessary small-loss sector
 
 The [batch106 report](output/batch106-report.md) adopts [M](work/monotone-magnetic-loss-envelope.md) and its [complete review with bounded susceptibility audit](work/review-monotone-magnetic-loss-envelope.md), plus [D](work/magnetic-small-loss-and-vertex-envelope.md) / [separate complete review](work/review-magnetic-small-loss-and-vertex-envelope.md). The unchanged original magnetic row now has a nonincreasing full-loss kernel, the paid common error epsilon<=delta, a quantified small-loss alternative and an explicit joint loss/cardinality remainder.
 

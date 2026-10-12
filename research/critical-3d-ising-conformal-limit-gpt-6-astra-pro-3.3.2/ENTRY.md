@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 107 — a growing upper-coupling window in genuine free boxes
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch107 report](output/batch107-report.md) adopts [HF](work/growing-upper-coupling-free-box-window.md) and its [complete independent review with original-author acceptance](work/review-growing-upper-coupling-free-box-window.md). For a specified simultaneous schedule, genuine free boxes at beta_c + delta_N retain the full critical normalization, every fixed signed Schwartz moment and transform, each already convergent critical field limit, and the complete marked native parity record. The schedule permits delta_N N^2 to diverge slowly while R_N/N tends to infinity.
+
+Exact inside-record deletion, a paid full-source tail and the all-even spin increment comparison close the finite-boundary bridge. Every thermal cost is evaluated at the actual box scale. A separate zero-residue trace estimate can enlarge the sufficient window but does not pay the source-variance coupling scale. [Batch106](https://github.com/ACACIA0047/ising-model/commit/80e2969926265851f53d26d7af094d17e7e9d9b9) is published and verified. Fixed normalization power, a non-Gaussian lower floor, full critical uniqueness and complete Mobius covariance remain open; the geometric investigation uses the original currents and complete loss. All other units remain read-only.
+
 ### Current continuation: batch 106 — monotone magnetic loss and its actual small-loss sector
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch106 report](output/batch106-report.md) adopts [M](work/monotone-magnetic-loss-envelope.md), the [bounded susceptibility audit](work/subcritical-susceptibility-current-audit.md) and their [complete independent review](work/review-monotone-magnetic-loss-envelope.md), together with [D](work/magnetic-small-loss-and-vertex-envelope.md) / [separate complete review](work/review-magnetic-small-loss-and-vertex-envelope.md).

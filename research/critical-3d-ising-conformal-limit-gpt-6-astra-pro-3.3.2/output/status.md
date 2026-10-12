@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 107 status — genuine free boxes through a growing upper-coupling window
+
+**Original proposition: OPEN.** [HF](../work/growing-upper-coupling-free-box-window.md) and its [complete independent review with original-author acceptance](../work/review-growing-upper-coupling-free-box-window.md) are adopted in the [batch107 report](batch107-report.md). Exact finite deletion, original source-normalizer tails and the spin moment sandwich now transfer the critical normalized field and marked native parity record to actual free boxes with a specified slowly diverging delta_N N^2 and R_N/N. The whole-field tightness and same-critical-subsequence identification conditions are separately paid.
+
+The zero-residue appendix retains its actual quadratic trace and complete-count correction; it does not reach the unpaid source-variance coupling scale. [Batch106](https://github.com/ACACIA0047/ising-model/commit/80e2969926265851f53d26d7af094d17e7e9d9b9) is published and verified. The fixed-power unique full non-Gaussian field and complete Mobius hierarchy remain open. The current geometric work keeps bare sourced currents, sourced-plus-vacuum components, ordinary FK mass and complete deletion loss distinct.
+
 ## Batch 106 status — actual monotone magnetic loss and its joint remainder
 
 **Original proposition: OPEN.** [M](../work/monotone-magnetic-loss-envelope.md), the [bounded route audit](../work/subcritical-susceptibility-current-audit.md) and their [complete review](../work/review-monotone-magnetic-loss-envelope.md), together with [D](../work/magnetic-small-loss-and-vertex-envelope.md) / [complete independent review](../work/review-magnetic-small-loss-and-vertex-envelope.md), are adopted in the [batch106 report](batch106-report.md). The exact original magnetic row has a stronger all-finite-amplitude upper certificate and a quantified necessary small full-loss sector. Its joint loss/cardinality upper cost remains unpaid.
