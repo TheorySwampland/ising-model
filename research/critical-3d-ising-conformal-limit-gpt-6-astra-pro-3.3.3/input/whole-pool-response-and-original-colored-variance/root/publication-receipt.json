@@ -1,0 +1,3434 @@
+{
+  "kind": "Actual WPV research publication and complete fixed-commit UTF8 readback receipt",
+  "unit": "Ising 3.3.3",
+  "actor": "/root",
+  "created_utc": "2026-10-12T08:56:21.537Z",
+  "original_problem": "OPEN",
+  "repository": "ACACIA0047/ising-model",
+  "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+  "research_commit": "38eb9b516504f728304bdc27e250f000155185bd",
+  "parent": "ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+  "root_tree": "dba471069d95873ceb9114cd4881704468750b19",
+  "research_tree": "0181bb17532a1d1270f0449f4b8713d7e9a29e04",
+  "owned_tree": "248c36094fbd48ad0eca3271a71280e0820bb000",
+  "authors": [
+    "/root",
+    "/root/selected_spin_route"
+  ],
+  "independent_reviewer": "/root/main_frontier_audit",
+  "independent_review_votes": 1,
+  "verdict": "PASS within stated scope",
+  "both_actual_coauthor_acceptances_received": true,
+  "mandatory": 0,
+  "blockers": 0,
+  "unresolved_mathematical_objections": 0,
+  "candidate_repairs": 0,
+  "root_additional_independent_votes": 0,
+  "accepted_scope": "Whole original pool four-sign reduction, source-biased variance upper bound and logarithmic strengthening with actual complete two priors, integer currents, true residual sources, completion density, observer, costs and all-real scales. No positive response, fixed-mass construction or optimal nonlinear prediction upper bound. No original scaling-limit claim.",
+  "original_packets": [
+    {
+      "label": "author",
+      "source_directory": "oct11-selected-spin-route/next-whole-pool-colored-variance",
+      "freeze": "wpv-freeze.json",
+      "expected_sha256": "73d71693d0357960fa03fa0b7e22fd2bf360300ecd9330459413fb2a8d8752d0",
+      "bound_count": 45,
+      "resident_files": 46,
+      "destination": "input/whole-pool-response-and-original-colored-variance/author"
+    },
+    {
+      "label": "preparation",
+      "source_directory": "oct11-main-frontier-audit/wpv-review-preparation",
+      "freeze": "freeze.json",
+      "expected_sha256": "2b9fcb31fa48e48b586f85e05b1a47765aede9de12e6746a7c5345e5d0e48500",
+      "bound_count": 100,
+      "resident_files": 22,
+      "destination": "input/whole-pool-response-and-original-colored-variance/preparation"
+    },
+    {
+      "label": "review",
+      "source_directory": "oct11-main-frontier-audit/wpv-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "8208b91d158c6b4dfcda71a30256821c061101a550699de257f1f3962c44cc3d",
+      "bound_count": 87,
+      "resident_files": 37,
+      "destination": "input/whole-pool-response-and-original-colored-variance/review"
+    },
+    {
+      "label": "author-acceptance",
+      "source_directory": "oct11-selected-spin-route/wpv-review-author-acceptance",
+      "freeze": "acceptance-freeze.json",
+      "expected_sha256": "76fbc4830edb809cb3da4b31868f9e7141ff55a19009b1502829d416a028a4f3",
+      "bound_count": 31,
+      "resident_files": 9,
+      "destination": "input/whole-pool-response-and-original-colored-variance/author-acceptance"
+    }
+  ],
+  "original_binding_count": 263,
+  "original_binding_current_references": 176,
+  "original_binding_old_published_references": 87,
+  "original_binding_map_identity": {
+    "bytes": 378949,
+    "LF": 5996,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "32982dad8e0a1d2292ac93c3f1fc607ccabce7dc0d03631f6ff9188c17e0bca4",
+    "git_blob": "c7e32ab2a2f1c040bc0d1e24c045034bda243e4f"
+  },
+  "original_binding_map_actual_execution": {
+    "chunk_id": "2d2518",
+    "wall_time_seconds": 0.087085747,
+    "exit_code": 0,
+    "original_token_count": 121,
+    "output": "{\"map\": \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/wpv-root-intake/original-binding-publication-map.json\", \"identity\": {\"bytes\": 378949, \"LF\": 5996, \"CR\": 0, \"final_LF\": true, \"sha256\": \"32982dad8e0a1d2292ac93c3f1fc607ccabce7dc0d03631f6ff9188c17e0bca4\", \"git_blob\": \"c7e32ab2a2f1c040bc0d1e24c045034bda243e4f\"}, \"original_bindings\": 263, \"resident_extras\": 68, \"external_unique_paths\": 89, \"old_published_references\": 87, \"new_external_copy_count\": 3, \"differences\": 0}\n"
+  },
+  "root_freeze_actual_execution": {
+    "chunk_id": "d1bf0d",
+    "wall_time_seconds": 0.000039058,
+    "exit_code": 0,
+    "original_token_count": 122,
+    "output": "{\"freeze\": \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/wpv-root-intake/reception-freeze.json\", \"identity\": {\"bytes\": 7503, \"LF\": 228, \"CR\": 0, \"final_LF\": true, \"sha256\": \"d487263e1696f92f5fc0bb7f2478eea493db5d6892c630fe40457e73ad7d6626\", \"git_blob\": \"0fdd99a60d177d4f4f2e4b411468c82f88025605\"}, \"bound\": 22, \"resident_files\": 23, \"frozen_utc\": \"2026-10-12T08:44:38.142825+00:00\", \"read_only_postcheck_completed_utc\": \"2026-10-12T08:44:38.146746+00:00\", \"differences\": 0}\n"
+  },
+  "original_freezes_never_rebased": true,
+  "original_source_roles_reading_ranges_and_pending_at_formation_retained": true,
+  "staging_manifest_identity": {
+    "bytes": 156782,
+    "LF": 2149,
+    "CR": 0,
+    "sha256": "ea04b54daeee5a8d2727af9d619d7acfa45f7de6b645adbd0ea86574e3637c94",
+    "git_blob": "2463fecd7370d52491c1695c093b689a55fba889"
+  },
+  "declared_files": 150,
+  "new_paths": 147,
+  "navigation_modifications": 3,
+  "unique_blobs": 130,
+  "newly_created_unique_blobs": 79,
+  "already_published_unique_blobs_reused": 51,
+  "total_bytes": 4614264,
+  "local_full_body_acquisition": {
+    "new_complete_utf8_bodies": 79,
+    "cached_exact_bodies": 51,
+    "actual_chunk_reads": 210,
+    "failures": 0,
+    "clipping": 0
+  },
+  "actual_staging_executions": [
+    {
+      "cmd": "uv run --no-project python oct11-root-continuation/prepare_wpv_seed_metadata.py",
+      "result": {
+        "chunk_id": "27863b",
+        "wall_time_seconds": 0.000027962,
+        "exit_code": 0,
+        "original_token_count": 101,
+        "output": "{\"seed\": \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/wpv-publication-seed.json\", \"identity\": {\"bytes\": 52277, \"LF\": 1076, \"CR\": 0, \"final_LF\": true, \"sha256\": \"6210c3014a73d4c2cec97f69dba42257c63062e9cf728935c1d6c89acffb200d\", \"git_blob\": \"3f19836e415158cd48f00ab90f616e32b9da3fcd\"}, \"native_groups\": 2, \"extras\": 77, \"navigation\": 3, \"remote_mutations\": 0, \"mathematical_program\": false}\n"
+      }
+    },
+    {
+      "cmd": "uv run --no-project python oct11-root-continuation/plb-tools/prepare_additive_batch.py oct11-root-continuation/wpv-publication-seed.json",
+      "result": {
+        "chunk_id": "db0e4f",
+        "wall_time_seconds": 0.002183503,
+        "exit_code": 0,
+        "original_token_count": 105,
+        "output": "{\"assembly_config\": \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/wpv-generated/assembly-config.json\", \"source_manifest\": \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/wpv-generated/source-manifest.json\", \"native_memberships\": 69, \"native_unique_files\": 69, \"declared_unique_paths\": 150, \"navigation_paths\": 3, \"all_inserts_reversible\": true, \"remote_mutations\": 0, \"mathematical_program\": false}\n"
+      }
+    },
+    {
+      "cmd": "uv run --no-project python oct11-root-continuation/plb-tools/assemble_batch.py oct11-root-continuation/wpv-generated/assembly-config.json",
+      "result": {
+        "chunk_id": "681a42",
+        "wall_time_seconds": 0.000060349,
+        "exit_code": 0,
+        "original_token_count": 164,
+        "output": "{\"manifest\": \"/workspace/scratch/028fc82c1e64/oct12-wpv-publication-v1/staging-manifest.json\", \"identity\": {\"bytes\": 156782, \"LF\": 2149, \"CR\": 0, \"sha256\": \"ea04b54daeee5a8d2727af9d619d7acfa45f7de6b645adbd0ea86574e3637c94\", \"git_blob\": \"2463fecd7370d52491c1695c093b689a55fba889\"}, \"file_count\": 150, \"unique_blob_count\": 130, \"total_bytes\": 4614264, \"frozen_groups\": [{\"role\": \"Exact original WPV joint-author packet, including immutable zero-vote formation header and source chronology\", \"bound_files\": 45}, {\"role\": \"Root complete WPV coauthor reception and actual263 original binding mapping,22 bound; zero new independent votes\", \"bound_files\": 22}]}\n"
+      }
+    }
+  ],
+  "final_staging_relationship_and_link_check": {
+    "own_code": "from pathlib import Path, PurePosixPath\nimport hashlib,json,posixpath,re\nroot=Path('/workspace/scratch/028fc82c1e64')\nbase=root/'oct11-root-continuation'\nm=json.loads((root/'oct12-wpv-publication-v1/staging-manifest.json').read_bytes())\nmapping=json.loads((base/'wpv-root-intake/original-binding-publication-map.json').read_bytes())\nproposal=json.loads((base/'wpv-root-intake/binding-map-preparation-input.json').read_bytes())\nby={r['unit_path']:r for r in m['files']}\nold={r['original_resolved_path']:r for r in proposal['external_paths'] if not r.get('new_copy_required')}\ndef identity(p):\n b=p.read_bytes();b.decode('utf-8',errors='strict')\n return {'bytes':len(b),'LF':b.count(b'\\n'),'CR':b.count(b'\\r'),'final_LF':b.endswith(b'\\n'),'sha256':hashlib.sha256(b).hexdigest(),'git_blob':hashlib.sha1(b'blob '+str(len(b)).encode()+b'\\0'+b).hexdigest()}\nchecks=[]\nfor row in mapping['original_bindings']:\n dest=row['unit_destination']\n if dest in by:\n  assert identity(Path(by[dest]['local_stage']))==row['identity']\n  kind='new exact stage'\n else:\n  prior=old[row['original_resolved_path']]\n  assert prior['unit_destination']==dest\n  assert prior['actual_current_owned_leaf']['sha']==row['identity']['git_blob']\n  assert identity(Path(row['local_exact_target_evidence']))==row['identity']\n  kind='actual old owned leaf plus exact bytes'\n checks.append({'packet':row['original_packet'],'original_path':row['original_binding_path'],'unit_destination':dest,'git_blob':row['identity']['git_blob'],'kind':kind,'differences':0})\nassert len(checks)==263\nlinks=[]\nfor dest in ('input/whole-pool-response-and-original-colored-variance/index.md','output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md'):\n body=Path(by[dest]['local_stage']).read_text()\n for link in re.findall(r'\\]\\(([^)]+)\\)',body):\n  if '://' in link or link.startswith('#'):continue\n  target=posixpath.normpath(posixpath.join(posixpath.dirname(dest),link.split('#')[0]))\n  assert target in by,(dest,link,target)\n  links.append({'from':dest,'link':link,'target':target,'declared':True})\nnav=[]\nseed=json.loads((base/'wpv-publication-seed.json').read_bytes())\nfor row in seed['navigation']:\n before=(root/row['baseline_source']).read_bytes()\n after=Path(by[row['destination']]['local_stage']).read_bytes()\n insert=row['insertion'].encode()\n assert after.count(insert)==1 and after.replace(insert,b'',1)==before\n nav.append({'path':row['destination'],'before_blob':identity(root/row['baseline_source'])['git_blob'],'after_blob':identity(Path(by[row['destination']]['local_stage']))['git_blob'],'single_removal_restores_all_original_bytes':True})\nprint(json.dumps({'bindings_checked':len(checks),'new_stage_bindings':sum(r['kind']=='new exact stage' for r in checks),'old_owned_bindings':sum(r['kind']!='new exact stage' for r in checks),'all_binding_differences':0,'new_report_and_index_links':links,'navigation':nav,'metadata_only':True,'mathematical_program':False,'received_helper_execution':False},ensure_ascii=False))",
+    "result": {
+      "chunk_id": "ba90e4",
+      "wall_time_seconds": 0.048320309,
+      "exit_code": 0,
+      "original_token_count": 1508,
+      "output": "{\"bindings_checked\": 263, \"new_stage_bindings\": 176, \"old_owned_bindings\": 87, \"all_binding_differences\": 0, \"new_report_and_index_links\": [{\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"author/whole-pool-response-and-colored-fk-variance.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/author/whole-pool-response-and-colored-fk-variance.md\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"review/complete-independent-review.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/review/complete-independent-review.md\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"author/source-reading-and-contributions.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/author/source-reading-and-contributions.md\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"review/source-reading-and-scope.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/review/source-reading-and-scope.md\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"author-acceptance/selected-author-acceptance.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/author-acceptance/selected-author-acceptance.md\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"root/review-reception-and-root-coauthor-acceptance.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/root/review-reception-and-root-coauthor-acceptance.md\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"root/final-root-readback.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/root/final-root-readback.md\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"../../output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md\", \"target\": \"output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"author/wpv-freeze.json\", \"target\": \"input/whole-pool-response-and-original-colored-variance/author/wpv-freeze.json\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"preparation/freeze.json\", \"target\": \"input/whole-pool-response-and-original-colored-variance/preparation/freeze.json\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"review/review-freeze.json\", \"target\": \"input/whole-pool-response-and-original-colored-variance/review/review-freeze.json\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"author-acceptance/acceptance-freeze.json\", \"target\": \"input/whole-pool-response-and-original-colored-variance/author-acceptance/acceptance-freeze.json\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"root/reception-freeze.json\", \"target\": \"input/whole-pool-response-and-original-colored-variance/root/reception-freeze.json\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"root/original-binding-publication-map.json\", \"target\": \"input/whole-pool-response-and-original-colored-variance/root/original-binding-publication-map.json\", \"declared\": true}, {\"from\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"link\": \"source-manifest.json\", \"target\": \"input/whole-pool-response-and-original-colored-variance/source-manifest.json\", \"declared\": true}, {\"from\": \"output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md\", \"link\": \"../work/whole-pool-response-and-colored-fk-variance.md\", \"target\": \"work/whole-pool-response-and-colored-fk-variance.md\", \"declared\": true}, {\"from\": \"output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md\", \"link\": \"../work/review-whole-pool-response-and-colored-fk-variance.md\", \"target\": \"work/review-whole-pool-response-and-colored-fk-variance.md\", \"declared\": true}, {\"from\": \"output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md\", \"link\": \"../input/whole-pool-response-and-original-colored-variance/index.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/index.md\", \"declared\": true}, {\"from\": \"output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md\", \"link\": \"../input/whole-pool-response-and-original-colored-variance/root/original-binding-publication-map.json\", \"target\": \"input/whole-pool-response-and-original-colored-variance/root/original-binding-publication-map.json\", \"declared\": true}, {\"from\": \"output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md\", \"link\": \"../input/whole-pool-response-and-original-colored-variance/author/sources/own-problem.md\", \"target\": \"input/whole-pool-response-and-original-colored-variance/author/sources/own-problem.md\", \"declared\": true}], \"navigation\": [{\"path\": \"ENTRY.md\", \"before_blob\": \"d6ab8003d55530f0c68eeb59eb9113e067d15263\", \"after_blob\": \"f1abbff9255002c661040f054c4798e5044d4d9e\", \"single_removal_restores_all_original_bytes\": true}, {\"path\": \"README.md\", \"before_blob\": \"09d47fbfd7ab9c4c65943a5f0983c6c69acf8a20\", \"after_blob\": \"13c2ff3fcd40d57415685cc45057c0c0b87bb7a6\", \"single_removal_restores_all_original_bytes\": true}, {\"path\": \"output/status.md\", \"before_blob\": \"6403022c4de1ed36961ae716a7d67e50d98b09f8\", \"after_blob\": \"163b0e0fb9e390fb42d4331069bf4d33ab41ade5\", \"single_removal_restores_all_original_bytes\": true}], \"metadata_only\": true, \"mathematical_program\": false, \"received_helper_execution\": false}\n"
+    }
+  },
+  "actual_tree_verification": {
+    "parent": "ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+    "root": "dba471069d95873ceb9114cd4881704468750b19",
+    "research": "0181bb17532a1d1270f0449f4b8713d7e9a29e04",
+    "own": "248c36094fbd48ad0eca3271a71280e0820bb000",
+    "old_owned_leaves": 11734,
+    "new_owned_leaves": 11881,
+    "changed_owned_leaves": 150,
+    "new_owned_paths": 147,
+    "navigation_changes": 3,
+    "all_declared_paths_exact": true,
+    "undeclared_owned_preserved": true,
+    "root_other_preserved": 6,
+    "peer_units_preserved": 13,
+    "shared_research_preserved": true,
+    "package_entries": 156,
+    "package_leaves": 144,
+    "verification_method": "Derived from complete actual BFV receipt owned map11734, actual new own/input/output/work directory frames and full recursive new WPV package; unaffected immediate child identities all checked. No whole-own recursive GET claimed.",
+    "all_differences": 0,
+    "new_parent_own_unchanged": true,
+    "new_owned_tree_identical_to_complete_verified_proposal": true,
+    "preserved_concurrent_parent": "ca654c912fd184e6dacb18fa0ef2a2eeaf971501"
+  },
+  "actual_parent_commit": {
+    "sha": "ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+    "node_id": "C_kwDOUxwH_toAKGNhNjU0YzkxMmZkMTg0ZTZkYWNiMThmYTBlZjJhMmVlYWY5NzE1MDE",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T08:48:26Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T08:48:26Z"
+    },
+    "tree": {
+      "sha": "61c5af5116978bf699f7220da2370acd7f8128b5",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/61c5af5116978bf699f7220da2370acd7f8128b5"
+    },
+    "message": "research(ising-3.3.8): localize actual FK prefix feedback and test joint cavity mass\n\nProve the same-law conditional future identity and uniform exponential stopping cost for original history/FK feedback, with complete fair-scan and Gaussian-source limits. Give a fixed critical four-cycle obstruction to replacing genuine joint two-cluster mass by balanced cavity means.\n\nAdopt both frozen manuscripts after separate complete nonauthor reviews; retain the conditional positive-response requirement and the open original conformal-limit goal. Preserve prior verified publication and concurrent-source records within this unit only.",
+    "parents": [
+      {
+        "sha": "caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "actual_parent_root_frame": {
+    "sha": "61c5af5116978bf699f7220da2370acd7f8128b5",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/61c5af5116978bf699f7220da2370acd7f8128b5",
+    "tree": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+        "size": 47,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+      },
+      {
+        "path": "AGENTS.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "size": 817,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      {
+        "path": "AGENTS2.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+        "size": 427,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+      },
+      {
+        "path": "research",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "184b32c4dfd80441b38680e4cdcdd23eea85100c",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/184b32c4dfd80441b38680e4cdcdd23eea85100c"
+      },
+      {
+        "path": "sidecar",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+      },
+      {
+        "path": "template",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+      },
+      {
+        "path": "workflow",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+      }
+    ],
+    "truncated": false
+  },
+  "actual_parent_research_frame": {
+    "sha": "184b32c4dfd80441b38680e4cdcdd23eea85100c",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/184b32c4dfd80441b38680e4cdcdd23eea85100c",
+    "tree": [
+      {
+        "path": ".gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+        "size": 1,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-defect",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0629eef67ba21446e9a0cf8763ffb2685df5e575",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/0629eef67ba21446e9a0cf8763ffb2685df5e575"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "fc88fdc8f02c3d5b9efc78d4b0ae5c3f0c4f97d8",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/fc88fdc8f02c3d5b9efc78d4b0ae5c3f0c4f97d8"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "250cb41ee5248d02414731fbd42b76dc0548e9f6",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/250cb41ee5248d02414731fbd42b76dc0548e9f6"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "467fbe1b002903ace92f7ebbbc076f7a5bcadb82",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/467fbe1b002903ace92f7ebbbc076f7a5bcadb82"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c2854b99fe1cb969ef67a571f6081e028c331093",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c2854b99fe1cb969ef67a571f6081e028c331093"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "7c1ddc5573743dfd93d0b2f25d786356c533f286",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7c1ddc5573743dfd93d0b2f25d786356c533f286"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b1f06e0e27d17d958ede7993356122f1b10a198"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "f8825496e04467d6733b5a929a8429de438559b5",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f8825496e04467d6733b5a929a8429de438559b5"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1417cf9ca22bd58c02fed296ded0567a48085d2d",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/1417cf9ca22bd58c02fed296ded0567a48085d2d"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e87d672b6c6998c41b15c3ebee9b829207fc0b84",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e87d672b6c6998c41b15c3ebee9b829207fc0b84"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+      }
+    ],
+    "truncated": false
+  },
+  "actual_result_root_frame": {
+    "sha": "dba471069d95873ceb9114cd4881704468750b19",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/dba471069d95873ceb9114cd4881704468750b19",
+    "tree": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+        "size": 47,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+      },
+      {
+        "path": "AGENTS.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "size": 817,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      {
+        "path": "AGENTS2.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+        "size": 427,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+      },
+      {
+        "path": "research",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0181bb17532a1d1270f0449f4b8713d7e9a29e04",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/0181bb17532a1d1270f0449f4b8713d7e9a29e04"
+      },
+      {
+        "path": "sidecar",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+      },
+      {
+        "path": "template",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+      },
+      {
+        "path": "workflow",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+      }
+    ],
+    "truncated": false
+  },
+  "actual_result_research_frame": {
+    "sha": "0181bb17532a1d1270f0449f4b8713d7e9a29e04",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/0181bb17532a1d1270f0449f4b8713d7e9a29e04",
+    "tree": [
+      {
+        "path": ".gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+        "size": 1,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-defect",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0629eef67ba21446e9a0cf8763ffb2685df5e575",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/0629eef67ba21446e9a0cf8763ffb2685df5e575"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "fc88fdc8f02c3d5b9efc78d4b0ae5c3f0c4f97d8",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/fc88fdc8f02c3d5b9efc78d4b0ae5c3f0c4f97d8"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "248c36094fbd48ad0eca3271a71280e0820bb000",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/248c36094fbd48ad0eca3271a71280e0820bb000"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "467fbe1b002903ace92f7ebbbc076f7a5bcadb82",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/467fbe1b002903ace92f7ebbbc076f7a5bcadb82"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c2854b99fe1cb969ef67a571f6081e028c331093",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c2854b99fe1cb969ef67a571f6081e028c331093"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "7c1ddc5573743dfd93d0b2f25d786356c533f286",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7c1ddc5573743dfd93d0b2f25d786356c533f286"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9b1f06e0e27d17d958ede7993356122f1b10a198"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "f8825496e04467d6733b5a929a8429de438559b5",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f8825496e04467d6733b5a929a8429de438559b5"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1417cf9ca22bd58c02fed296ded0567a48085d2d",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/1417cf9ca22bd58c02fed296ded0567a48085d2d"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e87d672b6c6998c41b15c3ebee9b829207fc0b84",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e87d672b6c6998c41b15c3ebee9b829207fc0b84"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+      }
+    ],
+    "truncated": false
+  },
+  "actual_affected_frames": {
+    "own": {
+      "sha": "248c36094fbd48ad0eca3271a71280e0820bb000",
+      "entry_count": 7,
+      "truncated": false
+    },
+    "input": {
+      "sha": "89721b588406b787b733368d510b9c2fa2b259a0",
+      "entry_count": 646,
+      "truncated": false
+    },
+    "output": {
+      "sha": "5223206abba77f64c90889b100a9f6c29743edd2",
+      "entry_count": 151,
+      "truncated": false
+    },
+    "work": {
+      "sha": "d4f3d26cecff2d1d6725add43a102831e0e2ae10",
+      "entry_count": 697,
+      "truncated": false
+    }
+  },
+  "actual_new_package": {
+    "sha": "c1358ecd1aa82ae7f978fd3731a8c07134ba7251",
+    "entry_count": 156,
+    "leaf_count": 144,
+    "truncated": false
+  },
+  "prior_complete_owned_map_basis": {
+    "owned_tree": "250cb41ee5248d02414731fbd42b76dc0548e9f6",
+    "leaf_count": 11734,
+    "verified_previous_BFV_receipt_commit": "c031a127d3637bc8b8a22c0dfd7d52843f11534f",
+    "verification_method": "Derived from complete verified BFV map with six actual receipt affected-directory frames and all unaffected child identities preserved; exactly one new leaf, no whole-own recursive GET claimed."
+  },
+  "parent_advance_events": [
+    {
+      "phase": "immediate-precommit main guard",
+      "previous_parent": "caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c",
+      "observed_new_parent": "ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+      "previous_unpublished_root": "20ce629f684d05975e31c86e4b7a5d92e4c06567",
+      "outcome": "Guard rejected stale parent before create_commit or update_ref; no main mutation. Reconstruct the same declared patch on actual newer root and verify all peer/shared preservation.",
+      "kind": "observed concurrent main advance, not network/CAS failure"
+    }
+  ],
+  "nonforce_CAS": {
+    "branch": "main",
+    "expected_parent": "ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+    "force": false,
+    "response": {
+      "success": true
+    },
+    "actual_post_CAS_ref": {
+      "ref": "refs/heads/main",
+      "node_id": "REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main",
+      "object": {
+        "sha": "38eb9b516504f728304bdc27e250f000155185bd",
+        "type": "commit",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/38eb9b516504f728304bdc27e250f000155185bd"
+      }
+    },
+    "actual_post_CAS_commit": {
+      "sha": "38eb9b516504f728304bdc27e250f000155185bd",
+      "node_id": "C_kwDOUxwH_toAKDM4ZWI5YjUxNjUwNGY3MjgzMDRiZGMyN2UyNTBmMDAwMTU1MTg1YmQ",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/38eb9b516504f728304bdc27e250f000155185bd",
+      "html_url": "https://github.com/ACACIA0047/ising-model/commit/38eb9b516504f728304bdc27e250f000155185bd",
+      "author": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-12T08:54:06Z"
+      },
+      "committer": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-12T08:54:06Z"
+      },
+      "tree": {
+        "sha": "dba471069d95873ceb9114cd4881704468750b19",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/dba471069d95873ceb9114cd4881704468750b19"
+      },
+      "message": "research(ising-3.3.3): control the whole original pool by colored-FK variance\n\nAdopt the complete jointly authored WPV manuscript after one complete nonauthor review and both coauthor acceptances. Prove the exact full-pool four-sign reduction, retain the genuine source bias and completion density, and derive the logarithmic variance bound on all real scales. Preserve the original 263 bindings, true integer-current experiment, pending-at-formation history and all concurrent peer work. Positive response, fixed mass and the full non-Gaussian conformal scaling limit remain open.",
+      "parents": [
+        {
+          "sha": "ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/ca654c912fd184e6dacb18fa0ef2a2eeaf971501",
+          "html_url": "https://github.com/ACACIA0047/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "actual_clock": {
+      "current_time": "2026-10-12 08:54:22 UTC"
+    }
+  },
+  "created_blob_records": [
+    {
+      "sha": "f1abbff9255002c661040f054c4798e5044d4d9e",
+      "expected_sha": "f1abbff9255002c661040f054c4798e5044d4d9e",
+      "bytes": 177345,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "response": {
+        "sha": "f1abbff9255002c661040f054c4798e5044d4d9e"
+      },
+      "verified": true
+    },
+    {
+      "sha": "13c2ff3fcd40d57415685cc45057c0c0b87bb7a6",
+      "expected_sha": "13c2ff3fcd40d57415685cc45057c0c0b87bb7a6",
+      "bytes": 436906,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "response": {
+        "sha": "13c2ff3fcd40d57415685cc45057c0c0b87bb7a6"
+      },
+      "verified": true
+    },
+    {
+      "sha": "159487b13c21a45e71c8f9d6998fea4a8e976ad8",
+      "expected_sha": "159487b13c21a45e71c8f9d6998fea4a8e976ad8",
+      "bytes": 14991,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/acceptance-freeze.json",
+      "response": {
+        "sha": "159487b13c21a45e71c8f9d6998fea4a8e976ad8"
+      },
+      "verified": true
+    },
+    {
+      "sha": "e030be2fdab07c36cbcabb53ab38a89529e0d6be",
+      "expected_sha": "e030be2fdab07c36cbcabb53ab38a89529e0d6be",
+      "bytes": 1307,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/author-readback.md",
+      "response": {
+        "sha": "e030be2fdab07c36cbcabb53ab38a89529e0d6be"
+      },
+      "verified": true
+    },
+    {
+      "sha": "78abc5460361c3a99b6ec50f05ca9bf1750ce71b",
+      "expected_sha": "78abc5460361c3a99b6ec50f05ca9bf1750ce71b",
+      "bytes": 7945,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/author-reading-and-execution.md",
+      "response": {
+        "sha": "78abc5460361c3a99b6ec50f05ca9bf1750ce71b"
+      },
+      "verified": true
+    },
+    {
+      "sha": "cd48c5561c1c8494b8f96aebf134bc8cd834c17b",
+      "expected_sha": "cd48c5561c1c8494b8f96aebf134bc8cd834c17b",
+      "bytes": 1395,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/failure-and-recovery.json",
+      "response": {
+        "sha": "cd48c5561c1c8494b8f96aebf134bc8cd834c17b"
+      },
+      "verified": true
+    },
+    {
+      "sha": "f2c17c57d66f55fe3d0925ffa0bcf6579ce7c5a9",
+      "expected_sha": "f2c17c57d66f55fe3d0925ffa0bcf6579ce7c5a9",
+      "bytes": 5445,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/freeze_acceptance_metadata.py",
+      "response": {
+        "sha": "f2c17c57d66f55fe3d0925ffa0bcf6579ce7c5a9"
+      },
+      "verified": true
+    },
+    {
+      "sha": "6f70366c98f421e082347a46e81597a36248dee4",
+      "expected_sha": "6f70366c98f421e082347a46e81597a36248dee4",
+      "bytes": 85944,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/identity-verification.json",
+      "response": {
+        "sha": "6f70366c98f421e082347a46e81597a36248dee4"
+      },
+      "verified": true
+    },
+    {
+      "sha": "7b702ccf826850d723f03d53a22b0b48cddc822c",
+      "expected_sha": "7b702ccf826850d723f03d53a22b0b48cddc822c",
+      "bytes": 861,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/opening-contact.json",
+      "response": {
+        "sha": "7b702ccf826850d723f03d53a22b0b48cddc822c"
+      },
+      "verified": true
+    },
+    {
+      "sha": "5e23ff7fac1dcad165878df9ee05641d6d969ffc",
+      "expected_sha": "5e23ff7fac1dcad165878df9ee05641d6d969ffc",
+      "bytes": 4416,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/selected-author-acceptance.md",
+      "response": {
+        "sha": "5e23ff7fac1dcad165878df9ee05641d6d969ffc"
+      },
+      "verified": true
+    },
+    {
+      "sha": "b42c6b73a0d339d0b5ca785e15d5f0d01b395e72",
+      "expected_sha": "b42c6b73a0d339d0b5ca785e15d5f0d01b395e72",
+      "bytes": 6541,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/verify_reception_metadata.py",
+      "response": {
+        "sha": "b42c6b73a0d339d0b5ca785e15d5f0d01b395e72"
+      },
+      "verified": true
+    },
+    {
+      "sha": "ff1a7a068cb3d2d7b61729f5a12b69fef41eb037",
+      "expected_sha": "ff1a7a068cb3d2d7b61729f5a12b69fef41eb037",
+      "bytes": 2335,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/author-readback.md",
+      "response": {
+        "sha": "ff1a7a068cb3d2d7b61729f5a12b69fef41eb037"
+      },
+      "verified": true
+    },
+    {
+      "sha": "ea8f4c789f5c4933b8fde4663325c2c2334a4f36",
+      "expected_sha": "ea8f4c789f5c4933b8fde4663325c2c2334a4f36",
+      "bytes": 4498,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/complete-independent-review-request.md",
+      "response": {
+        "sha": "ea8f4c789f5c4933b8fde4663325c2c2334a4f36"
+      },
+      "verified": true
+    },
+    {
+      "sha": "d25e4cc931c5bae75596e0be2067a1ce1bca1562",
+      "expected_sha": "d25e4cc931c5bae75596e0be2067a1ce1bca1562",
+      "bytes": 4336,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/execution-record.md",
+      "response": {
+        "sha": "d25e4cc931c5bae75596e0be2067a1ce1bca1562"
+      },
+      "verified": true
+    },
+    {
+      "sha": "56936b07052ce792aab13c2c7043f2fd250961c7",
+      "expected_sha": "56936b07052ce792aab13c2c7043f2fd250961c7",
+      "bytes": 81879,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/old-object-integrity.json",
+      "response": {
+        "sha": "56936b07052ce792aab13c2c7043f2fd250961c7"
+      },
+      "verified": true
+    },
+    {
+      "sha": "bec1bac50b6834d86f2183daccd02f29d13338ba",
+      "expected_sha": "bec1bac50b6834d86f2183daccd02f29d13338ba",
+      "bytes": 1096,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/opening-contact.json",
+      "response": {
+        "sha": "bec1bac50b6834d86f2183daccd02f29d13338ba"
+      },
+      "verified": true
+    },
+    {
+      "sha": "0f434ed02c4504c77068d6f8987a4b0eeeff24c4",
+      "expected_sha": "0f434ed02c4504c77068d6f8987a4b0eeeff24c4",
+      "bytes": 43724,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/source-manifest.json",
+      "response": {
+        "sha": "0f434ed02c4504c77068d6f8987a4b0eeeff24c4"
+      },
+      "verified": true
+    },
+    {
+      "sha": "763c7e98771c17ebc890af8fe13fd844c479a919",
+      "expected_sha": "763c7e98771c17ebc890af8fe13fd844c479a919",
+      "bytes": 16025,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/source-reading-and-contributions.md",
+      "response": {
+        "sha": "763c7e98771c17ebc890af8fe13fd844c479a919"
+      },
+      "verified": true
+    },
+    {
+      "sha": "519b835b52b430173e095f713dc62dff2182d037",
+      "expected_sha": "519b835b52b430173e095f713dc62dff2182d037",
+      "bytes": 2412,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/referenced-objects/519b835b52b430173e095f713dc62dff2182d037-whole-pool-variance-formation-freeze.json",
+      "response": {
+        "sha": "519b835b52b430173e095f713dc62dff2182d037"
+      },
+      "verified": true
+    },
+    {
+      "sha": "9b1c8f25f6fe0507ccfb8f3e6b36c41397b7f0c8",
+      "expected_sha": "9b1c8f25f6fe0507ccfb8f3e6b36c41397b7f0c8",
+      "bytes": 7303,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/sources/root-formation.md",
+      "response": {
+        "sha": "9b1c8f25f6fe0507ccfb8f3e6b36c41397b7f0c8"
+      },
+      "verified": true
+    },
+    {
+      "sha": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "expected_sha": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "bytes": 31245,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md",
+      "response": {
+        "sha": "70955b7d265d7c08499f22e7b78818a1eb3715eb"
+      },
+      "verified": true
+    },
+    {
+      "sha": "cc1c535800b89d760620a3f8eb6e480059c6cd1b",
+      "expected_sha": "cc1c535800b89d760620a3f8eb6e480059c6cd1b",
+      "bytes": 14535,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/wpv-freeze.json",
+      "response": {
+        "sha": "cc1c535800b89d760620a3f8eb6e480059c6cd1b"
+      },
+      "verified": true
+    },
+    {
+      "sha": "262ba30c604ffcdc47f9fbe1f950a54cbdfe80e1",
+      "expected_sha": "262ba30c604ffcdc47f9fbe1f950a54cbdfe80e1",
+      "bytes": 12722,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/wpv_metadata.py",
+      "response": {
+        "sha": "262ba30c604ffcdc47f9fbe1f950a54cbdfe80e1"
+      },
+      "verified": true
+    },
+    {
+      "sha": "0b0f7bbc7f169a9906163f34bb0fd7bb71523bef",
+      "expected_sha": "0b0f7bbc7f169a9906163f34bb0fd7bb71523bef",
+      "bytes": 2598,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/index.md",
+      "response": {
+        "sha": "0b0f7bbc7f169a9906163f34bb0fd7bb71523bef"
+      },
+      "verified": true
+    },
+    {
+      "sha": "7b4ab1f9d02dd03544a8b88aa1e5d0ae12a5decf",
+      "expected_sha": "7b4ab1f9d02dd03544a8b88aa1e5d0ae12a5decf",
+      "bytes": 5104,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/contact-and-execution.md",
+      "response": {
+        "sha": "7b4ab1f9d02dd03544a8b88aa1e5d0ae12a5decf"
+      },
+      "verified": true
+    },
+    {
+      "sha": "596a18915f7d68349b0f7415be1e4baa952371ae",
+      "expected_sha": "596a18915f7d68349b0f7415be1e4baa952371ae",
+      "bytes": 49595,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/external-source-bindings.json",
+      "response": {
+        "sha": "596a18915f7d68349b0f7415be1e4baa952371ae"
+      },
+      "verified": true
+    },
+    {
+      "sha": "4c127e50ae378a0127774b97828cb38c28aba26b",
+      "expected_sha": "4c127e50ae378a0127774b97828cb38c28aba26b",
+      "bytes": 801,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/failure-and-recovery.json",
+      "response": {
+        "sha": "4c127e50ae378a0127774b97828cb38c28aba26b"
+      },
+      "verified": true
+    },
+    {
+      "sha": "34744b1a2df724641b61c8983dd6bdb4f209bc2c",
+      "expected_sha": "34744b1a2df724641b61c8983dd6bdb4f209bc2c",
+      "bytes": 3943,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/final-readback.md",
+      "response": {
+        "sha": "34744b1a2df724641b61c8983dd6bdb4f209bc2c"
+      },
+      "verified": true
+    },
+    {
+      "sha": "3cb58140c9f95a2ae59523797bd2c97c9de2306f",
+      "expected_sha": "3cb58140c9f95a2ae59523797bd2c97c9de2306f",
+      "bytes": 9120,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/finalize_preparation.py",
+      "response": {
+        "sha": "3cb58140c9f95a2ae59523797bd2c97c9de2306f"
+      },
+      "verified": true
+    },
+    {
+      "sha": "a61de168596d13f98e6a86509915d08f8d7774d1",
+      "expected_sha": "a61de168596d13f98e6a86509915d08f8d7774d1",
+      "bytes": 57208,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/freeze.json",
+      "response": {
+        "sha": "a61de168596d13f98e6a86509915d08f8d7774d1"
+      },
+      "verified": true
+    },
+    {
+      "sha": "424d1dbc21639c6c9f1c1c6171e515c6a9103a76",
+      "expected_sha": "424d1dbc21639c6c9f1c1c6171e515c6a9103a76",
+      "bytes": 16309,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/independent-source-preparation.md",
+      "response": {
+        "sha": "424d1dbc21639c6c9f1c1c6171e515c6a9103a76"
+      },
+      "verified": true
+    },
+    {
+      "sha": "8faf7b46599aa74812f0202334e6cef0c3c51a40",
+      "expected_sha": "8faf7b46599aa74812f0202334e6cef0c3c51a40",
+      "bytes": 1849,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/opening-contact.json",
+      "response": {
+        "sha": "8faf7b46599aa74812f0202334e6cef0c3c51a40"
+      },
+      "verified": true
+    },
+    {
+      "sha": "b39a63fe22e311d1d8ff2050aed1c22607e40d27",
+      "expected_sha": "b39a63fe22e311d1d8ff2050aed1c22607e40d27",
+      "bytes": 17919,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/prefreeze-verification.json",
+      "response": {
+        "sha": "b39a63fe22e311d1d8ff2050aed1c22607e40d27"
+      },
+      "verified": true
+    },
+    {
+      "sha": "2bf569dd09cd8a750567957af11fc3730de5935a",
+      "expected_sha": "2bf569dd09cd8a750567957af11fc3730de5935a",
+      "bytes": 16794,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/prepare_metadata.py",
+      "response": {
+        "sha": "2bf569dd09cd8a750567957af11fc3730de5935a"
+      },
+      "verified": true
+    },
+    {
+      "sha": "52bcbf75a00fe83b28720639bfe3772707bd39d7",
+      "expected_sha": "52bcbf75a00fe83b28720639bfe3772707bd39d7",
+      "bytes": 12777,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/source-intake.json",
+      "response": {
+        "sha": "52bcbf75a00fe83b28720639bfe3772707bd39d7"
+      },
+      "verified": true
+    },
+    {
+      "sha": "4adce4e7f95f4787b490d3f1d216935238bd23c5",
+      "expected_sha": "4adce4e7f95f4787b490d3f1d216935238bd23c5",
+      "bytes": 151048,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/source-reading-coverage.json",
+      "response": {
+        "sha": "4adce4e7f95f4787b490d3f1d216935238bd23c5"
+      },
+      "verified": true
+    },
+    {
+      "sha": "a9f67c870891a2b790ed3210573ff773f142e1d4",
+      "expected_sha": "a9f67c870891a2b790ed3210573ff773f142e1d4",
+      "bytes": 5344,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/publication-metadata/discover_wpv_mapping_metadata.py",
+      "response": {
+        "sha": "a9f67c870891a2b790ed3210573ff773f142e1d4"
+      },
+      "verified": true
+    },
+    {
+      "sha": "effd2c436f79a1995987a1c0d9af89178e6d40bd",
+      "expected_sha": "effd2c436f79a1995987a1c0d9af89178e6d40bd",
+      "bytes": 8802,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/publication-metadata/prepare_wpv_seed_metadata.py",
+      "response": {
+        "sha": "effd2c436f79a1995987a1c0d9af89178e6d40bd"
+      },
+      "verified": true
+    },
+    {
+      "sha": "588a94b9e099d903ae12c26395d68051ad9f668a",
+      "expected_sha": "588a94b9e099d903ae12c26395d68051ad9f668a",
+      "bytes": 9004,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/publication-metadata/staging-reference-display-recovery.json",
+      "response": {
+        "sha": "588a94b9e099d903ae12c26395d68051ad9f668a"
+      },
+      "verified": true
+    },
+    {
+      "sha": "1a9519ea48c5c360ba479bdfeb2e205e57761422",
+      "expected_sha": "1a9519ea48c5c360ba479bdfeb2e205e57761422",
+      "bytes": 32796,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/candidate-intake.json",
+      "response": {
+        "sha": "1a9519ea48c5c360ba479bdfeb2e205e57761422"
+      },
+      "verified": true
+    },
+    {
+      "sha": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "expected_sha": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "bytes": 21045,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whole-pool-response-and-colored-fk-variance.md",
+      "response": {
+        "sha": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381"
+      },
+      "verified": true
+    },
+    {
+      "sha": "52bd0e2d9ef150d805f4440b0e8e70f09d3cad79",
+      "expected_sha": "52bd0e2d9ef150d805f4440b0e8e70f09d3cad79",
+      "bytes": 5771,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/contact-and-execution.md",
+      "response": {
+        "sha": "52bd0e2d9ef150d805f4440b0e8e70f09d3cad79"
+      },
+      "verified": true
+    },
+    {
+      "sha": "af296efeab642414d7cd7ce2508708d554f738e7",
+      "expected_sha": "af296efeab642414d7cd7ce2508708d554f738e7",
+      "bytes": 24131,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/external-source-bindings.json",
+      "response": {
+        "sha": "af296efeab642414d7cd7ce2508708d554f738e7"
+      },
+      "verified": true
+    },
+    {
+      "sha": "a3fef72cb9df4d1198f1f870b44f00738c4ee634",
+      "expected_sha": "a3fef72cb9df4d1198f1f870b44f00738c4ee634",
+      "bytes": 6259,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/final-readback.md",
+      "response": {
+        "sha": "a3fef72cb9df4d1198f1f870b44f00738c4ee634"
+      },
+      "verified": true
+    },
+    {
+      "sha": "c8b2f8a835e8f8b6f36009f55b8818b93488eba3",
+      "expected_sha": "c8b2f8a835e8f8b6f36009f55b8818b93488eba3",
+      "bytes": 13614,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/finalize_review.py",
+      "response": {
+        "sha": "c8b2f8a835e8f8b6f36009f55b8818b93488eba3"
+      },
+      "verified": true
+    },
+    {
+      "sha": "ec69cc774974dbf9b8e0aaac473f818b07d35563",
+      "expected_sha": "ec69cc774974dbf9b8e0aaac473f818b07d35563",
+      "bytes": 33317,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/formula-and-request-coverage.json",
+      "response": {
+        "sha": "ec69cc774974dbf9b8e0aaac473f818b07d35563"
+      },
+      "verified": true
+    },
+    {
+      "sha": "9feeb1fe6a97ea1d41148cbeee4bd28021f7f563",
+      "expected_sha": "9feeb1fe6a97ea1d41148cbeee4bd28021f7f563",
+      "bytes": 1660,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/opening-contact.json",
+      "response": {
+        "sha": "9feeb1fe6a97ea1d41148cbeee4bd28021f7f563"
+      },
+      "verified": true
+    },
+    {
+      "sha": "b1dfcc69513f1dbb43db82c89ed74f7e2d32246f",
+      "expected_sha": "b1dfcc69513f1dbb43db82c89ed74f7e2d32246f",
+      "bytes": 10337,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/reception.json",
+      "response": {
+        "sha": "b1dfcc69513f1dbb43db82c89ed74f7e2d32246f"
+      },
+      "verified": true
+    },
+    {
+      "sha": "20d494b62b5bcde41c7d2f5b685139d903e54d5d",
+      "expected_sha": "20d494b62b5bcde41c7d2f5b685139d903e54d5d",
+      "bytes": 4052,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/source-uptake.md",
+      "response": {
+        "sha": "20d494b62b5bcde41c7d2f5b685139d903e54d5d"
+      },
+      "verified": true
+    },
+    {
+      "sha": "9afcedf66c4f09fa32d710c7b75fa6fe15a45440",
+      "expected_sha": "9afcedf66c4f09fa32d710c7b75fa6fe15a45440",
+      "bytes": 14736,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/prefreeze-verification.json",
+      "response": {
+        "sha": "9afcedf66c4f09fa32d710c7b75fa6fe15a45440"
+      },
+      "verified": true
+    },
+    {
+      "sha": "3e2cb6d0406b0d098a57b03bb10781fa117450f6",
+      "expected_sha": "3e2cb6d0406b0d098a57b03bb10781fa117450f6",
+      "bytes": 6884,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/receive_bfv_metadata.py",
+      "response": {
+        "sha": "3e2cb6d0406b0d098a57b03bb10781fa117450f6"
+      },
+      "verified": true
+    },
+    {
+      "sha": "007e871fb6c918f56d5c8cbea44ffeff62ed33b6",
+      "expected_sha": "007e871fb6c918f56d5c8cbea44ffeff62ed33b6",
+      "bytes": 13391,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/receive_metadata.py",
+      "response": {
+        "sha": "007e871fb6c918f56d5c8cbea44ffeff62ed33b6"
+      },
+      "verified": true
+    },
+    {
+      "sha": "dd631e60173a54d428b6d7d9404244fa7e6817e9",
+      "expected_sha": "dd631e60173a54d428b6d7d9404244fa7e6817e9",
+      "bytes": 41638,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/review-freeze.json",
+      "response": {
+        "sha": "dd631e60173a54d428b6d7d9404244fa7e6817e9"
+      },
+      "verified": true
+    },
+    {
+      "sha": "e6fd282a7b07ec019f2837aa9dfbdc676970d648",
+      "expected_sha": "e6fd282a7b07ec019f2837aa9dfbdc676970d648",
+      "bytes": 90240,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/source-object-coverage.json",
+      "response": {
+        "sha": "e6fd282a7b07ec019f2837aa9dfbdc676970d648"
+      },
+      "verified": true
+    },
+    {
+      "sha": "324edeca09e649b10838842da5c3bb1579b60230",
+      "expected_sha": "324edeca09e649b10838842da5c3bb1579b60230",
+      "bytes": 8695,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/source-reading-and-scope.md",
+      "response": {
+        "sha": "324edeca09e649b10838842da5c3bb1579b60230"
+      },
+      "verified": true
+    },
+    {
+      "sha": "f94c77285fcc80ee8b54d0207feb180db97a64a8",
+      "expected_sha": "f94c77285fcc80ee8b54d0207feb180db97a64a8",
+      "bytes": 699,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/status-only-bfv-freeze-reception.json",
+      "response": {
+        "sha": "f94c77285fcc80ee8b54d0207feb180db97a64a8"
+      },
+      "verified": true
+    },
+    {
+      "sha": "666e79eb4a8413ea71374955844a6bf5e1b97e7b",
+      "expected_sha": "666e79eb4a8413ea71374955844a6bf5e1b97e7b",
+      "bytes": 4318,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/author-acceptance-display-recovery.json",
+      "response": {
+        "sha": "666e79eb4a8413ea71374955844a6bf5e1b97e7b"
+      },
+      "verified": true
+    },
+    {
+      "sha": "86c56ef645614510075797e78dfa68325748a8e6",
+      "expected_sha": "86c56ef645614510075797e78dfa68325748a8e6",
+      "bytes": 2880,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/author-acceptance-reception.md",
+      "response": {
+        "sha": "86c56ef645614510075797e78dfa68325748a8e6"
+      },
+      "verified": true
+    },
+    {
+      "sha": "b0836aeb18af466e6ccb94990c6b0754c655c1a3",
+      "expected_sha": "b0836aeb18af466e6ccb94990c6b0754c655c1a3",
+      "bytes": 19346,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/author-acceptance-verification.json",
+      "response": {
+        "sha": "b0836aeb18af466e6ccb94990c6b0754c655c1a3"
+      },
+      "verified": true
+    },
+    {
+      "sha": "cb946b71a475edb0a51148fdf0179bd1a8dc72c7",
+      "expected_sha": "cb946b71a475edb0a51148fdf0179bd1a8dc72c7",
+      "bytes": 115142,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/binding-map-preparation-input.json",
+      "response": {
+        "sha": "cb946b71a475edb0a51148fdf0179bd1a8dc72c7"
+      },
+      "verified": true
+    },
+    {
+      "sha": "16e4cad496cc47c303f2df2c22918458fc305165",
+      "expected_sha": "16e4cad496cc47c303f2df2c22918458fc305165",
+      "bytes": 3191,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/candidate-reception.md",
+      "response": {
+        "sha": "16e4cad496cc47c303f2df2c22918458fc305165"
+      },
+      "verified": true
+    },
+    {
+      "sha": "fbeb5b49eb682aad479eb3df53560f133b9c35eb",
+      "expected_sha": "fbeb5b49eb682aad479eb3df53560f133b9c35eb",
+      "bytes": 53694,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/candidate-verification.json",
+      "response": {
+        "sha": "fbeb5b49eb682aad479eb3df53560f133b9c35eb"
+      },
+      "verified": true
+    },
+    {
+      "sha": "dc9541001cd00bd3265e39b6282963efa55ef953",
+      "expected_sha": "dc9541001cd00bd3265e39b6282963efa55ef953",
+      "bytes": 4747,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/final-root-readback.md",
+      "response": {
+        "sha": "dc9541001cd00bd3265e39b6282963efa55ef953"
+      },
+      "verified": true
+    },
+    {
+      "sha": "55df4efba2f0abbc62601d184f07be765294540d",
+      "expected_sha": "55df4efba2f0abbc62601d184f07be765294540d",
+      "bytes": 2710,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/freeze-root-intake-metadata.py",
+      "response": {
+        "sha": "55df4efba2f0abbc62601d184f07be765294540d"
+      },
+      "verified": true
+    },
+    {
+      "sha": "c7e32ab2a2f1c040bc0d1e24c045034bda243e4f",
+      "expected_sha": "c7e32ab2a2f1c040bc0d1e24c045034bda243e4f",
+      "bytes": 378949,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/original-binding-publication-map.json",
+      "response": {
+        "sha": "c7e32ab2a2f1c040bc0d1e24c045034bda243e4f"
+      },
+      "verified": true
+    },
+    {
+      "sha": "17f41409cef55df79e04a6977092df93e26bbbf1",
+      "expected_sha": "17f41409cef55df79e04a6977092df93e26bbbf1",
+      "bytes": 2457,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/preceding-bfv-receipt-publication-observation.json",
+      "response": {
+        "sha": "17f41409cef55df79e04a6977092df93e26bbbf1"
+      },
+      "verified": true
+    },
+    {
+      "sha": "08a3a2a8467d3af1131600ff209311ee9a1967d8",
+      "expected_sha": "08a3a2a8467d3af1131600ff209311ee9a1967d8",
+      "bytes": 2764,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/preparation-reception.md",
+      "response": {
+        "sha": "08a3a2a8467d3af1131600ff209311ee9a1967d8"
+      },
+      "verified": true
+    },
+    {
+      "sha": "7ce73c165930daa778d1f1075f883225d9c5581b",
+      "expected_sha": "7ce73c165930daa778d1f1075f883225d9c5581b",
+      "bytes": 8243,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/prepare-binding-map.py",
+      "response": {
+        "sha": "7ce73c165930daa778d1f1075f883225d9c5581b"
+      },
+      "verified": true
+    },
+    {
+      "sha": "5a01a5b5e14a9bcf44bdc74aea00f312c9fcc789",
+      "expected_sha": "5a01a5b5e14a9bcf44bdc74aea00f312c9fcc789",
+      "bytes": 2118,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/publication-preparation-execution.json",
+      "response": {
+        "sha": "5a01a5b5e14a9bcf44bdc74aea00f312c9fcc789"
+      },
+      "verified": true
+    },
+    {
+      "sha": "086686daf5b084d1cec371bd9ee48c9624a1364d",
+      "expected_sha": "086686daf5b084d1cec371bd9ee48c9624a1364d",
+      "bytes": 6228,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/publication-preparation-observation.json",
+      "response": {
+        "sha": "086686daf5b084d1cec371bd9ee48c9624a1364d"
+      },
+      "verified": true
+    },
+    {
+      "sha": "0fdd99a60d177d4f4f2e4b411468c82f88025605",
+      "expected_sha": "0fdd99a60d177d4f4f2e4b411468c82f88025605",
+      "bytes": 7503,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/reception-freeze.json",
+      "response": {
+        "sha": "0fdd99a60d177d4f4f2e4b411468c82f88025605"
+      },
+      "verified": true
+    },
+    {
+      "sha": "9b3270f4804b98f786738fa33d2e06c6322b46e6",
+      "expected_sha": "9b3270f4804b98f786738fa33d2e06c6322b46e6",
+      "bytes": 4241,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/review-reception-and-root-coauthor-acceptance.md",
+      "response": {
+        "sha": "9b3270f4804b98f786738fa33d2e06c6322b46e6"
+      },
+      "verified": true
+    },
+    {
+      "sha": "141ceae3fc5c06a062e0dc56596f57f70efc344d",
+      "expected_sha": "141ceae3fc5c06a062e0dc56596f57f70efc344d",
+      "bytes": 105915,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/review-verification.json",
+      "response": {
+        "sha": "141ceae3fc5c06a062e0dc56596f57f70efc344d"
+      },
+      "verified": true
+    },
+    {
+      "sha": "bdd6eb22959c455b879ab703c9cf838701f37cfc",
+      "expected_sha": "bdd6eb22959c455b879ab703c9cf838701f37cfc",
+      "bytes": 129690,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/root-preparation-verification.json",
+      "response": {
+        "sha": "bdd6eb22959c455b879ab703c9cf838701f37cfc"
+      },
+      "verified": true
+    },
+    {
+      "sha": "ca76ccb7ba7cdf31345d8e62f1452374f6402265",
+      "expected_sha": "ca76ccb7ba7cdf31345d8e62f1452374f6402265",
+      "bytes": 6018,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/verify-preparation-metadata.py",
+      "response": {
+        "sha": "ca76ccb7ba7cdf31345d8e62f1452374f6402265"
+      },
+      "verified": true
+    },
+    {
+      "sha": "38a33315c4a828aeea0983bc0165b7168ac04006",
+      "expected_sha": "38a33315c4a828aeea0983bc0165b7168ac04006",
+      "bytes": 4438,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/verify_author_acceptance_metadata.py",
+      "response": {
+        "sha": "38a33315c4a828aeea0983bc0165b7168ac04006"
+      },
+      "verified": true
+    },
+    {
+      "sha": "a883fbbda396fa836754e445b02e2de21c6e9e30",
+      "expected_sha": "a883fbbda396fa836754e445b02e2de21c6e9e30",
+      "bytes": 122273,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/source-manifest.json",
+      "response": {
+        "sha": "a883fbbda396fa836754e445b02e2de21c6e9e30"
+      },
+      "verified": true
+    },
+    {
+      "sha": "53aba4c2128be1f67eee9627f1c61f291b60c97d",
+      "expected_sha": "53aba4c2128be1f67eee9627f1c61f291b60c97d",
+      "bytes": 7905,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md",
+      "response": {
+        "sha": "53aba4c2128be1f67eee9627f1c61f291b60c97d"
+      },
+      "verified": true
+    },
+    {
+      "sha": "163b0e0fb9e390fb42d4331069bf4d33ab41ade5",
+      "expected_sha": "163b0e0fb9e390fb42d4331069bf4d33ab41ade5",
+      "bytes": 573702,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "response": {
+        "sha": "163b0e0fb9e390fb42d4331069bf4d33ab41ade5"
+      },
+      "verified": true
+    }
+  ],
+  "full_UTF8_readback_count": 150,
+  "all_final_file_bodies_equal": true,
+  "all_final_returned_blob_ids_equal": true,
+  "all_final_file_differences": 0,
+  "full_readback_completed_utc": "2026-10-12T08:55:32.761Z",
+  "file_readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "f1abbff9255002c661040f054c4798e5044d4d9e",
+      "returned_git_blob": "f1abbff9255002c661040f054c4798e5044d4d9e",
+      "bytes": 177345,
+      "LF": 448,
+      "CR": 0,
+      "sha256": "511fda6e0aac35f0315762f999b636877f95a02ed86a1a3c34fef5db4dda2063",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.377Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/acceptance-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "159487b13c21a45e71c8f9d6998fea4a8e976ad8",
+      "returned_git_blob": "159487b13c21a45e71c8f9d6998fea4a8e976ad8",
+      "bytes": 14991,
+      "LF": 351,
+      "CR": 0,
+      "sha256": "76fbc4830edb809cb3da4b31868f9e7141ff55a19009b1502829d416a028a4f3",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.114Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/author-readback.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "e030be2fdab07c36cbcabb53ab38a89529e0d6be",
+      "returned_git_blob": "e030be2fdab07c36cbcabb53ab38a89529e0d6be",
+      "bytes": 1307,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "28f0f81aa7eec399bcc8c26a43075aa5c5607409ed91902c7ed9d5c695ff2ea6",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:40.939Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/author-reading-and-execution.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "78abc5460361c3a99b6ec50f05ca9bf1750ce71b",
+      "returned_git_blob": "78abc5460361c3a99b6ec50f05ca9bf1750ce71b",
+      "bytes": 7945,
+      "LF": 37,
+      "CR": 0,
+      "sha256": "56a4b76fb3174f6b13924343b9e1870aabcd7b761c09a0b15a71e1397212887f",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:40.996Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/failure-and-recovery.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "cd48c5561c1c8494b8f96aebf134bc8cd834c17b",
+      "returned_git_blob": "cd48c5561c1c8494b8f96aebf134bc8cd834c17b",
+      "bytes": 1395,
+      "LF": 28,
+      "CR": 0,
+      "sha256": "f2e0b89870aed261b86ed03ef1b65701bad85e2ec5bf2515e5b985ed79f3500f",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:40.944Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/freeze_acceptance_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "f2c17c57d66f55fe3d0925ffa0bcf6579ce7c5a9",
+      "returned_git_blob": "f2c17c57d66f55fe3d0925ffa0bcf6579ce7c5a9",
+      "bytes": 5445,
+      "LF": 79,
+      "CR": 0,
+      "sha256": "49e7a3e715af48ffc67502f4d34a4090a6f91116022512ced57f0d1a9aa3a0fa",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:40.933Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/identity-verification.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "6f70366c98f421e082347a46e81597a36248dee4",
+      "returned_git_blob": "6f70366c98f421e082347a46e81597a36248dee4",
+      "bytes": 85944,
+      "LF": 2051,
+      "CR": 0,
+      "sha256": "ce260161dacb840523df9f30348e89e74d070c19a30bc7098247abe3201fbb77",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.038Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/opening-contact.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "7b702ccf826850d723f03d53a22b0b48cddc822c",
+      "returned_git_blob": "7b702ccf826850d723f03d53a22b0b48cddc822c",
+      "bytes": 861,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "53bf31cea317806a1764eae6525f82ae0e53b936450c73d2bf1244e83c87fa7c",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.211Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/selected-author-acceptance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "5e23ff7fac1dcad165878df9ee05641d6d969ffc",
+      "returned_git_blob": "5e23ff7fac1dcad165878df9ee05641d6d969ffc",
+      "bytes": 4416,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "5ec5be816da462c07422f68be3f936af90f09b3bf440d96a63b081c43f3108e8",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.259Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author-acceptance/verify_reception_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "b42c6b73a0d339d0b5ca785e15d5f0d01b395e72",
+      "returned_git_blob": "b42c6b73a0d339d0b5ca785e15d5f0d01b395e72",
+      "bytes": 6541,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "d63b81ec43eefa29c3c44c93ece939f62270ff634ddfe3cd007bcaf447a20be6",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.243Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/author-readback.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "ff1a7a068cb3d2d7b61729f5a12b69fef41eb037",
+      "returned_git_blob": "ff1a7a068cb3d2d7b61729f5a12b69fef41eb037",
+      "bytes": 2335,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "49e2ea8f35a6e8011d4114a856ae8978a6a38801304a2de64d8f6e78fa043ecc",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.314Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/complete-independent-review-request.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "ea8f4c789f5c4933b8fde4663325c2c2334a4f36",
+      "returned_git_blob": "ea8f4c789f5c4933b8fde4663325c2c2334a4f36",
+      "bytes": 4498,
+      "LF": 23,
+      "CR": 0,
+      "sha256": "44361eb8a8c82861357c058b4d8a8c4e74fbf624b56ced072aea82092b5dfe92",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.441Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/execution-record.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "d25e4cc931c5bae75596e0be2067a1ce1bca1562",
+      "returned_git_blob": "d25e4cc931c5bae75596e0be2067a1ce1bca1562",
+      "bytes": 4336,
+      "LF": 21,
+      "CR": 0,
+      "sha256": "9c2dda685cd32f0ceb17ff64c8d6f1d9a47b06eb801ba4b5686f68986ef09ac2",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.454Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/old-object-integrity.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "56936b07052ce792aab13c2c7043f2fd250961c7",
+      "returned_git_blob": "56936b07052ce792aab13c2c7043f2fd250961c7",
+      "bytes": 81879,
+      "LF": 1914,
+      "CR": 0,
+      "sha256": "d73071df3e24e7aa97e27e38072eed85dd4803ae3704e804b78de0997838a58a",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.663Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/opening-contact.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "bec1bac50b6834d86f2183daccd02f29d13338ba",
+      "returned_git_blob": "bec1bac50b6834d86f2183daccd02f29d13338ba",
+      "bytes": 1096,
+      "LF": 23,
+      "CR": 0,
+      "sha256": "cb9b661291a822da9c434e08dd3ee82bc0f2553629a6a79d1d40fc6ceb593b51",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.581Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/source-manifest.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "0f434ed02c4504c77068d6f8987a4b0eeeff24c4",
+      "returned_git_blob": "0f434ed02c4504c77068d6f8987a4b0eeeff24c4",
+      "bytes": 43724,
+      "LF": 761,
+      "CR": 0,
+      "sha256": "1c6c6c7b571827fd01c4232fd8f64bf81bff49a561b444861be100c9c5ee5404",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.643Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/source-reading-and-contributions.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "763c7e98771c17ebc890af8fe13fd844c479a919",
+      "returned_git_blob": "763c7e98771c17ebc890af8fe13fd844c479a919",
+      "bytes": 16025,
+      "LF": 65,
+      "CR": 0,
+      "sha256": "970667db6da66bbf86a85309b6ee652622a2966d99cad2c6e14be1ce7203f295",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.661Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/bfv-author-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "06d0299aa3319685809ac482ea7d5b05ebe3309f",
+      "returned_git_blob": "06d0299aa3319685809ac482ea7d5b05ebe3309f",
+      "bytes": 14358,
+      "LF": 479,
+      "CR": 0,
+      "sha256": "3eefcfb2f639cd24a95e95e844b513cd96c31a25eca2934c5f9d57a00935bc16",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.690Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/bfv-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "de0f5ec359c5302ea160b0ea7896aa84a6fdc3de",
+      "returned_git_blob": "de0f5ec359c5302ea160b0ea7896aa84a6fdc3de",
+      "bytes": 28387,
+      "LF": 343,
+      "CR": 0,
+      "sha256": "e394f66cf222b9e40353c3b31c33a00aa93919d8fd3831e4824eec23407e25c6",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.852Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/bfv-roles.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "c3cdedd894d1bce1f0b10cbb8b7225a39ebd8871",
+      "returned_git_blob": "c3cdedd894d1bce1f0b10cbb8b7225a39ebd8871",
+      "bytes": 14300,
+      "LF": 53,
+      "CR": 0,
+      "sha256": "00b3785bb4f4272ac22e651c20dccca8348115f2964b673a661e05f8d7edf893",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.800Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ccs-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+      "returned_git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.080Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ccs-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780",
+      "returned_git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780",
+      "bytes": 12860,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:41.984Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/cfk-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "returned_git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.006Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/cfk-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "returned_git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.046Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/fnc-acceptance-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "625423d435806fcf91785eeab7737ad63b26f58f",
+      "returned_git_blob": "625423d435806fcf91785eeab7737ad63b26f58f",
+      "bytes": 7035,
+      "LF": 178,
+      "CR": 0,
+      "sha256": "87f0a8b072d5a4a7550d1dcbbb54d9d0a1b97f3ab0776365f720bb4815e6c337",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.062Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/fnc-author-acceptance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "26e68994adc9c847ffd76cbfad72005a665c7751",
+      "returned_git_blob": "26e68994adc9c847ffd76cbfad72005a665c7751",
+      "bytes": 3536,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "78d7c8019b4d6c55d0a36855d950393eebf887ab83712bdf7466acafa30f4e60",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.089Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/gm-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+      "returned_git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+      "bytes": 15140,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.197Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/gm-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+      "returned_git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+      "bytes": 18212,
+      "LF": 114,
+      "CR": 0,
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.354Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/irm-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+      "returned_git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.321Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/irm-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+      "returned_git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.386Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/lh-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+      "returned_git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+      "bytes": 19570,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.612Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/lh-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+      "returned_git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+      "bytes": 13131,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.385Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/own-problem.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "returned_git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.352Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ppd-acceptance-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "e09e58a5401a654444bb898621ffced39977748d",
+      "returned_git_blob": "e09e58a5401a654444bb898621ffced39977748d",
+      "bytes": 991,
+      "LF": 34,
+      "CR": 0,
+      "sha256": "5c4cf1a46efb42b57cd0f5a6eb48cde1a632d1642644e611d5f85707b337d3af",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.598Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ppd-author-acceptance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "c06b19d7562f6122cfb2b3f0b2101a168cb9c849",
+      "returned_git_blob": "c06b19d7562f6122cfb2b3f0b2101a168cb9c849",
+      "bytes": 2523,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "be65f4a37aa1d53b895bd29531a562480271f958a327f0b18322234031761eda",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.754Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ppd-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72",
+      "returned_git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72",
+      "bytes": 28613,
+      "LF": 296,
+      "CR": 0,
+      "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.751Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ppd-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733",
+      "returned_git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733",
+      "bytes": 31709,
+      "LF": 197,
+      "CR": 0,
+      "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.842Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ppd-roles.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "e19db421af6c0fd21cf0ff3a86ef76bfe90cb16c",
+      "returned_git_blob": "e19db421af6c0fd21cf0ff3a86ef76bfe90cb16c",
+      "bytes": 9145,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "8f9870ce92df2d32004d694f7a5ab9fa2a5d9abec7ffd618a8c8fc7952bf3369",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.704Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/root-agents.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "returned_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.711Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/root-formation-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "519b835b52b430173e095f713dc62dff2182d037",
+      "returned_git_blob": "519b835b52b430173e095f713dc62dff2182d037",
+      "bytes": 2412,
+      "LF": 58,
+      "CR": 0,
+      "sha256": "a4117a5f01846c04c292ea84b65d26840850bd18671144e9895c078f010a628a",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:42.885Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/root-formation.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "9b1c8f25f6fe0507ccfb8f3e6b36c41397b7f0c8",
+      "returned_git_blob": "9b1c8f25f6fe0507ccfb8f3e6b36c41397b7f0c8",
+      "bytes": 7303,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "ede79387c48a21c22a792571fdb52f582aa4f2011ab9235c5aea358c98e45526",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.022Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/rpf-acceptance-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "7fa42c32615da8e7465cac5304e2d7c4c8a68b6f",
+      "returned_git_blob": "7fa42c32615da8e7465cac5304e2d7c4c8a68b6f",
+      "bytes": 5950,
+      "LF": 159,
+      "CR": 0,
+      "sha256": "403c23c25930216f14596ab9999b7da2b7c27b5b76b6634cdbe1cd479fa92469",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.016Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/rpf-author-acceptance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "12a15f56d689795846ee51b3df05b8a67bcb6855",
+      "returned_git_blob": "12a15f56d689795846ee51b3df05b8a67bcb6855",
+      "bytes": 3656,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "2c5a1c57c6f2c16e3c90d8cad3409188112939ed3681be94be1970de9a8bfe60",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.005Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/rpf-author-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "0107c88075225be4c40b58ab9d320844ee76c265",
+      "returned_git_blob": "0107c88075225be4c40b58ab9d320844ee76c265",
+      "bytes": 11895,
+      "LF": 398,
+      "CR": 0,
+      "sha256": "cbac80213f3db59e26ab2149b2abc5474ad92699416eab46453a30d7aab3bcd6",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.121Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/rpf-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45",
+      "returned_git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45",
+      "bytes": 34247,
+      "LF": 294,
+      "CR": 0,
+      "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.305Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/rpf-review-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "1b79c56430d7e071d4f5e3ebe6fc7a102717e5ec",
+      "returned_git_blob": "1b79c56430d7e071d4f5e3ebe6fc7a102717e5ec",
+      "bytes": 20634,
+      "LF": 636,
+      "CR": 0,
+      "sha256": "787ac448776afc2f5b2e779edd7792481b82dccb86e0570ee657047b3b18cf32",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.285Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/rpf-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "8a35abad160599534f412b67961ba9d708d480d0",
+      "returned_git_blob": "8a35abad160599534f412b67961ba9d708d480d0",
+      "bytes": 25601,
+      "LF": 200,
+      "CR": 0,
+      "sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.394Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/rpf-roles.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "2282a68ac7c1e79cb7787f4c892fe838a9327baf",
+      "returned_git_blob": "2282a68ac7c1e79cb7787f4c892fe838a9327baf",
+      "bytes": 13744,
+      "LF": 73,
+      "CR": 0,
+      "sha256": "8409555df96388cd51c62a8e726d34335fe4c28d9e6fad889242caf519452c5e",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.554Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/sp-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "returned_git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "bytes": 19713,
+      "LF": 278,
+      "CR": 0,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.364Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/sp-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "fed141c144440dab2c29f080e5b66b1e5bd5b086",
+      "returned_git_blob": "fed141c144440dab2c29f080e5b66b1e5bd5b086",
+      "bytes": 31503,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.380Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ssg-main.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "returned_git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.517Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ssg-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "returned_git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.589Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/ssg-roles.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd",
+      "returned_git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.601Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/whole-pool-response-and-colored-fk-variance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "returned_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "bytes": 31245,
+      "LF": 393,
+      "CR": 0,
+      "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.740Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/wpv_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "262ba30c604ffcdc47f9fbe1f950a54cbdfe80e1",
+      "returned_git_blob": "262ba30c604ffcdc47f9fbe1f950a54cbdfe80e1",
+      "bytes": 12722,
+      "LF": 290,
+      "CR": 0,
+      "sha256": "edaf0facb56de10f839a8b785f8eb77ab08478554c19fbe563ab6d5c145d31ff",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.801Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/wpv-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "cc1c535800b89d760620a3f8eb6e480059c6cd1b",
+      "returned_git_blob": "cc1c535800b89d760620a3f8eb6e480059c6cd1b",
+      "bytes": 14535,
+      "LF": 483,
+      "CR": 0,
+      "sha256": "73d71693d0357960fa03fa0b7e22fd2bf360300ecd9330459413fb2a8d8752d0",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.859Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/index.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "0b0f7bbc7f169a9906163f34bb0fd7bb71523bef",
+      "returned_git_blob": "0b0f7bbc7f169a9906163f34bb0fd7bb71523bef",
+      "bytes": 2598,
+      "LF": 32,
+      "CR": 0,
+      "sha256": "9469f75adb9ebf6e6b7d8bd86a39c18539a3fc5f37b4f030c6003045f835c5f4",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.856Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/contact-and-execution.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "7b4ab1f9d02dd03544a8b88aa1e5d0ae12a5decf",
+      "returned_git_blob": "7b4ab1f9d02dd03544a8b88aa1e5d0ae12a5decf",
+      "bytes": 5104,
+      "LF": 47,
+      "CR": 0,
+      "sha256": "9317f40c1d002dc997d5b5dcf868c9822fc57161f1c4507cb8f7c005d49dc681",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.895Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/external-source-bindings.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "596a18915f7d68349b0f7415be1e4baa952371ae",
+      "returned_git_blob": "596a18915f7d68349b0f7415be1e4baa952371ae",
+      "bytes": 49595,
+      "LF": 1036,
+      "CR": 0,
+      "sha256": "d49f303b612b700aaebe67e2233637b0944823f99ea8b2423b1256237ae525f3",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:43.950Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/failure-and-recovery.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "4c127e50ae378a0127774b97828cb38c28aba26b",
+      "returned_git_blob": "4c127e50ae378a0127774b97828cb38c28aba26b",
+      "bytes": 801,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "cc0bfa5161a5206f7194e975cb2049e38d23d61fa3afb742271f8b6931291005",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.012Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/final-readback.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "34744b1a2df724641b61c8983dd6bdb4f209bc2c",
+      "returned_git_blob": "34744b1a2df724641b61c8983dd6bdb4f209bc2c",
+      "bytes": 3943,
+      "LF": 39,
+      "CR": 0,
+      "sha256": "25a0dd437673df6520b57c4b85f2c43a97fca953108f3dc6737d1c9016ff5060",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.100Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/finalize_preparation.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "3cb58140c9f95a2ae59523797bd2c97c9de2306f",
+      "returned_git_blob": "3cb58140c9f95a2ae59523797bd2c97c9de2306f",
+      "bytes": 9120,
+      "LF": 163,
+      "CR": 0,
+      "sha256": "5f725d79924605fbec17dabf8eaecfff98540fc48c8211a36cfa283b43f7642b",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.174Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "a61de168596d13f98e6a86509915d08f8d7774d1",
+      "returned_git_blob": "a61de168596d13f98e6a86509915d08f8d7774d1",
+      "bytes": 57208,
+      "LF": 1120,
+      "CR": 0,
+      "sha256": "2b9fcb31fa48e48b586f85e05b1a47765aede9de12e6746a7c5345e5d0e48500",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.217Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/independent-source-preparation.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "424d1dbc21639c6c9f1c1c6171e515c6a9103a76",
+      "returned_git_blob": "424d1dbc21639c6c9f1c1c6171e515c6a9103a76",
+      "bytes": 16309,
+      "LF": 126,
+      "CR": 0,
+      "sha256": "04ea519536f9040f37ae4cc662aa480dec986992f00d8d0dac64903d5d7ef967",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.234Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/opening-contact.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "8faf7b46599aa74812f0202334e6cef0c3c51a40",
+      "returned_git_blob": "8faf7b46599aa74812f0202334e6cef0c3c51a40",
+      "bytes": 1849,
+      "LF": 28,
+      "CR": 0,
+      "sha256": "23bb4a44390a8f9990c045d4281032e0d5dc06be07c3027036050e91b01ab080",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.234Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/prefreeze-verification.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "b39a63fe22e311d1d8ff2050aed1c22607e40d27",
+      "returned_git_blob": "b39a63fe22e311d1d8ff2050aed1c22607e40d27",
+      "bytes": 17919,
+      "LF": 397,
+      "CR": 0,
+      "sha256": "0cee60f8e68c4e2a6ba897e43d1f3a05c974fd5851d13e5bda68dbc53fa785c5",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.338Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/prepare_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "2bf569dd09cd8a750567957af11fc3730de5935a",
+      "returned_git_blob": "2bf569dd09cd8a750567957af11fc3730de5935a",
+      "bytes": 16794,
+      "LF": 258,
+      "CR": 0,
+      "sha256": "b001c25d65da70be9742c99b86c7948cd710bda5915f54ffcfeaeb8f5a63d90f",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.547Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/author-readback.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "77abb66396806fedb2659d81439dca3f37a0d4e6",
+      "returned_git_blob": "77abb66396806fedb2659d81439dca3f37a0d4e6",
+      "bytes": 2519,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "73e8236b0c17c5e9bf322e14707c1203dd811f165a61d62b73e89b8761e80734",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.462Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/bfv_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "52876a86c94386ba95a91ec4aa78f174cce80374",
+      "returned_git_blob": "52876a86c94386ba95a91ec4aa78f174cce80374",
+      "bytes": 14184,
+      "LF": 269,
+      "CR": 0,
+      "sha256": "cc453704e0def2a3add0fcd1c7364b57108e2473cf855d23dfeb1b5d65c7c473",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.516Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/bfv-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "06d0299aa3319685809ac482ea7d5b05ebe3309f",
+      "returned_git_blob": "06d0299aa3319685809ac482ea7d5b05ebe3309f",
+      "bytes": 14358,
+      "LF": 479,
+      "CR": 0,
+      "sha256": "3eefcfb2f639cd24a95e95e844b513cd96c31a25eca2934c5f9d57a00935bc16",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.668Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/boundary-fragments-and-the-original-colored-fk-variance-budget.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "de0f5ec359c5302ea160b0ea7896aa84a6fdc3de",
+      "returned_git_blob": "de0f5ec359c5302ea160b0ea7896aa84a6fdc3de",
+      "bytes": 28387,
+      "LF": 343,
+      "CR": 0,
+      "sha256": "e394f66cf222b9e40353c3b31c33a00aa93919d8fd3831e4824eec23407e25c6",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.551Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/complete-independent-review-request.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "9931b1b6e847be92825e217e975d773d4ba93427",
+      "returned_git_blob": "9931b1b6e847be92825e217e975d773d4ba93427",
+      "bytes": 6761,
+      "LF": 23,
+      "CR": 0,
+      "sha256": "2f9ee5c8729cfa09bf6c20c729cf0f830e3308c0082b9acefa62bbbecb5ca13f",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.648Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/execution-record.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "06c3fc3ac2e6fdc6a6543c749c9622ec901b8654",
+      "returned_git_blob": "06c3fc3ac2e6fdc6a6543c749c9622ec901b8654",
+      "bytes": 4050,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "0b2e9e808b3a0635faa6cb5cc754d9417726498cb42673e035df04449d274a15",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.822Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/old-object-integrity.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "020f0e74e15b5b2fa0f930be35e27df0a5708a6d",
+      "returned_git_blob": "020f0e74e15b5b2fa0f930be35e27df0a5708a6d",
+      "bytes": 152907,
+      "LF": 3899,
+      "CR": 0,
+      "sha256": "62073bab6a80d10aa67a88f8763b140fe5d1648fb77e9d50d63f30de16820c19",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.961Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/opening-contact.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "d60a67c9e31e6f3b67d83c0a13ef0329586ec961",
+      "returned_git_blob": "d60a67c9e31e6f3b67d83c0a13ef0329586ec961",
+      "bytes": 679,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "adfa8f423ebf15dda0c4a85ca5f996ee311561d30bf9edc60081eb676acb960e",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.838Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/source-manifest.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "160cce52d1ffd0703c5764f0581ed2217b2b7e65",
+      "returned_git_blob": "160cce52d1ffd0703c5764f0581ed2217b2b7e65",
+      "bytes": 90564,
+      "LF": 1510,
+      "CR": 0,
+      "sha256": "66ae51e0eb815692a1f3e4620b684649cbd62b02236cde4d01728eee1284ba91",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.905Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/received-bfv/source-reading-and-contributions.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "c3cdedd894d1bce1f0b10cbb8b7225a39ebd8871",
+      "returned_git_blob": "c3cdedd894d1bce1f0b10cbb8b7225a39ebd8871",
+      "bytes": 14300,
+      "LF": 53,
+      "CR": 0,
+      "sha256": "00b3785bb4f4272ac22e651c20dccca8348115f2964b673a661e05f8d7edf893",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.880Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/source-intake.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "52bcbf75a00fe83b28720639bfe3772707bd39d7",
+      "returned_git_blob": "52bcbf75a00fe83b28720639bfe3772707bd39d7",
+      "bytes": 12777,
+      "LF": 317,
+      "CR": 0,
+      "sha256": "d0a5d7807a2e6003d21048305b239b15be58b7060d0ec1903f0068680d90f3be",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:44.922Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/preparation/source-reading-coverage.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "4adce4e7f95f4787b490d3f1d216935238bd23c5",
+      "returned_git_blob": "4adce4e7f95f4787b490d3f1d216935238bd23c5",
+      "bytes": 151048,
+      "LF": 2828,
+      "CR": 0,
+      "sha256": "b83761d22a3b496ce4233d11e5cfab500877d6b594e62371d67dabae277f12a9",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.107Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/publication-metadata/assemble_batch.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "cc68f959c060addea75c2009999f95e63ca115bf",
+      "returned_git_blob": "cc68f959c060addea75c2009999f95e63ca115bf",
+      "bytes": 6598,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "fa4e788ee68e1e0cc39136ec395a177d194d26ad731615b9940633804d5ca34a",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.608Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/publication-metadata/discover_wpv_mapping_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "a9f67c870891a2b790ed3210573ff773f142e1d4",
+      "returned_git_blob": "a9f67c870891a2b790ed3210573ff773f142e1d4",
+      "bytes": 5344,
+      "LF": 121,
+      "CR": 0,
+      "sha256": "2c6b2eda3791e9aaac1575459ebaafbf136e2fbeb9e66e1b2b320b905dd6cb78",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.138Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/publication-metadata/prepare_additive_batch.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e",
+      "returned_git_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e",
+      "bytes": 7202,
+      "LF": 153,
+      "CR": 0,
+      "sha256": "bd602dcb5688faef46b2609d0ef2041f0095bf1387af0da7e229c3a678e8c23e",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.178Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/publication-metadata/prepare_wpv_seed_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "effd2c436f79a1995987a1c0d9af89178e6d40bd",
+      "returned_git_blob": "effd2c436f79a1995987a1c0d9af89178e6d40bd",
+      "bytes": 8802,
+      "LF": 118,
+      "CR": 0,
+      "sha256": "d6ed0ed2b7c6098e784b590b554116d349fd4fe231d6c60b0d4753460491334b",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.247Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/publication-metadata/staging-reference-display-recovery.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "588a94b9e099d903ae12c26395d68051ad9f668a",
+      "returned_git_blob": "588a94b9e099d903ae12c26395d68051ad9f668a",
+      "bytes": 9004,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "f5821afae728036ee718c3031ffcc9b2a31e6634fa3cb9cfe15cc932738adaf6",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.205Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/candidate-intake.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "1a9519ea48c5c360ba479bdfeb2e205e57761422",
+      "returned_git_blob": "1a9519ea48c5c360ba479bdfeb2e205e57761422",
+      "bytes": 32796,
+      "LF": 905,
+      "CR": 0,
+      "sha256": "95754a1311c9021b3a272b2a4ca17e20fc08eb619c489ff9d057163b199278a4",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.300Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/complete-independent-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "returned_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "bytes": 21045,
+      "LF": 143,
+      "CR": 0,
+      "sha256": "d83baf8eb47b84f0b55789300fc81932d24a9726e02b97f387a904d7a090df12",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.443Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/contact-and-execution.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "52bd0e2d9ef150d805f4440b0e8e70f09d3cad79",
+      "returned_git_blob": "52bd0e2d9ef150d805f4440b0e8e70f09d3cad79",
+      "bytes": 5771,
+      "LF": 51,
+      "CR": 0,
+      "sha256": "a1c883325f9af67aa9b525a1550dbe17b6d3165d60cbd2ea9a613cddd90db257",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.427Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/external-source-bindings.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "af296efeab642414d7cd7ce2508708d554f738e7",
+      "returned_git_blob": "af296efeab642414d7cd7ce2508708d554f738e7",
+      "bytes": 24131,
+      "LF": 524,
+      "CR": 0,
+      "sha256": "2b85f76695437a4708098d798bf241f30d1c80ba0876f8a4a6bc1c47a6cf5406",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.480Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/final-readback.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "a3fef72cb9df4d1198f1f870b44f00738c4ee634",
+      "returned_git_blob": "a3fef72cb9df4d1198f1f870b44f00738c4ee634",
+      "bytes": 6259,
+      "LF": 47,
+      "CR": 0,
+      "sha256": "00cfaa82a03211f86d617ea54c2e42666cf816e9f2f10a9c738befd53fe7de84",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.472Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/finalize_review.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "c8b2f8a835e8f8b6f36009f55b8818b93488eba3",
+      "returned_git_blob": "c8b2f8a835e8f8b6f36009f55b8818b93488eba3",
+      "bytes": 13614,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "954fa852a14df8cabe4e185b6604c482e8fed89238206a10c78c946ba0c655dd",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.560Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/formula-and-request-coverage.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "ec69cc774974dbf9b8e0aaac473f818b07d35563",
+      "returned_git_blob": "ec69cc774974dbf9b8e0aaac473f818b07d35563",
+      "bytes": 33317,
+      "LF": 934,
+      "CR": 0,
+      "sha256": "45033a205fe2a88876afa46f0c6e71efff1544b0b590c341f07b838eca014dd2",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.675Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/opening-contact.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "9feeb1fe6a97ea1d41148cbeee4bd28021f7f563",
+      "returned_git_blob": "9feeb1fe6a97ea1d41148cbeee4bd28021f7f563",
+      "bytes": 1660,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "ea512de7bd51f14496079212d317cb66fbf086d888dc694e943d5f9d0395ddad",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.712Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/complete-independent-review.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "2fc94ef5c1700e13aa6a11735974d0c932c0b386",
+      "returned_git_blob": "2fc94ef5c1700e13aa6a11735974d0c932c0b386",
+      "bytes": 21470,
+      "LF": 163,
+      "CR": 0,
+      "sha256": "c999ab3d4fec2e9673fbb8771e6c2d3a90bcc12f348696ba5fa2dff751244988",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.816Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/contact-and-execution.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "941cbfc49f3f7a8f9d48c65328e818c338166ee2",
+      "returned_git_blob": "941cbfc49f3f7a8f9d48c65328e818c338166ee2",
+      "bytes": 8555,
+      "LF": 65,
+      "CR": 0,
+      "sha256": "5378cdc0e73dfc864aea4f019e5a0451ea90e8863123bb694065e459f93aee29",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.830Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/failure-and-recovery.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "6a8c9ba62595cc18873b40d893c2e960d8bc3ba6",
+      "returned_git_blob": "6a8c9ba62595cc18873b40d893c2e960d8bc3ba6",
+      "bytes": 6858,
+      "LF": 158,
+      "CR": 0,
+      "sha256": "ec0115d597d9935738a91ec87a20759e3bcfd251582ee0a7d5d42ed09927556b",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.860Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/final-readback.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "9541f4599ba37e3fd8e7b252216be37e4155dda5",
+      "returned_git_blob": "9541f4599ba37e3fd8e7b252216be37e4155dda5",
+      "bytes": 8211,
+      "LF": 51,
+      "CR": 0,
+      "sha256": "6390af8d51f253ce125d90231fdecc5459a7ee04c596fc31113b93f49a3593c3",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:45.903Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/formula-and-request-coverage.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "a77af7ae3f8765750524ad4fd8e582c054182bdb",
+      "returned_git_blob": "a77af7ae3f8765750524ad4fd8e582c054182bdb",
+      "bytes": 29253,
+      "LF": 832,
+      "CR": 0,
+      "sha256": "7c78bc307155fdc28a3d6d723844a10a83a731ad9e4722c3189f6eb5f6a8ef1f",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.033Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/opening-contact.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "bd589a557bf0d156630a2ee3393f33ff2d923cf9",
+      "returned_git_blob": "bd589a557bf0d156630a2ee3393f33ff2d923cf9",
+      "bytes": 2410,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "a715be4ae66cf7974c49a05b00a89b2936f0043b9c242b747c5b2ee012d6757e",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.005Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/reception.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "b1dfcc69513f1dbb43db82c89ed74f7e2d32246f",
+      "returned_git_blob": "b1dfcc69513f1dbb43db82c89ed74f7e2d32246f",
+      "bytes": 10337,
+      "LF": 215,
+      "CR": 0,
+      "sha256": "b5e27ee56fb96d627c459410af8675b9c4ceb30f2b03672d263dc3260ab8ee81",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.158Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/review-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "7d1900ba44d3530b46c7c72232de24b30b1c5cdf",
+      "returned_git_blob": "7d1900ba44d3530b46c7c72232de24b30b1c5cdf",
+      "bytes": 91897,
+      "LF": 2009,
+      "CR": 0,
+      "sha256": "9adba01d39697c21c5a9aab1c3b15d7c4c5af6970e5ec7dab5ae37ba3d51a995",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.232Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/source-reading-and-scope.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "b60eceb200d9450ca117e0d75440c35029ffd180",
+      "returned_git_blob": "b60eceb200d9450ca117e0d75440c35029ffd180",
+      "bytes": 10930,
+      "LF": 85,
+      "CR": 0,
+      "sha256": "261da674cabce18e5b395650cfaf7611f78eed0dd477871f086d73a54bf9dd59",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.238Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/post-intake-bfv-review/source-uptake.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "20d494b62b5bcde41c7d2f5b685139d903e54d5d",
+      "returned_git_blob": "20d494b62b5bcde41c7d2f5b685139d903e54d5d",
+      "bytes": 4052,
+      "LF": 33,
+      "CR": 0,
+      "sha256": "10aad91082cd4e0cd2e7aa34cc80b94bb2cf7fa9985b25f59fd061d163e85847",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.200Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/prefreeze-verification.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "9afcedf66c4f09fa32d710c7b75fa6fe15a45440",
+      "returned_git_blob": "9afcedf66c4f09fa32d710c7b75fa6fe15a45440",
+      "bytes": 14736,
+      "LF": 380,
+      "CR": 0,
+      "sha256": "97ca0a0664170a8a785237ed93f53e9baa8eb44f1763f051baa8a66589f2cb92",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.288Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/receive_bfv_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "3e2cb6d0406b0d098a57b03bb10781fa117450f6",
+      "returned_git_blob": "3e2cb6d0406b0d098a57b03bb10781fa117450f6",
+      "bytes": 6884,
+      "LF": 97,
+      "CR": 0,
+      "sha256": "27a7f8b15aeaebfd531e1cee85bb954e50787d99656c15465500c1a353a90204",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.379Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/receive_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "007e871fb6c918f56d5c8cbea44ffeff62ed33b6",
+      "returned_git_blob": "007e871fb6c918f56d5c8cbea44ffeff62ed33b6",
+      "bytes": 13391,
+      "LF": 219,
+      "CR": 0,
+      "sha256": "957714069faf4be69985febee1b646f2b5907ef53c7f50f353695714f1c06a69",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.512Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/author-readback.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "ff1a7a068cb3d2d7b61729f5a12b69fef41eb037",
+      "returned_git_blob": "ff1a7a068cb3d2d7b61729f5a12b69fef41eb037",
+      "bytes": 2335,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "49e2ea8f35a6e8011d4114a856ae8978a6a38801304a2de64d8f6e78fa043ecc",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.467Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/complete-independent-review-request.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "ea8f4c789f5c4933b8fde4663325c2c2334a4f36",
+      "returned_git_blob": "ea8f4c789f5c4933b8fde4663325c2c2334a4f36",
+      "bytes": 4498,
+      "LF": 23,
+      "CR": 0,
+      "sha256": "44361eb8a8c82861357c058b4d8a8c4e74fbf624b56ced072aea82092b5dfe92",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.651Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/execution-record.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "d25e4cc931c5bae75596e0be2067a1ce1bca1562",
+      "returned_git_blob": "d25e4cc931c5bae75596e0be2067a1ce1bca1562",
+      "bytes": 4336,
+      "LF": 21,
+      "CR": 0,
+      "sha256": "9c2dda685cd32f0ceb17ff64c8d6f1d9a47b06eb801ba4b5686f68986ef09ac2",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.637Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/old-object-integrity.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "56936b07052ce792aab13c2c7043f2fd250961c7",
+      "returned_git_blob": "56936b07052ce792aab13c2c7043f2fd250961c7",
+      "bytes": 81879,
+      "LF": 1914,
+      "CR": 0,
+      "sha256": "d73071df3e24e7aa97e27e38072eed85dd4803ae3704e804b78de0997838a58a",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.657Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/opening-contact.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "bec1bac50b6834d86f2183daccd02f29d13338ba",
+      "returned_git_blob": "bec1bac50b6834d86f2183daccd02f29d13338ba",
+      "bytes": 1096,
+      "LF": 23,
+      "CR": 0,
+      "sha256": "cb9b661291a822da9c434e08dd3ee82bc0f2553629a6a79d1d40fc6ceb593b51",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.792Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/source-manifest.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "0f434ed02c4504c77068d6f8987a4b0eeeff24c4",
+      "returned_git_blob": "0f434ed02c4504c77068d6f8987a4b0eeeff24c4",
+      "bytes": 43724,
+      "LF": 761,
+      "CR": 0,
+      "sha256": "1c6c6c7b571827fd01c4232fd8f64bf81bff49a561b444861be100c9c5ee5404",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.927Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/source-reading-and-contributions.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "763c7e98771c17ebc890af8fe13fd844c479a919",
+      "returned_git_blob": "763c7e98771c17ebc890af8fe13fd844c479a919",
+      "bytes": 16025,
+      "LF": 65,
+      "CR": 0,
+      "sha256": "970667db6da66bbf86a85309b6ee652622a2966d99cad2c6e14be1ce7203f295",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.766Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/sources/root-formation-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "519b835b52b430173e095f713dc62dff2182d037",
+      "returned_git_blob": "519b835b52b430173e095f713dc62dff2182d037",
+      "bytes": 2412,
+      "LF": 58,
+      "CR": 0,
+      "sha256": "a4117a5f01846c04c292ea84b65d26840850bd18671144e9895c078f010a628a",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.850Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/sources/root-formation.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "9b1c8f25f6fe0507ccfb8f3e6b36c41397b7f0c8",
+      "returned_git_blob": "9b1c8f25f6fe0507ccfb8f3e6b36c41397b7f0c8",
+      "bytes": 7303,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "ede79387c48a21c22a792571fdb52f582aa4f2011ab9235c5aea358c98e45526",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.979Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/whole-pool-response-and-colored-fk-variance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "returned_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "bytes": 31245,
+      "LF": 393,
+      "CR": 0,
+      "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.084Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/wpv_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "262ba30c604ffcdc47f9fbe1f950a54cbdfe80e1",
+      "returned_git_blob": "262ba30c604ffcdc47f9fbe1f950a54cbdfe80e1",
+      "bytes": 12722,
+      "LF": 290,
+      "CR": 0,
+      "sha256": "edaf0facb56de10f839a8b785f8eb77ab08478554c19fbe563ab6d5c145d31ff",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.063Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/received-wpv/wpv-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "cc1c535800b89d760620a3f8eb6e480059c6cd1b",
+      "returned_git_blob": "cc1c535800b89d760620a3f8eb6e480059c6cd1b",
+      "bytes": 14535,
+      "LF": 483,
+      "CR": 0,
+      "sha256": "73d71693d0357960fa03fa0b7e22fd2bf360300ecd9330459413fb2a8d8752d0",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:46.958Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/review-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "dd631e60173a54d428b6d7d9404244fa7e6817e9",
+      "returned_git_blob": "dd631e60173a54d428b6d7d9404244fa7e6817e9",
+      "bytes": 41638,
+      "LF": 949,
+      "CR": 0,
+      "sha256": "8208b91d158c6b4dfcda71a30256821c061101a550699de257f1f3962c44cc3d",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.174Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/source-object-coverage.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "e6fd282a7b07ec019f2837aa9dfbdc676970d648",
+      "returned_git_blob": "e6fd282a7b07ec019f2837aa9dfbdc676970d648",
+      "bytes": 90240,
+      "LF": 1911,
+      "CR": 0,
+      "sha256": "7c197f1a6fce146def2a5f3eabe57d662dc81323c0a7f88211aa2f8c38196630",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.410Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/source-reading-and-scope.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "324edeca09e649b10838842da5c3bb1579b60230",
+      "returned_git_blob": "324edeca09e649b10838842da5c3bb1579b60230",
+      "bytes": 8695,
+      "LF": 66,
+      "CR": 0,
+      "sha256": "40fc5adecf78d9b2a45abf2184092f4fc0be2d352b5e0a3e296636f880f2dabf",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.301Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/review/status-only-bfv-freeze-reception.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "f94c77285fcc80ee8b54d0207feb180db97a64a8",
+      "returned_git_blob": "f94c77285fcc80ee8b54d0207feb180db97a64a8",
+      "bytes": 699,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "fbe418343238dfa8fba6cde759c19bd902513dbd9284e5ef5936cc32dd4071b7",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.324Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/author-acceptance-display-recovery.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "666e79eb4a8413ea71374955844a6bf5e1b97e7b",
+      "returned_git_blob": "666e79eb4a8413ea71374955844a6bf5e1b97e7b",
+      "bytes": 4318,
+      "LF": 34,
+      "CR": 0,
+      "sha256": "2c0839d853480752f11b5c587e840035dd73bab5acea0d727f772c147df775f4",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.266Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/author-acceptance-reception.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "86c56ef645614510075797e78dfa68325748a8e6",
+      "returned_git_blob": "86c56ef645614510075797e78dfa68325748a8e6",
+      "bytes": 2880,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "ec57221f58d306705859a8094a36f1b4ca8daf2ddbc1700b3339ee12f6fefbaf",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.565Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/author-acceptance-verification.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "b0836aeb18af466e6ccb94990c6b0754c655c1a3",
+      "returned_git_blob": "b0836aeb18af466e6ccb94990c6b0754c655c1a3",
+      "bytes": 19346,
+      "LF": 452,
+      "CR": 0,
+      "sha256": "9783880b1e6d0c6665d374ad473ffb53629fed37e992b304c3d3e4c5c2f58b00",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.397Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/binding-map-preparation-input.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "cb946b71a475edb0a51148fdf0179bd1a8dc72c7",
+      "returned_git_blob": "cb946b71a475edb0a51148fdf0179bd1a8dc72c7",
+      "bytes": 115142,
+      "LF": 2010,
+      "CR": 0,
+      "sha256": "7c9f72970b3e0d5695366915b19c50f75ea2d067890d7acb22631cf0ac282f09",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.611Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/candidate-reception.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "16e4cad496cc47c303f2df2c22918458fc305165",
+      "returned_git_blob": "16e4cad496cc47c303f2df2c22918458fc305165",
+      "bytes": 3191,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "925afe769afcfe4b9bdde5129cb326e70b77e567f472baa9b137ef0620b7b971",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.579Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/candidate-verification.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "fbeb5b49eb682aad479eb3df53560f133b9c35eb",
+      "returned_git_blob": "fbeb5b49eb682aad479eb3df53560f133b9c35eb",
+      "bytes": 53694,
+      "LF": 1216,
+      "CR": 0,
+      "sha256": "0144f6725a47bfe8d0f6d78bb4e8c79c3c15bcfc956e923a942609e980466c88",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.664Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/final-root-readback.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "dc9541001cd00bd3265e39b6282963efa55ef953",
+      "returned_git_blob": "dc9541001cd00bd3265e39b6282963efa55ef953",
+      "bytes": 4747,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "0dfc8f04bad498f82e6f27c0f6d877c9e37a83128b9e87b44e566aff31313a4b",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.627Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/freeze-root-intake-metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "55df4efba2f0abbc62601d184f07be765294540d",
+      "returned_git_blob": "55df4efba2f0abbc62601d184f07be765294540d",
+      "bytes": 2710,
+      "LF": 43,
+      "CR": 0,
+      "sha256": "2824796d4a25d598a0d0b35ac5cdd855b34c84acba411bb7b54ebff9548b7bf0",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.780Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/original-binding-publication-map.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "c7e32ab2a2f1c040bc0d1e24c045034bda243e4f",
+      "returned_git_blob": "c7e32ab2a2f1c040bc0d1e24c045034bda243e4f",
+      "bytes": 378949,
+      "LF": 5996,
+      "CR": 0,
+      "sha256": "32982dad8e0a1d2292ac93c3f1fc607ccabce7dc0d03631f6ff9188c17e0bca4",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.927Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/preceding-bfv-receipt-publication-observation.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "17f41409cef55df79e04a6977092df93e26bbbf1",
+      "returned_git_blob": "17f41409cef55df79e04a6977092df93e26bbbf1",
+      "bytes": 2457,
+      "LF": 58,
+      "CR": 0,
+      "sha256": "9a43c17dcb9fbd02e356c152f751beeade036cce22f804c4cf01badd7dcc6e34",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.911Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/preparation-reception.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "08a3a2a8467d3af1131600ff209311ee9a1967d8",
+      "returned_git_blob": "08a3a2a8467d3af1131600ff209311ee9a1967d8",
+      "bytes": 2764,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "d54ca774f13a9516eb5a256722c661e1d42b97787345ccbaca1679b4efe5e3ae",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.869Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/prepare-binding-map.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "7ce73c165930daa778d1f1075f883225d9c5581b",
+      "returned_git_blob": "7ce73c165930daa778d1f1075f883225d9c5581b",
+      "bytes": 8243,
+      "LF": 146,
+      "CR": 0,
+      "sha256": "67fc18dc125a2efe20fcfc46394df7edb53d28be0d4939277755530e4cba39d8",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.902Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/publication-preparation-execution.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "5a01a5b5e14a9bcf44bdc74aea00f312c9fcc789",
+      "returned_git_blob": "5a01a5b5e14a9bcf44bdc74aea00f312c9fcc789",
+      "bytes": 2118,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "90df6a469e29d9cb7f20b4f7631aefd90b5796c54197fb5d86e40c5b7863f213",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.902Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/publication-preparation-observation.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "086686daf5b084d1cec371bd9ee48c9624a1364d",
+      "returned_git_blob": "086686daf5b084d1cec371bd9ee48c9624a1364d",
+      "bytes": 6228,
+      "LF": 39,
+      "CR": 0,
+      "sha256": "be8e9191b12633ed969703ddde9e1540103de035cc80013b438ba430e40f5089",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:47.949Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/reception-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "0fdd99a60d177d4f4f2e4b411468c82f88025605",
+      "returned_git_blob": "0fdd99a60d177d4f4f2e4b411468c82f88025605",
+      "bytes": 7503,
+      "LF": 228,
+      "CR": 0,
+      "sha256": "d487263e1696f92f5fc0bb7f2478eea493db5d6892c630fe40457e73ad7d6626",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.070Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/referenced-objects/519b835b52b430173e095f713dc62dff2182d037-whole-pool-variance-formation-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "519b835b52b430173e095f713dc62dff2182d037",
+      "returned_git_blob": "519b835b52b430173e095f713dc62dff2182d037",
+      "bytes": 2412,
+      "LF": 58,
+      "CR": 0,
+      "sha256": "a4117a5f01846c04c292ea84b65d26840850bd18671144e9895c078f010a628a",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.138Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/referenced-objects/7fa42c32615da8e7465cac5304e2d7c4c8a68b6f-acceptance-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "7fa42c32615da8e7465cac5304e2d7c4c8a68b6f",
+      "returned_git_blob": "7fa42c32615da8e7465cac5304e2d7c4c8a68b6f",
+      "bytes": 5950,
+      "LF": 159,
+      "CR": 0,
+      "sha256": "403c23c25930216f14596ab9999b7da2b7c27b5b76b6634cdbe1cd479fa92469",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.165Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/referenced-objects/e09e58a5401a654444bb898621ffced39977748d-acceptance-freeze.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "e09e58a5401a654444bb898621ffced39977748d",
+      "returned_git_blob": "e09e58a5401a654444bb898621ffced39977748d",
+      "bytes": 991,
+      "LF": 34,
+      "CR": 0,
+      "sha256": "5c4cf1a46efb42b57cd0f5a6eb48cde1a632d1642644e611d5f85707b337d3af",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.154Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/review-reception-and-root-coauthor-acceptance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "9b3270f4804b98f786738fa33d2e06c6322b46e6",
+      "returned_git_blob": "9b3270f4804b98f786738fa33d2e06c6322b46e6",
+      "bytes": 4241,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "98fc7cddad0b7957e02eaa2a55645e76a80c141426c7ca73092388ea8cfc35ed",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.186Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/review-verification.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "141ceae3fc5c06a062e0dc56596f57f70efc344d",
+      "returned_git_blob": "141ceae3fc5c06a062e0dc56596f57f70efc344d",
+      "bytes": 105915,
+      "LF": 2185,
+      "CR": 0,
+      "sha256": "cd178adbd8e4d11d02e3f417fa43b72658d0b671b92f16ea184cdb9e1ac796e1",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.346Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/root-preparation-verification.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "bdd6eb22959c455b879ab703c9cf838701f37cfc",
+      "returned_git_blob": "bdd6eb22959c455b879ab703c9cf838701f37cfc",
+      "bytes": 129690,
+      "LF": 3346,
+      "CR": 0,
+      "sha256": "e7eaa4d2aa2d5dd9584e11d0d4f296c2c7e46626f1cdfa9b1ef393e371d04cc7",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.560Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/verify_author_acceptance_metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "38a33315c4a828aeea0983bc0165b7168ac04006",
+      "returned_git_blob": "38a33315c4a828aeea0983bc0165b7168ac04006",
+      "bytes": 4438,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "72e78f30b67b70e46eb7641587d167606bb2a00ce752844da590d9635d2c9225",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.592Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/root/verify-preparation-metadata.py",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "ca76ccb7ba7cdf31345d8e62f1452374f6402265",
+      "returned_git_blob": "ca76ccb7ba7cdf31345d8e62f1452374f6402265",
+      "bytes": 6018,
+      "LF": 122,
+      "CR": 0,
+      "sha256": "fee0d6af6be768a1c2d82b714b7d57ef8d5d4819c384806e4922c3c31a62c24c",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.316Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/source-manifest.json",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "a883fbbda396fa836754e445b02e2de21c6e9e30",
+      "returned_git_blob": "a883fbbda396fa836754e445b02e2de21c6e9e30",
+      "bytes": 122273,
+      "LF": 2381,
+      "CR": 0,
+      "sha256": "ee1fbeff5362c03090c228453131ab8f0629d16862322f9435052097882db722",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.506Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "53aba4c2128be1f67eee9627f1c61f291b60c97d",
+      "returned_git_blob": "53aba4c2128be1f67eee9627f1c61f291b60c97d",
+      "bytes": 7905,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "c6634524980a29c701363d7ce8fe1bb2ce89ece19bbc5121a3bfae5d79723c45",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.448Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "163b0e0fb9e390fb42d4331069bf4d33ab41ade5",
+      "returned_git_blob": "163b0e0fb9e390fb42d4331069bf4d33ab41ade5",
+      "bytes": 573702,
+      "LF": 6117,
+      "CR": 0,
+      "sha256": "b090acb199573055ec173462785a881b0669e2eb5bf92710f160090b93d8c118",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.917Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "13c2ff3fcd40d57415685cc45057c0c0b87bb7a6",
+      "returned_git_blob": "13c2ff3fcd40d57415685cc45057c0c0b87bb7a6",
+      "bytes": 436906,
+      "LF": 3461,
+      "CR": 0,
+      "sha256": "b4f36548591996db7ee0a6fc8fc52df824435fce5f7a3c073ed8d1874952012c",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:55:32.760Z",
+      "differences": 0,
+      "recovery": "Second actual same-ref complete UTF8 retrieval succeeded; no repair/write",
+      "prior_validation_failure_retained": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whole-pool-response-and-colored-fk-variance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "returned_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "bytes": 21045,
+      "LF": 143,
+      "CR": 0,
+      "sha256": "d83baf8eb47b84f0b55789300fc81932d24a9726e02b97f387a904d7a090df12",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.633Z",
+      "differences": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md",
+      "ref": "38eb9b516504f728304bdc27e250f000155185bd",
+      "expected_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "returned_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "bytes": 31245,
+      "LF": 393,
+      "CR": 0,
+      "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+      "full_utf8_body_equal": true,
+      "readback_completed_utc": "2026-10-12T08:54:48.618Z",
+      "differences": 0
+    }
+  ],
+  "publication_execution_events": [
+    {
+      "phase": "full fixed-commit readback",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "error": "Error: actual full UTF8 mismatch research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "recovered": true,
+      "first_failed_response_body_retained": false,
+      "precise_first_failure_cause": "Unknown: combined guard covered returned SHA, content type and full body equality, and first failed response was not retained. Do not infer a persisted byte mismatch or particular network cause.",
+      "recovery": "Same immutable commit/path fetched again: actual SHA and complete266086-character UTF8 body exactly equal prepared body; no content correction or remote mutation.",
+      "unresolved": false
+    }
+  ],
+  "recovered_initial_readback_validation_failures": 1,
+  "unresolved_publication_failures": 0,
+  "root_other_entries_preserved": 6,
+  "other_equal_peer_units_preserved": 13,
+  "shared_research_preserved": true,
+  "undeclared_owned_paths_preserved": true,
+  "no_remote_peer_shared_root_mutations": true,
+  "no_force_update": true,
+  "old_backend_fully_stopped": "UNKNOWN",
+  "no_unconfirmed_Oct8_restart_credit": true,
+  "received_helpers_executed_imported_sourced": 0,
+  "mathematical_programs": 0,
+  "scope_of_receipt": "Records only actual observed publication and byte/identity/relationship checks. Machine UTF8 acquisition is not a new mathematical reading claim. This receipt does not itself claim that its own later publication has completed."
+}
