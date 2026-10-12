@@ -675,3 +675,142 @@ PJP25–26 的剩余式仍包含完整的四 Gaussian 权、原 heavy 系数、\
 完整 14-unit 来源图、Ising 3 的实际经典场／热窗口证明及其已读祖先边界、DSS 有效矩阵输入、零场 raw-fourth 修复，以及新 EFNR、PLR、NPR、DPL、MSB、3.3.7 三组、3.3.8 五组和 3.3.9 四组推导的精确来源均在 JSON 中分别记账。同行的条件性全场或信息长度结论保留其条件；没有按 unit 地位给结论排序，没有修改任何同行文件。
 
 本次仅追加这两件已有输出。执行环境仍无已观察到的恢复证据，未运行本地一致性检查，也未声称正式 plan／文件集索引已集成。完整冻结原文可从 JSON 取回。主路线继续是原 NS stopped capture/source-response；唯一不同挑战路线保持 fixed-L、原平面、参考测度不变的 fine-count KL。
+
+
+## 13. P58 — 原物理命中费用中的有限正偶数补边
+
+### 13.1 接续状态与冻结原文
+
+本节接续已实际发布的 P57 提交 [1b38d4e](https://github.com/ACACIA0047/ising-model/commit/1b38d4ebb9f7b68b0d786e7058ede220de569afe)。P57 当时只修改本 unit 的两件已有输出；其完整实际提交、非强制 expected-head 更新与两件全文回读收据现另存于本 JSON 的 P58 记录，不修改 P57 冻结包中的历史 pending 文字。
+
+P58 作者正文为 593 LF、47,113 bytes，来源账为 905 LF、50,669 bytes；两者于 2026-10-12 00:10:46 UTC 冻结。root 已从不可变 Git blob 重新取得全部原文并逐件核对身份、全文阅读；未从旧会话摘要重造冻结文本。作者为 root 与 current_other_units_intake，两人均无独立审票。
+
+完整非作者审查已完成并由 root 全文核验后接受：最终采用 v2 scoped PASS，覆盖 PEF1–39、全部未编号论证和完整来源账；作者稿修补 0、未解决的范围内问题 0，一张连续独立审票。v1 审查文字曾将辅助根集合误写成单侧分量、混淆外部 source-allocation 因子与真实完成信息，并有条件化和符号定位不准确；root 指出后，审查者按原作者定义重核相关论证并修正。两份作者原文均未改变。JSON 完整保留未获最终接受的 v1 三件原文以及最终 v2 三件原文，修订不增算审票。最终原文为主审稿 347 LF、审计账 1,704 LF、身份收据 263 LF；root 已逐件全文阅读并核对实际 blob。scoped PASS 只接受这里明确写出的费用界与限序，不代表原目标已经解决。
+
+这里仍只追加两件已有输出，完整作者稿和最终审稿原文嵌在 JSON 内。新 work／input 逻辑名是冻结包的检索标识，尚未新增为当前 main 的正式文件。当前 ENTRY、plan 与文件集索引的集成状态保持明确记录。
+
+### 13.2 可以补哪些边，以及所付的是哪一笔费用
+
+继续使用原临界三维自由零场模型、原 ordered Gaussian marks、原 NS 查询与停止、真实第二回答及全部已查询整数计数。辅助测试流的源仍是 \(C\)，真实第二流的源仍是 \(T_\epsilon\)，两者不互换。记
+\[
+ a_\beta=1-\operatorname{sech}\beta_c,\qquad
+ \epsilon_{\rm split}=a_\beta^{-1}\Lambda s_Lq_*,
+ \quad q_*=\lambda_R^2/V_R\le8\delta_R .
+\]
+这里 \(s_L=48L^2+4\)（\(L\ge1\)），\(s_0=2\)。第一流两端组件均碰到原目标球的分裂费用 \(\epsilon_{\rm split}\) 已由 P56 支付。
+
+对任意固定有限边集 \(\Gamma\)，在第一流的全部外部整数计数及 \(\Gamma\) 奇偶值给定后，内部幅度有独立且分别归一化的奇／偶核。偶边为正的概率正是 \(a_\beta\)，奇边必为正。因此
+\[
+ \Pr(\forall f\in\Gamma,\ n_f>0
+       \mid n_{\Gamma^c},\eta_\Gamma)
+ =a_\beta^{\,\#\{f\in\Gamma:\eta_f=0\}}
+ \ge a_\beta^{|\Gamma|}.
+\]
+这是对 CCL 已有临界有限 cell 外部条件核方法的具体应用。先完成固定有限计数的临界极限，再以单调类扩展到全部外部信息；没有给无限外部原子赋正概率，也没有把“零计数改成 2”的确定映射当成有统一似然比的换测度。
+
+P58 的具体新比较固定一组至多 \(M\) 个候选补边集，每个至多 \(r_{\rm f}\) 条边。证书必须同时保留原辅助命中，并把第一流变成上述已付分裂。将原命中中存在至少一个合格证书的条件比例记为 \(g(n_1)\in[0,1]\)，则 PEF19–25 给出
+\[
+ \boxed{
+ \mathcal C(bFg)
+ \le M a_\beta^{-r_{\rm f}}\mathcal C(b\mathsf T_1)
+ \le M a_\beta^{-r_{\rm f}}\epsilon_{\rm split},
+ \qquad 0\le F\le1.}
+\]
+\(g\) 是原实际完成空间中的分数限制，内含原命中分母；辅助事件没有被改称真实第二流事件。原 \(\varpi^{-1}\)、四 Gaussian 权、\(s_2/s'\) 与外部 source-allocation 因子始终保留。
+
+证明在每个外部条件纤维中先把原额外限制 \(F\) 与资格 guard 上界为 1，再使用全正幅度核。因此即使 \(F\) 依赖完整未来整数记录也适用；没有假设该记录或这些 guard 在补边后不变。偶数补边只保证原奇偶查询政策和相应 nominal 停止不变。超额费用用既有 \(\mathcal E\le\mathcal C\) 支付，\(\mathcal K-\mathcal C\) 的普通修正留到整块 paid 区域上只应用一次。
+
+### 13.3 两组具体证书与固定尺度穷尽
+
+从查询端点 \(u,v\) 出发的两条简单路径，允许零长度，**不限制路径终点**，总长至多 \(r\)，其候选数至多 \(2(r+1)5^r\)。只保留边都在原辅助并支撑内、补边后第一流发生双侧目标分裂的证书，便得到
+\[
+ \mathfrak B_{\rm path}(r)
+ =2(r+1)(5/a_\beta)^r\epsilon_{\rm split}.
+\]
+不把终点预先要求为目标点，是为了允许短补边接上已经很长的第一流正支撑臂。
+
+第二组只补一条边，候选池取 \(Q_P(u)\cup Q_P(v)\) 的关联边，故
+\[
+ \mathfrak B_{\rm pool}(P)
+ \le12(2P+1)^3a_\beta^{-1}\epsilon_{\rm split}.
+\]
+半径 \(P\)、路径总长 \(r\) 与原目标半径 \(L\) 各有独立含义；没有相互替换，也没有假定两组资格独立。
+
+PEF27a 进一步证明：**先固定 \(R\)**，再令 \(r\to\infty\)，路径族的原命中分数 \(g_r\) 增至 1，三种物理费用均满足
+\[
+ \mathcal X(1-g_r)\longrightarrow0,\qquad X=C,K,E.
+\]
+这里确实使用了 SG 的固定有限源双流组件有限性，而非三流或四流并支撑有限性。辅助双流分裂后，两根有限组件的源奇偶使它们分别含一个实际目标；沿这些有限路径补边就得到某个有限证书。
+
+该极限没有给出对 \(R\) 一致的速度。因此它不能直接推出 \(r=c\log(1/\delta_R)\) 已覆盖几乎全部费用，更没有证明有统一正质量被新证书覆盖。
+
+### 13.4 与原中间时段的精确组合
+
+来源 \(A\) 距目标至多 \(L+q\) 的前缀 collar 记为 \(\mathsf N_q\)。其三种费用的界
+\[
+ \mathcal X(b\mathsf N_q)\le\Lambda b_R(L+q),
+ \qquad b_R(s)=\min\{1,16(2s+3)^3\delta_R\},
+\]
+是 P57 已有根可达性、物理投影和实际 loss cap 的直接推论，明确不重记为新机制。正文还给出了同一真实第二流上的有限正偶补边比较，但该短路／图距离 cutoff 已被这条较强 collar 界覆盖。
+
+令 \(b_{\rm pre}\) 保留原 \(k\ge J\)、中等查询时钟以及首次 live \(\chi\le\eta_0\) **之前**的窗口。入口产生的前一回答没有移入之后的低响应尾部。令 P57 的
+\(\mathsf I=\mathsf V\cup\mathsf T_1\cup\mathsf T_\Sigma\)，\(g\) 为上述两组证书联合的原分数，则精确剩余限制是
+\[
+ F_{\rm rem}=b_{\rm pre}\mathbf1_{\mathsf I^c}
+                  \mathbf1_{\mathsf N_q^c}(1-g),\qquad
+ F_{\rm all}=1-F_{\rm rem}.
+\]
+PEF32–36 保持同一完成样本并证明
+\[
+ \begin{aligned}
+ \mathfrak B_R={}&J\Lambda b_R(L)
+   +\min\{c_R,2160/B_{\rm clk}^2\}
+   +c_R\eta_0+\ell_R+\epsilon_R(L)\\
+   &+\Lambda b_R(L+q)
+    +\mathfrak B_{\rm path}(r)+\mathfrak B_{\rm pool}(P),\\
+ \mathcal C(F_{\rm all}),\mathcal E(F_{\rm all})
+   &\le\min\{J_{0,R},\mathfrak B_R\},\\
+ \mathcal K(F_{\rm all})
+   &\le\min\{J_{0,R},\mathfrak B_R+t^{-2}\ell_R\}.
+ \end{aligned}
+\]
+其中 \(\epsilon_R(L)\) 是 P57 的既有三事件支付，低响应尾界属于 PLR。普通修正既不乘补边常数，也不因付多个重叠区域而重复相加。
+
+在正文明确假定的正缺陷塌缩族上，保持原 \(L=O(\log(1/\delta))\)、\(\Lambda=\delta^{-\theta}\)。取
+\[
+ \begin{gathered}
+ q=\lfloor\delta^{-b_{\rm n}}\rfloor,\quad
+ P=\lfloor\delta^{-b_{\rm p}}\rfloor,\quad
+ 0<b_{\rm n},b_{\rm p}<(1-\theta)/3,\\
+ r=\lfloor c_{\rm f}\log(1/\delta)\rfloor,\quad
+ c_{\rm f}\log(5/a_\beta)<1-\theta ,
+ \end{gathered}
+\]
+连同既有 \(J\)、时钟及 \(\eta_0\) 选择，上述 paid 误差趋零。原文完整写出的 \(\mathcal K(F_{\rm rem})\) 仍未付小；没有构造这样的塌缩族，也没有把这个上界当作原场非高斯性的证明。
+
+### 13.5 冻结后的同行结果与后续路线
+
+在固定 [354c851](https://github.com/ACACIA0047/ising-model/commit/354c85128888d7f3209c3daeb93a1d005400b5ff) 上，root 又完整读了 3.3.4 的 [AEV v2](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-unread-edge-activation-budget.md) 与其 [完整审稿](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-unread-edge-activation-budget.md)。它在“全部真实第二流＋已查询第一流计数”的粗信息上，选择最少未读边数 \(d\)，使原根 \(a/b\) 可连到目标。其已有结论是
+\[
+ \mathcal X(b\,a_\beta^d)\le\Lambda b_R(L),\qquad
+ \mathcal X(b\,\mathbf1_{\{d\le M\}})
+ \le\min\{J_{0,R},a_\beta^{-M}\Lambda b_R(L)\}.
+\]
+该特定区域的 \(\mathcal K\) 直接界无需普通修正。AEV 先积分未必有界的原密度，再恢复保留支持指标的实际 \(h_k^+\)，最后使用同一完成样本上的总 cap；没有把粗信息的条件均值界错误地推广到含未读第一流数据的更细信息。
+
+AEV 的有限可测证书选择不付候选数，是已经存在的具体结果。其 v1 在支持指标恢复处的缺陷由作者在 v2 修复，完整审稿通过 v2，仍只是一张连续审票。P58 独审核对了本稿在同类 collar 推导中原先已保留的零延拓，未发现相同遗漏。这次同行 intake 不倒填成 P58 冻结证明的前提，也不新增同行独审票。
+
+
+3.3.2 的 [OSMP](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/one-sided-current-mass-payment.md) 及其完整审稿也经 root 全文阅读。它在同一原物理律上建立目标连接 Gaussian 质量势：正第一计数的单侧桥删除，恰好损失非目标侧的质量 \(m_R(C_-)\)。以原 generating 双流的 two-visit 界校准该势，既有双侧分裂加 \(m_R(C_-)\ge\varepsilon\lambda_R\) 单侧区域的 \(C,E\) 费用分别至多
+\[
+ a_\beta^{-1}\Lambda s_Lq_*(1+2/\varepsilon).
+\]
+同一个 score 的 \(K\) 再加一次普通修正。这里的“双侧／单侧”采用 OSMP 自己的编号，不能把其 \(\mathsf T_1\) 与本节 P58 的双侧 \(\mathsf T_1\) 混同。轻小片段与两端均未碰球的第三组件命中仍未付。这是另一项已读、已审的同行支付，没有倒填进 P58 的冻结组合。
+
+本轮委派的完整来源 intake 还读了 3.3.3 的 MPC、TPG 及其全部所需完整审稿历史。MPC 的同一 terminal pool 预测下界所用 raw-current 证书，在固定有界选择 \(j\le B\) 下满足 \(g_R\le CBR^{-2/9}\to0\)；这不证明真实预测消失。TPG 的 natural full-bulk 与 fresh terminal-pool 之差涉及观察集合改变；同一个 fresh kernel 也有这类 full/pool 差，不能把它当成原非高斯余量。plain Ising 3 的两篇 native-energy／complete-posterior 主文则在其原有 energy、classical-amplitude 与 continuation 输入下给出进一步推导，但本批没有独立审稿；其 classical 端点或方差归一化子列结论不补足原纯幂、唯一极限与非高斯目标。JSON 分别记载委派全文、root 全文、报告导航和未递归阅读的边界。
+
+在另一个固定截止 [616b36b](https://github.com/ACACIA0047/ising-model/commit/616b36be8a1000eefd7804b2d2df73892d1fe91a)，委派 intake 完整读了 3.3.3 的 MCE、FCC 两篇主文、完整非作者审稿及作者接受记录。MCE 将同一 raw-current 证书的有界选择成本加强为 \(g_R\le C B_R R^{-1/3}\log R\)，并给出原概率指数矩及**已知**原 \(L^q\) 密度范数下的成本。FCC 则将整个 CMS 显式下证书上界为 \(8C_NA_N\)，并证明真实混合四矩与四不同原分量余项之差至多 \(10C_NA_N\)。它们没有给出原未截断 physical density／\(\xi\) 的该范数，也没有证明 P58 的未付命中被这些量支配。四个质量展开位置尚未与 NS 的第三分量命中建立对应；下证书趋零仍不能上界完整物理预测。两份来源 scoped PASS 各按其完整形成角色记录，本次 intake 新增审票为零。
+
+后继 P59 的全新正文及来源账现已冻结并交独立审查。它研究更细的辅助双流条件记录，通过保持补边选择不变的纤维分割，将原命中分数比较到已付分裂；保留原归一化，并将有限能量、记录选择和免候选数的已有思路归属 AB／AEV。P59 的核验与采用另成自然批次，本 P58 不预先采用其结果，也不宣称其包含 P58 或 AEV 的全部区域。旧未上传草稿已丢失，新稿按重新撰写处理，没有假称恢复其字节或存在未发布冻结成果。
+
+原 NS 的统一尺度尾部、完整源费用、正捕获与非附着余项仍然未解决。主路线继续为原 NS stopped capture/source-response；唯一挑战路线仍是 fixed-\(L\)、参考测度不变的原平面 fine-count KL。所有 O1–O5 保持 OPEN。本次没有本地执行恢复证据，未运行一致性检查、数学程序或形式化验证；字节与 Git 树检查只核验保存内容和写入范围。
