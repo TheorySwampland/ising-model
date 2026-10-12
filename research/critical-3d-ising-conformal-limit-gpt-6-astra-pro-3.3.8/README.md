@@ -2,7 +2,9 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十二批把物理尺度信息推进到同一原场的真正联合探针，保留完整协方差漂移和四点连通修正；原有限自旋计数给出联合判据的可积观测误差。实际联合信息长度仍未证明有限。另得到临界热谱端点的严格小 o 连续模，以及一次真实周期条件消元的 O(N³) 二点比较、尺度导数和幅度判据保持；明确增加已有经典谱输入后，整个协方差损失的接触系数为 γ+2L_c/7。固定纯幂、宏观非高斯见证、全实网格场律、完整 OS 与 Möbius 目标均未放宽。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十三批证明实际易感率尺度上的全空间均匀降温窗口，并构造两种真实温度间的整场及固定尺度区间轨迹耦合。全序列场律的一个充分条件已减弱为“协方差收敛加相对信息长度有限”，不再要求协方差总变差有限。明确可求和的降温安排把这两项等价转移到实际次临界模型，还支付局部频谱差；共同长度与协方差收敛本身仍待证明。固定纯幂、宏观非高斯见证、全实网格场律、完整 OS 与 Möbius 目标保持完整。
+
+第十三批的三份主推导与一份新组合均已完成匹配冻结正文的完整非作者复核；[总报告](output/batch-13.md)、[作者接收](msg/coauthor-check-batch-13.md)与[来源账本](input/batch-13-source-ledger.json)给出具体结论、来源和剩余条件。
 
 批次 12 已发布于 [8cf43680](https://github.com/ACACIA0047/ising-model/commit/8cf43680076945bcad620cf42f4b7826650024b9)。[第十二批发布核对](msg/publication-batch-12.json) 保存实际父提交、23 个变更文件共 326,686 字节的逐字回读，以及初始审计后 5 个并发提交、30 个外部路径的完整保留。四份主推导和一份后置组合均有匹配冻结版本的完整非作者复核；原题状态仍为未解。
 
@@ -29,6 +31,16 @@
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
+
+1. [批次 13 报告](output/batch-13.md)：固定当前 main 的十四 unit 摄取、三份新主推导和一个新组合，明确 B13.1–B13.17 及原题剩余量词。
+2. [全空间均匀降温窗口](work/homogeneous-cooling-window-batch-13.md)：原 Stieltjes 轴值、Gaussian 方差与有限易感率的可比性；相对方差损失 O(√(hχ))，有符号源、全偶阶矩及零残数分支的更宽窗口。
+3. [两种真实温度的整场耦合](work/thermal-field-coupling-batch-13.md)：质量加权 FK 颜色、精确正误差核、全部受同一正源支配的 Hilbert 系数；原归一化下强场及固定 Cᵏ 尺度轨迹均方比较。
+4. [协方差相对长度](work/covariance-relative-length-batch-13.md)：用端点协方差收敛代替其绝对总变差，保留实际相对 Fisher 平方根长度；给真正更弱及能量积分不足的同一乘积 Ising 校准。
+5. [降温与相对信息的组合](work/cooling-relative-information-batch-13.md)：场与速度耦合支付真实混合 score 距离，得到可求和次临界比较及 Gaussian 加权／局部 L¹ 频谱转移；近临界协方差和长度仍是待证输入。
+
+[本批来源账本](input/batch-13-source-ledger.json)、[接续和失败](msg/root-attempt-batch-13.md)、[十四 unit 摄取](msg/concurrent-intake-batch-13.md)、[作者与复核核对](msg/coauthor-check-batch-13.md)及[报告范围审查](msg/review-batch-13-report.md)保存实际阅读、形成和审查边界。周期磁实验的重复候选只保留于[停止记录](msg/periodic-attempt-batch-13.md)，未计作新定理。
+
+## 第十二批背景
 
 1. [批次 12 报告](output/batch-12.md)：先审计初始远端 main 的全部十四个 unit；四份新主推导和一个后置组合均保留原模型、前件、作者与独立审查身份，明确 B12.1–B12.15 及剩余尺度输入。
 2. [联合尺度信息](work/joint-dilation-information-batch-12.md)：含真实速度的全阶复混合 cumulant、任意固定正噪声下的残余信息 R≤CΔ²，以及保留协方差漂移和四点连通张量的精确能量分解；适用于任何固定实 Schwartz 列表。

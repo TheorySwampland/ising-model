@@ -1,0 +1,537 @@
+{
+  "schema": "ising-3.3.8-batch-13-source-ledger-v1",
+  "unit": "Ising 3.3.8",
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN; neither proved nor refuted",
+  "repository": "ACACIA0047/ising-model",
+  "allowed_write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/",
+  "initial_snapshot": {
+    "main_sha": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+    "root_tree_sha": "7f90d6685c347e66bc527063b15898b531af7b3c",
+    "previous_math_sha": "8cf43680076945bcad620cf42f4b7826650024b9",
+    "previous_receipt_sha": "353856851d4c0c3c33bf3097b5a50eb81855035d",
+    "ahead_commits": 19,
+    "compare_returned_files": 300,
+    "compare_too_large": null,
+    "compare_completeness": "not complete; 300-file cap detected, all fourteen unit directory SHAs checked separately",
+    "own_subtree_sha": "5ccb571b02374ca968ea624d1298f624d12f9467",
+    "own_tree_entries": 273,
+    "own_tree_truncated": false,
+    "initial_new_path_collisions": 0
+  },
+  "unit_inventory": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2",
+      "previous_subtree_sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "initial_subtree_sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "changed": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-3",
+      "previous_subtree_sha": "cea34f8913e5b5f71d29fea7d9382a6bd8bcf6e7",
+      "initial_subtree_sha": "cea34f8913e5b5f71d29fea7d9382a6bd8bcf6e7",
+      "changed": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect",
+      "previous_subtree_sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "initial_subtree_sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "changed": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "previous_subtree_sha": "de848278a1a98f5dda24da0a2584a984185d0542",
+      "initial_subtree_sha": "3b8e9c6a4a283c0d512ec19b1265506f4a4364e2",
+      "changed": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "previous_subtree_sha": "c85b14a25938a3a588ff13c3bb5537de36a578e5",
+      "initial_subtree_sha": "2c6597d7d0fa11b1a5e584772db928885493ece1",
+      "changed": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "previous_subtree_sha": "0bc162c63006f0d174c227e2cc7eedb50042cc85",
+      "initial_subtree_sha": "e077b2ddda255f3d44ed0729b75aa67a2764bb30",
+      "changed": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "previous_subtree_sha": "7414fb085d94081282d72dd10e9dcc2ff7cb64fd",
+      "initial_subtree_sha": "8b8e7f74cb84faddbcd56d9e299a271382fc83df",
+      "changed": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "previous_subtree_sha": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+      "initial_subtree_sha": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+      "changed": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "previous_subtree_sha": "02d617eeb3b117c16ca12c89f67052023b92a7fc",
+      "initial_subtree_sha": "dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e",
+      "changed": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "previous_subtree_sha": "615fffbcc9a2d24549d39ae4844109dc6999ef41",
+      "initial_subtree_sha": "26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f",
+      "changed": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "previous_subtree_sha": "5ccb571b02374ca968ea624d1298f624d12f9467",
+      "initial_subtree_sha": "5ccb571b02374ca968ea624d1298f624d12f9467",
+      "changed": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+      "previous_subtree_sha": "f323f1f5e1bf3b4635dc8bd3ce43bc24df74ae0b",
+      "initial_subtree_sha": "4df50a6d666eb7bf0b8fe6fdb25cff2f8a3d5dd4",
+      "changed": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "previous_subtree_sha": "e84505280a79d5331ae5479c3723904266ea65d5",
+      "initial_subtree_sha": "cbdecbfe2112e42e8240c3dcc93db390d21537d4",
+      "changed": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit",
+      "previous_subtree_sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+      "initial_subtree_sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+      "changed": false
+    }
+  ],
+  "governing_rule": {
+    "path": "AGENTS.md",
+    "commit": "f6a7a55ef8675b83486f9123b1b1ed530279616f",
+    "git_blob_sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "read_scope": "complete root exploration guide; AGENTS2 not read",
+    "python": "uv run --no-project python",
+    "remote_publish_authorization": "User task and own ENTRY authorize natural research batches; preserve other units and actual current parent."
+  },
+  "original_target": {
+    "model": "zero-field unit-coupling nearest-neighbor ferromagnetic Ising on Z^3, infinite-volume free critical state",
+    "normalization": "one fixed c>0 and Delta_sigma in (1/2,1), c*a^(3-Delta_sigma), not a chosen variance normalization",
+    "limit": "all positive real meshes, no scale subsequence; strong S' law and all real Schwartz mixed moments",
+    "further_requirements": [
+      "non-Gaussian real test function witness",
+      "full scalar OS including clustering",
+      "smooth separated-point Schwinger functions",
+      "S2(x,y)=|x-y|^(-2Delta_sigma)",
+      "all finite-image admissible Moebius transformations including SCT"
+    ]
+  },
+  "new_mathematics": [
+    {
+      "code": "HC",
+      "file": "work/homogeneous-cooling-window-batch-13.md",
+      "review": "msg/review-homogeneous-cooling-window-batch-13.md",
+      "authors": [
+        "audit_base"
+      ],
+      "formation_contributors": [
+        "root: W8,1 finite-difference extension suggestion and original Gaussian normalization check"
+      ],
+      "reviewer": "audit_scale",
+      "acceptance": "msg/cooling-attempt-batch-13.md",
+      "scope": "Actual homogeneous ordered nearcritical temperatures; original critical Gaussian normalizer. HC1–21 do not use Euclidean tangents or a classical field limit; HC22–24 separately adopt defect's Wick increment theorem.",
+      "main_identity": {
+        "path": "work/homogeneous-cooling-window-batch-13.md",
+        "bytes": 18965,
+        "lf": 467,
+        "sha256": "aeabe18965a2e31c78027d09955258f01142e27af860d53f67d7945e14ced9df",
+        "git_blob_sha": "8cf9282c5ad138cafa45fd72715d50a5c1ff3723"
+      },
+      "review_identity": {
+        "path": "msg/review-homogeneous-cooling-window-batch-13.md",
+        "bytes": 16475,
+        "lf": 358,
+        "sha256": "b43e5837b0ee443b3e90ac152e919920952c62ddf3de1da5c4a11c3727434185",
+        "git_blob_sha": "005fe97833ead64407f78b724de74509618eb88d"
+      },
+      "decision": "PASS"
+    },
+    {
+      "code": "TC",
+      "file": "work/thermal-field-coupling-batch-13.md",
+      "review": "msg/review-thermal-field-coupling-batch-13.md",
+      "authors": [
+        "root / Lacia"
+      ],
+      "reviewer": "audit_geometry",
+      "acceptance": "msg/root-attempt-batch-13.md",
+      "scope": "Exact two-temperature spin marginals, one positive-envelope coupling for all dominated signed/Hilbert arrays. Actual infinite free states and fixed C^k physical-scale intervals at one fixed cold temperature; strong-S' compactness argument in review section 8.",
+      "main_identity": {
+        "path": "work/thermal-field-coupling-batch-13.md",
+        "bytes": 19822,
+        "lf": 467,
+        "sha256": "1386ffe0e9e19a02b5e018dc2af75d3c7ae27e9e5f8e11647481477ac8a4a72a",
+        "git_blob_sha": "f355d342c98cf81cd481a8d84c6db499204099ab"
+      },
+      "review_identity": {
+        "path": "msg/review-thermal-field-coupling-batch-13.md",
+        "bytes": 16751,
+        "lf": 212,
+        "sha256": "854b0c8c961df2a4f15e4d6ee32aa3416af022b9e0cc7aab22d00cfa1d5d0eb2",
+        "git_blob_sha": "c82724d04a1674922cd8037583f5d720df3af6c0"
+      },
+      "decision": "PASS"
+    },
+    {
+      "code": "RL",
+      "file": "work/covariance-relative-length-batch-13.md",
+      "review": "msg/review-covariance-relative-length-batch-13.md",
+      "authors": [
+        "audit_scale"
+      ],
+      "reviewer": "audit_base",
+      "acceptance": "msg/relative-length-attempt-batch-13.md",
+      "scope": "Fixed positive Gaussian noise and finite original joint source list. Covariance convergence plus finite relative square-root information length suffices. Neither input is proved for the original critical model; J=0 examples calibrate only the general criterion.",
+      "main_identity": {
+        "path": "work/covariance-relative-length-batch-13.md",
+        "bytes": 22574,
+        "lf": 606,
+        "sha256": "30ec3d106503991bbcaf2917074d95a56ef75071096ad9589a0d471b75a6f90b",
+        "git_blob_sha": "ea22f36bf9faa7d93c2a8ca4a12c7d1dc41b978e"
+      },
+      "review_identity": {
+        "path": "msg/review-covariance-relative-length-batch-13.md",
+        "bytes": 13752,
+        "lf": 303,
+        "sha256": "dfbd6e4a26b3e3e3b2e28fe893ef35b0ebd95ff640ab039335215599065e9fc1",
+        "git_blob_sha": "4f835c2bd55d2169f8b2316cb22e637ff382d9aa"
+      },
+      "decision": "PASS"
+    },
+    {
+      "code": "CR",
+      "file": "work/cooling-relative-information-batch-13.md",
+      "review": "msg/review-cooling-relative-information-batch-13.md",
+      "authors": [
+        "root / Lacia: Gaussian score-stability lemma and length composition",
+        "audit_base and root: CR23a–CR23d spectral corollary"
+      ],
+      "reviewer": "audit_geometry",
+      "acceptance": "msg/root-attempt-batch-13.md",
+      "coauthor_acceptance": "msg/cooling-attempt-batch-13.md",
+      "scope": "Joint field-and-velocity coupling controls actual Gaussian-smoothed score. Summable bandwise cooling transfers length and covariance conditions; each band's temperature is fixed and never differentiated. Critical convergence/length remain unpaid. CR23a–d use HC16's positive-part integral, not just its net variance loss.",
+      "main_identity": {
+        "path": "work/cooling-relative-information-batch-13.md",
+        "bytes": 17159,
+        "lf": 447,
+        "sha256": "c1873b6d5ae9973ff4ce3357ff49eab14effecb4d079f4e666c5f0ccdd8e34a7",
+        "git_blob_sha": "023286c49335bc225ff311068c1b3838bd05ae0d"
+      },
+      "review_identity": {
+        "path": "msg/review-cooling-relative-information-batch-13.md",
+        "bytes": 15860,
+        "lf": 270,
+        "sha256": "c5e416f32cfd5c7dcee7ff617d5070bf79552e0754b0e4d0b95a8b514b531daa",
+        "git_blob_sha": "5926f5110976f5426651fe10dd1d389742779eee"
+      },
+      "decision": "PASS"
+    }
+  ],
+  "adopted_remote_sources": [
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md",
+      "git_blob_sha": "a3c6a10b5f751081fe46129fb742319fb6c7ab23",
+      "read_scope": "root complete body; audit_base canonical axis sections and relevant classical/Stieltjes passages; audit_scale beginning through critical-axis construction (1)–(18) for HC review",
+      "adopted_scope": "Canonical density; Stieltjes positivity, lower density and axis-to-bulk comparison. New HC window stops before Euclidean/classical branches.",
+      "read_commit": "f6a7a55ef8675b83486f9123b1b1ed530279616f"
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md",
+      "git_blob_sha": "7db1748327847662e001bc7c4babf0a05b32af74",
+      "read_scope": "root complete body; audit_base finite-record/local-cooling and translation-invariant inverse-response sections; audit_scale (16)–(29), especially (20)–(26)",
+      "adopted_scope": "Actual homogeneous inverse flow, carefully separated from already existing finite-record local cooling.",
+      "read_commit": "f6a7a55ef8675b83486f9123b1b1ed530279616f"
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md",
+      "git_blob_sha": "8adf595f9eb316e9908855e0260afdfddfed08c1",
+      "read_scope": "root, audit_base and designated HC reviewer audit_scale each read complete main; no new certification of all ancestors",
+      "adopted_scope": "Separately adopted ordered all-even Wick increments for HC22–24, repeated physical sites allowed.",
+      "read_commit": "f6a7a55ef8675b83486f9123b1b1ed530279616f"
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md",
+      "git_blob_sha": "cc442e3ceae0cc216ccecf69fcbf31055afdbd11",
+      "read_scope": "audit_scale complete main (1)–(18) during HC review",
+      "adopted_scope": "Historical comparison of positive classical-residue branch only; not premise for new HC1–21 bound or zero-residue widening."
+    }
+  ],
+  "own_prior_sources": [
+    {
+      "path": "work/amplitude-response-batch-10.md",
+      "bytes": 33091,
+      "lf": 907,
+      "sha256": "00d0bfe8c0ef1aba52cc4af6f490cff8a92cc8a1cae094ebf7a8758adcd73d22",
+      "git_blob_sha": "0fbddeee2441f75db2faef9f71f7bf4340b7af1e",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "15b983207ac571bf6d91a312ae5fc3789bf74dfa",
+      "remote_bytes": 33090,
+      "cache_exact_match": false,
+      "cache_note": "Local recovered copy adds exactly one terminal LF; deleting only that final byte gives the pinned remote Git blob. Content and internal LF positions agree. No source file changed or republished.",
+      "remote_sha256": "5b910235a8cd0ea70b8bd33c7e6f67036c758f6d186e8676e32624d7e06c890e",
+      "read_scope": "selected exact Gaussian normalizer jet/response identities; inherited full source ancestry, not a new full reread"
+    },
+    {
+      "path": "work/joint-dilation-information-batch-12.md",
+      "bytes": 27113,
+      "lf": 725,
+      "sha256": "bd1beb460264f2902426ffe22c7b46d151efd37c017c20e7248f8fa8efb7cc2c",
+      "git_blob_sha": "ba09a4704410d7f13e793eb43c10e1cc8bfe5068",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "ba09a4704410d7f13e793eb43c10e1cc8bfe5068",
+      "remote_bytes": 27113,
+      "cache_exact_match": true,
+      "cache_note": "Exact bytes agree with pinned remote Git blob.",
+      "remote_sha256": "bd1beb460264f2902426ffe22c7b46d151efd37c017c20e7248f8fa8efb7cc2c",
+      "read_scope": "inherited B12 complete reviewed main; B13 fixed-source/velocity, subGaussian and score sections reread at ranges in each review; not all source ancestors re-reviewed"
+    },
+    {
+      "path": "work/periodic-schur-comparison-batch-12.md",
+      "bytes": 27294,
+      "lf": 678,
+      "sha256": "82a1513060b9374780e6e7e041df3096bdc6a3cd234588a002d4ca3198093ac4",
+      "git_blob_sha": "6c43e1bf43842060fc00a41de51a54f71d73c314",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "6c43e1bf43842060fc00a41de51a54f71d73c314",
+      "remote_bytes": 27294,
+      "cache_exact_match": true,
+      "cache_note": "Exact bytes agree with pinned remote Git blob.",
+      "remote_sha256": "82a1513060b9374780e6e7e041df3096bdc6a3cd234588a002d4ca3198093ac4",
+      "read_scope": "selected all-fixed-order critical Gaussian normalizer jet consequence PC38"
+    },
+    {
+      "path": "work/retained-magnetic-experiment-batch-07.md",
+      "bytes": 39596,
+      "lf": 958,
+      "sha256": "1052529fd208e9c6d6db47db3f43a6548c1ba3462f2c8eaea356c19d7b8856d7",
+      "git_blob_sha": "b05c67a344af7a80c9652ae48372fb46f15cba39",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "13ce35617ba1ed6691a960b6913815c464c7ad8a",
+      "remote_bytes": 39595,
+      "cache_exact_match": false,
+      "cache_note": "Local recovered copy adds exactly one terminal LF; deleting only that final byte gives the pinned remote Git blob. Content and internal LF positions agree. No source file changed or republished.",
+      "remote_sha256": "37af5c24abbc5ee1f556bdd8b2fa4d78b582ded9e8e569ff6e369694ebfa08d8",
+      "read_scope": "geometry periodic deduplication: LF1–395 and LF450–610 plus full-text label search; not complete fresh review"
+    },
+    {
+      "path": "work/thermal-spectral-continuity-batch-12.md",
+      "bytes": 13908,
+      "lf": 241,
+      "sha256": "d123f8f620fc9ebfd72b59c5f711b7b6eee968ae943ad89eb264e965bb311b90",
+      "git_blob_sha": "adc2aef96aa3bf00f530c2e50fe1e9aad7793269",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "adc2aef96aa3bf00f530c2e50fe1e9aad7793269",
+      "remote_bytes": 13908,
+      "cache_exact_match": true,
+      "cache_note": "Exact bytes agree with pinned remote Git blob.",
+      "remote_sha256": "d123f8f620fc9ebfd72b59c5f711b7b6eee968ae943ad89eb264e965bb311b90",
+      "read_scope": "complete read by audit_base for prior thermal modulus and scope comparison"
+    },
+    {
+      "path": "work/gaussian-defect-transfer-batch-04.md",
+      "bytes": 23287,
+      "lf": 544,
+      "sha256": "45d82c8ec2c92ff65ac6db4fc052f19cf1ba044ab5b3a2850d0db42de3bd8623",
+      "git_blob_sha": "5d0a3eeea409a101a222bb6254b08b666ecb3308",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "8318e4ef91e6a85cebb87d411d298dacb3ff4c0b",
+      "remote_bytes": 23286,
+      "cache_exact_match": false,
+      "cache_note": "Local recovered copy adds exactly one terminal LF; deleting only that final byte gives the pinned remote Git blob. Content and internal LF positions agree. No source file changed or republished.",
+      "remote_sha256": "9f3c2ecfed76d8f7273e91eb7cea06b952321d1442c5a482c4a2b00581913a8d",
+      "read_scope": "inherited normalized strong-S' tightness/moment passage, selected relevant field sections; not renewed entire ancestry review"
+    },
+    {
+      "path": "work/scale-source-response-batch-04.md",
+      "bytes": 19488,
+      "lf": 422,
+      "sha256": "864ca0fbd58cdda209bf81e176349ca3704f479e6cf090bc64f0e0713f9d46da",
+      "git_blob_sha": "27b76c5e7c786c5c74107bb58a7311f57ab3340b",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "f0a63a054a9af077cf187d508ca3a325324ad125",
+      "remote_bytes": 19487,
+      "cache_exact_match": false,
+      "cache_note": "Local recovered copy adds exactly one terminal LF; deleting only that final byte gives the pinned remote Git blob. Content and internal LF positions agree. No source file changed or republished.",
+      "remote_sha256": "bcbba13cda71631170a435bce79ed12a43251214bea19d15d11304192fbd44b0",
+      "read_scope": "selected normalization passages; HC rederives the actual scale comparison"
+    },
+    {
+      "path": "ENTRY.md",
+      "bytes": 5817,
+      "lf": 68,
+      "sha256": "af3e58a2b35f307ecec01f6f6e67a53d1b76c56887e33008afce03bad6e59ead",
+      "git_blob_sha": "8fc90fae43f3de86438a22c4a486d22a9ec75141",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+      "remote_bytes": 5816,
+      "cache_exact_match": false,
+      "cache_note": "Local recovered copy adds exactly one terminal LF; deleting only that final byte gives the pinned remote Git blob. Content and internal LF positions agree. No source file changed or republished.",
+      "remote_sha256": "471b2d52640ec38dbb82e64e6c6eefd8a5f4031ec5de36b70b9b58c6d0868b0e",
+      "read_scope": "root complete read; exploration/task authorization"
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2355,
+      "lf": 19,
+      "sha256": "5349cfa88b2310bb93fb0b32c00392e37417da4e02ff6a0f911dda9476bf9b84",
+      "git_blob_sha": "8c12ffd49b3ac54509f51fe92d77f259de6e0d0a",
+      "local_cache_identity": true,
+      "remote_git_blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "remote_bytes": 2354,
+      "cache_exact_match": false,
+      "cache_note": "Local recovered copy adds exactly one terminal LF; deleting only that final byte gives the pinned remote Git blob. Content and internal LF positions agree. No source file changed or republished.",
+      "remote_sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "read_scope": "root complete read; exact original joint target"
+    }
+  ],
+  "peer_audit_records": [
+    {
+      "path": "msg/concurrent-intake-batch-13.md",
+      "bytes": 25963,
+      "lf": 273,
+      "sha256": "230ec7e33d137bf15bd092c075a63556325ea0d0ab3db7ac4d3edf0d9870e018",
+      "git_blob_sha": "5ecff005524c1e1427c7acb1a544c2f775c6a2e5",
+      "use": "Read-only bounded intake, not independent review of every cited peer proof. Exact full/chapter/report ranges remain in the cited record."
+    },
+    {
+      "path": "msg/read-only-audit-base-batch-13.md",
+      "bytes": 7196,
+      "lf": 112,
+      "sha256": "0f25f8fda6865fa1d3cf206f4ec98aef4478f8a731d113c2f896a102da8d9dda",
+      "git_blob_sha": "3f8159ca4ce535558cdb49dfab4d29698f3402a6",
+      "use": "Read-only bounded intake, not independent review of every cited peer proof. Exact full/chapter/report ranges remain in the cited record."
+    },
+    {
+      "path": "msg/read-only-audit-geometry-batch-13.md",
+      "bytes": 11500,
+      "lf": 108,
+      "sha256": "456a6d70c72ef00ddb412d9528959508e3721031fce0560c2b9f140d03ff32e8",
+      "git_blob_sha": "19569f1e5bd2030f1ce396600ed07f8da92b81c3",
+      "use": "Read-only bounded intake, not independent review of every cited peer proof. Exact full/chapter/report ranges remain in the cited record."
+    },
+    {
+      "path": "msg/read-only-audit-scale-batch-13.md",
+      "bytes": 12948,
+      "lf": 240,
+      "sha256": "f26e8d7adb7a3231cd271c3bb918407d3c38e7007229ecffd9068115f3dae712",
+      "git_blob_sha": "895cfec151fbf05e63dcffc27d6aad903dc5dcf8",
+      "use": "Read-only bounded intake, not independent review of every cited peer proof. Exact full/chapter/report ranges remain in the cited record."
+    }
+  ],
+  "peer10_root_reads": [
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-12.md",
+      "git_blob_sha": "fca7aa8bb43df843e5cd4477825092c993497908",
+      "read_scope": "complete report, 356 LF, read by root and subsequently audit_base",
+      "use": "report-only current-intake scope; no new proof premise"
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-stress-response.md",
+      "git_blob_sha": "541a45753ca72db4e239b3e4250cdd1427b57f18",
+      "read_scope": "fetched 801 LF but not completely read",
+      "use": "not adopted"
+    },
+    {
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-transfer-response.md",
+      "git_blob_sha": "b52e925e3718722b8a1c44ae222972a261cca463",
+      "read_scope": "fetched 474 LF but not completely read",
+      "use": "not adopted"
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "url": "https://doi.org/10.1103/PhysRevD.38.2009",
+      "authors": "R. G. Edwards and A. D. Sokal",
+      "read_scope": "Publisher abstract only; PDF open failed, no PDF reading claimed",
+      "use": "Historical attribution of FK/Ising cluster-color coupling; no new weighted-coupling theorem borrowed"
+    },
+    {
+      "url": "https://arxiv.org/html/2506.10765v1",
+      "authors": "Hansen, Jiang and Klausen",
+      "read_scope": "Introduction through Theorem 1.1 and its complete proof; exact p=1-exp(-2J) and independent fair cluster colors",
+      "use": "Primary verification of elementary FK/Ising representation; TC proves the weighted coarse-color coupling directly, no other theorem adopted"
+    }
+  ],
+  "acceptance_and_failures": [
+    {
+      "path": "msg/coauthor-check-batch-13.md",
+      "bytes": 6953,
+      "lf": 113,
+      "sha256": "86e9a428b32f338783cf2c9d412eab24b841e6776ceab69e37ea1cc5d27ba602",
+      "git_blob_sha": "486c795dbffab8fdf06ffd7b5d54ed708d5423b0"
+    },
+    {
+      "path": "msg/cooling-attempt-batch-13.md",
+      "bytes": 10139,
+      "lf": 193,
+      "sha256": "ad5e468e08ef96aa24af554bc72d294ab97e6ef998f7136f2d8c23607a564619",
+      "git_blob_sha": "84fe42438a2cedbac0640736f4731cec5fbab7bb"
+    },
+    {
+      "path": "msg/periodic-attempt-batch-13.md",
+      "bytes": 6946,
+      "lf": 113,
+      "sha256": "a3b69b271e927b5624990f071a4f5343503daebb5d785f72451f04ad93100df6",
+      "git_blob_sha": "b5084dbd6d83430b3daaca5488c0d0d387b9fb68"
+    },
+    {
+      "path": "msg/relative-length-attempt-batch-13.md",
+      "bytes": 8458,
+      "lf": 178,
+      "sha256": "ec2ea4c48d4cd67194cf8e09bce22bc2439ed5f77567333f80f4e195b76dea5d",
+      "git_blob_sha": "7a3382ce85ea2eb1dcde6b1edcab678206186f99"
+    },
+    {
+      "path": "msg/root-attempt-batch-13.md",
+      "bytes": 9111,
+      "lf": 169,
+      "sha256": "66bdcca8567c8b8a674f5aecdcb78f0bd45a8278fdcbb630da11a847a37b7b3f",
+      "git_blob_sha": "edd1dc6e8c1a48f2e4d54e6413f6c81310c42944"
+    }
+  ],
+  "report_identity": {
+    "path": "output/batch-13.md",
+    "bytes": 19877,
+    "lf": 368,
+    "sha256": "19ae940c6304aadacc1308f29ba1d7c40adb951c65ff480527080ede4073428e",
+    "git_blob_sha": "643f1bbc0edfbc6ed9ff8ea13f6c943628721719"
+  },
+  "report_review": {
+    "path": "msg/review-batch-13-report.md",
+    "role": "Complete report consistency check by audit_scale; not an extra mathematical independent vote. Identity and author receipt recorded after completion."
+  },
+  "recorded_limitations": [
+    "Temperature interpolation never identified with physical dilation",
+    "No pointwise Fourier temperature monotonicity or signed covariance Loewner order",
+    "Vanishing h*chi does not automatically pay the summable information schedule",
+    "No new non-Gaussian witness from the length criterion",
+    "No uniform approaching-critical constants obtained from fixed-subcritical clustering",
+    "One actual trace/conditional magnetic experiment does not supply iterated RG contraction",
+    "The original pure-power amplitude and full OS/Moebius obligations remain open"
+  ],
+  "verification": {
+    "new_mathematical_program_runs": 0,
+    "old_checker_reruns": 0,
+    "proof_method": "analytic derivations and complete designated nonauthor reviews",
+    "metadata_only": "UTF-8/LF/SHA256/Git-blob checks; own-path link resolution; guarded remote publication with immutable full-content readback",
+    "no_other_unit_mutations": true,
+    "no_forum_or_person_directed_messages": true
+  },
+  "tool_scope_notes": [
+    "Combined HC review output truncated; root reread entire HC review alone before claiming full read.",
+    "Peer10 HS/FT fetched without full reading; not new premises.",
+    "Initial GitHub compare capped at 300 files despite too_large null.",
+    "Selected old local own-source caches add one terminal LF; exact remote identities proved by trimming only that byte for hash calculation without changing files.",
+    "The partial local Git history is not remote ancestry; missing local files never become remote deletions."
+  ],
+  "publication_boundary": "The initial source snapshot stays fixed. Later main movements and postfreeze intake are recorded separately in publication-batch-13.json. No unfetched future head or unpublished candidate is called published."
+}
