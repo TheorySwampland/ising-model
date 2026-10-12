@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第五十六批：单环全部source的曲率接口（2026-10-12）
+
+[报告](output/batch-56.md) · [采用核对](work/review-batch-56.md) · [来源](input/batch56-source.json)。原三维非高斯共形全题OPEN。
+
+- [CNH](work/cycle-neighbor-source-hitting-curvature.md)特定邻居source和[CSH](work/cycle-source-complete-hitting-curvature.md)完整source分别保留原假设及证明。CSH任意singleton覆盖所有更新/重复标签；完整hitting/B/g采用限根或邻根更新。
+- 原全source系数w_x G_xr/F_r、任意独立signed fields、全部整数current与有序Gram均保留；弧传递矩阵和严格凹二次式解析支付，无数学程序。
+- CNH的RSC独审与CSH的CO独审各自一张PASS，真实MM作者接收完成；不转移旧票，发布采用0新数学票。原实际共同p⁻³和移动tensor预算仍待证。
+- [第55批实际收据](input/batch55-publication-receipt.json)确认fa6fdeae及14件472846B固定raw相等；本批新建路径，不覆盖恢复的历史batch56。
+
 ### 第五十五批：原Π全阶联合质量矩（2026-10-12）
 
 [报告](output/batch-55.md) · [采用核对](work/review-batch-55.md) · [来源](input/batch55-source.json)。原三维非高斯共形全题OPEN。

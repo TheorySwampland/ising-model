@@ -1,0 +1,276 @@
+{
+  "candidate": "CSH-author-v1",
+  "unit": "Ising 3.3.5",
+  "author": "/root/advance_matrix_marks",
+  "written_at_UTC": "2026-10-12 14:25:36 UTC",
+  "status": "Complete hand-analytic author candidate, awaiting its own full independent mathematical review and adoption.",
+  "complete_independent_review_votes": 0,
+  "adoption_votes": 0,
+  "main": {
+    "path": "matrix_mark_research/source_completion_followup/cycle-source-complete-hitting-curvature.md",
+    "bytes": 21782,
+    "LF": 434,
+    "sha256": "0d580d928caec72070e18754779fb012a2cd6267bed85dca709d6b2099eea461",
+    "git_blob": "af895103d9d38f4ce08a618cce2ac516ebf38107"
+  },
+  "main_actual_final_readback": {
+    "ranges_inclusive": [
+      [
+        1,
+        434
+      ]
+    ],
+    "full_current_body_read": true,
+    "truncated": false,
+    "timing": "After the final root-update distinction, explicit raw full-source zero-channel formula, and full mean/current definition clarifications. No later body edit before this source ledger."
+  },
+  "proof_class": "Finite-volume exact analytic proof for arbitrary cycle size, positive couplings and finite independent signed fields. No mathematical program, finite coefficient table or numerical scan.",
+  "precise_scope": {
+    "graph": "Any finite simple single cycle with at least three vertices and arbitrary finite strictly positive ferromagnetic couplings.",
+    "fields": "Every coordinate is an arbitrary finite real field; no common-field slice or same-sign assumption.",
+    "theorem_A": "All singleton hit(j) marks, every original source x and root r, every update i; all coincident labels including repeated source x=r are included.",
+    "theorem_B": "When update i is adjacent to root r, all nonempty set-hitting marks and their nonnegative coverage cone, for every original source x.",
+    "original_full_source": "Exactly Q_r=sum_x [w_x G_xr/F_r] Q_xr with the original nonnegative w, F=Gw and F_r>0. Repeated source included, q/w not recalibrated.",
+    "matrices": "Original fixed B entries and fully ordered fixed-D g for adjacent-to-root updates; singleton diagonal B entries for all updates. Root update i=r is the direct contained-update case.",
+    "strictness": "Strict for singleton and nonempty hitting marks at positive finite couplings and finite fields; no uniform positive lower bound over all fields.",
+    "zero_coupling_extension": "Nonnegativity only: individual channels require limiting G_xr>0; original full-source raw sum requires limiting F_r>0 and does not divide zero channels.",
+    "nonadjacent_limit": "For i distinct from and not adjacent to r, no arbitrary hitting-set/off-diagonal B/full-g theorem is claimed."
+  },
+  "proof_steps": [
+    "CSH6-CSH10: normalized arc matrices, det M=4O, original-current H+V expansion, and signed-field bound F>=O^2/E+E.",
+    "CSH11-CSH13: all original ordered source/vacuum parity choices, positive-even union occupation, all-current full-cycle mass, and repeated-source mass.",
+    "CSH14-CSH16: forced source/root/singleton fields leave the numerator only; all original denominators retained; strict quadratic Q(lambda)=beta lambda-alpha lambda^2-gamma with alpha>=W(V minus i)/4>0.",
+    "CSH17-CSH18: exact 2^(-|S|) conditional partition, positive-determinant path transmission, and strict interior positioning of the original cavity ratio between same-sign endpoint ratios.",
+    "CSH19-CSH20: exact endpoint Q(lambda_pm)=lambda_pm * (L0 - 2*kappa*O), followed by the strict concave interpolation remainder.",
+    "CSH21-CSH24: three distinct forced points; original arc numerator and one exact square plus two strictly positive endpoint payments.",
+    "CSH25-CSH29: separately derive j equal to a source endpoint, repeated source x=r with j different, and x=j=r; no zero-length-arc substitution.",
+    "CSH30-CSH31: adjacent-root update gives nested avoiding-i prefixes; hit(P)-hit(j) is nonnegative and supported on contained-update components; retain exact original full-w weights.",
+    "CSH32-CSH33: original zero-field deletion matrices, every ordered Gram entry, constants, roots and repeats retained; zero channels handled by the raw weighted formula."
+  ],
+  "read_inputs": [
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/marked-current-coordinate-concavity.md",
+      "bytes": 34611,
+      "LF": 629,
+      "sha256": "10f92a7c18e0d88577fe187853f7ee8f339df5696cd9fdd7f6d316a39c09240f",
+      "git_blob": "86d0f16336222865464e8bca02c16ef1ad3c6186",
+      "role": "MCC3-MCC9: original normalized Q/R, complete-current covariance identity and posterior-mean coordinate curvature.",
+      "actual_current_ranges_inclusive": [
+        [
+          28,
+          116
+        ]
+      ],
+      "truncated": false,
+      "proof_input": true,
+      "prior_read_disclosure": "All 629 LF actually read earlier in the same continuous author session; this is not a claim of a new complete 629-LF reading."
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/cycle-neighbor-source-hitting-curvature.md",
+      "bytes": 12413,
+      "LF": 214,
+      "sha256": "ea4040e79c311b283949d5e448104cf1bd07f2244258911a31a29248b42bca37",
+      "git_blob": "415a56534dcc984892fbb9717f6f6821d52bfe94",
+      "role": "Older restricted-channel analytic theorem; received as context, not a premise of the new source-complete proof.",
+      "actual_current_ranges_inclusive": [
+        [
+          1,
+          214
+        ]
+      ],
+      "truncated": false,
+      "proof_input": false
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/cycle-neighbor-source-hitting-curvature-source.json",
+      "bytes": 10016,
+      "LF": 197,
+      "sha256": "3cddf4550d40d325d22f9e77b65d823aac0f6393e78cf3d2ebc0935d4feabe74",
+      "git_blob": "187773b098ae325e76ac2de6ac0e58907a4da717",
+      "role": "Older author provenance and original byte bindings; read in full during the preceding author acceptance.",
+      "actual_current_ranges_inclusive": [
+        [
+          1,
+          197
+        ]
+      ],
+      "truncated": false,
+      "proof_input": false
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/cycle-neighbor-source-hitting-curvature-author-freeze.json",
+      "bytes": 8105,
+      "LF": 144,
+      "sha256": "e05e27afabf865c54f3614de29fcd7f64edd5e1ed1c3e2909390d4497e7f8b3e",
+      "git_blob": "d0bc053a035bb76acadf171bfaec2d81903a3a88",
+      "role": "Older historical pending snapshot and binding chain; not rewritten.",
+      "actual_current_ranges_inclusive": [
+        [
+          1,
+          144
+        ]
+      ],
+      "truncated": false,
+      "proof_input": false
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/review-cycle-neighbor-source-hitting-curvature.md",
+      "bytes": 22726,
+      "LF": 293,
+      "sha256": "f8ba6641e00211f4e27d0487af2e660fa4ab619533a8c4d22730d9b7621d4aa9",
+      "git_blob": "d13077f86183bf2d15f1e94db4c973dcdc98d40d",
+      "role": "Final complete CNH non-author review actually received in full; its one mathematics vote does not transfer to CSH.",
+      "actual_current_ranges_inclusive": [
+        [
+          1,
+          293
+        ]
+      ],
+      "truncated": false,
+      "proof_input": false
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/cycle-neighbor-source-hitting-curvature-author-acceptance.md",
+      "bytes": 10408,
+      "LF": 109,
+      "sha256": "4af1745836ff684681bcc6d83a8701f71ea0ce949050f831d010aa98b4c0df8f",
+      "git_blob": "f8cdf0d6b30b5c2fb5b085da6447ee0871eed5d4",
+      "role": "Own final CNH primary-author acceptance, read completely after its last edit.",
+      "actual_current_ranges_inclusive": [
+        [
+          1,
+          109
+        ]
+      ],
+      "truncated": false,
+      "proof_input": false
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/singleton_side/singleton-forced-field-endpoint-reduction.md",
+      "bytes": 18587,
+      "LF": 288,
+      "sha256": "ef940fb30a4a30c1b20d4e32c3a273c6b2b7fb9534287b3165bf1a5eef20f565",
+      "git_blob": "68e0d36e05b4306dacc3a7dbb9c35b8d0f7693e8",
+      "role": "Author-side forced-field viewpoint; general unproved endpoint positivity is not a premise.",
+      "actual_current_ranges_inclusive": [],
+      "truncated": false,
+      "proof_input": false,
+      "prior_actual_ranges_inclusive": [
+        [
+          1,
+          288
+        ]
+      ],
+      "prior_read_in_same_continuous_author_session": true,
+      "new_full_body_read_this_CSH_round": false
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/singleton_side/singleton-forced-field-endpoint-reduction-source.json",
+      "bytes": 4520,
+      "LF": 88,
+      "sha256": "f64d808e6c4308171cfbaad96881a85d12f706067c567f9a3aa3cdac2b570352",
+      "git_blob": "233435d47f625285b8b7bc92246ffcd31e22c7b7",
+      "role": "Prior SFE authorship, scope and reading disclosure; no independent-review status.",
+      "actual_current_ranges_inclusive": [],
+      "truncated": false,
+      "proof_input": false,
+      "prior_actual_ranges_inclusive": [
+        [
+          1,
+          88
+        ]
+      ],
+      "prior_read_in_same_continuous_author_session": true,
+      "new_full_body_read_this_CSH_round": false
+    }
+  ],
+  "historical_context_not_reread": {
+    "path": "matrix_mark_research/general_field_followup/general-field-boundary-hitting-reduction.md",
+    "prior_actual_ranges_inclusive": [
+      [
+        1,
+        196
+      ]
+    ],
+    "current_CSH_body_read": false,
+    "proof_input": false,
+    "identity_bound_by_baseline_CNH_manifest": true
+  },
+  "contribution_disclosure": {
+    "primary_author": "Original arc current sums; normalized path F=H+V lower bound; exact singleton numerator formulas for all source/repeated-label cases; local transfer-ratio endpoint proof; square and positive endpoint payments; original full-source completion.",
+    "singleton_general_field": "Previously read author-side SFE forced-field/half-partition viewpoint suggested the route; all needed cycle formulas and endpoint signs are newly derived here; zero independent-review votes.",
+    "root": "Previously disclosed full ordered fixed-D Gram cone; this-round author-side feedback on adjacent-root prefix comparison, exact w_x G_xr/F_r weights, nonadjacent boundary, and separate repeated-label proofs; zero independent-review votes.",
+    "ancestors": "CNH, THS, MCC, TMC, RP, SFE and BHR receive zero new mathematics/adoption votes; their existing votes are not CSH votes."
+  },
+  "old_object_protection": {
+    "checked_at_UTC": "2026-10-12 14:25:36 UTC",
+    "result": "PASS",
+    "baseline_CNH_manifest": {
+      "path": "matrix_mark_research/general_field_followup/cycle-neighbor-source-hitting-curvature-author-freeze.json",
+      "bytes": 8105,
+      "LF": 144,
+      "sha256": "e05e27afabf865c54f3614de29fcd7f64edd5e1ed1c3e2909390d4497e7f8b3e",
+      "git_blob": "d0bc053a035bb76acadf171bfaec2d81903a3a88"
+    },
+    "chain_checks": {
+      "CNH_source_descriptor_occurrences": 10,
+      "CNH_freeze_descriptor_occurrences": 11,
+      "THS_manifest_descriptor_occurrences": 19,
+      "total_original_descriptor_occurrences": 40,
+      "unique_files_in_those_descriptors": 29
+    },
+    "additional_protected_objects": [
+      {
+        "path": "ising-model/AGENTS.md",
+        "bytes": 818,
+        "LF": 31,
+        "sha256": "146f5a47e93f9dd0211e0f20a4b670cbebf694ac12c00a6583cb0f1156fcb333",
+        "git_blob": "2307fb700e652810a5d9f9ca85c3753a826bf24f"
+      },
+      {
+        "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+        "bytes": 2305,
+        "LF": 20,
+        "sha256": "8c3ee8807f1bc07ca1e65bb12d6164369ae87946d41243e0ae56a62e9630cd2f",
+        "git_blob": "6ea591be991a23159781de1a2ecdda2912ed3514"
+      },
+      {
+        "path": "matrix_mark_research/general_field_followup/review-cycle-neighbor-source-hitting-curvature.md",
+        "bytes": 22726,
+        "LF": 293,
+        "sha256": "f8ba6641e00211f4e27d0487af2e660fa4ab619533a8c4d22730d9b7621d4aa9",
+        "git_blob": "d13077f86183bf2d15f1e94db4c973dcdc98d40d"
+      },
+      {
+        "path": "matrix_mark_research/general_field_followup/cycle-neighbor-source-hitting-curvature-author-acceptance.md",
+        "bytes": 10408,
+        "LF": 109,
+        "sha256": "4af1745836ff684681bcc6d83a8701f71ea0ce949050f831d010aa98b4c0df8f",
+        "git_blob": "f8cdf0d6b30b5c2fb5b085da6447ee0871eed5d4"
+      }
+    ],
+    "total_unique_old_files": 34,
+    "recipe": "Check all source/freeze descriptors from the baseline CNH source+freeze, all 19 THS manifest records, baseline CNH freeze self, and these four additional objects by bytes/LF/SHA256/Git blob; duplicate bindings must agree.",
+    "canonical_cache_note": "AGENTS.md and input/problem.md are existing one-extra-terminal-LF caches; removing one final LF in memory reproduces the canonical Git blobs already checked. No cache bytes changed.",
+    "no_new_body_read_claim_from_identity_checks": true
+  },
+  "not_claimed": [
+    "No general set-hitting theorem when i is distinct from and not adjacent to r.",
+    "No general theta endpoint-OR or general-graph B/g theorem.",
+    "No all-increasing-mark theorem, mark-product closure or global fixed-mark domination D.",
+    "No original same-output actual integral; R_C^2 R_D^2, N_CD and p_t^3 denominator remain unpaid.",
+    "No new operator cap, inverse-Gram estimate, moving covariance/fourth tensor upper or infinite-volume/scaling passage.",
+    "No external literature-priority claim."
+  ],
+  "verification": "Primary-author analytic reconstruction and complete final manuscript readback. Every Python invocation was uv run and did only identity/provenance work; no mathematical execution or new finite enumeration.",
+  "external_web_or_papers_read": [],
+  "workspace_boundary": {
+    "new_research_files_only": "/workspace/scratch/d781838df207/matrix_mark_research/source_completion_followup",
+    "existing_frozen_or_other_unit_files_modified": false,
+    "AGENTS2_read": false,
+    "GitHub_or_remote_write": false,
+    "new_agent_spawned": false,
+    "Python_runner": "uv run only"
+  },
+  "original_goal": "Original critical three-dimensional non-Gaussian conformal full scaling-limit problem remains OPEN."
+}

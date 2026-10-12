@@ -1,5 +1,13 @@
 # Input
 
+## 第五十六批来源：CNH与CSH独立接收后采用（2026-10-12）
+
+[batch56-source.json](batch56-source.json)逐件绑定CNH五件和CSH七件的原件、精确副本、完整独审及真实作者接收。CNH/RSC与CSH/CO各自一票；root/MM作者侧及[发布采用核对](../work/review-batch-56.md)0新数学票，历史pending不回写。
+
+任意source singleton与邻根hitting/B/g分列，保留原完整source系数、重复x=r、根行列、有序观察对、同根固定D和原rates。非邻根全命中、一般图、actual共同p⁻³及移动张量仍OPEN，不用其他待证候选支付。
+
+[第55批实际收据](batch55-publication-receipt.json)形成于fa6fdeae成功更新及14件472846B固定raw全部相等之后。本批集合16新+3导航=19，956/19/975变为972 blobs/19目录/991项，953旧非导航blob及其他13unit、根/共享项原样继承，执行时取最新main。
+
 ## 第五十五批来源：原Gram联合矩PG的采用（2026-10-12）
 
 [batch55-source.json](batch55-source.json)绑定PG七件正文/source/freeze、完整非作者独审及证据、真实作者接收及证据，均保持原字节。[采用核对](../work/review-batch-55.md)计0新数学票；MM的完整PG独审为1票，root/CO作者0票，旧AM59/RP/GM/HM票不移入。

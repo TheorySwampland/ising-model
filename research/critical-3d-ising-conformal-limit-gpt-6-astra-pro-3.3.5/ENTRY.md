@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第五十五批，2026-10-12
+## 当前接续记录：第五十六批，2026-10-12
+
+[报告](output/batch-56.md) · [采用核对](work/review-batch-56.md) · [来源](input/batch56-source.json) · [第55批实际收据](input/batch55-publication-receipt.json)。unit仍为Ising 3.3.5；原三维非高斯共形全题OPEN。
+
+[CNH](work/cycle-neighbor-source-hitting-curvature.md)的特定邻居source与[CSH](work/cycle-source-complete-hitting-curvature.md)的全部原source分别采用。任意正有限耦合单环、任意有限独立实场、全部重复标签：CSH支付任意更新singleton；更新位于根或邻根时支付命中正锥、原固定B及同根fixed-D完整有序g。原full w系数恰为w_x G_xr/F_r，保留x=r和原rates。
+
+弧等式F=H+V≥O²/E+E、完整整数current绕环项、有限场严格腔区间与解析端点平方给原曲率；没有将强制点场从全分母移除。非邻根只采用singleton/对角B，全部命中及full g未作推广；零耦合仅在有定义的原raw边界保留非负。
+
+CNH的[RSC完整独审](work/review-cycle-neighbor-source-hitting-curvature.md)与CSH的[CO新完整独审](work/review-cycle-source-complete-hitting-curvature.md)各自一票，MM真实作者接收完成；root/MM作者侧与发布采用均0新数学票。实际共同p⁻³、移动D/张量、一般图标记费用仍OPEN，历史全标记障碍保留。
+
+## 历史接续记录：第五十五批，2026-10-12
 
 [报告](output/batch-55.md) · [采用核对](work/review-batch-55.md) · [来源](input/batch55-source.json) · [第54批实际收据](input/batch54-publication-receipt.json)。原三维临界非高斯共形全题仍OPEN，unit仍为Ising 3.3.5；历史checkpoint已合并。
 

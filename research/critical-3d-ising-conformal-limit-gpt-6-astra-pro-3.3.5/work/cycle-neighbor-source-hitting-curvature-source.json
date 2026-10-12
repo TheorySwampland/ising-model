@@ -1,0 +1,197 @@
+{
+  "candidate": "CNH-author-v1",
+  "unit": "Ising 3.3.5",
+  "author": "/root/advance_matrix_marks",
+  "written_at_UTC": "2026-10-12 13:37:23 UTC",
+  "status": "Complete analytic author candidate; its own full independent mathematical review and adoption remain pending.",
+  "complete_independent_review_votes": 0,
+  "adoption_votes": 0,
+  "main": {
+    "path": "matrix_mark_research/general_field_followup/cycle-neighbor-source-hitting-curvature.md",
+    "bytes": 12413,
+    "LF": 214,
+    "sha256": "ea4040e79c311b283949d5e448104cf1bd07f2244258911a31a29248b42bca37",
+    "git_blob": "415a56534dcc984892fbb9717f6f6821d52bfe94"
+  },
+  "main_actual_readback": {
+    "ranges_inclusive": [
+      [
+        1,
+        214
+      ]
+    ],
+    "full_current_body_read": true,
+    "truncated": false,
+    "timing": "After the endpoint-switching wording was clarified; no subsequent manuscript edit."
+  },
+  "proof_class": "Finite-volume hand-analytic theorem for all finite independent signed fields on arbitrary positive-coupling single cycles, in one explicitly restricted original source channel. No finite table or floating-point proof.",
+  "precise_scope": {
+    "graph": "Simple cycle r=v0,v1,...,vL=b,i,r, L>=1, arbitrary finite strictly positive edge couplings.",
+    "channel": "Original source-plus-vacuum channel Q_br, with root r and source b the two neighbors of updated vertex i.",
+    "marks": "Every nonempty set-hitting mark, hence every nonnegative coverage combination, followed by original fixed B entries and fully ordered fixed-D Gram.",
+    "fields": "Every coordinate of h is an arbitrary finite real number.",
+    "strictness": "Strict for nonempty hitting marks at strictly positive couplings and finite fields; no uniform positive lower bound over all fields.",
+    "zero_coupling_extension": "Only nonnegativity, by continuity, for limiting channels with G_br>0."
+  },
+  "proof_steps": [
+    "CNH5: i-avoiding complete source-root component is uniquely C0=V minus {i}, because it must connect both ends of the complementary path.",
+    "CNH6: original source current odd and original vacuum current even on every path edge, giving W0=product sinh(J)cosh(J).",
+    "CNH7-CNH10: retain both half-partition factors, original G_br Z(h)^2 denominator, and exact hyperbolic curvature identity.",
+    "CNH8: B/A is a positive-weight average of exp(2[u sigma_r+v sigma_b]); finite fields give strict |eta|<u+v.",
+    "CNH11: zero-field global spin-flip gives Z_D(h)>=Z_D(0), hence a lower bound only for the positive-component numerator.",
+    "CNH12: zero-field current-color switching recovers Z(0)^2 G_bj G_rj with the original law and all normalizations.",
+    "CNH13-CNH15: single-cycle high-temperature formula yields an explicit nonnegative square Delta_j and proves all-field singleton positivity.",
+    "CNH4 and Section 5: any nonempty hitting set contains a paid singleton or equals {i}; the difference only contributes through components containing i.",
+    "CNH16-CNH17: the original zero-field deleted-tree formula and fully ordered fixed-D Gram positive cone transfer the sign."
+  ],
+  "read_inputs": [
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/marked-current-coordinate-concavity.md",
+      "bytes": 34611,
+      "LF": 629,
+      "sha256": "10f92a7c18e0d88577fe187853f7ee8f339df5696cd9fdd7f6d316a39c09240f",
+      "git_blob": "86d0f16336222865464e8bca02c16ef1ad3c6186",
+      "role": "Original finite Q/R, zero-extended deletion means and exact coordinate-curvature interface, MCC3-MCC9.",
+      "actual_this_followup_ranges_inclusive": [
+        [
+          28,
+          116
+        ]
+      ],
+      "preceding_search": "rg keyword hits in the same file were inspected.",
+      "prior_read_disclosure": "The same continuous author session previously read all 629 LF; that older reading is separately recorded in THS source. This entry does not claim a fresh full 629-LF reading.",
+      "proof_input": true
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/singleton_side/singleton-forced-field-endpoint-reduction.md",
+      "bytes": 18587,
+      "LF": 288,
+      "sha256": "ef940fb30a4a30c1b20d4e32c3a273c6b2b7fb9534287b3165bf1a5eef20f565",
+      "git_blob": "68e0d36e05b4306dacc3a7dbb9c35b8d0f7693e8",
+      "role": "Author-side analytic inspiration for the forced-field/half-partition viewpoint; CNH derives its needed special formulas and bounds in full.",
+      "actual_this_followup_ranges_inclusive": [
+        [
+          1,
+          288
+        ]
+      ],
+      "truncated": false,
+      "proof_input": false,
+      "unproved_claim_not_used": "No invocation of general SFE endpoint positivity, which remains open."
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/singleton_side/singleton-forced-field-endpoint-reduction-source.json",
+      "bytes": 4520,
+      "LF": 88,
+      "sha256": "f64d808e6c4308171cfbaad96881a85d12f706067c567f9a3aa3cdac2b570352",
+      "git_blob": "233435d47f625285b8b7bc92246ffcd31e22c7b7",
+      "role": "Actual SFE authorship, scope, reading and zero-review status received in full.",
+      "actual_this_followup_ranges_inclusive": [
+        [
+          1,
+          88
+        ]
+      ],
+      "truncated": false,
+      "proof_input": false
+    },
+    {
+      "path": "matrix_mark_research/general_field_followup/general-field-boundary-hitting-reduction.md",
+      "bytes": 12346,
+      "LF": 196,
+      "sha256": "4c969bab8334370c6f84fbdab3a660d0ed7ca1cfaa734799927f7e3071da9245",
+      "git_blob": "424d1d078c6feedc5dea0a7c59f3baf3e0c7ff85",
+      "role": "Separate author-side boundary reduction readback; not a premise needed by the CNH single-cycle proof.",
+      "actual_this_followup_ranges_inclusive": [
+        [
+          1,
+          196
+        ]
+      ],
+      "truncated": false,
+      "proof_input": false
+    }
+  ],
+  "other_frozen_body_reread_this_followup": {
+    "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature.md",
+    "ranges_inclusive": [
+      [
+        150,
+        260
+      ]
+    ],
+    "truncated": false,
+    "use": "Context only; the 333-table uniform-field positivity is not used to prove a general-field claim here."
+  },
+  "contribution_disclosure": {
+    "this_author": "Unique negative-component geometry; zero-field singleton switching payment; explicit single-cycle square margin; all-field hitting and the restricted original B/g-channel theorem.",
+    "singleton_general_field": "Author-side SFE viewpoint prompted examination of the local update ratio; source manuscript and ledger actually read, but no independent-review vote.",
+    "root": "Previously disclosed full ordered fixed-D original Gram positive-cone contribution inherited with q_j q_k, constants, roots and repeated labels retained. Zero extra independent-review votes.",
+    "ancestors": "No new review or adoption votes for THS, MCC, TMC, RP, SFE or BHR."
+  },
+  "not_claimed": [
+    "Other source channels, including repeated-source x=r, on a general cycle.",
+    "Arbitrary original full-source w mixture.",
+    "General theta endpoint-OR positivity or a general-graph B/g theorem.",
+    "All increasing-mark curvature, or closure under mark products.",
+    "Global fixed-mark domination D.",
+    "Original same-output actual average with R_C^2 R_D^2, N_CD and p_t^3 denominator.",
+    "New operator cap, inverse-Gram payment, moving covariance/fourth tensor upper, or infinite-volume passage.",
+    "Literature priority or external-paper claims."
+  ],
+  "old_object_protection": {
+    "checked_at_UTC": "2026-10-12 13:37:23 UTC",
+    "result": "PASS",
+    "original_manifest": {
+      "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature-author-freeze.json",
+      "bytes": 11217,
+      "LF": 239,
+      "sha256": "82d5bd226bd075790a1ab96d29559a105bba31181ea1e851505a377f30bdf323",
+      "git_blob": "1411362bac3181638bf9436cfa7d875b73fd16ed"
+    },
+    "original_manifest_entries_checked": 19,
+    "later_THS_objects_checked": [
+      {
+        "path": "matrix_mark_research/theta-uniform-slice-hitting-curvature-author-acceptance.md",
+        "bytes": 9989,
+        "LF": 92,
+        "sha256": "c80292ec698a02ec78138bdaa821945ae697a648bd293c47509f701a00635f88",
+        "git_blob": "17a675469607d5f711dcd1b7d6e6f21b68bb0599"
+      },
+      {
+        "path": "matrix_mark_research/review-theta-uniform-slice-hitting-curvature.md",
+        "bytes": 20163,
+        "LF": 212,
+        "sha256": "7a1e41bf4bfbbb818a7ef6691fae6ae1bed7e5f14a675aba5f570718ca0417cb",
+        "git_blob": "60ac8a9d650cc61ec07c7ab7b461d214bb3adb3f"
+      },
+      {
+        "path": "matrix_mark_research/independent_review/ths_exact_review_results.json",
+        "bytes": 10866,
+        "LF": 323,
+        "sha256": "15cfa8515b3033f5417ed8b35c95952e49981574a11b6977464a8853df38994b",
+        "git_blob": "e7e5e4e4075c14f445f4c39147312acea6fcb5f3"
+      },
+      {
+        "path": "matrix_mark_research/independent_review/run_ths_review.py",
+        "bytes": 9081,
+        "LF": 187,
+        "sha256": "b2ae7a19b04becd04ea5587f47ba27350e022775886e3d2c99a3005675802e03",
+        "git_blob": "1872f758fb7079f8c14a55460639f809a075eafa"
+      }
+    ],
+    "all_bytes_unchanged": true,
+    "body_reading_caution": "Identity checks are not new full-body reading claims."
+  },
+  "verification": "Author analytic derivation and full manuscript readback only; no additional mathematical program, finite table or scan. Identity/provenance operations use uv run.",
+  "external_web_or_papers_read": [],
+  "workspace_boundary": {
+    "new_math_files_only": "/workspace/scratch/d781838df207/matrix_mark_research/general_field_followup",
+    "THS_or_other_old_files_modified": false,
+    "AGENTS2_read": false,
+    "other_units_touched": false,
+    "GitHub_or_remote_write": false,
+    "Python_runner": "uv run only"
+  },
+  "original_goal": "Original three-dimensional non-Gaussian conformal full scaling-limit question remains OPEN."
+}
