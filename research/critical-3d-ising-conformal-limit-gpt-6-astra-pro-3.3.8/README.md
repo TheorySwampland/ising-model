@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 41 已发布于 [2b41e03e](https://github.com/ACACIA0047/ising-model/commit/2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc)。[发布核对](msg/publication-batch-41.json)保存实际父提交 43685e6b、7 个文件共 182,987 字节的全部不可变正文和 Git blob 回读、精确父差，以及根目录和 research 的全部外部条目及十三个其他 unit 子树不变。B40 后两个并发提交的 43 个外部路径全部保留；树、提交和 expected-parent 非强制 ref 更新各一次，20:07:30 UTC 完成核验。没有新插件访问错误、缓存清理或认证变更。
+
 批次 40 已发布于 [42716259](https://github.com/ACACIA0047/ising-model/commit/4271625947f2e8aca103bbbc38ebed1f80bface7)。[发布核对](msg/publication-batch-40.json)保存实际父提交 39dfc663、7 个文件共 189,903 字节的全部不可变正文和 Git blob 回读、精确父差，以及根目录和 research 的全部外部条目及十三个其他 unit 子树不变。B39 后两个并发提交的 52 个外部路径全部保留；树、提交和 expected-parent 非强制 ref 更新各一次，20:00:14 UTC 完成核验。没有新插件访问错误、缓存清理或认证变更。
 
 批次 39 已发布于 [bf341866](https://github.com/ACACIA0047/ising-model/commit/bf34186611504c9fef7cb4314d176889d339b5f3)。[发布核对](msg/publication-batch-39.json)保存实际父提交 3eb3d585、8 个文件共 261,035 字节的全部不可变正文和 Git blob 回读、精确父差，以及根目录和 research 的全部外部条目及十三个其他 unit 子树不变。距 B38 的 49 个并发提交已保留；compare 达到 300 条上限，完整外部路径数未知。首次候选在写 ref 前观察到正常并发前移，按新实际父重建后唯一一次 expected-parent 非强制更新成功；未引用的首个候选、两次树/提交创建均如实记录。没有缓存清理或认证变更。
@@ -56,7 +58,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十一批证明，最小奇簇匹配期望相对原方差的一致塌缩覆盖原立方格所有 canonical free spanning 子图及所有有限偶标记集合；取的是每个预先固定 H、A 的 fresh FK 期望的确定上确界。条件为非负可求和源的 \(F_*^2/V\to0\) 与 \(w_*W/V\to0\)，原 Gaussian 在全实 N 上由场界和 \(\Gamma_N\to\infty\) 支付，无需历史位置、寿命或命中估计。证明用 singleton 奇簇与大奇簇配对，再以小簇顶点数乘最大源系数支付全部匹配；实际 vacuum 应用严格限于有限 K，包含原 proper 历史的全部零查询与空对角。任意标记位置也无法恢复正的最小匹配均值，但这不是实际 \(R_K\) 或 \(L_K\) 的消失上界；完整非高斯共形场问题仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十二批建立保留实际 retained-edge 路径几何的奇偶修复证书：对可行有限标签，在 fresh 删图配置上最小化所有有限边界修复的完整源平方增量；其成本包括中间无标记簇，并受每个合法 ordered completion 的实际增量支配。保留原 vacuum 边际与归一化后有 \(\mathcal M_K\le\mathcal P_K\le R_K\le L_K\le V_E\)，森林上 \(\mathcal P_K=R_K\)。最近邻长环使 \(\mathcal M_K/R_K=t^{L-1}\) 指数趋零，但该例的真实响应也趋零。原 proper 历史与标签前选定的 far 源包络均保持原法，实际 q-weighted 预算保证可积性；正的原临界宏观 repair 均值仍未证明，完整非高斯共形场问题仍开放。
+
+第四十二批保存 [GR 主稿](work/geometric-parity-repair-response-batch-42.md)、[完整独审](msg/review-geometric-parity-repair-response-batch-42.md)、[共同形成与双方实际接受](msg/formation-geometric-parity-repair-response-batch-42.md)、[报告](output/batch-42.md)和[来源账](input/batch-42-source-ledger.json)。GR1–GR26 与全部未编号论证 PASS，必修 0，完整内部非作者票 1；global_route 与 root 均已实际全文读取独审并接受。数学主稿与独审字节保持不变；精确旧 formation170 与后续69行接收分别绑定，未预填论坛或后续研究结果。
+
+第四十一批证明，最小奇簇匹配期望相对原方差的一致塌缩覆盖原立方格所有 canonical free spanning 子图及所有有限偶标记集合；取的是每个预先固定 H、A 的 fresh FK 期望的确定上确界。条件为非负可求和源的 \(F_*^2/V\to0\) 与 \(w_*W/V\to0\)，原 Gaussian 在全实 N 上由场界和 \(\Gamma_N\to\infty\) 支付，无需历史位置、寿命或命中估计。证明用 singleton 奇簇与大奇簇配对，再以小簇顶点数乘最大源系数支付全部匹配；实际 vacuum 应用严格限于有限 K，包含原 proper 历史的全部零查询与空对角。任意标记位置也无法恢复正的最小匹配均值，但这不是实际 \(R_K\) 或 \(L_K\) 的消失上界；完整非高斯共形场问题仍开放。
 
 第四十一批保存 [UG 主稿](work/uniform-parity-matching-collapse-batch-41.md)、[完整独审](msg/review-uniform-parity-matching-collapse-batch-41.md)、[形成与实际作者接受](msg/formation-uniform-parity-matching-collapse-batch-41.md)、[报告](output/batch-41.md)和[来源账](input/batch-41-source-ledger.json)。UG1–UG18 与全部未编号论证 PASS，必修 0，完整内部非作者票 1；数学作者 root 已实际全文读取独审并接受。冻结主稿、独审与形成记录均保留；后续几何修复候选不作为本稿前件。
 
