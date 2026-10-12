@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 27 已发布于 [fd30ff03](https://github.com/ACACIA0047/ising-model/commit/fd30ff03533c09904cedccfe17214e983ef4e95e)。[发布核对](msg/publication-batch-27.json)保存实际父提交 a9c725e8、7 个文件共 183,047 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、11 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新均正常完成，随后完整核对通过；无数学程序或旧诊断重跑。
+
 批次 26 已发布于 [8b6347af](https://github.com/ACACIA0047/ising-model/commit/8b6347af37c9ca4944a62bc6259b59361d74a86c)。[发布核对](msg/publication-batch-26.json)保存实际父提交 241a5006、7 个文件共 175,421 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；五个并发提交、204 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新均正常完成，随后完整核对通过。文档检查逐项保留已审定的 Markdown 换行与 TeX 显式空格，数学字节未改；无数学程序或旧诊断重跑。
 
 批次 25 已发布于 [d27c8964](https://github.com/ACACIA0047/ising-model/commit/d27c89641bc8c32fdef7d98c9413c7489e3cf028)。[发布核对](msg/publication-batch-25.json)保存实际父提交 9d1170af、7 个文件共 158,450 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；五个并发提交、98 个外部路径全部保留。前两次非强制 ref 更新返回 UNKNOWN；分别新读 ref、branch 和祖先比较，确认候选未在 main 后才在新父树重建同一清单。第三次更新及完整核对成功。插件未暴露清缓存操作，没有声称执行缓存清理。
@@ -26,7 +28,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十七批构造由完整 h 预定、独立于 N 和查询深度 m、在每个配置上公平的低前缀熵规则；对全部实 \(N\ge4\) 一致有 \(\overline H_{N,m}\le[8a_{\mathcal C}(m)+4]/s\)，二幂强制日历给 \(O_\beta(1+\log m)\)，任意预定缓慢发散计数也可实现。与 NG 的高熵公平规则比较，两者在适当共同增长尺度有不同前缀熵，但保留 h、种子、边标签和全部外部坐标后的完成熵相同，允许原平均为无穷。由 NG 得共同完成熵至少 \(c\sqrt{\Gamma_N}\ge c'N^{2/3}\)。低熵规则的早期响应只有 \(O_\beta(m(1+\log m)/N)\) 上界；公平完成没有支付及时捕获效率，正宏观响应与原题仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十八批把任意大小、形状和长度的 edge-disjoint block packing 全部纳入同一证书：保留正展开中全部二奇端点子集，以真实 cavity leaf 协方差和已支付分母 \((1+t)^{|B|}\) 计值，再对每条历史取最大。选择一条实际属于子集的根边后，完整包含子集的有限和恰给 \(\lambda=t/(1+t)\)，无需路径计数收敛或临界温度数值条件。原历史平均满足 \(E_\nu\mathfrak C_K\le12c_0\lambda F_*^2=O(N^{-1})\)，适用于原方差一 Gaussian 的每个实 \(N\ge4\)。这个结论统一限制整类下界证书；真实响应的正宏观平均及原题仍开放。
+
+[第二十八批报告](output/batch-28.md)、[AP 完整证明](work/arbitrary-block-packing-obstruction-batch-28.md)与[完整非作者 PASS](msg/review-arbitrary-block-packing-batch-28.md)绑定 430-LF 冻结主稿，覆盖 AP1–AP24 及未编号论证。[形成与作者接受](msg/formation-arbitrary-block-packing-batch-28.md)及[来源账](input/batch-28-source-ledger.json)保留全部原法、当前恢复图、二种根边映射、实际关闭费用、有限 K 后原平均的限序和全实 Gaussian 输入。完整独审必修 0，作者已全文接受。实际分母和高阶奇偶项由后续独立批次处理，没有倒填为 AP 前件。
+
+第二十七批构造由完整 h 预定、独立于 N 和查询深度 m、在每个配置上公平的低前缀熵规则；对全部实 \(N\ge4\) 一致有 \(\overline H_{N,m}\le[8a_{\mathcal C}(m)+4]/s\)，二幂强制日历给 \(O_\beta(1+\log m)\)，任意预定缓慢发散计数也可实现。与 NG 的高熵公平规则比较，两者在适当共同增长尺度有不同前缀熵，但保留 h、种子、边标签和全部外部坐标后的完成熵相同，允许原平均为无穷。由 NG 得共同完成熵至少 \(c\sqrt{\Gamma_N}\ge c'N^{2/3}\)。低熵规则的早期响应只有 \(O_\beta(m(1+\log m)/N)\) 上界；公平完成没有支付及时捕获效率，正宏观响应与原题仍开放。
 
 [第二十七批报告](output/batch-27.md)、[LE 完整证明](work/fair-low-prefix-entropy-batch-27.md)与[完整非作者 PASS](msg/review-fair-low-prefix-entropy-batch-27.md)绑定 691-LF 冻结主稿，覆盖 LE1–LE37 和未编号 fixed-N 结论。[形成与作者接受](msg/formation-fair-low-prefix-entropy-batch-27.md)及[来源账](input/batch-27-source-ledger.json)保留实际 PG32 的强制步 \(8/s\)、全部远步 \(4/s\)，完整 sigma-field 与扩展值 KL，固定 N 和一致 N 的不同量词、NG 下界阈值及 EP 响应上界。整稿独审必修 0，作者已全文接收；没有数学程序或旧诊断重跑。
 
