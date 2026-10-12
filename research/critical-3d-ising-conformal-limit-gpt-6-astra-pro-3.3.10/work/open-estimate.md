@@ -4412,3 +4412,66 @@ F_f^H(z)=\frac{2t}{1+t g_f}
 同一实际格点上，固定 \(w_{-e}w_e>0\)，取有限 \(O_n=J_n\setminus\{-e,e\}\)、\(z_n=w\mathbf1_{O_n^c}\)，先恢复孤立两边路径给真实保留损失至少 \(2t^2w_{-e}w_e\)。MCD 的同源 raw 最小 matching 证书却趋零，故不能与所有这种损失作统一正比例比较。这个例子不否定有效有限窗选择或原标度极限目标，且不作为 (37.2) 的前提。
 
 作者 /root/batch25_integration 已实际全文接收唯一非贡献者 /root/native_response_continuation 的 235 LF scoped PASS，接受全部范围、无 R1。 直接来源和阅读深度保留在[来源账](../input/batch31-source.json)、[采用范围](../msg/review-batch31-scope.md)与[唯一审票](../msg/batch31-local-obstacle-response-review.md)。见[第三十一批报告](../output/batch-31.md)及真实[第三十批发布记录](../output/publication-batch-30.json)。本导航不增加审票。原生容量与源幅度、宏观非高斯性及完整原题继续 OPEN。
+
+
+## 38. 第三十二批：实际普通障碍下，确定性窗口优化的平均 raw 证书仍衰减
+
+### 38.1 额外幅度假设和准确的优化次序
+
+[RWM 主稿](random-window-matching-decay.md)使用原临界最近邻零场自由 Ising 的完整 Gaussian \(w_R\)、原 \(V_R\) 及 MCD 定义的 \(\mathcal C(O;w_R)\)。后者始终先取原全图无源 vacuum，再独立取实际删图自身的 fresh FK；保留所有 odd 簇，包括零质量簇。障碍是普通 rate-one-per-directed-edge walk 的真实容量避集边缘律，\(P(\mathcal O^u\cap F=\varnothing)=e^{-u\operatorname{cap}_g(F)}\)、\(g=(-\Delta)^{-1}\)。这些律之间没有替换。
+
+本批仍明确假设而未证明
+
+\[
+V_R\ge a_0R^{6-q}\quad\text{对所有充分大实 }R,
+\qquad a_0>0,\quad 1\le q<4/3\text{ 固定}.
+\tag{38.1}
+\]
+
+于是对每个固定 \(\alpha>0\)，在居中立方体 \(Q_N\) 和居中 Euclidean 球 \(B_N\) 的两个族上，
+
+\[
+\lim_{\substack{R\to\infty\\R\ {\rm real}}}
+\max_{A\in\{Q,B\}}\sup_{N\ge1}
+\frac{E_{\mathcal O}\mathcal C(\mathcal O^{\alpha/R}\cap A_N;w_R)}{V_R}=0.
+\tag{38.2}
+\]
+
+这里 \(N\) 为确定性实半径，可随 \(R\) 改变；sup 在期望外。固定中心、两个指定形状族的范围保留，未把样本内择窗、任意形状或无界个窗口的并集加入结论。\(q\) 是 (38.1) 的幅度参数，与 FK 参数 2 无关。
+
+### 38.2 实际概率输入已经支付
+
+从 ordinary Fourier heat bound、概率电荷的加权 Cauchy–Schwarz 与有限 tent cutoff 得 \(cN\le\operatorname{cap}_g(A_N)\le CN\)。有限 killed equilibrium 的实际非负电荷极限给精确恒等式
+
+\[
+\operatorname{cap}_g(G)-\operatorname{cap}_g(F)
+=\sum_{x\in G}e_G(x)P_x(H_F=\infty),\qquad F\subset G.
+\tag{38.3}
+\]
+
+在距内窗至多 \(s\) 的点起步，三个独立坐标在时间 \(8s^2\) 的二、四阶矩和最大值不等式给至少 \(12^{-3}\) 的内向命中概率；整数最近邻距离层以因子 102 递增，得到一个显式 \(\eta>0\) 和两族均有效的薄壳界
+
+\[
+\operatorname{cap}_g(A_N)-\operatorname{cap}_g(A_{(1-\varepsilon)N})
+\le CN(\varepsilon+N^{-1})^\eta.
+\tag{38.4}
+\]
+
+这没有采用 Green 空间主项或连续容量极限。选 \(3q/2<r<b<2\)，从内窗开始的前 \(\lfloor N^b\rfloor\) 步，提前离窗概率由平方鞅最大值界控制；单点总访问次数的几何尾和有限首次访问时刻并集界，则使窗内至少 \(N^r\) 个不同访问点的失败概率 \(b_N(\varepsilon)\to0\)，且对所有充分大 \(N\) 一致。
+
+在有限外盒 \(U\)，从每个点按实际未归一化外流率 \(u d_U^{\rm out}(x)\) 发出独立 Poisson 条 walk。命中有限 \(F\) 的轨迹均值恰为 \(u\operatorname{cap}_{g_U}(F)\)。先对命中内窗且具有上述访问点数的轨迹作 thinning，得到正而小的窗口迹概率上界；再固定 \(R,N,\lfloor N^b\rfloor\)，让 \(U\) 增大。只传递有限窗口二进制律，不需要整个轨迹空间的极限或擅自指定入窗分布。
+
+### 38.3 三个尺度区域和不能推出的结论
+
+MCD 与 (38.1) 给递减包络 \(\Phi_R(v)=\min\{1,K_0R^q/(1+v^{2/3})\}\)，另保留 \(\mathcal C(\varnothing)=0\)。对 \(N\le\delta R\) 用小命中概率；对 \(\delta R<N<TR\) 用薄壳界和实际大访问点数概率；对 \(N\ge TR\) 用同一障碍边缘律的嵌套限制及 \(\Phi_R\)，不假设 \(\mathcal C\) 随窗口单调。结果是
+
+\[
+\limsup_{R\to\infty}\max_A\sup_N
+\frac{E\mathcal C(\mathcal O^{\alpha/R}\cap A_N;w_R)}{V_R}
+\le C\alpha\delta+C\alpha T\varepsilon^\eta+e^{-c\alpha T}.
+\tag{38.5}
+\]
+
+先取所有实 \(R\to\infty\)，再依次 \(\varepsilon\downarrow0\)、\(\delta\downarrow0\)、\(T\uparrow\infty\)。\(q<4/3\) 支付 \(3q/2<r<b<2\)；未证明端点命题为假。\(V_R\ge a_0R^5\) 只是特例，也仍是额外假设。
+
+这个结论排除的是上述量词下的特定平均 raw 证书策略；真实保留协方差损失、ORM 响应测度及当前图上的完整逐边恢复贡献均没有得到衰减上界。它没有证明原生加权容量、幅度、宏观非高斯性或原场极限。本批已取得 /root/batch25_integration 的唯一完整非贡献者 scoped PASS，无数学 R1；两位形成作者 /root 与 /root/batch24_integration 已分别实际全文接收并接受全部范围。本导航及作者接收均不增加独审票。 形成共同作者为 /root 与 /root/batch24_integration；唯一完整非贡献者审稿人是 /root/batch25_integration。见[第三十二批报告](../output/batch-32.md)、[完整独审](../msg/batch32-random-window-matching-review.md)、[来源账](../input/batch32-source.json)、[采用范围](../msg/review-batch32-scope.md)及真实[第三十一批发布记录](../output/publication-batch-31.json)。原题继续 OPEN。

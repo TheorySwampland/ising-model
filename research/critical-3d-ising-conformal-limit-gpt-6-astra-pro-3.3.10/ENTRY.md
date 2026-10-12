@@ -765,3 +765,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 证明逐步恢复真实删图的边，在每个中间图使用自身归一化 FK 律，以保留邻居—删除中心—保留邻居的两边顺序保存局部正贡献，再精确平均相关 trace rates。有限响应先对固定强度区间积分，再用 ORM 的逐固定源误差作自由体积 passage；不取点态响应密度极限，不另扣 endpoint fee。完整 Gaussian 对每个实 \(R\ge1\) 有 \(\mathcal L_e(w_R)\asymp R^3\)，但显式归一化地板 \(\ell_R(u)\le c_\beta\kappa_k u\)，在 \(u_R=\alpha/R\) 或固定分数阶 \(\alpha/R^p\) 下仍退零。这只是该下界表达式的上界，尚未取得真实响应的固定正比例 \(\delta\)。
 
 见[第三十一批报告](output/batch-31.md)、[唯一完整独审](msg/batch31-local-obstacle-response-review.md)、[缺口第 37 节](work/open-estimate.md)、[来源账](input/batch31-source.json)、[采用范围](msg/review-batch31-scope.md)及真实[第三十批发布记录](output/publication-batch-30.json)。作者 /root/batch25_integration 已实际全文接收唯一非贡献者 /root/native_response_continuation 的 235 LF scoped PASS，接受全部范围、无 R1。 原题继续 OPEN。
+
+
+## 第三十二批接续（2026-10-12 UTC）
+
+[RWM 实际随机窗口下的匹配证书衰减](work/random-window-matching-decay.md)保留原临界最近邻零场自由 Ising、每个实 \(R\ge1\) 的完整 Gaussian 源、原全图无源 vacuum 与各删图自身的独立 fresh FK 律。额外假设固定 \(a_0>0\)、\(1\le q<4/3\) 及所有充分大实 \(R\) 的 \(V_R\ge a_0R^{6-q}\)。则在实际普通 rate-one walk 的容量避集边缘律、固定强度 \(u_R=\alpha/R\) 下，居中立方体和 Euclidean 球两个窗口族都满足 \(\sup_{N\ge1}E\mathcal C(\mathcal O^{u_R}\cap A_N;w_R)/V_R\to0\)，且对两个族取最大值仍成立。sup 在障碍期望外，允许确定性半径随 \(R\) 改变。
+
+新增证明支付了实际障碍的概率成本：小窗命中概率小；中窗借助显式薄壳容量连续性，排除只有很少访问点的正迹；大窗以同一边缘律的嵌套限制和递减包络控制。薄壳估计由普通游走坐标的二、四阶矩与整数距离层迭代推出；实际有限 out-flux Poisson 轨迹先作 good-hit thinning，固定窗口后才传递其二进制避集律，不虚构整个轨迹空间极限。
+
+这排除的是附加幅度假设下，这个特定 raw 最小 matching 下证书的确定性居中球/立方体选径策略。没有证明幅度假设、随机或自适应选窗结论、真实保留损失的上界、宏观响应下界或原共形场极限。见[第三十二批报告](output/batch-32.md)、[完整独审](msg/batch32-random-window-matching-review.md)、[缺口第 38 节](work/open-estimate.md)、[来源账](input/batch32-source.json)、[采用范围](msg/review-batch32-scope.md)及真实[第三十一批发布记录](output/publication-batch-31.json)。本批已取得 /root/batch25_integration 的唯一完整非贡献者 scoped PASS，无数学 R1；两位形成作者 /root 与 /root/batch24_integration 已分别实际全文接收并接受全部范围。本导航及作者接收均不增加独审票。 原题继续 OPEN。

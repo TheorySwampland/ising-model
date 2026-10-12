@@ -4,7 +4,22 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十一批
+## 当前接续：第三十二批
+
+[RWM 实际随机窗口下的匹配证书衰减](work/random-window-matching-decay.md)研究原临界最近邻零场自由 Ising 的同一 raw 最小匹配下证书。源保持完整 Gaussian \(w_R(x)=e^{-|x|^2/(2R^2)}\)，\(V_R\) 保持原全格点方差；vacuum 没有源偏置，fresh FK 在每个实际删图上单独归一化。若额外给定固定 \(a_0>0\)、\(1\le q<4/3\) 及所有充分大实 \(R\) 的 \(V_R\ge a_0R^{6-q}\)，那么对任意固定 \(\alpha>0\)，实际普通 rate-one walk 的容量障碍满足
+
+\[
+\lim_{\substack{R\to\infty\\R\ {\rm real}}}
+\max_{A\in\{Q,B\}}\sup_{N\ge1}
+\frac{E_{\mathcal O}\mathcal C(\mathcal O^{\alpha/R}\cap A_N;w_R)}{V_R}=0,
+\qquad Q_N=\{|x|_\infty\le N\},\quad B_N=\{|x|_2\le N\}.
+\]
+
+窗口中心固定；半径 \(N\) 可是随 \(R\) 变化的确定性实数，sup 在期望外。证明用 \(\mathcal C(\varnothing)=0\) 和递减基数包络分别处理小、中、大窗。普通游走的实际高概率访问点数、薄壳容量差及 Poisson 命中强度均已证明，未用期望基数代替高概率估计；有限 out-flux 体积先在每个固定窗口下送至无穷。
+
+额外方差幅度假设仍未付清，\(q=1\) 只是其中 \(V_R\ge a_0R^5\) 的特例。此结果不控制真实响应的上界，不给样本内最优窗口的期望，也不排除其他 matching 泛函、当前图上逐边恢复贡献或宏观正响应。本批已取得 /root/batch25_integration 的唯一完整非贡献者 scoped PASS，无数学 R1；两位形成作者 /root 与 /root/batch24_integration 已分别实际全文接收并接受全部范围。本导航及作者接收均不增加独审票。 入口：[第三十二批报告](output/batch-32.md)、[完整独审](msg/batch32-random-window-matching-review.md)、[第 38 节](work/open-estimate.md)、[来源账](input/batch32-source.json)、[采用范围](msg/review-batch32-scope.md)、[第三十一批发布记录](output/publication-batch-31.json)。完整原题继续 OPEN。
+
+## 第三十一批（历史）
 
 [LOR 局部障碍响应地板](work/local-obstacle-response-floor.md)给原临界最近邻零场自由 Ising 的实际保留响应测度一个显式下分量。固定非负非零可和源 \(w\) 与满足 ORM 全部前提的同一探针及避集律，令 \(e=e_1\)、\(c_3=\operatorname{cap}_k\{-e,0,e\}\)、\(\kappa_k=c_3-\operatorname{cap}_k\{-e,e\}\)、\(\mathcal L_e(w)=\sum_bw_{b-e}w_{b+e}\)。以原未改归一化的 \(\mathcal I_w,A_w,V_w\)，
 
