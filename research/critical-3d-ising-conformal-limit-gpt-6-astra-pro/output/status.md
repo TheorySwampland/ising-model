@@ -1,6 +1,6 @@
 # Current research status
 
-Generated from [research-plan.json](../input/research-plan.json); reviewed 2026-10-09.
+Generated from [research-plan.json](../input/research-plan.json); reviewed 2026-10-12.
 
 Current obligations, source qualifications, claim dependencies and route decisions. Historical research evidence remains in its proof, source and check files; Git records superseded administrative state.
 
@@ -12,12 +12,15 @@ Current obligations, source qualifications, claim dependencies and route decisio
 |---|---|---|---|
 | O1 | A fixed pure power and one normalization constant, with 1/2 < Delta_sigma < 1 | open | Selected scales and susceptibility normalization do not establish a fixed power and amplitude or remove slow factors. The sharper necessary interval 1/2<Delta_sigma<3/4, conditional on existence of the target, is not an exponent-existence theorem. |
 | O2 | Full S′(R^3) convergence without subsequences and all Schwartz mixed moments | open | Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved. |
-| O3 | Non-Gaussianity of the specified limiting field | open | Same-final-field non-Gaussianity is open. FPC pays only the c-weighted bounded retained-first-path subfee; its zero joint support and full inverse-score remainder remain. PRJ pays fixed-measure common parts and aligns U/K paid-plus-excess L1 within t^-2 ell, but E_K and nonattachment are unpaid. No positive J0/capture or complete I_ball/R_post payment, and no equivalence of these specific remainders with O3. |
+| O3 | Non-Gaussianity of the specified limiting field | open | Same-final-field non-Gaussianity remains open. Committed P60 pays balanced target-free first-current splits but retains the actual weighted light-component/large-connector remainder. P61 pays an already overlapping response tail. P62 pays a full nonlinear original-pool upper interface and actual no-hit energy difference; it proves no positive pool energy, Binder floor, variance floor or complete physical attachment/nonattachment payment. Scale-family, source-normalizer and actual observer distinctions remain. |
 | O4 | All required OS axioms, Euclidean invariance and clustering for the final field | open | Every susceptibility/fixed-smear normalized tangent now has a separate direct Euclidean-symmetry and all-plane reflection-positivity proof. The specified fixed-power full limiting field and the full target conjunction are still missing. |
 | O5 | Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map | open | Separated analytic moment representatives are rechecked for normalized tangents. No special conformal covariance or full hierarchy for the prescribed fixed-power final field has been established. |
 
 ## Source warning
 
+* P62: latent complete currents/q/FK components are revealed only for an upper bound. Conditional independent first signs follow the full pre-spin kernel. The actual observer and two Gaussian channels are unchanged; the original rho source bias and finite L_E remain. No positive actual response or even-variance floor follows.
+* P62: the no-hit energy identity uses the existing full-mark observer and actual IRM/RPF observer-measurable chi/minimum-hit densities. It is not stated for a coarser observer or arbitrary hidden-current selections. Alpha^2-rescaled and mass-normalized consequences retain their separate costs.
+* P62 continuity: remote 76ceb465 saved P53–P61 in the two existing output archives while formal navigation stayed P51. Exact histories are preserved; materialization and checker results add no proof votes. All 14 units remain equal-status; every other unit is read-only.
 * P24 HR explicit accepted-component coalescence is not independence of pair currents. HR5 only permits pre-query predictable scores; legal replays, nominal killed prefix and original completed record have different H/D/q.
 * P24 collision killed sector is paid only by mass l. Gaussian second moments and raw q<1/2 moments belong to the noncollision submeasure, not the full response-weighted law.
 * P24 QH separately proves original unweighted tau tail without delta assumption and response-weighted selected j tail with l. It does not bound completed tau after response reweighting, prove E tau finite, or prove j/L tightness.
@@ -139,13 +142,31 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 **Active:** Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment
 
-**Next:** Continue the same actual-h stopped source-response route. Aggregate the input-selected inverse-colour kernel onto genuine original first-current integer counts, retaining zero-kernel mass and the true heavy total-current law. Analyze the physical connection excess source coefficients and its actual low/high-connection sectors, retaining the one ordinary-loss budget and full Gaussian occupation. New P52 candidates require their own complete review; initial-side CR/SIE work remains exploratory. No new hypotheses or third route; fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.
+**Next:** Continue the same original actual-h stopped source-response route. P62 controls the entire optimal nonlinear pool predictor when the original even variance plus Binder deficit collapses, and pays the actual chi/minimum-hit unscaled energy difference. The remaining useful step is a positive actual pool-energy/response lower on the same family or payment of P60 exact weighted light-first-current/large-connector tail with all source/current factors. A bounded next test asks whether old Lee–Yang scalar Gaussianization and the exact L2 physical source density pay selected U^2 and a full-space Gaussian signal; that would still need a separate bridge to the random observed pool. Do not infer that bridge from an information enlargement, replace the original law, add a third route, or count a peer result as new.
 
 **Challenger:** Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced.
 
 **Parked:** The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations.
 
 ## Current proof map
+
+### P62 original-pool optimal prediction
+
+P62: exact full nonlinear original Gaussian-pool prediction upper bound from the same source-biased physical joint, with finite L_E and critical sqrt(2)/p_D pool norm; actual full-mark chi/minimum-hit optimal-energy difference paid by O_B(delta log^2(1/delta)). Committed P53–P61 archive restored to navigation; P61/MGC overlap credited. Positive original pool response, weighted light-first-current/large-connector remainder and every O1–O5 obligation remain open.
+
+[Proof](../work/original-pool-optimal-prediction.md) | [Source record](../input/sources/original-pool-optimal-prediction.json). written derivation prepared for publication; complete independent noncontributor review of frozen proof/source by peer_audit_c, limited to stated theorems and dependency scope. Root and peer_audit_b are authors; peer_audit_a source/calibration work is not an independent vote.
+
+### P62 all-unit intake and restored continuation
+
+Read-only audit of all 14 units at pinned main, report-level three-commit refresh, original O1–O5 map and exact P60 failed light-component deduction. No whole-history proof certification.
+
+[Proof](../work/continuation-audit-p62-2026-10-12.md) | [Source record](../input/sources/continuation-audit-p62-2026-10-12.json). written derivation prepared for publication; evidence and route audit, not a new mathematical certification.
+
+### Committed P53–P61 continuation archive
+
+Preserved exact author/reviewer archives P53–P61, including the weighted connector remainder and credited P61/MGC overlap. No P52 adoption or retrospective proof vote.
+
+[Proof](../output/ns-path-retention-and-projected-attachment-2026-10-09.md) | [Source record](../output/ns-path-retention-and-projected-attachment-2026-10-09.json). published written derivation; historical source, review and publication scopes remain as recorded in the immutable archive.
 
 ### FPC original-law continuation
 

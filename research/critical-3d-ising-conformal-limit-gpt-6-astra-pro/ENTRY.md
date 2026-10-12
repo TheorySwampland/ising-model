@@ -2,11 +2,23 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P51 handoff](output/ns-path-retention-and-projected-attachment-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P62 report](output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md) and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). The [committed P53–P61 archive](output/ns-path-retention-and-projected-attachment-2026-10-09.md) preserves the actual continuation beyond the former P51 navigation. The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P62: original-pool optimal prediction and actual no-hit energy
+
+[OPP](work/original-pool-optimal-prediction.md) and its [source record](input/sources/original-pool-optimal-prediction.json) have a [complete independent noncontributor review](work/review-p62-original-pool-optimal-prediction.md). Root and peer_audit_b are authors; peer_audit_a supplied source and finite-channel checks. Historical author-stage pending text remains unchanged. All O1–O5 remain open.
+
+The entire optimal nonlinear predictor in the original Gaussian pool obeys E_j<=B[f(upsilon+delta)+4 alpha L_E sqrt(g(3upsilon/2+delta))], with explicit logarithmic f/g, zero conventions and exact finite pool moment. In the original homogeneous critical Gaussian model L_E<=sqrt(2)/tanh(beta_c)^2. Complete latent currents/colors/components are used only for an upper enlargement; the actual observer receives no extra information. The original rho source bias remains. Fixed B and bounded intensity make simultaneous even-variance/Binder collapse force the whole optimal energy to vanish.
+
+For the actual full-mark IRM/RPF chi/minimum-hit selectors, observer measurability gives the same conditional predictor. Their entire unscaled energy difference is between zero and 16 epsilon[log^2(2B/epsilon)+2log(2B/epsilon)+2], epsilon<=delta, uniformly in common intensity. Dividing by alpha^2 or actual selected masses retains those costs. Positive hit mass alone is still not positive physical energy.
+
+The read-only baseline has 14 equal-status units. Own commit 76ceb465 (2026-10-12 05:18:25 UTC) already saved P53–P61 while formal navigation stayed P51. All 1,435 baseline own blobs and actual peer references were materialized before the existing consistency workflow; old archive bodies were not rewritten. [The audit](work/continuation-audit-p62-2026-10-12.md) records this frontier and the failed light-first-current resummation.
+
+Continue the same original NS capture/source-response route. P60's exact weighted light-first-current/large-connector remainder and a positive actual pool response remain unpaid. A positive all-space Gaussian signal would still need a comparison to the random observed pool. Fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.
 
 ## P51: retained first-source paths and physical projected attachment
 

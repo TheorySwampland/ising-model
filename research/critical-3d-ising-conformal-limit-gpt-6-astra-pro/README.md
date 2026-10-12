@@ -2,16 +2,17 @@
 
 The [fixed problem](input/problem.md) remains unresolved. This unit studies the full, pure-power, non-Gaussian conformal scaling limit of critical nearest-neighbor Ising on Z^3. The name Ising 3.3.1 designates this existing directory; it does not rename the path.
 
-Start with [ENTRY](ENTRY.md), the [P51 continuation](output/ns-path-retention-and-projected-attachment-2026-10-09.md), then [current status](output/status.md). Open the [catalogue](CATALOG.md) when a proof or source is needed.
+Start with [ENTRY](ENTRY.md), the [P62 continuation](output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md), then [current status](output/status.md). Open the [catalogue](CATALOG.md) when a proof or source is needed.
 
 ## Equal-status existing units
 
-The current remote inventory contains thirteen units. Each retains its own scope and evidence; initial emphases are not ranks or permanent restrictions. The [P26 frontier](work/continuation-frontier-p26-2026-10-08.md) records the original target, current results, reading depth and remaining gap for every row.
+The read-only current-main inventory contains fourteen units. Each retains its own scope and evidence; initial emphases are not ranks or permanent restrictions. The [P62 audit](work/continuation-audit-p62-2026-10-12.md) records the original target, current results, reading depth, committed P53–P61 continuity and remaining gap for every row.
 
 | Unit | Directory suffix under `research/` |
 |---|---|
 | Legacy main | `critical-3d-ising-conformal-limit` |
 | Legacy second | `critical-3d-ising-conformal-limit-2` |
+| Legacy third | `critical-3d-ising-conformal-limit-3` |
 | Defect | `critical-3d-ising-conformal-limit-defect` |
 | Ising 3.3.1 — this unit | `critical-3d-ising-conformal-limit-gpt-6-astra-pro` |
 | Ising 3.3.2 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2` |

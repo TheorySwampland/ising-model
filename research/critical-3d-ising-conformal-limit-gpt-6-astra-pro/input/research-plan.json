@@ -1,7 +1,7 @@
 {
   "authoritative_problem": "input/problem.md",
-  "audit": "work/reassessment-2026-10-04.md",
-  "source_record": "input/sources/reassessment-2026-10-04.json",
+  "audit": "work/continuation-audit-p62-2026-10-12.md",
+  "source_record": "input/sources/continuation-audit-p62-2026-10-12.json",
   "obligations": [
     {
       "id": "O1",
@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "Same-final-field non-Gaussianity is open. FPC pays only the c-weighted bounded retained-first-path subfee; its zero joint support and full inverse-score remainder remain. PRJ pays fixed-measure common parts and aligns U/K paid-plus-excess L1 within t^-2 ell, but E_K and nonattachment are unpaid. No positive J0/capture or complete I_ball/R_post payment, and no equivalence of these specific remainders with O3."
+      "gap": "Same-final-field non-Gaussianity remains open. Committed P60 pays balanced target-free first-current splits but retains the actual weighted light-component/large-connector remainder. P61 pays an already overlapping response tail. P62 pays a full nonlinear original-pool upper interface and actual no-hit energy difference; it proves no positive pool energy, Binder floor, variance floor or complete physical attachment/nonattachment payment. Scale-family, source-normalizer and actual observer distinctions remain."
     },
     {
       "id": "O4",
@@ -715,6 +715,52 @@
         "input/sources/p48-polynomial-balls-and-post-source.json"
       ],
       "note": "Classical Simon-Lieb/Simon bound as explicitly stated and attributed in Duminil-Copin-Panis v2 (1.7), used only on undeleted G0. Distinct from existing DCP_TWOPT_LOWER(1.13). Exact statement/model/norm read, no new whole original proof read or new theorem claim."
+    },
+    {
+      "id": "P62_CFK_SSG_ORIGINAL_PHYSICAL_LAW",
+      "status": "established_input",
+      "statement": "Exact original sourced-plus-vacuum current/FK physical joint, source output rho times the original colored-FK base, full pre-spin independent augmented-component first signs, and stated fixed-source critical completion.",
+      "evidence": [
+        "input/sources/original-pool-optimal-prediction.json",
+        "work/review-p62-original-pool-optimal-prediction.md"
+      ],
+      "note": "Exact pinned CFK/SSG contracts; no whole-current density replacement or conditional independence of q given Omega."
+    },
+    {
+      "id": "P62_BASE_COLORED_FK_MOMENT",
+      "status": "established_input",
+      "statement": "Under the unchanged base law, E rho^k<=k!, E d^2=upsilon+delta and E T4=3upsilon/2+delta, for the stated nonnegative source.",
+      "requires": [
+        "P62_CFK_SSG_ORIGINAL_PHYSICAL_LAW",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "evidence": [
+        "input/sources/original-pool-optimal-prediction.json",
+        "work/original-pool-optimal-prediction.md",
+        "work/review-p62-original-pool-optimal-prediction.md"
+      ],
+      "note": "Existing BFV/WPV moments rederived in OPP16–17; no general higher-cumulant coupling monotonicity or faulty literal ADC hierarchy."
+    },
+    {
+      "id": "P62_ORIGINAL_POOL_SECOND_MOMENT",
+      "status": "established_input",
+      "statement": "Original homogeneous critical full-Gaussian NS pool: E W_E^2<=2 lambda_R^2/p_D^2.",
+      "evidence": [
+        "input/sources/original-pool-optimal-prediction.json",
+        "work/original-pool-optimal-prediction.md",
+        "work/review-p62-original-pool-optimal-prediction.md"
+      ],
+      "note": "GM/SP/PPD through WPV25–26 and OPP21. Finite/deleted graphs keep actual L_E; queried-zero endpoints retained."
+    },
+    {
+      "id": "P62_IRM_OBSERVER_MEASURABLE_NO_HIT",
+      "status": "established_input",
+      "statement": "Actual IRM/RPF full-mark whole-chi and minimum-hit projected completions are observer-measurable, bounded by B, with no-hit mass at most delta.",
+      "evidence": [
+        "input/sources/original-pool-optimal-prediction.json",
+        "work/review-p62-original-pool-optimal-prediction.md"
+      ],
+      "note": "Exact original positive-deficit schedule, family and ordinary completion; not a new selector or coarser observer."
     }
   ],
   "claims": [
@@ -5590,11 +5636,69 @@
         "work/review-p51-path-retention-and-projected-attachment.md"
       ],
       "note": "PRJ1-32: on the exact indexed physical original-current measure M, retaining every queried integer count and the actual second-answer/source mixture, integrate only the auxiliary test to obtain t_hit. The exact C/U/K densities are omega*t_hit/varpi, omega*(1-varpi)*t_hit/varpi, c*t_hit/varpi with zero-safe normalized test kernels. All carriers are finite<=3. Their fixed-measure maximal common submeasure min(1,d_X)M is paid by Lambda*b_R(L); excess remains. Old PAK paid C measure is included, yielding U_RN-E_C=G>=0 with G<=Lambda*b. The paid and excess U/K L1 differences together equal the full density L1 difference<=t^-2 ell, one ordinary-loss budget with no radius error. E_K and earlier nonattachment remain unpaid."
+    },
+    {
+      "id": "ORIGINAL_POOL_OPTIMAL_NONLINEAR_PREDICTION_UPPER",
+      "title": "Same-law full nonlinear Gaussian-pool prediction upper bound",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "P62_CFK_SSG_ORIGINAL_PHYSICAL_LAW",
+        "P62_BASE_COLORED_FK_MOMENT",
+        "P62_ORIGINAL_POOL_SECOND_MOMENT"
+      ],
+      "proofs": [
+        "work/original-pool-optimal-prediction.md",
+        "work/review-p62-original-pool-optimal-prediction.md"
+      ],
+      "note": "OPP1–22: exact two-replica quadratic posterior under full pre-spin upper enlargement. Actual energy<=B[f(s)+4 alpha L_E sqrt(g(t))], s=upsilon+delta,t=3upsilon/2+delta; critical L_E<=sqrt(2)/p_D. Fixed costs and s->0 give full optimal-energy collapse. Growing B/alpha and normalized masses retain full costs. No positive energy/variance/Binder floor."
+    },
+    {
+      "id": "ORIGINAL_FULL_MARK_NO_HIT_OPTIMAL_ENERGY_PAYMENT",
+      "title": "Actual observer-measurable no-hit payment for the entire optimal energy",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "P62_CFK_SSG_ORIGINAL_PHYSICAL_LAW",
+        "P62_BASE_COLORED_FK_MOMENT",
+        "P62_IRM_OBSERVER_MEASURABLE_NO_HIT",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/original-pool-optimal-prediction.md",
+        "work/review-p62-original-pool-optimal-prediction.md"
+      ],
+      "note": "OPP23–26: h=jchi-jmin has mass epsilon<=delta; 0<=E_jchi-E_jmin=E[h a(O)^2]<=16 epsilon[log^2(2B/epsilon)+2log(2B/epsilon)+2], uniformly in the same intensity. Uses E_original exp(|U|/4)<=2 and full-mark observer measurability. Positive hit mass supplies no positive response."
     }
   ],
-  "coverage": "P51: new complete four-subject53-group review adopts exact FPC joint path/heavy retention with Lambda*delta point-hit subfee paid, and PRJ exact physical C/U/K projections with maximal common submeasure paid and both paid/excess U/K differences within one ordinary-loss budget. Zero/inverse-colour and projected positive excesses, nonattachment, entire I_ball, positive capture and the original field/conformal limit remain open.",
-  "review_date": "2026-10-09",
+  "coverage": "P62: exact full nonlinear original Gaussian-pool prediction upper bound from the same source-biased physical joint, with finite L_E and critical sqrt(2)/p_D pool norm; actual full-mark chi/minimum-hit optimal-energy difference paid by O_B(delta log^2(1/delta)). Committed P53–P61 archive restored to navigation; P61/MGC overlap credited. Positive original pool response, weighted light-first-current/large-connector remainder and every O1–O5 obligation remain open.",
+  "review_date": "2026-10-12",
   "records": [
+    {
+      "title": "P62 original-pool optimal prediction",
+      "proof": "work/original-pool-optimal-prediction.md",
+      "source": "input/sources/original-pool-optimal-prediction.json",
+      "scope": "P62: exact full nonlinear original Gaussian-pool prediction upper bound from the same source-biased physical joint, with finite L_E and critical sqrt(2)/p_D pool norm; actual full-mark chi/minimum-hit optimal-energy difference paid by O_B(delta log^2(1/delta)). Committed P53–P61 archive restored to navigation; P61/MGC overlap credited. Positive original pool response, weighted light-first-current/large-connector remainder and every O1–O5 obligation remain open.",
+      "evidence_status": "written derivation prepared for publication; complete independent noncontributor review of frozen proof/source by peer_audit_c, limited to stated theorems and dependency scope. Root and peer_audit_b are authors; peer_audit_a source/calibration work is not an independent vote."
+    },
+    {
+      "title": "P62 all-unit intake and restored continuation",
+      "proof": "work/continuation-audit-p62-2026-10-12.md",
+      "source": "input/sources/continuation-audit-p62-2026-10-12.json",
+      "scope": "Read-only audit of all 14 units at pinned main, report-level three-commit refresh, original O1–O5 map and exact P60 failed light-component deduction. No whole-history proof certification.",
+      "evidence_status": "written derivation prepared for publication; evidence and route audit, not a new mathematical certification."
+    },
+    {
+      "title": "Committed P53–P61 continuation archive",
+      "proof": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+      "source": "output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+      "scope": "Preserved exact author/reviewer archives P53–P61, including the weighted connector remainder and credited P61/MGC overlap. No P52 adoption or retrospective proof vote.",
+      "evidence_status": "published written derivation; historical source, review and publication scopes remain as recorded in the immutable archive."
+    },
     {
       "title": "FPC original-law continuation",
       "proof": "work/ns-first-source-path-colour-retention.md",
@@ -6620,11 +6724,14 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Continue the same actual-h stopped source-response route. Aggregate the input-selected inverse-colour kernel onto genuine original first-current integer counts, retaining zero-kernel mass and the true heavy total-current law. Analyze the physical connection excess source coefficients and its actual low/high-connection sectors, retaining the one ordinary-loss budget and full Gaussian occupation. New P52 candidates require their own complete review; initial-side CR/SIE work remains exploratory. No new hypotheses or third route; fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.",
+    "next": "Continue the same original actual-h stopped source-response route. P62 controls the entire optimal nonlinear pool predictor when the original even variance plus Binder deficit collapses, and pays the actual chi/minimum-hit unscaled energy difference. The remaining useful step is a positive actual pool-energy/response lower on the same family or payment of P60 exact weighted light-first-current/large-connector tail with all source/current factors. A bounded next test asks whether old Lee–Yang scalar Gaussianization and the exact L2 physical source density pay selected U^2 and a full-space Gaussian signal; that would still need a separate bridge to the random observed pool. Do not infer that bridge from an information enlargement, replace the original law, add a third route, or count a peer result as new.",
     "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
   "warnings": [
+    "P62: latent complete currents/q/FK components are revealed only for an upper bound. Conditional independent first signs follow the full pre-spin kernel. The actual observer and two Gaussian channels are unchanged; the original rho source bias and finite L_E remain. No positive actual response or even-variance floor follows.",
+    "P62: the no-hit energy identity uses the existing full-mark observer and actual IRM/RPF observer-measurable chi/minimum-hit densities. It is not stated for a coarser observer or arbitrary hidden-current selections. Alpha^2-rescaled and mass-normalized consequences retain their separate costs.",
+    "P62 continuity: remote 76ceb465 saved P53–P61 in the two existing output archives while formal navigation stayed P51. Exact histories are preserved; materialization and checker results add no proof votes. All 14 units remain equal-status; every other unit is read-only.",
     "P24 HR explicit accepted-component coalescence is not independence of pair currents. HR5 only permits pre-query predictable scores; legal replays, nominal killed prefix and original completed record have different H/D/q.",
     "P24 collision killed sector is paid only by mass l. Gaussian second moments and raw q<1/2 moments belong to the noncollision submeasure, not the full response-weighted law.",
     "P24 QH separately proves original unweighted tau tail without delta assumption and response-weighted selected j tail with l. It does not bound completed tau after response reweighting, prove E tau finite, or prove j/L tightness.",
@@ -7391,8 +7498,15 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
-  "continuation_sources": "input/sources/p51-path-retention-and-projected-attachment.json",
-  "continuation_publication": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
-  "continuation_publication_record": "output/ns-path-retention-and-projected-attachment-2026-10-09.json"
+  "continuation_report": "output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md",
+  "continuation_sources": "input/sources/original-pool-optimal-prediction.json",
+  "continuation_publication": "output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md",
+  "continuation_publication_record": "output/continuation-p62-original-pool-optimal-prediction-2026-10-12.json",
+  "archived_continuation": {
+    "manuscript": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+    "serialized_record": "output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+    "scope": "Committed P53–P61 exact author/reviewer archives and historical adoption/publication records; no new wholesale proof certification or P52 adoption.",
+    "last_own_commit_before_p62": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+    "navigation_restored_from": "P51"
+  }
 }

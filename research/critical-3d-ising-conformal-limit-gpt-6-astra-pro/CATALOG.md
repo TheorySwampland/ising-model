@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1435 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1444 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (311)
+## Derivation and working note (313)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
@@ -49,6 +49,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/connected-support-separator-obstruction.md](work/connected-support-separator-obstruction.md)
 * [work/contact-count-entropy-reduction.md](work/contact-count-entropy-reduction.md)
 * [work/contact-transport-certificate.md](work/contact-transport-certificate.md)
+* [work/continuation-audit-p62-2026-10-12.md](work/continuation-audit-p62-2026-10-12.md)
 * [work/continuation-frontier-2026-10-07.md](work/continuation-frontier-2026-10-07.md)
 * [work/continuation-frontier-2026-10-08.md](work/continuation-frontier-2026-10-08.md)
 * [work/continuation-frontier-p17-2026-10-08.md](work/continuation-frontier-p17-2026-10-08.md)
@@ -237,6 +238,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/ordinary-fold-direct-insertion-obstruction.md](work/ordinary-fold-direct-insertion-obstruction.md)
 * [work/ordinary-fold-mesoscopic-source-separation.md](work/ordinary-fold-mesoscopic-source-separation.md)
 * [work/ordinary-fold-record-source-separation.md](work/ordinary-fold-record-source-separation.md)
+* [work/original-pool-optimal-prediction.md](work/original-pool-optimal-prediction.md)
 * [work/overlap-buffer-saturation.md](work/overlap-buffer-saturation.md)
 * [work/overlap-covariance-inflation.md](work/overlap-covariance-inflation.md)
 * [work/overlap-determinant-stability.md](work/overlap-determinant-stability.md)
@@ -320,7 +322,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/wire-transport-invariance.md](work/wire-transport-invariance.md)
 * [work/wired-source-brackets.md](work/wired-source-brackets.md)
 
-## Executable check (155)
+## Executable check (156)
 
 * [checks/check_adaptive_overlap_defect.py](checks/check_adaptive_overlap_defect.py)
 * [checks/check_all_strength_gaussian.py](checks/check_all_strength_gaussian.py)
@@ -406,6 +408,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_ns_parity_activity_tilt.py](checks/check_ns_parity_activity_tilt.py)
 * [checks/check_ns_residual_covariance_budget.py](checks/check_ns_residual_covariance_budget.py)
 * [checks/check_ns_source_extinction.py](checks/check_ns_source_extinction.py)
+* [checks/check_original_pool_prediction.py](checks/check_original_pool_prediction.py)
 * [checks/check_overlap_buffer_saturation.py](checks/check_overlap_buffer_saturation.py)
 * [checks/check_overlap_determinant.py](checks/check_overlap_determinant.py)
 * [checks/check_overlap_fourth_cycle.py](checks/check_overlap_fourth_cycle.py)
@@ -750,7 +753,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (159)
+## Proof review (160)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -871,6 +874,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p49-source-free-through-and-completion.md](work/review-p49-source-free-through-and-completion.md)
 * [work/review-p50-through-allocation-and-signed-gap.md](work/review-p50-through-allocation-and-signed-gap.md)
 * [work/review-p51-path-retention-and-projected-attachment.md](work/review-p51-path-retention-and-projected-attachment.md)
+* [work/review-p62-original-pool-optimal-prediction.md](work/review-p62-original-pool-optimal-prediction.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -952,7 +956,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (242)
+## Result and check report (245)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -976,6 +980,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/bridge-gram-transfer-checks.json](output/bridge-gram-transfer-checks.json)
 * [output/bubble-marginal-endpoint-checks.json](output/bubble-marginal-endpoint-checks.json)
 * [output/bulk-pin-posterior-checks.json](output/bulk-pin-posterior-checks.json)
+* [output/check-original-pool-prediction.json](output/check-original-pool-prediction.json)
 * [output/checks/native-parity-saturation.json](output/checks/native-parity-saturation.json)
 * [output/cjn-free-repair-checks.json](output/cjn-free-repair-checks.json)
 * [output/clearing-resolvent-publication-2026-10-08.md](output/clearing-resolvent-publication-2026-10-08.md)
@@ -989,6 +994,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/compensation-localization-checks.json](output/compensation-localization-checks.json)
 * [output/connected-support-separator-checks.json](output/connected-support-separator-checks.json)
 * [output/contact-transport-checks.json](output/contact-transport-checks.json)
+* [output/continuation-p62-original-pool-optimal-prediction-2026-10-12.json](output/continuation-p62-original-pool-optimal-prediction-2026-10-12.json)
+* [output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md](output/continuation-p62-original-pool-optimal-prediction-2026-10-12.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1197,7 +1204,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (268)
+## Source record (270)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
@@ -1230,6 +1237,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/connected-support-separator-obstruction.json](input/sources/connected-support-separator-obstruction.json)
 * [input/sources/contact-count-entropy-reduction.json](input/sources/contact-count-entropy-reduction.json)
 * [input/sources/contact-transport-certificate.json](input/sources/contact-transport-certificate.json)
+* [input/sources/continuation-audit-p62-2026-10-12.json](input/sources/continuation-audit-p62-2026-10-12.json)
 * [input/sources/continuation-frontier-2026-10-07.json](input/sources/continuation-frontier-2026-10-07.json)
 * [input/sources/continuation-frontier-2026-10-08.json](input/sources/continuation-frontier-2026-10-08.json)
 * [input/sources/covariance-matched-observation-reference.json](input/sources/covariance-matched-observation-reference.json)
@@ -1381,6 +1389,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/ordinary-fold-mesoscopic-source-separation.json](input/sources/ordinary-fold-mesoscopic-source-separation.json)
 * [input/sources/ordinary-fold-record-source-separation.json](input/sources/ordinary-fold-record-source-separation.json)
 * [input/sources/original-four-source-contact-and-response.json](input/sources/original-four-source-contact-and-response.json)
+* [input/sources/original-pool-optimal-prediction.json](input/sources/original-pool-optimal-prediction.json)
 * [input/sources/overlap-buffer-saturation.json](input/sources/overlap-buffer-saturation.json)
 * [input/sources/p27-predictable-information-continuation.json](input/sources/p27-predictable-information-continuation.json)
 * [input/sources/p28-query-information-payments.json](input/sources/p28-query-information-payments.json)
