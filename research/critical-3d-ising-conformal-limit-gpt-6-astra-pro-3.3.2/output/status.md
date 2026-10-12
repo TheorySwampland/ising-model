@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 108 status — even-source native and full positive marked records
+
+**Original proposition: OPEN.** [EN](../work/even-source-native-component-localization.md), [PC](../work/even-source-positive-current-localization.md) and their [separate complete independent reviews](../work/review-even-source-component-localization.md) are adopted in the [batch108 report](batch108-report.md). For each fixed 2m original marks, all marked odd components and, separately, the complete positive sourced-plus-vacuum record have exact free-box TV equal to exit probability. The ghost coefficient layer, true source moment, local integer-count tightness, full-source tails and upper-coupling box schedule are explicitly paid.
+
+The inverse-loss susceptibility row and original non-Gaussian floor remain unpaid. The fixed exponent/amplitude, full law uniqueness and complete conformal hierarchy remain open; fixed-m and full-source limitations are retained. [Batch107](https://github.com/ACACIA0047/ising-model/commit/389f475becfdae45a11832189797d917a81ed517) is published and verified. The source-averaged deletion identity is a separate successor, with its own review.
+
 ## Batch 107 status — genuine free boxes through a growing upper-coupling window
 
 **Original proposition: OPEN.** [HF](../work/growing-upper-coupling-free-box-window.md) and its [complete independent review with original-author acceptance](../work/review-growing-upper-coupling-free-box-window.md) are adopted in the [batch107 report](batch107-report.md). Exact finite deletion, original source-normalizer tails and the spin moment sandwich now transfer the critical normalized field and marked native parity record to actual free boxes with a specified slowly diverging delta_N N^2 and R_N/N. The whole-field tightness and same-critical-subsequence identification conditions are separately paid.

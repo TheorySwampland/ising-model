@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 107 — a growing upper-coupling free-box window
+## Latest research batch: 108 — all marked components at fixed even source order
+
+The [batch108 report](output/batch108-report.md) adopts [EN](work/even-source-native-component-localization.md) and [PC](work/even-source-positive-current-localization.md), each with its own complete verdict in the [independent review](work/review-even-source-component-localization.md). Exact original even-mark priors now admit uniform free-box localization of all marked odd components, and separately of all positive sourced-plus-vacuum components with every internal count. A positive ghost layer supplies the finite reflected screen; source tails and the actual box-scale thermal costs are paid.
+
+The original fixed-power non-Gaussian conformal-limit target remains OPEN. Absolute TV does not bound the different LNR inverse-loss root row. [Batch107](https://github.com/ACACIA0047/ising-model/commit/389f475becfdae45a11832189797d917a81ed517) is published and verified; peer units remain read-only.
+
+## Previous research batch: 107 — a growing upper-coupling free-box window
 
 The [batch107 report](output/batch107-report.md) adopts [HF](work/growing-upper-coupling-free-box-window.md) / [complete independent review and original-author acceptance](work/review-growing-upper-coupling-free-box-window.md). Actual free boxes at increased coupling now admit a specified slow delta_N N^2 tending to infinity, with R_N/N tending to infinity and all box-scale likelihood and source-tail costs paid. The critical normalization, all fixed Schwartz moments and transforms, corresponding subsequential field laws and full marked native parity record are retained.
 

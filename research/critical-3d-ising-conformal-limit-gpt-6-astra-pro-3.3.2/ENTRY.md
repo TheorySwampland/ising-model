@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 108 — complete localization for every fixed even source order
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch108 report](output/batch108-report.md) adopts [EN](work/even-source-native-component-localization.md), [PC](work/even-source-positive-current-localization.md) and their [separate complete independent verdicts](work/review-even-source-component-localization.md). A finite reflected-ghost coefficient layer localizes all components carrying any of 2m original marks. PC additionally retains the actual positive sourced-plus-vacuum union and every internal integer count. Each result keeps the true even-moment mark prior, repeated marks, disconnected unions and full Schwartz source tails.
+
+Exact deletion gives complete-record TV equal to exit probability. Critical compact-source exit is at most C_m N/(R-N), and the HF/ES window transfers both records to actual upper-coupling free boxes. Every statement fixes m. LNR's inverse-loss root row, a positive Binder floor, fixed normalization and the full non-Gaussian conformal limit remain open. [Batch107](https://github.com/ACACIA0047/ising-model/commit/389f475becfdae45a11832189797d917a81ed517) is published and verified. All other units remain read-only.
+
 ### Current continuation: batch 107 — a growing upper-coupling window in genuine free boxes
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch107 report](output/batch107-report.md) adopts [HF](work/growing-upper-coupling-free-box-window.md) and its [complete independent review with original-author acceptance](work/review-growing-upper-coupling-free-box-window.md). For a specified simultaneous schedule, genuine free boxes at beta_c + delta_N retain the full critical normalization, every fixed signed Schwartz moment and transform, each already convergent critical field limit, and the complete marked native parity record. The schedule permits delta_N N^2 to diverge slowly while R_N/N tends to infinity.
