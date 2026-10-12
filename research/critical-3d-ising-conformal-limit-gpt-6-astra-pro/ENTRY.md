@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P73 report](output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.md), [P73 route record](work/p73-original-prefix-tails-articulation-information-and-gram-time-integral.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P72](output/continuation-p72-original-weighted-attachment-and-core-information-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P74 report](output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.md), [P74 route record](work/p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P73](output/continuation-p73-original-prefix-tails-articulation-information-and-gram-time-integral-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P74: four-mark fees, two-terminal information and cyclic block costs
+
+[ATW](work/actual-attachment-fees-near-four-marks.md) controls the actual attachment carrier with initial-density tails and target-only two-visit bounds. On the same explicit H/IP-H positive-deficit family, the true P60.28 remainder reduces with vanishing error to its four-mark/prefix window. The retained window fee, positive mass and physical response remain unpaid.
+
+[R2C](work/two-terminal-response-and-original-information.md) exactly contracts source-free one/two-terminal occupied-support pieces, protects all possible source and plane vertices, and sums true exterior masses. One bounded allowance pays the entire selected conditional record; the original signed PS16 response-record gap remains open with unchanged q, bins and overflow. [BGL](work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md) pays the actual same-output Gram likelihood and GDB time integral at a finite cyclic-block cost. Its fixed-core family is not a three-dimensional exhaustion; general growing cubic-core cost and the signed inverse-Gram tensor remain unpaid.
+
+All three complete independent reviews, actual author acceptances, exact histories and completed P73 publication/Forum receipts are preserved in the [P74 formation record](output/continuation-p74-four-mark-fees-two-terminal-information-and-cyclic-block-costs-2026-10-12.json). The [PG/AM59 reception](work/p74-current-peer-gram-moment-intake.md) credits only its fully read time-zero scope; the [AMT/PSB intake](work/p74-latest-peer-report-intake.md) is report-only. Continue the actual weighted carrier, positive response and same original signed information target. All O1–O5 remain OPEN.
 
 ## P73: original prefix tails, articulation information and Gram time integrals
 

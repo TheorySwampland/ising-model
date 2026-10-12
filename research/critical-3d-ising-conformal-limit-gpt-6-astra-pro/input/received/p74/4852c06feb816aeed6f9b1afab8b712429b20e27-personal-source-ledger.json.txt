@@ -1,0 +1,860 @@
+{
+  "schema": "BGL-complete-independent-review-personal-ledger-v1",
+  "unit": "Ising 3.3.1",
+  "reviewer": "/root",
+  "sole_author": "/root/peer_audit_b",
+  "created_UTC": "2026-10-12T21:01:08.660419+00:00",
+  "decision": "PASS all BGL1–22 and all unnumbered proof/example/source/limit claims within explicit finite scope",
+  "main": {
+    "path": "/workspace/scratch/feb981e0eb0a/bgl-review/independent-review.md",
+    "bytes": 19619,
+    "LF": 101,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "d733b0fc8fdabc6f7381466985b7f9b27c7a0190be04e02ed5336c2d0f5d3a35",
+    "git_blob": "2988e56261d9842e10a9587e3feca802dc429f87"
+  },
+  "independence": {
+    "noncontributor": true,
+    "new_formula_or_proof_or_parameter_or_repair_supplied": false,
+    "prior_roles": "Unit receiving editor; earlier complete GDB independent reviewer. Assignment and source navigation only for BGL. Nonblind roles disclosed.",
+    "new_BGL_review_vote": 1,
+    "new_ancestor_review_votes": 0,
+    "author_acceptance_is_later_separate_event": true
+  },
+  "counts": {
+    "mandatory_revisions": 0,
+    "optional_mathematical_revisions": 0,
+    "unresolved_objections": 0,
+    "blockers": 0,
+    "author_revisions_requested": 0,
+    "reviewer_repairs": 0,
+    "added_hypotheses": 0
+  },
+  "candidate_actual_reads": [
+    {
+      "file": "original-gram-likelihood-at-a-finite-cyclic-block-cost.md",
+      "ranges": [
+        [
+          1,
+          307
+        ]
+      ],
+      "display_chunks": [
+        "393769"
+      ],
+      "identity": {
+        "original": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/original-gram-likelihood-at-a-finite-cyclic-block-cost.md",
+        "copy": "/workspace/scratch/feb981e0eb0a/bgl-review/received/original-gram-likelihood-at-a-finite-cyclic-block-cost.md",
+        "bytes": 22913,
+        "LF": 307,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ea5c633ec0df7a03d10d1a2bddff76c182542aa49c7727650ba63447a97d87a5",
+        "git_blob": "9e89dd7c81c5cdc5384a6658eaf08d8d86b242f5"
+      },
+      "full_personal_read": true
+    },
+    {
+      "file": "author-source-ledger.json",
+      "ranges": [
+        [
+          1,
+          259
+        ],
+        [
+          260,
+          280
+        ],
+        [
+          281,
+          560
+        ],
+        [
+          561,
+          797
+        ]
+      ],
+      "display_chunks": [
+        "b85bfd",
+        "59e7d8",
+        "ad440b",
+        "59e7d8"
+      ],
+      "clip_recovery": "Initial combined display clipped269–277; completed reread260–280. No unresolved gap.",
+      "identity": {
+        "original": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/author-source-ledger.json",
+        "copy": "/workspace/scratch/feb981e0eb0a/bgl-review/received/author-source-ledger.json",
+        "bytes": 47968,
+        "LF": 797,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "50a0b7f2c2e16a2e42592e6d1862eff9949d12c156e4614d7c29a854370d244b",
+        "git_blob": "91a26c553c5465874725c268c453240110fa4ac1"
+      },
+      "full_personal_read": true
+    },
+    {
+      "file": "author-freeze.json",
+      "ranges": [
+        [
+          1,
+          109
+        ]
+      ],
+      "display_chunks": [
+        "d5d13c"
+      ],
+      "identity": {
+        "original": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/author-freeze.json",
+        "copy": "/workspace/scratch/feb981e0eb0a/bgl-review/received/author-freeze.json",
+        "bytes": 18282,
+        "LF": 109,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1618a8b6a4b49845f27f9c85768c8da8a5596e60617f05c647b09ead6796c62f",
+        "git_blob": "d549f79dfa58d0e916252578827059e441ae5743"
+      },
+      "full_personal_read": true
+    },
+    {
+      "file": "remote-source-verification.json",
+      "ranges": [
+        [
+          1,
+          355
+        ]
+      ],
+      "display_chunks": [
+        "561b7a"
+      ],
+      "identity": {
+        "original": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/remote-source-verification.json",
+        "copy": "/workspace/scratch/feb981e0eb0a/bgl-review/received/remote-source-verification.json",
+        "bytes": 21803,
+        "LF": 355,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "20f35031e6b5cc5fb2c108ba0aa6c7a0eae3d01af8756be2934f28c3ab17d35a",
+        "git_blob": "428fbb50998c694547168cf60929ba3babbc2573"
+      },
+      "full_personal_read": true
+    },
+    {
+      "file": "opening-identity-guard.json",
+      "ranges": [
+        [
+          1,
+          159
+        ]
+      ],
+      "display_chunks": [
+        "5a1240"
+      ],
+      "identity": {
+        "original": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/opening-identity-guard.json",
+        "copy": "/workspace/scratch/feb981e0eb0a/bgl-review/received/opening-identity-guard.json",
+        "bytes": 6258,
+        "LF": 159,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "97b9e9a2618a5a0bc597df7c9efdef5d17e5339a12a627323ecc9639c36233da",
+        "git_blob": "bc221c3a45ab86b174b21a649051d350d2166b5e"
+      },
+      "full_personal_read": true
+    }
+  ],
+  "candidate_distinct_full_LF": 1727,
+  "sources": [
+    {
+      "id": "TG-main",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/sources/triangle-block-current-domination.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/TG-main.md",
+        "bytes": 30956,
+        "LF": 528,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7cf9f21f99c166ccc5096eda6752857f90e7c076c0483ca816e8fb0877b5484f",
+        "git_blob": "c78de06b3c39c4261075b62ac9912fb92f8b5626"
+      },
+      "operative_scope": "Complete original component domination, all single-vertex gluing endpoint cases, source mixture and Gram propagation; inherited constant-one edges/triangles.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/triangle-block-current-domination.md",
+      "fixed_ref": "2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc",
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            185
+          ],
+          [
+            186,
+            365
+          ],
+          [
+            366,
+            528
+          ]
+        ],
+        "display_chunks": [
+          "ddec54",
+          "3818ce",
+          "608be4"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "TG-review",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/sources/review-triangle-block-current-domination.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/TG-review.md",
+        "bytes": 36107,
+        "LF": 369,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "e09c213ced1c0ae3e2fa00fdca6b993338941085a11b25767b502add3032ad04",
+        "git_blob": "a70062c8a71ffdd5423cc40f41e757cea98fe0d1"
+      },
+      "operative_scope": "Complete earlier TG independent proof review, zero new TG vote.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-triangle-block-current-domination.md",
+      "fixed_ref": "2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc",
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            190
+          ],
+          [
+            191,
+            369
+          ]
+        ],
+        "display_chunks": [
+          "8ab9d0",
+          "6873d2"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "TG-acceptance",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/sources/TG-acceptance.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/TG-acceptance.md",
+        "bytes": 8118,
+        "LF": 56,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "6afd89fee24ab4db8ba3e2b87a24a0140501b3c847f5ead8bc273d68e6b3e051",
+        "git_blob": "d524dab52a41c6dd1f224439e7ca64d0388da799"
+      },
+      "operative_scope": "Actual old TG author reception only.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch45-tg-author-acceptance.md",
+      "fixed_ref": "2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc",
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            56
+          ]
+        ],
+        "display_chunks": [
+          "06fc5f"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "FC-main",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/sources/four-cycle-current-domination.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/FC-main.md",
+        "bytes": 36237,
+        "LF": 604,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f9f819279f162b36b3e9a3c3f66ba55249cd135a7d47b7d801c93be08b6bb1cf",
+        "git_blob": "738ebd9e701914d40cd3644722b098d3dcb59938"
+      },
+      "operative_scope": "Complete repeated/distinct endpoint upset proof for a chordless four-cycle and attached cost-one assemblies.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination.md",
+      "fixed_ref": "2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc",
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            205
+          ],
+          [
+            206,
+            410
+          ],
+          [
+            411,
+            604
+          ]
+        ],
+        "display_chunks": [
+          "0bf173",
+          "8aaa08",
+          "0638e9"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "FC-review",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/sources/review-four-cycle-current-domination.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/FC-review.md",
+        "bytes": 39967,
+        "LF": 442,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "89398e9a8c6811469fb93e8e566b4e880c332423dc2a641f1141a5f4e1986094",
+        "git_blob": "e17b7608d4da2af7170850af3b74830ac402157a"
+      },
+      "operative_scope": "Complete earlier FC independent proof review, zero new FC vote.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-four-cycle-current-domination.md",
+      "fixed_ref": "2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc",
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            155
+          ],
+          [
+            156,
+            310
+          ],
+          [
+            311,
+            442
+          ]
+        ],
+        "display_chunks": [
+          "7c0c27",
+          "ab5e46",
+          "bbd50c"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "FC-acceptance",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/sources/FC-acceptance.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/FC-acceptance.md",
+        "bytes": 10523,
+        "LF": 64,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1f2304228c09fc8306b94ac0072dfb68e72613c5109ad7a80e612fa7a0317edd",
+        "git_blob": "b2c6d51523d0da6a7b392de757c76bdd17dfdd17"
+      },
+      "operative_scope": "Actual old FC author reception only.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination-author-acceptance.md",
+      "fixed_ref": "2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc",
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            64
+          ]
+        ],
+        "display_chunks": [
+          "06fc5f"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "GL-main",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/positive-time-deletion-control/sources/gram-likelihood-forest-payment.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/GL-main.md",
+        "bytes": 21137,
+        "LF": 330,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "dc9e2fcbc454e4f38090eb37d77bf210d470fa53bd3bd6ee7408d2e7a7a6d5c2",
+        "git_blob": "3fbd1217a482f7cbcdcbcf95e5a30b98ee68906b"
+      },
+      "operative_scope": "Exact original Gram law and first component mass; own old complete read retained, GL22 reread.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-likelihood-forest-payment.md",
+      "fixed_ref": "dd3ed35a005473b28f42ae94e23318e3863e9a19",
+      "own_historical_complete_reading": {
+        "ranges": [
+          [
+            1,
+            180
+          ],
+          [
+            181,
+            330
+          ]
+        ],
+        "display_chunks": [
+          "d53ab5",
+          "891e28"
+        ],
+        "evidence": "/workspace/scratch/feb981e0eb0a/gdb-review/personal-source-ledger.json",
+        "completed_by_actual_clock": "2026-10-12T19:47:25+00:00",
+        "not_inherited_from_another_actor": true
+      },
+      "fresh_additional_reading": {
+        "ranges": [
+          [
+            235,
+            269
+          ],
+          [
+            270,
+            330
+          ]
+        ],
+        "display_chunks": [
+          "8dfcef",
+          "99773d"
+        ],
+        "full": false
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "GL-review",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/positive-time-deletion-control/sources/review-gram-likelihood-forest-payment.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/GL-review.md",
+        "bytes": 18790,
+        "LF": 157,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "268ac7956f7f3a964b688adfd06d6f922f0ff2e573cf03de9f9413e923c1cb7a",
+        "git_blob": "69c513289e96d23a1b7ca27691fbcdb6c95a22af"
+      },
+      "operative_scope": "Own earlier full read retained, zero fresh ancestor vote.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-likelihood-forest-payment.md",
+      "fixed_ref": "dd3ed35a005473b28f42ae94e23318e3863e9a19",
+      "own_historical_complete_reading": {
+        "ranges": [
+          [
+            1,
+            157
+          ]
+        ],
+        "display_chunks": [
+          "11b3f6"
+        ],
+        "evidence": "/workspace/scratch/feb981e0eb0a/gdb-review/personal-source-ledger.json",
+        "completed_by_actual_clock": "2026-10-12T19:47:25+00:00",
+        "not_inherited_from_another_actor": true
+      },
+      "fresh_additional_reading": {
+        "ranges": [],
+        "display_chunks": [],
+        "full": false
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "DC-main",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-weighted-fee-followup/sources/DC-main.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/DC-main.md",
+        "bytes": 9801,
+        "LF": 153,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "e11771d63b5d502a4e991028a33268e1ad06250091d52770a6f098c48e4891fb",
+        "git_blob": "bc23af8ab7624d2dcd305065830ca404554a6f73"
+      },
+      "operative_scope": "Exact initial second moment and increasing fixed marks; own earlier full read, DC7 reread.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+      "fixed_ref": "dd3ed35a005473b28f42ae94e23318e3863e9a19",
+      "own_historical_complete_reading": {
+        "ranges": [
+          [
+            1,
+            153
+          ]
+        ],
+        "display_chunks": [
+          "5946d1"
+        ],
+        "evidence": "/workspace/scratch/feb981e0eb0a/gdb-review/personal-source-ledger.json",
+        "completed_by_actual_clock": "2026-10-12T19:47:25+00:00",
+        "not_inherited_from_another_actor": true
+      },
+      "fresh_additional_reading": {
+        "ranges": [
+          [
+            90,
+            136
+          ],
+          [
+            136,
+            153
+          ]
+        ],
+        "display_chunks": [
+          "8dfcef",
+          "99773d"
+        ],
+        "full": false
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "DC-review",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-weighted-fee-followup/sources/DC-review.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/DC-review.md",
+        "bytes": 13658,
+        "LF": 158,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "4f716fe0df408bf566e5b87783d6810f65cf579832406e8d5e95e8d8833373c7",
+        "git_blob": "d83caca8eb3a9ae229894259a3223bec4b36e9df"
+      },
+      "operative_scope": "Own earlier full read retained, zero fresh ancestor vote.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-deletion-covariance-fee.md",
+      "fixed_ref": "dd3ed35a005473b28f42ae94e23318e3863e9a19",
+      "own_historical_complete_reading": {
+        "ranges": [
+          [
+            1,
+            158
+          ]
+        ],
+        "display_chunks": [
+          "319d53"
+        ],
+        "evidence": "/workspace/scratch/feb981e0eb0a/gdb-review/personal-source-ledger.json",
+        "completed_by_actual_clock": "2026-10-12T19:47:25+00:00",
+        "not_inherited_from_another_actor": true
+      },
+      "fresh_additional_reading": {
+        "ranges": [],
+        "display_chunks": [],
+        "full": false
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "GM-main",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/gaussian-geometry-source-preparation/sources/GM-main.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/GM-main.md",
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+      },
+      "operative_scope": "Full Gaussian critical convolution ceiling; only infinite homogeneous GM5 used here.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md",
+      "fixed_ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            201
+          ]
+        ],
+        "display_chunks": [
+          "84559e"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "GM-review",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/gaussian-geometry-source-preparation/sources/GM-review.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/GM-review.md",
+        "bytes": 18212,
+        "LF": 114,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+      },
+      "operative_scope": "Complete GM review and finite/infinite scope boundary.",
+      "new_ancestor_vote": 0,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-root-mass-in-the-original-current-iic.md",
+      "fixed_ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            114
+          ]
+        ],
+        "display_chunks": [
+          "6e711c"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": true
+    },
+    {
+      "id": "GDB-main",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/positive-time-deletion-control/actual-gram-deletion-hessian-from-likelihood-moments.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/GDB-main.md",
+        "bytes": 19594,
+        "LF": 220,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ed77038dd4874a32db6b1a304ffe61d95f10300eae1e44f936e23ab2616ff76e",
+        "git_blob": "8f6ca57bb16f7b3432f5ec035f4e3d8e93e497fa"
+      },
+      "operative_scope": "Accepted same-output positive-Gram quartic absorption and triangular integration, GDB16 and unchanged inverse-Gram remainder.",
+      "new_ancestor_vote": 0,
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            220
+          ]
+        ],
+        "display_chunks": [
+          "7fa338"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": false
+    },
+    {
+      "id": "GDB-review",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/gdb-review/independent-review.md",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/GDB-review.md",
+        "bytes": 18802,
+        "LF": 133,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0df070d46abf3f8a19e4754825959e1d0421fb505465c6a57b81bdd1a2696555",
+        "git_blob": "fd820e39715bca1d792d2a6b7a2802d44e1a2eac"
+      },
+      "operative_scope": "My own earlier complete noncontributor review; no new ancestor vote.",
+      "new_ancestor_vote": 0,
+      "own_historical_complete_reading": {
+        "ranges": [
+          [
+            1,
+            133
+          ]
+        ],
+        "display_chunks": [
+          "own earlier final complete self-reading documented by original GDB review freeze"
+        ],
+        "evidence": "/workspace/scratch/feb981e0eb0a/gdb-review/personal-source-ledger.json",
+        "completed_by_actual_clock": "2026-10-12T19:57:42.318676+00:00",
+        "not_inherited_from_another_actor": true
+      },
+      "fresh_additional_reading": {
+        "ranges": [],
+        "display_chunks": [],
+        "full": false
+      },
+      "fresh_remote_whole_body": false
+    },
+    {
+      "id": "GDB-actual-acceptance",
+      "original_author_source_path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/positive-time-deletion-control/author-acceptance.json",
+      "exact_reviewer_copy": {
+        "path": "/workspace/scratch/feb981e0eb0a/bgl-review/sources/GDB-actual-acceptance.json",
+        "bytes": 9935,
+        "LF": 217,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c6073b497813a798a2f299ed3bad9a0bf37d52bcef59679867b13afc45afee12",
+        "git_blob": "a1e8b9121044e7f5cbd562daee1883246e1a24f7"
+      },
+      "operative_scope": "Actual GDB author acceptance and exact scope; not a BGL acceptance.",
+      "new_ancestor_vote": 0,
+      "fresh_reading": {
+        "full": true,
+        "ranges": [
+          [
+            1,
+            217
+          ]
+        ],
+        "display_chunks": [
+          "c5d50b"
+        ],
+        "completed_by_actual_clock": "2026-10-12T20:53:06+00:00",
+        "clock_precision": "Conservative second-precision bound from actual displayed clock; not claimed exact finishing instant."
+      },
+      "fresh_remote_whole_body": false
+    }
+  ],
+  "fresh_source_totals": {
+    "complete_mathematical_LF": 2478,
+    "complete_actual_source_acceptance_LF": 337,
+    "own_historical_mathematical_LF_retained": 931,
+    "own_additional_GL_LF": 96,
+    "own_additional_DC_LF": 64,
+    "overlap_not_counted_twice": true
+  },
+  "primary": {
+    "url": "https://arxiv.org/html/2107.09243v3",
+    "fresh_tool_results": [
+      "turn62view0",
+      "turn64view0",
+      "turn64view1",
+      "turn64view2"
+    ],
+    "actual_scope": "Finite ferromagnetic model displayed LF48–49; full Theorem 1.1 and its scope at62–68; Corollary1.3 at73–81 and adjacent signed-field-ray nonmonotonicity limitation. Initially clipped open not credited. Complete targeted find results recovered theorem and corollary.",
+    "full_paper_or_primary_proof_read": false,
+    "external_theorem_is_premise": true
+  },
+  "bounded_comparison": {
+    "FCM": {
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/cyclic-gram-likelihood/sources/FCM-main.md",
+        "bytes": 23740,
+        "LF": 499,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "12f0b7b797e18c04f93d2cb9d82f57171f0fcfc175fe4b83648d8f5c918d88cc",
+        "git_blob": "c5699e20b860b65556ef1c549832879bf32ce3d7"
+      },
+      "fresh_actual_ranges": [
+        [
+          1,
+          110
+        ]
+      ],
+      "display_chunks": [
+        "c7aa86"
+      ],
+      "rest_111_499_and_complete_review_read_now": false,
+      "scope": "Explicit bounded-whole-positive-component/equal-source/global-rate statements only. Not BGL premise.",
+      "new_ancestor_vote": 0
+    },
+    "CNH_CSH": "Only my actual fixed-ref batch56 report121LF; no inherited author proof reading, no BGL premise or review vote.",
+    "PG_AM59": "Separate complete intake completed and frozen before this review; not BGL premise.",
+    "MFC": "No root body reading and no adopted premise."
+  },
+  "own_historical_ledger": {
+    "identity": {
+      "path": "/workspace/scratch/feb981e0eb0a/gdb-review/personal-source-ledger.json",
+      "bytes": 35476,
+      "LF": 652,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "dc906e463590be787c3ace73178647b529eb1c1cdccb8f02467b2b83b1858d1c",
+      "git_blob": "4fb9a3353ecafcb3a8f168c588333e0afcd8605e"
+    },
+    "fresh_body_scope": "Four selected GL/DC source entries and primary entry only, displayed6608a4; fullold ledger not freshly reread.",
+    "original_freeze": {
+      "path": "/workspace/scratch/feb981e0eb0a/gdb-review/review-freeze.json",
+      "bytes": 26300,
+      "LF": 163,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "7198a7936cd9fb1ad423a0739406df81daf8d5cbd2b01669c01d7f0380c95708",
+      "git_blob": "d2d3925bf1379a745c5f9aa9e923fc31b55740a6"
+    }
+  },
+  "verification": {
+    "opening": {
+      "path": "/workspace/scratch/feb981e0eb0a/bgl-review/opening-identities.json",
+      "bytes": 2724,
+      "LF": 64,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "61d0e8c704dc03319531415206c8ce8c9a5c61de3a7763c6fd3e94ae48bbdd3c",
+      "git_blob": "d238639e7cddd771a55954a54243ee1df8528937"
+    },
+    "source_opening": {
+      "path": "/workspace/scratch/feb981e0eb0a/bgl-review/source-opening-identities.json",
+      "bytes": 27480,
+      "LF": 661,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "9d3dff1c3bab1133f5cc71f30fad34e2dafae5c759c98fcb812127c42ab7a857",
+      "git_blob": "c1d70f15154c46d53332878a69629d30fccb3fad"
+    },
+    "whole_preservation": {
+      "path": "/workspace/scratch/feb981e0eb0a/bgl-review/preservation-verification.json",
+      "bytes": 32084,
+      "LF": 847,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "950515e2fbaf46eb441b3e24bec52e4e7c79397f62a39ba97824e40cac55b934",
+      "git_blob": "e111ddd9c4f58ba393c7adbd78213c3e6885eb23"
+    },
+    "fresh_remote": {
+      "path": "/workspace/scratch/feb981e0eb0a/bgl-review/remote-source-verification.json",
+      "bytes": 14262,
+      "LF": 290,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "61dae8a60f9260d70ded0f23ac24da6eb240da1238d13b05d5a5e64af93acdb9",
+      "git_blob": "259da2920957a18fd60c97dcdae78ec19200ad9f"
+    },
+    "large_preservation_arrays": "Parsed and compared administratively; not semantic reads of all protected ancestors."
+  },
+  "review_main_actual_self_reading": {
+    "full_range": [
+      1,
+      101
+    ],
+    "display_chunks": [
+      "d515b8",
+      "aebc08"
+    ],
+    "first_actual_complete_self_read_by_clock": "2026-10-12T20:55:39+00:00",
+    "second_full_read_clock": "2026-10-12T20:59:46.916491+00:00"
+  },
+  "scope_boundaries": [
+    "Connected finite positive-coupling blocks and permitted single-vertex gluing only.",
+    "No uniform general cubic-box sum-log-cost or original GDB17 input proved.",
+    "No signed inverse-Gram tensor bound, P60.28 total fee, positive selected response, complete-record limit, O1–O5 closure."
+  ],
+  "method": "All mathematics by hand. Self-written uv run --offline python only for text/JSON/copy/bytes/hash/clock. No mathematical code, diagnostics, enumeration, simulation, CAS, received helper, Git CLI or AGENTS2 body read. Only new reviewer scratch files written.",
+  "freeze_pending": "This ledger and remote record must be actually read in final full form before creating a separate freeze. No future freeze read or author acceptance recorded."
+}

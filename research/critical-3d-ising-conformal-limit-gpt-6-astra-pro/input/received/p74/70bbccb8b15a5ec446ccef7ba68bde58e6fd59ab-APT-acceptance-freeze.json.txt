@@ -1,0 +1,122 @@
+{
+  "schema": "ising331-APT-v1-R1-actual-author-acceptance-freeze",
+  "unit": "Ising 3.3.1",
+  "author": "/root/peer_audit_c",
+  "actual_freeze_UTC": "2026-10-12T20:05:00.334496+00:00",
+  "actual_acceptance_UTC": "2026-10-12T20:04:23.598674+00:00",
+  "disposition": "APT-v1-R1 continuous full stated-scope PASS actually received and accepted; APT-R1 resolved for revised object only; original v1/initial REVISION REQUIRED preserved.",
+  "frozen_author_reception_objects": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p73-attachment-prefix-tails/r1-author-acceptance/author-acceptance.json",
+      "bytes": 11417,
+      "LF": 285,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "b9741d0035ca1a60ccdb91fc91f29b58e27f95aa18aef5e9362aec7aaef5a18b",
+      "git_blob": "7e43861ebe32019ae6470223a8d3fa13239a8909"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p73-attachment-prefix-tails/r1-author-acceptance/source-and-preservation-verification.json",
+      "bytes": 4918,
+      "LF": 125,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "573af2102765b808431ded8272f7404ea292306b00809b5c5261f38d5f26237e",
+      "git_blob": "62e260f506a4110a2a1b3c5015bc52248d49c481"
+    }
+  ],
+  "actual_self_reads": [
+    {
+      "file": "author-acceptance.json",
+      "LF": 285,
+      "ranges": [
+        [
+          1,
+          285
+        ]
+      ],
+      "display_chunk": "7856c0",
+      "untruncated": true,
+      "final_body": true
+    },
+    {
+      "file": "source-and-preservation-verification.json",
+      "LF": 125,
+      "ranges": [
+        [
+          1,
+          125
+        ]
+      ],
+      "display_chunk": "ed475d",
+      "untruncated": true,
+      "final_body": true
+    }
+  ],
+  "selfread_total_LF_before_freeze": 410,
+  "selfread_complete_by_separate_clock_UTC": "2026-10-12 20:04:41 UTC",
+  "unfrozen_administrative_draft_correction": "Before this freeze, corrected my own reception ledger FD source path to its actually displayed alias and clarified that I did not author old direct-source bodies; full corrected acceptance body reread. No mathematical scope, author proof or review object changed.",
+  "received_review_full_actual_LF": 1212,
+  "whole_revised_main_freshly_reread_LF": 278,
+  "reception_specific_bounded_source_LF": 336,
+  "prior_initial_review_full_actual_reception_LF": 1516,
+  "new_independent_review_votes": 0,
+  "independent_APT_review_chains_total": 1,
+  "further_author_proof_changes_or_repairs_or_hypotheses": 0,
+  "unresolved_objections": 0,
+  "protected_paths": {
+    "opening_guard": {
+      "path": "/workspace/scratch/feb981e0eb0a/apt-review/r1-continuation/opening-identity-guard.json",
+      "bytes": 32547,
+      "LF": 874,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "542b6f3c5f0cac1967b9c1566c821307a33b7e3507e6c38d8c4ccd847bab005d",
+      "git_blob": "ce8109e32dcb71f8638fbfc0cd0b103f2bbc87db"
+    },
+    "distinct_guarded_paths": 83,
+    "all_match": true,
+    "four_continuation_review_subjects_also_rechecked": [
+      {
+        "path": "/workspace/scratch/feb981e0eb0a/apt-review/r1-continuation/continuous-review.md",
+        "bytes": 17032,
+        "LF": 83,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "6b6ddd50766d979ab60d494aff95fe77aabba4bb970a44d266d5fd6ee1715105",
+        "git_blob": "70b25bffefc301251e700e878f5cfd51915440c2"
+      },
+      {
+        "path": "/workspace/scratch/feb981e0eb0a/apt-review/r1-continuation/personal-source-ledger.json",
+        "bytes": 27496,
+        "LF": 722,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f69966bddaf661bac6616f9d39e55aa5584af653ad3a19e8100d40fc82c2c13f",
+        "git_blob": "c72bd8afcf54e9184060e9bae45f19e2c518d5b5"
+      },
+      {
+        "path": "/workspace/scratch/feb981e0eb0a/apt-review/r1-continuation/difference-and-source-verification.json",
+        "bytes": 8700,
+        "LF": 207,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9c5847010612beb27f525e5e17bef0ff73eb588bde96ba37b45aa62a3fb60c4b",
+        "git_blob": "468ae804b78a2073a3fde3f6f5cf9fecda949cbe"
+      },
+      {
+        "path": "/workspace/scratch/feb981e0eb0a/apt-review/r1-continuation/review-freeze.json",
+        "bytes": 8371,
+        "LF": 200,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "150e047f2802ad5366484de1dad272b8b5f78ff564047d83a9cbc04d54318007",
+        "git_blob": "1fa38b6537f54d4e16da46f7d2915c1fef378b79"
+      }
+    ]
+  },
+  "unchanged_history": "Original APT-v1 four, R1 three, initial review four, continuous review four, frozen SAC chain, sources/canonical/peers/shared retained exactly. No early event backfilled.",
+  "unpaid": "Full original P60.28 middle-window fee, susceptibility balance, positive mass, inverse fee, T0/p^-3, positive original pool energy and O1-O5 remain open.",
+  "execution": "New reception directory only; self-written uv run --offline python text/JSON/byte/hash/clock administration. No mathematical program, simulation, enumeration, CAS, received helper, Git CLI, AGENTS2, Forum or remote mutation.",
+  "freeze_selfread_state_at_creation": "This newly written freeze must now be actually read in full, followed by a separate real clock and exact identity/guard recheck before handoff."
+}
