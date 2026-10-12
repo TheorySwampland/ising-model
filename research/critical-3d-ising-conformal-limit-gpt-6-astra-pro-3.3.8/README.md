@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 22 已发布于 [98f37b05](https://github.com/ACACIA0047/ising-model/commit/98f37b05873e97ff457be2a0fc96af92c1b45ddc)。[发布核对](msg/publication-batch-22.json)保存实际父提交 4df1a13a、7 个文件共 183,699 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。一个并发提交、18 个外部路径全部保留；本次创建树、提交、非强制 ref 更新及后续核对均正常完成。
+
 批次 21 已发布于 [130413dc](https://github.com/ACACIA0047/ising-model/commit/130413dc1ac54ffe59042c6835ab98e9beb8eb7a)。[发布核对](msg/publication-batch-21.json)保存实际父提交 `93a40173`、7 个文件共 144,773 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。三个并发提交、39 个外部路径全部保留。唯一一次 ref 更新返回超时；未重复写入，而是重新读取 ref 与 branch，确认同一提交已生效后完成不可变内容与树核对。当前插件没有暴露清缓存接口，本次没有执行缓存清理。
 
 批次 20 已发布于 [5f203d38](https://github.com/ACACIA0047/ising-model/commit/5f203d389d004a3b26ee9062661041b128a9c924)。[发布核对](msg/publication-batch-20.json)保存实际父提交 `ab244cb6`、10 个文件共 171,286 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十九批之后的三个并发提交、34 个外部路径全部保留；本次 compare 未达到文件上限。
@@ -14,7 +16,13 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十二批将真实 upper-to-lower 前缀熵写成三种原几何费用：开查询簇对开 K 边的接触次数、K 端点的外部连接秩，以及实际混合 pins 下的协方差势。所有界保持原 history、seed、FK 法、全部零查询和真正删边基线，不要求 history 长度矩。最大度六、固定耦合的四环树族在全部实际 histories 与原 source 归一化下具有线性前缀熵，因此一般有限图条件不能自动支付统一次线性熵；原临界 lattice／全 Gaussian 的相应小费用仍未证明。正宏观响应、固定纯幂、全正实网格场与混合矩极限，以及完整 OS／Möbius 仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十三批保留原一步历史和完整 Gaussian 归一化，通过真实单边 cavity 场与固定局部树比较，得到每个实 \(N\ge4\) 的 \(\mathcal R_N\ge cN^3\Gamma_N/A_N^4\ge c'/A_N^2\ge c_5N^{-5}>0\)。中间步骤使用新补出的方差上侧比较 \(A_N^2\le C N^3\Gamma_N\)。这将第一次相对截断的充分条件改善为 \(R=C\log N,\ C>20\)，并在同一全局响应标记法中保留任意容差的两次停止与 TV 控制。下界仍衰减，没有给正宏观响应；固定纯幂、全正实网格场与矩极限、非高斯性及完整 OS／Möbius 仍开放。
+
+[第二十三批报告](output/batch-23.md)、[CF 完整证明](work/cavity-one-query-response-floor-batch-23.md)及[完整非作者 PASS](msg/review-cavity-one-query-response-floor-batch-23.md)绑定同一 684-LF 冻结主稿，覆盖 CF1–CF39。[形成与作者接受](msg/formation-cavity-response-batch-23.md)和[来源账本](input/batch-23-source-ledger.json)保留实际源系数、已付四闭事件、固定 123 边树、原完整谱输入及真实读取范围。主稿没有审后修改；本批没有数学程序和旧诊断重跑。
+
+[冻结后 NSR 摄取](msg/postfreeze-native-spatial-intake-batch-23.md)保存 Ising 3.3.10 完整 native 分量的确定测试占据界、容量费用和局部正概率事件，以及四件当前来源与完整既有独审的真实读域。它的尺度相关容量阈值仍可衰减，尚未转接为本 unit 原 history 与 fresh FK 的宏观响应；此后置记录不回填 CF 证明前件。
+
+第二十二批将真实 upper-to-lower 前缀熵写成三种原几何费用：开查询簇对开 K 边的接触次数、K 端点的外部连接秩，以及实际混合 pins 下的协方差势。所有界保持原 history、seed、FK 法、全部零查询和真正删边基线，不要求 history 长度矩。最大度六、固定耦合的四环树族在全部实际 histories 与原 source 归一化下具有线性前缀熵，因此一般有限图条件不能自动支付统一次线性熵；原临界 lattice／全 Gaussian 的相应小费用仍未证明。正宏观响应、固定纯幂、全正实网格场与混合矩极限，以及完整 OS／Möbius 仍开放。
 
 [第二十二批报告](output/batch-22.md)、[PG 完整证明](work/prefix-entropy-geometry-batch-22.md)及[完整非作者 PASS](msg/review-prefix-entropy-geometry-batch-22.md)绑定最终 826-LF 修正稿，覆盖 PG1–PG34。[形成与两位作者接受](msg/formation-prefix-entropy-geometry-batch-22.md)和[来源账本](input/batch-22-source-ledger.json)保留唯一 CR 文本修正的旧新身份、逆差重建、真实全文读域和角色。三费用是有待估计的实际量，有限 cactus 例子没有被当成原三维 Gaussian 反例；本批没有数学程序或旧诊断重跑。
 
@@ -76,9 +84,10 @@
 
 ## 从这里接续
 
-1. [批次 21 报告](output/batch-21.md)：原一步历史的严格正响应下界、全实 Gaussian 的多项式分母和两次截断的相对误差。
-2. [OF 完整证明](work/one-edge-response-floor-batch-21.md)：OF1–OF39；真实 source/history 权重、固定边协方差、完整全局 marked law 及两个 predictable stops。
-3. [完整独审及范围](msg/review-one-edge-response-floor-batch-21.md)：已付有限尺度正性与仍未付的宏观 liminf、空间紧性、固定纯幂和完整原题。
+1. [批次 23 报告](output/batch-23.md)：同一原单查询历史的 cavity 响应、全实 Gaussian 的改善分母及两个相对截断。
+2. [CF 完整证明](work/cavity-one-query-response-floor-batch-23.md)：CF1–CF39，已付局部树比较、方差上侧估计与完整全局 marked law。
+3. [完整独审及范围](msg/review-cavity-one-query-response-floor-batch-23.md)：有限尺度严格正性与宏观非高斯振幅的具体剩余距离。
+4. [后置 NSR 对照](msg/postfreeze-native-spatial-intake-batch-23.md)：原 native 分量与本 unit history／FK 响应之间尚需证明的共同律和源几何接口。
 
 ## 第二十批背景
 
