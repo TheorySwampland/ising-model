@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-eighth batch](output/batch-28.md) proves open-pin association for the actual ordinary blue law, arbitrary-exterior comparison above the free uniform-square baseline, and an explicit growing-range ordinary-L2 plane projection bound. All three complete manuscripts have separate full nonauthor PASS reviews and accepted author responses. The original proposition remains **OPEN**.
+
+[WB1–23](work/batch28-ordinary-blue-open-pin-association.md) prove association in the q-increasing/t-decreasing mixed order with compatible membership and open-edge pins, including the actual critical bounded-cylinder passage. The constrained domain posterior, conditional FK kernels and finite normalizers are proved explicitly. Closed-edge pins and physical exterior-coupling order remain separate. [Complete review](msg/batch28-review-blue-association.md).
+
+[SQ1–25](work/batch28-square-exterior-baseline.md) allow an arbitrary finite zero-field ferromagnetic exterior to meet all four vertices of a uniform square. For nonnegative sources the actual mean native variance obeys \(EF_S\ge C_{S,J}^{\mathrm f}/2\). All 64 even-even coefficient tests and the negative opposite-pair correction are paid. Fixed critical plaquette and separately GS-dependent loss corollaries follow. General cyclic/growing cubic cores and intermediate-exterior monotonicity remain open. [Complete review](msg/batch28-review-square-exterior.md).
+
+[PV1–18](work/batch28-range-tracked-plane-projection.md) give a common bound \(C\mathfrak M^2(q_a^2/a)\Gamma_{\beta_c}(r)\), independent of finite range except for its displayed cost, with \(\log\Gamma_\beta(r)=(24\beta+2\log2)r^2+O_\beta(r+\log(r+1))\). Under the stated sampled premise and target power, ranges \(o(\sqrt{\log(1/a)})\) are allowed. The resulting ordinary-L2 projection and Pythagorean residual do not control the full plane predictor or pay OS40. [Complete review](msg/batch28-review-plane-projection.md).
+
+The [intake](input/batch28-intake.md), [exact formation](input/batch28-review-and-formation.json), [canonical plane sources](input/batch28-plane-source-bodies.json), [bounded peer routes](input/batch28-peer-routing.json) and [verified B27 publication](msg/publication-batch27.json) bind the scope. SQ's two review-encoding repairs and PV's five link relocations are separately accepted, with original bodies preserved byte-exact.
+
+### Retained twenty-seventh-batch interface
+
 The [twenty-seventh batch](output/batch-27.md) adds direct zero-field finite membership capture, an audited separation from ordinary free-box approximation, and actual exterior comparison on forests and a specified two-terminal four-cycle. All three complete manuscripts have separate full nonauthor PASS reviews and bound author acceptances. The original proposition remains **OPEN**.
 
 [ZR1–31](work/batch27-zero-field-finite-domain-capture.md) retain the ordinary two-replica law, full Gaussian source and half-Binder convention. For the finite membership observation, a direct one-sided entropy argument gives \(0\le\delta_R-\delta_{R,L}\le16b[1+\log(1/b)]\), with the stated cap/zero endpoint and actual native-domain loss. Explicit choices give errors \(32q_R\) and \(48q_R/\ell_R=o(q_R)\), and respectively \(\log(2+L)\le KR^8\log^6(2+R)\) or \(KR^8\log^8(2+R)\). The retained MR result gives relative recovery on every real scale. Finite observation still integrates the actual exterior; no Binder floor or finite partition algorithm follows. [Complete review](msg/batch27-review-zero-field-reveal.md).

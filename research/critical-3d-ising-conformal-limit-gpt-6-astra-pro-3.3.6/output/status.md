@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Actual ordinary blue open-pin association | Joint association in the q-increasing/t-decreasing mixed order under compatible membership/open-edge pins; fixed-law added-pin order and actual critical bounded-cylinder passage. No closed-edge or physical-coupling comparison. | [WB1–23](../work/batch28-ordinary-blue-open-pin-association.md), [complete review](../msg/batch28-review-blue-association.md) |
+| Arbitrary exterior above the free uniform square | All four terminal attachments, true squared exterior multiplier, all 64 even-even tests; \(EF_S\ge C_{S,J}^{\mathrm f}/2\) for nonnegative sources. General cyclic/cubic/growing supports and intermediate-exterior monotonicity unpaid. | [SQ1–25](../work/batch28-square-exterior-baseline.md), [complete review](../msg/batch28-review-square-exterior.md) |
+| Range-tracked mixed-degree plane projection | Explicit \(\Gamma_\beta(r)\) with common mesh threshold; slowly growing ranges under the declared one-bump and target-power premises. Exact ordinary-L2 projection/residual identity; full predictor and same-OS-norm virial approximation unpaid. | [PV1–18](../work/batch28-range-tracked-plane-projection.md), [complete review](../msg/batch28-review-plane-projection.md) |
 | Direct zero-field actual-domain observation | \(0\le\delta_R-\delta_{R,L}\le\min\{1,16b[1+\log(1/b)]\}\), with full original Gaussian normalization, native free-2βc loss and the zero endpoint. No subGaussian variance-residual assumption or field-error differentiation. | [ZR1–22](../work/batch27-zero-field-finite-domain-capture.md), [complete review](../msg/batch27-review-zero-field-reveal.md) |
 | Explicit zero-field relative capture | Errors \(32q_R\) or \(48q_R/\ell_R=o(q_R)\), with \(\log(2+L)\le KR^8\log^6(2+R)\) or \(KR^8\log^8(2+R)\). MR gives relative recovery on all real scales; actual conditional values retain the exterior and the deficit may vanish. | [ZR23–31](../work/batch27-zero-field-finite-domain-capture.md), [B27 precision table](batch-27.md) |
 | Original free-box versus native-domain separation | Older BC/SF/MR/Wick already give polynomial original-coupling free-box moment/Binder approximation. A common-envelope spin coupling gives the stated zero-field local-TV bound; it does not order the annealed random-domain 2βc loss. Centered-mixture interpretation retained. | [OB1–21](../work/batch27-old-bridge-audit.md), [complete review](../msg/batch27-review-old-bridge.md) |
@@ -124,7 +127,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 27
+## Next estimate after batch 28
+
+The finite-exterior coefficient comparison is paid for a uniform square with all four attachments. Next investigate closure under articulation and the remaining nonadjacent cycle coefficients, then the genuine large cubic core. The actual Gaussian half-Binder still lacks a positive continuum amount. The selected positive full-observer signal reported by the unsuffixed unit must remain on its same physical selection family when testing the stopped-pool observation gap. PV supplies a local ordinary projection, not OS40. [B28 report](batch-28.md), [exact intake](../input/batch28-intake.md), [peer routes](../input/batch28-peer-routing.json).
+
+### Historical next estimate after batch 27
 
 The direct zero-field observation error is now paid at an explicit radius, separately from the older polynomial original-spin free-box approximation. The next missing amount is a positive original-scale opposite covariance, or a quantitative response that supplies it. General cyclic exterior comparison could improve the native boundary-loss payment; the forest and two-terminal square do not cover the growing cubic source. The new plane-observable inputs must still be connected to an actual virial construction. [B27 report](batch-27.md), [exact intake](../input/batch27-intake.md), [peer routes](../input/batch27-peer-routing.json).
 

@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-seventh mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-eighth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,17 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-eighth batch](batch-28.md) adopts complete WB1–23, SQ1–25 and PV1–18 with separate full nonauthor reviews, zero mandatory corrections/blockers/unresolved issues/proof repairs, and complete author acceptances. The [formation](../input/batch28-review-and-formation.json) preserves exact original and publication identities. All older proof bodies remain unchanged.
+
+* [WB](../work/batch28-ordinary-blue-open-pin-association.md) establishes mixed-order association for the actual pair-and-coins law under open/membership pins. It does not turn physical exterior changes into these pins, and does not include arbitrary closed-blue conditioning.
+* [SQ](../work/batch28-square-exterior-baseline.md) now allows arbitrary exterior attachment to all four vertices of a uniform square. The comparison is against the fixed free-square baseline, with both replicas and all ordered even-even tests. The fixed critical plaquette loss corollary keeps the GS complete-law input. General large cyclic cores remain open.
+* [PV](../work/batch28-range-tracked-plane-projection.md) tracks the full mixed-degree range cost and identifies the ordinary plane projection. Small local projection leaves the full predictor norm and the equivalent approximation residual unpaid. Do not convert ordinary and OS norms in the reverse direction or assume an actual virial from a basis response bound.
+* [Bounded peer routes](../input/batch28-peer-routing.json) preserve the P334/P335/P331 reports and precise deeper paths. P334 retains its inverse-score complement, P335's triangle-block graph class does not cover cubic cycles, and P331's selected full-observer signal does not descend automatically to its stopped pool. Report routing supplies no new peer proof vote.
+
+Continue articulation closure and general cycles as separate author research, and the same-law selected-observer interface after complete source adoption. Do not count an unfinished checkpoint as a proof. The exponent, fixed amplitude, every-real-mesh field uniqueness, positive continuum non-Gaussianity and full OS/conformal package remain open. [B27 publication receipt](../msg/publication-batch27.json) is complete; B28's receipt follows verified actual publication and belongs to the next natural batch.
+
+### Historical strongest interface after B27
 
 The [twenty-seventh batch](batch-27.md) adopts complete ZR1–31, OB1–21 and AD1–27 with their separate full nonauthor reviews and author acceptances. The [formation](../input/batch27-review-and-formation.json) and [intake](../input/batch27-intake.md) bind the exact bytes and source scopes. All older proof bodies remain unchanged.
 
