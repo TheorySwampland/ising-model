@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**MCE／FCC 矩与四分量响应接续（2026-10-12）**：两份完整独审及作者实际接受均已完成，各一票 scoped PASS、0必改/阻塞/候选修补。MCE给原测度指数矩与d log(e/d)／Lq密度成本；FCC给整个CMS显式下界证书衰减及四分量10CA误差。原核、两原先验与全实数尺度保留，正终端池响应及原题仍OPEN。[完整报告](output/continuation-moments-and-four-component-response-2026-10-12.md)与[完整证据包](input/moments-and-four-component-response/README.md)。
+
 **MPC 同池混合源与证书衰减接续（2026-10-12）**：[完整主稿](work/mixed-source-pool-prediction-and-current-certificate-decay.md)及[完整独审](work/review-mixed-source-pool-prediction-and-current-certificate-decay.md)已获实际 scoped PASS（0必改/阻塞/修补，一票），作者已接受。原 K_G 与同池原强度试验保留；raw-current 下界证书在固定 B 下按 O(R^(-2/9)) 衰减，不推出实际物理矩或最优预测消失。[报告](output/continuation-mixed-source-pool-current-decay-2026-10-12.md)与[全包](input/mixed-source-pool-current-decay/README.md)。原题 OPEN；MCE/FCC 等后续候选不由此票采用。
 
 FFB／TPG 接续采用 [fresh 全空间基线](work/full-gaussian-baseline-of-the-fresh-terminal-reference.md)与[原強度终端池上界](work/fresh-terminal-gaussian-strength-and-natural-comparison.md)。FFB 163／173 LF 当前完整审查 PASS；TPG-v2 371／137 LF 为同一次完整审查的当前 PASS，v1 230 LF 的归属 R1／REVISE 历史保留，五处归属／版本行修订之外数学不变，不增加第二票。fresh 单份完整 Gaussian 后验满足 \(q_G\le\min(1,\alpha)q_{\rm hard}\)，两份实际完成能量 \(\mathcal E_{\rm fr,pool}\le\min(1,\alpha)^2\min(m,B\delta/p)\)。FFB 的同 fresh 核全空间下界说明 full／pool 差距本身不识别原自然核收益；STC post 原响应满足 \(r_{\rm post}/\alpha\le\sqrt{105\sqrt3 B(3\varepsilon+\delta)}\)。实际自然同池、原物理权重与 fixed-power／全实 mesh 共形目标仍 OPEN。见[批次报告](output/continuation-fresh-full-and-terminal-pool-gaussian-2026-10-12.md)、[来源审计](input/fresh-full-and-terminal-pool-gaussian/source-audit.md)及[完整原生包](input/fresh-full-and-terminal-pool-gaussian/README.md)。

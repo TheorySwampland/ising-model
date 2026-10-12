@@ -1,0 +1,615 @@
+{
+  "kind": "Complete personal analytic MCE-v1 formula, unnumbered text and request coverage",
+  "recorded_at_utc": "2026-10-12T02:29:59.000214+00:00",
+  "main_sha256": "04728bad8bc36dcbaed97a38f002a5a3137fdd429533d7f0724e6d2595e99daa",
+  "actual_main_LF": 307,
+  "formula_count": 27,
+  "request_group_count": 10,
+  "formulas": [
+    {
+      "formula": "MCE1",
+      "actual_tag_LF": 15,
+      "manuscript_argument_LF": [
+        9,
+        18
+      ],
+      "analytic_check": "Same full Gaussian, original positive V and two ordered pi priors; physical repeated marks retained.",
+      "scope_or_dependency": "SSG1; MPC1 and MPC13. Lambda in MCE5 means the original sum w(z)G(0,z), not a new normalizer.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE2",
+      "actual_tag_LF": 23,
+      "manuscript_argument_LF": [
+        18,
+        26
+      ],
+      "analytic_check": "All complete positive integer-current components including isolates; nonnegative C_N and fixed-R bound C_N<=W^2.",
+      "scope_or_dependency": "Actual sourced-plus-vacuum marked P; ordinary completion is appended without changing N.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE3",
+      "actual_tag_LF": 34,
+      "manuscript_argument_LF": [
+        26,
+        44
+      ],
+      "analytic_check": "CMS10 conditional square and same K_G(N) given all pre-color data; actual marginal h_w eta and L2 bound sqrt3.",
+      "scope_or_dependency": "CMS10-11; SSG3-4; CFK F11-14. Independence is only under reference eta.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE4",
+      "actual_tag_LF": 41,
+      "manuscript_argument_LF": [
+        37,
+        44
+      ],
+      "analytic_check": "All integer orders follow from nonnegative coefficient domination by exp(z^2/2); (2n)!/(2^n n!)=(2n-1)!!.",
+      "scope_or_dependency": "QAC2-3; same-reviewer prior bounded Newman primary reading; no signed source, higher Ursell, or actual spectator extension.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE5",
+      "actual_tag_LF": 52,
+      "manuscript_argument_LF": [
+        46,
+        55
+      ],
+      "analytic_check": "MPC original-prior first moment retains both bubble/V and 2 lambda^2/V; actual all-real R^(-1/3) rate.",
+      "scope_or_dependency": "MPC27-28 and35-36, its complete fixed-source passage and actual final full review. Not needed for abstract moment inequalities.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE6",
+      "actual_tag_LF": 64,
+      "manuscript_argument_LF": [
+        59,
+        65
+      ],
+      "analytic_check": "Raising the CMS inequality and Jensen with convex exponent n/2 for every integer n>=2; odd n allowed.",
+      "scope_or_dependency": "Fixed-R deterministic bounded source gives conditional integrability before uniform moment estimates.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE7",
+      "actual_tag_LF": 74,
+      "manuscript_argument_LF": [
+        67,
+        77
+      ],
+      "analytic_check": "Average P, retain h_w, Cauchy against eta, use only eta independence and all-order even moment ceiling.",
+      "scope_or_dependency": "E X^n<=sqrt3(2n-1)!!; n=2 gives d^2<=3sqrt3 and d<=3. No invalid n=1 Jensen.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE8",
+      "actual_tag_LF": 84,
+      "manuscript_argument_LF": [
+        79,
+        87
+      ],
+      "analytic_check": "Monotone nonnegative finite partial sums; exact Gaussian-square series with only 1+t removed.",
+      "scope_or_dependency": "The bound establishes rather than assumes the MGF; 0<=t<1/2.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE9",
+      "actual_tag_LF": 92,
+      "manuscript_argument_LF": [
+        87,
+        95
+      ],
+      "analytic_check": "At t=1/4 use (2n-1)!!<=2^n n!, sum n>=2 is at most sqrt3/2, 1+d/4<=7/4.",
+      "scope_or_dependency": "Uniform constant3 and Markov tail under original P, valid without d<=1.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE10",
+      "actual_tag_LF": 105,
+      "manuscript_argument_LF": [
+        99,
+        108
+      ],
+      "analytic_check": "T=4p log(e/d)>=4p; x^p exp(-x/4) decreases on the tail; integrate the exponential moment.",
+      "scope_or_dependency": "Every fixed real p>=2, 0<d<=1; no unproved density or tail identity.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE11",
+      "actual_tag_LF": 115,
+      "manuscript_argument_LF": [
+        108,
+        118
+      ],
+      "analytic_check": "Small part T^(p-1)d plus tail divided by d L^(p-1), with d^(p-1)L<=dL<=1.",
+      "scope_or_dependency": "Exact A_p; d=0 zero, d>1 not in log domain; all fixed positive moments vanish if d vanishes.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE12",
+      "actual_tag_LF": 124,
+      "manuscript_argument_LF": [
+        120,
+        127
+      ],
+      "analytic_check": "Substitute p=2: A_2=8+192/e^2 and E X^2<=A_2 d log(e/d).",
+      "scope_or_dependency": "Subsequent strengthening of unchanged MPC33, not an amendment or inherited vote.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE13",
+      "actual_tag_LF": 136,
+      "manuscript_argument_LF": [
+        131,
+        139
+      ],
+      "analytic_check": "Each actual pool source mass v_beta(K)<=W_K; mixed certificate and CW fourth-power sum bounded by X_N^2.",
+      "scope_or_dependency": "Pre-color original-current dependence allowed; legal observation measurability remains an extra MPC interface.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE14",
+      "actual_tag_LF": 145,
+      "manuscript_argument_LF": [
+        141,
+        160
+      ],
+      "analytic_check": "Pointwise j<=B multiplies MCE12 on exactly P; no change of law.",
+      "scope_or_dependency": "0<d<=1, zero branches elsewhere, actual sector bound only; unnormalized selected integral.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE15",
+      "actual_tag_LF": 155,
+      "manuscript_argument_LF": [
+        148,
+        160
+      ],
+      "analytic_check": "Holder q,q' and MCE11 with p=2q' give exponent (2q'-1)/q'=2-1/q'=1+1/q.",
+      "scope_or_dependency": "J=||j||Lq(P), q fixed>1; q=infinity returns bounded case; no q=1 claim or mass lower bound.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE16",
+      "actual_tag_LF": 169,
+      "manuscript_argument_LF": [
+        162,
+        172
+      ],
+      "analytic_check": "Substitute the whole increasing d log(e/d) at d<=CR^(-1/3); logarithm alone cannot be bounded this way.",
+      "scope_or_dependency": "Every sufficiently large real R and B_R=o(R^(1/3)/log R). Requires MCE5, the separately adopted MPC28/36 input.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE17",
+      "actual_tag_LF": 179,
+      "manuscript_argument_LF": [
+        174,
+        182
+      ],
+      "analytic_check": "For a=1/q', b=2-1/q', derivative sign is a-b/log(e/d)>0 eventually.",
+      "scope_or_dependency": "Correct real-scale/log powers, fixed-q constants and sufficient J_R growth range; no Binder or alpha relation.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE18",
+      "actual_tag_LF": 189,
+      "manuscript_argument_LF": [
+        184,
+        192
+      ],
+      "analytic_check": "Rearrange MCE16 under the same g_R>=g0>0 and j<=B_R.",
+      "scope_or_dependency": "One-way necessary density allowance only; no attaining construction, sharpness, or physical response floor.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE19",
+      "actual_tag_LF": 201,
+      "manuscript_argument_LF": [
+        196,
+        204
+      ],
+      "analytic_check": "Fair first-spin signs give conditional mean0; A_N is conditional variance and q,Omega-average of sum_D W_D^2.",
+      "scope_or_dependency": "Same K_G(N), fixed original V, no latent component becomes observed.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE20",
+      "actual_tag_LF": 214,
+      "manuscript_argument_LF": [
+        206,
+        217
+      ],
+      "analytic_check": "Jensen for every n>=1, Cauchy retaining h_w, unused replica integrates1; sqrt((4n-1)!!)<=4^n n!.",
+      "scope_or_dependency": "Actual original physical marginal, no conditional replica independence or pointwise h_w bound.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE21",
+      "actual_tag_LF": 226,
+      "manuscript_argument_LF": [
+        219,
+        229
+      ],
+      "analytic_check": "Nonnegative series gives E exp(Y/8)<=1+sqrt3<3; X>=0 and common-P Cauchy give sum exponential bound.",
+      "scope_or_dependency": "No X,Y independence and no small first moment of Y assumed.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE22",
+      "actual_tag_LF": 238,
+      "manuscript_argument_LF": [
+        231,
+        241
+      ],
+      "analytic_check": "T=32rL, XY<=Z^2/4 and z^(2r)exp(-z/16) decreases beyond T for every fixed real r>=1.",
+      "scope_or_dependency": "Tail at most3*4^(-r)*(32r)^(2r)*L^(2r)*(d/e)^(2r); zero product handled directly.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE23",
+      "actual_tag_LF": 247,
+      "manuscript_argument_LF": [
+        241,
+        250
+      ],
+      "analytic_check": "Small part<=dT^(2r-1); divide tail by dL^(2r-1), use d^(2r-1)L<=1.",
+      "scope_or_dependency": "Exact D_r, same zero and d>1 scope; all fixed real r>=1, no small EY premise.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE24",
+      "actual_tag_LF": 262,
+      "manuscript_argument_LF": [
+        252,
+        265
+      ],
+      "analytic_check": "Bounded case r=1; Lq case r=q' plus original-P Holder gives same density/log exponents.",
+      "scope_or_dependency": "Rate substitution via complete expression. Separate actual physical remainder domination by C_N A_N required.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE25",
+      "actual_tag_LF": 274,
+      "manuscript_argument_LF": [
+        269,
+        275
+      ],
+      "analytic_check": "Ordinary P-conditional expectations on two arbitrary pre-color sub-sigma-fields.",
+      "scope_or_dependency": "They need not coincide or be nested; not selected-law means.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE26",
+      "actual_tag_LF": 283,
+      "manuscript_argument_LF": [
+        277,
+        286
+      ],
+      "analytic_check": "Tower preserves E barX=d; separate Jensen preserves exponentials, Cauchy on common P controls their sum.",
+      "scope_or_dependency": "No equality of conditional laws or independence; full second sigma-field permits original Y_N.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    },
+    {
+      "formula": "MCE27",
+      "actual_tag_LF": 294,
+      "manuscript_argument_LF": [
+        288,
+        297
+      ],
+      "analytic_check": "Repeat the identical small/tail split using only nonnegativity, E barX=d and sum exponential bound.",
+      "scope_or_dependency": "Same D_r for all real r>=1; j need not be measurable for either field; optional a_R uses separately paid pointwise domination.",
+      "conclusion": "verified as stated",
+      "mandatory_corrections": 0,
+      "reviewer_supplied_candidate_repairs": 0
+    }
+  ],
+  "whole_manuscript_partition": [
+    {
+      "LF": [
+        1,
+        6
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "Title, formation-time pending history, exact raw-certificate question and OPEN boundary",
+      "review_disposition": "verified within stated scope"
+    },
+    {
+      "LF": [
+        7,
+        56
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "Original law, source conventions, full kernel, all four old interfaces and rate dependency",
+      "review_disposition": "verified within stated scope"
+    },
+    {
+      "LF": [
+        57,
+        96
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "Every integer moment, odd n, d bound, full exponential-series argument and Markov tail",
+      "review_disposition": "verified within stated scope"
+    },
+    {
+      "LF": [
+        97,
+        128
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "All fixed real higher powers, exact threshold constants, all d branches and lower powers",
+      "review_disposition": "verified within stated scope"
+    },
+    {
+      "LF": [
+        129,
+        161
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "Actual current-dependent pool/density domination, Lq norm law and mass normalization",
+      "review_disposition": "verified within stated scope"
+    },
+    {
+      "LF": [
+        162,
+        193
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "Whole-expression monotonicity, all-real rates, growing density range and one-way cost",
+      "review_disposition": "verified within stated scope"
+    },
+    {
+      "LF": [
+        194,
+        266
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "Conditional physical variance, factorial bounds, sum exponential and mixed moments/densities",
+      "review_disposition": "verified within stated scope"
+    },
+    {
+      "LF": [
+        267,
+        298
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "Two arbitrary information fields, conditional means, same tail proof and optional extra domination",
+      "review_disposition": "verified within stated scope"
+    },
+    {
+      "LF": [
+        299,
+        307
+      ],
+      "all_unnumbered_and_numbered_text_covered": true,
+      "scope": "Fixed-law limits, physical nonconclusions, sole authorship, later actual MPC disposition",
+      "review_disposition": "verified within stated scope"
+    }
+  ],
+  "request_groups": [
+    {
+      "request_group": 1,
+      "actual_request_LF": 5,
+      "formulas": [
+        "MCE1",
+        "MCE2",
+        "MCE3",
+        "MCE4",
+        "MCE5"
+      ],
+      "complete_scope": "Full original law/source interfaces, precise QAC all-order input, separately accepted MPC rate",
+      "report_section": 1,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 2,
+      "actual_request_LF": 7,
+      "formulas": [
+        "MCE6",
+        "MCE7"
+      ],
+      "complete_scope": "All integer conditional Jensen, correct independent reference, normalizations and integrability",
+      "report_section": 2,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 3,
+      "actual_request_LF": 9,
+      "formulas": [
+        "MCE8",
+        "MCE9"
+      ],
+      "complete_scope": "Nonnegative series, exact removed coefficients, constant3 and original-law tail",
+      "report_section": 3,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 4,
+      "actual_request_LF": 11,
+      "formulas": [
+        "MCE10",
+        "MCE11",
+        "MCE12"
+      ],
+      "complete_scope": "Every real p>=2, threshold calculus, A_p, zero/large d and all positive powers",
+      "report_section": 4,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 5,
+      "actual_request_LF": 13,
+      "formulas": [
+        "MCE13",
+        "MCE14",
+        "MCE15"
+      ],
+      "complete_scope": "Actual raw mixed/CW domination, bounded/Lq density, true P and selected mass",
+      "report_section": 5,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 6,
+      "actual_request_LF": 15,
+      "formulas": [
+        "MCE16",
+        "MCE17",
+        "MCE18"
+      ],
+      "complete_scope": "Whole-function rate substitution, fixed-q constants, sufficient growth and necessary cost",
+      "report_section": 6,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 7,
+      "actual_request_LF": 17,
+      "formulas": [
+        "MCE19",
+        "MCE20",
+        "MCE21"
+      ],
+      "complete_scope": "Conditional mean zero/variance identity, marginal moment, factorial and sum exponential",
+      "report_section": 7,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 8,
+      "actual_request_LF": 19,
+      "formulas": [
+        "MCE22",
+        "MCE23",
+        "MCE24"
+      ],
+      "complete_scope": "Every real mixed power, D_r, density costs and separate remainder prerequisite",
+      "report_section": 8,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 9,
+      "actual_request_LF": 21,
+      "formulas": [
+        "MCE25",
+        "MCE26",
+        "MCE27"
+      ],
+      "complete_scope": "Unrelated information fields, common original probability, outer density and pointwise interface",
+      "report_section": 9,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    },
+    {
+      "request_group": 10,
+      "actual_request_LF": 23,
+      "formulas": [
+        "MCE1",
+        "MCE2",
+        "MCE3",
+        "MCE4",
+        "MCE5",
+        "MCE6",
+        "MCE7",
+        "MCE8",
+        "MCE9",
+        "MCE10",
+        "MCE11",
+        "MCE12",
+        "MCE13",
+        "MCE14",
+        "MCE15",
+        "MCE16",
+        "MCE17",
+        "MCE18",
+        "MCE19",
+        "MCE20",
+        "MCE21",
+        "MCE22",
+        "MCE23",
+        "MCE24",
+        "MCE25",
+        "MCE26",
+        "MCE27"
+      ],
+      "complete_scope": "Whole307LF, all30+freeze, old/new source/roles, CFK/FRA dedup, limits and actual execution",
+      "report_section": 10,
+      "disposition": "PASS within stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_review_blockers": 0
+    }
+  ],
+  "all_main_lines_covered": true,
+  "mathematical_program": false,
+  "metadata_script_scope": "Only verifies document tag/line coverage structure. All proof checks are this reviewer's written analytic reasoning, not program results.",
+  "candidate_repairs": 0,
+  "final_disposition": "PASS within the exact stated scope"
+}

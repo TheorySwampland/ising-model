@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## MCE／FCC 接续：矩、密度成本与四分量响应
+
+2026-10-12：MCE-v1和FCC-v1分别完成完整独立非作者审查并由各自作者实际接受，均PASS within stated scope、0必改/阻塞/候选修补。MCE在原P下证明指数矩、d log(e/d)和Lq密度成本；FCC证明整个CMS显式lower certificate的fixed-B all-real衰减，并给实际混合矩的四不同raw分量分解与10CA误差。保留原两ordered priors、整数完成、K_G和Gaussian强度；不把证书衰减当作selected U²或最优池预测上界。正池平均响应、native surplus与原三维非Gaussian共形极限保持OPEN。
+
+[MCE完整证明](../work/current-certificate-exponential-tail-and-density-cost.md) · [MCE完整独审](../work/review-current-certificate-exponential-tail-and-density-cost.md) · [FCC完整证明](../work/augmentation-certificate-decay-and-four-component-pool-response.md) · [FCC完整独审](../work/review-augmentation-certificate-decay-and-four-component-pool-response.md) · [研究说明](continuation-moments-and-four-component-response-2026-10-12.md) · [全部证据](../input/moments-and-four-component-response/README.md)。MCE作者root、reviewer source_response_route；FCC作者selected_spin_route、reviewer main_frontier_audit。仅各一票；其他13个unit平等只读，旧pending和原冻结字节不回写。
+
 ## MPC 接续：同池混合源试验与原电流证书衰减
 
 2026-10-12：完整 MPC-v1 已获实际非作者审查 PASS within stated scope，0 必改、0 未解决阻塞、0 修补，作者已实际全文接受。保留两原 ordered prior、实际整数 N、ordinary completion、原 K_G 及原 Gaussian 强度，证明同池混合源下界和合法试验，并在全部实数 R 上给出 d_R<=C R^(-1/3)、g_R<=C B R^(-2/9)。固定 B 的 raw-current 下界证书趋零；这个方向没有给出实际物理响应、selected U² 或 optimal Gaussian prediction 的趋零上界。后续 MCE/FCC/真实池候选各自审查，原题 OPEN。

@@ -1,0 +1,364 @@
+{
+  "reviewer": "/root/main_frontier_audit",
+  "candidate": "MPC-v1",
+  "candidate_main_sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+  "candidate_main_git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706",
+  "complete_main_LF": 390,
+  "verdict": "PASS within stated scope",
+  "mandatory_corrections": 0,
+  "unresolved_blockers": 0,
+  "new_MPC_nonauthor_votes": 1,
+  "new_ancestor_or_TPG_votes": 0,
+  "review": "complete-independent-review.md",
+  "scope": "Every numbered formula plus all unnumbered arguments/definitions/limit passages in the whole candidate; rows are an index, not a substitute for the full proof review.",
+  "findings": [
+    {
+      "id": "N1",
+      "kind": "resolved nonblocking source-location clarification",
+      "description": "SSG31 explicitly supplies the lower c_G comparison; V<=lambda W is separately justified by the already stated MPC28 original F_x<=lambda input, with the old Gaussian positive-spectrum proof read in GM GM5 and prior SWQ contract.",
+      "mandatory": false,
+      "unresolved": false,
+      "candidate_repair_supplied": false
+    }
+  ],
+  "formulas": [
+    {
+      "formula": "MPC1",
+      "review_sections": "2",
+      "check": "Original ordered generating pi_w, full V and a nonzero nonnegative source; independent target pi_w remains distinct.",
+      "boundary": "On-site terms give V>0; zero-weight source sectors are not normalized.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC2",
+      "review_sections": "2, 7",
+      "check": "Actual ordinary completed integer record, complete terminal pool A_beta union endpoints of queried edges, all vertices and full restored N.",
+      "boundary": "Fresh residual graph H does not replace K_G(N).",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC3",
+      "review_sections": "2",
+      "check": "True answered decrements with actual g_k in [0,1]; bound j<=1_A xi, actual bounded sector only.",
+      "boundary": "Future-dependent weights are not moved into a compensator; general current-only j uses the Bayes ratio.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC4",
+      "review_sections": "3, 4",
+      "check": "Complete positive-current component source masses and mixed square C_N(a,b).",
+      "boundary": "Isolates, repeated components and zero source masses remain.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC5",
+      "review_sections": "3",
+      "check": "Every color coordinate of signed connectivity is increasing; both endpoints/root flip/diagonal/global reversal checked.",
+      "boundary": "Coins fixed before colors; no conditional-on-Omega color independence.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC6",
+      "review_sections": "3",
+      "check": "Finite product-association induction; covariance of last-sign conditional means is nonnegative.",
+      "boundary": "No sourced-current FKG or higher-Walsh sign theorem.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC7",
+      "review_sections": "4",
+      "check": "Full ordered source-pair expansion of the conditional overlap B_a and B_b.",
+      "boundary": "Source symbols are coefficients, not new marks.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC8",
+      "review_sections": "4",
+      "check": "Exact conditional epsilon identity with coefficient 4 on distinct same-q augmented components.",
+      "boundary": "Different unordered epsilon pairs are orthogonal.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC9",
+      "review_sections": "4",
+      "check": "Nonnegative averaged source coefficients; diagonal retention and ordered multiplicity 4 p_ij.",
+      "boundary": "p_ij<=1/2; all coincidences included.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC10",
+      "review_sections": "4",
+      "check": "Residual same-color/different-Omega event has exact probability 1/2-p_ij.",
+      "boundary": "A_D B_D dominates componentwise a_i b_i with nonnegative sources.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC11",
+      "review_sections": "4, 5",
+      "check": "4p plus 4(1/2-p) yields the full mixed component square.",
+      "boundary": "Direct mixed proof; no polarization or product of Bessel bounds.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC12",
+      "review_sections": "4, 6",
+      "check": "Source-coordinate monotonicity of fully averaged mixed moments and single-replica even moments.",
+      "boundary": "For random v, condition before coloring first; no edge-monotonicity claim.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC13",
+      "review_sections": "6",
+      "check": "Full original real-R Gaussian w, lambda, V and s with independent noises.",
+      "boundary": "No retuning after deletion, finite-volume cutoff or selection.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC14",
+      "review_sections": "6",
+      "check": "Explicit SSG c_G lower comparison and old positive-definite Gaussian convolution upper comparison; c_G alpha<=k<=alpha.",
+      "boundary": "N1 resolved citation-location clarification distinguishes the two source contracts.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC15",
+      "review_sections": "6",
+      "check": "Natural density h_w L2<=sqrt3; C2=3sqrt3; single second<=3BV; C6=sqrt31185 from 11!!.",
+      "boundary": "Replica independence only under eta; random v paid by fixed-N monotonicity.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC16",
+      "review_sections": "7",
+      "check": "Actual completed g_R with full N; record-measurable v<=w1_E; rho<=1.",
+      "boundary": "g_R is not identified with an LH auxiliary hit or native surplus.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC17",
+      "review_sections": "7",
+      "check": "Legal same-pool coefficients, original Gaussian intensity and two conditional independent noises.",
+      "boundary": "rho=0, empty pool, countable ell2 noise/ell1 signal handled; no latent information grant.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC18",
+      "review_sections": "7",
+      "check": "Conditional global-q centering and independent noise give integral UT=k integral UU_v>=k g_R.",
+      "boundary": "Uses actual pre-color j and same physical kernel.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC19",
+      "review_sections": "7",
+      "check": "Exact four noise-average terms bounded by m+6Bk+C2Bk^2.",
+      "boundary": "Both mixed second-moment terms retained; no selected-replica independence.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC20",
+      "review_sections": "7",
+      "check": "Finite-measure projection Cauchy with exact unnormalized m convention and k bounds.",
+      "boundary": "Positive upper denominator avoids dividing by zero trial variance; m=0 separately.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC21",
+      "review_sections": "8",
+      "check": "Range [0,1], conditional-record Lipschitz upper constant t/sqrt2 and centered response.",
+      "boundary": "Spatial monotonicity is not asserted.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC22",
+      "review_sections": "8",
+      "check": "Independent Gaussian damping; leading moment conditioned before lowering damping; sine remainder with six powers and constant C6/3.",
+      "boundary": "Signed sample integrand not assumed nonnegative; weighted AM-GM is under actual selected law.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC23",
+      "review_sections": "8",
+      "check": "Deterministic t with bounded alpha and hypothetical positive g0 leaves half the leading term; energy>=r_t^2/m.",
+      "boundary": "Sufficient interface only; positive g0 not proved and excluded asymptotically by this certificate's decay.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC24",
+      "review_sections": "9",
+      "check": "Raw full-current component square equals sum over all physical x,y connections; X_N=C_N/V.",
+      "boundary": "No odd-support or root-biased replacement.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC25",
+      "review_sections": "9",
+      "check": "Distinguishable-link switching bijection at fixed total factorial current weight.",
+      "boundary": "a=b, x=y, all cross collisions and zero sectors included.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC26",
+      "review_sections": "5, 9",
+      "check": "Normalized supported-sector identity and actual fixed-sector complete-record TV passage.",
+      "boundary": "Connection is nonlocal; F19 with fixed extra roots, not only F15–16; RHS uses local spins.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC27",
+      "review_sections": "9",
+      "check": "Exact original generating G_ab cancellation, all ordered a,b sums and independent target normalization.",
+      "boundary": "Unselected expectation first; j reappears later only by explicit domination.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC28",
+      "review_sections": "9",
+      "check": "Repeated-label Wick pairings give bubble/V plus 2lambda^2/V.",
+      "boundary": "Both crossed pairings and full V are retained.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC29",
+      "review_sections": "10",
+      "check": "Actual critical free SG all-integer N^(4/3) lower bound and infrared pointwise upper bound.",
+      "boundary": "No strict-growth main or changing finite-volume susceptibility adopted.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC30",
+      "review_sections": "10",
+      "check": "Near displacement part <=|B_L|/(c_G lambda); far part <=epsilon_L.",
+      "boundary": "Fixed L, then all-real R, then L infinity.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC31",
+      "review_sections": "10",
+      "check": "Separate lambda/W split and lambda^2/V<=lambda/(c_GW).",
+      "boundary": "V/W^2 decay alone is insufficient and not used as substitute.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC32",
+      "review_sections": "10",
+      "check": "CMS diagonal followed by same-kernel conditional Jensen gives X_N^4<=E_N U^4 and 105sqrt3 ceiling.",
+      "boundary": "Natural h_w retained; X_N and U laws are not identified.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC33",
+      "review_sections": "10",
+      "check": "Holder exponents 3/2 and 3 give E X^2<=(E X)^(2/3)(E X^4)^(1/3).",
+      "boundary": "Nonnegative raw X under original unselected current law.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC34",
+      "review_sections": "10",
+      "check": "Pathwise C_N(w,v)<=C_N and actual j<=B give uniform pool/selection certificate decay; CW also bounded.",
+      "boundary": "No upper bound on selected U2, augmentation remainder or actual prediction energy.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC35",
+      "review_sections": "11",
+      "check": "Exact lattice Gaussian square completion and uniform translated one-dimensional sum bound.",
+      "boundary": "Half-integer shifts and real R included; no continuum equality.",
+      "status": "PASS within exact stated scope"
+    },
+    {
+      "formula": "MPC36",
+      "review_sections": "11",
+      "check": "IR shells yield bubble/V<=CR^-1/3, lambda^2/V<=CR^-1, d_R<=CR^-1/3, g_R<=CB R^-2/9.",
+      "boundary": "Compact [1,2] absorbed; growing B only via B d_R^(2/3), sufficient o(R^(2/9)).",
+      "status": "PASS within exact stated scope"
+    }
+  ],
+  "review_request_groups": [
+    {
+      "request_group": 1,
+      "title": "Actual experiment and selection",
+      "review_sections": "2, 7",
+      "coverage": "MPC1–3; all marks and integer answers; original completion, true j and Bayes distinction.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 2,
+      "title": "Product-color monotonicity",
+      "review_sections": "3, 5",
+      "coverage": "MPC5–6; endpoints, root, diagonal, global reversal and countable bounded passage.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 3,
+      "title": "Mixed-source expansion and cancellation",
+      "review_sections": "4",
+      "coverage": "MPC7–12; all coefficients, p<=1/2, residual variance and adaptive source monotonicity.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 4,
+      "title": "Actual critical component passage",
+      "review_sections": "5",
+      "coverage": "CFK F17–19/F21–23 personally reread; exact fixed-source extraction; global connection, original mark restoration and no infinite four-source premise.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 5,
+      "title": "Gaussian profile and integrability",
+      "review_sections": "6, 7",
+      "coverage": "MPC13–17; actual lambda, c_G, h_w, C2/C6, random source and zero/countable cases; N1 clarified.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 6,
+      "title": "Legal same-pool trials",
+      "review_sections": "7",
+      "coverage": "MPC17–20; same record/noise coordinates, absence of latent data, finite-measure denominator and m.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 7,
+      "title": "Bounded positive probe",
+      "review_sections": "8",
+      "coverage": "MPC21–23; range/Lipschitz, conditioning order, damping, weighted-AM-GM constants and conditional g floor.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 8,
+      "title": "Switching and exact prior summation",
+      "review_sections": "5, 9",
+      "coverage": "MPC24–28; full factorial currents, all collisions, same original generating and target laws, both crossed terms.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 9,
+      "title": "Critical decay and rate",
+      "review_sections": "10, 11",
+      "coverage": "MPC29–36; actual weak SG, real R, two separate ratios, Jensen/Holder, lattice shell rate, growing B.",
+      "status": "fully covered"
+    },
+    {
+      "request_group": 10,
+      "title": "Attribution, source scope and original target",
+      "review_sections": "1, 6, 12, 13",
+      "coverage": "All current candidate documents read; precise prior/current scopes, SSG sole author/CMS joint author, TPG context, comparison sources and non-converse.",
+      "status": "fully covered"
+    }
+  ],
+  "unnumbered_coverage": [
+    "Product-association induction and all endpoint/global-reversal cases",
+    "Complete nonlocal connection event passage via fixed-root complete-record TV and finite-source positive-probability sector restriction",
+    "Countable color, epsilon and source polynomial truncations",
+    "General-current-j conditional Bayes ratio versus record-only ordinary residual vacuum",
+    "Original Gaussian center-maximum bound and explicit c_G lower bound kept as separate source contracts",
+    "Exact noise moments, projection argument and all m/rho/source zero branches",
+    "Sine identity, damping conditioning and weighted degree-six AM-GM remainder",
+    "Canonical distinguishable-link path switching and all parity collisions",
+    "Both original pair sums and two separately vanishing critical ratios",
+    "Lattice shifted Gaussian and shell estimates, compact scales and growing-density bound",
+    "TPG same-pool contextual observer and exclusion from proof premises",
+    "Historical and current authorship/read scopes, excluded AE/CCS direct reading claims, primary limits and original target"
+  ]
+}

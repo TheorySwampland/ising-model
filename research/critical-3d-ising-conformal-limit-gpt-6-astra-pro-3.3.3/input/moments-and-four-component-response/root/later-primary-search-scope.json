@@ -1,0 +1,40 @@
+{
+  "unit": "Ising 3.3.3",
+  "kind": "Post-MCE-freeze bibliographic search scope",
+  "original_problem": "OPEN",
+  "calls": [
+    {
+      "engine": "system1",
+      "query_count": 2,
+      "requested_domains": [
+        "arxiv.org"
+      ],
+      "requested_recency_days": 730,
+      "queries": [
+        "\"three-dimensional\" Ising \"non-Gaussian\" scaling limit rigorous",
+        "\"Ising\" \"conformal invariance\" \"three dimensions\" proof"
+      ],
+      "returned_ref_family": "turn346",
+      "outcome": "Mostly irrelevant search results and older survey abstracts, including results outside the requested domain; no theorem adopted and no claim of exhaustive recall."
+    },
+    {
+      "engine": "system2",
+      "query_count": 1,
+      "queries": [
+        "site:arxiv.org three dimensional Ising non Gaussianity scaling limits Duminil Copin Panis"
+      ],
+      "returned_ref_family": "turn347",
+      "relevant_primary_abstract_ids": [
+        "1707.00520",
+        "2309.05797",
+        "2112.04248",
+        "1912.07973"
+      ],
+      "outcome": "Abstract/search-result scope only in this search; no new full article opened, no new proof premise."
+    }
+  ],
+  "new_complete_primary_paper_reads": 0,
+  "new_mathematical_premises": 0,
+  "changes_to_frozen_MCE": 0,
+  "negative_search_is_not_nonexistence_proof": true
+}
