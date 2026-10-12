@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "No original fixed-power non-Gaussian limiting field or scale-uniform Binder floor. P62 pays the full nonlinear pool upper and actual no-hit unscaled energy error; P63 pays bounded-selection physical u2 and an all-site probe. P64 retains alpha squared for the gated optimal pool upper and gives a conditional exterior innovation. Positive actual random-pool response, weighted actual boundary mass, exact P60.28 and the original geometric complete-variance input remain unpaid. No joint-collapse family or common-family intersection is constructed. P65 pays the actual near-root whole-component boundary-pair sector only. Its two-extending-component remainder and the actual AR15 inverse-weight tail remain unpaid; no positive actual response or Binder floor follows. P66 pays alpha-squared pool-gate removal on E5/4 and closes FCB covariance-product positivity by a full-anchor vanishing theorem. True boundary-hit and actual pool positive response remain unpaid; DC finite allocation obstruction pays no original P60.28 tail."
+      "gap": "No original fixed-power non-Gaussian limiting field or scale-uniform Binder floor. P62 pays the full nonlinear pool upper and actual no-hit unscaled energy error; P63 pays bounded-selection physical u2 and an all-site probe. P64 retains alpha squared for the gated optimal pool upper and gives a conditional exterior innovation. Positive actual random-pool response, weighted actual boundary mass, exact P60.28 and the original geometric complete-variance input remain unpaid. No joint-collapse family or common-family intersection is constructed. P65 pays the actual near-root whole-component boundary-pair sector only. Its two-extending-component remainder and the actual AR15 inverse-weight tail remain unpaid; no positive actual response or Binder floor follows. P66 pays alpha-squared pool-gate removal on E5/4 and closes FCB covariance-product positivity by a full-anchor vanishing theorem. True boundary-hit and actual pool positive response remain unpaid; DC finite allocation obstruction pays no original P60.28 tail. P67 pays finite-Lq whole-predictor upper/tail estimates at actual attachment cost, and a collective boundary-hit comparison. Its small-cut geometric certificate vanishes if Rq_R tends to zero, as the requested target would imply. This does not upper-bound actual full response; positive original joint hit, family/mass/cost conditions and P60.28 remain unpaid."
     },
     {
       "id": "O4",
@@ -845,6 +845,21 @@
         "work/review-p66-removing-the-pool-gate-at-quadratic-observation-scale.md"
       ],
       "note": "OPRM fixed n=27 and eta=5/4. Both original ordered priors, actual parity field and same record family remain. No selected padding, IIC law replacement, family intersection or all-real uniform sixth moment."
+    },
+    {
+      "id": "P67_ORIGINAL_ROOT_LIKELIHOOD_MOMENTS_AND_ACTUAL_COST",
+      "status": "established_input",
+      "statement": "Original OPRM/PRT/ACW strict E_eta moment transfer and ICT finite-cap attachment-density Lq norms with the real squared allocation cost; applicable finite parameters remain explicit.",
+      "requires": [
+        "CURRENT",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "evidence": [
+        "input/sources/whole-pool-optimal-prediction-at-finite-density-cost-adoption.json",
+        "work/whole-pool-optimal-prediction-at-finite-density-cost.md",
+        "work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md"
+      ],
+      "note": "Exact original ordered priors, genuine unselected parity padding, same strict record family and finite admitted cap. This input establishes the stated norms under their actual parameters, not a small growing allocation cost, normalized mass or family intersection."
     }
   ],
   "claims": [
@@ -5902,38 +5917,119 @@
         "work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md"
       ],
       "note": "BCV1-20: k_t E[Z D_R,t,0]<=M_B(m_plus_(r-1))^2+eta_R,r. First all-real R->infinity at fixed r, then r->infinity. All anchors and deterministic gates; fixed B. E[Z D]->0 for fixed finite t; k_t_R E[Z D]->0 for arbitrary finite-valued deterministic t_R. Actual U_far, Xi and full J are not thereby upper-bounded by a vanishing quantity."
+    },
+    {
+      "id": "ORIGINAL_FINITE_LQ_POOL_PREDICTION_SCALED_TAIL",
+      "title": "Original optimal-pool prediction at finite Lq density and alpha-squared tail",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_UNGATED_POOL_PREDICTION_SCALED_TAIL",
+        "P67_ORIGINAL_ROOT_LIKELIHOOD_MOMENTS_AND_ACTUAL_COST"
+      ],
+      "proofs": [
+        "work/whole-pool-optimal-prediction-at-finite-density-cost.md",
+        "work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md"
+      ],
+      "note": "LQE1-26 and complete unnumbered scope: finite original Bq and Kr with r>2q-prime give the whole energy bound and exact unnormalized observable-gate tail at alpha squared. Actual finite-cap attachment norms and strictly feasible same-E_eta examples remain explicit. No positive mass/response, cap removal, cost balance, normalization or collapse-family intersection is fabricated."
+    },
+    {
+      "id": "ORIGINAL_COLLECTIVE_BOUNDARY_SPIN_PROBE",
+      "title": "Bounded collective boundary-spin probe and actual cut-hit comparison",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ISING_WICK_HIERARCHY",
+        "P62_CFK_SSG_ORIGINAL_PHYSICAL_LAW",
+        "ORIGINAL_FIXED_CUT_BOUNDARY_COVARIANCE_COMPARISON"
+      ],
+      "proofs": [
+        "work/bounded-boundary-spin-probes-and-actual-hit-mass.md",
+        "work/review-p67-bounded-boundary-spin-probes-and-actual-hit-mass.md"
+      ],
+      "note": "CB1-18 and complete unnumbered scope: labelled ordinary Wick, sine remainder and complete-component first signs give T>=c_tau Q-plus, with measurable nonnegative anchor optimization. The actual FCB likelihood gives a collective cut response lower certificate. The positive weighted collective premise is unpaid in CB and target-conditionally excluded for that cut mechanism by GBC."
+    },
+    {
+      "id": "ORIGINAL_GEOMETRIC_COLLECTIVE_CERTIFICATE_TARGET_OBSTRUCTION",
+      "title": "Gaussian hole geometry and target-conditional collective cut obstruction",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_COLLECTIVE_BOUNDARY_SPIN_PROBE",
+        "P65_FIXED_SOURCE_ROOT_TWO_HIT",
+        "P65_ACTUAL_FIXED_HOLE_BOUNDARY_PAIR_CONTRACT"
+      ],
+      "proofs": [
+        "work/gaussian-geometry-cost-of-small-hole-cuts.md",
+        "work/review-p67-gaussian-geometry-cost-of-small-hole-cuts.md"
+      ],
+      "note": "GBC1-19 and complete unnumbered scope: deterministic Gaussian boundary inequality keeps the actual hole-edge fee; full original root first moment and pool/selector Cauchy bound give E[Z Q]<=Bc_p min(1/2,sqrt(2C0 Rq_R(6+t/lambda_R))). Vanishing additionally assumes Rq_R->0; correctly multiplied certificate decays for every finite-valued deterministic t_R. Requested target second-moment scaling implies that condition, without proving the target variance or exponent. No actual U_far/Xi/J/predictor upper decay follows."
     }
   ],
-  "coverage": "P66 removes the actual pool gate at alpha squared scale using the original sixth moment on E5/4. FCB pays the exact fixed-hole cut likelihood and near source-part error; BCV proves its all-anchor covariance product lower mechanism vanishes, including the correctly multiplied growing-cut version. Four complete distinct noncontributor reviews and actual author acceptances are retained: UQE, FCB, BCV and the DC finite method obstruction. Actual positive boundary-hit/pool response, the exact P60.28 fee, original-plane fine-count KL and O1-O5 remain unpaid.",
+  "coverage": "P67 extends original whole-pool optimal energy and its alpha-squared tail to genuine finite-Lq density with actual attachment cost. CB supplies an unsquared collective-spin boundary-hit lower certificate. GBC pays its exact Gaussian geometry/hole/selector upper bound and proves certificate decay under additional Rq_R-to-zero, which follows if the original target second-moment scaling exists. Actual variance scaling, positive original boundary-hit/pool response, P60.28, the original-plane fine-count KL rate and O1-O5 remain unproved.",
   "review_date": "2026-10-12",
   "records": [
+    {
+      "title": "P67 LQE whole pool optimal prediction at finite density cost",
+      "proof": "work/whole-pool-optimal-prediction-at-finite-density-cost.md",
+      "source": "input/sources/whole-pool-optimal-prediction-at-finite-density-cost-adoption.json",
+      "scope": "Entire unnormalized original optimal-pool energy and its exact alpha-squared gate tail for finite pre-color Lq density, with original source bias, same strict E_eta moments, actual finite-cap attachment and allocation costs. No positive response, mass, family intersection or P60.28 payment.",
+      "evidence_status": "written derivation prepared for publication; one complete separate noncontributor review, actual author acceptance and full root reception. Frozen author objects and exact raw reviews are preserved; any canonical URL-only relocation has a verified inverse."
+    },
+    {
+      "title": "P67 CB bounded boundary spin probes and actual hit mass",
+      "proof": "work/bounded-boundary-spin-probes-and-actual-hit-mass.md",
+      "source": "input/sources/bounded-boundary-spin-probes-and-actual-hit-mass-adoption.json",
+      "scope": "Bounded collective boundary-spin probe via ordinary labelled Wick and actual complete-component first signs; unsquared Q-plus lower bound for real uncolored hit mass and actual FCB cut/color response certificate. No positive weighted mass or addition to the original observer.",
+      "evidence_status": "written derivation prepared for publication; one complete separate noncontributor review, actual author acceptance and full root reception. Frozen author objects and exact raw reviews are preserved; any canonical URL-only relocation has a verified inverse."
+    },
+    {
+      "title": "P67 GBC gaussian geometry cost of small hole cuts",
+      "proof": "work/gaussian-geometry-cost-of-small-hole-cuts.md",
+      "source": "input/sources/gaussian-geometry-cost-of-small-hole-cuts-adoption.json",
+      "scope": "Elementary Gaussian small-cut geometry with the actual hole fee, original complete-root first moment and dependent selector/pool payment. Quantitative collective certificate bound; vanishing only with additional Rq_R-to-zero, including correctly multiplied arbitrary finite-valued cuts. The original target implies that condition; actual target variance scaling and actual full response bounds remain unproved.",
+      "evidence_status": "written derivation prepared for publication; one complete separate noncontributor review, actual author acceptance and full root reception. Frozen author objects and exact raw reviews are preserved; any canonical URL-only relocation has a verified inverse."
+    },
+    {
+      "title": "P67 finite-cost prediction and collective-cut target obstruction synthesis",
+      "proof": "work/p67-finite-density-prediction-and-collective-boundary-gap.md",
+      "source": "input/sources/p67-finite-density-prediction-and-collective-boundary-gap.json",
+      "scope": "Synthesis of three separately reviewed results and bounded read-only peer intakes, with source/assumption/limit distinctions and the exact prior P66 publication and Forum receipts. No new synthesis theorem or review vote.",
+      "evidence_status": "written derivation prepared for publication; complete review and actual author acceptance records are preserved for all three subjects; original obligations remain OPEN."
+    },
     {
       "title": "P66 UQE removing the pool gate at quadratic observation scale",
       "proof": "work/removing-the-pool-gate-at-quadratic-observation-scale.md",
       "source": "input/sources/removing-the-pool-gate-at-quadratic-observation-scale-adoption.json",
       "scope": "Entire original ungated optimal prediction energy and exact unnormalized gate-tail difference retain alpha squared. Fixed-source actual K6; uniform critical bound on the same E5/4 only; bounded pre-color density.",
-      "evidence_status": "written derivation prepared for publication; one complete separate independent noncontributor review, actual author acceptance and full root adoption. Exact author objects remain unchanged. Any canonical review URL-only relocation has a verified inverse and exact raw archive."
+      "evidence_status": "published written derivation; commit a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5; one complete separate independent noncontributor review, actual author acceptance and full root adoption. Exact author objects remain unchanged. Any canonical review URL-only relocation has a verified inverse and exact raw archive."
     },
     {
       "title": "P66 FCB boundary covariance mass across actual hole cuts",
       "proof": "work/boundary-covariance-mass-across-actual-hole-cuts.md",
       "source": "input/sources/boundary-covariance-mass-across-actual-hole-cuts-adoption.json",
       "scope": "Actual fixed-hole closed-cut subprobability and covariance lower certificate; near source-part error paid by original NB budget. The later BCV result proves that this particular covariance certificate cannot carry positive asymptotic mass.",
-      "evidence_status": "written derivation prepared for publication; one complete separate independent noncontributor review, actual author acceptance and full root adoption. Exact author objects remain unchanged. Any canonical review URL-only relocation has a verified inverse and exact raw archive."
+      "evidence_status": "published written derivation; commit a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5; one complete separate independent noncontributor review, actual author acceptance and full root adoption. Exact author objects remain unchanged. Any canonical review URL-only relocation has a verified inverse and exact raw archive."
     },
     {
       "title": "P66 BCV fixed cut boundary covariance certificate vanishes",
       "proof": "work/fixed-cut-boundary-covariance-certificate-vanishes.md",
       "source": "input/sources/fixed-cut-boundary-covariance-certificate-vanishes-adoption.json",
       "scope": "Full-anchor weighted covariance certificate vanishes for fixed finite cut t; the correctly multiplied certificate vanishes for all finite-valued deterministic t_R. Actual boundary-hit, far-pair and full-response quantities remain unpaid.",
-      "evidence_status": "written derivation prepared for publication; one complete separate independent noncontributor review, actual author acceptance and full root adoption. Exact author objects remain unchanged. Any canonical review URL-only relocation has a verified inverse and exact raw archive."
+      "evidence_status": "published written derivation; commit a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5; one complete separate independent noncontributor review, actual author acceptance and full root adoption. Exact author objects remain unchanged. Any canonical review URL-only relocation has a verified inverse and exact raw archive."
     },
     {
       "title": "P66 route closure and direct-allocation obstruction",
       "proof": "work/p66-ungated-prediction-and-boundary-covariance-gap.md",
       "source": "input/sources/p66-ungated-prediction-and-boundary-covariance-gap.json",
       "scope": "Synthesis of the three completed results, the completely reviewed DC finite method obstruction, actual P65 publication/Forum receipts and bounded concurrent navigation. No additional theorem or review vote.",
-      "evidence_status": "written derivation prepared for publication; DC complete independent review and author acceptance are exact-archived; original fees and O1-O5 remain open."
+      "evidence_status": "published written derivation; commit a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5; DC complete independent review and author acceptance are exact-archived; original fees and O1-O5 remain open."
     },
     {
       "title": "P65 actual boundary pairs near the raw root",
@@ -7016,11 +7112,15 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Continue the original NS stopped capture/source-response experiment. Seek an actual positive boundary-hit or original-pool response beyond the now-vanishing FCB product of pointwise boundary prediction energies, or pay the original weighted P60.28 light-first/large-connector remainder with all real second-current, queried-integer, source, mask and omega/varpi factors. Do not reopen FC21 positivity for fixed t or its multiplied growing-cut variant. UQE pays the alpha-squared gate tail on the same E5/4 family only; actual finite-Lq cost and positive response need their own proof. The sole original-plane fixed-L fine-count KL challenger remains.",
+    "next": "Continue the original NS stopped capture/source-response law. Pay an actual joint boundary-hit/distinct-component or original-pool positive input, or the exact P60.28 weighted light-first/large-connector remainder with all actual second-current, integer, prior, mask, allocation and omega/varpi costs. Credit existing boundary-diagonal payments rather than duplicate them. LQE now pays finite-Lq alpha-squared upper/tail estimates only with its actual cost, normalization and same strict E_eta moments. BCV closes its sitewise covariance certificate unconditionally; GBC closes the separate collective small-cut certificate under Rq_R-to-zero, in particular if the requested target second moments exist. No actual response upper decay or positive mass follows. Keep the sole original unconditioned plane fine-count KL challenger.",
     "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced. P64 RL now preserves a complete independently reviewed failed record-localization attempt: the original unconditioned q and integer-cap bulk activity leave the explicit successful within-bin KL N_(R,L,N). Qualitative record exhaustion pays only its truncation allowance. Continue only toward the original sublogarithmic rate with the same overflow and limit order; do not repeat localization as a new payment.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
   "warnings": [
+    "P67 LQE keeps the actual pre-color finite-Lq density, original source-biased output, same strict E_eta moment family, finite admitted cap and explicit allocation/normalization cost. No density-energy monotonicity, cap removal, common-family intersection or positive response is asserted.",
+    "P67 CB uses a bounded auxiliary spin function only to lower-bound actual hit mass; it is not observed by the original Gaussian pool. Its collective unsquared quotient differs from BCV sitewise trace energies.",
+    "P67 GBC has an additional Rq_R-to-zero hypothesis for vanishing. Old q_R-to-zero and O(1/R) alone do not imply it. Target second-moment scaling would imply it, but is not proved. Arbitrary finite-valued growing cuts have correctly multiplied certificate decay only, not an actual full response upper bound.",
+    "P67 peer intakes retain distinct laws, finite actual caps, scale-decaying floors and finite/subcritical scopes. Their author full readings and root bounded source-intake reception are not interchangeable independent theorem reviews.",
     "P66 UQE controls unnormalized whole optimal energy and unnormalized gate difference for original bounded pre-color j. Uniform sixth moments are paid on E5/4 only; no arbitrary collapse-family intersection or all-real uniform sixth moment is asserted. Separate normalized masses retain their denominators.",
     "P66 FCB and BCV keep complete raw-root integers, both original priors and actual BCR selectors. BCV closes only the product of pointwise boundary linear prediction energies: fixed finite t gives E[Z D]->0; arbitrary growing finite t_R gives k_t_R E[Z D]->0. No vanishing upper bound for true U_far, Xi or full J follows.",
     "P66 FC17 pays near source parts of every pair, beyond P65 whole-contained components. The old P65 statement stays unchanged at its exact scope. The t-independent near budget and qualitative plus-box limit are used with the stated fixed-source limit order.",
@@ -7805,10 +7905,10 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md",
-  "continuation_sources": "input/sources/p66-ungated-prediction-and-boundary-covariance-gap.json",
-  "continuation_publication": "output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md",
-  "continuation_publication_record": "output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.json",
+  "continuation_report": "output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md",
+  "continuation_sources": "input/sources/p67-finite-density-prediction-and-collective-boundary-gap.json",
+  "continuation_publication": "output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md",
+  "continuation_publication_record": "output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.json",
   "archived_continuation": {
     "manuscript": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
     "serialized_record": "output/ns-path-retention-and-projected-attachment-2026-10-09.json",
@@ -7817,27 +7917,233 @@
     "navigation_restored_from": "P51"
   },
   "previous_batch_publication": {
-    "batch": "P65",
+    "repository": "ACACIA0047/ising-model",
     "unit": "Ising 3.3.1",
-    "commit": "60dc9066903d92c7f320d96c0eb9e83706952e45",
-    "parent": "a955af6cb871a39ff888469accbacd2ef6a8110c",
-    "root_tree": "5482d268ac2f19e9fd52522594da37eae115bec1",
-    "own_subtree": "2dc7001d08185d185eea5bd68a7a73a7211cd07b",
-    "committed_utc": "2026-10-12T11:47:05Z",
-    "changed_own_files": 13,
-    "preserved_peer_subtrees": 13,
-    "shared_paths_preserved": true,
-    "exact_changed_blobs_verified": 13,
-    "own_file_count": 1466,
-    "checker": {
-      "current_source": {
-        "blob_pins_checked": 1081,
-        "dependency_paths_checked": 1086,
-        "records_read": 154
+    "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+    "batch": "P66",
+    "commit": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+    "parent": "09c566f084176504afbe206c912168f7fc8f3d99",
+    "committer_time": "2026-10-12T12:47:16Z",
+    "root_tree": "5720b68609f9f8bcacd3038eae3e875cc97fb312",
+    "unit_tree": "e5e7a2085ddde1d3e3f26e5047b91c0233ff9b4a",
+    "previous_unit_tree": "2dc7001d08185d185eea5bd68a7a73a7211cd07b",
+    "published_ref": "refs/heads/main",
+    "readback_head": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+    "readback_at_utc": "2026-10-12 12:47:38 UTC",
+    "ref_update_expected_parent": "09c566f084176504afbe206c912168f7fc8f3d99",
+    "force": false,
+    "all_1482_own_blobs_verified": true,
+    "changed_files": 21,
+    "new_files": 16,
+    "deleted_files": 0,
+    "all_other_13_units_preserved": true,
+    "all_shared_root_and_research_entries_preserved": true,
+    "discarded_prepared_tree": {
+      "parent": "90ec34fba79d27348557b4b14c88ade0f97b00d7",
+      "tree": "4a40f18691280784a860b67d33c2903b00b27dda",
+      "reason": "Remote main advanced; the already verified own subtree was reattached to the actual fresh parent without modifying any other node.",
+      "commit_created_for_discarded_tree": false
+    },
+    "changed_manifest": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+        "unit_path": "CATALOG.md",
+        "old_blob": "9d06a2164e6e0180bbeb833de90142fdcdbc57cd",
+        "bytes": 146463,
+        "lf_count": 1535,
+        "sha256": "e4c47d6c4b9984463945cbb0df409cfc0f7553d8c0f7def75973c30555451eeb",
+        "git_blob": "5362c579bac27d5ffbae071c4c117b1140b273e7"
       },
-      "indexed_files": 1466,
-      "local_markdown_links_checked": 3572,
-      "materialized_markdown_files_checked": 581,
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "unit_path": "ENTRY.md",
+        "old_blob": "8c649a9fbaa0ae9f079c4ddfa54f573e785e5b48",
+        "bytes": 74223,
+        "lf_count": 374,
+        "sha256": "303f5a5bd2ebc4bc66a8c2049431b545954c416e06bb3ef1bab15dbdeba2ea26",
+        "git_blob": "dfa6e10b0652e52cf92229c19f44b305449ebc48"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+        "unit_path": "README.md",
+        "old_blob": "08871e375e26c0f629c1a5db3062b8187431d0a1",
+        "bytes": 3458,
+        "lf_count": 44,
+        "sha256": "5d71a5c8007d1dc1d2f3a37d9fcc91f2cddc65d7cfb34edf5307738bd9ca21a9",
+        "git_blob": "90c4ec1680705f9c4312a7bb3e0b76b28f6a1c1e"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+        "unit_path": "input/research-plan.json",
+        "old_blob": "e4b234804210624d44771ed62fd49365d5b136a3",
+        "bytes": 546401,
+        "lf_count": 7918,
+        "sha256": "fd1382d58e02c52f433535b80d8ea94a238175604e429297efb0a68e7ffbbc51",
+        "git_blob": "f006e7b354c2ca463fa9a8926385174cada84583"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/boundary-covariance-mass-across-actual-hole-cuts-adoption.json",
+        "unit_path": "input/sources/boundary-covariance-mass-across-actual-hole-cuts-adoption.json",
+        "old_blob": null,
+        "bytes": 10227,
+        "lf_count": 187,
+        "sha256": "ae5d2d5e094e2c52ba7ce719dc24930d7fa30e8f162cda10901a5cb75f7308ee",
+        "git_blob": "b409c3753dc6e0dba0dad127f331282d304b68cb"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/boundary-covariance-mass-across-actual-hole-cuts.json",
+        "unit_path": "input/sources/boundary-covariance-mass-across-actual-hole-cuts.json",
+        "old_blob": null,
+        "bytes": 7842,
+        "lf_count": 130,
+        "sha256": "4ddc8ae7a0e00508777486e72d6a3f63cbc6e4bb3ce311300be2b5840a1e4e21",
+        "git_blob": "aa0cbfa44c4afae11f0c3d044dc9643d353481de"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/fixed-cut-boundary-covariance-certificate-vanishes-adoption.json",
+        "unit_path": "input/sources/fixed-cut-boundary-covariance-certificate-vanishes-adoption.json",
+        "old_blob": null,
+        "bytes": 11452,
+        "lf_count": 180,
+        "sha256": "ff4e3280d608f4019a2a23318fbe3f85db3757116d25a9f2b2e4e856ed7f6c6c",
+        "git_blob": "55acbbfe06c96fb90b6e84f439285f81d00fa582"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/fixed-cut-boundary-covariance-certificate-vanishes.json",
+        "unit_path": "input/sources/fixed-cut-boundary-covariance-certificate-vanishes.json",
+        "old_blob": null,
+        "bytes": 11809,
+        "lf_count": 213,
+        "sha256": "868efeb0da7125d7ff05b9febf3eb6c7d557e8a4229b531723e25fb0ce064f3a",
+        "git_blob": "7eba1ce278a9c9b1e70fa4dd791861e2bd6d85f2"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p66-ungated-prediction-and-boundary-covariance-gap.json",
+        "unit_path": "input/sources/p66-ungated-prediction-and-boundary-covariance-gap.json",
+        "old_blob": null,
+        "bytes": 84916,
+        "lf_count": 285,
+        "sha256": "3c8340f883f5ef328c2d500796eddb219bfed25bbf2fe6847ffb4c703d2d642d",
+        "git_blob": "4ce8eb630559f25c96030fb6e5479854bd37bcc3"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/removing-the-pool-gate-at-quadratic-observation-scale-adoption.json",
+        "unit_path": "input/sources/removing-the-pool-gate-at-quadratic-observation-scale-adoption.json",
+        "old_blob": null,
+        "bytes": 11290,
+        "lf_count": 179,
+        "sha256": "2ff6e30251b4ed286987b104a5551a70220b02dc6987ac819d9f5c792115a017",
+        "git_blob": "01977d0e156fb142155c946f2c6bafcbdce565c4"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/removing-the-pool-gate-at-quadratic-observation-scale.json",
+        "unit_path": "input/sources/removing-the-pool-gate-at-quadratic-observation-scale.json",
+        "old_blob": null,
+        "bytes": 14861,
+        "lf_count": 202,
+        "sha256": "22a1736e13beae94e77c90aca20dca90bbb156e1e1ca4590f1fe3df79cec6f27",
+        "git_blob": "0456462a5f83856ec0d01e57af73add63c6b2c08"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.json",
+        "unit_path": "output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.json",
+        "old_blob": null,
+        "bytes": 532979,
+        "lf_count": 1306,
+        "sha256": "227a29146dd3b264607723f46cc2db0af70a501140fe3d4d8a423ad3b42ef202",
+        "git_blob": "69cba98c03456731732fa69aa87a3dd74f730240"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md",
+        "unit_path": "output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md",
+        "old_blob": null,
+        "bytes": 9891,
+        "lf_count": 86,
+        "sha256": "79cde00e1ed12948204bd99d8d2b850f92137a02ecfa1977f6bc7517f0ba6b26",
+        "git_blob": "91042cd1e6e0cf0c9b3a848af50e9998007003e1"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+        "unit_path": "output/status.md",
+        "old_blob": "2cd6226ae64dc1b866e2cb1771c0ecb9bb8c12c2",
+        "bytes": 173268,
+        "lf_count": 1122,
+        "sha256": "567c34780de2920b7adc45f38df98fa0c3dd1aa2ba94ca8301ec050e9c95dc17",
+        "git_blob": "3c07e8c55f677d0a165eeecbd52ebe580b021450"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-covariance-mass-across-actual-hole-cuts.md",
+        "unit_path": "work/boundary-covariance-mass-across-actual-hole-cuts.md",
+        "old_blob": null,
+        "bytes": 22916,
+        "lf_count": 272,
+        "sha256": "6911a5db9068c5a6989e44c6251ee8466d9d66cc26efa5179d8b6980b64dd7b2",
+        "git_blob": "8fd05bde038d1561bd034d1db78dcf734a9638c5"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-cut-boundary-covariance-certificate-vanishes.md",
+        "unit_path": "work/fixed-cut-boundary-covariance-certificate-vanishes.md",
+        "old_blob": null,
+        "bytes": 23185,
+        "lf_count": 271,
+        "sha256": "e4ef4d4f83975a27ef93bd395ecfbfec8b4880a1d08625a209cf3e54c7aab58d",
+        "git_blob": "f1e3c4caad5b4ed934b6f36b6f72706d4b206604"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p66-ungated-prediction-and-boundary-covariance-gap.md",
+        "unit_path": "work/p66-ungated-prediction-and-boundary-covariance-gap.md",
+        "old_blob": null,
+        "bytes": 12351,
+        "lf_count": 139,
+        "sha256": "e99cd8edd339b37b788e0c9e4f69ddcd0b67ce9d74e35ecb50a46f260d84054b",
+        "git_blob": "b06b5f42b9b07e51e33e6d065c964fed3699ef1f"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/removing-the-pool-gate-at-quadratic-observation-scale.md",
+        "unit_path": "work/removing-the-pool-gate-at-quadratic-observation-scale.md",
+        "old_blob": null,
+        "bytes": 15365,
+        "lf_count": 252,
+        "sha256": "f2f7047705ccb1247d24cd8c6883f5c9f8feaec752624c75252c8f26d3217a34",
+        "git_blob": "16b9c91fad9521a9a378d37721440bfd81392067"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-boundary-covariance-mass-across-actual-hole-cuts.md",
+        "unit_path": "work/review-p66-boundary-covariance-mass-across-actual-hole-cuts.md",
+        "old_blob": null,
+        "bytes": 26596,
+        "lf_count": 203,
+        "sha256": "83eac47a66faf9ad6234694ed94655028b9c131d6b173f47e394c5dfa608435d",
+        "git_blob": "789f44c4a96e85c2e5554d2477d80474be1313a7"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md",
+        "unit_path": "work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md",
+        "old_blob": null,
+        "bytes": 21038,
+        "lf_count": 191,
+        "sha256": "00cd37591cdedc5f4f3ce565a0a8ca3b720a81c3a67c1bedda6d2e58139acfe3",
+        "git_blob": "bfd5d74f87a9ffa8df83e6ddffda553cad80c55a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-removing-the-pool-gate-at-quadratic-observation-scale.md",
+        "unit_path": "work/review-p66-removing-the-pool-gate-at-quadratic-observation-scale.md",
+        "old_blob": null,
+        "bytes": 20397,
+        "lf_count": 203,
+        "sha256": "1b56fa1691d66aa239d31d3f6bc590aaf34aca82d00fdf6838febb70f00ee977",
+        "git_blob": "4ff673616771750de4f68d3add347f6d85773083"
+      }
+    ],
+    "consistency": {
+      "current_source": {
+        "blob_pins_checked": 1120,
+        "dependency_paths_checked": 1125,
+        "records_read": 158
+      },
+      "indexed_files": 1482,
+      "local_markdown_links_checked": 3616,
+      "materialized_markdown_files_checked": 589,
       "mode": "full_checkout",
       "negative_controls": [
         "direct promotion through CJN7",
@@ -7856,17 +8162,17 @@
       ],
       "passed": true,
       "registry": {
-        "claims": 298,
+        "claims": 301,
         "claims_requiring_flagged_source": [
           "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
           "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
           "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
         ],
-        "current_records": 154,
-        "declared_dependency_edges": 916,
-        "declared_path_references": 1076,
+        "current_records": 158,
+        "declared_dependency_edges": 928,
+        "declared_path_references": 1093,
         "obligations": 5,
-        "sources": 76,
+        "sources": 77,
         "supplemental_claims": 44,
         "supplemental_sources": 3,
         "unresolved_supplemental_dependencies": [
@@ -7883,34 +8189,43 @@
         "members": 46
       }
     },
-    "exact_archive_members_verified": 12,
-    "prepared_tree_rebased_before_commit": {
-      "tree": "227eac86655ef606fe3e6f5f1d498b6e210f526f",
-      "parent": "ca4f7c5f1a9885fe0989dd2f8033cc6a0a27e353",
-      "reason": "A newer main was observed before any commit/ref update. Reuse only the already verified new own subtree on the fresh root."
+    "new_exact_history_members_verified": 32,
+    "review_relocation_inverse_checks": 3,
+    "original_obligations": {
+      "O1": "OPEN",
+      "O2": "OPEN",
+      "O3": "OPEN",
+      "O4": "OPEN",
+      "O5": "OPEN"
     },
-    "main_exact_readback": "60dc9066903d92c7f320d96c0eb9e83706952e45"
+    "publication_verified": true
   },
   "recent_read_only_intake": {
-    "source": "input/sources/p66-ungated-prediction-and-boundary-covariance-gap.json",
-    "fixed_ref": "ab244cb6ed6e2973e39ef1ef81c6ca700219ac1c",
-    "scope": "Bounded changed-peer 3.3.2/3.3.5/3.3.8/3.3.10 ENTRY or README passages only. Exact excerpt lengths and whole-file blobs distinguished. No new full theorem/review import from those passages.",
+    "source": "input/sources/p67-finite-density-prediction-and-collective-boundary-gap.json",
+    "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+    "additional_fixed_ref": "90ec34fba79d27348557b4b14c88ade0f97b00d7",
+    "scope": "Two exact frozen bounded intakes: peer334 IFM/RPC/QSR and all-fourteen-unit P66-to-fixed-main delta, fifty changed paths in five peer units. Intake authors full/partial proof/review depths are distinct from root full reading of the two report/ledger/freeze cores. No new root mathematical review or unit ranking.",
     "previous_intake": {
-      "source": "input/sources/p65-boundary-remainder-and-attachment-recovery.json",
-      "fixed_ref": "d394b468641caeaa31a61717b5d155dcf876d1f5",
-      "scope": "Complete ACW main/report/review; peer335 B46 and peer339 B21 report-only navigation at c stated reading depth. None is NB or AR premise or a new independent vote.",
+      "source": "input/sources/p66-ungated-prediction-and-boundary-covariance-gap.json",
+      "fixed_ref": "ab244cb6ed6e2973e39ef1ef81c6ca700219ac1c",
+      "scope": "Bounded changed-peer 3.3.2/3.3.5/3.3.8/3.3.10 ENTRY or README passages only. Exact excerpt lengths and whole-file blobs distinguished. No new full theorem/review import from those passages.",
       "previous_intake": {
-        "source": "input/sources/p64-route-reassessment.json",
-        "scope": "Complete B27 report and complete peer334 AFN/BCO report, operative proofs and reviews at their pinned refs; GPF report only. No QPE premise or additional independent vote. Later d394b468 navigation is explicitly separate.",
-        "previous_GCV_intake": {
-          "commit": "7b476ee708ba60f6637c3b07f6bf511dece5908b",
-          "unit": "Ising 3.3.3",
-          "proof_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md",
-          "proof_git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
-          "report_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md",
-          "report_git_blob": "2f8d12209c52ca1ae64d971fbdb94c6394552627",
-          "reading": "Root directly read the complete 236-LF proof and 119-LF report. peer_audit_c read both, the complete independent review and source application, and the sole new primary random-graph theorem and proof. This is a read-only intake, not an additional independent vote on that package or a new proof premise for P63.",
-          "scope": "Finite complete graphs with J_n=(1-epsilon_n)/n, epsilon_n->0, n epsilon_n^2->infinity and n epsilon_n^3->0: Binder and coloring-only variance collapse while complete colored-FK variance tends to one. Excludes a geometry-free shortcut. It supplies neither original fixed-coupling Z3 comparison nor actual selected pool response. Its padding tanh(J_n)^2 tends to zero."
+        "source": "input/sources/p65-boundary-remainder-and-attachment-recovery.json",
+        "fixed_ref": "d394b468641caeaa31a61717b5d155dcf876d1f5",
+        "scope": "Complete ACW main/report/review; peer335 B46 and peer339 B21 report-only navigation at c stated reading depth. None is NB or AR premise or a new independent vote.",
+        "previous_intake": {
+          "source": "input/sources/p64-route-reassessment.json",
+          "scope": "Complete B27 report and complete peer334 AFN/BCO report, operative proofs and reviews at their pinned refs; GPF report only. No QPE premise or additional independent vote. Later d394b468 navigation is explicitly separate.",
+          "previous_GCV_intake": {
+            "commit": "7b476ee708ba60f6637c3b07f6bf511dece5908b",
+            "unit": "Ising 3.3.3",
+            "proof_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md",
+            "proof_git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
+            "report_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md",
+            "report_git_blob": "2f8d12209c52ca1ae64d971fbdb94c6394552627",
+            "reading": "Root directly read the complete 236-LF proof and 119-LF report. peer_audit_c read both, the complete independent review and source application, and the sole new primary random-graph theorem and proof. This is a read-only intake, not an additional independent vote on that package or a new proof premise for P63.",
+            "scope": "Finite complete graphs with J_n=(1-epsilon_n)/n, epsilon_n->0, n epsilon_n^2->infinity and n epsilon_n^3->0: Binder and coloring-only variance collapse while complete colored-FK variance tends to one. Excludes a geometry-free shortcut. It supplies neither original fixed-coupling Z3 comparison nor actual selected pool response. Its padding tanh(J_n)^2 tends to zero."
+          }
         }
       }
     }

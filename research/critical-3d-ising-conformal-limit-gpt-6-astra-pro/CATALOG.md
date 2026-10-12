@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1482 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1502 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (322)
+## Derivation and working note (326)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/actual-boundary-pairs-near-the-raw-root.md](work/actual-boundary-pairs-near-the-raw-root.md)
@@ -33,6 +33,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/boundary-normalized-variance-capture.md](work/boundary-normalized-variance-capture.md)
 * [work/boundary-prediction-and-screening.md](work/boundary-prediction-and-screening.md)
 * [work/boundary-window-boundedness-equivalence.md](work/boundary-window-boundedness-equivalence.md)
+* [work/bounded-boundary-spin-probes-and-actual-hit-mass.md](work/bounded-boundary-spin-probes-and-actual-hit-mass.md)
 * [work/branching-source-response-guard.md](work/branching-source-response-guard.md)
 * [work/bridge-gram-transfer.md](work/bridge-gram-transfer.md)
 * [work/bubble-marginal-endpoint-gaussianity.md](work/bubble-marginal-endpoint-gaussianity.md)
@@ -138,6 +139,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/frozen-parity-connection-flow.md](work/frozen-parity-connection-flow.md)
 * [work/full-mask-far-row-factorial-budget.md](work/full-mask-far-row-factorial-budget.md)
 * [work/full-overlap-versus-augmented-meeting.md](work/full-overlap-versus-augmented-meeting.md)
+* [work/gaussian-geometry-cost-of-small-hole-cuts.md](work/gaussian-geometry-cost-of-small-hole-cuts.md)
 * [work/gaussian-observation-transport.md](work/gaussian-observation-transport.md)
 * [work/gaussian-readout-admissibility.md](work/gaussian-readout-admissibility.md)
 * [work/gaussianizing-rung-majorant-obstruction.md](work/gaussianizing-rung-majorant-obstruction.md)
@@ -252,6 +254,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/overlapping-cycle-obstructions.md](work/overlapping-cycle-obstructions.md)
 * [work/p65-boundary-remainder-and-attachment-recovery.md](work/p65-boundary-remainder-and-attachment-recovery.md)
 * [work/p66-ungated-prediction-and-boundary-covariance-gap.md](work/p66-ungated-prediction-and-boundary-covariance-gap.md)
+* [work/p67-finite-density-prediction-and-collective-boundary-gap.md](work/p67-finite-density-prediction-and-collective-boundary-gap.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -328,6 +331,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/vacuum-clearing-resolvent.md](work/vacuum-clearing-resolvent.md)
 * [work/weak-thermal-tilt-independence.md](work/weak-thermal-tilt-independence.md)
 * [work/weighted-star-tree-attachments.md](work/weighted-star-tree-attachments.md)
+* [work/whole-pool-optimal-prediction-at-finite-density-cost.md](work/whole-pool-optimal-prediction-at-finite-density-cost.md)
 * [work/wire-transport-invariance.md](work/wire-transport-invariance.md)
 * [work/wired-source-brackets.md](work/wired-source-brackets.md)
 
@@ -490,7 +494,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (246)
+## Input and decision registry (250)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -737,6 +741,10 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/shifted-current-seed-94-source.txt](input/peer-audits/shifted-current-seed-94-source.txt)
 * [input/problem.md](input/problem.md)
 * [input/provenance.json](input/provenance.json)
+* [input/received/p67/CFK_REVIEW.txt](input/received/p67/CFK_REVIEW.txt)
+* [input/received/p67/GM-review.txt](input/received/p67/GM-review.txt)
+* [input/received/p67/ICT-main.txt](input/received/p67/ICT-main.txt)
+* [input/received/p67/ICT-review.txt](input/received/p67/ICT-review.txt)
 * [input/research-plan.json](input/research-plan.json)
 
 ## Pending recovery (20)
@@ -762,7 +770,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (166)
+## Proof review (169)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -890,6 +898,9 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p66-boundary-covariance-mass-across-actual-hole-cuts.md](work/review-p66-boundary-covariance-mass-across-actual-hole-cuts.md)
 * [work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md](work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md)
 * [work/review-p66-removing-the-pool-gate-at-quadratic-observation-scale.md](work/review-p66-removing-the-pool-gate-at-quadratic-observation-scale.md)
+* [work/review-p67-bounded-boundary-spin-probes-and-actual-hit-mass.md](work/review-p67-bounded-boundary-spin-probes-and-actual-hit-mass.md)
+* [work/review-p67-gaussian-geometry-cost-of-small-hole-cuts.md](work/review-p67-gaussian-geometry-cost-of-small-hole-cuts.md)
+* [work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md](work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -971,7 +982,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (253)
+## Result and check report (255)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1019,6 +1030,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p65-actual-boundary-pairs-near-the-raw-root-2026-10-12.md](output/continuation-p65-actual-boundary-pairs-near-the-raw-root-2026-10-12.md)
 * [output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.json](output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.json)
 * [output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md](output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md)
+* [output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.json](output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.json)
+* [output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md](output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1227,7 +1240,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (285)
+## Source record (292)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/actual-boundary-pairs-near-the-raw-root-adoption.json](input/sources/actual-boundary-pairs-near-the-raw-root-adoption.json)
@@ -1250,6 +1263,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/boundary-normalized-variance-capture.json](input/sources/boundary-normalized-variance-capture.json)
 * [input/sources/boundary-screening.json](input/sources/boundary-screening.json)
 * [input/sources/boundary-window-boundedness-equivalence.json](input/sources/boundary-window-boundedness-equivalence.json)
+* [input/sources/bounded-boundary-spin-probes-and-actual-hit-mass-adoption.json](input/sources/bounded-boundary-spin-probes-and-actual-hit-mass-adoption.json)
+* [input/sources/bounded-boundary-spin-probes-and-actual-hit-mass.json](input/sources/bounded-boundary-spin-probes-and-actual-hit-mass.json)
 * [input/sources/bridge-gram-transfer.json](input/sources/bridge-gram-transfer.json)
 * [input/sources/bubble-marginal-endpoint-gaussianity.json](input/sources/bubble-marginal-endpoint-gaussianity.json)
 * [input/sources/bulk-cubic-budget-on-plane-records.json](input/sources/bulk-cubic-budget-on-plane-records.json)
@@ -1322,6 +1337,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/frontier-p25-readonly-intake.json](input/sources/frontier-p25-readonly-intake.json)
 * [input/sources/frontier-p26-readonly-intake.json](input/sources/frontier-p26-readonly-intake.json)
 * [input/sources/full-mask-far-row-factorial-budget.json](input/sources/full-mask-far-row-factorial-budget.json)
+* [input/sources/gaussian-geometry-cost-of-small-hole-cuts-adoption.json](input/sources/gaussian-geometry-cost-of-small-hole-cuts-adoption.json)
+* [input/sources/gaussian-geometry-cost-of-small-hole-cuts.json](input/sources/gaussian-geometry-cost-of-small-hole-cuts.json)
 * [input/sources/gaussian-observation-transport.json](input/sources/gaussian-observation-transport.json)
 * [input/sources/gaussianizing-rung-majorant-obstruction.json](input/sources/gaussianizing-rung-majorant-obstruction.json)
 * [input/sources/horizon-entropy-clearing-criterion.json](input/sources/horizon-entropy-clearing-criterion.json)
@@ -1448,6 +1465,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p64-route-reassessment.json](input/sources/p64-route-reassessment.json)
 * [input/sources/p65-boundary-remainder-and-attachment-recovery.json](input/sources/p65-boundary-remainder-and-attachment-recovery.json)
 * [input/sources/p66-ungated-prediction-and-boundary-covariance-gap.json](input/sources/p66-ungated-prediction-and-boundary-covariance-gap.json)
+* [input/sources/p67-finite-density-prediction-and-collective-boundary-gap.json](input/sources/p67-finite-density-prediction-and-collective-boundary-gap.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)
@@ -1512,6 +1530,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/ursell-resolvent-strengthening.json](input/sources/ursell-resolvent-strengthening.json)
 * [input/sources/vacuum-clearing-resolvent.json](input/sources/vacuum-clearing-resolvent.json)
 * [input/sources/weak-thermal-tilt.json](input/sources/weak-thermal-tilt.json)
+* [input/sources/whole-pool-optimal-prediction-at-finite-density-cost-adoption.json](input/sources/whole-pool-optimal-prediction-at-finite-density-cost-adoption.json)
+* [input/sources/whole-pool-optimal-prediction-at-finite-density-cost.json](input/sources/whole-pool-optimal-prediction-at-finite-density-cost.json)
 * [input/sources/wire-transport-invariance.json](input/sources/wire-transport-invariance.json)
 * [input/sources/wired-source-brackets.json](input/sources/wired-source-brackets.json)
 

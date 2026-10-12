@@ -1,0 +1,501 @@
+{
+  "schema": "ising-3.3.1-original-law-author-source-ledger/v1",
+  "unit": "Ising 3.3.1",
+  "candidate_id": "GBC-v1",
+  "author": "/root",
+  "created_at_utc": "2026-10-12T13:17:56.447940+00:00",
+  "main": {
+    "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/gaussian-geometry-cost-of-small-hole-cuts.md",
+    "bytes": 17818,
+    "lf": 243,
+    "cr": 0,
+    "final_lf": true,
+    "sha256": "0027576c784f81401f01d84d719150a39342caec5021dae73cfa86073f994418",
+    "git_blob": "29123ea31b2d11b2735fa828ce52adc270bd9c78"
+  },
+  "main_personal_reading": "Full LF1-160 and151-243, including final added source/complete-component clarifications, personally read before this source ledger. All GBC1-19 and unnumbered proof/scope/limits covered.",
+  "direct_sources": [
+    {
+      "id": "GM-main",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/sources/GM-main.md",
+        "bytes": 15140,
+        "lf": 201,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md",
+      "personal_reading": "Fresh full 201 LF from canonical source before drafting; independently fetched complete fixed-ref body then matched.",
+      "adopted_scope": "GM5 homogeneous convolution ceiling and fixed-physical-source GM6, including diagonal observers and finite complete-root passage. GM4/IIC and GM12-17 are read but not adopted as original-P root identities.",
+      "personal_retrieval": "Root personal full GitHub-plugin fetch in this GBC phase."
+    },
+    {
+      "id": "GM-review",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/sources/GM-review.md",
+        "bytes": 18212,
+        "lf": 114,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-root-mass-in-the-original-current-iic.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-root-mass-in-the-original-current-iic.md",
+      "personal_reading": "Fresh full 114 LF personally read directly from the complete GitHub-plugin return.",
+      "adopted_scope": "Complete existing review and exact 15140-byte/201-LF main binding. In particular Sections2-3 verify GM5 and every collision in GM6. No new GM vote.",
+      "personal_retrieval": "Root personal full GitHub-plugin fetch in this GBC phase."
+    },
+    {
+      "id": "original-problem",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/sources/original-problem.md",
+        "bytes": 2069,
+        "lf": 19,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139",
+        "git_blob": "4a6a2f6738b61b798c5d465cd6825d38d4a90976"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/problem.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/problem.md",
+      "personal_reading": "Fresh full 19 LF personally read; complete independently fetched body matched.",
+      "adopted_scope": "Original fixed c, Delta_sigma in (1/2,1), every-real-mesh S-prime convergence and all real Schwartz moments; only the necessary Gaussian second-moment boundedness is used.",
+      "personal_retrieval": "Root personal full GitHub-plugin fetch in this GBC phase."
+    },
+    {
+      "id": "NB-main",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-boundary-pairs-near-the-raw-root.md",
+        "bytes": 14896,
+        "lf": 329,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "035caa2c23fe76f3b3b6e8d9460a3dc210a594c1fe660e86b389c60974a64931",
+        "git_blob": "9dd6c07557c1d8ce2e30a3e06b0016d62390c54d"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-boundary-pairs-near-the-raw-root.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-boundary-pairs-near-the-raw-root.md",
+      "personal_reading": "Fresh full LF1-180 and181-329; all 329 LF personally read before author freeze.",
+      "adopted_scope": "NB1-2 original law, NB7 explicit actual unselected pool L2; complete fixed-source/selector limitations. NB4/Section4 supply credited source and cut distinctions. No new near-pair theorem inferred.",
+      "personal_retrieval": "Root personal full GitHub-plugin fetch in this GBC phase; complete local body was personally read and hash-matched."
+    },
+    {
+      "id": "NB-review",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p65-actual-boundary-pairs-near-the-raw-root.md",
+        "bytes": 26317,
+        "lf": 278,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "e08794ad5fa0c79fc2b3c1a7fca2bb973e2ded13b677dab61d126bea07e22c1c",
+        "git_blob": "d31383362a689af05eb74dd8a92b359def1e1ad9"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p65-actual-boundary-pairs-near-the-raw-root.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p65-actual-boundary-pairs-near-the-raw-root.md",
+      "personal_reading": "Fresh full 278-LF canonical report personally read; full fixed-ref body independently fetched and matched.",
+      "adopted_scope": "Complete review of the exact NB main; Section7 explicitly verifies the p_D padding field and original pool L2. Canonical publication links are retained; no new NB or ancestor vote.",
+      "personal_retrieval": "Root personal full GitHub-plugin fetch in this GBC phase; complete local body was personally read and hash-matched."
+    },
+    {
+      "id": "FCB-main",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-covariance-mass-across-actual-hole-cuts.md",
+        "bytes": 22916,
+        "lf": 272,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "6911a5db9068c5a6989e44c6251ee8466d9d66cc26efa5179d8b6980b64dd7b2",
+        "git_blob": "8fd05bde038d1561bd034d1db78dcf734a9638c5"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-covariance-mass-across-actual-hole-cuts.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-covariance-mass-across-actual-hole-cuts.md",
+      "personal_reading": "Retained own prior full 272-LF P66 reading and CB source reading; fresh GBC LF1-115 and explicit pool/cut/limit lines inspected.",
+      "adopted_scope": "Original P_R, complete finite K field, genuine double-vacuum exterior, actual selectors, cut and source normalization; its existing cut/color constants for GBC19 only.",
+      "personal_retrieval": "Root personal full fixed-ref GitHub-plugin fetch during immediately preceding CB source work; exact same body retained, not a new GBC download."
+    },
+    {
+      "id": "FCB-review",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-boundary-covariance-mass-across-actual-hole-cuts.md",
+        "bytes": 26596,
+        "lf": 203,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "83eac47a66faf9ad6234694ed94655028b9c131d6b173f47e394c5dfa608435d",
+        "git_blob": "789f44c4a96e85c2e5554d2477d80474be1313a7"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-boundary-covariance-mass-across-actual-hole-cuts.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-boundary-covariance-mass-across-actual-hole-cuts.md",
+      "personal_reading": "Own fresh complete canonical 203-LF read during immediately preceding CB source work retained by exact same body.",
+      "adopted_scope": "Complete existing noncontributor review binds the same FCB main; source-scope receipt, not a new vote.",
+      "personal_retrieval": "Root personal full fixed-ref GitHub-plugin fetch during immediately preceding CB source work; exact same body retained, not a new GBC download."
+    },
+    {
+      "id": "BCV-main",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-cut-boundary-covariance-certificate-vanishes.md",
+        "bytes": 23185,
+        "lf": 271,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "e4ef4d4f83975a27ef93bd395ecfbfec8b4880a1d08625a209cf3e54c7aab58d",
+        "git_blob": "f1e3c4caad5b4ed934b6f36b6f72706d4b206604"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-cut-boundary-covariance-certificate-vanishes.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-cut-boundary-covariance-certificate-vanishes.md",
+      "personal_reading": "Own previous complete 271-LF P66 reading retained, same frozen/published bytes.",
+      "adopted_scope": "Scope comparison only: sitewise squared-projection product differs from GBC collective quotient; its all-real decay is not a premise of GBC5.",
+      "personal_retrieval": "Root personal full fixed-ref GitHub-plugin fetch during immediately preceding CB source work; exact same body retained, not a new GBC download."
+    },
+    {
+      "id": "BCV-review",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md",
+        "bytes": 21038,
+        "lf": 191,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "00cd37591cdedc5f4f3ce565a0a8ca3b720a81c3a67c1bedda6d2e58139acfe3",
+        "git_blob": "bfd5d74f87a9ffa8df83e6ddffda553cad80c55a"
+      },
+      "fixed_ref": "a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a054f7fd1cfd2441b4cb831ac1f384be3a6e2bd5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md",
+      "personal_reading": "Own previous complete 191-LF P66 reading retained, same frozen/published bytes.",
+      "adopted_scope": "Complete old review and source boundary for the different certificate; no new independent vote.",
+      "personal_retrieval": "Root personal full fixed-ref GitHub-plugin fetch during immediately preceding CB source work; exact same body retained, not a new GBC download."
+    },
+    {
+      "id": "CB-main",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/p67-boundary/bounded-boundary-spin-probes-and-actual-hit-mass.md",
+        "bytes": 13453,
+        "lf": 197,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "4ea8848c9f7957c5dd6948f92eb16dbb56e6413fcc8aa40af1f398f3f4d44acb",
+        "git_blob": "2bdc8b2dad1dab4f9ec4a8edcd968011fae6c03b"
+      },
+      "fixed_ref": null,
+      "local_frozen_source": true,
+      "personal_reading": "Own full 197-LF author reading before CB freeze, unchanged.",
+      "adopted_scope": "Exact collective quotient and its source/side/cut definition; GBC repeats its elementary upper definition. CB15 lower direction only identifies GBC19's displayed certificate."
+    },
+    {
+      "id": "CB-review",
+      "identity": {
+        "path": "/workspace/scratch/feb981e0eb0a/cb-review/independent-review.md",
+        "bytes": 23002,
+        "lf": 209,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "da5f288d9f654e86af9cd1111515919cf9307b9fae02ba237d44575d8fc98138",
+        "git_blob": "ef7bfa233a5473ed6e2740a8201710c2d3b88497"
+      },
+      "fixed_ref": null,
+      "local_frozen_source": true,
+      "personal_reading": "Fresh full 209-LF report personally read after c handoff, with complete ledger493/freeze140 before actual author reception.",
+      "adopted_scope": "One existing complete noncontributor review of exact CB. Root is CB author and does not add a review vote."
+    }
+  ],
+  "direct_source_totals": {
+    "objects": 11,
+    "lf": 2284,
+    "bytes": 206824
+  },
+  "new_personal_complete_source_reading": "GM201+GM-review114+original-problem19+NB329+NB-review278 =941 LF freshly read in this geometry phase. CB review209 freshly read in parallel actual CB author reception. FCB/BCV full personal histories and own CB main are retained exactly as individually specified.",
+  "no_inherited_reading": "The full author/reviewer histories in direct sources are not counted as root reading of every ancestor. No new full ADC/ADS/CFK/BCR/OPRM/CET/QSR or other primary-paper audit is claimed for GBC. The only used new Gaussian geometry arguments are written in full.",
+  "source_identity_binding": "GM and NB full reviews explicitly identify the same complete adopted mains. FCB/BCV exact previously reviewed bodies retain prior publication relocation evidence. CB author's exact main and c complete review are independently byte-bound by the separately accepted packet.",
+  "strong_complete_root_scope": "This manuscript uses FCB/BCR's already specified finite complete raw-root law and GM6's credited complete-component passage. OPRM's weaker internal-connection upper-bound construction is not promoted to a complete-component equality. Only E W_R(K)<=lambda_R is used in GBC14.",
+  "old_source_preparation": {
+    "reader": "/root/peer_audit_b",
+    "frozen_at_utc": "2026-10-12T13:13:53.886311+00:00",
+    "root_reading": "Only the complete 64-LF published-source-scope.md map has been personally read at this point. The preparation ledger538 and freeze138 are identity-guarded, not claimed as semantically read by root.",
+    "scope": "Only old published GM/OPRM/FCB/CET/QSR/source and original-target contracts, no new geometry formula or proof. The map was received after first complete GBC argument writing. Its CET/QSR overlap locators inform bounded credit only; no theorem absent from GBC's proof is imported.",
+    "b_accessed_root_candidate_before_handoff": false
+  },
+  "formation_history": {
+    "root_private_argument": "The new Gaussian boundary derivation and original-moment combination were privately formed by root before the later source map. First complete manuscript write ended at the actual tool clock 2026-10-12 13:11:48 UTC.",
+    "pre_freeze_clarifications": "Root clarified that only the first-moment upper bound is needed and credited already existing Gaussian square completion after reading the old source map; no external new proof or repair was supplied.",
+    "b_scope_only": "Root assigned old Gaussian/root/pool/source preparation. No GBC formula, outline, cut inequality, parameter or draft was supplied to b before the separate author freeze.",
+    "root_CB_author": true,
+    "CB_complete_review": "c independently reviewed CB; root received all842 LF and separately accepted at13:13:37.956157 UTC. CB remains unchanged; root's CB authorship is not an independent CB vote.",
+    "new_GBC_independent_reviews_at_this_stage": 0
+  },
+  "bounded_overlap": {
+    "personally_read_direct_scope": "Listed GM/NB/FCB/BCV/CB bodies and original problem, with the exact reading split above.",
+    "navigation_only": "Earlier bounded rg over own and peer333/334 work for Cheeger/bottleneck/Gaussian isoperimetric terms found no operative duplicate in displayed matches; truncated broad filename output was not counted as complete inventory.",
+    "old_map_only": "b's full source-scope map records CET/QSR square completion and Gaussian variance lower comparison. Those old generic mechanisms are credited; GBC16 supplies its own elementary proof and constant.",
+    "exhaustive_priority_claim": false
+  },
+  "proof_scope": {
+    "unconditional_at_each_R": "GBC5 on original law: B c_p min(1/2,sqrt(2 C0 R q_R (6+t/lambda_R))).",
+    "additional_balance": "Fixed-t vanishing requires Rq_R->0; arbitrary finite t_R needs the stated balance unless the actual decaying closing multiplier is retained.",
+    "target_implication": "V_R=o(R^5) suffices; the original pure-power Gaussian second-moment boundedness with Delta_sigma>1/2 implies it. Neither hypothesis is proved for actual Ising here.",
+    "not_upper_bounded": "Actual hit integral, U_far, Xi, full J and original optimal Gaussian predictor.",
+    "not_paid": "Positive selected mass, actual boundary-pair/pool response, P60.28, common loss, sole plane fine-count KL or any original O1-O5."
+  },
+  "guarded_objects": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/sources/GM-main.md",
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+      "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/sources/GM-review.md",
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+      "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/sources/original-problem.md",
+      "sha256": "a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139",
+      "git_blob": "4a6a2f6738b61b798c5d465cd6825d38d4a90976"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-boundary-pairs-near-the-raw-root.md",
+      "sha256": "035caa2c23fe76f3b3b6e8d9460a3dc210a594c1fe660e86b389c60974a64931",
+      "git_blob": "9dd6c07557c1d8ce2e30a3e06b0016d62390c54d"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p65-actual-boundary-pairs-near-the-raw-root.md",
+      "sha256": "e08794ad5fa0c79fc2b3c1a7fca2bb973e2ded13b677dab61d126bea07e22c1c",
+      "git_blob": "d31383362a689af05eb74dd8a92b359def1e1ad9"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-covariance-mass-across-actual-hole-cuts.md",
+      "sha256": "6911a5db9068c5a6989e44c6251ee8466d9d66cc26efa5179d8b6980b64dd7b2",
+      "git_blob": "8fd05bde038d1561bd034d1db78dcf734a9638c5"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-boundary-covariance-mass-across-actual-hole-cuts.md",
+      "sha256": "83eac47a66faf9ad6234694ed94655028b9c131d6b173f47e394c5dfa608435d",
+      "git_blob": "789f44c4a96e85c2e5554d2477d80474be1313a7"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-cut-boundary-covariance-certificate-vanishes.md",
+      "sha256": "e4ef4d4f83975a27ef93bd395ecfbfec8b4880a1d08625a209cf3e54c7aab58d",
+      "git_blob": "f1e3c4caad5b4ed934b6f36b6f72706d4b206604"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p66-fixed-cut-boundary-covariance-certificate-vanishes.md",
+      "sha256": "00cd37591cdedc5f4f3ce565a0a8ca3b720a81c3a67c1bedda6d2e58139acfe3",
+      "git_blob": "bfd5d74f87a9ffa8df83e6ddffda553cad80c55a"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p67-boundary/bounded-boundary-spin-probes-and-actual-hit-mass.md",
+      "sha256": "4ea8848c9f7957c5dd6948f92eb16dbb56e6413fcc8aa40af1f398f3f4d44acb",
+      "git_blob": "2bdc8b2dad1dab4f9ec4a8edcd968011fae6c03b"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/cb-review/independent-review.md",
+      "sha256": "da5f288d9f654e86af9cd1111515919cf9307b9fae02ba237d44575d8fc98138",
+      "git_blob": "ef7bfa233a5473ed6e2740a8201710c2d3b88497"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p67-boundary/author-source-ledger.json",
+      "sha256": "fd5e0dba8720a9f76441dfae701c639624d30348badb3d24f6f7ca1c03e025b1",
+      "git_blob": "bc26d722f60c81ff6260edf07165a718217df9bc"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p67-boundary/author-freeze.json",
+      "sha256": "115483a45a5c489354721fc11a187c3f9a189f60c8b8331ba1c5350d84d25328",
+      "git_blob": "77dd8ef421308ce4a391f9377fddb42aa09ab72f"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p67-boundary/remote-source-verification.json",
+      "sha256": "800537b2d34e2e7eacb8958d79323aaaae3b71f85b1aa7756c7fcecfd2a17e67",
+      "git_blob": "c02e940334ff3fd112f0c326a148368dff634366"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/cb-review/source-ledger.json",
+      "sha256": "01747b4a08d1af150f3891810f46cf170ceeaec0bfd3916ac0d42ccf18b21794",
+      "git_blob": "c3683862b42c7854a3b6e75cf2272abc2be3b8df"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/cb-review/review-freeze.json",
+      "sha256": "201fc642d50ff3ce25bde24b46b025e1b4e06cfbfbd8ab6d98b7cfc6f3d24a61",
+      "git_blob": "d24664546627e25cda35b64ea4080a7aceb6e3ed"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p67-boundary/author-acceptance.json",
+      "sha256": "81270489ef058a2640d4d32690696a91218bb0f7b2d8e70d7a862538d34242ab",
+      "git_blob": "9c146cf55e0fc8497f4d771895a3e0e7b05aff65"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/gaussian-geometry-source-preparation/published-source-scope.md",
+      "sha256": "43517829410c9eb14c40f40ca9adb7c842d07165f56a998faf9986ec2282c178",
+      "git_blob": "b2124360fa209414e735be75220a89934ddae810"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/gaussian-geometry-source-preparation/personal-source-ledger.json",
+      "sha256": "0726e56069836e25ecc34cf0856df04204d6e098d5f39a70ddd5d8130d9f4d28",
+      "git_blob": "5d99175bd6e79ea5092fe31a73ea017924637ee9"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/gaussian-geometry-source-preparation/preparation-freeze.json",
+      "sha256": "28ced0bace686e9aef2e4e78d4f58ec4079efe2be82d1561c66c914206fd90e0",
+      "git_blob": "e06dc7908140351ecc28e8508adcbfb0adda7c73"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md",
+      "sha256": "3b2042fcc5e34c81da71d91ca5848ff0041eec268aa414f0c17e3d0f3373683f",
+      "git_blob": "bb854aa000696fafc27750f16fdf4bef8399287e"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-endpoint-tightness-gaussian.md",
+      "sha256": "f7f6ac954c65a5947b62f942eef7d87f0ee6091809fa39f0d097eecf1bf146dd",
+      "git_blob": "3e79f0aa1bc9c6df24ccdad17103e9d6248cd32d"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/endpoint-tightness-gaussian-alternative.json",
+      "sha256": "462f7bc458229598877705a2740893487a67da14adc2e702a83e0f76c8ab8eca",
+      "git_blob": "e0cc77315cafb7f4cdabdf94afdbde6c9ccd24cd"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/collective-probe-source-prep/remote/cfk-review.md",
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md",
+      "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+      "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/collective-probe-source-prep/source-preparation.md",
+      "sha256": "a18abeca8b4fe7ba308a0e0b47e973a84498fde8e173c62d9ded1e6e9afdb5f0",
+      "git_blob": "a73605c67379f81c04572c02e699a57b8632b618"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/collective-probe-source-prep/source-identities.json",
+      "sha256": "0daf7bfc386aff2c63a8045f4aca7a6da06982a73c094071cfa31475d7f77c03",
+      "git_blob": "ff023e2bf54b1cb20d0c385596327d3d16d65eb9"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/far-boundary-attempt/boundary-covariance-mass-across-actual-hole-cuts.md",
+      "sha256": "6911a5db9068c5a6989e44c6251ee8466d9d66cc26efa5179d8b6980b64dd7b2",
+      "git_blob": "8fd05bde038d1561bd034d1db78dcf734a9638c5"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/far-boundary-attempt/source-ledger.json",
+      "sha256": "4ddc8ae7a0e00508777486e72d6a3f63cbc6e4bb3ce311300be2b5840a1e4e21",
+      "git_blob": "aa0cbfa44c4afae11f0c3d044dc9643d353481de"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/far-boundary-attempt/freeze.json",
+      "sha256": "91a1484ae289f1499fa995515dd95286f17ac95a55f0ee9f17a291c9a6317830",
+      "git_blob": "972940e7d8682cfe37e3125a272515f833f707e1"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/far-boundary-attempt/author-acceptance.json",
+      "sha256": "44fa251ee286b9bd35e59e5e626e3670fc9c2bdad7306865ac5a313c4731d4df",
+      "git_blob": "d4bd7a1c660583642de4214dbdd5702b9cd65897"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/certificate-vanishing/fixed-cut-boundary-covariance-certificate-vanishes.md",
+      "sha256": "e4ef4d4f83975a27ef93bd395ecfbfec8b4880a1d08625a209cf3e54c7aab58d",
+      "git_blob": "f1e3c4caad5b4ed934b6f36b6f72706d4b206604"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/certificate-vanishing/source-ledger.json",
+      "sha256": "868efeb0da7125d7ff05b9febf3eb6c7d557e8a4229b531723e25fb0ce064f3a",
+      "git_blob": "7eba1ce278a9c9b1e70fa4dd791861e2bd6d85f2"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/certificate-vanishing/freeze.json",
+      "sha256": "e2b2456f8471570cf24bff1b1488ce3f76d9487cefbdec9461c8ba2ce32994ef",
+      "git_blob": "80e83e72ff887303a5f4563622cc33982e67e66c"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/certificate-vanishing/exploration-notes.md",
+      "sha256": "6a3bbc5b25f32aba6de27763ceb8d9d7d26ba4cb829687298fa4574632e7a3b0",
+      "git_blob": "e0e1e97ad34080bd0313fe42198df8cad0050e02"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/certificate-vanishing/author-acceptance.json",
+      "sha256": "9f6401218cf6972e5a475a8b416cdd71b1b80c9025ee9ded3eff6318f5b503bd",
+      "git_blob": "8624b7831062a2700ab9826a44938562662edcae"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_a_fcb_review/independent-review.md",
+      "sha256": "461e281dad264418621bf29e8b2e638b31e4d938a321a083c6c30f04ff86be88",
+      "git_blob": "c7103b8082387eca52c77504e611c2e5f1274c29"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_a_fcb_review/source-ledger.json",
+      "sha256": "c694eef877412da54ba6bb92d5dd3907a8b176510491a09b69aca950586cfc1c",
+      "git_blob": "d71a66ad8fb047a348acf25131ba830182b9529a"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_a_fcb_review/review-freeze.json",
+      "sha256": "2fe6005463b32f0208790418a2a0e003bf3a50ac3f9bc389bacd5ab5887bd66d",
+      "git_blob": "5e496bc8244ca2ebf1bf5b982d4d2b595347a7e5"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_a_bcv_review/independent-review.md",
+      "sha256": "00cd37591cdedc5f4f3ce565a0a8ca3b720a81c3a67c1bedda6d2e58139acfe3",
+      "git_blob": "bfd5d74f87a9ffa8df83e6ddffda553cad80c55a"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_a_bcv_review/source-ledger.json",
+      "sha256": "291ef6e504102e4d982e08898c0c95abdfd7e13f36e5ff762c36b36f56edd447",
+      "git_blob": "1677323fbe783d278d407ddee6ea2440c8ea7fd0"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/peer_a_bcv_review/review-freeze.json",
+      "sha256": "4a2df14aac7f5f58f3c8e9f27b32f5da9719f4dae3ae68b35cd997a65450ff98",
+      "git_blob": "44d4cc800ea4483f4c18a8647b8a3cd94484344e"
+    }
+  ],
+  "guard_count": 43,
+  "guard_mismatches": 0,
+  "remote_verification": {
+    "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/remote-source-verification.json",
+    "bytes": 1466,
+    "lf": 41,
+    "cr": 0,
+    "final_lf": true,
+    "sha256": "e1ffb39d8ce75ecd944f134df8fc61b11b869fb50c013d16ec9724437987091a",
+    "git_blob": "3b49d16652075828c7693fa17fbb0bc27f2a0fb6"
+  },
+  "remote_advertised_identities": {
+    "path": "/workspace/scratch/feb981e0eb0a/p67-geometry/remote-advertised-identities.json",
+    "bytes": 5188,
+    "lf": 74,
+    "cr": 0,
+    "final_lf": true,
+    "sha256": "34ee91af32f5dfbeb514095878bd5c1eaa319d66980fff04436171e37a530492",
+    "git_blob": "1622a61b00bc05dbb3f806daf3e175df2526d3ab"
+  },
+  "execution": {
+    "python": "uv run --offline python for self-authored text/JSON/bytes only.",
+    "mathematical_programs": 0,
+    "simulations": 0,
+    "CAS": 0,
+    "enumeration": 0,
+    "received_helpers": 0,
+    "peer_or_canonical_edits": 0,
+    "frozen_object_edits": 0,
+    "AGENTS2_reads": 0,
+    "scratch_copy_history": "Three initial apply_patch source copies had one extra LF, removed before any freeze only after exact expected-blob validation. Their verified source bytes are unchanged.",
+    "separate_administration": "Root completed a separate CB author acceptance while preparing GBC; that is not a GBC review."
+  },
+  "freeze_order": "Read this ledger completely, guard main and sources, then create and read separate author-freeze. No reviewer verdict or publication is preclaimed."
+}
