@@ -1,0 +1,18 @@
+{
+  "status": "floating-point diagnostic only; no theorem certificate",
+  "program": "entropy-prefix-diagnostic-batch-20.py",
+  "seed": 981744,
+  "distinct_random_models": 500,
+  "vertices_per_model": 7,
+  "program_invocations_during_formation": 2,
+  "execution": "uv run python /workspace/scratch/bf2f3187f707/linear_response_diagnostic.py",
+  "scope": "The same 500 seeded finite models were enumerated in both invocations. Each model used all 128 spin states and all bit prefixes for one fixed nonadaptive query set. Positive sources were sampled and supplemented by single-site and constant sources. This is not an adaptive-policy or graph-family proof.",
+  "revision": "The first invocation divided a roundoff-sized positive response by a roundoff-sized clue for a disconnected one-spin source. The final program excludes numerator or denominator at most 1e-10 only when displaying that diagnostic ratio. No mathematical conclusion was based on the spurious ratio.",
+  "maximum_displayed_response_over_m_Fmax_squared": 0.05081966251033681,
+  "maximum_displayed_response_over_upper_spin_clue_after_roundoff_filter": 0.09163650402564406,
+  "conclusions": [
+    "No counterexample to a universal linear response budget was obtained by this diagnostic.",
+    "Failure to find such a counterexample is not evidence sufficient to adopt that bound.",
+    "No output of this program enters the proof in entropy-paid-early-response-batch-20.md."
+  ]
+}

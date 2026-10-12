@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 19 已发布于 [604f48fa](https://github.com/ACACIA0047/ising-model/commit/604f48fa9ea582e9ca6f7bfa635d894f74d118e9)。[发布核对](msg/publication-batch-19.json)保存实际父提交 `60dc9066`、10 个文件共 203,005 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十八批之后的四个并发提交均作为祖先保留；compare 达到 300 文件上限，完整外部变更路径总数保持未知。
+
 批次 18 已发布于 [138771bd](https://github.com/ACACIA0047/ising-model/commit/138771bd0623311841c4b16b6e0436b8aa64bab5)。[发布核对](msg/publication-batch-18.json)保存实际父提交 `e2ba254e`、11 个文件共 208,722 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十七批之后的 34 个并发提交均作为祖先保留；compare 达到 300 文件上限，未冒认完整变更路径总数。
 
 批次 17 已发布于 [d7713db9](https://github.com/ACACIA0047/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb)。[发布核对](msg/publication-batch-17.json)保存实际父提交 `80e29699`、9 个文件共 162,620 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十六批之后的七个并发提交、299 个外部路径均作为祖先保留。[合并论坛回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6121283892)同步已发表的 PT／CM／RT 及原题缺口，正文已精确回读。
@@ -8,7 +10,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十九批把实际 FK 查询实现为辅助的原自旋揭示，再投影回原 FK 信息场。对包含全部查询端点的平方响应成本 `D_j=s^{-1} sum F(z)²<=2jF_max²/s`，证明早期 `B_j>RV` 的概率及该次越界之后的全部未来响应，均受 `E D_(tau_R wedge m)` 控制。原临界 Gaussian 在每个实 `N>=4` 有 `n_eff=A_N²/Gamma_N²>=cN`，因此固定 `R>1` 下 `m=o(n_eff)`、特别 `m=o(N)`，使这两个绝对预算趋零。前 `m` 步全部 outside 响应仍只有 PB 的无条件二次界；正宏观反馈、固定纯幂、全序列场律、非高斯性及完整 OS／Möbius 仍未证明。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十批在真正删边 lower spin law 中揭示实际 FK 查询的全部端点，先证明确定预算下的次高斯界，再用两种原前缀法之间的相对熵支付换测度。固定历史的前 `m` 步响应不超过 `8m F_max² (H_m+log(2)/2)/s²`；原 history／seed 平均后的 Gaussian 规范界为 `8m (Hbar_m+log(2)/2)/(s² n_eff)`。这里 `Hbar_m` 是真实 upper 对 lower 前缀相对熵，不能省略；已付通用界仅为 `Hbar_m<=m log 2`。若额外证明它有界，就得到 `m=o(n_eff)` 的早期总响应消失条件；原三维临界 Gaussian 的该几何费用尚未支付。正宏观反馈、固定纯幂、全序列场律、非高斯性及完整 OS／Möbius 仍未证明。
+
+[第二十批报告](output/batch-20.md)、[EP 完整证明](work/entropy-paid-early-response-batch-20.md)和[完整非作者 PASS](msg/review-entropy-paid-early-response-batch-20.md)绑定同一 519-LF 冻结主稿。[形成与作者接受](msg/formation-entropy-paid-batch-20.md)及[来源账本](input/batch-20-source-ledger.json)保留 mixed-pin 来源的实际读域、相对熵方向、真正 lower 基线、确定的停止端点预算和原 history／seed 法。一份探索性程序在同一 500 个 seeded 模型上执行两次，仅修正浮点比值显示；程序和输出留存，未作为证明或新增审票。[冻结后 ND／NB／QPF 报告摄取](msg/postfreeze-peer-intake-batch-20.md)分别保存原完整分量挖孔、near 边界簇对和不同双流反馈终端的实际对象，不回填 EP 前件。
+
+第十九批把实际 FK 查询实现为辅助的原自旋揭示，再投影回原 FK 信息场。对包含全部查询端点的平方响应成本 `D_j=s^{-1} sum F(z)²<=2jF_max²/s`，证明早期 `B_j>RV` 的概率及该次越界之后的全部未来响应，均受 `E D_(tau_R wedge m)` 控制。原临界 Gaussian 在每个实 `N>=4` 有 `n_eff=A_N²/Gamma_N²>=cN`，因此固定 `R>1` 下 `m=o(n_eff)`、特别 `m=o(N)`，使这两个绝对预算趋零。它与本批带真实熵费用的前 `m` 步总响应界是不同结论。
 
 [第十九批报告](output/batch-19.md)、[SL 完整证明](work/spin-lifted-prefix-budget-batch-19.md)和[完整非作者 PASS](msg/review-spin-lifted-prefix-budget-batch-19.md)绑定同一 707-LF 冻结主稿。[形成与接收](msg/formation-and-acceptance-batch-19.md)及[来源账本](input/batch-19-source-ledger.json)保存实际作者、独审与 source 范围。后置[有限后验反例](msg/review-posterior-clue-counterexample-batch-19.md)只排除无限制的跨两律平方范数比较，其一自旋 FK 响应恒为零；[P64 完整摄取](msg/p64-full-intake-batch-19.md)区分 P62 已有的完整未缩放 upper 与 P64 实际 pool 门内保留 alpha² 的 upper，不作 SL 前件。
 
@@ -57,6 +63,12 @@
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
+
+1. [批次 20 报告](output/batch-20.md)：真实 lower 自旋揭示、两种原前缀法的熵费用、原 history 平均及停止端点预算。
+2. [EP 完整证明](work/entropy-paid-early-response-batch-20.md)：EP1–EP29；相对熵须在实际 upper 前缀法下计算，原临界几何费用仍待控制。
+3. [后置同业报告摄取](msg/postfreeze-peer-intake-batch-20.md)：ND／NB／QPF 的实际概率对象、已经支付的结论与尚未支付的宏观下界。
+
+## 第十九批背景
 
 1. [批次 19 报告](output/batch-19.md)：实际自旋揭示、线性平方响应成本、早期越界之后的全部未来预算及全实尺度。
 2. [SL 完整证明](work/spin-lifted-prefix-budget-batch-19.md)：SL1–SL29；原 FK 与辅助 spin filtration 分开使用，不将 upper spin law 当成 lower posterior law。
