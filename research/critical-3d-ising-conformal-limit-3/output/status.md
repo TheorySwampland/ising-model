@@ -1,6 +1,6 @@
 # 研究状态
 
-日期：2026-10-12。当前为第十六批，从已同步的 354c8512 开始，起始工作树干净。恢复时已再次完整阅读 [ENTRY](../ENTRY.md)，保留 [固定题面](../input/problem.md) 的完整目标。上一批的无条件能量、原热窗口与完整后验结果构成实质进展。本批取得温度一致的能量方差速率、原比热与能量谱控制、特定复合量与原能量的正重叠、明确增长的完整体观测，以及全部固定局部偶观测的衰减与实际介观融合非一致性。**本批未判定 \(A_c\) 的符号；完整联合命题尚未解决，完成一个研究批次不等同于达成目标。**
+日期：2026-10-12。当前为第十七批，从已同步的 5bde89b9 开始，起始工作树干净。恢复时已再次完整阅读 [ENTRY](../ENTRY.md)，保留 [固定题面](../input/problem.md) 的完整目标。上一批的均匀能量、增长体观测与局部偶融合构成实质进展。本批将融合行为推进到同一原亏损控制的显式宽度，取得完整体记录在亏损负幂窗口的源预测及其强度趋于无穷的连续极限，还证明 susceptibility 尺度的实际亏损时钟、四荷分量的 connected 局部相遇比较和有限 cylinder 的热矩阵元桥接。**本批未判定 \(A_c\) 的符号；完整联合命题尚未解决，完成一个研究批次不等同于达成目标。**
 
 ## 完成条件
 
@@ -16,6 +16,159 @@
 | 或：严格否定确切模型与存在量词 | 若 \(A_c>0\)，已证明原题全部允许指数均不紧；尚未证明这一前提，故没有实际否定 | 未完成 |
 
 这份逐项判断是完成审计的当前结果：证据不足以将目标标记完成。工作仍在推进，不存在需要 Owner 补充资料才能继续的已确认阻塞。
+
+## 第十七批显式融合与原四阶抵消
+
+[定量融合](../work/quantitative-fusion-response.md) 保持原临界态、原块平均
+\[
+m_R(x)=R^{-3}\sum_u\rho((u-x)/R)\sigma_u,
+\qquad
+W_{N,R}=N^{-2}\sum_xh(x/N)
+\bigl(m_R(x)^2-E m_R(x)^2\bigr),
+\]
+以及一个固定正 envelope 的 raw classical deficit
+\(d_N=-\kappa_4(N^{-5/2}\sum g(x/N)\sigma_x)\to0\)。新的确定性常宽管只含 \(O(R)\) 个顶点和 incident edges，同时保持二顶点连通性。准确双副本／FK completion 因此将两对源自旋的远距 covariance 交给两条 native 边，代价为 \(e^{CR}\)，而非填满三维盒的 \(e^{CR^3}\)。不同颜色的任意入口都由 Menger 重接，完整簇权重和条件 normalizer 保留。
+
+近处 pairing 方差为 \(O(R^{-2})\)，远处使用前批原能量行和速率，得到
+\[
+\boxed{
+E W_{N,R}^2
+\le C\left[\frac RN+e^{C_0R}(N^{-1}+d_N^{1/7})\right].
+}
+\]
+令 \(L_N=\log(1/d_N)\)。Contact 下界 \(d_N\ge cN^{-7}\) 支付全部实数尺度，并给出明确宽度
+\[
+\boxed{
+R_N^-={L_N\over14C_0},\qquad
+E W_{N,R_N^-}^2\le C[L_N/N+d_N^{1/14}]\to0.
+}
+\]
+另一端先用完全相同的 lattice covariance 构造 Gaussian comparator。正 Wick 余项与原二次系数的 cap 给每个固定阶数
+\[
+\left|E W_{N,R}^p-E(W_{N,R}^{\mathrm G})^p\right|
+\le C_p d_N(N/R)^{3p}.
+\]
+实际 centering 的各次幂已显式支付。对任意 \(R\to\infty\)、\(R/N\to0\)，Gaussian comparator 的精确 cell covariance 在 Hilbert–Schmidt 范数中趋于 Coulomb 核；无需原二点收敛速率，也没有变宽 Riemann 误差。故同一明确宽度
+\[
+\boxed{R_N^+=Ne^{-\sqrt{L_N}}}
+\]
+使原 \(W_{N,R_N^+}\) 按场边缘律及全部固定阶矩趋于
+\(W(h)=\langle:\!\mathsf G_{A_c}^{2}\!:,h\rangle\)。
+
+两种宽度还定位了原四阶张量的一份实际抵消。若 \(a_{uv}\) 是原块平方的二次系数，则
+\[
+\mathcal H_{N,R}=-\sum_{u,v,s,t}a_{uv}a_{st}U_4(u,v,s,t)
+=\operatorname{Var}W_{N,R}^{\mathrm G}-\operatorname{Var}W_{N,R}.
+\]
+在 \(A_c>0\) 上，它于 \(R_N^-\) 趋于
+\(2A_c^2\iint h(z)h(w)|z-w|^{-2}\,dz\,dw>0\)，于 \(R_N^+\) 趋零。这里的权重集中于两对靠近的格点，不能替换成原光滑源的四次张量积，因而不提供原整体亏损的正下极限。两段之间的范围仍未控制。已有更强的 scalar native-capacity 下界 \(\delta_N\gtrsim1/\log N\) 没有被重复报告为新结果。
+
+## 第十七批亏损负幂窗口的完整体源预测
+
+[完整源预测](../work/energy-observation-response.md) 在原 bulk 微观格点以率 \(a=N^{-2}\) 放置独立首次时钟，删除同一双 vacuum current 的完整分量。保留原 classical source \(U_N=N^{-5/2}\sum f(x/N)\sigma_x\)，允许其支撑在观测盒 \(D\) 外。继承的 rooted flow 与 backward ridge 在任意有限 observer 上成立；本批重新支付三维空间常数。
+
+原 profile 的准确平方跳跃和，受
+\(T\iint C_N(u,v)\mathcal U_N(u,v)\,du\,dv\) 控制，其中
+\(C_N\le C/(|u-v|+N^{-1})\)、\(0\le\mathcal U_N\le C\)、\(\int\mathcal U_N\le Cd_N\)。在 \(\varepsilon=d_N^{1/3}\) 分开近远区域，给 \(CTd_N^{2/3}\)，没有 plane trace 损失。每个实际 remainder 上的
+\(\|K\|_{2\to\infty}\le CN^{-3/2}\) 与 covariance block 正性，又将 ridge coefficient 控制为
+\(CN^{-3/2}(\eta^{-1}+\eta^{-3/2})\)。在 \(\eta(t)=(T-t)^{-1}\) 下，原 drift 准确取消，取得
+\[
+\boxed{
+0\le\sup_{t\le T}[E\ell_t-q_N(t)]
+\le CT^2(1+T)^3d_N^{2/3}.
+}
+\]
+这里的无限态 current gap 明确保留有限自由盒的下述顺序：固定 \(N,T\)，再对准确有限 gap 取上极限。无需假定一个无限自适应 current history。
+
+对实际完整 Gaussian record
+\(Y_{N,t,x}=\sqrt t\,\sigma_x/N+\xi_x\)，单个 fair sign 的 Gaussian reliability 满足 \(q'(s)\le1-q(s)\)，故 \(q(s)\le1-e^{-s}\)。准确 binary conditional regression 使其 explained variance 不超过同一首次时钟的 erasure record；这是平方误差比较，不是 Blackwell 比较。因此实际 posterior mean 与全坐标最佳线性预测满足
+\[
+\boxed{
+\sup_{t\le T}
+E\left|E[U_N\mid Y_{N,t}]-\widehat U_{N,t}^{G}\right|^2
+\le CT^2(1+T)^3d_N^{2/3}.
+}
+\]
+允许 \(T_N=o(d_N^{-2/15})\)，例如 \(T_N=d_N^{-1/15}\) 给误差 \(Cd_N^{1/3}\)。这比完整记录律的前批双对数窗口大，但只控制源预测。所有空间估计都由原 \(G_c\) 和 raw \(d_N\) 支配，故对整条实际冷却路径一致，参照始终使用当前 \(Q_s\) 的 covariance。若源完全在观测盒内，另有初等重建尾 \(C/t\)，合并后给全部 \(t\ge0\) 的统一误差 \(Cd_N^{2/15}\)。
+
+本批还为原平移不变临界态支付了增长精度的连续参照，无需二点收敛速率。在 \(A_c>0\) 上，原 axis atom、离轴下比较和 finite-energy 下界给整个 Brillouin zone 上
+\[
+\frac c{\mathscr E(k)}\le g_c(k)\le\frac C{\mathscr E(k)}.
+\]
+精确 cell Fourier alias 恒等式因此使全部微观线性滤波器的 covariance norm 与 \(\dot H^{-1}\) norm 一致可比。最优滤波器在 \(\dot H^{-1}\) 中弱紧；其支撑固定在 \(\overline D\)，使 Fourier transform 在有界频段上一致收敛。结合已经支付的 Schwartz covariance 收敛、原 spectral density 的 vague 极限及频率尾界，得到带边界 charge 的完整变分 passage。Box 内光滑源通过向内缩放和 mollification 稠密，故
+\[
+q_N(\infty)\to
+\operatorname{Var}E[\mathsf G_{A_c}(f)\mid\mathscr F_D^{\mathsf G}],
+\qquad
+q_N(t_N)\to q_D(f)\quad\text{对任意 }t_N\to\infty.
+\]
+零振幅分支直接由 \(q_N\le\operatorname{Var}U_N\to0\) 处理。这里的 \(q_N(\infty)\) 仍是全自旋的**线性**预测基准，不是实际全自旋 posterior 的 explained variance。
+
+再将连续最优预测以实际光滑 noisy readout 作均方逼近，得到当 \(t_N\to\infty\)、\(t_N=o(d_N^{-2/15})\) 时，原源、实际后验均值及其残差联合趋于连续 Gaussian 场、域内条件均值及独立于域内场的 Gaussian 残差。Conditional Jensen 和原全阶 moment bound 还支付全部固定阶混合矩。它不证明对任意变化的微观 record statistic 稳定独立，也不证明整个随机条件律或随机条件方差收敛；隐藏的偶信息和特定原能量重建仍未控制。
+
+## 第十七批实际 connected 时钟与四荷分量
+
+[原亏损时钟](../work/connected-clock-response.md) 沿用窄 mixed-sixth 正性和准确 product-cumulant 恒等式。对原源 \(X_a=\sum a_u\sigma_u\)，令 \(F_u=E(X_a\sigma_u)\)、\(H_u=-\kappa_4(X_a,X_a,X_a,\sigma_u)\)。每个 pair 的 connected 导数满足
+\[
+0\le C_{uv}^{(a)}
+\le4(F_vH_u+F_uH_v),\qquad
+\sum_u a_uH_u=\Delta_a.
+\]
+在覆盖全部实际冷却边端点的正 envelope 上，热响应系数逐点不超过 \(C\chi_N a_u\)，原 critical normalizer 在该比率中准确取消。因此整条实际局部冷却 \(0\le\theta\le1\) 满足
+\[
+\boxed{
+0\le-\partial_\theta\log\Delta_g(\theta)\le C\chi_N,
+\qquad
+D_g e^{-C\chi_N\theta}\le\Delta_g(\theta)\le D_g.
+}
+\]
+这将前批体积量级的时钟降至 \(\chi_N\le CN^2\)，不需要正振幅或改变温度的势下界。原紧支撑 \(f\) 可能在端点为零，故只保留经原整数平移比较支付的
+\[
+0\le-\Delta_f'\le C\chi_N\Delta_f^{3/4}D_f^{1/4},
+\qquad
+\Delta_f(\theta)\ge D_f(1-C\chi_N\theta)_+^4.
+\]
+同一估计控制局部 pair 负项，但不覆盖 quartet 的八标签 covariance。
+
+[四荷分量稿](../work/connected-clock-component.md) 则直接处理 covariance 的均值乘积。准确 \(\mathbb Z_4\) Fourier current 的源律按原非负四源系数和 \(\mathsf Z(m)\) 加权，再以原 \(\Delta_\theta\) 归一化。每个非恒定四正荷项的全部源都在同一非零 current 分量 \(S\) 中；四标签重合的恒定项保留并指定 \(S=\varnothing\)。
+
+若 \(S\) 避开实现局部 charge \(q\) 的 native flow 支撑 \(D\)，外部 current 恰为删去 \(S\) 后的 normalized sourceless law。其 character expectation 不超过原全图的值，所以这部分对 connected covariance 的贡献非正。有限 flow 比率只用于剩余的相遇部分，给
+\[
+\boxed{
+0\le\operatorname{Cov}^{\rm clk}(2\cos(q\cdot\phi),F_X)
+\le C_q\Delta_\theta\,\mathbb P_{4,\theta}(S\cap V(D)\ne\varnothing).
+}
+\]
+完整局部负项因而至多为
+\(C\Delta_\theta\mathfrak M_{N,\theta}(W_B)\)，热 logarithmic 导数至多为 \(C\mathfrak M_{N,\theta}(Y_B)\)。无限态中的 \(\mathfrak M\) 明确定义为固定 observer 上的有限自由盒占据期望下极限；物理 covariance 先以实际有界冷却密度收敛，没有假定一个未支付的无限分量局部化定理。两个不同上界不会给出 \(\mathfrak M\le C\chi_N\)；所需占据控制和负响应正下界仍缺失。
+
+## 第十七批原 spin excitation 的热矩阵元
+
+[热矩阵元](../work/thermal-matrix-response.md) 保持有限横截面 \(A=L^2\) 上的原 Ising transfer \(T_\beta=e^{\beta B}\)。若 \(v_0\) 是 Euclidean-unit Perron vector，实际 Doob chain 为
+\(P(s,t)=T(s,t)v_0(t)/(\lambda_0v_0(s))\)，其 stationary pair law 为 \(\rho\)。令 \(u=v_0'/v_0\)，准确 transition score
+\[
+S(s,t)=B(s,t)-E_\rho B+u(t)-u(s)
+\]
+满足 \(E(S\mid s)=0\) 和 \(E_\rho S^2=\partial_\beta^2\log\lambda_0=A p_L''\)。它与 stationary pair score 不同，ground-state 导数不能丢弃。
+
+对归一化 odd eigenfunction \(Pf=rf\)、\(E_\pi f^2=1\)，Feynman–Hellmann 与上述条件均值抵消给
+\[
+r'=E_\rho[Sf(s)(f(t)-rf(s))],
+\]
+\[
+\boxed{
+(r')^2\le A p_L''J_L,
+\qquad
+J_L=(1-r^2)E_\pi f^4-\operatorname{Dir}(f^2)
+\le(1-r^2)E_\pi f^4.
+}
+\]
+新桥接付出了实际质量间隙因子，但仍含面积。对应 \(\tau_L=r+r^{-1}-2\)，右侧再乘 \((1-r^2)^2/r^4\)。独立竖向 Ising 链的准确 benchmark 说明，即使 \(E f^4\le3\)，这一 Cauchy–Schwarz 仍会损失整个面积；投影到其线性能量响应空间后才恢复所需因子。这个非目标 benchmark 只辨认估计的损失，不是否定原模型。
+
+Walsh 表示中，实际 even／odd parity 块均有严格正的 Perron kernel。这证明 leading odd mode 的简单性和 spin 可见性，并保留准确 source residue
+\(Z_{w,L}=2\sinh(m_L)|\langle v_o,M_wv_e\rangle|^2\)。在一个横向格点切换 subset parity，将 odd kernel 恰写成 even kernel 的单列对角 Feynman–Kac 倾斜。其一半插值是物理列加热，另一半要求 transmission \(t_x>1\)，不能继续调用原 \(J\le\beta_c\) 真空能量界。
+
+固定源的谱测度可按既有 Hausdorff 机制通过横截面 exhaustion；leading 权重、eigenfunction 和热导数并不因此自动通过。前批 \(m_\beta p''(\beta)\to0\) 没有支付这里的面积或能量投影。新的原公式缩小了所缺矩阵元的范围，仍未给出无限三维 spin mass 的新导数界。
 
 ## 第十六批均匀温度的原能量与比热
 
@@ -1931,14 +2084,20 @@ e_p(n)=n^2\left(\frac{q_{n+1}-2q_n+q_{n-1}}{q_n}
 * 第十六批两区域局部偶 covariance 只保留一份完整重接证明，供原能量重叠与局部偶场两稿共用。负 clock 上界直接展开有限 \(\mathbb Z_4\) Fourier flow，保留 partition sum normalizer；它不提供 connected covariance 的下界。热浴 filter 的误差留在原谱算子下，没有套入未知谱隙。
 * 第十六批增长观测的全 chaos 锚点引用已修正的 Lee–Yang 高斯因子，而非较小的实际 Ising moment。OU contractive sector 已对照 [Carbonaro–Dragičević Proposition 5、41](https://arxiv.org/pdf/1609.03226) 的主文；新增的是显式 slit-sector harmonic measure、强度依赖的 Sobolev 预算及实际增长窗口。常数与衰减率没有从前批固定强度收敛中直接假定。
 * 第十六批融合稿保留两个不同的极限次序：固定有限 lattice width 后取尺度极限，以及固定 macroscopic smoothing 后再减小宽度。Riemann 误差、高矩、实际 centering 与两条全实尺度对角序列均写入正文。未从微观 Gibbs locality、已有分离点解析性或固定平滑场矩推断 uniform fusion。
+* 第十七批融合使用前批准确双副本／FK 事件，新构造 \(O(R)\) 的确定性二顶点连通细管，支付全部 incident-edge completion。正宽度使用已修正的 Lee–Yang moment bound，实际 centering 由 binomial 展开保留；Gaussian 部分通过精确 cells 和 Hilbert–Schmidt quadratic operator 处理，没有再使用无速率的对角选择。
+* 第十七批源预测沿用已读 plane-clearing-covariance-flow 的有限 rooted identity、混合 annealed contraction、backward ridge 和 current-hit posterior sandwich，新增 bulk 的 \(d_N^{2/3}\) bracket、remainder smoothing 及负幂强度窗口。Binary-channel 比较的平方误差范围已给准确公式；它不是记录核之间的 Blackwell 比较。临界连续参照另用原 axis atom、完整 Fourier 上下界和 Schwartz covariance convergence 支付变分极限，boundary charge 与频率尾均保留。没有将其用于未满足平移不变前提的冷却族。
+* 第十七批时钟将已有 source-sensitive mixed-sixth 恒等式用于整条实际冷却，并对原紧源和正 envelope 分别支付系数。新的四荷 current connected 比较保留每种重复标签和原 \(\Delta\) normalizer；无限态只取固定 observer 的有限占据下极限，不假设无限 current 分量局部化。
+* 第十七批热矩阵元以原有限 Ising transfer 和 Doob law 直接微分，准确区分 transition score、stationary pair score、vacuum even 权重和 odd diagonal 插入。Positive Walsh block 与单列插值完整给出；独立链只用作估计代价的准确 benchmark。固定源谱 passage 未被提升为 leading weight、eigenfunction 或热导数的 passage。
 * 分离点光滑性并非另一个完全没有接口的障碍。本批完整阅读并沿用已有 [高阶解析性](../../critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)：在其平稳性、有限镜面多项式反射正性、二点离对角有界性和 Wick 上界前提下，每个已构造 tangent 的所有分离点矩核都有实解析代表。此继承结果不构造原题的固定纯幂、全序列极限，也不证明其共形性；没有为其组织额外独立复核。
 * 写入正文的新数学结论均给出解析推导。文件验收检查涉及引用路径、控制字符与基本排版，不构成定理认证。支线曾以小图枚举探索一般单边曲率不等式，但没有取得一般证明，也没有将有限观察用于指定临界模型的结论。按入口要求没有额外组织独立复核。
 
 ## 接续方向
 
-原题仍须进一步判定常数 \(A_c\)。若能证明 \(A_c>0\)，已有非退化经典场极限已经给出对原题全部允许指数的严格否定；若证明 \(A_c=0\)，则需控制无限逆刚度分支中的异常尺度与幅度。经典归一化的场唯一性和全阶矩收敛已支付，不应再次当作这条端点路线的未解接口。原归一化热窗口、临界谱积分 \(\Psi_c\)，以及第十六批 temperature-uniform 原比热／能量谱现都提供实际约束；尚缺决定临界分支的估计和原第四亏损或原谱 profile 的绝对速率。能量真空谱与 spin excitation 的热插入并非同一对象，需要新的原矩阵元比较。单独的局部正质量不能被当作原协方差有谱隙。
+原题仍须进一步判定常数 \(A_c\)。若能证明 \(A_c>0\)，已有非退化经典场极限已经给出对原题全部允许指数的严格否定；若证明 \(A_c=0\)，则需控制无限逆刚度分支中的异常尺度与幅度。经典归一化的场唯一性和全阶矩收敛已支付，不应再次当作这条端点路线的未解接口。原归一化热窗口、临界谱积分 \(\Psi_c\)，以及第十六批 temperature-uniform 原比热／能量谱现都提供实际约束；尚缺决定临界分支的估计和原第四亏损或原谱 profile 的绝对速率。第十七批已取得能量真空谱与 spin excitation 热插入的有限 cylinder 桥接；未付的是其横截面面积、线性能量投影和真实 leading mode 的 exhaustion 控制，不能继续笼统称为完全没有原矩阵元公式。单独的局部正质量不能被当作原协方差有谱隙。
 
 平面／体比率给出原次临界可观测量对零振幅分支的必要条件，但没有正下界选择分支。特定 \(E_B/N^2\) 的实际路径方差小量、完整自旋局部稳定幂次窗口及原能量点态 little-o 均已支付。第十六批又将特定 \(T_\theta\) 与原能量的方差、正全自旋重叠及 slow-sector 比较闭合到明确局部误差；不能继续把这一联系本身当作缺失。真正未付的仍是 \(\theta_N^*\) 归一化能量或该局部误差的紧性、上积分性，以及准确负 clock 响应在实际记录下的非零下界。局部二次积分分母、正第四残差趋零、有限负残差和后验长度预算均已存在；新的 \(N^3\int\Delta_\theta d\theta\) 上界也没有提供所需下限。
+
+第十七批将正 envelope 的 deficit clock 改为 \(\chi_N\)，并把完整负 clock 项交给准确四荷分量的局部占据。这个量保留了原 covariance 的均值乘积和 repeated-source normalizer。下一步可直接研究该分量在真实 crossover 的占据、局部 quartet 与 native pair 导数之间的 connected 比较，或所需观测投影下界。两个不同的导数上界不能相除得出分量质量上界；无条件 Fourier current hit 上界也不能提供负响应正下限。
 
 原态非高斯性的具体目标进一步集中到 plaquette 恢复路径的条件差商 \((K_{e,+}-K_{e,-})/(V_{e,+}-V_{e,-})\)。其分子已非负，分配已承载几乎全部原亏损；还需它在承载固定比例方差的步骤上达到 \(V_N\) 量级。新 Gram 热响应关系提供可尝试结合的原二阶导数约束，但本身不下界这个四阶差商。桥的 source-average 校准和短回路平方增益均不足。实际非线性外部的集体条件关联损失和确定 plus 响应仍是其它可用路线，保留未证 wired 上界的范围。
 
@@ -1954,9 +2113,9 @@ e_p(n)=n^2\left(\frac{q_{n+1}-2q_n+q_{n-1}}{q_n}
 
 局部补偿在满足 \(q_NL_N\to0\) 的增长时间已经有正亏损，尚需显著提前到固定时间，或取得更强的同源转移，才能改善原态结论。指定协方差输运后的 \(C_{\varepsilon,T}D_0\) 长度界现覆盖任意增长的正源分割；需要的是这个实际形状记录的独立正下界。反射双源的原始正长度来自协方差变化，同约束控制回路又准确返回原律。不同约束的交换子仍是原热残差。更多坐标和回路本身都不提供缺失的下界；另行重标度观测或能量时必须重新支付噪声与源预算。
 
-辅助场方向已支付稀疏分隔网和正振幅分支典型条带的完整记录压缩，也已给出准确删域权重及零外部到自由域的有符号比较。第十二批取得真正自由表面的 \(\chi_\partial=o(N)\) 与势平方 \(\mathcal B_N=o(N)\)，并直接控制 \(q\) 下的非恒定源似然和条件协方差。第十三批把有符号自由 covariance 写成 \(C_D+R\)、\(R\succeq0\)，其 \(L^2_{\rm loc}\) 修正由原界面正响应积分承载。整张原平面预测能量、一维接缝的完整物理耦合区间、加权切向均值和任意固定强度的完整 bulk posterior 均已支付；第十六批还给出一个明确增长且对实际冷却路径一致的完整记录窗口。这些不应再次列为缺失。新窗口尚未支付特定能量的重建或温度导数，也没有关闭二维界面 \(R=0\)、准确标量 \(z_{\mathrm f}/Z\) 内的自由体协方差及固定 lift 的 \(o(1)\) 势平方预算。零 trace 与现有比较不足以推断内部调和性，仍需要原模型内部方程或整个二维界面响应估计。
+辅助场方向已支付稀疏分隔网和正振幅分支典型条带的完整记录压缩，也已给出准确删域权重及零外部到自由域的有符号比较。第十二批取得真正自由表面的 \(\chi_\partial=o(N)\) 与势平方 \(\mathcal B_N=o(N)\)，并直接控制 \(q\) 下的非恒定源似然和条件协方差。第十三批把有符号自由 covariance 写成 \(C_D+R\)、\(R\succeq0\)，其 \(L^2_{\rm loc}\) 修正由原界面正响应积分承载。整张原平面预测能量、一维接缝的完整物理耦合区间、加权切向均值和任意固定强度的完整 bulk posterior 均已支付；第十六批给出完整记录律的明确增长窗口，第十七批进一步将完整源预测推进到亏损负幂窗口，并支付原临界态的无限连续精度预测极限。这些不应再次列为缺失。新的源均值与残差联合 Gaussian 极限没有支付隐藏偶信息、完整随机 posterior、特定能量重建或温度导数，也没有关闭二维界面 \(R=0\)、准确标量 \(z_{\mathrm f}/Z\) 内的自由体协方差及固定 lift 的 \(o(1)\) 势平方预算。全部微观线性滤波器的变分极限不是全部微观自旋条件律的极限；零 trace 与现有比较仍不足以推断自由域内部调和性。
 
-局部偶代数现在提供另一条明确接口：每个固定局部偶 observable 的 \(N^{-2}\) 场为零，但 \(A_c>0\) 下有实际介观 block square 收敛到非零 Gaussian Wick square。两条趋于无穷且为 \(o(N)\) 的宽度序列已实现这两种行为，故 uniform fusion 不能被静默假定。若要由此排除正振幅，必须从原局部相互作用或 current 结构支付一个足够明确的融合宽度范围和误差；现有固定场矩、解析性及 microscopic Markov 性没有完成这一步。
+局部偶代数现在提供另一条明确接口：每个固定局部偶 observable 的 \(N^{-2}\) 场为零，但 \(A_c>0\) 下有实际介观 block square 收敛到非零 Gaussian Wick square。第十七批已经付出 \(R_N^-=c\log(1/d_N)\) 和 \(R_N^+=N\exp[-\sqrt{\log(1/d_N)}]\) 两段明确宽度，并定位对应原加权四阶余项的完整抵消与消失。不能继续只要求一条未指定的对角序列，或将此加权余项误写成原整体亏损的正下限。新的工作须约束两段之间的过渡，或者从原局部相互作用或 native current 结构取得一个排除该过渡的机制；fixed-field Gaussianity 与 microscopic Markov 性本身仍未给出它。
 
 二点方向现有精确带符号漂移式；在 \(A_c=0\) 分支，实际中心曲率的条件收敛仍须与正二次漂移的可积控制配合，才能得到原题的固定归一化。本批从逆协方差流取得了经典端点的真实尺度结论，但不同动量之间的温度差仍没有符号，不能直接给出异常幅度。可以寻找同时控制该色散差与幅度漂移的原谱或 current 机制。只证明异常指数稳定，或只控制无符号曲率预算，仍未解决非零异常幅度。
 
@@ -1964,4 +2123,4 @@ e_p(n)=n^2\left(\frac{q_{n+1}-2q_n+q_{n-1}}{q_n}
 
 第八批曾探索 Gaussian 正源的尺度单调性。所得径向响应重写与既有 magnetic virial、pressure-flow 结果重叠，GKS 与反射正性没有补足空间衰减比率的排序；该尝试没有取得新控制不等式，因此未增加重复文档。第十批对磁压、wired 响应和自由半空间的检查同样没有取得决定 \(A_c\) 的上界，未将继承的条件饱和或一般压力判据重复写成新结果。
 
-第十六批构成实质进展：取得均匀温度的原能量方差速率、单临界尺度比热约束及实际能量 Fourier／正谱，特定局部插入的正全自旋能量重叠与负 clock 亏损上界，明确增长的完整体观测窗口，以及全部固定局部偶场消失与真实介观融合的两种极限。没有得到决定 \(A_c\) 的估计；原题异常指数与幅度、非高斯性和全部 Möbius 协变仍开放。目标保持 active；没有作出完成、暂停或阻塞声明。文件验收只涉及链接与排版，不是定理认证；没有新增独立复核流程。
+第十七批构成实质进展：取得同一原亏损控制的显式融合范围、完整体源预测的亏损负幂窗口及其无限连续精度极限、原冷却的 susceptibility deficit clock、准确四荷分量的 connected 局部相遇界，以及保持面积和 excitation normalizer 的原热矩阵元桥接。没有得到决定 \(A_c\) 的估计；原题异常指数与幅度、非高斯性和全部 Möbius 协变仍开放。目标保持 active；没有作出完成、暂停或阻塞声明。文件验收只涉及链接与排版，不是定理认证；没有新增独立复核流程。

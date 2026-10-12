@@ -2,7 +2,15 @@
 
 研究对象是 [ENTRY](ENTRY.md) 和 [固定题面](input/problem.md) 指定的完整联合命题。**命题仍未证明，也未被严格否定；研究目标保持不变。**
 
-2026-10-12 第十六批取得真实均匀温度族的能量方差速率、\(m_\beta p''(\beta)\to0\) 及原能量 Fourier／transfer 谱控制。实际局部复合量与原能量之间的方差、重叠关系已支付；完整体记录还有明确的增长强度窗口。所有固定局部偶观测的 \(N^{-2}\) 场均消失，而正振幅分支迫使介观融合出现非一致性。**\(A_c\) 的符号、真实交叉能量控制和完整联合命题仍未解决。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+2026-10-12 第十七批取得同一原第四亏损控制的两段显式融合宽度，并定位原加权四阶抵消。原 current 删除将完整体记录的源预测推进到亏损负幂强度窗口；增长强度下的实际后验均值、残差和全部固定阶混合矩也取得连续极限。实际冷却另有 susceptibility 量级的亏损时钟、四荷分量的 connected 局部相遇比较，以及有限 cylinder 的热矩阵元桥接。**\(A_c\) 的符号、真实交叉能量控制和完整联合命题仍未解决。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+
+* [定量介观融合](work/quantitative-fusion-response.md)：确定性细管把两对局部自旋的协方差转移代价降为 \(e^{CR}\)。令 \(L_N=\log(1/d_N)\)，原块平方在 \(R=cL_N\) 时趋零，在 \(R=Ne^{-\sqrt{L_N}}\) 时按全部固定阶矩趋于 Gaussian Wick square；正振幅分支中的实际加权四阶余项分别趋于非零常数与零。
+* [亏损负幂窗口的完整源预测](work/energy-observation-response.md)：原 bulk current flow 与准确 erasure 比较给非线性预测误差 \(CT^2(1+T)^3d_N^{2/3}\)，允许 \(T=o(d_N^{-2/15})\)，包含观测域外的源。原 Fourier coercivity 另支付全部微观线性滤波器的变分极限，使实际后验均值在强度趋于无穷时收敛到连续域内条件预测；没有将其升格为整个随机后验律或能量重建。
+* [原冷却的 connected 亏损时钟](work/connected-clock-response.md)：保持原源、能量和 normalizer，正 envelope 满足 \(-\partial_\theta\log\Delta_g\le C\chi_N\)；原紧支撑源保留单独的四次根界，局部 pair 负项也有 susceptibility 预算。
+* [四荷分量的实际局部相遇](work/connected-clock-component.md)：条件于携带四个源荷的分量，外部恰是删域上的 sourceless current；准确 normalizer 支付 covariance 中的均值乘积。完整负 clock 项由原亏损乘以该分量的局部占据控制，占据的有效上界和响应正下界仍未取得。
+* [原 transfer 的热矩阵元](work/thermal-matrix-response.md)：有限 cylinder 的准确 Markov score 将 odd spin mode 的热导数交给真空比热与 eigenfunction innovation，并支付一个质量间隙因子。Walsh 正奇偶块另给实际单列插值；横截面面积及 excitation 的能量投影代价仍未消去。
+
+第十六批的均匀能量、增长观测与局部偶场：
 
 * [均匀温度的能量谱与比热](work/native-energy-spectrum.md)：保留每个温度的实际源方差和 bubble，得到 \(N^{-4}\operatorname{Var}_\beta(E_N)\le C(N^{-1}+d_N^{1/7})\)。原比热有单临界源尺度的严格振幅改进；原能量 Fourier 密度和 transverse-zero 正谱也得到一致低频控制。
 * [原能量重叠与负 clock 响应](work/crossover-negative-response.md)：准确两区域局部偶 covariance 比较，使特定 \(T_\theta\) 与 \(E_B\) 的方差在 \(CN^3\) 误差外可比，并有正全自旋重叠及明确 slow-sector 误差。有限 \(\mathbb Z_4\) flow 另把负项交给原第四亏损，仍无正下限。
