@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 105 — complete current laws and finite even sources
+## Latest research batch: 106 — monotone magnetic loss and a necessary small-loss sector
+
+The [batch106 report](output/batch106-report.md) adopts [M](work/monotone-magnetic-loss-envelope.md) and its [complete review with bounded susceptibility audit](work/review-monotone-magnetic-loss-envelope.md), plus [D](work/magnetic-small-loss-and-vertex-envelope.md) / [separate complete review](work/review-magnetic-small-loss-and-vertex-envelope.md). The unchanged original magnetic row now has a nonincreasing full-loss kernel, the paid common error epsilon<=delta, a quantified small-loss alternative and an explicit joint loss/cardinality remainder.
+
+The original full-loss upper and non-Gaussian conformal-limit target remain OPEN. The two-sourced susceptibility law remains distinct from four-current IIC intersection inputs. [Batch105](https://github.com/ACACIA0047/ising-model/commit/b8d8c151e590a1c3018ea217333c9f3cdd2aa398) is published and verified; all other units stay read-only.
+
+## Previous research batch: 105 — complete current laws and finite even sources
 
 The [batch105 report](output/batch105-report.md) adopts [CT](work/local-energy-full-current-transport.md) / [complete review](work/review-local-energy-full-current-transport.md) and [ES](work/finite-even-source-current-transport.md) / [complete independent review](work/review-finite-even-source-current-transport.md). The original local spin likelihood now transports the complete integer-current law and physical FK augmentation, retaining all counts, source weights and vacuum currents. Fixed even-source mixtures and deterministic patterns have explicit true normalizers; a separate probability budget governs rare event conditioning in each direction.
 

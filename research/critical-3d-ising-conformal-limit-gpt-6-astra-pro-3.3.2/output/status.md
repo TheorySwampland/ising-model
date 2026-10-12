@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 106 status — actual monotone magnetic loss and its joint remainder
+
+**Original proposition: OPEN.** [M](../work/monotone-magnetic-loss-envelope.md), the [bounded route audit](../work/subcritical-susceptibility-current-audit.md) and their [complete review](../work/review-monotone-magnetic-loss-envelope.md), together with [D](../work/magnetic-small-loss-and-vertex-envelope.md) / [complete independent review](../work/review-magnetic-small-loss-and-vertex-envelope.md), are adopted in the [batch106 report](batch106-report.md). The exact original magnetic row has a stronger all-finite-amplitude upper certificate and a quantified necessary small full-loss sector. Its joint loss/cardinality upper cost remains unpaid.
+
+The critical fourth error controls the subcritical raw error at their common critical normalization. This yields only the stated conditional J divergence, with no Binder floor or unconditional susceptibility-amplitude conclusion. Batch105 was published and verified at [b8d8c151](https://github.com/ACACIA0047/ising-model/commit/b8d8c151e590a1c3018ea217333c9f3cdd2aa398). The fixed pure-power full non-Gaussian conformal field remains open; the upper-coupling free-box manuscript is a separately reviewed successor.
+
 ## Batch 105 status — complete integer currents and finite even sources
 
 **Original proposition: OPEN.** [CT](../work/local-energy-full-current-transport.md) / [complete review](../work/review-local-energy-full-current-transport.md) and [ES](../work/finite-even-source-current-transport.md) / [complete independent review](../work/review-finite-even-source-current-transport.md) are adopted in the [batch105 report](batch105-report.md). The full current/FK local likelihood pays every retained integer count, source normalizer and nonlinear edge-activity correction. Fixed higher source moments give source-uniform even-mark transport. Rare events retain their own forward/reverse probability costs.
