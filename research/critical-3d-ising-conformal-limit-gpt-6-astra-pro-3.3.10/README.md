@@ -4,7 +4,35 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十六批
+## 当前接续：第二十七批
+
+[ORM 实际 Ising 障碍响应](work/obstacle-response-measure.md)在原三维临界、零外场、最近邻诱导子图自由态中，固定非负非零 \(w\in\ell^1\)，令 \(V_w(D)=\sum_{x,y\in D}w_xw_yG_D(x,y)\)、\(V_w=V_w(\mathbb Z^3)>0\)、\(\mathcal V_w(u)=E V_w(\mathbb Z^3\setminus\mathcal O^u)\)、\(A_w(u)=\mathcal V_w(u)/V_w\)。探针核 \(k\) 固定、对称、非负、平移不变且有限限制严格正定；\(\gamma=k(0)>0\)，对每个 \(u\ge0\) 和有限 \(E\)，独立障碍满足 \(P(\mathcal O^u\cap E=\varnothing)=e^{-u\operatorname{cap}_k(E)}\) 是明确前提。该前提没有由一般核正定性自动推出。
+
+真实有限窗口的相关集合删除生成元给出精确分解
+
+\[
+V_w-\mathcal V_w(u)=\int_0^u\mathcal H_w(t)\,dt+\mathcal I_w(u),
+\qquad
+\frac{\mathcal V_w(u)}{\gamma}\le\mathcal H_w(u)
+\le\frac{2\mathcal V_w(u)}{\gamma},
+\]
+
+其中 \(d\mathcal I_w\) 是非负、有限、无原子的 Stieltjes 测度，\(\mathcal I_w(0)=0\)，总质量至多 \(V_w\)。临界零磁化与实际有限边界耦合给所有确定性诱导域一致的固定源逼近，使累计响应在有限强度区间上一致收敛。限序是先积分有限体积响应，再取体积极限；没有证明极限测度绝对连续，也不要求瞬时响应密度随体积单调或收敛。
+
+对未改动的完整 Gaussian 源 \(w_R(x)=e^{-|x|^2/(2R^2)}\)，固定同一探针后，任意预定 \(u_R>0\)、\(u_R\to0\) 满足
+
+\[
+0\le1-A_w(u)-\frac{\mathcal I_w(u)}{V_w}\le\frac{2u}{\gamma},
+\qquad
+\liminf_{R\to\infty}\frac{\mathcal I_{w_R}(u_R)}{V_{w_R}}
+=\liminf_{R\to\infty}\bigl[1-A_{w_R}(u_R)\bigr].
+\]
+
+这里极限取全部实 \(R\)，不用整数子列；先完成每个固定源的外体积极限，没有给随 \(R\) 一致的截断速率。普通 \(u_R=\alpha/R\)，或固定 \(1<p<3/2\) 分数阶探针的 \(u_R=\alpha/R^p\)，均先固定 \(\alpha>0\) 与探针。所需一致严格方差下降等价于归一化响应质量有正 liminf；该正下界仍未证明。有限响应公式保留实际相关删除、保留源和跨删域边的非齐次 covariance，尚不能由第 26 批的齐次温度响应代替；原生容量转移仍须 NCO/FOC 的另列幅度及适用的幂律输入。
+
+作者 /root 已全文接收唯一非贡献者 /root/batch25_integration 的 314 LF 审票并接受全部范围限制，初冻无数学修订；/root/stress_route 的先行贡献单列，作者接收和导航整合不增加独审票。接续入口：[第二十七批报告](output/batch-27.md)、[完整独审](msg/batch27-obstacle-response-review.md)、[缺口第 33 节](work/open-estimate.md)、[来源账](input/batch27-source.json)、[采用范围](msg/review-batch27-scope.md)、[第二十六批发布记录](output/publication-batch-26.json)。第 26 批 \(\beta_*\mapsto\beta_*-h\) 的方向为减小逆温度（物理升温）／减耦合，见[术语更正](msg/temperature-terminology.md)；历史数学冻结与审票不变。 完整非高斯 OS/Möbius 原题继续 OPEN。
+
+## 第二十六批（历史）
 
 [IT 原 Ising 温度响应](work/native-temperature-response.md)在实际齐次零场自由态、同一个完整 Gaussian 源 \(U_R=\sum_xe^{-|x|^2/(2R^2)}\sigma_x\) 下证明有限均匀减耦合估计。令 \(V_\beta=E_\beta U_R^2\)、\(D_\beta=-\kappa_{4,\beta}(U_R,U_R,U_R,U_R)>0\)、\(\varepsilon_\beta=D_\beta/V_\beta^2\)，星号表示固定 \(\beta_*\) 下的值，则
 

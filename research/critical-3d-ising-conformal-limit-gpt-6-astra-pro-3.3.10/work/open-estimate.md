@@ -3749,3 +3749,152 @@ h_R=C_\theta R^5\varepsilon_{\beta_c,R}^{2/3}/V_{\beta_c,R}
 后续需要控制同一个完整 Gaussian 源在实际 joint obstacle geometry 下的剩余域 response，或证明一个保留正确归一化和域律的温度—障碍比较。原 NCO29/FOC7、正容量、非高斯正幅度及第 30 节 signed stress 预算均未因 (32.2) 自动解决。
 
 本稿经唯一非贡献者 /root/batch24_integration 全文核对全部 IT1–30、三个数学 scratch 共 528 LF 与旧 GE review 206 LF，给初冻无数学修订 PASS；作者 /root/native_response_continuation 已实际全文接收 298 LF 审票。DSS/CJN 采用范围、开发归属及非递归来源边界见[来源账](../input/batch26-source.json)、[范围记录](../msg/review-batch26-scope.md)、[报告](../output/batch-26.md)与[完整独审](../msg/batch26-native-temperature-review.md)。作者接收和导航整合不增加票数，原始固定纯幂、全部 Schwartz 混合矩、非高斯 OS/Möbius 联合题面继续 OPEN。
+
+
+## 33. 第二十七批：实际相关障碍的连续累计响应测度
+
+### 33.1 原临界诱导域、固定探针与完整源
+
+[ORM1–23](obstacle-response-measure.md)中 \(G_D(x,y)\) 始终是原 \(\mathbb Z^3\) 最近邻、零外场、单位耦合 Ising 在 \(\beta_c\) 的诱导子图自由协方差，按有限自由盒递增极限定义；任一端点不在 \(D\) 时扩为零。固定非负非零 \(w\in\ell^1(\mathbb Z^3)\)，记
+
+\[
+V_w(D)=\sum_{x,y\in D}w_xw_yG_D(x,y),\quad
+V_w=V_w(\mathbb Z^3),\quad
+\mathcal V_w(u)=E V_w(\mathbb Z^3\setminus\mathcal O^u),
+\quad A_w(u)=\mathcal V_w(u)/V_w .
+\tag{33.1}
+\]
+
+对角项保证 \(0<\sum_xw_x^2\le V_w\le\|w\|_1^2\)。源非负用于正响应及单调求和，不能省略。每个实 \(R\ge1\) 的全部 Gaussian 源 \(w_R(x)=e^{-|x|^2/(2R^2)}\) 均在范围内。
+
+核 \(k(x-y)\) 固定、对称、非负、平移不变，其有限限制严格正定，\(\gamma=k(0)\in(0,\infty)\)。容量采用非负概率电荷的最小能量倒数，空集容量为零。另明确假设存在独立探针边缘律，对每个 \(u\ge0\) 和有限 \(E\) 满足
+
+\[
+P(\mathcal O^u\cap E=\varnothing)=e^{-u\operatorname{cap}_k(E)}.
+\tag{33.2}
+\]
+
+这项存在性没有由一般正定核自动推出。已付普通 walk 与每个固定允许分数阶探针提供实例；分数阶改变的是独立探针，Ising 相互作用仍为原最近邻。证明不需共同的无限强度轨迹过程。
+
+固定有限窗口 \(J\)，避集律经有限 inclusion–exclusion 确定完整二进制法则，独立强度的集合并给有限 union semigroup。其非负跳率 \(\nu_J(T)\)、\(T\ne\varnothing\)，满足
+
+\[
+\sum_{T:T\cap E\ne\varnothing}\nu_J(T)=\operatorname{cap}_k(E),
+\qquad
+(\mathcal L_J f)(D)=\sum_{T\ne\varnothing}\nu_J(T)
+[f(D\setminus T)-f(D)].
+\tag{33.3}
+\]
+
+这里 \(E\subseteq J\)，总率为 \(\operatorname{cap}_k(J)<\infty\)。Ising 自由体积为 \(J\)，障碍律则是原无限探针在 \(J\) 的限制；跳跃是其实际相关集合。
+
+对有限 \(D\subseteq J\)，按真实跳率累加删除损失，分为至少一个端点被删的部分 \(H_J(D)\)，及两端仍保留时真实自由协方差下降的部分 \(R_J(D)\ge0\)。有序对和重复端点保留，精确两点容量给
+
+\[
+c_k(x,y)=\frac{2}{\gamma+k(x-y)}\in[\gamma^{-1},2\gamma^{-1}],
+\quad
+H_J(D)=\sum_{x,y\in D}w_xw_yG_D(x,y)c_k(x,y),
+\quad
+-\mathcal L_J V_w=H_J+R_J .
+\tag{33.4}
+\]
+
+当 \(x=y\) 时容量为 \(1/\gamma\)，只计一次端点删除，保留对角响应为零。取实际障碍均值后，有限体积满足 \(-\mathcal V_{w,J}'=\mathcal H_{w,J}+\mathcal R_{w,J}\)，其中 \(\mathcal R_{w,J}\ge0\)。
+
+### 33.2 临界零磁化支付所有确定性域的固定源逼近
+
+设 \(J_N=[-N,N]^3\cap\mathbb Z^3\)，\(m_N(x)=\langle\sigma_x\rangle^+_{J_N,\beta_c}\) 为原完整盒的 plus 磁化。仅采用 ADS 已建立的 \(m^*(\beta_c)=0\)，故每个固定 \(x\) 有 \(m_N(x)\to0\)，未采用速率。有限单调 heat-bath 耦合控制条件边界场，随后只在非负 plus 场下用 GKS 比较，得到对每个确定性 \(D\) 和 \(x,y\in D\cap J_N\)
+
+\[
+0\le G_D(x,y)-G_{D\cap J_N}(x,y)
+\le2[m_N(x)+m_N(y)].
+\tag{33.5}
+\]
+
+由 \(S_w=\sum_xw_x\)、\(t_N(w)=\sum_{x\notin J_N}w_x\)，得
+
+\[
+0\le V_w(D)-V_w(D\cap J_N)\le E_N(w),
+\quad
+E_N(w)=2S_wt_N(w)+4S_w\sum_{x\in J_N}w_xm_N(x)\longrightarrow0.
+\tag{33.6}
+\]
+
+这是选择障碍分布之前、对所有确定性诱导域一致的 cylinder 逼近，给出可测性。它保持原临界耦合和自由态；每个 \(w\) 固定后用 \(\ell^1\) 支配收敛。对不断增长的 Gaussian 宽度，没有指定共同物理截断、增长阶或归一化误差速率。
+
+在相同强度的同一无限障碍边缘律下比较各自由体积，\(\mathcal V_{w,J_N}\uparrow\mathcal V_w\)、\(\mathcal H_{w,J_N}\uparrow\mathcal H_w\)，且
+
+\[
+\sup_{u\ge0}|\mathcal V_w(u)-\mathcal V_{w,J_N}(u)|\le E_N(w),
+\qquad
+\sup_{u\ge0}|\mathcal H_w(u)-\mathcal H_{w,J_N}(u)|
+\le2E_N(w)/\gamma.
+\tag{33.7}
+\]
+
+每个有限期望是有限避集指数和，因此一致极限连续。不同强度之间无需预先构造共同无限随机过程。
+
+### 33.3 先积分实际保留端点响应，再取体积极限
+
+有限体积先定义
+
+\[
+\mathcal I_{w,J_N}(u)=\int_0^u\mathcal R_{w,J_N}(t)\,dt
+=V_w(J_N)-\mathcal V_{w,J_N}(u)-\int_0^u\mathcal H_{w,J_N}(t)\,dt .
+\tag{33.8}
+\]
+
+对每个有限强度上界 \(U\)，(33.6)–(33.7) 给
+
+\[
+\mathcal I_w(u):=V_w-\mathcal V_w(u)-\int_0^u\mathcal H_w(t)\,dt,
+\qquad
+\sup_{0\le u\le U}|\mathcal I_{w,J_N}(u)-\mathcal I_w(u)|
+\le(2+2U/\gamma)E_N(w).
+\tag{33.9}
+\]
+
+因此 \(\mathcal I_w\) 连续、非减、\(\mathcal I_w(0)=0\)，且 \(0\le\mathcal I_w(u)\le V_w\)。相应 \(d\mathcal I_w\) 为 \([0,\infty)\) 上非负有限 Lebesgue–Stieltjes 测度，无原点原子或有限正强度原子，总质量至多 \(V_w\)。有限响应测度 \(\mathcal R_{w,J_N}(u)\,du\) 在每个紧强度区间上弱收敛到它。
+
+瞬时 \(R_{J_N}(D)\)、\(\mathcal R_{w,J_N}\) 和跳率均没有被要求随 \(N\) 单调；也没有穿过体积极限的导数。极限测度可以含奇异连续部分，绝对连续性和逐点密度极限均未证明。
+
+无穷体积端点项仍满足 \(\mathcal V_w(u)/\gamma\le\mathcal H_w(u)\le2\mathcal V_w(u)/\gamma\)。于是精确误差为
+
+\[
+\boxed{\quad
+0\le1-A_w(u)-\frac{\mathcal I_w(u)}{V_w}
+=\frac1{V_w}\int_0^u\mathcal H_w(t)\,dt
+\le\frac{2u}{\gamma}\quad(u\ge0).
+\quad}
+\tag{33.10}
+\]
+
+### 33.4 实际局部响应与尚未付出的正质量
+
+上述响应含有明确的有限原模型积分。对 \(D\subseteq J\) 的实际删除跳 \(T\)，令 \(C=D\setminus T\)、\(B=D\cap T\)，只把 \(C\) 与 \(B\) 间的原 NN 边的 interaction 设为 \(t\beta_c\)、\(0\le t\le1\)，其余内部边保持 \(\beta_c\)，记相应零场律为 \(\langle\cdot\rangle_{D,t}\)。则
+
+\[
+R_J(D)=\beta_c\sum_{T\ne\varnothing}\nu_J(T)
+\int_0^1\sum_{\substack{\{x,y\}\ {\rm NN}\\x\in C,\ y\in B}}
+\operatorname{Cov}_{D,t}
+\left(\left[\sum_{a\in C}w_a\sigma_a\right]^2,\sigma_x\sigma_y\right)\,dt .
+\tag{33.11}
+\]
+
+无向跨边只计一次；GKS 保证每个加权响应非负，重复 labels 保留。这里图、跨边和保留源均随真实相关删除事件变化。第 32 节的齐次温度 covariance 或全域 source platform，尚未与这些非齐次、变化中的图及源建立下界比较。
+
+完成每个固定源的以上构造后，才让全部实 \(R\to\infty\)。对完整 \(w_R\)、固定同一 \(k\) 及任意预定 \(u_R>0\)、\(u_R\to0\)，(33.10) 给
+
+\[
+\liminf_{R\to\infty}\frac{\mathcal I_{w_R}(u_R)}{V_{w_R}}
+=\liminf_{R\to\infty}[1-A_{w_R}(u_R)].
+\tag{33.12}
+\]
+
+不要求强度单调，也不改成整数子列。普通探针取固定 \(\alpha>0\) 的 \(\alpha/R\)；分数阶先固定 \(1<p<3/2\)、其探针及 \(\alpha>0\)，再取 \(\alpha/R^p\)。固定核保证 \(\gamma\) 不随尺度变化。
+
+若存在固定 \(\delta>0\)，使全部充分大实 \(R\) 上 \(\mathcal I_{w_R}(u_R)/V_{w_R}\ge\delta\)，便有 \(A_{w_R}(u_R)\le1-\delta\)。反之，若固定 \(0<\theta<1\) 的 \(A_{w_R}(u_R)\le\theta\) 对全部充分大实 \(R\) 成立，则该响应质量至少 \(1-\theta-2u_R/\gamma\)，最终至少 \((1-\theta)/2\)。这些等价条件没有证明正 liminf 本身。
+
+结合已付 NCO 的确定性删域比较，ORM23 保持原有序 marks、重复物理 marks、完整奇边分量 \(S\) 与原归一化，给 \(E_{Q_R}e^{-u\operatorname{cap}_k(S)}\le A_{w_R}(u)\)。把探针容量分位数转成原生加权容量，仍需 NCO/FOC 另列的源幅度；分数阶还需相应点态幂律输入。严格正响应、正非高斯幅度及 signed stress 预算均未由这一响应重写支付。
+
+作者 /root 明示 /root/stress_route 的先行贡献；唯一非贡献者 /root/batch25_integration 全文核对 255 LF 数学冻结并给 scoped PASS，无数学 R1，作者已实际全文接收 314 LF 审票。导航整合者已完整读取当前主稿、审票与两处可逆状态差异；这次接收不增加独审票。NCO/FOC 直接采用范围及 ADS 仅采用 critical zero-magnetization statement 的读取边界见[来源账](../input/batch27-source.json)、[范围记录](../msg/review-batch27-scope.md)、[报告](../output/batch-27.md)与[唯一完整独审](../msg/batch27-obstacle-response-review.md)，前批提交见[第 26 批发布记录](../output/publication-batch-26.json)。第 32 节的 \(\beta_*\mapsto\beta_*-h\) 统一称为减小逆温度（物理升温）／减耦合，即 decrease in inverse temperature / coupling attenuation；旧 “cooling／降温” 的方向措辞见[术语更正](../msg/temperature-terminology.md)，不改变数学内容、历史冻结或独审票数。 固定纯幂、全实网格、全部 Schwartz 混合矩、非高斯 OS/Möbius 原始联合命题继续 OPEN。

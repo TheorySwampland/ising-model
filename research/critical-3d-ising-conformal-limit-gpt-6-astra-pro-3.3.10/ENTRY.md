@@ -712,3 +712,12 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 有限盒 Gibbs 响应先沿温度积分，再将有限内部边的 response sum 传到原无限态；最后的单调函数分割论证允许跳跃及奇异变差，无需对无限体积方差求导。若另有原临界 Coulomb 幅度 \(\lambda_{\beta_c,R}\ge aR^2\)（固定 \(a>0\)，全部充分大实 \(R\)）以及 \(\varepsilon_{\beta_c,R}\to0\)，才可条件性选取允许的 \(h_R\le C_{\theta,a}\varepsilon_{\beta_c,R}^{2/3}\) 使方差比不超过固定 \(0<\theta<1\)。幅度与 small-deficit 均为额外前提；均匀减耦合尚未与相关随机障碍删除建立比较，不能把此结论当作原生正容量或非高斯幅度。
 
 本稿作者 /root/native_response_continuation，经唯一非贡献者 /root/batch24_integration 全文独审 PASS，无数学修订；作者已实际全文读完并接受 298 LF 审票。NH/GE 的开发归属及两份 primary 的准确采用深度保留；作者接收、导航和报告整合不增加票数。见[第二十六批报告](output/batch-26.md)、[完整独审](msg/batch26-native-temperature-review.md)、[缺口第 32 节](work/open-estimate.md)、[来源账](input/batch26-source.json)与[范围记录](msg/review-batch26-scope.md)。固定纯幂、全实网格、全部 Schwartz 混合矩、非高斯 OS/Möbius 原始联合目标继续 OPEN。
+
+
+## 第二十七批接续（2026-10-12 UTC）
+
+第二十六批已发布为 2fd24faa。[ORM 实际障碍响应测度](work/obstacle-response-measure.md)保持原临界、零场、最近邻 Ising 的诱导子图自由态，对固定非负非零 \(\ell^1\) 源 \(w\)，在固定探针核 \(k\)、\(\gamma=k(0)>0\) 及其独立避集律的明确前提下，证明 \(V_w-\mathcal V_w(u)=\int_0^u\mathcal H_w(t)\,dt+\mathcal I_w(u)\)。其中 \(\mathcal V_w(u)\) 是实际删域方差均值，\(\mathcal V_w(u)/\gamma\le\mathcal H_w(u)\le2\mathcal V_w(u)/\gamma\)；\(\mathcal I_w\) 连续、非减、从零开始，定义总质量至多 \(V_w\) 的非负无原子 Stieltjes 测度。未证明其绝对连续性或逐点响应密度的极限。
+
+临界 \(m^*(\beta_c)=0\) 与有限边界耦合给对所有确定性诱导域一致的固定源截断，先积分有限体积的真实相关删除响应，再取体积极限。保留全部 Gaussian 源 \(w_R(x)=e^{-|x|^2/(2R^2)}\) 后，对固定同一 \(k\) 和任意预定 \(u_R>0\)、\(u_R\to0\)，全部实 \(R\to\infty\) 上有 \(\liminf\mathcal I_{w_R}(u_R)/V_{w_R}=\liminf[1-A_{w_R}(u_R)]\)，因为 \(0\le1-A_w(u)-\mathcal I_w(u)/V_w\le2u/\gamma\)。因此所需严格方差下降归结为实际保留端点响应的归一化正质量；这项正质量仍未得，也未建立均匀温度响应与相关障碍响应的比较。固定源截断没有给随 \(R\) 一致的物理半径或速率。
+
+作者 /root 保留 /root/stress_route 的先行数学贡献，经唯一非贡献者 /root/batch25_integration 全文独审 PASS，无数学 R1；作者已实际全文读完并接受 314 LF 审票。作者接收及导航整合不增加票数。见[第二十七批报告](output/batch-27.md)、[完整独审](msg/batch27-obstacle-response-review.md)、[缺口第 33 节](work/open-estimate.md)、[来源账](input/batch27-source.json)、[范围记录](msg/review-batch27-scope.md)与[第二十六批发布记录](output/publication-batch-26.json)。第 26 批的 \(\beta_*\mapsto\beta_*-h\) 是减小逆温度（物理升温）／减耦合，见[术语更正](msg/temperature-terminology.md)；数学内容及独审票数不变。 原生正容量、非高斯幅度、signed stress 及完整共形标度极限题面继续 OPEN。
