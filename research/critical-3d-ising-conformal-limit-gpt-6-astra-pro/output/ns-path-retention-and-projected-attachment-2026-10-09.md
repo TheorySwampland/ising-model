@@ -1188,3 +1188,172 @@ P60 也写出与 P59 的精确组合，但只使用其有界比值定义。对�
 | O5：光滑分离点归一化相关层级及完整 Möbius／SCT 协变 | OPEN |
 
 P60 没有支付所有原物理命中，没有给出新的正捕获下界，也没有完成 attachment／nonattachment、整场 TV/KL 或原共形极限问题。后续实质性缺口是上述**原费用测度下、随尺度变化的轻分量／大补边成本联合余项**，以及独立需要的原模型正响应。
+
+## 16. P61：原完成测度上的大池响应尾与固定可见质量门
+
+P61 接续 P60 的原 NS 实际捕获／源响应路线，形成了**大终端观测池响应尾**的明确估计：把一个另行证明的未门控正响应下界保留在同一个原实验中的固定质量门内。冻结后核对到同行 3.3.3 已发布 MGC，其主要尾界、固定门与条件能量结论同本批实质重合，范围还更广。因此本批保存可核验的推导和独审闭环，但不把这项重合重复计作新缺口突破。原 NS 带权轻子分量／大连接子余项，以及正响应本身，仍需单独证明。
+
+### 16.1 精确对象、前批回执与采用状态
+
+P60 已实际发布为 [1f116f46](https://github.com/ACACIA0047/ising-model/commit/1f116f46b893c741ed77602dbefca0c3b858e5ab)，根侧在 2026-10-12 04:20:45 UTC 完成实际 commit/ref 回读。随后主线 [2bd53a24](https://github.com/ACACIA0047/ising-model/commit/2bd53a24d3744b3144da5a42722ebd55216972c0) 只新增同行 PPD/LPO 发布回执；P60 内容被保留。P61 的 JSON 附录保存这项 P60 实际回执，不改写旧包装层在组装时的“发布待完成”历史状态。
+
+本批作者为 /root 与 /root/current_ns_peer_intake。根侧完整自读并于 04:41:41 UTC 冻结以下原文；实际两对象完整字节回读于 04:42:02 UTC 匹配，完整范围核对于 04:42:13 UTC 完成。
+
+| 作者对象 | 精确 Git blob | 字节／LF | SHA256 |
+|---|---|---:|---|
+| P61 主稿 | 83c2a37699855810c436911484e559c991af6571 | 17,437／227 | 30cf27fd20d454e2d12d804f2c48cb3de3fb8a22ed97c3e3b19cfa9f58dda4ae |
+| 来源／贡献账 | ab5c653ae5a88be8bc5953cb359913ea7cc67940 | 24,328／575 | 208b377468dbf6a1dc9d94ba5b9ca3c5a96c43ff294fff3441791abcde41bb19 |
+
+独立审阅者 /root/p60_nonauthor_review 在候选交付前完成来源准备，未参与 P61 形成；之后全文审阅 227 LF 主稿与 575 LF 账。其结论为**限定范围内 PASS，0 必改、0 阻塞、0 作者修补，1 项非阻塞范围说明 C1**。下面三件最终审查对象也已由根实际取得、核对身份并全文阅读：
+
+| 独审对象 | 实际 Git blob | 字节／LF |
+|---|---|---:|
+| 完整独审报告 | 494c76bc3084c30deba5c2bbc36cae9c942ee389 | 31,333／149 |
+| 完整审查账 | d24986cdaa42bb898da1b574541adf713014ad55 | 48,968／1,446 |
+| 随后形成的自读回执 | c9c85f9ade92da7fde572d63e9b12442faa22e0e | 10,389／247 |
+
+审者于 05:07:30.868 UTC 完成其实际三对象全文读回和最终核对。根于 05:06:52 UTC 完成 1,842 LF 审查材料全读、05:07:14 UTC 完成全部身份／范围／交叉绑定核对，并在收到审者最终交付后于 **05:09:30 UTC 采用**。C1 明确采用旧 IRM 指定保留族已有的 \(B=K\)，见下文；不需要改动任何冻结作者字节。共同作者于 05:04:09 UTC 完成两份冻结作者原文的 802 LF 全读，单列为冻结后自读，不回填旧账的未读标记。
+
+这只是一张新的 P61 非作者审票；根和共同作者的读回不加票，也不增加祖先票。完整的五份冻结原文、来源／形成层级和实际回读记录保存在本批 JSON 包装层。所有原文冻结时的“尚未审阅／采用”、尚未上传或后续核验待完成表述保留原样，后续真实完成事件由包装层记录。
+
+### 16.2 输入属于同一个原概率空间
+
+对每个真实 \(R\ge1\)，使用原 Gaussian 权重 \(w_z=e^{-|z|^2/(2R^2)}\)、原 \(\lambda_R=\sum_z w_zG(0,z)\)、原 \(V_R=\mu(M_w^2)\) 和两份独立的有序先验 \(\pi_R(a,b)=w_aw_bG(a,b)/V_R\)。保留重合物理标记、原带源／真空整数流、实际查询计数、原 proper stop 与普通完成，以及完整原图物理核 \(K_G(N)\)。
+
+观测者原记录为 \(\beta\)，原池为 \(E=E_\beta\)，其可见质量为 \(W_E=\sum_{z\in E}w_z\)。取
+\[
+ X=\frac{W_E}{\lambda_R},\qquad
+ Y=\frac{A_N}{V_R},\qquad
+ A_N=E_{K_G(N)}[(M_w^{(1)})^2].
+\]
+这里 \(Y\) 是潜在条件物理方差，仅用于证明；它没有加入观测。\(X\) 也不是 MCE 的 \(C_N/V_R\)。
+
+[PPD 主稿](https://github.com/ACACIA0047/ising-model/blob/2bd53a24d3744b3144da5a42722ebd55216972c0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md) 的 PPD19 和 [MCE 主稿](https://github.com/ACACIA0047/ising-model/blob/2bd53a24d3744b3144da5a42722ebd55216972c0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-certificate-exponential-tail-and-density-cost.md) 的 MCE21 已分别证明
+\[
+ \mathbf EX^2\le A_p:=\frac{2}{p^2},\qquad
+ \mathbf Ee^{Y/8}\le1+\sqrt3<3,\qquad p=\tanh^2\beta_c.
+\]
+两个期望都属于同一个原始未选择完成法。使用它们不需要 \(X,Y\) 独立，也不需要重采样选择后的 padding。
+
+对实际预着色密度 \(0\le j_R\le B<\infty\)，保持未归一化测度 \(d\mathfrak F_R=j_R\,d\mathbf P_R\)，其中 \(B\) 跨 \(R\) 固定。令
+\[
+ T_N=E_{K_G(N)}
+ [M_w^{(1)}M_w^{(2)}M_{w1_E}^{(1)}M_{w1_E}^{(2)}],
+ \qquad
+ \Phi=\frac{T_N}{\lambda_RV_RW_E}.
+\]
+PPD11–12 的旧物理核比较给出 \(0\le\Phi\le XY\)。这是对完整物理核积分后的非负比较，不是逐个自旋配置的符号替换。原 Gaussian 实验中 \(W_E>0\)；形式零池项设为零。
+
+### 16.3 本批冻结推导的明确尾界
+
+令 \(M>0\) 为确定的无量纲池质量门，不同于 NS 的几何尺度 \(L\)，并记
+\[
+ \mathcal J_R=\mathbf E[j_R\Phi],\qquad
+ \mathcal J_{R,M}=\mathbf E[j_R\Phi\,1_{\{W_E\le M\lambda_R\}}].
+\]
+P61 证明
+\[
+ \boxed{\quad
+ 0\le\mathcal J_R-\mathcal J_{R,M}
+ \le B\Psi_p(M),\qquad
+ \Psi_p(M)=16\log(e+M)
+ \left(\frac{A_p}{M}+\frac{\sqrt{3A_p}}{e+M}\right).
+ \quad}
+\]
+因此，尾响应对所有真实 \(R\ge1\) 以及同一固定 \(B\) 下的全部原密度统一趋零，显式速度为 \(O_p(B\log(e+M)/M)\)。
+
+证明只需一个确定阈值 \(h\ge16\)。由于 \(y^2e^{-y/8}\) 在 \(y\ge h\) 上递减，
+\[
+ \mathbf E[Y^2 1_{\{Y>h\}}]\le3h^2e^{-h/8},\qquad
+ \mathbf E[X1_{\{X>M\}}]\le A_p/M.
+\]
+先在非负积分中保留原密度并使用其实际 \(B\) 上界，再分割 \(Y\le h\) 与 \(Y>h\)，应用 Cauchy 得
+\[
+ \mathcal J_R-\mathcal J_{R,M}
+ \le B\,\mathbf E[XY1_{\{X>M\}}]
+ \le B\left(\frac{hA_p}{M}+\sqrt{3A_p}\,h e^{-h/16}\right).
+\]
+取 \(h=16\log(e+M)\) 即得上式。没有使用池质量的四阶矩或指数矩，也没有把潜在 \(Y\) 变成额外观察或选择条件。
+
+若实际仅有 \(B_R<\infty\)，该计算只给 \(B_R\Psi_p(M_R)\) 的原样成本。必须另证它趋零，不能把无界原 NS 费用密度自动放进固定 \(B\) 的结论。
+
+### 16.4 原有界观测量中的条件正响应
+
+若另行证明某个规定的无界真实尺度族上
+\[
+ \liminf_{R\to\infty}\mathcal J_R\ge j_*>0,
+\]
+则先选**一个固定有限** \(M\) 使 \(B\Psi_p(M)\le j_*/4\)，再令 \(R\) 增长，即得最终 \(\mathcal J_{R,M}\ge j_*/2\)。因此在这一固定有界密度类内，“未门控响应有正下极限”和“存在某个固定可见质量门保留正下极限”等价。这里的前提仍是响应，不是完成事件质量。
+
+保留原观察 \(Z_z^{(i)}=\sqrt{\alpha_Rw_z/\lambda_R}\sigma_z^{(i)}+\zeta_z^{(i)}\)，\(0\le\alpha_R\le\alpha_0<\infty\)，以及原范数为一的池统计量
+\[
+ S_i=\sum_{z\in E}\sqrt{w_z/W_E}\,Z_z^{(i)}.
+\]
+PPD26–27 已构造
+\[
+ F_{u,M}=\tfrac12[1+1_{\{W_E\le M\lambda_R\}}\sin(uS_1)\sin(uS_2)]
+ \in[0,1],
+\]
+并证明
+\[
+ r_{R,u,M}:=2\int U_RF_{u,M}\,d\mathfrak F_R
+ \ge e^{-u^2}u^2\alpha_R\mathcal J_{R,M}
+       -BM^2\alpha_R^2u^4,\qquad
+ U_R=M_w^{(1)}M_w^{(2)}/V_R.
+\]
+本批沿用这一原统计量和全部噪声成本。若 \(\alpha_0>0\)，选取固定
+\[
+ 0<u^2\le\min\{1,e^{-1}j_*/(4BM^2\alpha_0)\},
+\]
+便得到最终 \(r_{R,u,M}\ge e^{-1}u^2\alpha_Rj_*/4\)。原条件投影能量相应至少为
+\[
+ \mathscr E_{R,\mathrm{pool}}
+ \ge \frac{e^{-2}u^4\alpha_R^2j_*^2}{16B}.
+\]
+原 \(m_R=\mathbf E j_R\le B\) 在投影比较中按原样保留；正响应前提保证 \(m_R>0\)。若 \(\alpha_R\to0\)，这些式子不能读成未缩放的统一正下界。
+
+### 16.5 来源、限序与剩余研究问题
+
+PPD 的真实 padding、二阶池预算、门控统计量及其误差式，MCE 的全部高矩／指数矩，以及更早 CFK/FRA 的相关方法均保持旧归属。本批在形成时推导了它们在同一原池响应上的明确尾比较；后来公开的 MGC 已给出实质相同的比较，不重复认领新的机制或突破，也不宣称全局新颖性或优先权。[PPD 完整审阅](https://github.com/ACACIA0047/ising-model/blob/2bd53a24d3744b3144da5a42722ebd55216972c0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-genuine-padding-pool-mass-and-response-certificate-decay.md) 和 [MCE 完整审阅](https://github.com/ACACIA0047/ising-model/blob/2bd53a24d3744b3144da5a42722ebd55216972c0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-current-certificate-exponential-tail-and-density-cost.md) 都已在根侧全文读取；这不增加来源审票，也不继承其更深原始文献阅读。
+
+固定 \(R\) 时，先使用来源已经构造的原无限体积完整电流／物理核和恢复完毕的完整 Gaussian 先验，再在该概率上使用指定 \(j_R\)。保留 PPD 已接受的 N1 精确化：可数坐标与有限记录不表示所有无限配置构成可数集合；也不能凭记录 TV 收敛传递任意变化的完整电流密度。建立统一估计以后，才选择固定 \(M\) 并让 \(R\) 变化。
+
+截至来源账记录的 2bd53a24 公开边界，MGC/RPF 只有后续候选的主题／接触史提及，未暴露可读取的分析正文或候选冻结绑定。这个历史检查不涉及未公开草稿。其后 MGC 已公开，当前去重判断由下述实际全文读取更新；旧时间戳和冻结前来源账原样保留。LPO 只作为原完整核和归一化边界的背景；其正概率单答配置不供应固定正的 \(\mathcal J_R\)，更不供应原 NS 的加权费用比较。
+
+冻结后的旧源核查进一步缩窄了密度问题：[IRM 主稿](https://github.com/ACACIA0047/ising-model/blob/2bd53a24d3744b3144da5a42722ebd55216972c0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md) 175–184 行及其[完整审阅](https://github.com/ACACIA0047/ising-model/blob/2bd53a24d3744b3144da5a42722ebd55216972c0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md) 77–79 行，已经给出既定分离像扇区 \(A_{s(u)}\) 上的 \(\chi\)／最小命中完成投影密度 \(j_u\le1_{A_s}\xi\le K\)。其固定 \(K\) 来自旧扇区，虽数值 cap 增长仍然有效。对这个精确保留族，固定密度预算已经支付，不应再次列作新缺口。全先验 IRM16 和一般原加权费用没有由此获得统一 \(K\)。
+
+根侧在 P61 冻结后完整读取 IRM 主稿 198 LF 和现有整审 95 LF，记录为旧源范围澄清；它不改写 P61 冻结前阅读账，也不增加任何来源审票。IRM 的正最小命中总质量仍不证明 \(\mathcal J_u\) 的正下界。
+
+接下来的实质缺口是证明原 \(\mathcal J_R\) 的统一正值，尤其是该既定有界保留族中的带原权重物理响应；另须保留原 NS 费用与物理响应之间尚未证明的比较。对一般未截断费用，其密度预算也仍需处理。P60 的原轻子分量／大连接子加权余项没有被这一终端池尾界支付。主路线仍为原 NS 实际停止捕获／源响应，唯一挑战者仍为固定 \(L\)、原参考不变的原平面细计数 KL；没有新增路线。
+
+### 16.6 冻结后新发布的同行结果
+
+本批审阅期间，远端又发布 3.3.10 第十五批与 3.3.4 MWA。根在 04:49:40 UTC 对固定 7ba29d5e 的完整 root／research 边界核对，确认相对 P61 作者基线仅这两个 peer 子树变化，本 unit 和 3.3.3 子树保持不变。P61 作者／独审对象不依赖这些后来读取的结果，完整摄取范围另外保存在 JSON 中。
+
+[MWA 主稿](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-multi-witness-reliability-budget.md) 及其[完整审阅](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-multi-witness-reliability-budget.md)已在根侧分别全文读取 364／234 LF。它把既有单见证折扣提升为完整粗数据可靠性 \(\rho^{\rm MWA}\)，并对原 \(C,K,E\) 三费分别证明
+\[
+ \mathcal X(b\rho^{\rm MWA})\le\Lambda b_R(L),\qquad
+ \mathcal X(b1_{\{\rho^{\rm MWA}\ge u\}})\le u^{-1}\Lambda b_R(L).
+\]
+粗数据包含完整实际第二流和全部已查询第一流整数；先平均未读第一流密度，再作原样本上的 supported-loss 支付。其 Bernoulli 比较参数是 \(1-\operatorname{sech}\beta_c\)，不同于本批池二阶预算里的 \(\tanh^2\beta_c\)。重叠 Gram 能量及不交缺失边见证给出可靠性下界；没有证明原剩余中存在足够见证。后续结合 P60 时，须先由非负性舍去其他未来限制，再应用这个粗投影；不能保留隐藏第一流条件来套用它。低可靠性原加权尾的一致消失仍待证明，本批没有另立或采用新的并集定理。
+
+[3.3.10 第十五批报告](https://github.com/ACACIA0047/ising-model/blob/a5744e7b90d11f8c6264ebe5dc76ca064a8a2bc5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-15.md)已在根侧全文读取 332 LF；专门的只读摄取者还全文读取 MH／GG 主稿、现有完整独审及相关来源边界。MH 在其实际单源对历史与 FK 外边实验中证明无历史大小损失的正预算 \(Q_K^{\rm out}\le2V\)，其宏观条件质量正下界仍未证明。GG 在 sampled M0／MMS 下控制原无序对 OS Gram 与同协方差 Gaussian Gram 的差；反向检测另需同一纯幂与逐点幂界，正谱差和正第四亏损仍待证明。该 Gaussian Gram 不是原电流物理核 \(K_G\)，MH 的条件 FK 实验也尚无与本 unit 双源加权费用的确切比较。CS 仅记录报告中的方向和未付项，没有引入第三路线或继承其代码验证。
+
+**MGC 的实质重合。** 随后固定 main [40fb5e26](https://github.com/ACACIA0047/ising-model/commit/40fb5e264b34821eef1c6ff3fc630fa392466b93) 显示同行 3.3.3 在 [bd201c81](https://github.com/ACACIA0047/ising-model/commit/bd201c81bc878e30002269350e65a60807c02f6f) 于 04:50:40 UTC 发布了 [MGC 主稿](https://github.com/ACACIA0047/ising-model/blob/bd201c81bc878e30002269350e65a60807c02f6f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-pool-response-mass-gate-and-density-cost.md)及其[完整独审](https://github.com/ACACIA0047/ising-model/blob/bd201c81bc878e30002269350e65a60807c02f6f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-pool-response-mass-gate-and-density-cost.md)。根在 05:04:56 UTC 前完成这两个实际对象的 278／193 LF 全读及哈希核对。MGC13–20 已在同一原概率、原完整物理核和 bounded \(j\) 条件下，以同样的 PPD 二阶池矩和 MCE 指数矩证明大池响应尾、一个固定质量门及条件 \(\alpha_R^2\) 能量下界。P61 只采用了不同的显式截断阈值和常数；不能据此算作另一个新研究缺口的解决。
+
+MGC 还给出固定 \(q>2\) 的原 \(L^q\) 密度响应尾推广、抽象 \(L^2\) 端点例子，以及另一 \(V_R^2\) 归一化混合池矩的 \(d_R\log(e/d_R)\) 成本与全实 \(R^{-1/3}\log R\) 率。这些额外结果属于 MGC，未加入 P61 冻结定理。MGC 的原稿／独审所载形成时间作为来源历史保留，不作优先权裁判；其正 \(\mathcal J_R\)、native 比较与原题仍未证明。P61 独审在根通知这项新公开信息前已冻结，未读取 MGC 正文；当前重合核对属于根的冻结后整合，不改写其审查范围或增加来源票。
+
+**实际附着密度的新二阶成本。** 远端 [4f339042](https://github.com/ACACIA0047/ising-model/commit/4f339042683a6c843c8ff6849b2c0599a6320911) 又发布 AGO／AD2。根已全文读取 [AD2 主稿](https://github.com/ACACIA0047/ising-model/blob/4f339042683a6c843c8ff6849b2c0599a6320911/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/attachment-density-second-moment-and-certificate-cost.md) 201 LF 及其[完整独审](https://github.com/ACACIA0047/ising-model/blob/4f339042683a6c843c8ff6849b2c0599a6320911/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-attachment-density-second-moment-and-certificate-cost.md) 272 LF。它保留实际完整流密度 \(j_F=\sum h_k^+\mathfrak a_k\mathfrak t_kF_k\)，在 \(F_k^2\le f(z_k)\) 和有限 \(\kappa_f=\mathcal C(\mathfrak a f)\) 下证明
+\[
+ E_P[j_F^2/Z_{0,R}]\le\kappa_f,\qquad
+ \|j_F\|_2^2\le\Lambda\kappa_f.
+\]
+这里 \(Z_{0,R}\) 是原受支持损失的初始上界，\(\Lambda\) 是原 cap，零初始质量时商取零；下式 \(c_R=\mu(M_w^4)/V_R^2\)。这确实为实际载体支付了一个此前没有的二阶范数成本，不能继续笼统描述为“完全没有范数预算”。但其 AGO 输入在 Gaussian 包络下给 \(K_R=12c_R\lambda_R\)，空间扇区再带 \(e^{s^2/2}\)；固定初始质量扇区只替换 \(\Lambda\)，不固定 \(K_R\)。它没有全空间 \(F=1\) 的有限成本，也没有 \(q>2\) 或 \(L^\infty\) 界。
+
+因此该结果已能带着实际增长成本应用 MCE 的 \(X_N^2\)、\(X_NY_N\) 证书界，却不能直接满足本批固定 \(B\) 或 MGC 固定 \(q>2\) 响应尾的假设。成本平衡、初始尾和正响应仍需证明。MGC 的 \(L^2\) 端点例子只说明这些抽象矩输入不足，不是原 Ising 模型的反例。AGO 更深直接证明的阅读层级另记于只读摄取，未继承其祖先或程序执行。
+
+上述同行各自的独审与形成身份按其原记录保留；根和摄取者的读取不增加来源审票。它们扩展了可用的条件接口，未完成原题。
+
+O1 固定纯幂归一化、O2 唯一全实网格 strong-\(\mathcal S'\) 场及全部实 Schwartz 混合矩、O3 同一场非高斯、O4 完整标量 OS／Euclidean／反射正性／聚类、O5 光滑分离归一化层级及完整 Möbius/SCT 协变，**全部仍为 OPEN**。
+
+本批仅追加本 unit 两个既有 output 归档。正式 ENTRY／plan／catalog 保持 P51；未运行不可用的完整文件物化、consistency checker 或 zero-repack。完整字节及范围回读不被宣称为那些未执行的检查。
