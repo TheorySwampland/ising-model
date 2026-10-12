@@ -1,0 +1,221 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "015",
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "commit": "93a401730c0d8262bf7eeeee05d8dd5cc145657a",
+    "root_tree": "65e3a6ea8c8bebf554b9744fc1df816fa746a847",
+    "research_tree": "3ba62a4e3f738583b9be4f1e675652433c616701",
+    "owned_tree": "9b1f06e0e27d17d958ede7993356122f1b10a198",
+    "owned_existing_blobs": 332,
+    "recursive_response_truncated": false
+  },
+  "audit": {
+    "record": "input/remote-main-audit-015.md",
+    "units": 14,
+    "equal_standing": true,
+    "scope": "Distributed read-only source audit, with per-unit read-back corrections; not a complete independent review of every historical proof."
+  },
+  "owned_inputs": [
+    {
+      "path": "ENTRY.md",
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+      "read_scope": "full"
+    },
+    {
+      "path": "input/problem.md",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "full, exact original target"
+    },
+    {
+      "path": "input/README.md",
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06",
+      "read_scope": "full"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "5d15e433760bdc6a36e015c273b50a7b35fc80e0",
+      "read_scope": "full source index and targeted continuation reading; original 75039 bytes preserved as baseline"
+    },
+    {
+      "path": "work/conditional-cumulant.md",
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "read_scope": "actual finite fold, original conditional response, finite reveal and binary tilt; source-specific full/selected reads in new manuscript handoffs"
+    },
+    {
+      "path": "work/weak-channel.md",
+      "git_blob": "d180a5478cda0df5ca1f3f59d9f7151a3be67430",
+      "read_scope": "DSS passage, source truncation and full Schwartz envelope sections"
+    },
+    {
+      "path": "work/positive-kernel.md",
+      "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+      "read_scope": "actual conditional product and H2+G covariance interfaces; no new complete review of its ancestry"
+    },
+    {
+      "path": "work/linear-screening.md",
+      "git_blob": "9dbe56fbf0fde5fbff8b3551bb11c09a4d7d6f53",
+      "read_scope": "Section 2 envelope and inherited trace scope"
+    },
+    {
+      "path": "work/thermal-score.md",
+      "git_blob": "996583be3ed60e859e04ef3fff855c8f1757d750",
+      "read_scope": "Sections 2–3 / TSc13–23 used and re-read by root; full main read by audit_scale; inherited Riccati/Fisher results explicitly credited"
+    },
+    {
+      "path": "work/review-thermal-score.md",
+      "git_blob": "84ba7c8446c001a9864c7517af523bc3bbcfad97",
+      "read_scope": "selected identity, range and proof-interface portions, not a new complete review"
+    },
+    {
+      "path": "work/pin-frame.md",
+      "git_blob": "1c3431ef1ba89c49c25bd6e791d315958bb4a4f9",
+      "read_scope": "baseline continuation/source audit"
+    },
+    {
+      "path": "work/boundary-screening.md",
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "read_scope": "baseline envelope/prediction interface"
+    }
+  ],
+  "direct_peer_interfaces": [
+    {
+      "unit": "3.3.2",
+      "path": "work/dss-positivity-and-uniform-gaussian-width-comparison.md",
+      "git_blob": "cce3b5bb7de1576964dc45c822f072c67309579a",
+      "adopted": "DSS zero-field curvature PSD at fixed source pair",
+      "read_scope": "PO author Sections 1–8 and targeted repeat of Sections 2–3; not complete independent review"
+    },
+    {
+      "unit": "3.3.10",
+      "path": "work/plane-pair-coercivity.md",
+      "git_blob": "a9567a4a5df502e379255cda5002241024ddaebe",
+      "adopted": "Prior signed quadratic response, range/degree and coefficient-dependent upper rates",
+      "read_scope": "PO author full body; LPR author Sections 4–6"
+    },
+    {
+      "unit": "3.3.10",
+      "path": "work/plane-nonlocal-response.md",
+      "git_blob": "64bcc43bd398df5147c082b02137f5be4c543b68",
+      "adopted": "Conditional checkerboard derivative variance method, with LPR's signed bounded-field derivation",
+      "read_scope": "LPR author full body; old review opening identity/verdict only"
+    },
+    {
+      "unit": "3.3.10",
+      "path": "work/plane-local-polynomial-response.md",
+      "git_blob": "4cb8d1d89e65e82b48406d5a9f982c8592dd6166",
+      "adopted": "Prior fixed-range local-function scope; duplicate boundary only",
+      "read_scope": "LPR author Sections 5–7"
+    },
+    {
+      "unit": "3.3.6",
+      "path": "work/batch28-range-tracked-plane-projection.md",
+      "git_blob": "94cc6f3b3690d1b07eac4194900b875fa3f1c322",
+      "adopted": "Prior slowly growing local range; duplicate boundary only",
+      "read_scope": "LPR author Sections 2–6"
+    }
+  ],
+  "external_sources": [
+    {
+      "authors": "Jian Ding; Jian Song; Rongfeng Sun",
+      "title": "A New Correlation Inequality for Ising Models with External Fields",
+      "version": "arXiv:2107.09243v3, 2022-03-28",
+      "url": "https://arxiv.org/pdf/2107.09243",
+      "used": "Finite nonnegative-coupling covariance domination by zero field for arbitrary finite real magnetic fields",
+      "read_scope": "Root primary PDF returned statement/remarks text; PO author and reviewer model convention, Theorem 1.1, Corollary 1.3, Remarks 1.2/1.4 and corollary deduction; complete induction not independently re-audited",
+      "warning": "Not monotonicity in the magnitude of a signed external field"
+    },
+    {
+      "authors": "Joel L. Lebowitz",
+      "title": "GHS and other inequalities",
+      "publication": "Communications in Mathematical Physics 35 (1974), 87–92",
+      "doi": "10.1007/BF01646608",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "read_scope": "Root read returned six-page text; formula OCR incomplete; no image-level source verification",
+      "used": "Classical attribution; actual finite comparison interfaces are explicitly reproduced/adopted in CC and TSc"
+    }
+  ],
+  "review_assignment": [
+    {
+      "body": "work/plane-response-order.md",
+      "version": "author v1",
+      "contributors": [
+        "root",
+        "audit_response"
+      ],
+      "reviewer": "audit_scale",
+      "review": "work/review-plane-response-order.md",
+      "verdict": "PASS",
+      "author_acceptance": "msg/plane-response-order.md"
+    },
+    {
+      "body": "work/disagreement-reveal.md",
+      "version": "corrected author v2",
+      "contributors": [
+        "root (question and scope)",
+        "audit_geometry"
+      ],
+      "reviewer": "audit_response",
+      "review": "work/review-disagreement-reveal.md",
+      "verdict": "PASS",
+      "author_acceptance": "msg/disagreement-reveal.md",
+      "retained_corrections": [
+        "DR7/DR8 delimiter repair",
+        "DR30 zero-variance division scope"
+      ]
+    },
+    {
+      "body": "work/local-plane-response.md",
+      "version": "author v1",
+      "contributors": [
+        "root",
+        "audit_scale"
+      ],
+      "reviewer": "audit_geometry",
+      "review": "work/review-local-plane-response.md",
+      "verdict": "PASS",
+      "author_acceptance": "msg/local-plane-response.md"
+    },
+    {
+      "body": "work/surface-resolvent-window.md",
+      "version": "author v1",
+      "contributors": [
+        "root",
+        "audit_scale (credited positive-source MGF suggestion)"
+      ],
+      "reviewer": "audit_geometry",
+      "review": "work/review-surface-resolvent-window.md",
+      "verdict": "PASS",
+      "author_acceptance": "msg/surface-resolvent-window.md"
+    }
+  ],
+  "execution": {
+    "new_mathematical_programs": 0,
+    "numerical_experiments": 0,
+    "old_checker_reruns": 0,
+    "finite_examples": "Exact algebra written in proofs; no numerical theorem evidence",
+    "metadata_only": "uv run --no-project python for identity and deterministic text operations",
+    "failures_and_repairs": "See msg/batch015-formation.md; failed transport and argument-length metadata attempt were not mathematical executions."
+  },
+  "limits": [
+    "E_Delta is unpaid",
+    "No positive normalized original-model non-Gaussian response",
+    "No original exponent or fixed power amplitude selection",
+    "No complete-scale original field construction or uniqueness",
+    "No full OS/Möbius proof",
+    "New post-freeze boundary-field candidate belongs to batch016, not these adopted bodies"
+  ],
+  "publication": {
+    "allowed_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/",
+    "modify_existing": [
+      "README.md"
+    ],
+    "delete_existing": [],
+    "preserve_existing_other_blobs": 331,
+    "readme_history_marker": "Batch 014 starts from remote main",
+    "method": "Overlay explicit own-unit paths on latest remote base; expected-SHA, non-forced main update; exact commit and verification in later receipt"
+  }
+}
