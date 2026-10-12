@@ -2,11 +2,19 @@
 
 ## Current state
 
-The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md) and retains one fixed pure-power normalization, convergence on the complete positive real mesh in tempered distributions and all real Schwartz mixed moments, non-Gaussianity, the full scalar OS requirements including clustering, smooth separated kernels, normalized Riesz covariance and every finite-image Möbius covariance including SCT.
+The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md): one fixed pure-power normalization on all positive real meshes, one non-Gaussian tempered-field limit with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.
 
-**Current batch:** [Batch 028 — iid dilution, critical normalization and strong field collapse](output/batch-028.md).  
-**Previous batch:** [Batch 027 — the actual plane likelihood and a uniform fourth-deficit criterion](output/batch-027.md).  
-**Earlier batches:** [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); the complete prior history is retained below.
+**Current batch:** [Batch 029 — an explicit quenched uniqueness window for iid dilution](output/batch-029.md).  
+**Previous batch:** [Batch 028 — iid dilution, critical normalization and strong field collapse](output/batch-028.md).  
+**Earlier batches:** [027](output/batch-027.md), [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); complete prior history remains below.
+
+Batch 029 starts from published batch 028 commit `55c3f126858de5e7f02b197df31f4cd71c2b166d` and its 493 own-unit blobs. The [actual028 receipt](msg/publication-028.md) records the single successful expected-parent/non-force update, exact ten-path compare and complete peer/shared preservation. Other units and shared paths remain read-only; all units have equal standing.
+
+The [IDU theorem](work/iid-dilution-uniqueness-window.md) proves an explicit zero-field uniqueness window for an externally sampled iid induced graph. At every finite beta>=0, its actual retained-plus magnetization is bounded, after averaging the environment, by the pure plus magnetization at beta_eff=atanh(q^(1/3)tanh(beta)). The proof credits [peer IID](msg/remote-update-028.md)'s whole six-slot/tangent method, keeps every retained boundary factor until Jensen, and explicitly constructs the actual fixed-environment plus, minus and canonical-free DLR laws.
+
+For each fixed q, one probability-one environment event gives uniqueness simultaneously for every real finite beta<beta_*(q). Here q0=(tanh(beta_c))^3, beta_*(q)=infinity for q<=q0 and beta_*(q)=atanh(q^(-1/3)tanh(beta_c)) otherwise. Consequently beta_c(D_q)>=beta_*(q)>beta_c whenever q<1. No assertion is made at a finite endpoint, about optimality or about a common event for uncountably many q. The proof uses neither H2/G nor susceptibility or critical continuity; own IF's older uniqueness on every deterministic induced domain at beta_c is credited, not renamed as a new result.
+
+The [complete new review](work/review-iid-dilution-uniqueness-window.md) passed all IDU1–34 and the entire proof after one source-description correction. [Actual author reception](msg/iid-dilution-uniqueness-window.md) accepts the whole review. FV Lemma3.23 supplies finite-volume boundary-order comparison including free boundaries; IDU itself proves the infinite free-state construction. The [bounded UG41 intake](msg/remote-update-029.md) is a route comparison and not an IDU premise. External iid uniqueness supplies no original compensated FCS response floor, Gaussian exclusion or conformal limit. The original problem remains **OPEN**.
 
 Batch 028 starts from published batch 027 commit `cdda740df212046617c96eff379bfea1b2a38a99` and its 484 own-unit blobs. The [actual batch 027 receipt](msg/publication-027.md) records the single successful expected-parent/non-force update, exact thirteen-path compare and peer/shared preservation. All units remain equal in standing; peer and shared paths are read-only.
 

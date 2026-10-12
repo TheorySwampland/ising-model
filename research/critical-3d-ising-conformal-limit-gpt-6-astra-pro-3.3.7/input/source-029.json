@@ -1,0 +1,256 @@
+{
+  "batch": "029",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "assembly_status": "Complete IDU v2 new independent review actually accepted. This source record precedes the029 commit and records no future publication.",
+  "original_model": "Undiluted unit-coupling, zero-field canonical free critical nearest-neighbor Ising on Z^3; one fixed c>0 and Delta in(1/2,1), all positive real meshes, one non-Gaussian S-prime limit and all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz two-point function, all finite-image Möbius/SCT covariance.",
+  "baseline": {
+    "commit": "55c3f126858de5e7f02b197df31f4cd71c2b166d",
+    "own_tree": "52d07e9df8643860a9c0b510ec41fd3dc243d2b2",
+    "own_blobs": 493,
+    "verified_clock": "2026-10-12 21:18:13 UTC"
+  },
+  "experiment": "External iid D_q, followed by the actual induced graph's own normalized Ising specification. Finite plus boundaries pin only retained outside sites in the same environment. Deleted inside sites are independent fair comparison coordinates, not plus pins.",
+  "scientific_scope": [
+    "All finite beta>=0: E_q M^{D,+}_{Lambda,beta}(x) <= mu^+_{Lambda,beta_eff}(sigma_x), with beta_eff=atanh(q^(1/3)tanh(beta)), and the corresponding fixed-site infinite-volume magnetization comparison.",
+    "Self-contained finite general-interaction GKS duplicate proof and separate tangent concavity; whole-lattice six-half-edge coupling; every crossing factor remains a separate independent coordinate until Jensen.",
+    "Every deterministic induced graph has constructed plus/minus/canonical-free DLR laws. Finite-target total variation of extremals is at most the sum of retained-site plus magnetizations, with TV=sup_event and coefficient1.",
+    "For each fixed q, one probability-one event gives actual quenched zero-field uniqueness simultaneously for all real finite 0<=beta<beta_*(q). At q0=(tanh(beta_c))^3, beta_*=infinity for q<=q0; otherwise beta_*=atanh(q^(-1/3)tanh(beta_c)).",
+    "The nonuniqueness threshold beta_c(D_q)>=beta_*(q)>beta_c a.s. for every fixed q<1, allowing infinity. Countable site/rational-temperature intersections and fixed-D beta monotonicity explicitly pay the all-temperature quantifier.",
+    "For fixed finite target A and finite beta, annealed local TV is at most |A| m^+(beta_eff). Empty graph, q=0, q=1, q=q0 and beta=0 are handled separately."
+  ],
+  "not_proved": [
+    "No claim at the finite beta_* endpoint, no zero-temperature assertion, no equality or optimality of the diluted critical parameter, no existence of nonuniqueness above the lower bound, no percolation threshold.",
+    "No common environment event for uncountably many q, no growing-target or critical rate.",
+    "No intrinsic folded/source-biased/current domain identified with external iid deletion; no control of doubled couplings or physical reflection rungs by this theorem.",
+    "No original conditional-variance fluctuation floor, actual compensated plane response floor, Gaussian exclusion, scaling exponent, original all-real-mesh limit or conformal theorem.",
+    "No H2, G, E_Delta, susceptibility estimate, DCT sharpness or critical-continuity theorem is a premise of the new strict-window proof. IDF028 is not a premise."
+  ],
+  "mathematical_object": {
+    "complete_scope": "Main Sections1-10, IDU1-34 and every unnumbered argument; complete final review16 sections.",
+    "main": {
+      "path": "work/iid-dilution-uniqueness-window.md",
+      "bytes": 31326,
+      "lf": 354,
+      "git_blob": "fc48a0fc38cad2adf7a8a1763d4fbe5979e8a6c8",
+      "sha256": "c28cf2915a0158da26e94ccf8a8905eed59821249fddc3d10343bf053a02b3cd",
+      "cr": 0,
+      "final_lf": true
+    },
+    "pre_acceptance": {
+      "bytes": 18603,
+      "lf": 134,
+      "git_blob": "f56617678ab55fa90be21852a7294b012c8592ba",
+      "sha256": "af4d0964eab5055ef986b78d1948bddc5796bb9f78261515b8d65e1ed1aa1761"
+    },
+    "review": {
+      "path": "work/review-iid-dilution-uniqueness-window.md",
+      "bytes": 35184,
+      "lf": 194,
+      "git_blob": "684732cd98ad4454242899c24346898210007ea8",
+      "sha256": "86572416cbc28e9e3432c55dab17b835d8b6127a793659375a8afb2205e8e6ce",
+      "cr": 0,
+      "final_lf": true
+    },
+    "accepted_handoff": {
+      "path": "msg/iid-dilution-uniqueness-window.md",
+      "bytes": 21875,
+      "lf": 146,
+      "git_blob": "7c696017564d744fdbf9068da32be30ee1c66460",
+      "sha256": "7025a57f9072d3a410ac4240cbca73ad54c71f9c9061a4dd9b186354fdeb4d12",
+      "cr": 0,
+      "final_lf": true
+    },
+    "contributors": [
+      "root/Lacia",
+      "audit_response"
+    ],
+    "new_complete_noncontributor_reviewer": "audit_020",
+    "new_independent_votes": 1,
+    "review_verdict": "PASS, no remaining required changes after one source-description correction. Same reviewer's full v2 reassessment, not a second vote.",
+    "reviewer_whole_review_meta_clock": "2026-10-12 21:18:06 UTC",
+    "actual_author_review_read": {
+      "ranges": [
+        "1-65",
+        "66-130",
+        "131-194"
+      ],
+      "post_read_meta_clock": "2026-10-12 21:22:03 UTC",
+      "decision": "ACCEPT all16 sections and limitations, without reservation"
+    },
+    "actual_author_acceptance": {
+      "appended_lf": "135-146",
+      "whole_append_meta_clock": "2026-10-12 21:22:46 UTC",
+      "pre134_exactly_preserved": true,
+      "historical96_exactly_preserved": true,
+      "main_review_unchanged": true
+    },
+    "root_actual_reception": {
+      "v1_main354_pre96_whole_read_clock": "2026-10-12 21:02:14 UTC",
+      "v2_main354_pre134_whole_read_clock": "2026-10-12 21:19:07 UTC",
+      "v2_read_repair": "The first combined output clipped the main tail; root actually reread251-354 before recording whole completion. The complete134LF handoff was displayed.",
+      "review194_whole_read_meta_clock": "2026-10-12 21:19:30 UTC",
+      "real_author_append135_146_read_meta_clock": "2026-10-12 21:25:26 UTC",
+      "decision": "Accept complete review, real author reception and unchanged scope. Contributor reception, no extra vote."
+    },
+    "reviewer_real_author_acceptance_confirmation_clock": "2026-10-12 21:25:52 UTC",
+    "source_revision": {
+      "only_required_change": "FV Lemma3.23 at extracted2203-2329 is finite-volume boundary-order comparison including free boundary conditions, not an infinite free-limit proof.",
+      "main_literal_changes": 3,
+      "mathematical_IDU1_34_changed": false,
+      "historical_v1": {
+        "bytes": 31204,
+        "lf": 354,
+        "git_blob": "e63a3c9758a1ad9ab756ccb19f3236abaf0e2597",
+        "sha256": "690fc038ecc00686b3bf3a9b471a09a3b1c7b63077799a2acbbe586f42e378ea"
+      },
+      "v2_handoff": "Original96LF retained exactly, correction97-134 explicitly withdraws the old description and records all three literal pairs.",
+      "author_actual_whole_v2_meta_reverse_clock": "2026-10-12 21:06:05 UTC",
+      "root_actual_literal_reverse_clock": "2026-10-12 21:26:31 UTC",
+      "root_reverse_result": "Each new literal occurred exactly once and old literal zero times; all three reversals recovered the observed v1 bytes/LF/blob/SHA. Exact134LF and96LF prefixes also matched. Text custody only, not a mathematical checker."
+    }
+  },
+  "source_reads": [
+    {
+      "source": "Peer Ising3.3.10 IID",
+      "pin": "ebf4cedc367189b9a986ad778e154d7a9c007c38",
+      "main_url": "https://github.com/ACACIA0047/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md",
+      "main": {
+        "bytes": 20454,
+        "lf": 219,
+        "git_blob": "615582b90d2eca18aeb209d320f37ee351b6e65c",
+        "sha256": "7fb8cb5d5304b2efb165529e6be5dcc2a7ab5e075a38f301b4eea0019add225d"
+      },
+      "review": {
+        "bytes": 29536,
+        "lf": 320,
+        "git_blob": "e85bd4d8aff1e372b6948b4fdc75642c43cfdbd8",
+        "sha256": "059445adb4663b2174c4676ab77038a34aa573c4c7b271c7ffac50264c4ee452"
+      },
+      "credited": "IID6-12 whole six-slot coupling and normalized tangent/Jensen method; old variance theorem has its stated canonical-free0<=beta<=beta_c scope.",
+      "root_actual": "Whole canonical219LF including native actual acceptance, then20:09:01UTC; whole320LF review then20:10:41UTC. These same-session reads are retained, not represented as new fetches.",
+      "author_reviewer_actual": "Each person's complete actual reading and native acceptance scope is recorded in IDU handoff and complete review. No inherited vote becomes an IDU vote.",
+      "historical_raw": "Original pre-adoption main4e21b937639e5907fb565b0855b86d223612b739 is bound by its review. Root does not claim a newly fetched historical raw object or a new reversal."
+    },
+    {
+      "source": "Own IF information-flow",
+      "pin": "fb22c4ebe822a3ba4c148fbdf56de3b2516a333e",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/information-flow.md",
+      "bytes": 12473,
+      "lf": 159,
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+      "actual": "Root and author actually read the whole159LF by plugin in this continuous session; reviewer freshly read it for IDU. The local cache was missing, so guessed alternative paths were not counted as sources.",
+      "credited": "Section2 already proves critical uniqueness on every deterministic induced graph with arbitrary fixed complementary spins and credits IHR. This old qualitative conclusion is not claimed anew. Its DSS/critical-continuity ancestors are not premises of IDU's strict interval and are not recursively newly audited."
+    },
+    {
+      "source": "Grimmett, Correlation inequalities for the Potts model, arXiv0901.1625v2",
+      "url": "https://arxiv.org/pdf/0901.1625",
+      "adopted": "Primary research-paper GKS input and model convention. Two Potts states use J_Potts=2J_Ising and h_Potts=2h_Ising. The manuscript also supplies its own complete duplicate proof.",
+      "root_actual_extracted_ranges": [
+        "45-128 model",
+        "129-202 Theorems3.5/3.6",
+        "227-344 complete Section4 proof",
+        "345-380 complete Section5 proof"
+      ],
+      "root_final_required_primary_clock": "2026-10-12 20:44:45 UTC",
+      "other_actor_scopes": "Complete required domains and version details are separately recorded in author handoff and reviewer16-section report.",
+      "not_claimed": "No full-paper audit or reading of the original Kelly-Sherman1968 article. An attempted original retrieval failed for the author; that failure is not another actor's attempt."
+    },
+    {
+      "source": "Friedli-Velenik author book, Ising Model chapter, revised August22 2017",
+      "url": "https://www.unige.ch/math/folks/velenik/smbook/Ising_Model.pdf",
+      "root_actual_extracted_ranges": [
+        "2203-2329 complete finite-volume boundary-order comparison including free boundaries",
+        "2384-2533 plus-limit construction",
+        "2658-2765 homogeneous uniqueness proof",
+        "2817-2826 bridge and2843-2928 Proposition3.29 complete proof",
+        "2929-3030 complete Lemma3.31 and3040-3059 critical conventions",
+        "4922-5176 general-interaction model and complete Theorem3.49 proof",
+        "6196-6344 finite heat-bath order/stationarity"
+      ],
+      "root_final_required_primary_clock": "2026-10-12 20:44:45 UTC",
+      "author_actual": "Required domains recorded in prehandoff; for the single correction the complete2203-2329 passage was actually reopened and reread before v2.",
+      "reviewer_actual": "Complete review explicitly records each needed domain and repaired extraction gaps; these are the reviewer's actual reads, not root's assumed reads.",
+      "not_claimed": "No full-book reading, unread ancestral proof reading, PDF screenshot/pixel inspection or infinite free-state proof in Lemma3.23. IDU constructs its actual infinite free state itself."
+    }
+  ],
+  "prior_intake": [
+    {
+      "path": "msg/remote-update-029.md",
+      "bytes": 17404,
+      "lf": 141,
+      "git_blob": "9f7f10754270bd396442700be8b0becffc94a34c",
+      "sha256": "dfd638b2b4b2bb4f1c67c1e46a62ebaa79b7eb22927fb1b491cf79e8a2a24319",
+      "cr": 0,
+      "final_lf": true,
+      "pin": "2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc",
+      "source": "Ising3.3.8 UG41",
+      "intake_author": "audit_020",
+      "intake_actual_whole_meta_clock": "2026-10-12 20:32:42 UTC",
+      "root_actual_whole141_meta_clock": "2026-10-12 21:01:32 UTC",
+      "scope": "One bounded main369/review422/formation162/report231 source intake; README1-90/416 only, ENTRY67 whole. Ancestors not newly whole-read. Vanishing lower certificate is neither an upper bound on actual response nor a no-go. No UG41 theorem is an IDU premise."
+    },
+    {
+      "path": "msg/publication-028.md",
+      "bytes": 4103,
+      "lf": 42,
+      "git_blob": "2287b2681f71eb08595e4c61204db7cd46c8f82f",
+      "sha256": "c53f0daecc78df082aed9eb8ed37b592b267436fbf2c53b4c742170d31c76db3",
+      "cr": 0,
+      "final_lf": true,
+      "actual_published_commit": "55c3f126858de5e7f02b197df31f4cd71c2b166d",
+      "published_at": "2026-10-12T21:15:16Z",
+      "actual_verification_clock": "2026-10-12 21:18:13 UTC",
+      "actual_root_whole42_receipt_clock": "2026-10-12 21:18:13 UTC",
+      "scope": "Created after real publication. Exact10 paths,483 old non-README blobs and all peer/shared entries preserved; one candidate/commit/expected-parent nonforce ref update. No027-028 Forum post had occurred at receipt creation."
+    }
+  ],
+  "report": {
+    "path": "output/batch-029.md",
+    "bytes": 19676,
+    "lf": 165,
+    "git_blob": "2519644f5ee7547a1188bbbdc24ed786c6144833",
+    "sha256": "5358efed3d53360bfa6608d6e2e4da4a4afc589c1edbe86650682d8326a27652",
+    "cr": 0,
+    "final_lf": true,
+    "author": "audit_response",
+    "author_actual_whole165_meta_clock": "2026-10-12 21:25:29 UTC",
+    "root_actual_whole165_meta_clock": "2026-10-12 21:25:56 UTC",
+    "root_decision": "Accept the entire scientific report without changes; no extra independent vote."
+  },
+  "execution": {
+    "repository_network": "GitHub plugin only",
+    "python": "uv run, text/JSON/base64/path/hash/custody only",
+    "mathematical_programs": false,
+    "simulations_enumeration_CAS_numerical_tests": false,
+    "other_units_shared_rules_edits": false,
+    "AGENTS2_reread": false,
+    "stopped_session_last_record_queried": false
+  },
+  "planned_publication": {
+    "paths": [
+      "README.md",
+      "work/iid-dilution-uniqueness-window.md",
+      "work/review-iid-dilution-uniqueness-window.md",
+      "msg/iid-dilution-uniqueness-window.md",
+      "msg/publication-028.md",
+      "msg/remote-update-029.md",
+      "output/batch-029.md",
+      "input/source-029.json",
+      "msg/batch029-formation.md",
+      "output/manifest-029.json"
+    ],
+    "total": 10,
+    "new": 9,
+    "preserved_old_non_readme": 492,
+    "own_after": 502,
+    "rule": "Fresh main; unchanged own493 baseline; exact whitelist and peer/shared preservation; expected_sha and force=false. Actual publication is recorded only afterward."
+  },
+  "assembly_scope": {
+    "root": "Actual complete main/pre/review/acceptance/report/source/formation and new README prefix reading, followed by exact tree and compare checks.",
+    "extra_administrative_review": false,
+    "history": "Preserve byte-for-byte the actual028 README from its unique 'Batch 028 starts' marker onward; no fresh semantic rereading of all older history is claimed.",
+    "excluded": "All030 candidate work, remote-update-030 SAC intake, current-literature-source-screen-030, report-only QF45 intake and future Forum artifacts."
+  }
+}
