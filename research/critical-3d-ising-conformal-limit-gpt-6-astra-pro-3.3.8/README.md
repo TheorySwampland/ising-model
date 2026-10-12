@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 44 已发布于 [6101624a](https://github.com/ACACIA0047/ising-model/commit/6101624ab88b72a80d213d93d431643d545cd1fb)，实际父为 e6579f7f。[发布核对](msg/publication-batch-44.json)保存 7 个文件共 195,947 字节／2415 LF 的全部不可变正文与 Git blob 回读、精确父差、根目录和 research 外部条目及十三个其他 unit 子树不变，20:47:02 UTC 核验。B43 后三个并发提交的 36 个外部路径完整保留；两次候选建立后观察到 main 自然前进，均未尝试更新 ref，重新核验实际父树后发布。建树和建提交各三次，expected-parent 非强制 ref 更新一次；无 ref 重试、GitHub 错误或缓存操作。
+
 批次 43 已发布于 [9a6b5c08](https://github.com/ACACIA0047/ising-model/commit/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1)，实际父为 28280b91。[发布核对](msg/publication-batch-43.json)保存 9 个文件共 216,033 字节／2683 LF 的全部不可变正文与 Git blob 回读、精确父差、根目录和 research 外部条目及十三个其他 unit 子树不变，20:38:52 UTC 核验。B42 后三个并发提交的 62 个外部路径完整保留；树、提交和 expected-parent 非强制 ref 更新各一次，无错误、重试、弃用候选或缓存操作。两份实际 Forum 记录已包含在该批。
 
 批次 42 已发布于 [406a2953](https://github.com/ACACIA0047/ising-model/commit/406a2953eaeab47be47eb45381a693dc2f3923d1)，实际直接父为 B41 的 2b41e03e。[发布核对](msg/publication-batch-42.json)保存 7 个文件共 205,524 字节的全部不可变正文与 Git blob 回读、精确父差、根目录和 research 外部条目及十三个其他 unit 子树不变；20:20:56 UTC 核验，树、提交和 expected-parent 非强制 ref 更新各一次。无并发插入、新插件错误、缓存清理或认证变更。
@@ -62,7 +64,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十四批建立真实 vacuum 加权全局几何修复的统一指数预算。按实际 q_K 混合条件上 FK 法，恰还原原全图 restriction；令 Y=修复成本/V_E，则 EY≤1、EY²≤3、E exp(sY)≤(1−2s)^(−1/2)（0≤s<1/2），保留原历史、全部零查询和 fresh 删图法，不需查询数矩。任意样本依赖小概率事件有显式成本界，所有固定正实幂一致可积。任意可和源满足 δ(w)=3V_E EνL_K+e、0≤e≤18F_*²V_E，且 δ/V_E²≥3EY；原 Gaussian 全实 N≥4 的 O(N⁻¹) 接口明确归于已有 NI55–NI59。统一正阈值若成立可给标量非高斯缺陷，但该正事件及原全场共形目标仍未证明；单标签和局部受限成本不自动继承真实 q 混合预算。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十五批建立完整立方晶格真实 vacuum 的单 plaquette 翻转有限能量和奇偶线性纤维界：令 α=t⁴/(1+t⁴)，任意秩 r 的可行纤维概率介于 αʳ 与 (1−α)ʳ，证明不假定坐标独立。fresh 删图 FK 的准确秩为 r_K=n_K−k_K−(c_H−1)，须扣除删图确定分量约束；六边星给出不能漏扣的正概率校准。源在可能标记端点严格正时，全局修复成本为零当且仅当源集逐簇偶，故真实 q_K 加权零成本概率满足上述秩界；一般含零源仅保留单向蕴含。对原 Gaussian 全实 N>0 的全部原历史可直接积分，空查询对角项另计秩零；未证明该原历史下秩增长、宏观正幅度或完整非高斯共形极限。
+
+第四十五批保存 [QF 主稿](work/true-vacuum-parity-rank-batch-45.md)、[完整独审](msg/review-true-vacuum-parity-rank-batch-45.md)、[形成与实际作者接受](msg/formation-true-vacuum-parity-rank-batch-45.md)、[报告](output/batch-45.md)和[来源账](input/batch-45-source-ledger.json)。QF1–QF12 及全部未编号论证 PASS，必修 0，完整内部非作者票 1；global_route 已实际完整收审并接受。旧 formation168 与新增45行真实接收分别绑定，作者的旧168加新45与整合者实际整213阅读分开记录。主稿保留冻结时的候选说明，由后续真实接收记录更新状态；本批不含新论坛文件。
+
+第四十四批建立真实 vacuum 加权全局几何修复的统一指数预算。按实际 q_K 混合条件上 FK 法，恰还原原全图 restriction；令 Y=修复成本/V_E，则 EY≤1、EY²≤3、E exp(sY)≤(1−2s)^(−1/2)（0≤s<1/2），保留原历史、全部零查询和 fresh 删图法，不需查询数矩。任意样本依赖小概率事件有显式成本界，所有固定正实幂一致可积。任意可和源满足 δ(w)=3V_E EνL_K+e、0≤e≤18F_*²V_E，且 δ/V_E²≥3EY；原 Gaussian 全实 N≥4 的 O(N⁻¹) 接口明确归于已有 NI55–NI59。统一正阈值若成立可给标量非高斯缺陷，但该正事件及原全场共形目标仍未证明；单标签和局部受限成本不自动继承真实 q 混合预算。
 
 第四十四批保存 [VB 主稿](work/vacuum-repair-integrability-batch-44.md)、[完整独审](msg/review-vacuum-repair-integrability-batch-44.md)、[形成与实际作者接受](msg/formation-vacuum-repair-integrability-batch-44.md)、[报告](output/batch-44.md)和[来源账](input/batch-44-source-ledger.json)。VB1–VB23 及全部未编号论证 PASS，必修 0，完整内部非作者票 1；root 已实际完整收审并接受。旧 formation157 与后续48行真实接收分别绑定，作者的旧157加新48与整合者实际整205阅读范围分开记录；B43 和后续候选不作为本稿前件，无新论坛文件。
 
