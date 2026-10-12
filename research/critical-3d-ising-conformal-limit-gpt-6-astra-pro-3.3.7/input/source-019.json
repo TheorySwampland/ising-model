@@ -1,0 +1,347 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "019",
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "published_batch018_commit": "cbb6ae895b3b2ada957bc01530535a8687419e25",
+    "owned_tree": "7461e1d794b2f8021315efde7bdd53b704dbb692",
+    "owned_existing_blobs": 378,
+    "recursive_response_truncated": false,
+    "reading_pin_is_not_future_publication_parent": true
+  },
+  "original_target": {
+    "source": "input/problem.md",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "scope": "same fixed c and Delta; all positive real meshes; common S-prime law and all real Schwartz mixed moments; non-Gaussian, full scalar OS and clustering, separated smooth kernels, normalized Riesz covariance, every finite-image Mobius including SCT"
+  },
+  "new_proofs": [
+    {
+      "key": "DPL",
+      "body": {
+        "path": "work/disagreement-physical-lift.md",
+        "bytes": 23951,
+        "lines": 267,
+        "git_blob": "ec4e19d5d2bbce898edb353439e39aeea252e146",
+        "sha256": "ed4524abbcd04c00a3ed0887a6741baec633adbceca313dac406fa6c6fb2a1e0"
+      },
+      "mathematical_contributors": [
+        "root",
+        "audit_scale"
+      ],
+      "author": "audit_scale",
+      "review": {
+        "path": "work/review-disagreement-physical-lift.md",
+        "bytes": 20228,
+        "lines": 180,
+        "git_blob": "c044967b9a30f91961bce975c4ce19c45eab0089",
+        "sha256": "1855ff9021419ac61eca5979bc4f72cafc21132592afd0ace57557305029eefc"
+      },
+      "independent_reviewer": "audit_response",
+      "verdict": "PASS; no required mathematical changes",
+      "scope": "all DPL1-19 and every unnumbered proof; complete body and pre-review handoff; FCS author body had frozen before first DPL read; new noncontributor review, not claimed blind",
+      "reviewed_handoff": {
+        "git_blob": "1502178625c5b36de05c63ed4b56e137a4bec0be",
+        "bytes": 12780,
+        "lines": 72
+      },
+      "acceptance": {
+        "path": "msg/disagreement-physical-lift.md",
+        "bytes": 15279,
+        "lines": 82,
+        "git_blob": "18b94244960a0ab0b2528e9c77104b45fb57c00c",
+        "sha256": "f929d522a254ac820b8f9ea9ace4611ae29b1ea38bd25c38e90ba2b9639151cf"
+      },
+      "actual_author_review_read": "all twelve sections; accepted without reservation by observed2026-10-12 14:38:01 UTC; body unchanged",
+      "root_read": "complete267LF body,complete72LF pre-handoff,complete180LF review and complete10LF acceptance delta; covers final82LF handoff; contributor, not another vote",
+      "used": "DS all-domain free product and exact insertion; arbitrary Gamma-DLR probability lifted to original physical Gibbs law, then original critical uniqueness",
+      "not_assumed": [
+        "nu absolutely continuous with rho",
+        "nu carried by typical unique-domain set",
+        "H2",
+        "power envelope",
+        "Gaussian branch",
+        "FCS019 or FK"
+      ]
+    },
+    {
+      "key": "FCS",
+      "body": {
+        "path": "work/folded-cluster-source-law.md",
+        "bytes": 37217,
+        "lines": 422,
+        "git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+        "sha256": "1f9809d26e2a380bf40b3a95272726d56a9a2747ee71f256e12ca0b8cf33b1be"
+      },
+      "mathematical_contributors": [
+        "root",
+        "audit_response"
+      ],
+      "author": "audit_response",
+      "review": {
+        "path": "work/review-folded-cluster-source-law.md",
+        "bytes": 31378,
+        "lines": 191,
+        "git_blob": "0a83c267d18bdbc3d37c4587a95098a71feafd70",
+        "sha256": "5138e37f8dd9b544ca5e2ab0b8623b95a4cafa78384a1c941bf4b50b28854c7d"
+      },
+      "independent_reviewer": "audit_geometry",
+      "verdict": "PASS; no required mathematical changes",
+      "scope": "all FCS1-37 and every unnumbered proof; complete422LF body and87LF pre-handoff;16-section noncontributor review, not blind",
+      "reviewer_boundary": "geometry coauthored old FE/FSC and gave their immediate two-point reflection calibration; no contribution to new source/exterior/compensation formation or candidate correction; not a fresh independent vote on old FE/FSC",
+      "reviewed_handoff": {
+        "git_blob": "f1d0db115ee3cd37b28add091b5a77e919286008",
+        "bytes": 12295,
+        "lines": 87
+      },
+      "acceptance": {
+        "path": "msg/folded-cluster-source-law.md",
+        "bytes": 15034,
+        "lines": 97,
+        "git_blob": "219997d17c91841e126631146b33494f38429536",
+        "sha256": "321cb2eea1797b9028e6f8a0cb436f9850437d8b5c3081150ef15a54a6e52f8b"
+      },
+      "actual_author_review_read": "all sixteen sections; accepted without reservation by observed2026-10-12 14:49:15 UTC; body unchanged",
+      "root_read": "complete422LF body and87LF pre-handoff, with clipped handoff separately recovered; complete191LF review and full10LF acceptance delta by observed14:56:59UTC; covers final97LF handoff; contributor, not another vote",
+      "used": "actual physical fold q/t FK and source-weighted complete component; fixed-C exterior law; exact compensation and ordered coupling; conditional scale costs",
+      "not_assumed": [
+        "pointwise complete-C response sign",
+        "deleted homogeneous upper replacement after positive rung insertion",
+        "uniform growing-source component tail",
+        "unconditional H2",
+        "unconditional Gaussian branch",
+        "DPL019 as a premise"
+      ]
+    }
+  ],
+  "direct_dependencies": [
+    {
+      "key": "CC",
+      "path": "work/conditional-cumulant.md",
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "used": "single original physical fold, one partition sum, HH/HP/PP coefficients, membership FKG and CC14 response identity",
+      "read_scope": "DPL scale Sections1-3, response full Section2; FCS response actual physical fold and CC14, geometry Sections2-4 and Section5 throughCC16; root earlier complete reads"
+    },
+    {
+      "key": "FE",
+      "path": "work/folded-boundary-exhaustion.md",
+      "git_blob": "472d046e9bea742c81ca75decdf775766e6328f4",
+      "commit": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+      "used": "original critical plus bridge and actual q/t conditional product, adopted published premise",
+      "read_scope": "DPL scale Section1 FE4, response prior complete review; FCS response prior complete review, geometry old coauthor/full body and prior review; not new independent re-review by geometry"
+    },
+    {
+      "key": "FSC",
+      "path": "work/folded-sector-completion.md",
+      "git_blob": "c5144a3e973a41a3ca59ea42ceac1e444940565d",
+      "commit": "daffe5c864d86f952614a616d006c610fd778533",
+      "used": "actual agreement kernel, typical uniqueness, complete finite FK components, coloring and finite ES ingredients",
+      "read_scope": "DPL scale Section4 plus prior complete body/review, response prior complete review; FCS response prior full review, geometry fullSections1-5 plus final scope reread; root prior contributor/full reads"
+    },
+    {
+      "key": "DS",
+      "path": "work/disagreement-specification.md",
+      "git_blob": "2248ab50f5dc6272e899f28c9f6c147c04c82a23",
+      "commit": "cbb6ae895b3b2ada957bc01530535a8687419e25",
+      "used": "all-domain canonical free kernels and bounded insertion; every-exterior proper consistent Gamma; actual rho DLR",
+      "read_scope": "DPL scale author/full accepted body; response actual complete451LF body and complete212LF independent review before DPL vote; root full body/review/handoff; local accepted DS was the formation premise, no retrospective claim that018 remote already existed at earlier read"
+    },
+    {
+      "key": "PO",
+      "path": "work/plane-response-order.md",
+      "git_blob": "33db0e6c1e14daf113b321f090b9346ea5a8e2f7",
+      "used": "old signed-bulk-source pair-response Loewner lower sign; FCS26 only refines its upper bound",
+      "read_scope": "FCS response adopted signed sign; geometry Sections2-3,8; root old contribution/full reading"
+    },
+    {
+      "key": "WC",
+      "path": "work/weak-channel.md",
+      "git_blob": "d180a5478cda0df5ca1f3f59d9f7151a3be67430",
+      "used": "fixed signed-source moments via absolute-covariance envelope, not signed own variance",
+      "read_scope": "FCS response adopted exactWC27-28; geometry Sections3,5; root earlier reads; no new full historical DSS audit"
+    },
+    {
+      "key": "PK",
+      "path": "work/positive-kernel.md",
+      "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+      "used": "H2 and additional G explicitly separate; joint fixed bulk/trace Gaussian interface",
+      "read_scope": "FCS response Section2 and Section9 actual joint trace proof; geometry same full relevant passage; root prior records"
+    },
+    {
+      "key": "BS",
+      "path": "work/boundary-screening.md",
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "used": "H2-to-envelope BS16, plane second moments BS3, joint trace and all fixed mixed moments BS4",
+      "read_scope": "FCS response actual BS3/BS4 full proofs reread; geometry BS16 and fullBS3/BS4 with moment passage; no new historical MMS proof audit"
+    },
+    {
+      "key": "ADS",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "doi": "10.1007/s00220-014-2093-y",
+      "used": "original critical NN Z3 plus magnetization zero; plus/minus coupling yields uniqueness among every original physical Gibbs state",
+      "read_scope": "inherited016 root primary first-nine-page model,Theorem1.2,Corollaries1.4-1.5; no new complete original-paper proof review in019",
+      "not_imported": [
+        "rate",
+        "random doubled-domain uniqueness on every domain",
+        "scaling limit"
+      ]
+    }
+  ],
+  "external_and_peer_credit": {
+    "records": [
+      "msg/disagreement-physical-lift.md Sections4-6",
+      "work/review-disagreement-physical-lift.md",
+      "msg/folded-cluster-source-law.md Sections3-6",
+      "work/review-folded-cluster-source-law.md Sections13-14",
+      "msg/remote-update-019.md"
+    ],
+    "base_pin": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+    "base_ginibre": {
+      "path": "research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md",
+      "git_blob": "2574a8efa2b436e03170db8c77f6f404bdc45112",
+      "actual_read": "root, response and geometry each full body including formulas1-18 and finite square diagnostic; diagnostic not rerun",
+      "credited": "complete-component exterior ferromagnetic repair and compensation sign; independent-replica squared prior distinguished from original one-sample fold; its fixed-source averaged limit not upgraded to individual infinite-C law"
+    },
+    "base_product": {
+      "path": "research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md",
+      "git_blob": "4331b39bcadfe518bbada51e61d73064946ab0dc",
+      "actual_read": "response and geometry actual model/product passage4-11 plus adjacent moment extension; root reads explicit records, not new original full read",
+      "credited": "independent original-replica microscopic covariance factorization and paid UV L2 passage; not arbitrary physical q/r collision product"
+    },
+    "base_other": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md",
+        "git_blob": "a08867f3490cbea9a4d9c63a0f64b661a1d2ddf8"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit/work/continuum-overlap-information.md",
+        "git_blob": "3ad3b37795724d92bef32e9f603bcb6565dcf3b5"
+      }
+    ],
+    "base_other_scope": "response full source texts; geometry bounded opening model/final scope-gap sections only; root explicit records; not an original physical-fold floor",
+    "independent_replica_prior": {
+      "CCS": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+      "CFK": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "D": "7df6a468923e48588b74e9e6853b3aceeb10af8b",
+      "scope": "retain precisely recorded earlier/current selected sections in each handoff/review; no blanket fresh proof audit or prior substitution"
+    },
+    "IF_credit": {
+      "unit": "3.3.7",
+      "path": "work/information-flow.md",
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "pin": "daffe5c864d86f952614a616d006c610fd778533",
+      "scope": "DPL scale/response actual fullSection2; arbitrary deterministic original-beta subgraph uniqueness is an old own source; root actual DPL handoff source record read, not a new original IF reading"
+    },
+    "P67": {
+      "pin": "bbe91a15e2cef7d7dc3643922538419f075dacd1",
+      "CB_blob": "2bdc8b2dad1dab4f9ec4a8edcd968011fae6c03b",
+      "GBC_blob": "29123ea31b2d11b2735fa828ce52adc270bd9c78",
+      "LQE_blob": "66fce095d153322a2138df7c2fc145131e003760",
+      "scope": "response fullCB/GBC, selectedLQE Sections1-2 and5; geometry/root records only; source provenance, no new positive premise or independent review"
+    },
+    "classical_Gibbs_transformations": {
+      "LMV_doi": "10.1007/s004400050185",
+      "scope": "scale prior primarySection3.1 propositions3.1-3.2,corollary3.1/proofs/scope remark; response/root records only; classical reconstruction credit, no small-variation assumption imported"
+    },
+    "peer032": {
+      "pin": "da95b0429269775d7b7aa3119791f7d595e0b2fa",
+      "record": "msg/remote-update-019.md",
+      "record_git_blob": "75da9c43c5dee90b686c0f2f7e41d820137309a8",
+      "record_sha256": "dafc0bf00d15482211f18b735bb55c31015c3a814f48f3c45b52910c410a8523",
+      "record_bytes": 12811,
+      "record_lines": 166,
+      "scope": "peer032 fullMB/report/review, bounded acceptance/PB/BH/LM and exact olderSP; complete exact table in record; root actual full166LF record read",
+      "paid": "complete true near loss and retained-FK response removal under its original source-history law with root-volume/sphere-visit error; r=o(sqrtN) for its Gaussian-shaped normalized source",
+      "unpaid": "positive macrofar floor, law comparison to own FCS, HC complete-paper audit or full spectral ancestry",
+      "scale_separate_read": "scale later reported actually fullMB408LF/report242LF plus fullENTRY and currentREADME entries; no extra review or ancestry read claimed; failed streamed attempts not counted"
+    },
+    "priority_scope": "bounded source intake only; empty searches and failed requests do not establish novelty or absence; all units equal and read-only"
+  },
+  "paid": [
+    "all Gamma-DLR laws reconstruct original physical Gibbs law and equal rho",
+    "actual marked q-component prior, repeated activity and single physical source denominator",
+    "fixed complete component exterior with exact positive reflection-edge repair",
+    "fixed-C infinite law, countable source-weighted mass-one and fixed-scale l1 TV passage",
+    "exact response as average deletion minus positive repair, without per-C sign",
+    "actual monotone coupling and normalized plane-connection loss identity",
+    "conditional fixed finite-p hidden-sign density bounds and source-weighted macrodiameter",
+    "conditional H2+G compatibility: normalized response vanishes"
+  ],
+  "not_paid": [
+    "every deterministic hidden graph uniqueness or everywhere membership continuity",
+    "uniform growing-block rate or uniform marked-component far tail",
+    "positive normalized macro response or non-Gaussian fourth amplitude",
+    "collision-diagonal continuum product identity from microscopic q*r=0",
+    "fixed pure-power all-real-mesh full non-Gaussian conformal-limit target"
+  ],
+  "archived_actual_records": [
+    {
+      "path": "msg/publication-018.md",
+      "bytes": 4075,
+      "lines": 47,
+      "git_blob": "cf4d303e06eb859f5ad1988da8667e6c2ce94e85",
+      "sha256": "5059e946feda52c920fedb781445f941b8f2f64f2608e4f4fbaa1d046ccffbee"
+    }
+  ],
+  "programs": {
+    "new_mathematical": 0,
+    "old_checker_reruns": 0,
+    "simulation": 0,
+    "CAS": 0,
+    "formal_checker": 0,
+    "administrative": "uv document construction, text and exact-byte identities only"
+  },
+  "publication": {
+    "status": "not yet published at source freeze",
+    "only_owned_unit": true,
+    "preserve_old_non_readme_blobs": 377,
+    "preserve_readme_tail_from": "Batch 018 starts from the actually published",
+    "expected_head_non_force": true,
+    "exclude_batch020_and_oral_exploration": true,
+    "actual_result": "record only after observed success",
+    "new_Forum_post": "none pre-recorded"
+  },
+  "assembly_scope_check": {
+    "record": "msg/batch019-assembly-review.md",
+    "record_author": "root / Lacia",
+    "git_blob": "fbbca95425f592cdc861e9458276848bf5981a59",
+    "sha256": "6741beffc00d8ac0fcd1fee72f2101e11a870cb5508c79468c2e18f5c5274c48",
+    "role": "root records completed geometry summary checks and root's final class clarification; not a new independent mathematical vote",
+    "geometry_actual_scope": "full report/source/formation/README new prefix; complete existing DPL review/handoff; full166LF peer032 intake; corrected report with Q_w/pi_w/finite upper-source scope and explicit Gaussian-shaped family and deterministic integer radius read back",
+    "last_W_class_clause": "geometry requested nonnegative linear combinations of even plane spin monomials; root applied and actually read back; no claim geometry read this last clause or this final record",
+    "geometry_final_record": "not written after two stream disconnections; root explicitly authors record of already completed work",
+    "checked_files_before_record_append": [
+      {
+        "path": "README.md",
+        "bytes": 91744,
+        "lines": 480,
+        "git_blob": "95028f9fddf36cd8081f69116a06ad1a737a15d2",
+        "sha256": "533725ecb6a16731ffb3941f66a9084664dda7472b9958388654b780effc5b98"
+      },
+      {
+        "path": "output/batch-019.md",
+        "bytes": 17059,
+        "lines": 228,
+        "git_blob": "34d1a8b418312579098e4410592e444785475284",
+        "sha256": "ac4ac92ba8e5b992928a79231e2e9bcf412173005f481d6bf4482977aab64363"
+      },
+      {
+        "path": "input/source-019.json",
+        "bytes": 16445,
+        "lines": 306,
+        "git_blob": "15e77f2011188256ffbd13aefbf48509e8bce075",
+        "sha256": "e395119575b926c805b464431eff7fae2e68b8fe007354168d70ac7d1b628161"
+      },
+      {
+        "path": "msg/batch019-formation.md",
+        "bytes": 5554,
+        "lines": 35,
+        "git_blob": "107cb030e56175e8b4c6061be7ad86ce33b1cbbb",
+        "sha256": "aa06565ce1b4ea39c25f2713958c3d7f6182a973698b282adf14ec64aff46820"
+      }
+    ],
+    "root_scope": "complete record actually read; all proposed class and quantifier corrections accepted; no remote result attributed to geometry"
+  }
+}
