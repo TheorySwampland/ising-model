@@ -1,0 +1,2243 @@
+{
+  "document": "FEP-v1 actual payload publication and complete fixed-commit UTF-8 readback receipt",
+  "unit": "Ising 3.3.3",
+  "repository_full_name": "ACACIA0047/ising-model",
+  "created_at": {
+    "current_time": "2026-10-12 17:01:13 UTC"
+  },
+  "original_problem": "OPEN; no positive thermal-response ratio, legal-observer capture, fixed pure-power all-mesh non-Gaussian conformal limit is declared proved.",
+  "published_payload": {
+    "commit": "adf3c7587cf6afc0ececfe18287f901e05fd6070",
+    "parent": "c8c9dd8992741911eb57a927b658bea6cba9a5a5",
+    "tree": "6c6a98d908250973d0acd7412ac06487f06c4b0e",
+    "research_tree": "15687bee61526d041273bf2c2c80048d402611d8",
+    "own_unit_tree": "844c9c77237e9a5a285805922086faff70752349",
+    "commit_message": "Ising 3.3.3: finite-energy coercivity and original physical source projection\n\nProve a uniform finite-energy lower bound for nearest-neighbor energy covariance and control the additional count noise. Relate the original physical source response to spin and selected projections while retaining the unpaid positive thermal ratio and original observer requirements.\n\nPublish the complete immutable author candidate, independent review, separate reading clarification, actual author acceptance, root receptions, and exact source mapping. Preserve all other units and shared files. The original non-Gaussian conformal scaling-limit problem remains OPEN.",
+    "update_ref": {
+      "success": true
+    },
+    "expected_sha": "c8c9dd8992741911eb57a927b658bea6cba9a5a5",
+    "force": false,
+    "postpublication_observed_ref": "adf3c7587cf6afc0ececfe18287f901e05fd6070"
+  },
+  "receipt_parent_observation": {
+    "ref": "adf3c7587cf6afc0ececfe18287f901e05fd6070",
+    "own_tree": "844c9c77237e9a5a285805922086faff70752349",
+    "scope": "Same immutable published payload commit observed again through main; previously received complete fixed commit/tree chain reused by exact SHA. This document cannot self-record its later receipt commit."
+  },
+  "publication_scope": {
+    "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+    "paths": 212,
+    "new_paths": 209,
+    "changed_existing_navigation_paths": [
+      "ENTRY.md",
+      "README.md",
+      "output/status.md"
+    ],
+    "unique_blobs": 176,
+    "total_payload_bytes": 7972188,
+    "package_root": "input/finite-energy-coercivity-and-physical-source-projection",
+    "native_packet_addition_scope": "The receipt is a later publication-only addition. It does not modify any original frozen local packet or rewrite its original resident-file roster.",
+    "only_unit_333_modified": true,
+    "other_units_preserved": 13,
+    "shared_root_entries_preserved": 6,
+    "unmentioned_own_files_preserved": true
+  },
+  "immutable_input_authorities": {
+    "author": "5a265fbc88ceeb5200ae3d7eff412c4a8dc1ea898d0d7f1e73bffd6ab298ff81",
+    "reviewer_preparation": "c01991b704b3dcea3c247c360b74e014576337d1003e92378fe1b957de94f70a",
+    "complete_review": "6d23d0192deb4726a4af7ae17f22aa8aee776630635de0bee5319525da85937e",
+    "separate_reading_clarification": "211aa53a868724ada764e3764acd3e26b83bfc2d5a107fb3e38124f1a8a72865",
+    "author_acceptance": "c0e5292e6995ff3d6d2318f3aec330988cbdd5040bcf2785a6435b86defc9712",
+    "root_reception": "0c801f16ba34e66f43c87e41caf53c626cfe896ee5ee801ac27e38078a43863c"
+  },
+  "staging": {
+    "manifest_path": "/workspace/scratch/028fc82c1e64/oct12-fep-publication-v1/staging-manifest.json",
+    "bytes": 235384,
+    "LF": 2990,
+    "sha256": "1f87953b601fc5c5f2db8d8762b24e4a8b7ee06267d50178d4806595188af817",
+    "git_blob": "f7a3f8e30b27b2aaf480c0623ad1a611890bc611",
+    "guard": "All source copies and exact reversible navigation checked before staging; 397 original frozen bindings mapped to 212 publication paths. Generic assembler frozen_groups empty because the frozen-packet mapping is materialized as guarded extras."
+  },
+  "blob_transport": {
+    "new_blob_calls": 151,
+    "new_blob_returns_equal_expected": true,
+    "prior_completed_publication_blobs_reused": 25,
+    "local_UTF8_parts": 594,
+    "received_program_execution": false,
+    "failures": 0
+  },
+  "tree_verification": {
+    "checked_at": {
+      "current_time": "2026-10-12 16:57:07 UTC"
+    },
+    "paths": 212,
+    "packageLeaves": 206,
+    "differences": 0,
+    "unchangedOtherUnits": 13,
+    "unchangedSharedRootEntries": 6,
+    "ownBase": "ec0a5af6c649135ca08309111357eac94fda750c",
+    "candidateOwn": "844c9c77237e9a5a285805922086faff70752349"
+  },
+  "complete_fixed_commit_readback": {
+    "commit": "adf3c7587cf6afc0ececfe18287f901e05fd6070",
+    "completed_at": {
+      "current_time": "2026-10-12 16:59:09 UTC"
+    },
+    "fetch_file_calls": 212,
+    "full_body_matches": 212,
+    "differences": [],
+    "raw_HTTP_or_Git_blob_fallback_calls": 0,
+    "method": "Every one of the 212 changed paths was requested in full, with no line range. Complete returned UTF-8 strings and returned Git blob SHAs were compared to exact staged UTF-8 bodies and independently hashed stage identities. No mathematical or helper-code execution is inferred from text transport."
+  },
+  "execution_scope": {
+    "actor": "/root",
+    "publication_write_calls": {
+      "create_blob": 151,
+      "create_tree": 1,
+      "create_commit": 1,
+      "update_ref": 1
+    },
+    "write_errors_or_retries": 0,
+    "force_updates": 0,
+    "received_helper_execution_import_source_adaptation": 0,
+    "mathematical_programs": 0,
+    "github_plugin_cache_reset": "Not needed: all actual reads and authorized writes succeeded and exact fixed-ref bodies matched.",
+    "old_backend_fully_stopped": "UNKNOWN. Unchanged own unit tree was checked; that observation is not evidence that all old backends stopped.",
+    "unconfirmed_Oct8_continuation_credit": 0,
+    "other_concurrent_research": "Local BPT reception and RCE review reception proceed in separate folders; none changes staged FEP packets.",
+    "source_and_reception_incidents": "Published immutable execution records retain all actual earlier author/reviewer/root reception incidents. This receipt records the separate successful FEP publication transport, not retrospective cleanup.",
+    "receipt_prefreeze_metadata_correction": "A missing leading 1 in the draft staging-manifest SHA256 was caught by the hash-length check and actual sha256sum before receipt metadata execution or blob publication; corrected to the actual 64-character identity."
+  },
+  "readback_records": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "bytes": 181901,
+      "LF": 466,
+      "CR": 0,
+      "sha256": "36c0d167768b75ddcd7e3e428c710454e5ec1f08a4d312639367738022d4f240",
+      "git_blob": "a3ca66bb49a53a3511c9327a7346d8c3adce2e7b",
+      "returned_git_blob": "a3ca66bb49a53a3511c9327a7346d8c3adce2e7b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "bytes": 442721,
+      "LF": 3497,
+      "CR": 0,
+      "sha256": "b7780994287629889f1b7975f77569aabe132501efe5e8904e89f9079ae8c923",
+      "git_blob": "675235a53a88d9e1999ca70a02a48e8f5627513f",
+      "returned_git_blob": "675235a53a88d9e1999ca70a02a48e8f5627513f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance-tools/execution-observation.md",
+      "bytes": 3130,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "55c20aa0d63a5cbfe6b68ab9dd062930f281a54d495e218e319889bfcd8720ab",
+      "git_blob": "fa378d02436a612313eb68699a075377aa358670",
+      "returned_git_blob": "fa378d02436a612313eb68699a075377aa358670",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance-tools/freeze_root_receptions.py",
+      "bytes": 3725,
+      "LF": 65,
+      "CR": 0,
+      "sha256": "4532a4b3d454f3d03f4780cedbadc6c0585f15455a945a35b21c5add60ef54c0",
+      "git_blob": "d3a87ce435d5c367724c95d1749962c1d2edcabb",
+      "returned_git_blob": "d3a87ce435d5c367724c95d1749962c1d2edcabb",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance-tools/history/metadata_first_executed.py",
+      "bytes": 8959,
+      "LF": 184,
+      "CR": 0,
+      "sha256": "01b9d7e1a09c62eb154d21900094a1b09a7d38d6ffa4209ac019004b4559cda7",
+      "git_blob": "21960bb7ddc47a4916132cb3cd6434f5ca4e0148",
+      "returned_git_blob": "21960bb7ddc47a4916132cb3cd6434f5ca4e0148",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance-tools/map_frozen_packets.py",
+      "bytes": 6425,
+      "LF": 125,
+      "CR": 0,
+      "sha256": "b17f5a26e567fda923bfb9c478f123e440949de1f7c3d8d83ecc0a6197929973",
+      "git_blob": "4ab03fc566875d9777a2ee982e71041aa1097fb7",
+      "returned_git_blob": "4ab03fc566875d9777a2ee982e71041aa1097fb7",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance-tools/metadata.py",
+      "bytes": 9048,
+      "LF": 187,
+      "CR": 0,
+      "sha256": "5f04604724af8f5aee3341c2a375972e20c06433ef18aebad9d9fc3fdd42f6f1",
+      "git_blob": "2efc1ee0c8638f7ffaf749eb97027788871fdbbb",
+      "returned_git_blob": "2efc1ee0c8638f7ffaf749eb97027788871fdbbb",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/acceptance-freeze.json",
+      "bytes": 61727,
+      "LF": 1665,
+      "CR": 0,
+      "sha256": "c0e5292e6995ff3d6d2318f3aec330988cbdd5040bcf2785a6435b86defc9712",
+      "git_blob": "13ec9a5fccf0c7dbd680045bf304760026dee635",
+      "returned_git_blob": "13ec9a5fccf0c7dbd680045bf304760026dee635",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/author-response.md",
+      "bytes": 15600,
+      "LF": 104,
+      "CR": 0,
+      "sha256": "8c988067ee41dba19139e7d8e36b6f3103a2a6c6b31ec57ba5454fad841bd639",
+      "git_blob": "124e0182d0bd4964d4cb8836793142dfd92f2b53",
+      "returned_git_blob": "124e0182d0bd4964d4cb8836793142dfd92f2b53",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/author-source-scope.json",
+      "bytes": 46875,
+      "LF": 1070,
+      "CR": 0,
+      "sha256": "e68f84e0a677878015ec5b660cb84c3048c86949f59d2e04e6661fabb75764d1",
+      "git_blob": "196cf07a3c10d4177b339c10278a3572b3d8cfef",
+      "returned_git_blob": "196cf07a3c10d4177b339c10278a3572b3d8cfef",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/direct-intake-verification.json",
+      "bytes": 333690,
+      "LF": 8669,
+      "CR": 0,
+      "sha256": "226e887a507f7e4c44a6761226993b7f8cd0bf05d19116d60c293ad17ebb4cf8",
+      "git_blob": "c838926ecb49c78e1d61b77ba39c49ecd52f5dcf",
+      "returned_git_blob": "c838926ecb49c78e1d61b77ba39c49ecd52f5dcf",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/execution-and-contact.md",
+      "bytes": 7198,
+      "LF": 45,
+      "CR": 0,
+      "sha256": "1645da519fd739feff104d2565f3ae13f4296b98eb813a40a6fa47f546dcf932",
+      "git_blob": "3ad84df63cd8b81f35f3f62368f81bb64c09b1ac",
+      "returned_git_blob": "3ad84df63cd8b81f35f3f62368f81bb64c09b1ac",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/failure-and-recovery.json",
+      "bytes": 1992,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "b3655c57b695065f797d5e5cd08c3e1bd112d7fe6bdf2db8c526fdba02bb09f6",
+      "git_blob": "3768e1365e1e39eddeeab754bcd31f49e3b845b9",
+      "returned_git_blob": "3768e1365e1e39eddeeab754bcd31f49e3b845b9",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/final-readback.md",
+      "bytes": 5304,
+      "LF": 25,
+      "CR": 0,
+      "sha256": "e488818fc8dd25d9f6301ffc751427ec42822eddc5cd9a73dcbe07d461ae5db8",
+      "git_blob": "6f0b9881d10ece9a7ac9c12b7f84fdc7f10fda25",
+      "returned_git_blob": "6f0b9881d10ece9a7ac9c12b7f84fdc7f10fda25",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/final-verification.json",
+      "bytes": 39239,
+      "LF": 1241,
+      "CR": 0,
+      "sha256": "51ba3d6d2e6d7c6eaef24917d13e36efe73251cb5d62b847f98459978718b4f2",
+      "git_blob": "590bfbe1b26f0a7cec7384a72e32e99df462deaa",
+      "returned_git_blob": "590bfbe1b26f0a7cec7384a72e32e99df462deaa",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/final_metadata.py",
+      "bytes": 11350,
+      "LF": 171,
+      "CR": 0,
+      "sha256": "b20a65ef9f0f1fe099965f32b240ea9de918314b4043d9694acdb2f1e935e774",
+      "git_blob": "438f7ba217cd0ebe599c57471229a58fd2c410dd",
+      "returned_git_blob": "438f7ba217cd0ebe599c57471229a58fd2c410dd",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/formula-and-request-response.md",
+      "bytes": 8721,
+      "LF": 82,
+      "CR": 0,
+      "sha256": "bf6f1da5e2a012d21a11f6a3cfd1e274b1533de0dc4b55c516341d27d873019d",
+      "git_blob": "7ffa5b03038509104103f38dddb45e6bf4881a96",
+      "returned_git_blob": "7ffa5b03038509104103f38dddb45e6bf4881a96",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/opening.json",
+      "bytes": 2161,
+      "LF": 25,
+      "CR": 0,
+      "sha256": "366ffdc961855b420dfbb73aa248b27e1a1ea1abf2a546c1a7326f59052d46d6",
+      "git_blob": "e674009443b29642d582dd1a1c6e18cfd095e797",
+      "returned_git_blob": "e674009443b29642d582dd1a1c6e18cfd095e797",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/receive-metadata.py",
+      "bytes": 6326,
+      "LF": 115,
+      "CR": 0,
+      "sha256": "8ddfb7ddf69b70b84d5c9705e58f248985218383d5d3a33ff809442533463ef5",
+      "git_blob": "36beb5af150b93953d0028d405971ed933196452",
+      "returned_git_blob": "36beb5af150b93953d0028d405971ed933196452",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/note/freeze_note.py",
+      "bytes": 2818,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "e5a219ce02d1c5e75a8bdb580eb627dbf1c68811e29e07e220ad6708cbe30288",
+      "git_blob": "3b6e13842dd7d497f6c354bdfb2a9b002ec3c871",
+      "returned_git_blob": "3b6e13842dd7d497f6c354bdfb2a9b002ec3c871",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/note/note-freeze.json",
+      "bytes": 3113,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "211aa53a868724ada764e3764acd3e26b83bfc2d5a107fb3e38124f1a8a72865",
+      "git_blob": "623e836dbc084c433df7c31e934ed2e891cae892",
+      "returned_git_blob": "623e836dbc084c433df7c31e934ed2e891cae892",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/note/reading-count-clarification.md",
+      "bytes": 2728,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "a1e432a9f9fed0e25def05db9a9960a899e4781e62768d4dfd5d011ad8bb4e60",
+      "git_blob": "c6aab1ab6247f4b3e8232d874f794128fb50bb7b",
+      "returned_git_blob": "c6aab1ab6247f4b3e8232d874f794128fb50bb7b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/complete-independent-review.md",
+      "bytes": 24293,
+      "LF": 140,
+      "CR": 0,
+      "sha256": "ab2b564fb0eb7e37c3dd5fc956b0ffce2a6266926fe19d74897de64967541d2f",
+      "git_blob": "70046fb2826937f0ec789bcd18eb61de55f12be0",
+      "returned_git_blob": "70046fb2826937f0ec789bcd18eb61de55f12be0",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/direct-object-verification.json",
+      "bytes": 50175,
+      "LF": 1403,
+      "CR": 0,
+      "sha256": "4ab0aea9f3989f866416b9254c19f783144b50dc009a10845d654ac32598a792",
+      "git_blob": "ae9506dd2bf22f6e9e133f568721b734fcc7d8dc",
+      "returned_git_blob": "ae9506dd2bf22f6e9e133f568721b734fcc7d8dc",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/execution-and-contact.md",
+      "bytes": 8190,
+      "LF": 47,
+      "CR": 0,
+      "sha256": "a2b5a59da4d1500c63f56a832c972402ba931071407ad05395b47bc5cc07baa3",
+      "git_blob": "83042001ca4587fba545407e14fdf3764b72a5bc",
+      "returned_git_blob": "83042001ca4587fba545407e14fdf3764b72a5bc",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/final-object-verification.json",
+      "bytes": 54422,
+      "LF": 1510,
+      "CR": 0,
+      "sha256": "6c56815a3a39702181d778e2c5e397cfcbd34bff599f1439562aa725e55c7628",
+      "git_blob": "945db300945f7cfc689e132a1c2f8acb7d916fbd",
+      "returned_git_blob": "945db300945f7cfc689e132a1c2f8acb7d916fbd",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/final-readback.md",
+      "bytes": 3573,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "6174880c40cc6e981f7842f2ebd77fee2dc25938416a5f1e7015833f16c57673",
+      "git_blob": "4fee45b27cad99c5a9d2bcc106adf29138af67d3",
+      "returned_git_blob": "4fee45b27cad99c5a9d2bcc106adf29138af67d3",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/formula-and-request-coverage.md",
+      "bytes": 19133,
+      "LF": 111,
+      "CR": 0,
+      "sha256": "2146ed52acc1f778bbd354e8350adf6004c78dc379869b9153df9bc7af1fa377",
+      "git_blob": "60ed2369540e84c375b70c2f9ea17d5883a10ebe",
+      "returned_git_blob": "60ed2369540e84c375b70c2f9ea17d5883a10ebe",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/freeze_review.py",
+      "bytes": 14491,
+      "LF": 183,
+      "CR": 0,
+      "sha256": "300f465524d8937ae2f3f6cd9dab62453b96fc5fb8602ef5659271b1b633eebd",
+      "git_blob": "5e387f2635d4ce74f03acc69aaba33f135d12977",
+      "returned_git_blob": "5e387f2635d4ce74f03acc69aaba33f135d12977",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/object-reading-ledger.json",
+      "bytes": 85660,
+      "LF": 1678,
+      "CR": 0,
+      "sha256": "ef57353ccde8e9ee31f16be897e7a1fce180befb65acc1db3cba0a017c231421",
+      "git_blob": "0ae03e441a9e2c7cabb78245a70261b77c7dd133",
+      "returned_git_blob": "0ae03e441a9e2c7cabb78245a70261b77c7dd133",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/opening-contact.md",
+      "bytes": 2252,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "9d744859757a86510ce1c2e2cc45095670317b39a0ee38894db02f52cf654704",
+      "git_blob": "829ab4f360b3f4436f2013d8eaf88551f7c0e10d",
+      "returned_git_blob": "829ab4f360b3f4436f2013d8eaf88551f7c0e10d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/own-source-reuse.json",
+      "bytes": 74598,
+      "LF": 1527,
+      "CR": 0,
+      "sha256": "ad68fc1d453ca1322ccfb950aa02b881e45b950ec5faa4a3d738da1791f662fc",
+      "git_blob": "fac5b7efb181df15a11fec22e1e1480d5035b028",
+      "returned_git_blob": "fac5b7efb181df15a11fec22e1e1480d5035b028",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/review-freeze.json",
+      "bytes": 43729,
+      "LF": 1181,
+      "CR": 0,
+      "sha256": "6d23d0192deb4726a4af7ae17f22aa8aee776630635de0bee5319525da85937e",
+      "git_blob": "3790c79a73416b1a30ad547bccf6e727fcc3ff5b",
+      "returned_git_blob": "3790c79a73416b1a30ad547bccf6e727fcc3ff5b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/review_metadata.py",
+      "bytes": 9728,
+      "LF": 164,
+      "CR": 0,
+      "sha256": "b132462ebfe3a07d5f48829eaf21e8472dfd9596f1d1d325ad5d7b81a4c4eb16",
+      "git_blob": "5e4e981738a108e13c68bff81e6bde610b2a56a4",
+      "returned_git_blob": "5e4e981738a108e13c68bff81e6bde610b2a56a4",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/source-reading-and-scope.md",
+      "bytes": 11682,
+      "LF": 64,
+      "CR": 0,
+      "sha256": "2744b778c300a9c6f3eb85bf56027b7b1635603852afff7774c138ef8fe2d526",
+      "git_blob": "91ea05ce8f0c2a458db3fae1ae1fb91ec7934cb3",
+      "returned_git_blob": "91ea05ce8f0c2a458db3fae1ae1fb91ec7934cb3",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/source-relation-verification.json",
+      "bytes": 67719,
+      "LF": 1933,
+      "CR": 0,
+      "sha256": "ca30f8c1540a7b40b72ce5b6a4e54e819a7625895a54683a07036c8dfce8f90c",
+      "git_blob": "abcba7fa7fcc3d71153dcad97f0fd71c3f7d7974",
+      "returned_git_blob": "abcba7fa7fcc3d71153dcad97f0fd71c3f7d7974",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/received/review/verify_source_relations.py",
+      "bytes": 6476,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "6257ba8450e74d56872b88d857027b79bd8d117d7811662fb74861f391b25ca9",
+      "git_blob": "5809e222582a17e69d5149f9eebca387485aedb8",
+      "returned_git_blob": "5809e222582a17e69d5149f9eebca387485aedb8",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/reception-scope.md",
+      "bytes": 11769,
+      "LF": 78,
+      "CR": 0,
+      "sha256": "829e5a3db3cb8f015d928c334cd7f21d10ddbc7414c8f3cc92c07bda38a27cc5",
+      "git_blob": "d3b1d45f34243f3e2023a175c9d5b8dadb377822",
+      "returned_git_blob": "d3b1d45f34243f3e2023a175c9d5b8dadb377822",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/source-relation-verification.json",
+      "bytes": 34496,
+      "LF": 1535,
+      "CR": 0,
+      "sha256": "e4762101c6255310b2ff289859c40440aa78c35961ba72232b01f1132d16de3b",
+      "git_blob": "1eb1ab2c562b912540f55d3a2715720c3cfddc60",
+      "returned_git_blob": "1eb1ab2c562b912540f55d3a2715720c3cfddc60",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author-acceptance/verify-scope-relations.py",
+      "bytes": 7461,
+      "LF": 121,
+      "CR": 0,
+      "sha256": "344d31634c7efb3e3f9a7cfcaaac71586adbfee2b6c3d8fc9433d56135725da0",
+      "git_blob": "0ea9ae0a3e5e47650e81630cfd807cf5c520f03f",
+      "returned_git_blob": "0ea9ae0a3e5e47650e81630cfd807cf5c520f03f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/author-proof-checklist.md",
+      "bytes": 6169,
+      "LF": 40,
+      "CR": 0,
+      "sha256": "44f7c1b24838054c5991dea1f3084111c02e9f7533308b45bfc572b16c256073",
+      "git_blob": "8b5d66def0c67098510b4ca1b9320cb9e95205be",
+      "returned_git_blob": "8b5d66def0c67098510b4ca1b9320cb9e95205be",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/author-readback.md",
+      "bytes": 4639,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "090481d8f2982f7deb406a4a34abba13520730d58c52c3cfd88f91d387e07723",
+      "git_blob": "f38ce58ed05fb8083961fa36e5e4c025c0d17eaa",
+      "returned_git_blob": "f38ce58ed05fb8083961fa36e5e4c025c0d17eaa",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/candidate-freeze.json",
+      "bytes": 29099,
+      "LF": 759,
+      "CR": 0,
+      "sha256": "5a265fbc88ceeb5200ae3d7eff412c4a8dc1ea898d0d7f1e73bffd6ab298ff81",
+      "git_blob": "6470b8ee09bc603bff82d7f3d85ec9961cba2794",
+      "returned_git_blob": "6470b8ee09bc603bff82d7f3d85ec9961cba2794",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/complete-independent-review-request.md",
+      "bytes": 4663,
+      "LF": 23,
+      "CR": 0,
+      "sha256": "a2a3b6b63b1a09e5d7cd5f1501301e87b033ef5f958bde911207accfdf6c5980",
+      "git_blob": "bc24f818e5988492ef4b7b4f6b99086a91edc299",
+      "returned_git_blob": "bc24f818e5988492ef4b7b4f6b99086a91edc299",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/execution-and-contact.md",
+      "bytes": 7834,
+      "LF": 45,
+      "CR": 0,
+      "sha256": "a1ba9c66e28dc5fcdc7c1f318f7b1711ad868c44d8764a460176c11d726d2026",
+      "git_blob": "0aa4149eac812c4ff6b2cc8fc4086af4b287641d",
+      "returned_git_blob": "0aa4149eac812c4ff6b2cc8fc4086af4b287641d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/finite-energy-coercivity-and-original-physical-source-projection.md",
+      "bytes": 24830,
+      "LF": 337,
+      "CR": 0,
+      "sha256": "add5266a5bb951cd8170ee34be85e5504f5098fd18763463101ec9d6e9fb0795",
+      "git_blob": "091271fe0df3724a8003c6cf988aef3301cebdbd",
+      "returned_git_blob": "091271fe0df3724a8003c6cf988aef3301cebdbd",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/freeze_candidate_metadata.py",
+      "bytes": 4161,
+      "LF": 72,
+      "CR": 0,
+      "sha256": "e92f898a78fc3ed08971d3d3ec3138c59ee00906b265a1d106af757e56271db5",
+      "git_blob": "d82c0a9a3e4c9c5df59350ba52bc7c1449c8a20b",
+      "returned_git_blob": "d82c0a9a3e4c9c5df59350ba52bc7c1449c8a20b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/opening-and-formation.json",
+      "bytes": 598,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "58e11856a196a4a2b87a1730412930ae937a42396d03b300318de1de4b312e96",
+      "git_blob": "96b2c4edf6aac70cd19a92a3cf676f980130bd4d",
+      "returned_git_blob": "96b2c4edf6aac70cd19a92a3cf676f980130bd4d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/post-closure-formation.md",
+      "bytes": 3886,
+      "LF": 25,
+      "CR": 0,
+      "sha256": "70e46741ebbb1753337dbb8cbaa489ec485ce02fdb372218ffa447d47ad406ae",
+      "git_blob": "11131520c6cb5c835303cdd5ee659b5001b9d820",
+      "returned_git_blob": "11131520c6cb5c835303cdd5ee659b5001b9d820",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/prefreeze-verification.json",
+      "bytes": 28734,
+      "LF": 882,
+      "CR": 0,
+      "sha256": "f9fa75b7181c23f25c19bb4ca0ba190c44c251bf724d5421adfeae4c08d58d86",
+      "git_blob": "89e0fc6e46f6a9e15389d5110632e7949fb5529a",
+      "returned_git_blob": "89e0fc6e46f6a9e15389d5110632e7949fb5529a",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/prepare_candidate_metadata.py",
+      "bytes": 11579,
+      "LF": 178,
+      "CR": 0,
+      "sha256": "d630e8c99cc6d07037eea2e65830910a58a52309865c99c8f6a9f0f5e0d57ccb",
+      "git_blob": "9187ca56b64b2085ea70b88ca8508cf758abaf78",
+      "returned_git_blob": "9187ca56b64b2085ea70b88ca8508cf758abaf78",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/source-identity-and-scope.json",
+      "bytes": 78717,
+      "LF": 1812,
+      "CR": 0,
+      "sha256": "0885e6236cff3fddf129c7c0fe5c5787f2a87239ff483c410ff18e3aa7c33b62",
+      "git_blob": "0a9e859544d5f2bb7ad5d48741b13da5056b1038",
+      "returned_git_blob": "0a9e859544d5f2bb7ad5d48741b13da5056b1038",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/author/source-reading-and-contributions.md",
+      "bytes": 11524,
+      "LF": 64,
+      "CR": 0,
+      "sha256": "698013279ca130056d9730a423378250bfde2e6c30b7993f6a02b8cb349f37b3",
+      "git_blob": "e03aef33cafe41176d3e67b29b6e07b7beefdc4e",
+      "returned_git_blob": "e03aef33cafe41176d3e67b29b6e07b7beefdc4e",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/index.md",
+      "bytes": 3444,
+      "LF": 26,
+      "CR": 0,
+      "sha256": "517905f46491cc8b59bda27d1a5be09c25182cf3fa05497f1fb7ba74894638f8",
+      "git_blob": "54bff4bf4095c7797c7a91c95d4b09119d1b0d13",
+      "returned_git_blob": "54bff4bf4095c7797c7a91c95d4b09119d1b0d13",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/assemble_batch.py",
+      "bytes": 6598,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "fa4e788ee68e1e0cc39136ec395a177d194d26ad731615b9940633804d5ca34a",
+      "git_blob": "cc68f959c060addea75c2009999f95e63ca115bf",
+      "returned_git_blob": "cc68f959c060addea75c2009999f95e63ca115bf",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/lqp-receipt-publication-observation.json",
+      "bytes": 3957,
+      "LF": 105,
+      "CR": 0,
+      "sha256": "e494e48881f40ef90853ce644ca5b93274b239a0b0ae3148f3ee3002cb45bf56",
+      "git_blob": "c251eb045e3bd79472bcb821a0b93fa5154d331c",
+      "returned_git_blob": "c251eb045e3bd79472bcb821a0b93fa5154d331c",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/opening-remote-observation.json",
+      "bytes": 2779,
+      "LF": 48,
+      "CR": 0,
+      "sha256": "ee338a4261452f148e394686a67ae9d0a493a742ec5cc18ba51cc490b20b57c9",
+      "git_blob": "d368a58379d8aa1772724cdbfc2286f0ac7a6cd4",
+      "returned_git_blob": "d368a58379d8aa1772724cdbfc2286f0ac7a6cd4",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/original-binding-publication-map.json",
+      "bytes": 739120,
+      "LF": 12805,
+      "CR": 0,
+      "sha256": "eda1461d4ab7a5793089e2b1555d2c59fe639c04d24fd994bfb8286361376a02",
+      "git_blob": "606da9e829a1b24317b9677aa8ee66bc559c2869",
+      "returned_git_blob": "606da9e829a1b24317b9677aa8ee66bc559c2869",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/packet-specs.json",
+      "bytes": 2227,
+      "LF": 57,
+      "CR": 0,
+      "sha256": "451cafe6627b1448488e4184dd08bca6a121cfa317f8535662fa966e4e11e5fe",
+      "git_blob": "77194e8db0e019c8f26d142077319030b2a8e02f",
+      "returned_git_blob": "77194e8db0e019c8f26d142077319030b2a8e02f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/prepare_additive_batch.py",
+      "bytes": 7202,
+      "LF": 153,
+      "CR": 0,
+      "sha256": "bd602dcb5688faef46b2609d0ef2041f0095bf1387af0da7e229c3a678e8c23e",
+      "git_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e",
+      "returned_git_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/prepare_seed.py",
+      "bytes": 7940,
+      "LF": 101,
+      "CR": 0,
+      "sha256": "44764a02211867985860e340e66b77f3b22eb642642107338d73cd8a6f4a2bcd",
+      "git_blob": "c6cd822f44804ca240ae2fd5dd34d86a668b8b80",
+      "returned_git_blob": "c6cd822f44804ca240ae2fd5dd34d86a668b8b80",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/remote/commit.json",
+      "bytes": 5220,
+      "LF": 22,
+      "CR": 0,
+      "sha256": "61fbb920030c3de8d7f0400943da5c6f19f44896094ae9fd4e6374c63ef109a0",
+      "git_blob": "c805a3ada4f3c9156db1655b744d405fef092261",
+      "returned_git_blob": "c805a3ada4f3c9156db1655b744d405fef092261",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/remote/own.json",
+      "bytes": 4446,
+      "LF": 22,
+      "CR": 0,
+      "sha256": "a429c897f4a330227693f180cbc7be40d72d0aa8d28e558d6e15ede547aeaf75",
+      "git_blob": "fcce519bc2bfa0d19f80595db45398be839dc5a0",
+      "returned_git_blob": "fcce519bc2bfa0d19f80595db45398be839dc5a0",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/remote/ref.json",
+      "bytes": 1322,
+      "LF": 22,
+      "CR": 0,
+      "sha256": "b369b894ecc60b1cf84fbdff85f8841b227f3d10931a7fcc28cda4282db0fde5",
+      "git_blob": "669010081bc63e08fc2ae2baa817cdd98efad2e2",
+      "returned_git_blob": "669010081bc63e08fc2ae2baa817cdd98efad2e2",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/remote/research.json",
+      "bytes": 9264,
+      "LF": 22,
+      "CR": 0,
+      "sha256": "85314873dbf9deb5f09720fe41a921ab115bb6f277576052ba38483488af9230",
+      "git_blob": "5cfc5ae0c1cb82901702f235795af4a403450229",
+      "returned_git_blob": "5cfc5ae0c1cb82901702f235795af4a403450229",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/publication-metadata/remote/root.json",
+      "bytes": 4494,
+      "LF": 22,
+      "CR": 0,
+      "sha256": "84962252fe3523fe5108b7a2dc1d8df7c0ba1efac6d4105c8b80ae601a4e641c",
+      "git_blob": "eda02da75cb73b1ceb4f091e68ece9308e0e2c93",
+      "returned_git_blob": "eda02da75cb73b1ceb4f091e68ece9308e0e2c93",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/060608de04cad7e1adf33fd440ab1008e1adc0a2-acceptance-freeze.json",
+      "bytes": 83140,
+      "LF": 2327,
+      "CR": 0,
+      "sha256": "a9c2242a7c8c6d7c3c24401610019d1eec014dccb3e502fb416ea14968691cc1",
+      "git_blob": "060608de04cad7e1adf33fd440ab1008e1adc0a2",
+      "returned_git_blob": "060608de04cad7e1adf33fd440ab1008e1adc0a2",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/076579601f454503b4a072f2af6d40aefed272ca-b26-parent-root-tree.body.json",
+      "bytes": 1694,
+      "LF": 0,
+      "CR": 0,
+      "sha256": "94d76e0d6e78860bc173869662d98afaa42388b3ba589c671b46b8efff502f6d",
+      "git_blob": "076579601f454503b4a072f2af6d40aefed272ca",
+      "returned_git_blob": "076579601f454503b4a072f2af6d40aefed272ca",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/07bd84d90ebf07038b6f313ba83ec99fc6174f55-cfk-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "returned_git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/08d2d1bdd05ccd731b8080693c9580496076a2a9-even-overlap-variance-and-the-original-four-mark-cost.md",
+      "bytes": 26945,
+      "LF": 324,
+      "CR": 0,
+      "sha256": "53b9ada6289b8b45da99f763aa5dfc2de4d04103d198fef17bc413a0cb47158e",
+      "git_blob": "08d2d1bdd05ccd731b8080693c9580496076a2a9",
+      "returned_git_blob": "08d2d1bdd05ccd731b8080693c9580496076a2a9",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0a294cb9357b445ddd8c0a9ed1b851a968fd6f61-author-reading-and-execution.md",
+      "bytes": 7824,
+      "LF": 45,
+      "CR": 0,
+      "sha256": "df31b14a1e79d5f04d8261d1c74c9f1b8b9627e739f31628fe8dea7397d0e768",
+      "git_blob": "0a294cb9357b445ddd8c0a9ed1b851a968fd6f61",
+      "returned_git_blob": "0a294cb9357b445ddd8c0a9ed1b851a968fd6f61",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0c4761b4d7522d223a55bf22239ac72d1452e5c8-curie-weiss-gaussian-field-and-colored-variance-gap.md",
+      "bytes": 22626,
+      "LF": 236,
+      "CR": 0,
+      "sha256": "92dbc0c1068422b86f88f540e52ef34f979054deddf0e798526b896ec59272b2",
+      "git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
+      "returned_git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0c4761b4d7522d223a55bf22239ac72d1452e5c8-gcv-main.md",
+      "bytes": 22626,
+      "LF": 236,
+      "CR": 0,
+      "sha256": "92dbc0c1068422b86f88f540e52ef34f979054deddf0e798526b896ec59272b2",
+      "git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
+      "returned_git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0dc087f963eb04055755adeb0b82407747337699-gcv-freeze.json",
+      "bytes": 19889,
+      "LF": 573,
+      "CR": 0,
+      "sha256": "f9158946ffa6c761921ca0bdaef31a95b37d03459cc162a423adf075c332ba47",
+      "git_blob": "0dc087f963eb04055755adeb0b82407747337699",
+      "returned_git_blob": "0dc087f963eb04055755adeb0b82407747337699",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0e4c580fa442b5ffeea12e3b725385e7b8118f7c-complete-independent-review.md",
+      "bytes": 23647,
+      "LF": 189,
+      "CR": 0,
+      "sha256": "a87ad84fd5dd8cf7ea03c31a30f44a03047fb350662e61fbe15b7345e2c35c7a",
+      "git_blob": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "returned_git_blob": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0e4c580fa442b5ffeea12e3b725385e7b8118f7c-lts-review.md",
+      "bytes": 23647,
+      "LF": 189,
+      "CR": 0,
+      "sha256": "a87ad84fd5dd8cf7ea03c31a30f44a03047fb350662e61fbe15b7345e2c35c7a",
+      "git_blob": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "returned_git_blob": "0e4c580fa442b5ffeea12e3b725385e7b8118f7c",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0f0b092d419aeb62b1cccce22a8c66929b38e05a-agents.md",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "returned_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0f0b092d419aeb62b1cccce22a8c66929b38e05a-root-agents.md",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "returned_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0f12d27ea09eae4597d030bfe1104fa65e853765-local-thermal-scores-and-the-original-colored-variance-gap.md",
+      "bytes": 20706,
+      "LF": 275,
+      "CR": 0,
+      "sha256": "bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27",
+      "git_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "returned_git_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0f12d27ea09eae4597d030bfe1104fa65e853765-lts-main.md",
+      "bytes": 20706,
+      "LF": 275,
+      "CR": 0,
+      "sha256": "bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27",
+      "git_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "returned_git_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/0fe4b4183e5a9f0acdde45e3c4d56716eb7c8f56-final-readback.md",
+      "bytes": 3041,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "44b6cd18ff85cb8566ddac1c4b9cc3be507f44fed8d2347f34c197afb2f70470",
+      "git_blob": "0fe4b4183e5a9f0acdde45e3c4d56716eb7c8f56",
+      "returned_git_blob": "0fe4b4183e5a9f0acdde45e3c4d56716eb7c8f56",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/10bc94833a71c4e2919ebc099bc8a3b860371405-pause-freeze.json",
+      "bytes": 21501,
+      "LF": 490,
+      "CR": 0,
+      "sha256": "6b5ba9e113088725ecf4e053623b0dbb226bb63d29138ca63422f6392a2d35a7",
+      "git_blob": "10bc94833a71c4e2919ebc099bc8a3b860371405",
+      "returned_git_blob": "10bc94833a71c4e2919ebc099bc8a3b860371405",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/159487b13c21a45e71c8f9d6998fea4a8e976ad8-acceptance-freeze.json",
+      "bytes": 14991,
+      "LF": 351,
+      "CR": 0,
+      "sha256": "76fbc4830edb809cb3da4b31868f9e7141ff55a19009b1502829d416a028a4f3",
+      "git_blob": "159487b13c21a45e71c8f9d6998fea4a8e976ad8",
+      "returned_git_blob": "159487b13c21a45e71c8f9d6998fea4a8e976ad8",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/212ff1d5d27945bb267ef22f38e56f3e5c3b012f-gcv-author-source.md",
+      "bytes": 9179,
+      "LF": 55,
+      "CR": 0,
+      "sha256": "402050407661da302a4d106bd17ba8aacb8f51e929c87086d4d6d919ed627077",
+      "git_blob": "212ff1d5d27945bb267ef22f38e56f3e5c3b012f",
+      "returned_git_blob": "212ff1d5d27945bb267ef22f38e56f3e5c3b012f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/212ff1d5d27945bb267ef22f38e56f3e5c3b012f-source-reading-and-contribution-ledger.md",
+      "bytes": 9179,
+      "LF": 55,
+      "CR": 0,
+      "sha256": "402050407661da302a4d106bd17ba8aacb8f51e929c87086d4d6d919ed627077",
+      "git_blob": "212ff1d5d27945bb267ef22f38e56f3e5c3b012f",
+      "returned_git_blob": "212ff1d5d27945bb267ef22f38e56f3e5c3b012f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/21bb17c776722f333021cff7dfdf96e5fe96ce2d-old-source-locators.json",
+      "bytes": 27112,
+      "LF": 513,
+      "CR": 0,
+      "sha256": "b66f86e7b29f4dc32b2122f6a4307797aa0992fabfdfd781cec07e156019c35c",
+      "git_blob": "21bb17c776722f333021cff7dfdf96e5fe96ce2d",
+      "returned_git_blob": "21bb17c776722f333021cff7dfdf96e5fe96ce2d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/24c14c182f6d9ff828bdbd27da110a6d8dba4adb-b25-formation.md",
+      "bytes": 13297,
+      "LF": 185,
+      "CR": 0,
+      "sha256": "4dc72337e7fb22b9539e74255a7ab4a071763a63b60581def3e0f792fb1dcca8",
+      "git_blob": "24c14c182f6d9ff828bdbd27da110a6d8dba4adb",
+      "returned_git_blob": "24c14c182f6d9ff828bdbd27da110a6d8dba4adb",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/2ae968cd6dab524e8d14ad6fef5bbd316dbb72a0-primary-reading-and-application.md",
+      "bytes": 2777,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "d01fff90794590561d8a12f8eb992060b4989497980701c9b91b01788b94772a",
+      "git_blob": "2ae968cd6dab524e8d14ad6fef5bbd316dbb72a0",
+      "returned_git_blob": "2ae968cd6dab524e8d14ad6fef5bbd316dbb72a0",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/2d1a7d8d362af4dddd0b73ccede9533a7973a3ee-pause-freeze.json",
+      "bytes": 9064,
+      "LF": 203,
+      "CR": 0,
+      "sha256": "ffb026c6dd18537a81f050116ca5a0687792194d31aff7135e5e9ff676336b48",
+      "git_blob": "2d1a7d8d362af4dddd0b73ccede9533a7973a3ee",
+      "returned_git_blob": "2d1a7d8d362af4dddd0b73ccede9533a7973a3ee",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/2fc94ef5c1700e13aa6a11735974d0c932c0b386-bfv-review.md",
+      "bytes": 21470,
+      "LF": 163,
+      "CR": 0,
+      "sha256": "c999ab3d4fec2e9673fbb8771e6c2d3a90bcc12f348696ba5fa2dff751244988",
+      "git_blob": "2fc94ef5c1700e13aa6a11735974d0c932c0b386",
+      "returned_git_blob": "2fc94ef5c1700e13aa6a11735974d0c932c0b386",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/32816caf84c8be7788b3e79cb7f62203407ccbe1-acceptance-freeze.json",
+      "bytes": 12605,
+      "LF": 344,
+      "CR": 0,
+      "sha256": "c9efe79be29234aca07ee869aabe6c7462ff98208372ea7d47e8b0f5a97f37a0",
+      "git_blob": "32816caf84c8be7788b3e79cb7f62203407ccbe1",
+      "returned_git_blob": "32816caf84c8be7788b3e79cb7f62203407ccbe1",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/37475e2a0912853dd78fcdfd2e20d686345ac5d1-source-reading-records.json",
+      "bytes": 73001,
+      "LF": 1513,
+      "CR": 0,
+      "sha256": "5f66e675a2b12cc741bcd0edd0dd053fde2b182ab7bb6fc0f281ab2a509f34cf",
+      "git_blob": "37475e2a0912853dd78fcdfd2e20d686345ac5d1",
+      "returned_git_blob": "37475e2a0912853dd78fcdfd2e20d686345ac5d1",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/3c1af2c1626c00203fc3a792144a357ce8612780-ccs-review.md",
+      "bytes": 12860,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780",
+      "returned_git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/3d65ffa34e9e41adc5bdec4e883bca934bb87c67-completed-source-scope.json",
+      "bytes": 95696,
+      "LF": 2417,
+      "CR": 0,
+      "sha256": "250610c14b72afbf932e0789f08680416c8f9bb678d27bd18fa7837c3b5b4d45",
+      "git_blob": "3d65ffa34e9e41adc5bdec4e883bca934bb87c67",
+      "returned_git_blob": "3d65ffa34e9e41adc5bdec4e883bca934bb87c67",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/44193d32cf278acaf30874e096b3ca9d7d2cd625-gcv-acceptance-sequence.md",
+      "bytes": 1805,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "022648b2923decca9bb0e36f90dd0b94615541a188ffff5d8c13c0d4679d04ea",
+      "git_blob": "44193d32cf278acaf30874e096b3ca9d7d2cd625",
+      "returned_git_blob": "44193d32cf278acaf30874e096b3ca9d7d2cd625",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/44193d32cf278acaf30874e096b3ca9d7d2cd625-sequence-note.md",
+      "bytes": 1805,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "022648b2923decca9bb0e36f90dd0b94615541a188ffff5d8c13c0d4679d04ea",
+      "git_blob": "44193d32cf278acaf30874e096b3ca9d7d2cd625",
+      "returned_git_blob": "44193d32cf278acaf30874e096b3ca9d7d2cd625",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/45ad39b7b276d7cb9362bf9a1ce82c1b13e27885-final-readback.md",
+      "bytes": 3889,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "826fad6a3c6b2d8c9242bbd7944e016d5ddc3e6648517ffae079d1cf6eef2901",
+      "git_blob": "45ad39b7b276d7cb9362bf9a1ce82c1b13e27885",
+      "returned_git_blob": "45ad39b7b276d7cb9362bf9a1ce82c1b13e27885",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/4768b0922b50801b0a7900554f8190a1a5c10b1e-complete-independent-review.md",
+      "bytes": 21231,
+      "LF": 116,
+      "CR": 0,
+      "sha256": "b1df458545bd7c2d554c06bad9a38160b365faf88e562a5e19e502b1a61b2d18",
+      "git_blob": "4768b0922b50801b0a7900554f8190a1a5c10b1e",
+      "returned_git_blob": "4768b0922b50801b0a7900554f8190a1a5c10b1e",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/478116dda5023361986c52292589c7add2888394-lts-review-source.md",
+      "bytes": 10327,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "2a070af381da21c66137a54d048050f0517649959fc329a47af3df4ae3ed0814",
+      "git_blob": "478116dda5023361986c52292589c7add2888394",
+      "returned_git_blob": "478116dda5023361986c52292589c7add2888394",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/478116dda5023361986c52292589c7add2888394-source-reading-and-scope.md",
+      "bytes": 10327,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "2a070af381da21c66137a54d048050f0517649959fc329a47af3df4ae3ed0814",
+      "git_blob": "478116dda5023361986c52292589c7add2888394",
+      "returned_git_blob": "478116dda5023361986c52292589c7add2888394",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/4f114d0fefa912818b22b5fd97c5c14163eaad7d-intake-freeze.json",
+      "bytes": 56003,
+      "LF": 1691,
+      "CR": 0,
+      "sha256": "927448d52ac0dc162af130ce0f7e4987b3cdac45fd9298e724cf24989d8b6b33",
+      "git_blob": "4f114d0fefa912818b22b5fd97c5c14163eaad7d",
+      "returned_git_blob": "4f114d0fefa912818b22b5fd97c5c14163eaad7d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/56045175311f8cc1bf3cf20b37f9de945524f4dc-b25-review.md",
+      "bytes": 22298,
+      "LF": 392,
+      "CR": 0,
+      "sha256": "1f1470f14becaab3f359a0db827e2627ddfb0bdacf24134c21125c9465adaf65",
+      "git_blob": "56045175311f8cc1bf3cf20b37f9de945524f4dc",
+      "returned_git_blob": "56045175311f8cc1bf3cf20b37f9de945524f4dc",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/56bf8b6e961c7421f5f71ea4d8a8c44d75250b81-original-problem.md",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "returned_git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/56bf8b6e961c7421f5f71ea4d8a8c44d75250b81-own-problem.md",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "returned_git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/582e95e206dddee9a0eaa91477d9241fdf9511f3-b23-main.md",
+      "bytes": 28768,
+      "LF": 684,
+      "CR": 0,
+      "sha256": "87a6f78f85c3326a80b26c41b7326c8da6167e75bcb42bf37a8ffeb8c0d9a543",
+      "git_blob": "582e95e206dddee9a0eaa91477d9241fdf9511f3",
+      "returned_git_blob": "582e95e206dddee9a0eaa91477d9241fdf9511f3",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/59f758530584f0eb75157c431d464693b435f8c9-lts-author-source.md",
+      "bytes": 9270,
+      "LF": 58,
+      "CR": 0,
+      "sha256": "b31b156db51e02f9e12ca7b67ae04981cc794414c2ac61f066e2c863941a7ae1",
+      "git_blob": "59f758530584f0eb75157c431d464693b435f8c9",
+      "returned_git_blob": "59f758530584f0eb75157c431d464693b435f8c9",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/59f758530584f0eb75157c431d464693b435f8c9-source-reading-and-contributions.md",
+      "bytes": 9270,
+      "LF": 58,
+      "CR": 0,
+      "sha256": "b31b156db51e02f9e12ca7b67ae04981cc794414c2ac61f066e2c863941a7ae1",
+      "git_blob": "59f758530584f0eb75157c431d464693b435f8c9",
+      "returned_git_blob": "59f758530584f0eb75157c431d464693b435f8c9",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/5c541995543af4e48651fdb0e5c6818cb3261a4d-gcv-author-acceptance.md",
+      "bytes": 4093,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "00edc3024dacc92786636a039413fb671e2c47d07229fffe4cb3e102e504b9c5",
+      "git_blob": "5c541995543af4e48651fdb0e5c6818cb3261a4d",
+      "returned_git_blob": "5c541995543af4e48651fdb0e5c6818cb3261a4d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/5c541995543af4e48651fdb0e5c6818cb3261a4d-selected-author-acceptance.md",
+      "bytes": 4093,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "00edc3024dacc92786636a039413fb671e2c47d07229fffe4cb3e102e504b9c5",
+      "git_blob": "5c541995543af4e48651fdb0e5c6818cb3261a4d",
+      "returned_git_blob": "5c541995543af4e48651fdb0e5c6818cb3261a4d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/5ddf8793028f1012e2890dbd31e9a3a29fdd5e2e-candidate-freeze.json",
+      "bytes": 19565,
+      "LF": 570,
+      "CR": 0,
+      "sha256": "f33d1f2eeb51eb16b17a3a7cd1c5163f435d358d745c5c885c317440b4eb51b6",
+      "git_blob": "5ddf8793028f1012e2890dbd31e9a3a29fdd5e2e",
+      "returned_git_blob": "5ddf8793028f1012e2890dbd31e9a3a29fdd5e2e",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/62794d9a32d03e569ddf2179bcc2fad4e78cf7ff-b26-parent-research-tree.body.json",
+      "bytes": 3923,
+      "LF": 0,
+      "CR": 0,
+      "sha256": "8e01c460ab0fe04ef4dba993238d46b3aecbed71873afeecea0c29a557761773",
+      "git_blob": "62794d9a32d03e569ddf2179bcc2fad4e78cf7ff",
+      "returned_git_blob": "62794d9a32d03e569ddf2179bcc2fad4e78cf7ff",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/656cfeba6bcf5a0e4d1ffd9860d0ac7b0d1bd0d7-acceptance-freeze.json",
+      "bytes": 10469,
+      "LF": 285,
+      "CR": 0,
+      "sha256": "4d70b3d0d6ea47f93fe27461cc7f8c6cc567cecc6898ffb4fd6c4df7803fd2bb",
+      "git_blob": "656cfeba6bcf5a0e4d1ffd9860d0ac7b0d1bd0d7",
+      "returned_git_blob": "656cfeba6bcf5a0e4d1ffd9860d0ac7b0d1bd0d7",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/65a3d62c9d8eca54bccf295af4fcb09ca051f7b7-b26-parent-commit.body.json",
+      "bytes": 1196,
+      "LF": 0,
+      "CR": 0,
+      "sha256": "c5c8ed3eb47cb313be98f6099de79d076cf42ef174a2d3f053a97c62ca40333c",
+      "git_blob": "65a3d62c9d8eca54bccf295af4fcb09ca051f7b7",
+      "returned_git_blob": "65a3d62c9d8eca54bccf295af4fcb09ca051f7b7",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/6c813c1073a2bb11abc994a6199852cb57f581f7-formation-before-peer338.md",
+      "bytes": 5595,
+      "LF": 49,
+      "CR": 0,
+      "sha256": "1955a3dfeb9851ea1c284a771bf6118c3007b2479e40d798b42e3d9ed4644086",
+      "git_blob": "6c813c1073a2bb11abc994a6199852cb57f581f7",
+      "returned_git_blob": "6c813c1073a2bb11abc994a6199852cb57f581f7",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/70955b7d265d7c08499f22e7b78818a1eb3715eb-whole-pool-response-and-colored-fk-variance.md",
+      "bytes": 31245,
+      "LF": 393,
+      "CR": 0,
+      "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+      "git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "returned_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/70955b7d265d7c08499f22e7b78818a1eb3715eb-wpv-main.md",
+      "bytes": 31245,
+      "LF": 393,
+      "CR": 0,
+      "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+      "git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "returned_git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/73f402f612cca607eded085a40a31e9600db883c-20-ssg-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "returned_git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/73f402f612cca607eded085a40a31e9600db883c-ssg-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "returned_git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/787d8e0c1d2ba5ccbcb3b965f32ae34116c26381-complete-independent-review.md",
+      "bytes": 21045,
+      "LF": 143,
+      "CR": 0,
+      "sha256": "d83baf8eb47b84f0b55789300fc81932d24a9726e02b97f387a904d7a090df12",
+      "git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "returned_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/787d8e0c1d2ba5ccbcb3b965f32ae34116c26381-wpv-review.md",
+      "bytes": 21045,
+      "LF": 143,
+      "CR": 0,
+      "sha256": "d83baf8eb47b84f0b55789300fc81932d24a9726e02b97f387a904d7a090df12",
+      "git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "returned_git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/78abc5460361c3a99b6ec50f05ca9bf1750ce71b-author-reading-and-execution.md",
+      "bytes": 7945,
+      "LF": 37,
+      "CR": 0,
+      "sha256": "56a4b76fb3174f6b13924343b9e1870aabcd7b761c09a0b15a71e1397212887f",
+      "git_blob": "78abc5460361c3a99b6ec50f05ca9bf1750ce71b",
+      "returned_git_blob": "78abc5460361c3a99b6ec50f05ca9bf1750ce71b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/7c647f69221f0f0cadd57fa3fe515d1cf5844abe-b26-parent-unit-recursive.body.json",
+      "bytes": 104544,
+      "LF": 0,
+      "CR": 0,
+      "sha256": "c350808360986aa0caf6efa3293c460fa4b8bf673d00060867a2a72d42d1820d",
+      "git_blob": "7c647f69221f0f0cadd57fa3fe515d1cf5844abe",
+      "returned_git_blob": "7c647f69221f0f0cadd57fa3fe515d1cf5844abe",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/7c6897d202802f909522d6277ca68d5ac8c9422b-hc-review.md",
+      "bytes": 27776,
+      "LF": 528,
+      "CR": 0,
+      "sha256": "45ef30642d5dc107c7cb4d359272840df937703b22259a66ad92e8556922af52",
+      "git_blob": "7c6897d202802f909522d6277ca68d5ac8c9422b",
+      "returned_git_blob": "7c6897d202802f909522d6277ca68d5ac8c9422b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/80496bf2b8f2ccec32088e32eb958ce2eee130e5-resumption.json",
+      "bytes": 790,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "691148d36e9d82e0ce63189d15afee19dae33b8597a862d6dca4409170527a82",
+      "git_blob": "80496bf2b8f2ccec32088e32eb958ce2eee130e5",
+      "returned_git_blob": "80496bf2b8f2ccec32088e32eb958ce2eee130e5",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/854ea51ae7841a6c95d9342be6f9132c1354703c-preparation-freeze.json",
+      "bytes": 16479,
+      "LF": 425,
+      "CR": 0,
+      "sha256": "771f37a0729325fa1ce89215e5e37f575f59e5bc86cd831ee823b88b36f64c9e",
+      "git_blob": "854ea51ae7841a6c95d9342be6f9132c1354703c",
+      "returned_git_blob": "854ea51ae7841a6c95d9342be6f9132c1354703c",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/8d3adca3bbf08e89ce41c35f27d204ef5cf25c01-acceptance-freeze.json",
+      "bytes": 42818,
+      "LF": 1102,
+      "CR": 0,
+      "sha256": "b26f94538aac6ce26fce56203520e2545488471e9c42e29b06ae7b50c7975656",
+      "git_blob": "8d3adca3bbf08e89ce41c35f27d204ef5cf25c01",
+      "returned_git_blob": "8d3adca3bbf08e89ce41c35f27d204ef5cf25c01",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/90317e962eb9fcaf8f6de096b8c024d5964d6f0e-source-reading-and-contribution-ledger.md",
+      "bytes": 13617,
+      "LF": 75,
+      "CR": 0,
+      "sha256": "1ac12c596e227d11a0d7191a2e402f842fe5ef1f5db6616fe6412a2fe0c78489",
+      "git_blob": "90317e962eb9fcaf8f6de096b8c024d5964d6f0e",
+      "returned_git_blob": "90317e962eb9fcaf8f6de096b8c024d5964d6f0e",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/90601621a72a9435522d2fb255ba101c73c89f33-pb-main.md",
+      "bytes": 32492,
+      "LF": 746,
+      "CR": 0,
+      "sha256": "715b95740a00417f86cb901890d257c51479cde511dc091d480289149e3c9406",
+      "git_blob": "90601621a72a9435522d2fb255ba101c73c89f33",
+      "returned_git_blob": "90601621a72a9435522d2fb255ba101c73c89f33",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/906432e3eeb983f05e7ca5a107c0f70197a1cbbc-preparation-freeze.json",
+      "bytes": 29621,
+      "LF": 728,
+      "CR": 0,
+      "sha256": "78f2df5520ff8dc97d63f10d3e60a34b0721c427b24d408479b27d25a662f2c2",
+      "git_blob": "906432e3eeb983f05e7ca5a107c0f70197a1cbbc",
+      "returned_git_blob": "906432e3eeb983f05e7ca5a107c0f70197a1cbbc",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/9432a99f047a678a0dc03e9d5f86bf920f74d34a-author-reading-and-execution.md",
+      "bytes": 7987,
+      "LF": 39,
+      "CR": 0,
+      "sha256": "2f11e773ae4a0b25def96a1f748cee3c1a1255ebc6d927819810566af65652ae",
+      "git_blob": "9432a99f047a678a0dc03e9d5f86bf920f74d34a",
+      "returned_git_blob": "9432a99f047a678a0dc03e9d5f86bf920f74d34a",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/962e9f810a0c0dab40f0d4bc8509198c3410c9e2-pause-checkpoint.md",
+      "bytes": 7860,
+      "LF": 41,
+      "CR": 0,
+      "sha256": "0b57eb1311802f1491d9970de47d71ed4fb1662cc94ad732db7316464116f84c",
+      "git_blob": "962e9f810a0c0dab40f0d4bc8509198c3410c9e2",
+      "returned_git_blob": "962e9f810a0c0dab40f0d4bc8509198c3410c9e2",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/98009b56fedd4fd58f8a7fdbea723b84ed737f45-note-freeze.json",
+      "bytes": 2916,
+      "LF": 77,
+      "CR": 0,
+      "sha256": "314204d4d312d6cf0ba04a13256a01438590a78b37048357d406af0252886ba2",
+      "git_blob": "98009b56fedd4fd58f8a7fdbea723b84ed737f45",
+      "returned_git_blob": "98009b56fedd4fd58f8a7fdbea723b84ed737f45",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/982c50c3fc9e0c98406f6bb55a66fd7d391416a3-review-freeze.json",
+      "bytes": 55008,
+      "LF": 1264,
+      "CR": 0,
+      "sha256": "837379a449f94a9931d5ec2fa4435c57cb47a76214e84707c7702e59781f7548",
+      "git_blob": "982c50c3fc9e0c98406f6bb55a66fd7d391416a3",
+      "returned_git_blob": "982c50c3fc9e0c98406f6bb55a66fd7d391416a3",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/afb392caa8a05a8a341fc84d0be1fe9eef1c8797-b23-review.md",
+      "bytes": 12220,
+      "LF": 216,
+      "CR": 0,
+      "sha256": "ff2709edadd1f6a1eddedab242c2e95aeb405e100f0b9f6aec4ff840b7017b4b",
+      "git_blob": "afb392caa8a05a8a341fc84d0be1fe9eef1c8797",
+      "returned_git_blob": "afb392caa8a05a8a341fc84d0be1fe9eef1c8797",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/b2be1b6e26c1d06df062bf8b198a75efac35821f-19-ssg-main.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "returned_git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/b2be1b6e26c1d06df062bf8b198a75efac35821f-ssg-main.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "returned_git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8-ccs-main.md",
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+      "returned_git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a-cfk-main.md",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "returned_git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/c0f0dd1b0ae402f14949ae05c7c1638951323ccf-pause-checkpoint.md",
+      "bytes": 4386,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "42007a4e6897079e742ffe8030c6a422e33303866f364b6e4bab18e038fb7f16",
+      "git_blob": "c0f0dd1b0ae402f14949ae05c7c1638951323ccf",
+      "returned_git_blob": "c0f0dd1b0ae402f14949ae05c7c1638951323ccf",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/c507c5898fc77ceb588c660acd8bda51b2eac7ea-old-mathematical-scope.md",
+      "bytes": 6830,
+      "LF": 37,
+      "CR": 0,
+      "sha256": "f81d7b394a6e81b14f5dba16f9faf4b6a6113b9dab50821156f17eed82c29e0d",
+      "git_blob": "c507c5898fc77ceb588c660acd8bda51b2eac7ea",
+      "returned_git_blob": "c507c5898fc77ceb588c660acd8bda51b2eac7ea",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/c59d4570c77634ba9116fd4ec8a819e469b59dd2-source-reading-and-roles.md",
+      "bytes": 8988,
+      "LF": 44,
+      "CR": 0,
+      "sha256": "a71ac1ea4c7d16b8d52be84d23b05fb781fd3fa2ca22f824f229795f43f555ef",
+      "git_blob": "c59d4570c77634ba9116fd4ec8a819e469b59dd2",
+      "returned_git_blob": "c59d4570c77634ba9116fd4ec8a819e469b59dd2",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/d273e35baf835a50cfda667de4e96d47c8c6fdc4-author-reading-and-execution.md",
+      "bytes": 7085,
+      "LF": 43,
+      "CR": 0,
+      "sha256": "0f7cf3fdf943945ffe6cb6ab7d371101e94a74e207c3a54c9d7d577c91903250",
+      "git_blob": "d273e35baf835a50cfda667de4e96d47c8c6fdc4",
+      "returned_git_blob": "d273e35baf835a50cfda667de4e96d47c8c6fdc4",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/d2806359aabe20548656519d31ebbd932c0abd19-source-reading-completion.md",
+      "bytes": 11481,
+      "LF": 63,
+      "CR": 0,
+      "sha256": "0a45da5f66ad02040eb96c15b271bedf832518c04adf3a153190c2b113b2977e",
+      "git_blob": "d2806359aabe20548656519d31ebbd932c0abd19",
+      "returned_git_blob": "d2806359aabe20548656519d31ebbd932c0abd19",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/d5b1adf4bd529d0ca29f62eaf790f3b7b6737e26-b25-main.md",
+      "bytes": 22250,
+      "LF": 599,
+      "CR": 0,
+      "sha256": "b3b9709884bedb11fc3a09152834518dca103c7992a16f2f0feb67ac56637770",
+      "git_blob": "d5b1adf4bd529d0ca29f62eaf790f3b7b6737e26",
+      "returned_git_blob": "d5b1adf4bd529d0ca29f62eaf790f3b7b6737e26",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/d679b70cb19490a223e02311f65092a9d6a9b6a5-b23-formation.md",
+      "bytes": 12081,
+      "LF": 181,
+      "CR": 0,
+      "sha256": "e45a384d6da20a0d66a217df1594f34bfd4418c159f24bb20248fcf1d6a3cd2e",
+      "git_blob": "d679b70cb19490a223e02311f65092a9d6a9b6a5",
+      "returned_git_blob": "d679b70cb19490a223e02311f65092a9d6a9b6a5",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/d76bb404546af5ab469fad98cb97e3ca756232e1-pb-review.md",
+      "bytes": 24453,
+      "LF": 477,
+      "CR": 0,
+      "sha256": "a6ef50bf2d47cbd108d242024f3897509118a49fbc5a10943516fd294bf53766",
+      "git_blob": "d76bb404546af5ab469fad98cb97e3ca756232e1",
+      "returned_git_blob": "d76bb404546af5ab469fad98cb97e3ca756232e1",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/de0f5ec359c5302ea160b0ea7896aa84a6fdc3de-bfv-main.md",
+      "bytes": 28387,
+      "LF": 343,
+      "CR": 0,
+      "sha256": "e394f66cf222b9e40353c3b31c33a00aa93919d8fd3831e4824eec23407e25c6",
+      "git_blob": "de0f5ec359c5302ea160b0ea7896aa84a6fdc3de",
+      "returned_git_blob": "de0f5ec359c5302ea160b0ea7896aa84a6fdc3de",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/de235532c1b5d48235e7fd14d65fe9a983cb76ff-hc-main.md",
+      "bytes": 25771,
+      "LF": 602,
+      "CR": 0,
+      "sha256": "e9cc33892ca070da9fe4f519a80a4e3d77e8d8852de50b3bc0067c4c7898f05a",
+      "git_blob": "de235532c1b5d48235e7fd14d65fe9a983cb76ff",
+      "returned_git_blob": "de235532c1b5d48235e7fd14d65fe9a983cb76ff",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/e2d647a73b325e4c644873a479074b35169c437a-sp-review.md",
+      "bytes": 32230,
+      "LF": 652,
+      "CR": 0,
+      "sha256": "15da9b7a856edcd1b4a30c1c2251314457d7380fba627f52edbc0a4852c0198a",
+      "git_blob": "e2d647a73b325e4c644873a479074b35169c437a",
+      "returned_git_blob": "e2d647a73b325e4c644873a479074b35169c437a",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/e581ef5c2751ebc3367fd37119dee7d9de64526c-lts-author-acceptance.md",
+      "bytes": 10814,
+      "LF": 54,
+      "CR": 0,
+      "sha256": "8a3e390280c145ca3da73185e883fcda353fc079752574d9b579bc6b819e2460",
+      "git_blob": "e581ef5c2751ebc3367fd37119dee7d9de64526c",
+      "returned_git_blob": "e581ef5c2751ebc3367fd37119dee7d9de64526c",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/eb56daf5ed8006712e83bbf71421c4c724e27535-sp-main.md",
+      "bytes": 29306,
+      "LF": 677,
+      "CR": 0,
+      "sha256": "d5004e98884b0636e82c4b74363655d2a589ac15ab2bc67c73b6d8d047a91655",
+      "git_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "returned_git_blob": "eb56daf5ed8006712e83bbf71421c4c724e27535",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/ecefd46159aeb1d5f55926961d05e218e70d6620-complete-independent-review.md",
+      "bytes": 20097,
+      "LF": 167,
+      "CR": 0,
+      "sha256": "4de527c4ea7e386616e43e3b0c40f0dbce840c43440093a5a23aac9d22748b73",
+      "git_blob": "ecefd46159aeb1d5f55926961d05e218e70d6620",
+      "returned_git_blob": "ecefd46159aeb1d5f55926961d05e218e70d6620",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/ecefd46159aeb1d5f55926961d05e218e70d6620-gcv-review.md",
+      "bytes": 20097,
+      "LF": 167,
+      "CR": 0,
+      "sha256": "4de527c4ea7e386616e43e3b0c40f0dbce840c43440093a5a23aac9d22748b73",
+      "git_blob": "ecefd46159aeb1d5f55926961d05e218e70d6620",
+      "returned_git_blob": "ecefd46159aeb1d5f55926961d05e218e70d6620",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/f7e562559e955f7e3c71b81ed8c18e79f3a9e736-formation-prefix-verification.json",
+      "bytes": 1008,
+      "LF": 28,
+      "CR": 0,
+      "sha256": "344d1c1dc3d5b010d8807eb2e06331756202da60e6d8730c04160898f92dbc33",
+      "git_blob": "f7e562559e955f7e3c71b81ed8c18e79f3a9e736",
+      "returned_git_blob": "f7e562559e955f7e3c71b81ed8c18e79f3a9e736",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/f9dfc3ba01bb89b2c77f1c1dc57b58865bde88c5-acceptance-freeze.json",
+      "bytes": 12302,
+      "LF": 282,
+      "CR": 0,
+      "sha256": "fb9e7ed902f3cecdeb3701df2ce40eae1b9a9bb7b353c846e8b69c40e3b8c8d9",
+      "git_blob": "f9dfc3ba01bb89b2c77f1c1dc57b58865bde88c5",
+      "returned_git_blob": "f9dfc3ba01bb89b2c77f1c1dc57b58865bde88c5",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/referenced-objects/fcc02462482bd6eb7325d061827b8cdb335b31d7-own-reuse-projection.json",
+      "bytes": 60307,
+      "LF": 1558,
+      "CR": 0,
+      "sha256": "b58a14cd43f2e3a76f2384ce95fb0835eeb9a0c67d1c47d5f2b14d396a240200",
+      "git_blob": "fcc02462482bd6eb7325d061827b8cdb335b31d7",
+      "returned_git_blob": "fcc02462482bd6eb7325d061827b8cdb335b31d7",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review-postfreeze-note/freeze_note.py",
+      "bytes": 2818,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "e5a219ce02d1c5e75a8bdb580eb627dbf1c68811e29e07e220ad6708cbe30288",
+      "git_blob": "3b6e13842dd7d497f6c354bdfb2a9b002ec3c871",
+      "returned_git_blob": "3b6e13842dd7d497f6c354bdfb2a9b002ec3c871",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review-postfreeze-note/note-freeze.json",
+      "bytes": 3113,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "211aa53a868724ada764e3764acd3e26b83bfc2d5a107fb3e38124f1a8a72865",
+      "git_blob": "623e836dbc084c433df7c31e934ed2e891cae892",
+      "returned_git_blob": "623e836dbc084c433df7c31e934ed2e891cae892",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review-postfreeze-note/reading-count-clarification.md",
+      "bytes": 2728,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "a1e432a9f9fed0e25def05db9a9960a899e4781e62768d4dfd5d011ad8bb4e60",
+      "git_blob": "c6aab1ab6247f4b3e8232d874f794128fb50bb7b",
+      "returned_git_blob": "c6aab1ab6247f4b3e8232d874f794128fb50bb7b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/complete-independent-review.md",
+      "bytes": 24293,
+      "LF": 140,
+      "CR": 0,
+      "sha256": "ab2b564fb0eb7e37c3dd5fc956b0ffce2a6266926fe19d74897de64967541d2f",
+      "git_blob": "70046fb2826937f0ec789bcd18eb61de55f12be0",
+      "returned_git_blob": "70046fb2826937f0ec789bcd18eb61de55f12be0",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/direct-object-verification.json",
+      "bytes": 50175,
+      "LF": 1403,
+      "CR": 0,
+      "sha256": "4ab0aea9f3989f866416b9254c19f783144b50dc009a10845d654ac32598a792",
+      "git_blob": "ae9506dd2bf22f6e9e133f568721b734fcc7d8dc",
+      "returned_git_blob": "ae9506dd2bf22f6e9e133f568721b734fcc7d8dc",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/execution-and-contact.md",
+      "bytes": 8190,
+      "LF": 47,
+      "CR": 0,
+      "sha256": "a2b5a59da4d1500c63f56a832c972402ba931071407ad05395b47bc5cc07baa3",
+      "git_blob": "83042001ca4587fba545407e14fdf3764b72a5bc",
+      "returned_git_blob": "83042001ca4587fba545407e14fdf3764b72a5bc",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/final-object-verification.json",
+      "bytes": 54422,
+      "LF": 1510,
+      "CR": 0,
+      "sha256": "6c56815a3a39702181d778e2c5e397cfcbd34bff599f1439562aa725e55c7628",
+      "git_blob": "945db300945f7cfc689e132a1c2f8acb7d916fbd",
+      "returned_git_blob": "945db300945f7cfc689e132a1c2f8acb7d916fbd",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/final-readback.md",
+      "bytes": 3573,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "6174880c40cc6e981f7842f2ebd77fee2dc25938416a5f1e7015833f16c57673",
+      "git_blob": "4fee45b27cad99c5a9d2bcc106adf29138af67d3",
+      "returned_git_blob": "4fee45b27cad99c5a9d2bcc106adf29138af67d3",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/formula-and-request-coverage.md",
+      "bytes": 19133,
+      "LF": 111,
+      "CR": 0,
+      "sha256": "2146ed52acc1f778bbd354e8350adf6004c78dc379869b9153df9bc7af1fa377",
+      "git_blob": "60ed2369540e84c375b70c2f9ea17d5883a10ebe",
+      "returned_git_blob": "60ed2369540e84c375b70c2f9ea17d5883a10ebe",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/freeze_review.py",
+      "bytes": 14491,
+      "LF": 183,
+      "CR": 0,
+      "sha256": "300f465524d8937ae2f3f6cd9dab62453b96fc5fb8602ef5659271b1b633eebd",
+      "git_blob": "5e387f2635d4ce74f03acc69aaba33f135d12977",
+      "returned_git_blob": "5e387f2635d4ce74f03acc69aaba33f135d12977",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/object-reading-ledger.json",
+      "bytes": 85660,
+      "LF": 1678,
+      "CR": 0,
+      "sha256": "ef57353ccde8e9ee31f16be897e7a1fce180befb65acc1db3cba0a017c231421",
+      "git_blob": "0ae03e441a9e2c7cabb78245a70261b77c7dd133",
+      "returned_git_blob": "0ae03e441a9e2c7cabb78245a70261b77c7dd133",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/opening-contact.md",
+      "bytes": 2252,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "9d744859757a86510ce1c2e2cc45095670317b39a0ee38894db02f52cf654704",
+      "git_blob": "829ab4f360b3f4436f2013d8eaf88551f7c0e10d",
+      "returned_git_blob": "829ab4f360b3f4436f2013d8eaf88551f7c0e10d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/own-source-reuse.json",
+      "bytes": 74598,
+      "LF": 1527,
+      "CR": 0,
+      "sha256": "ad68fc1d453ca1322ccfb950aa02b881e45b950ec5faa4a3d738da1791f662fc",
+      "git_blob": "fac5b7efb181df15a11fec22e1e1480d5035b028",
+      "returned_git_blob": "fac5b7efb181df15a11fec22e1e1480d5035b028",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/review-freeze.json",
+      "bytes": 43729,
+      "LF": 1181,
+      "CR": 0,
+      "sha256": "6d23d0192deb4726a4af7ae17f22aa8aee776630635de0bee5319525da85937e",
+      "git_blob": "3790c79a73416b1a30ad547bccf6e727fcc3ff5b",
+      "returned_git_blob": "3790c79a73416b1a30ad547bccf6e727fcc3ff5b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/review_metadata.py",
+      "bytes": 9728,
+      "LF": 164,
+      "CR": 0,
+      "sha256": "b132462ebfe3a07d5f48829eaf21e8472dfd9596f1d1d325ad5d7b81a4c4eb16",
+      "git_blob": "5e4e981738a108e13c68bff81e6bde610b2a56a4",
+      "returned_git_blob": "5e4e981738a108e13c68bff81e6bde610b2a56a4",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/source-reading-and-scope.md",
+      "bytes": 11682,
+      "LF": 64,
+      "CR": 0,
+      "sha256": "2744b778c300a9c6f3eb85bf56027b7b1635603852afff7774c138ef8fe2d526",
+      "git_blob": "91ea05ce8f0c2a458db3fae1ae1fb91ec7934cb3",
+      "returned_git_blob": "91ea05ce8f0c2a458db3fae1ae1fb91ec7934cb3",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/source-relation-verification.json",
+      "bytes": 67719,
+      "LF": 1933,
+      "CR": 0,
+      "sha256": "ca30f8c1540a7b40b72ce5b6a4e54e819a7625895a54683a07036c8dfce8f90c",
+      "git_blob": "abcba7fa7fcc3d71153dcad97f0fd71c3f7d7974",
+      "returned_git_blob": "abcba7fa7fcc3d71153dcad97f0fd71c3f7d7974",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/review/verify_source_relations.py",
+      "bytes": 6476,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "6257ba8450e74d56872b88d857027b79bd8d117d7811662fb74861f391b25ca9",
+      "git_blob": "5809e222582a17e69d5149f9eebca387485aedb8",
+      "returned_git_blob": "5809e222582a17e69d5149f9eebca387485aedb8",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/additional-source-verification.json",
+      "bytes": 10672,
+      "LF": 223,
+      "CR": 0,
+      "sha256": "185cec8ab18986a615ccaf2e0264a807cc3540640df1b0f0352149da39ec6585",
+      "git_blob": "5920a4f0728b515e1c3901614607629fc5ed64e6",
+      "returned_git_blob": "5920a4f0728b515e1c3901614607629fc5ed64e6",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/assemble_sources.py",
+      "bytes": 4170,
+      "LF": 79,
+      "CR": 0,
+      "sha256": "7ac35f7b6c9fc5fb27d35b9c936c53d08cc3e114f15ef7300fb6e8b3b8876055",
+      "git_blob": "05cb0ec2cc8a44f7b339badfb82d188b95ac0aea",
+      "returned_git_blob": "05cb0ec2cc8a44f7b339badfb82d188b95ac0aea",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/check_locator.py",
+      "bytes": 2932,
+      "LF": 54,
+      "CR": 0,
+      "sha256": "8737ad7db86099e4f532ee74ee4f0c1b6fa79fd15b6a29f1238a10feec6f8869",
+      "git_blob": "de127cd17596a3f8b67e5886b34b00d5b7e824de",
+      "returned_git_blob": "de127cd17596a3f8b67e5886b34b00d5b7e824de",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/execution-and-contact.md",
+      "bytes": 8646,
+      "LF": 44,
+      "CR": 0,
+      "sha256": "64b593cd5203d9496f4635c0c4fe01ce0a8799eb75900ac335f02ba2e7927a90",
+      "git_blob": "0de5c2698ad406ada76cee9754a3fd0200c772ed",
+      "returned_git_blob": "0de5c2698ad406ada76cee9754a3fd0200c772ed",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/final-object-verification.json",
+      "bytes": 64487,
+      "LF": 1925,
+      "CR": 0,
+      "sha256": "c49e491765623a8718b9b2ab3ad1ab3a7537e635a76832c981f9404279703e03",
+      "git_blob": "1b605e09ef14d9352f9449b5d891f7a132e2fd9b",
+      "returned_git_blob": "1b605e09ef14d9352f9449b5d891f7a132e2fd9b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/final-readback.md",
+      "bytes": 2844,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "1a78dfc107beaef713d97ce782963c201f8cdd4b77fb109e9a5930bceb0010bb",
+      "git_blob": "51a8997dff2e64f13a201a9ffbab6d966f51722f",
+      "returned_git_blob": "51a8997dff2e64f13a201a9ffbab6d966f51722f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/freeze_preparation.py",
+      "bytes": 8942,
+      "LF": 186,
+      "CR": 0,
+      "sha256": "1a5d69500e81a78b8aa6a72edc26cc1e771e4f165cc8cf909679c1cc04e384eb",
+      "git_blob": "bc42fffa46d49cd9c3e7e2416c8c76e88a6bbeec",
+      "returned_git_blob": "bc42fffa46d49cd9c3e7e2416c8c76e88a6bbeec",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/locator-and-object-verification.json",
+      "bytes": 24623,
+      "LF": 698,
+      "CR": 0,
+      "sha256": "e04e33b89034d2b2a3fea0e4af918f531a33a88ae00f85e25e5a5cc933ef691a",
+      "git_blob": "411b587ab574da7cde13b1bc0b12c46979b002f5",
+      "returned_git_blob": "411b587ab574da7cde13b1bc0b12c46979b002f5",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/lts-acceptance-fixed-get.json",
+      "bytes": 11480,
+      "LF": 16,
+      "CR": 0,
+      "sha256": "fa16074315fe88719aa55305412cb716bb553b40ec913014f23e02868ae6b6ab",
+      "git_blob": "0cdc69900067a715fd3131b93ca30486ff8f5740",
+      "returned_git_blob": "0cdc69900067a715fd3131b93ca30486ff8f5740",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/old-mathematical-contracts.md",
+      "bytes": 17772,
+      "LF": 147,
+      "CR": 0,
+      "sha256": "3a495188ee610aaee835a94cbca857af0df2dd6ed3fc21859ba2556966e599db",
+      "git_blob": "fbf479f572653c412ebe0a1f57b7f085cdc5321b",
+      "returned_git_blob": "fbf479f572653c412ebe0a1f57b7f085cdc5321b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/old-source-locators.json",
+      "bytes": 27112,
+      "LF": 513,
+      "CR": 0,
+      "sha256": "b66f86e7b29f4dc32b2122f6a4307797aa0992fabfdfd781cec07e156019c35c",
+      "git_blob": "21bb17c776722f333021cff7dfdf96e5fe96ce2d",
+      "returned_git_blob": "21bb17c776722f333021cff7dfdf96e5fe96ce2d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/opening-contact.md",
+      "bytes": 2090,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "24f53a7fbd11f02e6299482b17de77f831996527c9e898a45359a7bacc13c751",
+      "git_blob": "d9802ad64521473b5b150acfe12a07568f96ab36",
+      "returned_git_blob": "d9802ad64521473b5b150acfe12a07568f96ab36",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/personal-evidence-verification.json",
+      "bytes": 91820,
+      "LF": 2397,
+      "CR": 0,
+      "sha256": "dcdecf56046c3003b7b48c45c8d7196ffd0d7d0d5f8ffddc28bf31c345903bc9",
+      "git_blob": "766912fc2e94c70f0be5698c61bc14252c2cbdb5",
+      "returned_git_blob": "766912fc2e94c70f0be5698c61bc14252c2cbdb5",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/preparation-freeze.json",
+      "bytes": 48482,
+      "LF": 1339,
+      "CR": 0,
+      "sha256": "c01991b704b3dcea3c247c360b74e014576337d1003e92378fe1b957de94f70a",
+      "git_blob": "6f17e7441eba47748064ea72c8c8f433037d1267",
+      "returned_git_blob": "6f17e7441eba47748064ea72c8c8f433037d1267",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/preparation-note.md",
+      "bytes": 6745,
+      "LF": 39,
+      "CR": 0,
+      "sha256": "f9dcce18dbe2d01bcad702d073e4ab227499ac3ff23da4fae48c58f67960ccd5",
+      "git_blob": "c1800c832a4577de5e8adf42cdd4e514af145030",
+      "returned_git_blob": "c1800c832a4577de5e8adf42cdd4e514af145030",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/preparation_metadata.py",
+      "bytes": 10360,
+      "LF": 182,
+      "CR": 0,
+      "sha256": "e0555f4ac927de03ab6a9f86a2bb0ea6119ba32e6a76558ba294dc52e6c15293",
+      "git_blob": "2ead29ea89bdf4a5ba72e800f0ee185d45f28e56",
+      "returned_git_blob": "2ead29ea89bdf4a5ba72e800f0ee185d45f28e56",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/read_preparation_metadata.py",
+      "bytes": 1145,
+      "LF": 21,
+      "CR": 0,
+      "sha256": "f87e324d355e181e871790def3c306b2310f1f221f90a6a91ea9044193fcc466",
+      "git_blob": "7e8531e9fc8ea2c71ee2adcd3a390828dde820ce",
+      "returned_git_blob": "7e8531e9fc8ea2c71ee2adcd3a390828dde820ce",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/source-reading-records.json",
+      "bytes": 114499,
+      "LF": 2236,
+      "CR": 0,
+      "sha256": "7640f66472ca7bd51f4db3ecccdbf1ca12070b13720324dea03a0d064e731a97",
+      "git_blob": "99fa34f601c7dd7d6e558fcb2fa56968aab2bec4",
+      "returned_git_blob": "99fa34f601c7dd7d6e558fcb2fa56968aab2bec4",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/source-reading-specification.json",
+      "bytes": 25627,
+      "LF": 483,
+      "CR": 0,
+      "sha256": "632910959628283b99e6e314320ebf81b151f9f171a560abae0960c91018bcc0",
+      "git_blob": "874d65c6311990aa807e9b38d1739340b7d22bc8",
+      "returned_git_blob": "874d65c6311990aa807e9b38d1739340b7d22bc8",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/reviewer-preparation/source-roles-and-reading.md",
+      "bytes": 6894,
+      "LF": 45,
+      "CR": 0,
+      "sha256": "c8f90a2880ea7604dd430dd3b2bcbc86fa12630d806bba78f8be6e3c50288616",
+      "git_blob": "22ff63de11430680f720a5854387c2f52304039f",
+      "returned_git_blob": "22ff63de11430680f720a5854387c2f52304039f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/acceptance-reception.md",
+      "bytes": 4182,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "6d79badd902a42c128cce2cd37cb3b109212c8864a3b726cfe4afc358c625277",
+      "git_blob": "b77ad1111baed6eaeb5de2147e2497dd15bc7bb9",
+      "returned_git_blob": "b77ad1111baed6eaeb5de2147e2497dd15bc7bb9",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/acceptance-verification.json",
+      "bytes": 354490,
+      "LF": 9103,
+      "CR": 0,
+      "sha256": "f21b8450d118ec9730004f21a4a3cb7d947130804ae647525a2483e5151e69fd",
+      "git_blob": "f9b68e6bfeb7312d8cf54bb3fd5744513264811e",
+      "returned_git_blob": "f9b68e6bfeb7312d8cf54bb3fd5744513264811e",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/candidate-reception.md",
+      "bytes": 8664,
+      "LF": 43,
+      "CR": 0,
+      "sha256": "46688c21d7c5d157c51e681f5031137eb5928955076098022f034e11c29cb64f",
+      "git_blob": "3a9e978d107c41f03d0f2f077a7417d74a38a08e",
+      "returned_git_blob": "3a9e978d107c41f03d0f2f077a7417d74a38a08e",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/candidate-verification.json",
+      "bytes": 380538,
+      "LF": 10798,
+      "CR": 0,
+      "sha256": "91e25a2d96b010c0a75ae41f23c9210bbbce8841052428cc6b263e0b10bf6f97",
+      "git_blob": "de38f290aa376a1a1b88fa04896359f39ca250e8",
+      "returned_git_blob": "de38f290aa376a1a1b88fa04896359f39ca250e8",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/opening.json",
+      "bytes": 1150,
+      "LF": 21,
+      "CR": 0,
+      "sha256": "61c3167938a9d509c205bce51fa77e399098849c6be60e6977bd61849d01b1b8",
+      "git_blob": "46024ea6997644b450ebc2f3e4da473e99c33a1a",
+      "returned_git_blob": "46024ea6997644b450ebc2f3e4da473e99c33a1a",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/preparation-reception.md",
+      "bytes": 8858,
+      "LF": 41,
+      "CR": 0,
+      "sha256": "009620033c72b8b69aba63236fd5013b7d0f26b06571227e6251d95fb37cc564",
+      "git_blob": "d1380505dfc252d98818bf8c42dfeb6942cc33dd",
+      "returned_git_blob": "d1380505dfc252d98818bf8c42dfeb6942cc33dd",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/preparation-verification.json",
+      "bytes": 400586,
+      "LF": 10172,
+      "CR": 0,
+      "sha256": "cf75a36b31356c2d6c6fdec46e246daa211b1d4f76f60560d10fb4302a963a35",
+      "git_blob": "3adbeba3641fbc386b35e92e2309cdb5a8be760f",
+      "returned_git_blob": "3adbeba3641fbc386b35e92e2309cdb5a8be760f",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/reception-freeze.json",
+      "bytes": 5017,
+      "LF": 166,
+      "CR": 0,
+      "sha256": "0c801f16ba34e66f43c87e41caf53c626cfe896ee5ee801ac27e38078a43863c",
+      "git_blob": "c9f845ce6ac99aa9de88a7ec927cd25b5805e55b",
+      "returned_git_blob": "c9f845ce6ac99aa9de88a7ec927cd25b5805e55b",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/review-reception.md",
+      "bytes": 8869,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "7ed0c343a4aac74dc724ebdd5827583b59235e766ee4ca8a2a1ddc64e61b4f57",
+      "git_blob": "ceccfd8badf2ec064643e9c64ad264292cec8f8d",
+      "returned_git_blob": "ceccfd8badf2ec064643e9c64ad264292cec8f8d",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/review-verification.json",
+      "bytes": 423660,
+      "LF": 10560,
+      "CR": 0,
+      "sha256": "60bd9345f50d9af2ade19eca0e3a1bf95b76a3adcd25625ac1df1b6c6d254abf",
+      "git_blob": "bc84b6437e8bc2fc2aa8d5f86414e85e1e7cc41c",
+      "returned_git_blob": "bc84b6437e8bc2fc2aa8d5f86414e85e1e7cc41c",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/verify_candidate_metadata.py",
+      "bytes": 9859,
+      "LF": 162,
+      "CR": 0,
+      "sha256": "99ddf0b75462e83f41673713877c777f36dd16f788d2d597ede29874f3d70bd8",
+      "git_blob": "999913ab8ded02970925bf7bdcbe3a1f78cd2fea",
+      "returned_git_blob": "999913ab8ded02970925bf7bdcbe3a1f78cd2fea",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/verify_preparation_metadata.py",
+      "bytes": 10338,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "cfe1254f1a0d34d975b50778fc016ebb23cf362fc618367b1d66eac147809fdb",
+      "git_blob": "e4699bb1313806581e0ef66d8f889c3a3a05d552",
+      "returned_git_blob": "e4699bb1313806581e0ef66d8f889c3a3a05d552",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/root/verify_review_metadata.py",
+      "bytes": 9188,
+      "LF": 154,
+      "CR": 0,
+      "sha256": "fd12c24f8c62b267a94e463daf1d55a6055c860697703e7008e096a0f6c9a854",
+      "git_blob": "dd2a2c4fbbed1b2650ae47278b7fd88c6565cb15",
+      "returned_git_blob": "dd2a2c4fbbed1b2650ae47278b7fd88c6565cb15",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-coercivity-and-physical-source-projection/source-manifest.json",
+      "bytes": 121393,
+      "LF": 2205,
+      "CR": 0,
+      "sha256": "105ee0f6709aec7b00bd7dd61a085dbbe20202ff0dab9e021feb256c9b60a064",
+      "git_blob": "52e5877b5f28f3902f80673c52b3b113133b44d3",
+      "returned_git_blob": "52e5877b5f28f3902f80673c52b3b113133b44d3",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-finite-energy-coercivity-and-physical-source-projection-2026-10-12.md",
+      "bytes": 13394,
+      "LF": 154,
+      "CR": 0,
+      "sha256": "e1e28f1f71cb404239a7f5d946950d939ab861ee85a84e733e58e272152ee8ba",
+      "git_blob": "2d372ff0aae65ce06023016901b5290074b953a6",
+      "returned_git_blob": "2d372ff0aae65ce06023016901b5290074b953a6",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "bytes": 579481,
+      "LF": 6153,
+      "CR": 0,
+      "sha256": "768a863fdf12f8b7a1497f4c9bb62df261868d48d14ca19f9ad30c8d3b8b1cdd",
+      "git_blob": "68cce49d512d2561178f31d035f39a217e5707e2",
+      "returned_git_blob": "68cce49d512d2561178f31d035f39a217e5707e2",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md",
+      "bytes": 24830,
+      "LF": 337,
+      "CR": 0,
+      "sha256": "add5266a5bb951cd8170ee34be85e5504f5098fd18763463101ec9d6e9fb0795",
+      "git_blob": "091271fe0df3724a8003c6cf988aef3301cebdbd",
+      "returned_git_blob": "091271fe0df3724a8003c6cf988aef3301cebdbd",
+      "full_UTF8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-energy-coercivity-and-original-physical-source-projection.md",
+      "bytes": 24293,
+      "LF": 140,
+      "CR": 0,
+      "sha256": "ab2b564fb0eb7e37c3dd5fc956b0ffce2a6266926fe19d74897de64967541d2f",
+      "git_blob": "70046fb2826937f0ec789bcd18eb61de55f12be0",
+      "returned_git_blob": "70046fb2826937f0ec789bcd18eb61de55f12be0",
+      "full_UTF8_body_equal": true
+    }
+  ],
+  "role_boundary": {
+    "new_proof_author": "/root/source_response_route",
+    "complete_nonauthor_reviewer": "/root/selected_spin_route",
+    "root": "Coordination, synthesis, direct reception and publication; no added independent review vote.",
+    "complete_current_review_votes": 1,
+    "required_changes": 0,
+    "blockers": 0,
+    "repairs": 0
+  }
+}
