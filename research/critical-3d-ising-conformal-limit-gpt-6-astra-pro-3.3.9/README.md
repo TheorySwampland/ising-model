@@ -4,9 +4,42 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第十七批在原临界态、完整 Gaussian 磁源及真实响应 current 律上，证明接触概率相对局部下界的增长，并支付全部 ghost 出现点的相对位置截取。这些界仍允许真实接触概率随尺度趋零，没有给出正的极限四阶连通幅度。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第十八批把有限图的任意源定量首零锥精确归约到无割点块，并采用非均匀 star 的全阶张量公式；共享边或共享面的拼接仍未解决。第十七批已经直接在原临界态上证明实际磁响应接触的增长下界和全部源点的相对位置截取，尺度一致的正接触／四阶连通幅度仍缺。
 
-第十六批的全耦合自由八顶点 cube 任意源首零定理仍是有限图成果；第十五批的同尺度全正 Schwartz 亏损比较已经接入。固定纯幂、全部实网格的唯一场与混合矩极限、非高斯见证、同一目标场的完整 OS／聚类及 Möbius 协变继续保持 OPEN。
+第十六批的全耦合自由 cube 任意源定理与第十五批的全正 Schwartz 亏损比较继续可用。固定纯幂、全部实网格的唯一场与混合矩极限、非高斯见证、同一目标场的完整 OS／聚类及 Möbius 协变保持 OPEN。
+
+## 第十八批：单顶点块充要归约与 star 全阶张量
+
+**当前采用状态：VG1–VG19 完整解析 PASS；AT3–AT4 非均匀 star 全阶公式解析 PASS。原始三维临界非高斯共形标度极限仍 OPEN。** 本批接续 [第十七批](output/batch-17.md) 与已发布的 [自由 cube 全源定理](work/cube-all-source-cone.md)。
+
+设有限连通零场自由 pair-Ising 图的完整协方差为 \(G\)、\(Q=G^{-1}\)，在非零非负源第一径向零处取 \(b=-\nabla F>0\)。若 \(\mathsf C(H)\) 表示每个这样的源均有 \(Qb\ge\operatorname{diag}(\sin^2\theta)b\)，则仅交于一个顶点、分支间无额外边的图满足
+
+\[
+\boxed{\mathsf C\left(\bigcup_iH_i\right)\iff\bigwedge_i\mathsf C(H_i).}
+\]
+
+旧 base 已证明任意单顶点拼接的定量保持性；本批新增反向必要性、normalized/raw 残差的精确归属与严格性边界。非根 normalized 残差原样保留，根多出
+\(\Xi=\sin^2(\sum_i\alpha_i)-\sum_i\sin^2\alpha_i\ge0\)。叶子在每个实零恒有 \((Qb)_\ell=b_\ell\sin^2\theta_\ell\)，所以自由 cube 的每坐标严格残差在接叶后失效，非负定量锥继续成立。结合第十六批，只允许在单顶点处加入已经证明的 cube 块；沿边／面拼接到三维大盒子仍缺证明。
+
+对任意非均匀有限 star，中心为 \(0\)、\(t_i=\tanh J_{0i}\)，互异源集合 \(|B|=2m-1\ge3\) 的精确全阶公式是
+
+\[
+\boxed{QU_{2m}(\cdot,B)=c_m\left(\prod_{i\in B\setminus\{0\}}t_i\right)e_0,
+\qquad (-1)^{m-1}c_m>0.}
+\]
+
+自由指标可与源点重合，signed tensor 在中心严格正、叶子精确为零；源集合本身须互异，不能扩大到单源阶数或任意重复源列表。这是新的张量基准；star 的首零锥仍归属旧树定理。
+
+- [本批完整报告](output/batch-18.md) 与 [精确来源清单](input/source-18.json)。
+- [VG 完整正文](work/one-vertex-cone-preservation.md)、[指定非作者审查](work/one-vertex-cone-review.md)、[后续采用记录](work/one-vertex-cone-adoption.md)。
+- [AT 原稿及有界侦察](work/amputated-tensor-reconnaissance.md)、[仅 AT3–AT4 的独立审查](work/review-star-tensor.md)。
+- [155 图侦察程序](work/amputated_tensor_scout.py)、[600 图度三诊断程序](work/degree3_precision_scout.py)，仅作为预定有限搜索的复现代码；本批未重跑，未给出一般图正性证书或最小反例排除。原稿记录的临时 \(K_{2,n}\) 调用不在这两个 `main()` 的复现范围。
+
+原件字节与历史状态句保持。VG 原作者为 `/root/survey_legacy_forum`，原指定审者为 `/root/survey_structure`，后续采用者为 `/root/block_tensor_adoption`；AT 原作者为 `/root/survey_structure`，star 解析审者为 `/root/block_tensor_adoption`。Lacia 按现有审票的确切范围在外层接受采用，没有代签已结束会话的原作者。其他 unit 只读。
+
+这批有限图结果没有支付原临界态的尺度一致正非高斯幅度、固定纯幂归一化、无子列的全实网格收敛、全部实 Schwartz 混合矩、同一场完整 OS／聚类或含特殊共形变换的协变。下一缺口是实际重叠回路的完整自旋律控制与原磁场响应下的不消失振幅；重复单顶点保持性和扩大未出候选的浮点扫描均不能代替这些输入。
+
+下列第十七批及更早历史保持原字节；冻结版本与角色的精确哈希收录于本批来源文件。
 
 ## 第十七批：真实接触的路径增长与全 occurrence 相对截取
 
