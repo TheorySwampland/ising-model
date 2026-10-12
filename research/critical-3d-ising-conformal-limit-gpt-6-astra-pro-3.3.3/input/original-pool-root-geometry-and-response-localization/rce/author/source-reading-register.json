@@ -1,0 +1,733 @@
+{
+  "kind": "RCE actual source reading, scope and same-actor reuse",
+  "actor": "/root/main_frontier_audit",
+  "compiled_utc": "2026-10-12T15:06:22.291420+00:00",
+  "source_records": [
+    {
+      "id": "agents",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/agents.md",
+      "identity": {
+        "bytes": 817,
+        "LF": 30,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      "role": "governance",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "a2a5d8; 5e9570",
+      "full_body_scope": "All 30 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire repository exploration instructions.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "AGENTS.md",
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "original-problem",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/original-problem.md",
+      "identity": {
+        "bytes": 2519,
+        "LF": 18,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+        "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+      },
+      "role": "governance",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "a2a5d8",
+      "full_body_scope": "All 18 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire original problem and exact target, rather than a surrogate task.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "IRM-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-main.md",
+      "identity": {
+        "bytes": 18056,
+        "LF": 198,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+        "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+      },
+      "role": "direct",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "8ad0a3",
+      "full_body_scope": "All 198 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Full original law, fixed corridor, retained selectors, limits and hypothesis boundaries.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+        "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "IRM-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-review.md",
+      "identity": {
+        "bytes": 18760,
+        "LF": 95,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+        "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+      },
+      "role": "review",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own exact previous complete source reading; RPF preparation.",
+      "full_body_scope": "All 95 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire matching IRM review, including actual conditional hypotheses and original source limits.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+        "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "RPF-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/received-rpf/root-fusion-and-parity-measurable-irm-pool-response.md",
+      "identity": {
+        "bytes": 34247,
+        "LF": 294,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+        "git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45"
+      },
+      "role": "direct",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "aeec5d",
+      "full_body_scope": "All 294 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire actual parity/fusion, original selectors, real completion and kernel contracts.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "locator": {
+        "kind": "exact old local frozen object",
+        "repository_ref": null,
+        "remote_reading_claim": "No new repository GET; identity uses the named prior same-actor freeze."
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "RPF-own-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/complete-independent-review.md",
+      "identity": {
+        "bytes": 25601,
+        "LF": 200,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+        "git_blob": "8a35abad160599534f412b67961ba9d708d480d0"
+      },
+      "role": "review",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own immutable complete RPF review authored and fully read.",
+      "full_body_scope": "All 200 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire matching review and all scope restrictions.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "locator": {
+        "kind": "exact old local frozen object",
+        "repository_ref": null,
+        "remote_reading_claim": "No new repository GET; identity uses the named prior same-actor freeze."
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "WPV-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/received-wpv/whole-pool-response-and-colored-fk-variance.md",
+      "identity": {
+        "bytes": 31245,
+        "LF": 393,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+        "git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb"
+      },
+      "role": "direct",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "ec606c:1-215; e0789e:216-393; targeted 347ddd:61-250",
+      "full_body_scope": "All 393 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire four-sign formula, full-field moments, source bias, original coefficient and all limits.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+      "locator": {
+        "kind": "exact old local frozen object",
+        "repository_ref": null,
+        "remote_reading_claim": "No new repository GET; identity uses the named prior same-actor freeze."
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "WPV-own-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/complete-independent-review.md",
+      "identity": {
+        "bytes": 21045,
+        "LF": 143,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d83baf8eb47b84f0b55789300fc81932d24a9726e02b97f387a904d7a090df12",
+        "git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381"
+      },
+      "role": "review",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own immutable complete WPV review authored and fully read.",
+      "full_body_scope": "All 143 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire matching review, source roles and all sign, measure and scope boundaries.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+      "locator": {
+        "kind": "exact old local frozen object",
+        "repository_ref": null,
+        "remote_reading_claim": "No new repository GET; identity uses the named prior same-actor freeze."
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "bcr-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-main.md",
+      "identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035"
+      },
+      "role": "direct",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "cfd638:1-69; c470d4:70-240; 189446:241-365; targeted fea2da and 4f4654",
+      "full_body_scope": "All 365 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire full-root count disintegration, true exterior joint kernel, completed pool geometry and original-scale contracts.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/sources/BCR-main.md",
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "bcr-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-review.md",
+      "identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822"
+      },
+      "role": "review",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "c64354",
+      "full_body_scope": "All 161 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire exact matching BCR review and its original-law, critical passage and role boundaries.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/sources/BCR-review.md",
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "rpc-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-main.md",
+      "identity": {
+        "bytes": 24056,
+        "LF": 298,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d1d23cb2ae1e2c7e7c8d1115be3252e864d73061a01929f13080f409741f2b7c",
+        "git_blob": "59131b495e13740332ad012a0d41c23888a6fa89"
+      },
+      "role": "direct",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "0bb32d:1-190; 8eaead:191-298; targeted 6241ce:121-298",
+      "full_body_scope": "All 298 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire actual internal parity reference law, connected conditional weighting, support, fees and exterior integral.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/root-parity-connectivity-conditioning-of-selected-boundary-weights.md",
+        "git_blob": "59131b495e13740332ad012a0d41c23888a6fa89"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "rpc-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-review.md",
+      "identity": {
+        "bytes": 16442,
+        "LF": 136,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f9569f635a0ab22e06925b5dd027043b15bdac7df249b5eb70fbb4e048bf936f",
+        "git_blob": "35fe718ffd80c7afa54942631bad29dc63d19825"
+      },
+      "role": "review",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "b67777",
+      "full_body_scope": "All 136 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire matching RPC review, including all conditional normalizers, cost and scale-family restrictions.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc-review/review-root-parity-connectivity-conditioning.md",
+        "git_blob": "35fe718ffd80c7afa54942631bad29dc63d19825"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "bco-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bco-main.md",
+      "identity": {
+        "bytes": 22893,
+        "LF": 328,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a",
+        "git_blob": "eb69bd48d821d8b898b9794ecf67932244188051"
+      },
+      "role": "direct",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "7566d5:1-206; 261ff3:207-307; 8d1cd1:308-328",
+      "full_body_scope": "All 328 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire original exterior joint color law, conditional odds, graph cut budget and response scope.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/sources/BCO-main.md",
+        "git_blob": "eb69bd48d821d8b898b9794ecf67932244188051"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "bco-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bco-review.md",
+      "identity": {
+        "bytes": 22138,
+        "LF": 163,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c4ccdcf85641b0fa38ddc9fd49f5baae769efa4845ba98b548e3dbc8428bbf90",
+        "git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1"
+      },
+      "role": "review",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "e59e88",
+      "full_body_scope": "All 163 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire corresponding review and all coefficient, cut, source and infinite-volume limits.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/sources/BCO-review.md",
+        "git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "qsr-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/qsr-main.md",
+      "identity": {
+        "bytes": 14738,
+        "LF": 258,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1faaa3f88ded89ef2e784d8c0c8f6b9a3b37192d7c5cad23be6bc41b376f0abe",
+        "git_blob": "153503a03c2256becb10b82c45aefc1529719384"
+      },
+      "role": "overlap context",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "09ab23",
+      "full_body_scope": "All 258 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire actual finite-scale root self-response and its original support, mass and normalization conditions.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/qsr/quantitative-root-self-response-in-a-fixed-pool.md",
+        "git_blob": "153503a03c2256becb10b82c45aefc1529719384"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "qsr-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/qsr-review.md",
+      "identity": {
+        "bytes": 18061,
+        "LF": 142,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f9df738486b8f72de743088ce84c4953345f785a70c6083cdbcc58ceb8718bd1",
+        "git_blob": "0f9ebda480aa3676247599bc2e7dc0c6fab62d38"
+      },
+      "role": "review",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "41fe9e",
+      "full_body_scope": "All 142 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire matching review, especially finite-scale positivity and scale-family nonconclusions.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "locator": {
+        "repository_full_name": "ACACIA0047/ising-model",
+        "fixed_ref": "33001d7c06465afb1673ad18b630f437c10499d0",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/qsr-review/review-quantitative-root-self-response-in-a-fixed-pool.md",
+        "git_blob": "0f9ebda480aa3676247599bc2e7dc0c6fab62d38"
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "PCR-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/received-candidate/original-unit-pool-collisions-and-two-surviving-responses.md",
+      "identity": {
+        "bytes": 28303,
+        "LF": 310,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "807c0066d1523a9f5580d90c419dcfa4d1e41aea5a575df14cefe592172f43cf",
+        "git_blob": "c6930e350e0840197a33d90c9634ba1ced177cd1"
+      },
+      "role": "direct",
+      "actual_reading_mode": "full current reread with recorded recovery",
+      "actual_reading_evidence": "8a004e:1-175 with 319-token display clip; f6b482:55-100 recovery; 1f0998:176-310; ebb745:1-104 reread",
+      "full_body_scope": "All 310 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire original-law mixed positivity, collision decomposition, parity comparison, denominator and critical limits.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/review-freeze.json",
+      "locator": {
+        "kind": "Exact immutable local member",
+        "authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/review-freeze.json",
+        "current_remote_GET": 0
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "PCR-own-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/complete-independent-review.md",
+      "identity": {
+        "bytes": 24332,
+        "LF": 158,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "798677171492261b4ee10d6f7e76bc8fe27b1581db25501db8a35541934a6d17",
+        "git_blob": "1e6b64f215c3a50c49a98800cb85f80a09971349"
+      },
+      "role": "review",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own immutable complete PCR review authored and fully read.",
+      "full_body_scope": "All 158 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire matching full PCR review, all collision/condition/normalizer and role boundaries.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/review-freeze.json",
+      "locator": {
+        "kind": "Exact immutable local member",
+        "authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/review-freeze.json",
+        "current_remote_GET": 0
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "CFK-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+      "identity": {
+        "bytes": 26387,
+        "LF": 350,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+        "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+      },
+      "role": "source contract",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own exact complete source reading in earlier preparations and reviews; RPF preparation preserves it.",
+      "full_body_scope": "All 350 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire current-to-colored-graph-to-spin kernel and complete-component critical/free-source construction.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+        "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "CFK-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+      "identity": {
+        "bytes": 21413,
+        "LF": 211,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+        "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+      },
+      "role": "review",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own exact earlier full 211-LF reading; no inherited reviewer's primary reading.",
+      "full_body_scope": "All 211 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire exact matching CFK review, actual length 211 LF, with all joint-kernel and critical limits.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+        "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "SSG-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-main.md",
+      "identity": {
+        "bytes": 38355,
+        "LF": 421,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+        "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+      },
+      "role": "source contract",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own complete 421-LF main reading before QAC/ACM and subsequent source reuse.",
+      "full_body_scope": "All 421 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire original physical kernel, source/profile normalization and observation contracts.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "SSG-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-review.md",
+      "identity": {
+        "bytes": 41439,
+        "LF": 261,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+        "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+      },
+      "role": "review",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own complete formal 261-LF intake during QAC/ACM stage; later exact reuse.",
+      "full_body_scope": "All 261 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire matching 261-LF SSG independent review and all scope boundaries.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "repository_ref": null,
+        "repository_path": null,
+        "git_blob": "73f402f612cca607eded085a40a31e9600db883c",
+        "provenance": "Own previous MPC source coverage plus its explicit prior-own scope pointers; not a fresh remote GET this phase."
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "GM-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/GM-main.md",
+      "identity": {
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+      },
+      "role": "source contract",
+      "actual_reading_mode": "full current reread",
+      "actual_reading_evidence": "82bdf2",
+      "full_body_scope": "All 201 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Full old manuscript and its original homogeneous Gaussian convolution contract; do not transfer its separate IIC/product conclusions to another law.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "kind": "Exact immutable local member",
+        "authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+        "current_remote_GET": 0
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "GM-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/GM-review.md",
+      "identity": {
+        "bytes": 18212,
+        "LF": 114,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+      },
+      "role": "review",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own previous complete 114-LF reading, preserved in RPF preparation.",
+      "full_body_scope": "All 114 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire matching review and actual original-Gaussian versus IIC and deleted-domain limits.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "kind": "Exact immutable local member",
+        "authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+        "current_remote_GET": 0
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "SP-main",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SP-main.md",
+      "identity": {
+        "bytes": 19713,
+        "LF": 278,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+        "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+      },
+      "role": "source contract",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own previous full 278-LF reading, preserved in RPF preparation.",
+      "full_body_scope": "All 278 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire ordinary completion, parity record, positive core and real pool geometry contracts.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "kind": "Exact immutable local member",
+        "authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+        "current_remote_GET": 0
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    },
+    {
+      "id": "SP-review",
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SP-review.md",
+      "identity": {
+        "bytes": 31503,
+        "LF": 239,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960",
+        "git_blob": "fed141c144440dab2c29f080e5b66b1e5bd5b086"
+      },
+      "role": "review",
+      "actual_reading_mode": "same-actor full reading reused",
+      "actual_reading_evidence": "Own previous full 239-LF reading, preserved in RPF preparation.",
+      "full_body_scope": "All 239 LF; no unread remainder.",
+      "adopted_scope_or_boundary": "Entire exact matching review and record/integer/critical passage boundaries.",
+      "old_identity_authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "locator": {
+        "kind": "Exact immutable local member",
+        "authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+        "current_remote_GET": 0
+      },
+      "current_remote_GET": 0,
+      "new_review_votes": 0,
+      "other_actor_reading_inherited": false
+    }
+  ],
+  "own_prior_evidence": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/source-reading-coverage.json",
+      "identity": {
+        "bytes": 58331,
+        "LF": 1059,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b2eb7ccc67c9091898732fead368c9b3ae10d1fe4c6976b02949326fb449decd",
+        "git_blob": "63186d512945cb2057a84a26a08e1f03b3e0e62e"
+      },
+      "authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "selected_member_locations": [
+        "$.bound_objects[43]"
+      ],
+      "scope": "Own old evidence: selected BCR/RPC identity, ref and path records structurally consulted in this phase; not a fresh full 1059-LF JSON reread."
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/source-reading-coverage.json",
+      "identity": {
+        "bytes": 102345,
+        "LF": 1677,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8bddf1b9a605483d666829afcee787a27a9b25b10c763a0829ec6954f087ab97",
+        "git_blob": "9cc552fc24ddef7e3d0d3ddf19e32f82c3d66caf"
+      },
+      "authority": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "selected_member_locations": [
+        "$.bound_files[30]"
+      ],
+      "scope": "Own old evidence: current identity and selected authority member verification only. Its earlier same-actor scope remains reusable; no fresh semantic or structural reading of the 1677-LF JSON is claimed."
+    }
+  ],
+  "current_remote_GET": 0,
+  "new_review_votes": 0,
+  "deep_ancestor_checks_inherited": false
+}

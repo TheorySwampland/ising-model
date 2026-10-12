@@ -1,0 +1,1371 @@
+{
+  "kind": "Complete independent RCE-v1 review freeze",
+  "actor": "/root/selected_spin_route",
+  "new_proof_author": "/root/main_frontier_audit",
+  "root_role": "Coordination only; no new proof, repair or independent vote",
+  "frozen_utc": "2026-10-12T16:52:18.240005+00:00",
+  "verdict": "PASS within stated scope",
+  "mandatory_changes": 0,
+  "blockers": 0,
+  "unresolved_objections": 0,
+  "candidate_repairs_by_reviewer": 0,
+  "complete_new_nonauthor_votes": 1,
+  "old_source_author_roles": "Selected authored RPF/BCR/SSG and coauthored WPV; no old source vote reused",
+  "original_problem_status": "OPEN",
+  "candidate_freeze": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/candidate-freeze.json",
+    "identity": {
+      "bytes": 24977,
+      "LF": 696,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "41b7e29f91685198720d0b4a74dd2bcd5bfd2c183a7b13f1ce11dc56f92e47fd",
+      "git_blob": "f254b488d44a9b302e6d499ec946d27f4eb49034"
+    }
+  },
+  "preparation_freeze": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/preparation-freeze.json",
+    "identity": {
+      "bytes": 40342,
+      "LF": 1120,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "9c9628afc7f17296ee2d1c242cb96457f29418112249fa5cfd786ecc13b38e59",
+      "git_blob": "59c1dbd76883f34a23e2d8b25c227226bf248fe2"
+    }
+  },
+  "main_review_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/complete-independent-review.md",
+  "main_review_identity": {
+    "bytes": 20853,
+    "LF": 128,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "ece9312bf05f7b35bb0b459bd0517fc8d604dd0748e084e9b92221cf5f1c7c91",
+    "git_blob": "c992a7819511815d6d8ad1a279fbc75cceec9fcd"
+  },
+  "coverage": {
+    "main_LF": 301,
+    "formula_labels": [
+      "RCE1",
+      "RCE2",
+      "RCE3",
+      "RCE4",
+      "RCE5",
+      "RCE6",
+      "RCE7",
+      "RCE8",
+      "RCE9",
+      "RCE10",
+      "RCE11",
+      "RCE12",
+      "RCE13",
+      "RCE14",
+      "RCE15",
+      "RCE16",
+      "RCE17",
+      "RCE18",
+      "RCE19",
+      "RCE20",
+      "RCE21",
+      "RCE22",
+      "RCE23"
+    ],
+    "complete_requests": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "continuous_body_blocks": 10,
+    "all_unnumbered_arguments": true
+  },
+  "personal_source_scope": {
+    "core_objects": 26,
+    "fresh_complete_in_prior_preparation": 12,
+    "exact_personal_complete_reuse_in_preparation": 14,
+    "current_targeted_refreshes": "WPV85-183; BCR1-112,280-329,331-365; IRM30-76; RPC115-227; PCR49-104",
+    "no_borrowed_actor_reading_or_deep_ancestor_replay": true
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "received_helper_executions_imports_or_adaptations": 0,
+    "failed_uv_runs": 0,
+    "current_display_clippings": 0,
+    "recovered_rg_regex_failures": 1,
+    "recovered_own_prose_patch_failures": 1,
+    "candidate_old_peer_remote_writes": 0,
+    "own_metadata_source_read_before_execution": true
+  },
+  "preseal_verification": {
+    "checked_utc": "2026-10-12T16:52:18.238273+00:00",
+    "checks": [
+      {
+        "label": "unchanged current121-check report",
+        "equal": true
+      },
+      {
+        "label": "exact61 external current authorities and evidence",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/local-thermal-scores-and-the-original-colored-variance-gap.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/complete-independent-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/received-candidate/original-unit-pool-collisions-and-two-surviving-responses.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/review-freeze.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/additional-context.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/analytic-author-check.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/candidate-freeze.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/complete-independent-review-request.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/final-author-readback.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/formation-and-deduplication.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/old-source-locators.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/opening-contact.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/prefreeze-verification.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/prepare_source_metadata.py",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/root-cardinality-and-exponential-fee-response-obstructions.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/source-identity-verification.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/source-reading-register.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/source-role-and-execution.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/verify_and_freeze.py",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/source-reading-coverage.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/agents.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bco-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bco-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/qsr-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/qsr-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-qsr-original-pool-response-route/candidate-freeze.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-qsr-original-pool-response-route/old-source-locators.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/source-reading-coverage.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/GM-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/GM-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SP-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SP-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-main.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/original-problem.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/complete-independent-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/received-rpf/root-fusion-and-parity-measurable-irm-pool-response.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/complete-independent-review.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/received-wpv/whole-pool-response-and-colored-fk-variance.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/execution-and-contact.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/final-readback.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/locator-verification.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/old-mathematical-contracts.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/old-source-locators.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/opening-contact.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/personal-evidence-verification.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/preparation-freeze.json",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/preparation-note.md",
+        "equal": true
+      },
+      {
+        "label": "direct external unchanged /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/source-reading-and-roles.md",
+        "equal": true
+      },
+      {
+        "label": "author exact15 resident files unchanged",
+        "equal": true
+      },
+      {
+        "label": "review covers23 distinct ordered formula sections",
+        "equal": true
+      },
+      {
+        "label": "review covers10 complete request sections",
+        "equal": true
+      },
+      {
+        "label": "all10 request texts exactly retained",
+        "equal": true
+      },
+      {
+        "label": "ten continuous ranges cover1through301 exactly",
+        "equal": true
+      },
+      {
+        "label": "exact ten resident files before own freeze",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF candidate-and-source-verification.json",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF complete-independent-review.md",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF execution-and-contact.md",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF final-readback.md",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF finalize_review.py",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF formula-and-request-coverage.md",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF object-reading-ledger.md",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF opening-contact.md",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF review_metadata.py",
+        "equal": true
+      },
+      {
+        "label": "own UTF8 zeroCR finalLF source-reading-and-scope.md",
+        "equal": true
+      }
+    ],
+    "check_count": 79,
+    "differences": []
+  },
+  "bound_count": 71,
+  "resident_bound_count": 10,
+  "external_bound_count": 61,
+  "resident_files_including_freeze": [
+    "candidate-and-source-verification.json",
+    "complete-independent-review.md",
+    "execution-and-contact.md",
+    "final-readback.md",
+    "finalize_review.py",
+    "formula-and-request-coverage.md",
+    "object-reading-ledger.md",
+    "opening-contact.md",
+    "review-freeze.json",
+    "review_metadata.py",
+    "source-reading-and-scope.md"
+  ],
+  "bound_objects": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/candidate-and-source-verification.json",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 84242,
+        "LF": 2235,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "57b1d75626f921055ade5a93d0ac9bd3a1147345f56423ad77772dd8ac39ecf2",
+        "git_blob": "a164b7b88d2b84cbdc08c47065557962b06e6562"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/complete-independent-review.md",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 20853,
+        "LF": 128,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ece9312bf05f7b35bb0b459bd0517fc8d604dd0748e084e9b92221cf5f1c7c91",
+        "git_blob": "c992a7819511815d6d8ad1a279fbc75cceec9fcd"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/execution-and-contact.md",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 6472,
+        "LF": 37,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "6e62d87cfcd834637416cff583e739f46aa78c048f26e89df70a339fde7e741d",
+        "git_blob": "068a35a057965f7e4f2931459255e93e01a470bc"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/final-readback.md",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 3672,
+        "LF": 17,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "bbc765ef2059fe57498542a738b53577e1736c3ed5bb95180c6c119ac93b5106",
+        "git_blob": "4e1b26d670f0661528144d40e35eff16c508ad72"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/finalize_review.py",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 9489,
+        "LF": 174,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1b7cf73ce99c1cd444cff4a70acd16c4198abee8c9f76b28fbc7a97dda873af9",
+        "git_blob": "5488885dc69b1943fa494502c68ed9fa403425af"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/formula-and-request-coverage.md",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 23269,
+        "LF": 182,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "dd254d4a4f14f68a1755300759a45d61f4b614cf27961ce1d28af9b90e54ba05",
+        "git_blob": "fbd5d730a6a6fd93d12e1c91bd7e083aaf3387f0"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/object-reading-ledger.md",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 8341,
+        "LF": 79,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "06ccd8acdf4d3b1ba87335524bbe5b6e9a405dcfb6e949cd3f39ad7d4a6fc971",
+        "git_blob": "72232d65b6f136de9b3140ba904b2a85bc87ea12"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/opening-contact.md",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 2022,
+        "LF": 11,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "959a6f3830665e5ad59a06f197a8567eff2109da94d7e589ba253d1706863eaf",
+        "git_blob": "c09d71a482dc2a402accd2961875e29b87c7ce04"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/review_metadata.py",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 8965,
+        "LF": 117,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9ad9fe3fa253818b97348f07c0cfb9516abff0b00db1bdf3afbc2ed4549d76c9",
+        "git_blob": "ad2c06baaac2134dfec1cddb63068651f1af43f4"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/source-reading-and-scope.md",
+      "residency": "resident",
+      "role": "Current reviewer-authored report, ledger, readback or own metadata",
+      "identity": {
+        "bytes": 11996,
+        "LF": 62,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "36eb67abc1a8b92d1a5e60640f96a07a4b7f76b86c78d53d6c3c720d2f21584e",
+        "git_blob": "c34a6e885eaf5c3801d94021039b0a8e0f0162e0"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/local-thermal-scores-and-the-original-colored-variance-gap.md",
+      "identity": {
+        "bytes": 20706,
+        "LF": 275,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27",
+        "git_blob": "0f12d27ea09eae4597d030bfe1104fa65e853765"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/complete-independent-review.md",
+      "identity": {
+        "bytes": 24332,
+        "LF": 158,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "798677171492261b4ee10d6f7e76bc8fe27b1581db25501db8a35541934a6d17",
+        "git_blob": "1e6b64f215c3a50c49a98800cb85f80a09971349"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/received-candidate/original-unit-pool-collisions-and-two-surviving-responses.md",
+      "identity": {
+        "bytes": 28303,
+        "LF": 310,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "807c0066d1523a9f5580d90c419dcfa4d1e41aea5a575df14cefe592172f43cf",
+        "git_blob": "c6930e350e0840197a33d90c9634ba1ced177cd1"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pcr-review/review-freeze.json",
+      "identity": {
+        "bytes": 47138,
+        "LF": 1143,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c4c6452b1ce5f565124fcebef498855b29536934c94db4097b99a6554bdf69b8",
+        "git_blob": "96a4483d2bf7bbd11499a5f5b7e311ff816711e0"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/additional-context.json",
+      "identity": {
+        "bytes": 1152,
+        "LF": 24,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "a1d87686f1f926c27b54375931916d4c54f9a338849794d61501f7c505e6dc51",
+        "git_blob": "fd09464259974fd8e0ef8711e64c7292fc9e7efd"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/analytic-author-check.md",
+      "identity": {
+        "bytes": 7046,
+        "LF": 45,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2cd1d4b577b1682ab632e7b6e05e1ae7a11f7244186de23185903d2648f696df",
+        "git_blob": "6c0051553cf91f1724f67a7f2f9f99777b0044df"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/candidate-freeze.json",
+      "identity": {
+        "bytes": 24977,
+        "LF": 696,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "41b7e29f91685198720d0b4a74dd2bcd5bfd2c183a7b13f1ce11dc56f92e47fd",
+        "git_blob": "f254b488d44a9b302e6d499ec946d27f4eb49034"
+      },
+      "role": "Handed immutable author authority; complete current header/member reading",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/complete-independent-review-request.md",
+      "identity": {
+        "bytes": 3408,
+        "LF": 16,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1787c56dd77b964f7c10d6f2d4fa98cee490c1c01455a672943c5cdee5acf60a",
+        "git_blob": "404f59fa84e83561fcccaf73defdb73e17dd94f3"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/final-author-readback.md",
+      "identity": {
+        "bytes": 4163,
+        "LF": 35,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "17633131c2649d8f683e94e830936f2316b470924f1cb1efbc183ceb472d9156",
+        "git_blob": "94fdc81e104d7c1cc40a401cc92a61e82ed0b603"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/formation-and-deduplication.md",
+      "identity": {
+        "bytes": 5217,
+        "LF": 29,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "27fa83b9e5f56bcb1fb8a3b175b38433882615ee0a3e4163cff22e1d013bc6da",
+        "git_blob": "8431bc0ac2888060b676342cf289747cb150d4e5"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/old-source-locators.json",
+      "identity": {
+        "bytes": 30871,
+        "LF": 517,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c756f5812baf6ef7e7778a6ac7cab92932f33ebf3be34df76c97b5a086b26920",
+        "git_blob": "a8a8b57ddf13484617cf8e5e60cb25a5b6d33830"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/opening-contact.json",
+      "identity": {
+        "bytes": 1486,
+        "LF": 24,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b527846ec0f7faa07c2e6464b311da0f040fa5296e98a1a012b8181838e355bf",
+        "git_blob": "ebb9c8e86f0911f38463ebd76bfe0640ddf32937"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/prefreeze-verification.json",
+      "identity": {
+        "bytes": 1138,
+        "LF": 48,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f191b2b985e81e458317c5b35cd548641f153bed2bad6026e0ef73b41acd7b49",
+        "git_blob": "a04fc8a5e2bbd0c0b70da69b07a05217bbb20736"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/prepare_source_metadata.py",
+      "identity": {
+        "bytes": 14930,
+        "LF": 175,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "afbc1bb54ddcf818745e68e8108fa2c8ccc7458b6d218bbd7fa4f5fd75ba3eaa",
+        "git_blob": "214c493c69c3b006971aba6cc549b5732b740167"
+      },
+      "role": "Received inert author helper; byte identity only",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/root-cardinality-and-exponential-fee-response-obstructions.md",
+      "identity": {
+        "bytes": 25988,
+        "LF": 301,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "62cce17b104853339b9d007e6c985bf3ecfe6cdbfd029bfe4a78f84fd34bbd15",
+        "git_blob": "360d311f99c93e1edf8239ca187cccfab47c63e7"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/source-identity-verification.json",
+      "identity": {
+        "bytes": 14617,
+        "LF": 346,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "870f91ab826536ea9b3fa981bbe471a00fb655d395b3667b9f9b77a82946359c",
+        "git_blob": "be14213f6ac76b7492a4d812cd026ff0d992e592"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/source-reading-register.json",
+      "identity": {
+        "bytes": 36549,
+        "LF": 733,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f76464f049b5f4a5c166dd953b0967e7abe3b92ce3eeff3f6391e4848fe2a928",
+        "git_blob": "0e699d8b1ecc6bd487874c5f43188a76e0ef4885"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/source-role-and-execution.md",
+      "identity": {
+        "bytes": 7099,
+        "LF": 43,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3c47f744ef328a7ffc35952c35eebd5e042a880aaa7ba8afd03c26b273fb1140",
+        "git_blob": "3c48fe6262e1c806bb629a52cbb31769a10789ff"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/verify_and_freeze.py",
+      "identity": {
+        "bytes": 8081,
+        "LF": 146,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "fbfae22baa6d81ebbcf9d03fcd84f3768c541caf757209e890b97fa449a3300e",
+        "git_blob": "0b6e89792b927c9515ebc7086659d222019c5bb7"
+      },
+      "role": "Received inert author helper; byte identity only",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "identity": {
+        "bytes": 38013,
+        "LF": 916,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "a54dcfee6a4690bd238cc7a990c306c06d64e20f487c7b5f108746e1f2a9a042",
+        "git_blob": "2634cd036b5322591527a28eb75d02fd83d24a60"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/source-reading-coverage.json",
+      "identity": {
+        "bytes": 58331,
+        "LF": 1059,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b2eb7ccc67c9091898732fead368c9b3ae10d1fe4c6976b02949326fb449decd",
+        "git_blob": "63186d512945cb2057a84a26a08e1f03b3e0e62e"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/agents.md",
+      "identity": {
+        "bytes": 817,
+        "LF": 30,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bco-main.md",
+      "identity": {
+        "bytes": 22893,
+        "LF": 328,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a",
+        "git_blob": "eb69bd48d821d8b898b9794ecf67932244188051"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bco-review.md",
+      "identity": {
+        "bytes": 22138,
+        "LF": 163,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c4ccdcf85641b0fa38ddc9fd49f5baae769efa4845ba98b548e3dbc8428bbf90",
+        "git_blob": "d580cd4e9d07aab704d4fe8893d07441b47f60d1"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-main.md",
+      "identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-review.md",
+      "identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/qsr-main.md",
+      "identity": {
+        "bytes": 14738,
+        "LF": 258,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1faaa3f88ded89ef2e784d8c0c8f6b9a3b37192d7c5cad23be6bc41b376f0abe",
+        "git_blob": "153503a03c2256becb10b82c45aefc1529719384"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/qsr-review.md",
+      "identity": {
+        "bytes": 18061,
+        "LF": 142,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f9df738486b8f72de743088ce84c4953345f785a70c6083cdbcc58ceb8718bd1",
+        "git_blob": "0f9ebda480aa3676247599bc2e7dc0c6fab62d38"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-main.md",
+      "identity": {
+        "bytes": 24056,
+        "LF": 298,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d1d23cb2ae1e2c7e7c8d1115be3252e864d73061a01929f13080f409741f2b7c",
+        "git_blob": "59131b495e13740332ad012a0d41c23888a6fa89"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-review.md",
+      "identity": {
+        "bytes": 16442,
+        "LF": 136,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f9569f635a0ab22e06925b5dd027043b15bdac7df249b5eb70fbb4e048bf936f",
+        "git_blob": "35fe718ffd80c7afa54942631bad29dc63d19825"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-qsr-original-pool-response-route/candidate-freeze.json",
+      "identity": {
+        "bytes": 29438,
+        "LF": 723,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "701239da61f62792c7fac5063afd94c59cdf39ca6e3fe23a2b484ff63866e2cd",
+        "git_blob": "3186cef6cab5d7ea23c235a136ddf520037d9218"
+      },
+      "role": "Excluded CMU context authority; byte identity only",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-qsr-original-pool-response-route/old-source-locators.json",
+      "identity": {
+        "bytes": 36107,
+        "LF": 593,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "23f6eb123634ed8f8f61afdf892513e1a7a058cf36b857697cb39b6903648996",
+        "git_blob": "7162b70aec2a5ff9cded93ff5ccf346dbcf25f97"
+      },
+      "role": "Excluded CMU context authority; byte identity only",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "identity": {
+        "bytes": 21546,
+        "LF": 679,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "edaa10f4b23540192a1d6827608b1ae543a0442c735762e48fcb0b8ea6ddf32c",
+        "git_blob": "377d1f17d799ed7daea2db6449614bc9d71cb095"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/source-reading-coverage.json",
+      "identity": {
+        "bytes": 102345,
+        "LF": 1677,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8bddf1b9a605483d666829afcee787a27a9b25b10c763a0829ec6954f087ab97",
+        "git_blob": "9cc552fc24ddef7e3d0d3ddf19e32f82c3d66caf"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+      "identity": {
+        "bytes": 26387,
+        "LF": 350,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+        "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+      "identity": {
+        "bytes": 21413,
+        "LF": 211,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+        "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/GM-main.md",
+      "identity": {
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/GM-review.md",
+      "identity": {
+        "bytes": 18212,
+        "LF": 114,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-main.md",
+      "identity": {
+        "bytes": 18056,
+        "LF": 198,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+        "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-review.md",
+      "identity": {
+        "bytes": 18760,
+        "LF": 95,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+        "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SP-main.md",
+      "identity": {
+        "bytes": 19713,
+        "LF": 278,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+        "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SP-review.md",
+      "identity": {
+        "bytes": 31503,
+        "LF": 239,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960",
+        "git_blob": "fed141c144440dab2c29f080e5b66b1e5bd5b086"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-main.md",
+      "identity": {
+        "bytes": 38355,
+        "LF": 421,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+        "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-review.md",
+      "identity": {
+        "bytes": 41439,
+        "LF": 261,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+        "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/original-problem.md",
+      "identity": {
+        "bytes": 2519,
+        "LF": 18,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+        "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/complete-independent-review.md",
+      "identity": {
+        "bytes": 25601,
+        "LF": 200,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+        "git_blob": "8a35abad160599534f412b67961ba9d708d480d0"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/received-rpf/root-fusion-and-parity-measurable-irm-pool-response.md",
+      "identity": {
+        "bytes": 34247,
+        "LF": 294,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+        "git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review/review-freeze.json",
+      "identity": {
+        "bytes": 20634,
+        "LF": 636,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "787ac448776afc2f5b2e779edd7792481b82dccb86e0570ee657047b3b18cf32",
+        "git_blob": "1b79c56430d7e071d4f5e3ebe6fc7a102717e5ec"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/complete-independent-review.md",
+      "identity": {
+        "bytes": 21045,
+        "LF": 143,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d83baf8eb47b84f0b55789300fc81932d24a9726e02b97f387a904d7a090df12",
+        "git_blob": "787d8e0c1d2ba5ccbcb3b965f32ae34116c26381"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/received-wpv/whole-pool-response-and-colored-fk-variance.md",
+      "identity": {
+        "bytes": 31245,
+        "LF": 393,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+        "git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+      "identity": {
+        "bytes": 41638,
+        "LF": 949,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8208b91d158c6b4dfcda71a30256821c061101a550699de257f1f3962c44cc3d",
+        "git_blob": "dd631e60173a54d428b6d7d9404244fa7e6817e9"
+      },
+      "role": "Author-bound object; exact reading domain in object-reading-ledger.md",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/execution-and-contact.md",
+      "identity": {
+        "bytes": 4541,
+        "LF": 17,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "2d8207bd4143380d3a97bdd00cd3b63c5d0ac66b7105d5c57914a316c426ab0d",
+        "git_blob": "c9c8a40df7022ec6364c4754dd538edf2a722367"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/final-readback.md",
+      "identity": {
+        "bytes": 2448,
+        "LF": 11,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "09855b6c325d79c57acdb5e42f8fe142663b0bae3aaa0f4d1ae39acf8992d153",
+        "git_blob": "20fa4c8b3183d9491479f76d33fc962ca2832c93"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/locator-verification.json",
+      "identity": {
+        "bytes": 88789,
+        "LF": 2076,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8efa7d3cd243eee0df710f605c809b510e4c4ed3fbb3f21e359a908ee5630662",
+        "git_blob": "395dd67c3f695f3458b670f960121d6253844db4"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/old-mathematical-contracts.md",
+      "identity": {
+        "bytes": 22772,
+        "LF": 135,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3ad0a69ae21a12297070115898f6d505adb639a2f504321fea0526438b5eb295",
+        "git_blob": "65785cf936d362836a4b3eb45fa7321eaadbcfd1"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/old-source-locators.json",
+      "identity": {
+        "bytes": 30871,
+        "LF": 517,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "c756f5812baf6ef7e7778a6ac7cab92932f33ebf3be34df76c97b5a086b26920",
+        "git_blob": "a8a8b57ddf13484617cf8e5e60cb25a5b6d33830"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/opening-contact.md",
+      "identity": {
+        "bytes": 1700,
+        "LF": 9,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f9bb101de23f2a1de9b68bc0d86765afa09bc32798168699a8fa628e141d7b30",
+        "git_blob": "a1bcc69648c8abc8561ee0a009ec929886049188"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/personal-evidence-verification.json",
+      "identity": {
+        "bytes": 16491,
+        "LF": 401,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "160a7f5933ab65d03c75816309255b7730e1eb28eadb3258c312db9885ff3887",
+        "git_blob": "e94349b0962af3fa3bb1cc85c14be40842e9fe70"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/preparation-freeze.json",
+      "identity": {
+        "bytes": 40342,
+        "LF": 1120,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9c9628afc7f17296ee2d1c242cb96457f29418112249fa5cfd786ecc13b38e59",
+        "git_blob": "59c1dbd76883f34a23e2d8b25c227226bf248fe2"
+      },
+      "role": "Own independent pure-old preparation authority; exact reuse",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/preparation-note.md",
+      "identity": {
+        "bytes": 5842,
+        "LF": 35,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7fe08de2105f76374cd5b34f1c1eb1126d6f862769ed08d88891e71281e91e2b",
+        "git_blob": "5fa546d8b0b1a435336c974d750c6a1b87b43785"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/source-reading-and-roles.md",
+      "identity": {
+        "bytes": 10376,
+        "LF": 52,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "106e2148b2edc17e3b71372a3d4045d2b6282afe790885c7030823460007f1e3",
+        "git_blob": "6e417cc23dad86bb74b972c0bac78fcf649e2e5d"
+      },
+      "role": "Own direct frozen preparation reading evidence; precise earlier domains retained",
+      "residency": "external"
+    }
+  ],
+  "immutable_after_handoff": true,
+  "freeze_self_binding": "Excluded to avoid a circular digest; its exact identity is returned at sealing"
+}

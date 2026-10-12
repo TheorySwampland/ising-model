@@ -1,0 +1,18 @@
+{
+  "actor": "/root",
+  "scope": "BLC current complete review reception, own metadata only",
+  "failed_command": "uv run --no-project python oct11-root-continuation/blc-root-intake/verify_review_metadata.py",
+  "actual_result": {
+    "chunk_id": "7e3213",
+    "wall_time_seconds": 0.036868485,
+    "exit_code": 1,
+    "original_token_count": 168,
+    "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/blc-root-intake/verify_review_metadata.py\", line 73, in <module>\n    equal('all 52 candidate identity records match current freeze', normalized(verification['author_bound'], AUTHOR), normalized(rows(author), AUTHOR))\n                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/blc-root-intake/verify_review_metadata.py\", line 42, in normalized\n    path = Path(row['path'])\n                ~~~^^^^^^^^\nKeyError: 'path'\n"
+  },
+  "cause": "The own normalizer assumed every input binding row used path. The author freeze actually uses absolute_path; the delivered reviewer array and preparation use path.",
+  "output_file_created_by_failed_program": false,
+  "recovery": "Read the actual two binding schemas, preserve the first own helper, write a separate v2 with explicit path/absolute_path normalization and fully read it before another UV run. No received object changed; no mathematical defect or repair.",
+  "failed_UV_runs": 1,
+  "mathematical_programs": 0,
+  "received_helper_execution_import_source_adaptation": 0
+}

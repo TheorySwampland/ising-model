@@ -1,0 +1,45 @@
+{
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "kind": "RCE complete candidate reception after formal author handoff",
+  "first_clock_after_initial_new_body_read": "2026-10-12 15:21:04 UTC",
+  "clock_scope": "Clock observed after the first main/request/inventory read; not an instrumented exact first-open time.",
+  "pure_locator_full_read": {
+    "LF": 517,
+    "returns": [
+      "56e777",
+      "cc5f95",
+      "f71ea3"
+    ],
+    "before_root_new_main_read": true
+  },
+  "new_main_full_read": {
+    "LF": 301,
+    "returns": [
+      "3c8a87",
+      "ec499e"
+    ],
+    "ranges": [
+      [
+        1,
+        165
+      ],
+      [
+        166,
+        301
+      ]
+    ]
+  },
+  "author": "/root/main_frontier_audit",
+  "root_new_proof": 0,
+  "root_independent_votes": 0,
+  "RCE_independent_preparer_assigned": false,
+  "prior_candidates_in_independent_review": [
+    "FEP",
+    "CMU"
+  ],
+  "own_last_published_tree": "ec0a5af6c649135ca08309111357eac94fda750c",
+  "other_units_read_only": 13,
+  "old_backend_full_termination": "UNKNOWN",
+  "original_problem": "OPEN"
+}

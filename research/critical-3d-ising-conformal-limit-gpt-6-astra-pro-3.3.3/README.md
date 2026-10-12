@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## GEO 接续：原池根几何与响应定位
+
+完整接收三篇原证明、各自完整独审与实际处置，共十五个冻结包。小根、完整诱导路径根、低正局部回路密度根不能承载固定有界选择下的持续贡献；粗连通下界证书的消失不等于完整系数上界。大而回路丰富的原根仍须支付源权、选择及物理正响应；所有单位平等、原题OPEN。[报告](output/continuation-original-pool-root-geometry-and-response-localization-2026-10-12.md) · [完整包](input/original-pool-root-geometry-and-response-localization/index.md)。
+
 ## CMU 接续：固定走廊原矩与完整同池系数
 
 完整接收280 LF/27式、全部未编号论证、整篇独审及作者接受。IRM输入包络在原同走廊支付OPRM/GRC的实际矩假设，保持两原先验、真实整数/物理核与实际池；0≤j≤ξ无需固定逐点cap即可控制全池系数和固定似然/池截断。κ<1/2、固定D及各固定阶、实际m归一化保留。正响应/色场方差下界与原共形目标仍缺，0候选修补，原题OPEN。[报告](output/continuation-fixed-corridor-moments-and-whole-pool-coefficient-2026-10-12.md) · [完整包](input/fixed-corridor-moments-and-whole-pool-coefficient/index.md)。

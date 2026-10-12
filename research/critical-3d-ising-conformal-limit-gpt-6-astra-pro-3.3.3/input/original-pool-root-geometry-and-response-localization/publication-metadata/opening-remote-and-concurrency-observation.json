@@ -1,0 +1,68 @@
+{
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "observed_utc": "2026-10-12 20:23:02 UTC",
+  "reason": "Latest user continuation and natural-batch instruction; runtime context restarted while pending work remained.",
+  "collaboration_inventory": {
+    "only_agent": "/root",
+    "earlier_agents_visible": false,
+    "earlier_agents": [
+      "/root/main_frontier_audit",
+      "/root/selected_spin_route",
+      "/root/source_response_route"
+    ],
+    "scope": "Current inventory only, not proof of every prior backend stopping."
+  },
+  "process_probe": {
+    "cmd": "ps -eo pid,ppid,stat,lstart,args",
+    "exit_code": 1,
+    "output": "fatal library error, lookup self\n",
+    "conclusion": "No process-level shutdown inference."
+  },
+  "old_background_shutdown": "UNKNOWN",
+  "oct8_unconfirmed_continuation_credit": "None",
+  "local_read_only_inventory": {
+    "incomplete_BLC_author_response": [
+      "opening-and-contact.md",
+      "response_metadata.py",
+      "reception-verification.json"
+    ],
+    "prior_positive_route": [
+      "opening-contact.md"
+    ],
+    "prior_P70_intake": "Partial source/Git captures and opening/own metadata only; no completed intake/freeze observed."
+  },
+  "prior_completed_work": {
+    "CMU_research": "bf5f6372efc682f9750bb1edd30637e33632f56f",
+    "CMU_receipt": "b5563638a48766eb24c75e49b4c4d7318aa44381",
+    "RCE_root_freeze_sha256": "66e97de335c9bb9241de1cef076d831070f789b1caeac00cbadfe969019774cd",
+    "BPT_root_freeze_sha256": "90e37296522beddb1678fb81f67abd35e09fb20a2ae458951d2c46694fb4248a",
+    "peer336_root_freeze_sha256": "8822c73f2839e84ceaa97eeca6e78cdda18a9308360047021f92aef4b96c5ce1",
+    "note": "Identities are received continuation anchors; map phase will authenticate direct bytes. Do not infer fresh proof rereading."
+  },
+  "remote_observation": {
+    "successful_read_only_GETs": 5,
+    "failed_GETs": 0,
+    "main": "8349ed84188ebcb93e17beaa57fd9a6627b8887b",
+    "root": "294ce8dc51f11f65de774cefe0f2068692727c0e",
+    "research": "d3522ec8350e97d92e76d25730452ebb630ee481",
+    "own": "a4bbea5ee5162f1001373e28775de890e8e39325",
+    "own_matches_prior_CMU_receipt": true,
+    "peer_new_commits": "Metadata only; new peer proofs not adopted from commit messages."
+  },
+  "plugin": {
+    "access": "successful and consistent",
+    "cache_reset": false,
+    "reason": "No observed access failure or state inconsistency."
+  },
+  "current_roles": {
+    "blc_adoption_recovery": "New actor; continuation acceptance, not original-author response; no inherited reads or votes.",
+    "positive_response_recovery": "New actor; new positive physical response attempt.",
+    "p70_source_recovery": "New actor; complete own fixed P70 source reading in new directory."
+  },
+  "publication_plan": "RCE+BPT+BLC natural geometry batch; replace pending original BLC author response with honestly attributed new continuation acceptance, preserve incomplete originals unchanged. No acceptance outcome preclaimed.",
+  "original_problem": "OPEN",
+  "mathematical_programs": 0,
+  "received_helper_execution_import_source_adaptation": 0,
+  "new_independent_votes": 0
+}

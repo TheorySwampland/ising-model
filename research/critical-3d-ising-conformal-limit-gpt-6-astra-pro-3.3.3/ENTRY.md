@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**GEO 原池根几何与响应定位接续（2026-10-12）**：[报告](output/continuation-original-pool-root-geometry-and-response-localization-2026-10-12.md) · [完整包](input/original-pool-root-geometry-and-response-localization/index.md)。RCE小根/粗指数证书界、BPT桥条件化与完整路径根尾、BLC局部正回路丰度及低丰度原贡献衰减。三篇各有完整独审；RCE/BPT原作者接受，BLC明确为续接接受且保留未完成旧回应。真实正响应与原题仍OPEN。
+
 **CMU 固定走廊原矩与完整同池系数接续（2026-10-12）**：[报告](output/continuation-fixed-corridor-moments-and-whole-pool-coefficient-2026-10-12.md) · [完整包](input/fixed-corridor-moments-and-whole-pool-coefficient/index.md)。在同一固定 IRM 走廊支付任意固定有限阶根/池矩和二阶以下原似然矩；实际0≤j≤ξ的全池系数获得κ<1/2的色场方差/Binder缺陷上界与统一截断。给定塌缩家族的正质量与正响应分开，仍无正响应下界。整篇非作者PASS、作者接受、0候选修补；原题OPEN。
 
 **FEP 最近邻强制性与原物理源投影接续（2026-10-12）**：[报告](output/continuation-finite-energy-coercivity-and-physical-source-projection-2026-10-12.md) · [完整包](input/finite-energy-coercivity-and-physical-source-projection/index.md)。原最近邻模型支付确定有限能量方差与币噪声常数；同一原联合律给出物理投影、源均值和 TV 比较，受限共同 q 选择保留真实归一化。正热比、一般选择成本及原终端高斯捕获仍缺。整篇非作者 PASS、作者接受、0候选修补；原题 OPEN。

@@ -1,0 +1,140 @@
+{
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "packet": "bpt",
+  "frozen_utc": "2026-10-12T18:02:37.007056+00:00",
+  "kind": "Immutable root reception; no new proof, repair or independent vote",
+  "bound_count": 10,
+  "resident_bound_count": 9,
+  "external_bound_count": 1,
+  "resident_files_including_freeze": 10,
+  "bound_objects": [
+    {
+      "path": "acceptance-reception.md",
+      "kind": "resident",
+      "identity": {
+        "bytes": 6178,
+        "LF": 33,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "e5c670455a86497a46c8c9cb29a41ed5d402f32a2a3312033439b39540be00ea",
+        "git_blob": "c301f189b3fe635ddfd93979f3457fe8359576dd"
+      }
+    },
+    {
+      "path": "acceptance-verification.json",
+      "kind": "resident",
+      "identity": {
+        "bytes": 13943,
+        "LF": 413,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "757e41b5737895cf989b0b5bb563e912265e1cc92fc4e436e23f3944f0d96556",
+        "git_blob": "2c9969fc5435471c7da4dd9b148955a669302776"
+      }
+    },
+    {
+      "path": "candidate-and-preparation-reception.md",
+      "kind": "resident",
+      "identity": {
+        "bytes": 4530,
+        "LF": 23,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5a660b523699b1660f9fcc3d60497bb040737e07e7b030dd9821d909c262124b",
+        "git_blob": "35400aab006e513a627fcf6fa0863504138a3e49"
+      }
+    },
+    {
+      "path": "direct-reception-verification.json",
+      "kind": "resident",
+      "identity": {
+        "bytes": 54436,
+        "LF": 1836,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "78bc60fbc7ed7dfafdb4df1df2ef74f839215dbfa7cec07f7e26af0abcc28f41",
+        "git_blob": "854834b2e3ffe0eb232348987af67ac6ebd4ad90"
+      }
+    },
+    {
+      "path": "review-reception-verification.json",
+      "kind": "resident",
+      "identity": {
+        "bytes": 63515,
+        "LF": 2268,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "509b4820817d585d45405dd7964e2876c400a1bc21a2635bf50c00c235c48671",
+        "git_blob": "97d8c73c2b2ed60d5b2ca9f5ccc3c5c58a0fa330"
+      }
+    },
+    {
+      "path": "review-reception.md",
+      "kind": "resident",
+      "identity": {
+        "bytes": 5633,
+        "LF": 36,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1af61853e0bb0d8089f8b3b89618917f6f65757cbbfe823cbb21608bd1e4603f",
+        "git_blob": "8a59b4824769b53663618b4564edeafbd8163f05"
+      }
+    },
+    {
+      "path": "verify_acceptance_metadata.py",
+      "kind": "resident",
+      "identity": {
+        "bytes": 4053,
+        "LF": 74,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "b6b5496c749835eca3551ed03ed93f5ecb51ff3bd018639aad79a7df69ad67f5",
+        "git_blob": "676b095e3f07fb10431c9b1d467d0b69f7105f64"
+      }
+    },
+    {
+      "path": "verify_direct_metadata.py",
+      "kind": "resident",
+      "identity": {
+        "bytes": 6946,
+        "LF": 128,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "95d2861eab4651faf5d11317641cb9e0fc47c9fbbd0c81a5575406b18f55b79e",
+        "git_blob": "3c34b2bb11885e709ae25f5966f9dbb599e514c9"
+      }
+    },
+    {
+      "path": "verify_review_metadata.py",
+      "kind": "resident",
+      "identity": {
+        "bytes": 6784,
+        "LF": 120,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8fac7ae487bf9ff52ce7b2d150b64edb6093ef8a45f4f65ff0df3289a91beb3a",
+        "git_blob": "24353b0499f898a9abc596c22f8888ba4f263f07"
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/root-reception-tools/freeze_packet.py",
+      "kind": "external root-owned sealing helper",
+      "identity": {
+        "bytes": 3646,
+        "LF": 68,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ebe18f9081661fceead3b4a40ab33ff03032d278e60ceffb668baceead1e6607",
+        "git_blob": "07cc5000131af265fbd85d5247ca3ced169e837c"
+      }
+    }
+  ],
+  "operative_verification": "acceptance-verification.json",
+  "reading_scope": "Actual body and structured-field readings, exclusions and incidents are specified in the immutable reception notes. Byte hashing does not enlarge those scopes.",
+  "mathematical_programs": 0,
+  "received_helper_execution_import_source_adaptation": 0,
+  "new_independent_votes": 0,
+  "original_problem": "OPEN",
+  "freeze_excludes_itself": true
+}

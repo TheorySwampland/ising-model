@@ -1,0 +1,171 @@
+{
+  "checked_utc": "2026-10-12T16:49:02.382016+00:00",
+  "actor": "/root/main_frontier_audit",
+  "checks": [
+    {
+      "check": "commit",
+      "actual": "a55f101d6bedfb2343391a50de0b8e6659af19f8",
+      "expected": "a55f101d6bedfb2343391a50de0b8e6659af19f8",
+      "result": "match"
+    },
+    {
+      "check": "commit/root",
+      "actual": "1a80219ad8786daa5f15a797b2fd1a272bb7e6a6",
+      "expected": "1a80219ad8786daa5f15a797b2fd1a272bb7e6a6",
+      "result": "match"
+    },
+    {
+      "check": "root/research",
+      "actual": "7173733db20cf905c651020a2b2d950e19f7853c",
+      "expected": "7173733db20cf905c651020a2b2d950e19f7853c",
+      "result": "match"
+    },
+    {
+      "check": "research/unit",
+      "actual": "2ad0bf06b1b29947bbf0b9aece279236c28d2432",
+      "expected": "2ad0bf06b1b29947bbf0b9aece279236c28d2432",
+      "result": "match"
+    },
+    {
+      "check": "unit/work",
+      "actual": "7664f242d57db3178501ed78f46501c84ea3f1f7",
+      "expected": "7664f242d57db3178501ed78f46501c84ea3f1f7",
+      "result": "match"
+    },
+    {
+      "check": "unit/msg",
+      "actual": "1a21f63bfad39b681f514ab9de17a1eea6fdc7cd",
+      "expected": "1a21f63bfad39b681f514ab9de17a1eea6fdc7cd",
+      "result": "match"
+    },
+    {
+      "check": "peer338-agents.md",
+      "actual_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "expected_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "result": "match"
+    },
+    {
+      "check": "peer338-entry.md",
+      "actual_blob": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+      "expected_blob": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+      "result": "match"
+    },
+    {
+      "check": "peer338-b36-main.md",
+      "actual_blob": "4e3f9737daefded8f2596191bc3c884f931dbda1",
+      "expected_blob": "4e3f9737daefded8f2596191bc3c884f931dbda1",
+      "result": "match"
+    },
+    {
+      "check": "peer338-b36-review.md",
+      "actual_blob": "f11717bb1fd0e488248a111ba080f7e5fec2729d",
+      "expected_blob": "f11717bb1fd0e488248a111ba080f7e5fec2729d",
+      "result": "match"
+    },
+    {
+      "check": "peer338-b36-formation.md",
+      "actual_blob": "08a94e54f16f85fe01aeec6b0a74dbf1e1f777c1",
+      "expected_blob": "08a94e54f16f85fe01aeec6b0a74dbf1e1f777c1",
+      "result": "match"
+    },
+    {
+      "check": "PPD-main",
+      "result": "exact supplied old SHA matched"
+    },
+    {
+      "check": "PPD-review",
+      "result": "exact supplied old SHA matched"
+    },
+    {
+      "check": "old direct member PPD-main",
+      "matching_rows": 1,
+      "result": "match; no nested paths opened"
+    },
+    {
+      "check": "old direct member PPD-review",
+      "matching_rows": 1,
+      "result": "match; no nested paths opened"
+    }
+  ],
+  "fixed_remote_GETs": 11,
+  "remote_failures": 0,
+  "remote_retries": 0,
+  "all_captured_markdown_leaves": [
+    {
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-agents.md",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "fixed_ref": "a55f101d6bedfb2343391a50de0b8e6659af19f8",
+      "repository_path": "AGENTS.md",
+      "actual_reading": "Complete returned body read this phase; matching fixed-tree byte identity independently verified.",
+      "role": "Published comparison context or governance. No mathematical premise of this phase is imported from peer338 B36; no new peer review vote or inherited ancestry."
+    },
+    {
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-entry.md",
+      "bytes": 5816,
+      "LF": 67,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "471b2d52640ec38dbb82e64e6c6eefd8a5f4031ec5de36b70b9b58c6d0868b0e",
+      "git_blob": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+      "fixed_ref": "a55f101d6bedfb2343391a50de0b8e6659af19f8",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/ENTRY.md",
+      "actual_reading": "Complete returned body read this phase; matching fixed-tree byte identity independently verified.",
+      "role": "Published comparison context or governance. No mathematical premise of this phase is imported from peer338 B36; no new peer review vote or inherited ancestry."
+    },
+    {
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-main.md",
+      "bytes": 19878,
+      "LF": 524,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "8ad5e422c3b26ab569fe1607146048402f78a76acc0cd3fd968a837329393389",
+      "git_blob": "4e3f9737daefded8f2596191bc3c884f931dbda1",
+      "fixed_ref": "a55f101d6bedfb2343391a50de0b8e6659af19f8",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md",
+      "actual_reading": "Complete returned body read this phase; matching fixed-tree byte identity independently verified.",
+      "role": "Published comparison context or governance. No mathematical premise of this phase is imported from peer338 B36; no new peer review vote or inherited ancestry."
+    },
+    {
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-review.md",
+      "bytes": 14153,
+      "LF": 274,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "21ccd85e85029203ea8395d502d4f7092f6326d3d3a7110eadaca5967afa12e8",
+      "git_blob": "f11717bb1fd0e488248a111ba080f7e5fec2729d",
+      "fixed_ref": "a55f101d6bedfb2343391a50de0b8e6659af19f8",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md",
+      "actual_reading": "Complete returned body read this phase; matching fixed-tree byte identity independently verified.",
+      "role": "Published comparison context or governance. No mathematical premise of this phase is imported from peer338 B36; no new peer review vote or inherited ancestry."
+    },
+    {
+      "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-formation.md",
+      "bytes": 16568,
+      "LF": 290,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "d105ae24d112471843ccf0b2bccdf58793e7162516d285a63b8da04cf7f34dcf",
+      "git_blob": "08a94e54f16f85fe01aeec6b0a74dbf1e1f777c1",
+      "fixed_ref": "a55f101d6bedfb2343391a50de0b8e6659af19f8",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-parity-cluster-matching-batch-36.md",
+      "actual_reading": "Complete returned body read this phase; matching fixed-tree byte identity independently verified.",
+      "role": "Published comparison context or governance. No mathematical premise of this phase is imported from peer338 B36; no new peer review vote or inherited ancestry."
+    }
+  ],
+  "source_addendum_identity": {
+    "absolute_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/old-source-locator-addendum.json",
+    "bytes": 6678,
+    "LF": 103,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "2aa9155f6db6a9d1e7182f9ba36b594a05f72bcd3a2bb626c7c53ce93533f32f",
+    "git_blob": "2e0e1843a63f102eabfdef0bc43036546b886d3b"
+  },
+  "differences": [],
+  "limits": "Metadata-only checks. No mathematical or received-helper execution; no transitive peer-source verification; the API JSON captures merely have a local final LF."
+}

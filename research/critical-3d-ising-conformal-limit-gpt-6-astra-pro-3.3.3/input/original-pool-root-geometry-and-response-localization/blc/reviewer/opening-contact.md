@@ -1,0 +1,11 @@
+# BLC-v1 complete independent review: opening contact
+
+Actor: /root/selected_spin_route, Ising 3.3.3. The opening cell returned clock2026-10-12 17:16:58 UTC and confirmed blc-review ABSENT (`14a00f`). This record precedes the first BLC candidate-body or candidate-inventory opening. No model read between parallel tool calls is asserted.
+
+Root formally handed the entire author directory post-bpt-branching-response-route after receiving my frozen pure-old preparation. My preparation freeze is SHA256 e8e706871a68b35c4d23d8971055bdc56ab88a497bc55f1e437cb5af34924f21,17:09:24.351300 UTC,50 bindings/9 files, and is immutable. BLC's author freeze occurred slightly earlier,17:09:16.853142 UTC; my first proof contact occurs only now, after my own preparation and the formal handoff. The earlier author freeze is not a claimed earlier exposure to me.
+
+The handed main is local-plaquette-abundance-and-the-original-pool-response.md,30,241 B/377 LF,SHA256 db063f9ce5fbc0d0134ffdde37240fef8272bc5f993780e86fa416a17f5f48e8,blob a476f31b810a9d63135a394999a44a6fc8c5e32b. Handed candidate-freeze.json is25,349 B/613 LF,SHA256 ed09cfcc87983b1cc5635f3d162dbfd817b748b8d2e2fcc263a3047d9a007daa,blob4e9f45ff8ed81fbd8fcce871587feaddb29d972d,52 bindings/30 resident files including freeze. Main_frontier is the new proof author. Root supplied coordination and exact whole-package handoff, not a new proof, repair or review vote. Root's intake counts and recovered incidents are not mine.
+
+I am a nonauthor of BLC, while retaining my explicitly disclosed old BCR/SSG/MPC/PPD authorships and my distinct earlier RCE review. BPT remains the handed earlier author background. No conclusion is preselected. Every BLC formula, unnumbered argument, request, actual source scope and limiting assertion is to be reviewed. Any defect will be recorded and returned without silently editing the candidate.
+
+Only this new review directory is writable. All old preparations, manuscripts, reviews, freezes, peer units and remote remain read-only. No received helper is executed/imported/sourced/adapted; no mathematical program is run. Any current Python must be my own document metadata, actually fully read before UV execution. Original problem: OPEN; root alone publishes remotely.

@@ -1,0 +1,48 @@
+{
+  "actor": "/root/main_frontier_audit",
+  "utc": "2026-10-12T15:54:18.354208+00:00",
+  "phase": "Author prefreeze text self-read; no externally supplied repair",
+  "incident": "Initial JavaScript string used incompletely escaped inline delimiters and several spacing/control sequences. Complete draft display exposed the issue before freezing.",
+  "full_draft_display_chunks": [
+    "a53a6d",
+    "8c5a2d"
+  ],
+  "paragraph_spans_inspected": "efedf1",
+  "inline_spans_repaired": 207,
+  "literal_repairs_and_notation_clarifications": [
+    {
+      "from": "p^{,b_D-d_D(a,b)}",
+      "to": "p^{b_D-d_D(a,b)}",
+      "occurrences": 1
+    },
+    {
+      "from": "\\mathcal C_D^{\\rm br}={a,b",
+      "to": "\\mathcal C_D^{\\rm br}=\\{a,b",
+      "occurrences": 1
+    },
+    {
+      "from": "\\(liminf L_{h,R}>0\\)",
+      "to": "\\(\\liminf L_{h,R}>0\\)",
+      "occurrences": 1
+    },
+    {
+      "from": ",quad ",
+      "to": ",\\quad ",
+      "occurrences": 2
+    },
+    {
+      "from": "Let \\(n_i(\\eta)\\) be the number",
+      "to": "Let \\(n_D(\\eta)\\) count the components of \\((D,O_\\eta)\\), including isolates. Let \\(n_i(\\eta)\\) be the number",
+      "occurrences": 1
+    },
+    {
+      "from": "Set \\(S_h(\\rho)=\\sum_{L=h}^{\\infty}(L+1)^2\\rho^L\\).",
+      "to": "For \\(0<\\rho<1\\), set \\(S_h(\\rho)=\\sum_{L=h}^{\\infty}(L+1)^2\\rho^L\\).",
+      "occurrences": 1
+    }
+  ],
+  "before_sha256": "7aa42eb6676e015be4baeb4a822fc9df8a79b28d0d2d9d53c717c8a14429c84c",
+  "after_sha256": "f39c9f008557c09f8a5996d660c22ded36f75915810ae3fae1ba69decbded689",
+  "mathematical_program": false,
+  "scope": "Text formatting, explicitly naming n_D, and the geometric-series domain; no source file or old frozen object changed. The corrected main still requires full readback."
+}

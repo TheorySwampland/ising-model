@@ -1,0 +1,117 @@
+{
+  "kind": "Post-publication observation for CMU receipt",
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "original_problem": "OPEN",
+  "research_commit": "bf5f6372efc682f9750bb1edd30637e33632f56f",
+  "research_full_readback": {
+    "files": 199,
+    "complete": true,
+    "range_requests": 0,
+    "completed_utc": "2026-10-12 17:34:10 UTC"
+  },
+  "receipt_commit": "b5563638a48766eb24c75e49b4c4d7318aa44381",
+  "receipt_commit_parent": "642607fbbe859fd6a0005ef652a55f56a6e8b486",
+  "receipt_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-corridor-moments-and-whole-pool-coefficient/root/publication-receipt.json",
+  "receipt_local_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/cmu-publication-finalization/publication-receipt.json",
+  "receipt_identity": {
+    "bytes": 121924,
+    "LF": 2315,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "3eb693af8ed669cac05ee80712e111998d7b21615e4253283d882d43e38feb7f",
+    "git_blob": "3a8d376f765078a4e4dc4176819d0de8154a6642"
+  },
+  "receipt_preupdate_fresh_ref": "642607fbbe859fd6a0005ef652a55f56a6e8b486",
+  "receipt_tree_verification": {
+    "checked_utc": "2026-10-12 17:40:07 UTC",
+    "checks": [
+      {
+        "scope": "root",
+        "base_sha": "e493d50f302aab30c2b60e0ab76cb0e181608f25",
+        "created_sha": "472c7f5628c1aadad8a693d720ef24d71a9a559d",
+        "unchanged_entries": 6,
+        "unchanged_equal": true
+      },
+      {
+        "scope": "research",
+        "base_sha": "9d3f84da1c5fd50d8c391a0cf2543ad78860a449",
+        "created_sha": "5f02cfe8bdbc1fde18fce2f7d720cd7b3fa17a73",
+        "unchanged_entries": 14,
+        "unchanged_equal": true
+      },
+      {
+        "scope": "own",
+        "base_sha": "2dc86f373926b03bcaa70fa9fd918ac1d3510061",
+        "created_sha": "a4bbea5ee5162f1001373e28775de890e8e39325",
+        "unchanged_entries": 6,
+        "unchanged_equal": true
+      },
+      {
+        "scope": "input",
+        "base_sha": "59726d9d23b89e4efac31d7c1a44224709ff8b79",
+        "created_sha": "60be4e09cea794928ac6226b3db1ae545705055a",
+        "unchanged_entries": 655,
+        "unchanged_equal": true
+      },
+      {
+        "scope": "package",
+        "base_sha": "45618c54094a5f173e35949bd9c18ac9bd894ee6",
+        "created_sha": "f6379675c5eb07a3cc18e4fa04bda3a2ec38e567",
+        "unchanged_entries": 9,
+        "unchanged_equal": true
+      },
+      {
+        "scope": "package-root",
+        "base_sha": "f4aeb15b1a1d89f96e36c17798397c4f905c2b4f",
+        "created_sha": "89ffb091c9b3daab4a862f5ceaeae40c10d3f293",
+        "unchanged_entries": 13,
+        "unchanged_equal": true
+      }
+    ],
+    "differences": 0,
+    "receipt_leaf_exact": true
+  },
+  "receipt_complete_fixed_ref_UTF8_readback": {
+    "equal": true,
+    "git_blob_equal": true,
+    "range_requests": 0,
+    "completed_utc": "2026-10-12 17:40:29 UTC"
+  },
+  "receipt_metadata_execution": {
+    "command": "uv run --no-project python oct11-root-continuation/cmu-publication-finalization/inspect_receipt_metadata.py",
+    "full_source_read_before_run": true,
+    "checks": "Staging identity, every exact 199 readback-row join, totals and payload tree flags",
+    "differences": 0,
+    "failed_UV_runs": 0
+  },
+  "receipt_body_transport_recovery": {
+    "failed_orchestration_assertions": 1,
+    "failed_UV_runs": 0,
+    "failed_GitHub_calls": 0,
+    "actual_discrepancy": "apply_patch retained one additional trailing LF after the JSON document. Exact full capture equals intended body plus one LF; every JSON field is identical. The actual file is unchanged and its independently computed bytes/SHA/blob are the publication identity.",
+    "actual_bytes": 121924,
+    "actual_git_blob": "3a8d376f765078a4e4dc4176819d0de8154a6642",
+    "mathematical_repairs": 0
+  },
+  "receipt_GitHub_operations": {
+    "new_blob": 1,
+    "new_tree": 1,
+    "new_commit": 1,
+    "nonforce_expected_parent_ref_update": 1,
+    "failed_GET_or_mutation_calls": 0,
+    "cache_reset": 0,
+    "scope": "Eight opening route GETs plus one fresh precreate ref GET, six created-tree route GETs, one final commit GET and one complete final receipt-body GET."
+  },
+  "receipt_actual_route_trees": {
+    "root": "472c7f5628c1aadad8a693d720ef24d71a9a559d",
+    "research": "5f02cfe8bdbc1fde18fce2f7d720cd7b3fa17a73",
+    "own": "a4bbea5ee5162f1001373e28775de890e8e39325",
+    "input": "60be4e09cea794928ac6226b3db1ae545705055a",
+    "package": "f6379675c5eb07a3cc18e4fa04bda3a2ec38e567",
+    "package-root": "89ffb091c9b3daab4a862f5ceaeae40c10d3f293"
+  },
+  "concurrency": "Peer337 batch022 at 642607fb immediately follows CMU's payload. The receipt's sole added leaf preserves all six routing-frame complements, including all13 peer units and shared paths. Old backend complete stop remains UNKNOWN.",
+  "limits": "The successful full remote readbacks verify exact publication bytes. They add no new research-source reading, proof, independent review vote, positive original response floor or solution of the original problem.",
+  "future_scope": "This observation is outside the already published receipt and every earlier frozen package. It can be included unchanged in a later natural batch."
+}

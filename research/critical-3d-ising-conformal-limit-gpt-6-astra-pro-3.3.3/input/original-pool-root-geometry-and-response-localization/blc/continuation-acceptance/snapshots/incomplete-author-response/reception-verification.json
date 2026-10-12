@@ -1,0 +1,1608 @@
+{
+  "kind": "BLC original-author current limited reception verification",
+  "actor": "/root/main_frontier_audit",
+  "checked_utc": "2026-10-12T18:05:31.032444+00:00",
+  "additional_review_votes": 0,
+  "review_freeze": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/review-freeze.json",
+    "identity": {
+      "bytes": 38726,
+      "LF": 1063,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "d651d458e140e627ba652aa26e41e22e6fb3d11998d19ecdb426c4a9eded27c5",
+      "git_blob": "ff2acfad474e25a65835d5ab431170aa72bf8a0d"
+    }
+  },
+  "candidate_freeze": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/candidate-freeze.json",
+    "identity": {
+      "bytes": 25349,
+      "LF": 613,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "ed09cfcc87983b1cc5635f3d162dbfd817b748b8d2e2fcc263a3047d9a007daa",
+      "git_blob": "4e9f45ff8ed81fbd8fcce871587feaddb29d972d"
+    }
+  },
+  "reviewer_preparation": {
+    "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/preparation-freeze.json",
+    "freeze_identity": {
+      "bytes": 30235,
+      "LF": 811,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "e8e706871a68b35c4d23d8971055bdc56ab88a497bc55f1e437cb5af34924f21",
+      "git_blob": "5fa047ae60fb61b63f7259daacf88a4654d14a85"
+    },
+    "source_record_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/source-and-personal-verification.json",
+    "source_record_identity": {
+      "bytes": 69758,
+      "LF": 1686,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "8dcb246c5ff1c439980952d50670b264fb165e97d46ff34780e5a1a14e19e257",
+      "git_blob": "731bde28988b6b889bea4647eaad86d6a2d6909c"
+    }
+  },
+  "direct_review_bindings": 85,
+  "review_resident_file_count": 10,
+  "direct_author_bindings": 52,
+  "author_resident_file_count": 30,
+  "source_connections": [
+    {
+      "id": "agents",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/agents.md",
+      "identity": {
+        "bytes": 817,
+        "LF": 30,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      "author_register_index_zero_based": 0,
+      "author_register_record_sha256": "475c6e3d0186187c57796ace424de0312cf6f93bf93939e6d29cae83f69f7431",
+      "reviewer_current_record_index_zero_based": 0,
+      "reviewer_current_record_sha256": "bccd0e6d77d5f84ade524b02a89e720ea91dd14ea6368bdbf16401373bdd04b8",
+      "reviewer_preparation_index_zero_based": 0,
+      "reviewer_preparation_record_sha256": "26c4cc907d641299f6b00c8cb58e0ed69afba84facc778925ff43e6ff5607856",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "original-problem",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/original-problem.md",
+      "identity": {
+        "bytes": 2519,
+        "LF": 18,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+        "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+      },
+      "author_register_index_zero_based": 1,
+      "author_register_record_sha256": "a82e1e081906b386075da6511e5cd5246bff7650d88f621acef82da664bbb2cb",
+      "reviewer_current_record_index_zero_based": 1,
+      "reviewer_current_record_sha256": "39d0ff04953149f534b2bd11c6ba31ad5579418f537861184517c3e340d0f4bb",
+      "reviewer_preparation_index_zero_based": 1,
+      "reviewer_preparation_record_sha256": "bf8775bf63a325701b8194b77f69a84a2389805f14c1b46a26b7f4a8ece1baf9",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "bcr-main",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-main.md",
+      "identity": {
+        "bytes": 32839,
+        "LF": 365,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a",
+        "git_blob": "0e24bf5a671649e37ac7e7d18f29f3251c197035"
+      },
+      "author_register_index_zero_based": 2,
+      "author_register_record_sha256": "8bfc66b3e293013cc866a2059a5e0190e6025fc6ba18c6b245ae0cf9f5492273",
+      "reviewer_current_record_index_zero_based": 2,
+      "reviewer_current_record_sha256": "bd934f1c568c382bb177e0bc762a6fecbe48e121748346bcf9b16f5df910186d",
+      "reviewer_preparation_index_zero_based": 2,
+      "reviewer_preparation_record_sha256": "96b3c0196ee5485fc81b0edf78ed21b6c961d00f90f0b75e1b732d08fb358554",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "bcr-review",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-review.md",
+      "identity": {
+        "bytes": 25259,
+        "LF": 161,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3bf40e5803018f40c8cdaa7e0c4a6118745fc82414dd7430875678d292fd510f",
+        "git_blob": "e516379876b2a71d5358a9f16118a023600bf822"
+      },
+      "author_register_index_zero_based": 3,
+      "author_register_record_sha256": "e62be24c428db2b5055f59d0ccddc9261521ce3b5c812933696457909e92cc8c",
+      "reviewer_current_record_index_zero_based": 3,
+      "reviewer_current_record_sha256": "4cbc57ac5b4df44977ae2caf9b34c522b1310ee718bf6971a5f4c3067d254419",
+      "reviewer_preparation_index_zero_based": 3,
+      "reviewer_preparation_record_sha256": "7aa7cf105fde3159924f4025801cec7b329ab76b2afae1c933eabf022d7fb7d4",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "rpc-main",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-main.md",
+      "identity": {
+        "bytes": 24056,
+        "LF": 298,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d1d23cb2ae1e2c7e7c8d1115be3252e864d73061a01929f13080f409741f2b7c",
+        "git_blob": "59131b495e13740332ad012a0d41c23888a6fa89"
+      },
+      "author_register_index_zero_based": 4,
+      "author_register_record_sha256": "1beb5729eb0bb6c8c2a9260f146d234736c593ec9d75493a704c56e232c9d3de",
+      "reviewer_current_record_index_zero_based": 4,
+      "reviewer_current_record_sha256": "e7e11d86fabcadecf9f673e79ec4ef0e43b1918d2576c7822aef09fcd6ee10d9",
+      "reviewer_preparation_index_zero_based": 4,
+      "reviewer_preparation_record_sha256": "b85efae8afbb94582387b1c5b6b7fc028efbf9308d1e66ce53a072f7819ac3f1",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "rpc-review",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-review.md",
+      "identity": {
+        "bytes": 16442,
+        "LF": 136,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f9569f635a0ab22e06925b5dd027043b15bdac7df249b5eb70fbb4e048bf936f",
+        "git_blob": "35fe718ffd80c7afa54942631bad29dc63d19825"
+      },
+      "author_register_index_zero_based": 5,
+      "author_register_record_sha256": "1c75c751d62061a7fe47dcfce8d074085ce6c9e37d98dc3e883a2949d786dc3c",
+      "reviewer_current_record_index_zero_based": 5,
+      "reviewer_current_record_sha256": "d5da243f02d512222e776d7547c56fe53b22343c3576a476323a19a06bd779f4",
+      "reviewer_preparation_index_zero_based": 5,
+      "reviewer_preparation_record_sha256": "0864d55e5b642500a38a34aea9be418eb87b85b9e791f18915900f45ecc5ee53",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "CFK-main",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+      "identity": {
+        "bytes": 26387,
+        "LF": 350,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+        "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+      },
+      "author_register_index_zero_based": 6,
+      "author_register_record_sha256": "db75176b96efb3a07637adc1e4c5e0e76a8d703983ae5c02030ebc48b7eb3b15",
+      "reviewer_current_record_index_zero_based": 6,
+      "reviewer_current_record_sha256": "a7fbe39ab077faba3f714a70139462d1c312ea74a3adc0a46833a687d7edbcd3",
+      "reviewer_preparation_index_zero_based": 6,
+      "reviewer_preparation_record_sha256": "c79c87cca7ea66419a3e68aa62507e9d34e96613e067df11b587a3a6a56bd8e5",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "CFK-review",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+      "identity": {
+        "bytes": 21413,
+        "LF": 211,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+        "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+      },
+      "author_register_index_zero_based": 7,
+      "author_register_record_sha256": "6f01e7d2c73dba67a348c45d895aec0deee4ba2dda7e6a2c1e3a8f78f19f7e1d",
+      "reviewer_current_record_index_zero_based": 7,
+      "reviewer_current_record_sha256": "64e910c45cd1cad8e45e3dcd2ca61e97cb95f79ced88f4ac09434ac85c2f269a",
+      "reviewer_preparation_index_zero_based": 7,
+      "reviewer_preparation_record_sha256": "dc7fcbc660afcb7015d143b4bb222757f3ff0d6f570a302da3a5e6fc580402fb",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "SSG-main",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-main.md",
+      "identity": {
+        "bytes": 38355,
+        "LF": 421,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+        "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+      },
+      "author_register_index_zero_based": 8,
+      "author_register_record_sha256": "27823ce466ac9947ab52868085ade58a147b6e2e685e74827f2f11d5ebee01fd",
+      "reviewer_current_record_index_zero_based": 8,
+      "reviewer_current_record_sha256": "907cbc9a8ad5e306a46e6262b5bf667774151352d0268fa041b0710d2956b0d1",
+      "reviewer_preparation_index_zero_based": 8,
+      "reviewer_preparation_record_sha256": "9a3d0ad6e86e897155d27acc06a9b2085fef2f55732249a427382d3d269b248e",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "SSG-review",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-review.md",
+      "identity": {
+        "bytes": 41439,
+        "LF": 261,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+        "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+      },
+      "author_register_index_zero_based": 9,
+      "author_register_record_sha256": "fb06f6ecada239b2b3c381b82512545470bc9dbf2318242176fb5cf268f8ff66",
+      "reviewer_current_record_index_zero_based": 9,
+      "reviewer_current_record_sha256": "3c988ff1221b0fe30531a20d2a017ec7434922061ac509ada05c02183ea09124",
+      "reviewer_preparation_index_zero_based": 9,
+      "reviewer_preparation_record_sha256": "a7ef3619d078ba2f881728f06756c1387d0a54be560dd5e7e9fe31d8fa322a80",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "MPC-main",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-main.md",
+      "identity": {
+        "bytes": 35224,
+        "LF": 390,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+        "git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706"
+      },
+      "author_register_index_zero_based": 10,
+      "author_register_record_sha256": "c7c82442c578205b6d640185b32ed09cbafdaae140017495cde6d2d1673cae3c",
+      "reviewer_current_record_index_zero_based": 10,
+      "reviewer_current_record_sha256": "2de51154081900492dc92dc5bc7cff1e4018c93e8f883c33221d507c859b9546",
+      "reviewer_preparation_index_zero_based": 10,
+      "reviewer_preparation_record_sha256": "446aa9e063527137cbbb7afba9ae4d782d571e0cad13e1547a657a0439c5b7ef",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "MPC-review",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-review.md",
+      "identity": {
+        "bytes": 31209,
+        "LF": 298,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+        "git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e"
+      },
+      "author_register_index_zero_based": 11,
+      "author_register_record_sha256": "406b0ec765305edd33cc7175ea4d0845bdae9cf47c83818b1bfbf626264f8244",
+      "reviewer_current_record_index_zero_based": 11,
+      "reviewer_current_record_sha256": "9d46febf4016f0b48aa98d3e139329fd5299b1809449e2ab3ef7c3c2e090beb6",
+      "reviewer_preparation_index_zero_based": 11,
+      "reviewer_preparation_record_sha256": "90bbab2b14aed7c566a005596eeeb531254ef9f383e280c896c747b7c8d0dbfb",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "SG-main",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/received-bound/17-original-susceptibility-bound.md",
+      "identity": {
+        "bytes": 9815,
+        "LF": 202,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8d2b8321f90f1905d38bf985f73ece95c7eceff0cd23596d1ff2683139648ecf",
+        "git_blob": "4e52753101323f8d104c95965d2e9829aebdff97"
+      },
+      "author_register_index_zero_based": 12,
+      "author_register_record_sha256": "51a95e910ac1dec9e4fbecfd914774e541fe308e11b8e3bc955ebe2a090c87c9",
+      "reviewer_current_record_index_zero_based": 12,
+      "reviewer_current_record_sha256": "35cda74206f70f189d6bff45455fe7ee5cb5fc530e65f99e7fe39ac37925234b",
+      "reviewer_preparation_index_zero_based": 12,
+      "reviewer_preparation_record_sha256": "e63808d9447855437013ee02173fd5ec2e49b510c9837ef199059c37ab6edbb6",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "SG-review",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/received-bound/18-peer332-review-susceptibility-growth-adoption.md",
+      "identity": {
+        "bytes": 8468,
+        "LF": 164,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+        "git_blob": "22771a99697143861cf82558d14db4f56ecc305f"
+      },
+      "author_register_index_zero_based": 13,
+      "author_register_record_sha256": "f1e724402d88ff076ef53461338ab6b378015affdf4e714e6a76c43f025ce1c2",
+      "reviewer_current_record_index_zero_based": 13,
+      "reviewer_current_record_sha256": "76acf9415e5f6ffc901b1969d7c1ddf3ad54a29ea596c6212575df369a696d44",
+      "reviewer_preparation_index_zero_based": 13,
+      "reviewer_preparation_record_sha256": "35701ea33934f6dce6751e026be1708f6fd42de9497d5d874c92f344eb62ea21",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "BPT-main-context",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-rce-parity-connectivity-response-route/bridge-conditioning-and-exponential-tails-of-original-path-roots.md",
+      "identity": {
+        "bytes": 33592,
+        "LF": 333,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "28d02076cbe0e32aaccfeef87c8d0be01bc3703fa4bc21dc804597b68b695b75",
+        "git_blob": "f762c1580d06b9cf142fcd816e79ae3a511f2123"
+      },
+      "author_register_index_zero_based": 14,
+      "author_register_record_sha256": "4da12ce59db0a703647395232b55192961cdd2825e6fafe29ec1afc9814f5f07",
+      "reviewer_current_record_index_zero_based": 14,
+      "reviewer_current_record_sha256": "c64c45b4ccd5e2fd65307762784e5ba6ba80db92bd92fe8de23c6880baea30c3",
+      "reviewer_preparation_index_zero_based": 14,
+      "reviewer_preparation_record_sha256": "1ad7f0afd9ea6eb66807af4599293091d8a3564613f9692cb8b5094487fdb030",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "RCE-main-context",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/root-cardinality-and-exponential-fee-response-obstructions.md",
+      "identity": {
+        "bytes": 25988,
+        "LF": 301,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "62cce17b104853339b9d007e6c985bf3ecfe6cdbfd029bfe4a78f84fd34bbd15",
+        "git_blob": "360d311f99c93e1edf8239ca187cccfab47c63e7"
+      },
+      "author_register_index_zero_based": 15,
+      "author_register_record_sha256": "3b27c6637b125fff1937dc9600bf48044966c28c9f5bfc122a895fff3eefa25f",
+      "reviewer_current_record_index_zero_based": 15,
+      "reviewer_current_record_sha256": "05d5eb344f43710e91b5095297dc9520437d76ed9e74d70db72b1679197b40cf",
+      "reviewer_preparation_index_zero_based": 15,
+      "reviewer_preparation_record_sha256": "d4e994b8859de9fc29693092dbcd71685c968d5c23e278b1c9b5fd65c32e537b",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "PPD-main",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/PPD-main.md",
+      "identity": {
+        "bytes": 28613,
+        "LF": 296,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+        "git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72"
+      },
+      "author_register_index_zero_based": 16,
+      "author_register_record_sha256": "6869e2b019e99a38177626e0434589f843a277aaaee2319dc9e2c473df3a5edd",
+      "reviewer_current_record_index_zero_based": 16,
+      "reviewer_current_record_sha256": "351bd3b0710fa71dbb7603e2cec58adb00366ad3a155d16e757c5c9be2a7632f",
+      "reviewer_preparation_index_zero_based": 16,
+      "reviewer_preparation_record_sha256": "a3704892c21967d2eb76d43aa7dfc187ec92f75a3b76336c419ca2527f195175",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "PPD-review",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/received-PPD-review/complete-independent-review.md",
+      "identity": {
+        "bytes": 31709,
+        "LF": 197,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad",
+        "git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733"
+      },
+      "author_register_index_zero_based": 17,
+      "author_register_record_sha256": "73f39adf09bd3b17e1506e36a44ae57e4ec862d3c0e484b7911ac7fa2d1e3db9",
+      "reviewer_current_record_index_zero_based": 17,
+      "reviewer_current_record_sha256": "2e78be3e4c30b438dfe3738b8ced651067a1826dda46fed94cf0c05ba37b4709",
+      "reviewer_preparation_index_zero_based": 17,
+      "reviewer_preparation_record_sha256": "90992028933327cdb1e36402edd966370b13ef763eca60e6e753594776e53a37",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "peer338-b36-main",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-main.md",
+      "identity": {
+        "bytes": 19878,
+        "LF": 524,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8ad5e422c3b26ab569fe1607146048402f78a76acc0cd3fd968a837329393389",
+        "git_blob": "4e3f9737daefded8f2596191bc3c884f931dbda1"
+      },
+      "author_register_index_zero_based": 18,
+      "author_register_record_sha256": "02b89c7c6a12b7fa268c925062d59e00ae6563b57e31a55ec8a5103d202d6ceb",
+      "reviewer_current_record_index_zero_based": 18,
+      "reviewer_current_record_sha256": "4520abeb3e4c254cd209af7bfa04e1453206c053e18642f61bfd21845c796268",
+      "reviewer_preparation_index_zero_based": 18,
+      "reviewer_preparation_record_sha256": "9b6f1911a5da250e93d2d6a97cf22b7bccae0e062d5a2abefc53a8a30db2d404",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "peer338-b36-review",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-review.md",
+      "identity": {
+        "bytes": 14153,
+        "LF": 274,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "21ccd85e85029203ea8395d502d4f7092f6326d3d3a7110eadaca5967afa12e8",
+        "git_blob": "f11717bb1fd0e488248a111ba080f7e5fec2729d"
+      },
+      "author_register_index_zero_based": 19,
+      "author_register_record_sha256": "81e693e7b3618b30552a389e75d2dc3f7ade2b6ac8dad6c1bdbc76f5a8885309",
+      "reviewer_current_record_index_zero_based": 19,
+      "reviewer_current_record_sha256": "e618f6b78f0523a2830fc29b056eb0fae4b10ff60470c6439bfa4a5daf7f1464",
+      "reviewer_preparation_index_zero_based": 19,
+      "reviewer_preparation_record_sha256": "a1a81b59888a4f8fb346284ef805729985eef474cda313c1be9ee084689c6ebc",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    },
+    {
+      "id": "peer338-b36-formation",
+      "original_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-formation.md",
+      "identity": {
+        "bytes": 16568,
+        "LF": 290,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "d105ae24d112471843ccf0b2bccdf58793e7162516d285a63b8da04cf7f34dcf",
+        "git_blob": "08a94e54f16f85fe01aeec6b0a74dbf1e1f777c1"
+      },
+      "author_register_index_zero_based": 20,
+      "author_register_record_sha256": "19b00c7dc45fc15e7cf54534157861a7cca18b08d3b53a0c7d201f0b20c62846",
+      "reviewer_current_record_index_zero_based": 20,
+      "reviewer_current_record_sha256": "1d12b663e6bc71bfd03fd4fbca358950c4d19a6429546c050055e9a2d19f68e3",
+      "reviewer_preparation_index_zero_based": 20,
+      "reviewer_preparation_record_sha256": "ec992c42e173c3c8d6166808bf124c81f1b438b1e8febe863682256bd24dd5f6",
+      "direct_identity_equal": true,
+      "exact_prior_projection_equal": true,
+      "no_reading_or_vote_inheritance": true
+    }
+  ],
+  "captured_tree_links": [
+    {
+      "parent": "root",
+      "child": "research",
+      "matching_rows": [
+        {
+          "path": "research",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "7173733db20cf905c651020a2b2d950e19f7853c",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7173733db20cf905c651020a2b2d950e19f7853c"
+        }
+      ],
+      "child_tree_sha": "7173733db20cf905c651020a2b2d950e19f7853c"
+    },
+    {
+      "parent": "research",
+      "child": "unit",
+      "matching_rows": [
+        {
+          "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "2ad0bf06b1b29947bbf0b9aece279236c28d2432",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2ad0bf06b1b29947bbf0b9aece279236c28d2432"
+        }
+      ],
+      "child_tree_sha": "2ad0bf06b1b29947bbf0b9aece279236c28d2432"
+    },
+    {
+      "parent": "unit",
+      "child": "work",
+      "matching_rows": [
+        {
+          "path": "work",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "7664f242d57db3178501ed78f46501c84ea3f1f7",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7664f242d57db3178501ed78f46501c84ea3f1f7"
+        }
+      ],
+      "child_tree_sha": "7664f242d57db3178501ed78f46501c84ea3f1f7"
+    },
+    {
+      "parent": "unit",
+      "child": "msg",
+      "matching_rows": [
+        {
+          "path": "msg",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "1a21f63bfad39b681f514ab9de17a1eea6fdc7cd",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/1a21f63bfad39b681f514ab9de17a1eea6fdc7cd"
+        }
+      ],
+      "child_tree_sha": "1a21f63bfad39b681f514ab9de17a1eea6fdc7cd"
+    }
+  ],
+  "checks": [
+    {
+      "label": "formal handoff or phase anchor /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/review-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "formal handoff or phase anchor /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/complete-independent-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "formal handoff or phase anchor /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/candidate-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "formal handoff or phase anchor /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/local-plaquette-abundance-and-the-original-pool-response.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "formal handoff or phase anchor /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/bpt-review-author-response/response-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "formal handoff or phase anchor /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rce-review-author-response/response-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/received-bound/17-original-susceptibility-bound.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/received-bound/18-peer332-review-susceptibility-growth-adoption.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/additional-source-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/analytic-formation-checkpoint.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/analytic-selfcheck.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/candidate-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/complete-independent-review-request.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/execution-and-failure-notes.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/final-readback.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/finalize-candidate-metadata.py",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/local-plaquette-abundance-and-the-original-pool-response.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/metadata-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/old-source-locator-addendum.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/old-source-locator-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/old-source-locators.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-agents.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-formation.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-entry.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-fixed-commit.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-msg-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-research-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-root-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-unit-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-work-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/retrieval-receipts.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/phase-opening.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/prepare-old-source-locator.py",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/source-reading-and-contributions.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/source-reading-register.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/verify-source-context.py",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/candidate-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/root-cardinality-and-exponential-fee-response-obstructions.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/agents.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-rce-parity-connectivity-response-route/bridge-conditioning-and-exponential-tails-of-original-path-roots.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-rce-parity-connectivity-response-route/candidate-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/received-PPD-review/complete-independent-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/PPD-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/original-problem.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/candidate-and-source-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/candidate-object-reading-map.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/complete-independent-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/execution-and-contact.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/final-readback.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/formula-body-request-coverage.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/opening-contact.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/review_metadata.py",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/blc-review/source-reading-and-scope.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/execution-and-contact.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/final-readback.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/old-mathematical-contracts.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/opening-contact.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/preparation-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/preparation-note.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/preparation_metadata.py",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/source-and-personal-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/branching-review-preparation/source-reading-and-roles.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/mpc-review-author-acceptance/acceptance-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/mpc-review-author-acceptance/actual-readback-and-integrity.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/mpc-review-author-acceptance/selected-author-acceptance.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-four-component-pool/ppd-author-readback.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-four-component-pool/ppd-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-terminal-natural-observation/mpc-author-readback-record.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-terminal-natural-observation/mpc-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/ppd-review-author-acceptance/acceptance-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/ppd-review-author-acceptance/selected-author-acceptance.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/preparation-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review-preparation/source-reading-and-roles.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/candidate-and-source-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/review-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current review binding /workspace/scratch/028fc82c1e64/oct11-selected-spin-route/rce-review/source-reading-and-scope.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "exact review fileset",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "85 review bindings and 10 files",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/additional-source-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/analytic-formation-checkpoint.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/analytic-selfcheck.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/complete-independent-review-request.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/execution-and-failure-notes.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/final-readback.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/finalize-candidate-metadata.py",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/local-plaquette-abundance-and-the-original-pool-response.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/metadata-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/old-source-locator-addendum.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/old-source-locator-verification.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/old-source-locators.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-agents.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-formation.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-b36-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-entry.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-fixed-commit.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-msg-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-research-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-root-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-unit-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/peer338-work-tree.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/peer338-context/retrieval-receipts.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/phase-opening.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/prepare-old-source-locator.py",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/source-reading-and-contributions.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/source-reading-register.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-bpt-branching-response-route/verify-source-context.py",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/received-bound/17-original-susceptibility-bound.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/received-bound/18-peer332-review-susceptibility-growth-adoption.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/candidate-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-cmu-positive-pool-response-route/root-cardinality-and-exponential-fee-response-obstructions.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/intake-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/agents.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/bcr-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-lts-peer-response-intake/sources/rpc-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-rce-parity-connectivity-response-route/bridge-conditioning-and-exponential-tails-of-original-path-roots.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-rce-parity-connectivity-response-route/candidate-freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/freeze.json",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/received-PPD-review/complete-independent-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/PPD-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-main.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/SSG-review.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "current author binding /workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/rpf-review-preparation/sources/original-problem.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "exact author fileset",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "52 author bindings and 30 files",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "reviewer's author projection is exact",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "reviewer's preparation projection is exact",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "reviewer's candidate identity",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "reviewer's preparation identity",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "all three source ID sets",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "21 exact source records",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity agents",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection agents",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity original-problem",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection original-problem",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity bcr-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection bcr-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity bcr-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection bcr-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity rpc-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection rpc-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity rpc-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection rpc-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity CFK-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection CFK-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity CFK-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection CFK-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity SSG-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection SSG-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity SSG-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection SSG-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity MPC-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection MPC-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity MPC-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection MPC-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity SG-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection SG-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity SG-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection SG-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity BPT-main-context",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection BPT-main-context",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity RCE-main-context",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection RCE-main-context",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity PPD-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection PPD-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity PPD-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection PPD-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity peer338-b36-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection peer338-b36-main",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity peer338-b36-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection peer338-b36-review",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source original/author/reviewer/preparation identity peer338-b36-formation",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "source exact prior semantic projection peer338-b36-formation",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured fixed commit",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured commit/root tree link",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured tree link root/research",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured tree link research/unit",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured tree link unit/work",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured tree link unit/msg",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured exact Markdown leaf AGENTS.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured exact Markdown leaf ENTRY.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured exact Markdown leaf parity-cluster-matching-response-batch-36.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured exact Markdown leaf review-parity-cluster-matching-batch-36.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "captured exact Markdown leaf formation-parity-cluster-matching-batch-36.md",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "five captured Markdown leaves",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "thirty exact main labels",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "thirty display coverage headings",
+      "equal": true,
+      "detail": null
+    },
+    {
+      "label": "ten original request groups",
+      "equal": true,
+      "detail": null
+    }
+  ],
+  "check_count": 210,
+  "differences": [],
+  "scope": "Direct received-review and author byte identities, exact projected source links, selected captured leaves and text labels only. No inherited reading, old recursive guards, received-helper execution or mathematical program."
+}
