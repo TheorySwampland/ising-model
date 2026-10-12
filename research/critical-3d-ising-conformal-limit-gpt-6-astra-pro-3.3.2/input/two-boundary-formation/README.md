@@ -1,0 +1,16 @@
+# Preserved TB boundary and later formation objects
+
+**Ising 3.3.2. Batch 116. 2026-10-12 UTC.** These original files are preserved byte for byte alongside the [TB manuscript](../../work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) and its [complete independent review and actual author reception](../../work/review-two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md). Their historical status statements remain unchanged.
+
+QP is the analytical three-boundary coefficient obstruction supplied by /root/inverse_loss_frontier during TB formation. Root recomputed its coefficient during formation, and the TB author read the complete note. The TB reviewer subsequently read the entire QP body and independently checked the induced cubic tree, conditional measure, negative unique pair coefficient, full-support argument and exact method-only scope. Those calculations are reconstructed in TB Section 2.3 and covered by its complete review. The example limits the nonnegative quadratic projection method; it leaves the tree's raw recursion valid. This archive does not assign a separate new whole-manuscript verdict to the historical QP note.
+
+DX is a subsequent, separate degree-two-attachment exploratory note by the TB formation author. It is preserved as an unreviewed record of the remaining route. It was not a premise of the frozen TB author-v1 and was not among the TB review's adopted results. This batch does not assert degree-two closure, a theta arbitrary-probe theorem, a series-parallel theorem, or the sign of DX's unclosed term. No new theorem verdict is attached to the archived note.
+
+Both historical notes state that their calculations were analytical. The canonical preparation did not run a mathematical program, enumeration, symbolic checker or test. Its whole-file reads and exact byte copies are provenance checks only. The wider research continuation includes the separately disclosed earlier six-site and WR explorations, whose outcomes provide no proof for TB or DX.
+
+| Exact object | UTF-8 bytes / LF | Git blob | SHA-256 |
+| --- | --- | --- | --- |
+| [QP: three-boundary-positive-quadratic-projection-obstruction.md](three-boundary-positive-quadratic-projection-obstruction.md) | 8,406 / 129 | 4504b9826cfa89181c10dd39dad4b5d553ed60c9 | 7eb31bfa1e5bbbba689895ceb2715b92fcc556263983cac71e82895b238865f1 |
+| [DX: degree-two-extension-cross-residue-formation.md](degree-two-extension-cross-residue-formation.md) | 6,685 / 108 | cb0991c087015543755b603d79640bfb37e9d79b | 74aacf55d4261d5c552842f25fea81e91347598730b83e2bc0c0734bccc3b9f5 |
+
+The exact historical CR author-v1 and earlier finite-five-site formation text are already paired with their identities in the [scalar full-hole formation archive](../scalar-full-hole-formation/README.md). TB's original intake citations to them record the actual proof objects used during formation, including the later CR Gaussian-example qualification. The scalar target's WR author-v4 identity is retained in TB and its review; its canonical [WR review record](../../work/review-weighted-root-deletion-kernel-obstructions.md) records that earlier adoption. No primary copyrighted PDF or peer source file is copied into this archive.

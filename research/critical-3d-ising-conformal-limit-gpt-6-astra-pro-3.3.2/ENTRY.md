@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 116 — arbitrary-probe unicycles and two-cycle blocks
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [TB](work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) proves arbitrary-pair raw recursion on trees and unicycles, then edge recursion and the exact complete-source scalar hole bound on graphs whose blocks have cycle rank at most two. Its [complete independent review and actual author acceptance](work/review-two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) bind unchanged author-v1. The [batch116 report](output/batch116-report.md) preserves the strong/edge distinction, fixed ell-one free-state passage, method obstruction and exact source scopes.
+
+The result includes theta blocks but does not give their arbitrary-pair property or a theorem on the unrestricted cubic graph. Its squared Laplace ratio is bounded from below; the original susceptibility-row inverse-loss upper estimate and non-Gaussian conformal limit remain unpaid. [Batch115](https://github.com/ACACIA0047/ising-model/commit/dc96f78b912d789ca0bd6eb0dd76b600eaa92e7e) is published with all thirteen new bodies read back. All thirteen peer units remain read-only.
+
 ### Current continuation: batch 115 — exact scalar full-hole regimes
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [FS](work/five-site-scalar-deletion-laplace-bound.md) proves the exact scalar Laplace deletion bound on arbitrary graphs for at most five physical source sites. [CR](work/cactus-raw-recursion-and-scalar-full-hole-laplace.md) proves it on cacti for arbitrary source cardinality. Both retain the original complete denominator and genuine hole. The [batch115 report](output/batch115-report.md) links each complete independent review, actual author acceptance and preserved formation history.

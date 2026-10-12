@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 116 status — complete-source scalar comparison on two-cycle blocks
+
+**Original proposition: OPEN.** [TB](../work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) and its [complete independent report and actual author acceptance](../work/review-two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) are adopted. It proves arbitrary-probe raw recursion on every tree and unicycle, edge recursion on every graph whose blocks have cycle rank at most two, and the resulting exact scalar full-hole comparison for arbitrary nonnegative sources. The fixed ell-one free-state extension permits an arbitrary fixed infinite hole. See the [batch116 report](batch116-report.md).
+
+Theta blocks are included only at the edge-property level. The three-boundary negative projection coefficient limits that proof method and does not refute raw recursion on its tree. The preserved degree-two exploratory residue has no adopted sign. [Batch115](https://github.com/ACACIA0047/ising-model/commit/dc96f78b912d789ca0bd6eb0dd76b600eaa92e7e) is published with all thirteen new bodies exactly read back. The original small-loss upper control, inverse-loss upper estimate, Binder floor and full unique conformal-limit package remain unpaid. All thirteen peer units and shared files remain read-only.
+
 ## Batch 115 status — two exact scalar full-hole theorems adopted
 
 **Original proposition: OPEN.** [FS](../work/five-site-scalar-deletion-laplace-bound.md) and [CR](../work/cactus-raw-recursion-and-scalar-full-hole-laplace.md), each with its own complete independent review and actual author acceptance, pay the exact scalar deletion comparison under different explicit restrictions. FS: at most five physical source sites, arbitrary graphs and fixed-support free-state limits. CR: arbitrary source cardinality, cactus graphs and fixed ell-one free-state limits. See the [batch115 report](batch115-report.md) for proofs, preserved exploration, exact source scopes and open residue.

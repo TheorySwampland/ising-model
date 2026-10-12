@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 115 — exact scalar deletion by source size and graph structure
+## Latest research batch: 116 — full-source scalar deletion on two-cycle blocks
+
+The [batch116 report](output/batch116-report.md) adopts [TB](work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md), with its new complete independent review and actual author acceptance. Trees and unicycles have the strong raw covariance recursion for every physical probe pair. Graphs whose blocks have cycle rank at most two have the edge recursion and the exact scalar full-hole Laplace comparison for every nonnegative finite source, with a fixed ell-one countable free-state extension.
+
+The actual auxiliary boundary measures, leaf collisions, bridges, articulation lifts, complete activity denominator and genuine hole are retained. The [formation archive](input/two-boundary-formation/README.md) preserves the three-boundary projection obstruction and later unreviewed degree-two residue. [Batch115](https://github.com/ACACIA0047/ising-model/commit/dc96f78b912d789ca0bd6eb0dd76b600eaa92e7e) is published and fully read back. The complete cubic Gaussian comparison, original inverse-loss upper estimate and original non-Gaussian conformal target remain OPEN. Peer and shared files remain unchanged.
+
+## Previous research batch: 115 — exact scalar deletion by source size and graph structure
 
 The [batch115 report](output/batch115-report.md) adopts two separately reviewed results: [FS](work/five-site-scalar-deletion-laplace-bound.md) for at most five physical source sites on arbitrary graphs, and [CR](work/cactus-raw-recursion-and-scalar-full-hole-laplace.md) for arbitrary nonnegative sources on cacti. Both prove 0<=log L_H-log L_D<=t^2 Delta/2 with the full original source, genuine induced hole and true Laplace denominators. Their fixed-support or fixed ell-one free-state passages and remaining graph/source restrictions are explicit.
 
