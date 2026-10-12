@@ -1,0 +1,102 @@
+{
+  "manuscript_id": "ALB-author-v1",
+  "title": "Actual Gaussian magnitudes, observation leaves, and the retained replica denominator",
+  "author": "/root/advance_actual_average",
+  "prepared_utc": "2026-10-12 10:01:33 UTC",
+  "status": "Author candidate; independent complete nonauthor review required before adoption.",
+  "manuscript": {
+    "path": "/workspace/scratch/d781838df207/actual_average_research/actual-magnitude-leaf-bridge.md",
+    "bytes": 28662,
+    "lf": 493,
+    "sha256": "b4400e54db9bed08ecfa766231e6488c273d8264ae899311c7a035834e33d169",
+    "git_blob": "3f4efc6588e650fe86d9045d9a61c4f114cc09f0",
+    "final_actual_readback": "All 493 LF read from the final actual file in one untruncated tool output after the author's pre-freeze edits."
+  },
+  "mathematical_sources": [
+    {
+      "short_name": "RP",
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "bytes": 15924,
+      "lf": 267,
+      "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+      "git_blob": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a",
+      "actual_read_scope": "Earlier whole-file author reading; this ALB pass freshly read LF 1-175, containing the normalized partition/current definitions and RP1-RP5.",
+      "adopted_scope": "Original complete source-plus-vacuum root-component law; repeated physical source/root convention; RP1-RP3 tensor and positive original Gram identities; exact one-output inverse third power in RP4-RP5.",
+      "not_adopted": "No general actual relative upper is inferred from RP."
+    },
+    {
+      "short_name": "AC-author-v2",
+      "path": "/workspace/scratch/d781838df207/actual_average_research/actual-pair-score-contraction-v2.md",
+      "bytes": 21578,
+      "lf": 431,
+      "sha256": "4d0f85b02f5d723ef4ae915b8c8581fd2061c619daf3420f0f2aa3f46d450030",
+      "git_blob": "2f6aa32af5e703565a1f52d4289a52457f8b2341",
+      "actual_read_scope": "Earlier complete author/review-acceptance reading; this ALB pass freshly read LF 1-220.",
+      "adopted_scope": "AC1-AC6 definitions and the exact pair mass/normalized-law distinction; original physical observer convention. ALB does not invoke AC curvature, Poincare, or its resolvent estimate.",
+      "frozen_bytes": "Unchanged."
+    },
+    {
+      "short_name": "MT",
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/multilayer-fourth-tensor-transport.md",
+      "bytes": 15033,
+      "lf": 292,
+      "sha256": "4e492bacbab180f1de52b67533ce031530cca14e4f37f42333ddf28383c8c695",
+      "git_blob": "2578ae28c5e3e250e328d7aafb9c942dac0d03fa",
+      "actual_read_scope": "Earlier complete manuscript reading; this ALB pass freshly read LF 1-165.",
+      "role": "Context and a precise comparison of coupling scales only: MT4 uses t q_i in its bilayer instance. ALB36 gives generated couplings j_i no larger than this scale.",
+      "not_adopted": "No MT transport theorem is applied to the actual posterior, to its inverse partition factors, or by silently changing physical observer weights q_i to j_i/t. No fourth-tensor monotonicity under increasing j_i is asserted."
+    }
+  ],
+  "original_derivations_in_this_candidate": [
+    "ALB3-ALB8: finite Gaussian density factorization, magnitude independence from the entire physical spin configuration, conditional sign probabilities, and the exact zero-field observation-leaf graph.",
+    "ALB10-ALB14 and ALB17-ALB20: algebraic conversion of the same-output ratio, its pair normalizers, the pair-tilted amplitude density, and general posterior replica products.",
+    "ALB21-ALB25: independent even leaf multiplicities in each original current; physical current and original physical Gram projections exactly unchanged.",
+    "ALB26-ALB32: elementary shifted-Gaussian differentiation, scalar Bayes identity, and all-time inequalities p(v) <= 1-exp(-v) <= tanh(v) <= v, atanh p(v) <= v, and p(v)^2 <= p_2(v) <= min(p(v), 3 v^2).",
+    "ALB33-ALB39: the common-amplitude two-current occupancy law, deterministic two-copy numerator, exact annealed partition normalization, the original source/operator scale bound, and four-copy local factor."
+  ],
+  "external_sources": {
+    "newly_browsed_for_this_candidate": [],
+    "external_theorems_used_in_new_proofs": [],
+    "scope_note": "The new proofs use finite sums, Gaussian integration by parts proved in the text, elementary parity/current weight factorization, and elementary scalar inequalities. Earlier DSS/CJN browsing is not a premise of the new ALB proofs. No unreviewed neighboring-author draft or external erratum statement is used as a mathematical premise."
+  },
+  "computation": {
+    "mathematical_numerics": "None.",
+    "method": "Symbolic finite algebra and analytic proofs written in the manuscript.",
+    "file_operations": "apply_patch was used only for new or still-unfrozen ALB files; Python via uv run was used for byte counts, SHA256, Git blob identities, and actual readback.",
+    "pre_freeze_changes": [
+      "Made a_i=0 current multiplicity convention explicit.",
+      "Spelled out integration from positive epsilon followed by epsilon down to zero.",
+      "Distinguished independent unmasked leaf indicators from their physical-component-restricted leaf sets.",
+      "Wrote site functions p(v_1)p(v_2) in the two-spin normalizer example to avoid conflict with the fourth-moment function p_2(v).",
+      "Limited the MT association to coupling scales and explicitly retained physical observer weights."
+    ],
+    "numerical_diagnostics_from_other_manuscripts": "Not used as evidence or theorem premises."
+  },
+  "contributions": [
+    {
+      "contributor": "/root/advance_actual_average",
+      "role": "Sole mathematical derivation author and manuscript author."
+    },
+    {
+      "contributor": "/root",
+      "role": "Author-side direction: retain original actual sign law, all normalizers, original current Gram, zero-rate boundary, and all-time scalar conversion; requested explicit verification of tanh(v) >= 1-exp(-v). This is not an independent vote."
+    }
+  ],
+  "retained_boundaries": [
+    "The actual conditional sign law is 2^(-|I|) P, not an independent uniform sign law.",
+    "Actual r-copy posterior products keep P^(1-r), equivalently zeta^(1-r).",
+    "The original pair kernel keeps P_C^2 P_D^2 / P^3, its exterior factors, N_CD(a), and the total pair mass.",
+    "Under the normalized actual pair law, amplitudes have density proportional to N_CD(a) gamma_t; the gamma_t scalar bounds cannot be moved to that law without payment.",
+    "The original physical Q_k and Pi_0 are retained in the zero-field leaf lift; the latter is not a posterior component law.",
+    "Two lifted current copies use common amplitudes; their same-site joint occupancy is E tanh^4(a), not (E tanh^2(a))^2.",
+    "The deterministic bilayer describes the explicitly unnormalized two-copy numerator after its own normalization. Its partition factor may grow under independent replication and is not used as a volume-independent fee.",
+    "No general actual Gram mass bound, moving-Hessian payment, or original fourth-tensor uniform upper is claimed.",
+    "Earlier full fixed-R passage and original relative lower are neither withdrawn nor newly proved.",
+    "The original non-Gaussian conformal scaling-limit goal remains OPEN."
+  ],
+  "review_state": {
+    "independent_complete_reviews_at_freeze": 0,
+    "author_readback_is_not_review_vote": true,
+    "required_next_step": "Root to arrange complete independent nonauthor review of these exact frozen bytes and all ALB1-ALB39 and unnumbered assertions."
+  }
+}

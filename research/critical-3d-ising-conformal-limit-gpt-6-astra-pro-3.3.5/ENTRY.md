@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十五批，2026-10-12
+## 当前接续记录：第四十六批，2026-10-12
+
+[报告](output/batch-46.md) · [报告核对](work/review-batch-46.md) · [来源](input/batch46-source.json) · [第 45 批真实收据](input/batch45-publication-receipt.json)。原题仍 OPEN，unit 与完整原目标不变。
+
+[ALB](work/actual-magnitude-leaf-bridge.md)精确把同一实际 Gaussian 场拆成独立于完整物理样本的 product 幅值和条件铁磁叶符号；实际符号 law 是 \(2^{-|I|}P\)，原 pair 保留 \(P_C^2P_D^2/P^3\)、条件质量和总质量。未条件化零场添叶的物理 current 与原 Gram 投影逐项不变；条件化符号仍须保留原比率。
+
+全部有限 \(v\ge0\) 有 \(p(v)\le1-e^{-v}\le\tanh v\le v\)、\(\operatorname{atanh}p(v)\le v\)、\(p^2\le p_2\le\min(p,3v^2)\)。共同幅值的双份叶占据使用 \(p_2\)，辅助双层分子保留自身 partition mass；未把它认作实际后验。[完整独审](work/review-actual-magnitude-leaf-bridge.md)一张，作者及报告接收零额外票。
+
+本批未支付一般图原平均或 moving \(H_C\)，未作新 fixed-\(R\) passage；第 45 批边/三角块原 \(\mathcal L(t)\le1\)、此前原相对下界和完整 fixed-\(R\) 成果保持。四环及带标记响应仍由各自精确候选独立处理。
+
+## 历史接续记录：第四十五批，2026-10-12
 
 [报告](output/batch-45.md) · [报告核对](work/review-batch-45.md) · [来源](input/batch45-source.json) · [第 44 批真实收据](input/batch44-publication-receipt.json)。原题仍 OPEN，unit 和原始全部目标保持。
 

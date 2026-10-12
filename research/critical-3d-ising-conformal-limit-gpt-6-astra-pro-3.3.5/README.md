@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第四十六批：实际幅值—符号与原 current 添叶桥（2026-10-12）
+
+[报告](output/batch-46.md) · [报告核对](work/review-batch-46.md) · [来源](input/batch46-source.json) · [第 45 批收据](input/batch45-publication-receipt.json)。原题仍 OPEN。
+
+- [ALB](work/actual-magnitude-leaf-bridge.md)：原实际 Gaussian 幅值独立于完整物理样本；给定幅值的实际物理/符号联合律为零场铁磁添叶图。求和叶保持原物理先验及未条件化原 current/Gram 投影，条件化叶保留原 likelihood 比。
+- 全部有限 \(v\ge0\)，\(p(v)\le1-e^{-v}\le\tanh v\le v\)、\(\operatorname{atanh}p(v)\le v\)，且 \(p^2\le p_2\le\min(p,3v^2)\)。两份 lift 共用幅值，其同位置双占据为 \(p_2\)，不能独立化。
+- 实际 sign 权重 \(2^{-|I|}P\)、pair 的 \(P^{-3}\)、外域分子和 tilted 幅值质量均完整保留。辅助双层耦合 \(j_i\le tq_i\) 支付的是未归一化分子的耦合尺度，自身 partition mass 可能随重复体积增长。
+- [完整独审](work/review-actual-magnitude-leaf-bridge.md)与作者全文接收已闭合，只有一张新 ALB 票。一般原加权平均、moving tensor 与原题仍 OPEN；第 45 批及以前已付成果保持。
+
 ### 第四十五批：原三角块电流比较与实际 Gram 费用（2026-10-12）
 
 [报告](output/batch-45.md) · [报告核对](work/review-batch-45.md) · [来源](input/batch45-source.json) · [第 44 批收据](input/batch44-publication-receipt.json)。原题仍 OPEN。

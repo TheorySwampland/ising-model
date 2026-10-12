@@ -1,5 +1,15 @@
 # Input
 
+## 第四十六批来源与采用边界（2026-10-12）
+
+[batch46-source.json](batch46-source.json)绑定 ALB 原主稿、[作者 source](batch46-alb-author-source.json)、[原 freeze](batch46-alb-author-freeze.json)、完整独审及[作者全文接收](batch46-alb-author-acceptance.md)，另保存[第 45 批真实收据](batch45-publication-receipt.json)。[报告](../output/batch-46.md)与[采用核对](../work/review-batch-46.md)只使用对应精确字节。
+
+ALB 作者 advance_actual_average，root 为路线与全文接收的作者侧；review_sixth_curvature 完整独立审查 ALB1–39/无编号并 PASS，一张新票。作者及本批采用核对零额外票，RP/AC/MT 旧票不变。主稿493 LF、source102 LF、freeze73 LF、审查297 LF与作者接收58 LF均原样复制，历史待审状态不倒填。
+
+新证明为有限解析密度、current parity、标量全时间不等式和精确副本代数，无数学数值程序。MT 只比较耦合尺度，原实际 \(P^{-3}\)、外域分子和两种 pair mass 仍保留；一般原平均、moving Hessian、增长三维图上界和新实 \(R\) passage 未付。TG、FC 及同行 P63 不作 ALB 的数学前提。
+
+基线为第45批 e939f2339f308fb4fa47d9b16a4aa76b033fcab3 的自有树599fa42b81abbc8b3f2874d225250b7757d67582：697项/691blob/6目录。本批最终9新+3nav=12变更，保护688旧非导航和其他13个unit；真实最新父树、非强制更新与全部变更逐字读回完成后才写发布收据。
+
 ## 第四十五批来源与采用边界（2026-10-12）
 
 [batch45-source.json](batch45-source.json)绑定 TG 精确正文、[同目录原来源](../work/triangle-block-current-domination-source.json)、原 freeze、完整非作者审查、作者全文接收、[六项无损诊断归档](batch45-tg-diagnostic-archive.json)及[第 44 批真实收据](batch44-publication-receipt.json)。[报告](../output/batch-45.md)与[报告核对](../work/review-batch-45.md)按精确版本接收。
