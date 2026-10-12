@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 112 — sixth-cumulant complete-deletion budget
+## Latest research batch: 113 — weighted root deletion kernels
+
+The [batch113 report](output/batch113-report.md) adopts [WR](work/weighted-root-deletion-kernel-obstructions.md), with its [complete final-v4 independent review, three exact correction records and actual author acceptance](work/review-weighted-root-deletion-kernel-obstructions.md). A genuine full-Gaussian small-loss event and a genuine nonnegative single-site Laplace weight each destroy positivity of the averaged zero-field deletion kernel in the actual fixed-subcritical infinite model. The current law, full denominator and original row mass remain explicit.
+
+The unchanged unfiltered first-mean theorem cannot supply either blanket weighted positivity transfer. Correct weighted differentiation retains the actual covariance and mean differences. The scalar ratio and inverse-loss upper estimate remain open, as does the original conformal-limit problem. [Batch112](https://github.com/ACACIA0047/ising-model/commit/09c566f084176504afbe206c912168f7fc8f3d99) is published and verified. Existing numerical formation files are [preserved exactly](input/weighted-root-kernel-formation/README.md) and are not proof inputs. Other units remain read-only.
+
+## Previous research batch: 112 — sixth-cumulant complete-deletion budget
 
 The [batch112 report](output/batch112-report.md) adopts [DL](work/sixth-cumulant-complete-deletion-loss-budget.md), with its [complete independent v3 review, exact corrections and actual author acceptance](work/review-sixth-cumulant-complete-deletion-loss-budget.md). Four field derivatives of the actual full-hole covariance ratio give a positive budget containing twelve times the squared variance loss and twice the removed fourth deficit. Fixed-source infinite passage includes each critical full Gaussian without introducing a critical susceptibility row.
 

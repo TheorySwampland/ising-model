@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 113 status — event and Laplace weighting need separate control
+
+**Original proposition: OPEN.** [WR](../work/weighted-root-deletion-kernel-obstructions.md), its [complete independent v4 review and actual author acceptance](../work/review-weighted-root-deletion-kernel-obstructions.md), and the [batch113 report](batch113-report.md) are adopted. Both sign defects occur under the actual fixed-subcritical original current row: one at a complete-Gaussian small-loss event, one under a nonnegative single-site EFNR weight applied to the zero-field deletion kernel.
+
+Correct ratio differentiation, fixed-beta ell^1 passage, the full Gaussian and literal chi/lambda mass are retained. Neither counterexample refutes the unpaid positive-source scalar inequality, gives an inverse-loss upper estimate, or withdraws the unfiltered same-width first-mean bridge. [Batch112](https://github.com/ACACIA0047/ising-model/commit/09c566f084176504afbe206c912168f7fc8f3d99) is published and verified, with its sixth identity unchanged. Positive Binder amplitude, unique full scaling law and OS/Mobius/SCT remain open. All thirteen peers remain read-only.
+
 ## Batch 112 status — sixth response for the original complete loss
 
 **Original proposition: OPEN.** [DL](../work/sixth-cumulant-complete-deletion-loss-budget.md), its [complete independent v3 review and actual author acceptance](../work/review-sixth-cumulant-complete-deletion-loss-budget.md), and the [batch112 report](batch112-report.md) are adopted. The original fixed-pair identity is kappa_6=G E[12 Delta^2+2(K-K_hole)]. The same-profile contraction gives a joint O(delta^(3/2)) square/deficit budget; it is not the original susceptibility prior.

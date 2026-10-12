@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 113 — actual weighted-kernel obstructions
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [WR](work/weighted-root-deletion-kernel-obstructions.md), its [complete independent final-v4 review and actual author acceptance](work/review-weighted-root-deletion-kernel-obstructions.md), and the [batch113 report](output/batch113-report.md) give two exact infinite-lattice obstructions at every fixed 0<beta<beta_c. An actual complete-Gaussian small-loss event makes the root-row averaged zero-field deletion kernel indefinite. A true nonnegative single-site EFNR weight also makes that kernel indefinite.
+
+The complete current law, full hole and original mass chi/lambda remain. The correct derivative calculus keeps field-dependent covariances and mean-difference terms. The scalar positive-source ratio question and inverse-loss upper bound remain unpaid. [Batch112](https://github.com/ACACIA0047/ising-model/commit/09c566f084176504afbe206c912168f7fc8f3d99) is published and verified; its sixth budget and the earlier unfiltered same-width mean theorem remain unchanged. The [helper formation archive](input/weighted-root-kernel-formation/README.md) is historical evidence, not numerical proof. All peers remain read-only.
+
 ### Current continuation: batch 112 — exact sixth response and complete deletion-loss budget
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [DL](work/sixth-cumulant-complete-deletion-loss-budget.md), its [complete independent v3 review and actual author acceptance](work/review-sixth-cumulant-complete-deletion-loss-budget.md), and the [batch112 report](output/batch112-report.md) give kappa_6(a,b,X_f^4)=G(a,b)E[12 Delta_C^2+2(K-K_hole)] under the original pair-plus-vacuum law. The full hole, positive even counts and repeats remain; the fourth-order comparison is the self-contained SB input.
