@@ -2,6 +2,14 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 120 status — separate certificate and actual-response obstructions adopted
+
+**Original proposition: OPEN.** The [batch120 report](batch120-report.md) adopts the exact separately reviewed [RV](../work/dss-root-variance-certificate-finite-energy-floor.md) and [MO](../work/actual-localized-response-microscopic-obstruction.md) bodies. RV gives a finite-energy floor for one upper variance certificate; MO proves an actual unweighted-response integral lower bound of order sqrt(C_R)/lambda_R >= c sqrt(R), with the same obstruction for optimized layer cakes and fixed finite joint exclusions. The coefficient of MO's actual diagonal is 1/lambda_R. No inequality is reversed into divergence of J or a lower bound on the actual small-loss event.
+
+Root retained complete RV 270/407/110-LF and MO 360/330/104-LF main/report/acceptance readings; the earlier clipped MO acceptance was recovered in full. Root now also read the complete MO reception verification 39 LF, both source ledgers 100/239 LF, every new wrapper passage and reversible map, and all 311 LF of the combined report, with its clipped second-half display repeated completely. The additional complete GFR main/review 335/220 LF and VE main/review 397/253 LF include the corrected Fourier factor. These are receiving/adoption acts, without another independent vote or a new whole-primary AD/DSS audit. Identity checks preserve all seven raw report/reception/ledger objects and all mathematical displays under five RV and three MO status/link edits.
+
+The true root-touching inverse cost and singleton calculation retain their relative scope. A sufficiently strong joint cardinality/loss remainder, Binder floor, pure-power normalization, unique full-mesh non-Gaussian field and conformal/OS/Mobius package remain unpaid. [Batch119](https://github.com/ACACIA0047/ising-model/commit/3c981e22bf05d7edd743811f451065a16d0f712d) is published and fully read back; its actual peer-advanced parent remains preserved. All thirteen peers and shared files are retained.
+
 ## Batch 119 status — homogeneous and original-profile inverse estimates adopted
 
 **Original proposition: OPEN.** [HU](../work/homogeneous-deletion-loss-inverse-half-row.md) and [EG](../work/endpoint-confinement-and-original-inverse-loss-bound.md), each with its separate complete review and actual author acceptance, are adopted at the scope in the [batch119 report](batch119-report.md). HU's homogeneous loss is an absolutely summable kernel difference for each fixed finite hole and strictly subcritical coupling. Its inverse-half bound has constant 2/sqrt(pi), but applies to a larger loss than the original Gaussian one.

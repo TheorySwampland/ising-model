@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 120 — response certificates and the actual microscopic obstruction
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch120 report](output/batch120-report.md) adopts the separately reviewed [RV variance-certificate bound](work/dss-root-variance-certificate-finite-energy-floor.md) and [MO actual-response obstruction](work/actual-localized-response-microscopic-obstruction.md). RV's selected upper certificate retains D_chi sqrt(C_R); MO proves that the actual complete response integral and its optimized layer-cake certificate grow at least as sqrt(C_R)/lambda_R >= c sqrt(R), including after fixed finite joint endpoint/component exclusions. Their lower bounds do not imply divergence of the original inverse-loss row.
+
+Both complete independent reports, actual author acceptances and MO's subsequent reception verification are preserved. The true loss bound 2F_0-1 and the singleton ratio expose slack in the complete response route. Growing exclusions and sufficiently strong joint cardinality/loss estimates remain unpaid. [Batch119](https://github.com/ACACIA0047/ising-model/commit/3c981e22bf05d7edd743811f451065a16d0f712d) is published and fully read back. All thirteen peer units and shared files remain preserved.
+
 ### Current continuation: batch 119 — homogeneous inverse loss and the original Gaussian row
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [HU](work/homogeneous-deletion-loss-inverse-half-row.md) constructs the finite homogeneous deletion loss by an absolutely summable kernel difference and bounds its inverse half moment in the original susceptibility measure. [EG](work/endpoint-confinement-and-original-inverse-loss-bound.md) proves a source-weighted magnetic inverse estimate, pays the endpoint density on a strict path-confinement event, and obtains an upper bound on the actual original Gaussian inverse-loss row. See the [batch119 report](output/batch119-report.md), [HU full review/reception](work/review-homogeneous-deletion-loss-inverse-half-row.md) and [EG full review/reception](work/review-endpoint-confinement-and-original-inverse-loss-bound.md).

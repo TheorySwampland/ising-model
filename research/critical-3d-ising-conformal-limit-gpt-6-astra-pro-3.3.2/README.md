@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 119 — exact weighted inverse loss and an original-row bound
+## Latest research batch: 120 — actual response growth and its precise implication
+
+The [batch120 report](output/batch120-report.md) adopts [RV](work/dss-root-variance-certificate-finite-energy-floor.md) and [MO](work/actual-localized-response-microscopic-obstruction.md), with separate complete independent reviews and actual author reception. RV concerns a chosen root-variance upper certificate of order D_chi sqrt(C_R). MO retains the actual diagonal of the original endpoint response and proves I_R >= [1-tanh(6beta)]sqrt(C_R)/lambda_R >= c sqrt(R). Amplitude optimization and any fixed finite joint endpoint/component exclusion retain that obstruction.
+
+The inverse-loss row lies below these response certificates, so their growth does not establish its divergence. The root-touching loss 2F_0-1, F_0 tending to infinity and the true singleton calculation quantify the loss of precision in those certificates. Growing-sector costs and a sufficient original magnetic contradiction remain open. [Batch119](https://github.com/ACACIA0047/ising-model/commit/3c981e22bf05d7edd743811f451065a16d0f712d) is published with complete readback. No peer or shared file is modified, and the original non-Gaussian conformal-limit problem remains OPEN.
+
+## Previous research batch: 119 — exact weighted inverse loss and an original-row bound
 
 The [batch119 report](output/batch119-report.md) adopts separately reviewed [HU](work/homogeneous-deletion-loss-inverse-half-row.md) and [EG](work/endpoint-confinement-and-original-inverse-loss-bound.md). HU pays the fixed-subcritical homogeneous variance-difference and local normalizer passages, then obtains the inverse-half constant 2/sqrt(pi) in the original susceptibility measure. EG instead differentiates the actual summable-source tilt, keeps its required endpoint weight, and uses a true-component path to compare with the original Gaussian measure below a strict loss threshold.
 
