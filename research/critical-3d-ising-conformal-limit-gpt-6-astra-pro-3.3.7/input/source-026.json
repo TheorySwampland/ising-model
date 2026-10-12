@@ -1,0 +1,205 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "026",
+  "status": "OPEN original target; explicit analytic smooth-realization theorem fully reviewed and actually accepted; no publication inferred",
+  "original_target": "Original zero-field nearest-neighbor unit-coupling critical free Ising state on Z^3: one c>0 and Delta_sigma in (1/2,1), all positive real meshes, a common non-Gaussian S'(R^3) law and all real Schwartz mixed moments; full scalar OS/Euclidean/RP/regularity/symmetry/clustering, smooth separated Schwinger kernels, normalized Riesz S2, all finite-image Mobius including SCT.",
+  "baseline": {
+    "commit": "6fedc0d0a35c7ce9e99db1aecff4b1f8496df814",
+    "sole_parent": "c7becf63cafadb773ff4648c898e11fa6981ce06",
+    "commit_date": "2026-10-12T19:08:15Z",
+    "verification_clock": "2026-10-12 19:08:27 UTC",
+    "own_tree": "074540e1088b2084969cbd7c36e9157cedd14048",
+    "own_blob_count": 463,
+    "receipt": {
+      "path": "msg/publication-025.md",
+      "bytes": 5742,
+      "lf": 48,
+      "git_blob": "b7d8c7ce5b0aa76df4fc75122c5dfc4e8a6b45c5",
+      "sha256": "1e2858c17a9ebcb64c71a9b79533aa2b057ddfa2c1cdf23d8c7b6d9d3423270b",
+      "cr": 0,
+      "final_lf": true
+    }
+  },
+  "hypotheses": {
+    "analytic_single_source": "Fix nonzero f>=0 in C_c^infinity(H), H={u1>0}, reflection theta in its boundary, K=supp f compactly inside H, Delta in (1/2,1). No Ising H2, envelope E_Delta, Gaussian branch, rate or actual marked-law identification is assumed for the explicit heat-parameter construction.",
+    "analytic_intersection": "For the MCI general L2 lemma and independent smooth intersection, restrict to 1/2<Delta<3/4. The two heat parameters are explicitly independent by construction.",
+    "H2_actual_comparison": "Only when identifying the known actual intensities or passing actual source changes: original critical zero-field unit-nearest-neighbor free Ising state, one fixed c>0 and Delta, Phi_a(f)=c a^(3-Delta) sum f(ax) sigma_x, and all-real compact smooth covariance convergence to normalized Riesz Q(f,g). This is an unproved premise. Use the already established common actual two-sector range (1/2,3/4); the broader analytic plus formula is not a new broader actual limit theorem.",
+    "finite_actual_source_change": "Under the unchanged original physical folded geometry law B, complete components have squared source weights W_(a,f,C)^2 B(E_C^sigma)/z_(a,sigma,f). The fixed finite source has positive normalizer. For h>=0 smooth with fh nonzero, retain exact zero-weight conventions and the new global normalizer.",
+    "normalization": "q=(sigma-sigma_theta)/2 and r=(sigma+sigma_theta)/2 give z_±=one-half times integral ff (direct Riesz ± reflected Riesz). H2 absorbs c; the normalized k_± contain no extra c^2. Source scaling by a positive constant leaves these probability laws unchanged."
+  },
+  "frozen_inputs": [
+    {
+      "path": "work/marked-intensity-smooth-realization.md",
+      "bytes": 41993,
+      "lf": 487,
+      "git_blob": "b21abdbb7d4c9d5d2a195948ec70b415f767122e",
+      "sha256": "0174a2378778bdee4ce5d6b22404fb09911daab3718ce05650e958686ec0530d",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "work/review-marked-intensity-smooth-realization.md",
+      "bytes": 29122,
+      "lf": 185,
+      "git_blob": "15ed5e7e9fb038122ccfbf5d346cd24d9a182535",
+      "sha256": "378e80985fc1a38e798d364b55245df3f372395da304bdef215aec5d48b37c86",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "msg/marked-intensity-smooth-realization.md",
+      "bytes": 19723,
+      "lf": 197,
+      "git_blob": "2d73d82ac7c4ca1e62de69aedd016b08de475cc9",
+      "sha256": "ea53dda48ccfd78fda3e44b45335d2d1197027b48e519553dfcc845c4f6d037e",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "msg/publication-025.md",
+      "bytes": 5742,
+      "lf": 48,
+      "git_blob": "b7d8c7ce5b0aa76df4fc75122c5dfc4e8a6b45c5",
+      "sha256": "1e2858c17a9ebcb64c71a9b79533aa2b057ddfa2c1cdf23d8c7b6d9d3423270b",
+      "cr": 0,
+      "final_lf": true
+    }
+  ],
+  "pre_review_handoff": {
+    "path": "msg/marked-intensity-smooth-realization.md (exact first179 LF)",
+    "bytes": 16270,
+    "lf": 179,
+    "git_blob": "a7b9a8856bccb9766c1abc68ef041f2fa4d9d7cc",
+    "sha256": "03d21e6753f84dafb72fda3339c0e2dd17f45222d893ecd73a74bbc464cb7193",
+    "cr": 0,
+    "final_lf": true
+  },
+  "scientific_scope": [
+    "MISR1–5: define reflected Riesz kernels, show pointwise sign and strictly positive finite z_± with the complete original normalization.",
+    "MISR6–10: derive the full-space Gaussian convolution, exact half-space same-sign semigroup factor and Gamma integral; C_alpha=4^alpha*pi^(3/2)/Gamma(Delta), alpha=(3-2Delta)/2. These are direct analytic proofs, not a computer calculation.",
+    "MISR11–19: W_±(t,xi)=integral f p_(t/2)^± is finite and strictly positive at every latent point; Lambda_±=C_alpha t^(alpha-1) W_±^2 dt dxi/(2z_±) has total mass one on the whole latent space by Tonelli, with tails included. The normalized density g=f p_(t/2)^±/W is smooth, Borel as a measure-valued map, and positive exactly where f is.",
+    "Exact ordinary Borel moment measures E(nu⊗nu)=k_± du dv and E nu=m_± du follow from cancellation of W^2, the semigroup and Gamma identity. Equality allows arbitrary nonnegative Borel tests and extended nonnegative integrals; no factorial or deleted-diagonal convention is introduced.",
+    "MISR20–29: every sample has bounded smooth density and support K containing a ball; deterministic radial annuli give finite I_s for 0<s<3, infinite I_s for s>=3 including its logarithmic endpoint, and dim_H K=3. Sample bounds may depend on the latent parameter and are not averaged as a common finite bound.",
+    "The exact mean energy threshold for either probability is 3-2Delta, including divergence at equality, despite every sample having threshold 3. s=2 is an explicit sample-finite/mean-infinite witness throughout the analytic range.",
+    "MISR30–37: for explicitly independent latent signs in the strict common L2 range, tau=g_-g_+ du has finite strictly positive mass at every parameter pair. Its deterministic L1 mollifier approximation identifies the general MCI version almost surely for each fixed admissible kernel without a gradient moment assumption.",
+    "The unnormalized independent tau has first intensity m_-m_+ and ordinary second intensity k_-k_+, finite second mass moment and exact expected-energy threshold 3-4Delta including the logarithmic endpoint. Every sample still has support dimension3 and energy threshold3; s=1 is the common witness. tau/L is normalized pathwise only, with no inverse-mass expectation or inherited mean threshold.",
+    "MISR38–43: changing f to fh multiplies the latent source law by (z_f/z_fh) nu(h)^2 and pushes the measure through T_h nu=h nu/nu(h). Prove the same exact change for actual complete-component laws under their unchanged physical prior, retaining all weights, repeated marks and zero conventions.",
+    "For bounded continuous F, nu(h)^2 F(T_h nu), set to zero at nu(h)=0, is bounded continuous. H2 therefore passes the actual identity along any given base-source subsequence to fh on the same subsequence with no further extraction, in the quoted common two-sector range. The transformed full Borel pair intensity is exactly k_fh.",
+    "The explicit smooth family keeps full first/second intensities and this quadratic source coherence. Those data alone cannot force a smaller sample support dimension or sample divergence at the mean threshold."
+  ],
+  "nonclaims": [
+    "No identification with the actual Ising/FK marked limit, no uniqueness of the actual marked probability law, and no proof of full actual sector independence or higher joint marked moments.",
+    "No inference from infinite expected energy to samplewise infinite energy. No exact or upper actual-cluster dimension is obtained.",
+    "No transfer of the unnormalized intersection's expected intensity or energy threshold to tau/L; no inverse-mass integrability.",
+    "No all-kernel uncountable common event is inferred from fixed-kernel identification; the explicit smooth version itself is everywhere defined.",
+    "No new broadened actual plus-sector H2 theorem beyond the common range quoted from MCI; the wider heat construction is analytic.",
+    "No hidden spatial Markov, Gibbs, current or FK constraint is claimed for the designed heat-parameter law.",
+    "No transfer to the actual single-q-source plane experiment, native lost connection, source-average deletion loss minus positive reflection-rung compensation, or positive normalized response floor.",
+    "No unconditional original H2, exponent/normalization identification, Gaussian exclusion, non-Gaussian Binder/cumulant floor, full-real law uniqueness, complete OS/Schwartz-moment/clustering package or full conformal-limit theorem.",
+    "The ongoing027 source audit, bounded .6 update intake, original plane-score candidate and all later work are not inputs to this frozen theorem."
+  ],
+  "repository_primary_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md",
+      "bytes": 30560,
+      "lf": 454,
+      "git_blob": "6b59d7bc65b2c553458e852c708a47cd6912fc72",
+      "sha256": "166dd652c6715eb00d6dde460271be5220b5532e93b132692e9f24ad4020cce4",
+      "cr": 0,
+      "final_lf": true,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6fedc0d0a35c7ce9e99db1aecff4b1f8496df814",
+      "scope": "Actual minus ordinary first/second Borel intensities and expected-energy/lower-dimension results; this new comparison does not alter their valid claims."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md",
+      "bytes": 29990,
+      "lf": 379,
+      "git_blob": "42c26b53e10d47258a852008b3836532f2900898",
+      "sha256": "6c63ba311b4996a3270718cf24fb37a607b947ea7994e62ec0f95e8f7733b178",
+      "cr": 0,
+      "final_lf": true,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6fedc0d0a35c7ce9e99db1aecff4b1f8496df814",
+      "scope": "Complete-component single-sector squared-source law, q/t normalizations, fixed source and repeated-mark conventions. No old independent-overlap E_Delta claim is needed for the new heat construction."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-continuum-intersection.md",
+      "bytes": 36090,
+      "lf": 385,
+      "git_blob": "01da6d801aff9e57a05fe68ffae6207a795c1937",
+      "sha256": "1f634c558cac53ab8b979f25f72a630ee96dadf3db7933c1fd60c43f105fad2c",
+      "cr": 0,
+      "final_lf": true,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6fedc0d0a35c7ce9e99db1aecff4b1f8496df814",
+      "scope": "Actual plus intensity in its stated H2 range and the general independent compact-support intersection construction from L2 ordinary pair intensities, not a claim of actual-law independence."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md",
+      "bytes": 35888,
+      "lf": 605,
+      "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+      "sha256": "19dbc0d738cb83221d864d0d72de4a7b1bb6dbddd0719b392ffcd09feb962548",
+      "cr": 0,
+      "final_lf": true,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6fedc0d0a35c7ce9e99db1aecff4b1f8496df814",
+      "scope": "H2 definition and normalization only, especially LF32–65. No PK conditional-rigidity theorem or later027 audit is imported into this batch."
+    }
+  ],
+  "reading_and_formation": {
+    "contributors": [
+      "root / Lacia: construction, calibration and prefreeze source-coherence extension; contributor/coordinator reception, no independent vote",
+      "peer032: full author, constants, limits, source proofs, final author actual acceptance"
+    ],
+    "reviewer": "audit_response: one new complete noncontributor, nonblind mathematical review. Older MCI/FCS authorship and FSC review/source roles are disclosed and add no votes.",
+    "author_main_read": "Full1–145/146–290/291–435/436–485, then final changed379–487; final identity and separate clock18:29:42 UTC. Main487 LF frozen unchanged for the new review.",
+    "author_pre_handoff_read": "Full1–100/101–179, identities and separate clock18:35:32 UTC; exact179-LF prefix preserved after acceptance.",
+    "reviewer_full_candidate_read": "Main1–130/131–260/261–390/391–487; prehandoff1–90/91–179; clock18:39:23 UTC, plus final379–487/pre1–90 recheck.",
+    "reviewer_fresh_source_ranges": "MCI53–236; MSIL1–40/109–233/234–390; MIO1–127; PK32–65; clock18:44:22 UTC. Retained earlier complete sources and role history remain separately attributed in the full review; these new ranges do not claim fresh whole-file reading.",
+    "reviewer_full_review_read": "All twelve sections in1–100/101–185, then identities and separate clock18:48:46 UTC. PASS with no required mathematical or scope correction.",
+    "author_actual_review_acceptance": "Actually read all185 review LF in1–65/66–130/131–185; separate clock18:50:46 UTC; then unreserved acceptance. Only handoff180–197 appended; full final197 in1–100/101–179/180–197 and identities checked before18:51:44 UTC.",
+    "reviewer_actual_acceptance_confirmation": "Actually read the full180–197 append, exact prefix and unchanged identities before18:54:45 UTC; no extra review vote.",
+    "root_main_pre_read": "Full main1–170/171–335/336–487 before18:48:38 UTC; full prereview handoff1–100/101–179 and identities before18:48:59 UTC.",
+    "root_review_acceptance": "Full review1–100/101–185, actual acceptance180–197, all three frozen identities and exact179-LF prefix before18:54:33 UTC. Root adopts the full theorem/review at contributor role, no additional independent vote.",
+    "root_source_scope": "Retained actual full MSIL/MIO/MCI manuscript readings from earlier published batches; MCI's complete new review/acceptance also received before024 publication. PK here remains the bounded H2 normalization source only. Current metadata capture confirms bytes, not additional proof reading. Each author's more detailed source scopes are preserved in the main, full review and handoff.",
+    "report_author": "Whole1–80/81–160/161–226 plus final edits9–13/129–137/206–210, exact identities and clock18:57:01 UTC.",
+    "report_root": "Actually read final226 LF in1–115/116–226 and exact metadata; clock 2026-10-12 19:08:42 UTC",
+    "receipt_root": "Actually read the complete48-LF publication025 receipt and checked metadata; clock 2026-10-12 19:09:41 UTC"
+  },
+  "scientific_report": {
+    "path": "output/batch-026.md",
+    "bytes": 19604,
+    "lf": 226,
+    "git_blob": "42003e1544c9907f2f3f01e73891c74102309291",
+    "sha256": "136ef50c770dc711574e2b27c4423ab967dc7626d65440a25d11bd978b305b09",
+    "cr": 0,
+    "final_lf": true
+  },
+  "administration": {
+    "publication025": "Actual completed receipt only. The first precommit025 fresh-head guard stopped an old-parent candidate before any commit/ref; later fresh parent retained intervening peer changes. One commit and expected/non-force ref update then succeeded with exact ten-path compare.",
+    "peer_read_boundary": "Intervening .4 root-star/field-tail, .4 receipt and .10 batch28 were read as commit metadata only at publication; no new scientific source adoption. Original initial all-unit read-only audit remains scoped to its recorded pin.",
+    "forum": "No024/025/026 post is asserted. Last actual022/023 comment6129886960 was read back at18:08:38 UTC and archived in024. Any later Forum action requires an actual new read/post/readback.",
+    "proposed_paths": [
+      "README.md",
+      "work/marked-intensity-smooth-realization.md",
+      "work/review-marked-intensity-smooth-realization.md",
+      "msg/marked-intensity-smooth-realization.md",
+      "msg/publication-025.md",
+      "output/batch-026.md",
+      "input/source-026.json",
+      "msg/batch026-formation.md",
+      "msg/batch026-assembly-review.md",
+      "output/manifest-026.json"
+    ],
+    "preservation": "Expected ten selected paths, one README replacement plus nine new files,463 baseline blobs to472. All462 old non-README blobs and every peer/shared entry must remain exact. README history from Batch025 starts is preserved byte for byte.",
+    "pending": "Formation, complete assembly scope, actual root reception, final manifest and fresh-parent publication checks must be completed before any026 success claim. All027 files are excluded."
+  },
+  "execution": {
+    "python": "uv run only for text/document/JSON/hash custody; no mathematical program, simulation, enumeration, CAS, numerical scan, formal checker or old test",
+    "peer_write_policy": "All other units and shared paths read-only",
+    "unread_forbidden": "No AGENTS2 content or stopped-session last-record time was read in this work",
+    "external_proof": "No external theorem is needed for the explicit Gaussian integral and Gamma/annulus calculations; all are proved in the manuscript. No search-based absence, priority or original-theorem-solution claim."
+  }
+}

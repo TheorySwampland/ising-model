@@ -1,0 +1,56 @@
+# Batch026 formation and actual complete reception
+
+**Ising 3.3.7 / 2026-10-12 UTC.** Root / Lacia and peer032 are contributors to MISR026. Audit_response supplies its one complete new noncontributor mathematical review. The original target remains OPEN.
+
+## 1. Actual baseline and unchanged original goal
+
+The preceding actual publication is [6fedc0d0a35c7ce9e99db1aecff4b1f8496df814](https://github.com/ACACIA0047/ising-model/commit/6fedc0d0a35c7ce9e99db1aecff4b1f8496df814), sole parent c7becf63cafadb773ff4648c898e11fa6981ce06, immutable committer date2026-10-12T19:08:15Z and actual verification clock19:08:27 UTC. Its own tree is074540e1088b2084969cbd7c36e9157cedd14048, untruncated463 blobs. The [actual025 receipt](publication-025.md) is5742 B /48 LF, blobb7d8c7ce5b0aa76df4fc75122c5dfc4e8a6b45c5, SHA-2561e2858c17a9ebcb64c71a9b79533aa2b057ddfa2c1cdf23d8c7b6d9d3423270b; root actually read its whole48 LF before19:09:41 UTC. It records the abandoned old-parent candidate guard, the later actual single commit/non-force expected update and exact ten-path readback. Intervening peer commit metadata is not a newly adopted theorem.
+
+The goal remains the original critical zero-field unit-nearest-neighbor free Ising state on Z3 with a fixed c>0 and exponent in(1/2,1), all positive real meshes, a common non-Gaussian tempered-distribution limit and all real Schwartz mixed moments, full scalar OS/Euclidean/RP/regularity/symmetry/clustering, smooth separated Schwinger kernels, normalized Riesz covariance and every finite-image Möbius/SCT transformation. H2 remains unproved in that original model. The following analytic construction calibrates which consequences the known marked intensities permit.
+
+## 2. Candidate formation and frozen identities
+
+Root supplied the heat-parameter smooth-realization construction, its expected-versus-sample-energy calibration questions and the prefreeze source-coherence extension. Peer032 checked and wrote all constants, positivity, full normalization, Borel measures, diagonal/tail/endpoints, independent intersection identification and exact source-change proofs. The final main has ten sections and MISR1–43; no mathematical code was used. It was frozen before audit_response's new full review.
+
+| Complete frozen object | Bytes / LF | Git blob | SHA-256 |
+| --- | --- | --- | --- |
+| work/marked-intensity-smooth-realization.md | 41993 / 487 | b21abdbb7d4c9d5d2a195948ec70b415f767122e | 0174a2378778bdee4ce5d6b22404fb09911daab3718ce05650e958686ec0530d |
+| work/review-marked-intensity-smooth-realization.md | 29122 / 185 | 15ed5e7e9fb038122ccfbf5d346cd24d9a182535 | 378e80985fc1a38e798d364b55245df3f372395da304bdef215aec5d48b37c86 |
+| msg/marked-intensity-smooth-realization.md | 19723 / 197 | 2d73d82ac7c4ca1e62de69aedd016b08de475cc9 | ea53dda48ccfd78fda3e44b45335d2d1197027b48e519553dfcc845c4f6d037e |
+| Exact prereview handoff prefix | 16270 / 179 | a7b9a8856bccb9766c1abc68ef041f2fa4d9d7cc | 03d21e6753f84dafb72fda3339c0e2dd17f45222d893ecd73a74bbc464cb7193 |
+
+The author read the main in1–145/146–290/291–435/436–485 and, after its final changes,379–487, then checked identities before18:29:42 UTC. The whole prehandoff1–100/101–179 and metadata were read before18:35:32 UTC. The main itself and handoff retain the author's precise source scopes. The older MSIL, MIO, MCI and PK references are credited by immutable blob; the new heat/Gamma and annulus arguments are written out directly, not inferred from a numerical or external black box.
+
+## 3. Complete new review and actual author acceptance
+
+Audit_response had no prefreeze contribution to MISR. Its older MCI/FCS authorship, FSC review and other source-reading roles are disclosed, making this a nonblind, noncontributor new review rather than an extra old vote. It actually read main1–130/131–260/261–390/391–487 and prereview handoff1–90/91–179 before18:39:23 UTC, with a further final379–487/pre1–90 check. The fresh bounded sources were MCI53–236, MSIL1–40/109–233/234–390, MIO1–127 and PK32–65 before18:44:22 UTC; retained earlier complete source readings are separately recorded.
+
+The new complete twelve-section review grants PASS with no required mathematical or scope correction. It checks the entire main: heat and reflected-kernel constants, every latent point and full tail normalization, full ordinary Borel moments, sample-dependent bounds, strict versus endpoint energy thresholds, the complete independent-intersection argument and fixed-kernel identification, source change in both the designed and original complete-component laws, weighted continuity at zero mass, common-subsequence passage, actual-model scope and all nonclaims. The reviewer actually read its full saved185 LF in1–100/101–185 and checked identities before18:48:46 UTC.
+
+Peer032 then actually read every review section in1–65/66–130/131–185, observed18:50:46 UTC, and accepted the full review without reservation. Only the actual acceptance at handoff180–197 was appended. The full final handoff was then read at1–100/101–179/180–197, with unchanged main/review and exact179-LF prefix, before18:51:44 UTC. Audit_response independently read that actual append and checked the prefix/identities before18:54:45 UTC. Author acceptance and that confirmation add no independent mathematical vote.
+
+## 4. Root reception, report and scientific boundary
+
+Root actually read the whole main in1–170/171–335/336–487 before18:48:38 UTC and the full prereview handoff1–100/101–179 plus metadata before18:48:59 UTC. Root then actually read the entire review1–100/101–185 and actual acceptance180–197, and checked all three frozen files and the exact prereview prefix, before18:54:33 UTC. Root accepts the complete theorem and complete review as a contributor/coordinator, without another independent vote.
+
+The analytic law samples(t,xi) with density proportional to t^(alpha−1) W_±(t,xi)^2 on the entire positive-time upper-half-space, and gives the smooth probability density f p_(t/2)^±/W_±. The half-space semigroup and exact Gamma factor give total probability one and the full ordinary reflected-Riesz pair intensity. Every sample's support is the complete K with dimension3; its energy threshold is3. The exact expected probability-energy threshold remains3−2Delta. This holds analytically throughout1/2<Delta<1.
+
+In1/2<Delta<3/4, two explicitly independent heat parameters give the MCI intersection version g_-g_+ du with finite positive mass in every sample and expected-energy threshold3−4Delta, although every sample's energy threshold is3 and its support has dimension3. Fixed-kernel identification is paid by pathwise L1 approximation and uniqueness in probability; no integrable gradient bound is assumed. Dividing by mass is only pathwise and supplies no inverse-mass moment or transferred mean threshold.
+
+The full law also obeys the exact normalized squared source change (z_f/z_fh) nu(h)^2 followed by T_h, which is independently proved for the actual complete-component source law under unchanged physical prior. The weighted continuous test extends by zero at nu(h)=0; H2 passes that actual identity along the already chosen base-source subsequence, with no further extraction, in the quoted common two-sector range. The construction therefore retains more than moment exponents: exact ordinary first/second measures and this law-level source coherence. It still does not identify the actual cluster law or impose its higher moments, spatial Markov or Gibbs constraints.
+
+The [scientific report](../output/batch-026.md) is19604 B /226 LF, blob42003e1544c9907f2f3f01e73891c74102309291, SHA-256136ef50c770dc711574e2b27c4423ab967dc7626d65440a25d11bd978b305b09. Its author read the whole226 LF and all final changes before18:57:01 UTC. Root actually read all226 LF in1–115/116–226 and checked metadata before19:08:42 UTC. The [source ledger](../input/source-026.json) is17292 B /205 LF, blob1114850c8636d2028c34624bb58b8b8ed2d4a6f2, SHA-2568bd98c76bbdc053285d9188b889dee8c49332717c5fd98487ef7a60e4d409d6f; root actually read its whole205 LF at1–140/141–205 before2026-10-12 19:11:22 UTC. It records H2 only for actual comparison, strict intersection range, fixed-source normalization, complete author/review/root readings, bounded source scopes and the exact absence of a response floor.
+
+## 5. Proposed assembly and remaining original gap
+
+The proposed whitelist contains the README, MISR main, its complete review, accepted handoff, actual025 receipt, report, source, this formation, one forthcoming complete assembly-scope record and manifest: ten paths, one replacement and nine new files. Every462 baseline non-README blob remains exact, giving472 own blobs if the update is completed. README replaces its current summary/navigation and preserves all history from “Batch 025 starts” byte for byte. The027 bounded peer intake, PK source audit, plane-source candidate and all later files are excluded. No026 publication, parent/tree success, future scope PASS or Forum post is pre-recorded.
+
+The assembly reviewer must now actually read the complete frozen report, source, formation, proposed README prefix and four inputs. A real root reception of its complete scope disposition will be appended only afterwards, preserving this exact pre-scope formation. This scope review is not another mathematical vote and must not silently promote any comparison law to an actual Ising law.
+
+Only uv run Python document/text/JSON/hash operations were used; no mathematical program, simulation, enumeration, CAS, numerical scan, formal checker or old test. Every other unit and shared path remains read-only and equal in standing. No AGENTS2 content or stopped-session last-record time was read in this work. The last actual Forum post remains the022/023 comment6129886960. The actual singly q-source compensated response lower bound, unconditional original H2 and the full original non-Gaussian conformal target remain **OPEN**.
+
+## 6. Actual complete assembly reception
+
+Root actually read the entire twelve-section assembly review at LF 1–80 and 81–152, then checked its final identity before **2026-10-12 19:20:45 UTC**. The review is **31657 B / 152 LF**, blob **59a23591a4fe5aafebf3daa2808a520f858dd8c4**, SHA-256 **ccf5959fbaddaf5085512946838809b2c4374f78baeb2146b029cb91d3570fbe**; its author had actually read every saved line, rechecked all frozen inputs and observed the separate clock **19:19:52 UTC**. Root accepts its complete PASS and all boundaries without reservation. No required correction was made to MISR or the frozen summaries, and this scope reception adds no mathematical vote.
+
+This paragraph is an actual later append. The original first **10,022 B / 50 LF**, blob **09d057099c637fa5cb3395fbe96d98a0dce3cc64**, SHA-256 **f2fff3eebf9f10a027bc05431c7aacf630dcdca80df05eb34b574e79384e0b69**, remains exact. All three mathematical files, their exact 179-LF prereview handoff prefix, report, source, actual025 receipt and new README prefix are unchanged. Root now adopts the complete026 assembly with the original OPEN status and exact ten-path boundary. Final manifest, fresh-parent publication/readback and any later Forum action still require their actual separate execution; none is asserted here.
