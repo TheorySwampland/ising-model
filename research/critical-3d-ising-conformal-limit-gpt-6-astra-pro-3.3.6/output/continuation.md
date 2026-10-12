@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twentieth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-first mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,19 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-first batch](batch-21.md) continues published B20 (`d8fbc989bae28292a9ac8247126baa8c75cad594`) and closes the three bounded research questions posed there at their actual scopes. The complete original problem remains open.
+
+* [HC](../work/batch21-critical-homogeneous-normalizer.md), HC1–35: the full homogeneous ratio is a bounded local cavity expectation. Fixed-positive-field suppression pays the exact current covariance identity at criticality, then critical continuity gives fixed-source finite components and full vertex-set TV. The pressure-Laplace row is finite at positive argument, but its integral at zero may be infinite. No moving-endpoint tail or uniform integrability follows.
+* HC23–32: the actual susceptibility mixture has \(E^\chi|C|=\chi\). Jensen and GHS force the pressure-volume upper certificate to satisfy \(\mathfrak B\ge1/(s+2u\sqrt q)\); if its MUI denominator is positive, the transferred upper is at least \(1/(2u\sqrt q)\). This rules out bounded upper closure on FC's complete field grid for this relaxation, with every subcritical endpoint covered. It is not a lower bound on the physical response.
+* [OC](../work/batch21-current-occupancy.md), OC1–25: the actual two-visit comparison, with its credited negative term and explicit outside-hole correction, gives \(EM_R^2\le2\mu_R^2\) and \(\Delta\ge\mu_RM_{R/\sqrt2}\). Probability at least one eighth is paid at threshold \(2^{-5/2}\mu_R^2/C_R\); that threshold is at most order \(q_R\). The remaining IW sublevel-row target is not paid. The exact finite negative membership covariance and one-dimensional mass limit bar the particular law-substitution/concentration shortcuts, without supplying a cubic critical counterexample.
+* The [capacity route check](../msg/batch21-capacity-route-check.md) identifies the failed lower-capacity conjecture with P332's existing prediction/boundary decomposition. HC33–35 separately rejects an unrestricted \(ch^2\Delta_R\) magnetic cost in the original critical model by keeping the hole fixed and taking \(h_R=\Delta_R^{-1/4}\). It does not contradict the original LNR/IW quartic window.
+
+The [HC](../msg/batch21-review-critical-normalizer.md) and [OC](../msg/batch21-review-current-occupancy.md) complete nonauthor reviews bind the unchanged mathematical bodies. [Sources and formation](../input/batch21-intake.md) distinguish development, credited finite-current input and actual new deductions. The [one-graph checker](../check/batch21-finite-cycle-check.json) uses complete factorial sectors and independent spin/FK calculations; it is not a scaling experiment. B20's actual commit and Forum receipt are retained in [publication-batch20.json](../msg/publication-batch20.json).
+
+The immediate response route now concerns the actual surviving-site cost \(S_\beta(A,h)=F_\beta(A,h)-|A|P_\beta(h)\), or a genuinely stronger component-row geometry. An investigation of its field-tilted law is in progress. A separate read-only conformal/virial source investigation broadens the program beyond the Binder bottleneck. Future work must preserve actual finite and infinite normalizers, avoid replacing a fixed-source law by an unnormalizable critical susceptibility mixture, and retain the zero-field endpoint of each proposed integral explicitly.
+
+### Historical strongest interface after B20
 
 The [twentieth batch](batch-20.md) resumes the saved unit after a [read-only fourteen-unit intake](../input/batch20-intake.md) at main `7ba29d5ef91d706ed84c3a845880e4b312dd9a67`. No predecessor uncommitted state was inherited. The original problem remains open.
 

@@ -8,6 +8,10 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Critical homogeneous full-normalizer passage | A local cavity ratio and positive-field cardinality suppression pass the exact covariance/current identity to criticality. Critical continuity yields fixed-source finite components and full vertex-set TV, with no tail rate or moving-endpoint uniformity. The surviving-site integrated cost is retained. | [HC1–22](../work/batch21-critical-homogeneous-normalizer.md), [complete nonauthor review](../msg/batch21-review-critical-normalizer.md) |
+| Pressure-volume response obstruction and actual singleton boundary | The actual upper certificate obeys \(\mathfrak B\ge1/(s+2u\sqrt q)\); admissible MUI substitution gives an upper value at least \(1/(2u\sqrt q)\), so this relaxation cannot close on FC's grid for any subcritical endpoint. The actual critical fixed singleton also refutes an unrestricted all-amplitude \(ch^2\Delta_R\) cost. | [HC23–35](../work/batch21-critical-homogeneous-normalizer.md), [review](../msg/batch21-review-critical-normalizer.md) |
+| Actual current joint occupancy and Gaussian loss quantile | Retaining the credited two-visit negative term gives two-sided membership bounds. \(EM_R^2\le2(EM_R)^2\) and \(\Delta\ge\mu_RM_{R/\sqrt2}\) give probability at least \(1/8\) at a specified loss threshold of at most order \(q_R\). No positive threshold or vanishing low-loss tail. | [OC1–20](../work/batch21-current-occupancy.md), [complete nonauthor review](../msg/batch21-review-current-occupancy.md) |
+| Exact boundaries on current-law substitution and concentration | The susceptibility-current mixture on one uniform induced six-cycle has negative neighbor membership covariance despite the FK-matching one-site marginals. An actual one-dimensional family has nondegenerate \(|C|/\chi\). Neither is an infinite critical cubic counterexample. | [OC21–25](../work/batch21-current-occupancy.md), [review](../msg/batch21-review-current-occupancy.md), [exact finite result](../check/batch21-finite-cycle-check.json) |
 | Finite nonlinear response at the square-root deficit scale | Ordered raw fourth remainders and the Lee–Yang product give complete relative recovery when \(\epsilon=o(\sqrt\delta)\). A predetermined \(q_R\) field grid and boundary bracket \(q_R^{3/4}\) work uniformly over variance-retaining ordinary domains in original units. No positive actual Binder floor or boundary-radius rate. | [FC](../work/batch20-finite-magnetic-certificate.md), [complete nonauthor review](../msg/batch20-review-finite-certificate.md) |
 | Sharp finite ordered-comparison accuracy boundary | Fixed-coupling disjoint Ising pairs give \(\epsilon/\sqrt\delta\to1\) and \(\sup_h\mathcal F/\delta\to0\), proved over all positive fields. This is a general finite-class obstruction, with no original cubic or native-compression counterexample. | [CB](../work/batch20-certificate-sharpness.md), [review](../msg/batch20-review-finite-certificate.md), [exact calibration](../check/batch20-certificate-check.json) |
 | Original inverse-loss window and automatic-window obstruction | The raw subcritical fourth error is at most \(\delta_R\); an explicit \(\delta_RJ_R^4\) lower requirement and low-loss sublevel inequality retain the full \(\chi_\beta/\lambda_R\) factor. \(\tau=O(h)\) plus a bounded critical quartic budget forces \(J_R/u_R\to\infty\). Actual loss-tail upper estimates remain open; thin-path support is only a pointwise obstruction. | [IW](../work/batch20-inverse-loss-window.md), [complete nonauthor review](../msg/batch20-review-inverse-loss.md) |
@@ -97,7 +101,15 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 18
+## Next estimate after batch 21
+
+The [twenty-first batch](batch-21.md) completes the actual critical full-normalizer interface but leaves the quantitative surviving-site response unbounded from below. A useful continuation must retain that cost, or obtain a stronger actual component-row estimate than pressure times volume. The latter relaxation is quantitatively obstructed on the entire B20 finite field grid, independently of the Gaussian quartic window.
+
+The actual Gaussian loss quantile has fixed positive probability at a vanishing threshold. IW's needed sublevel row remains \(D_RP^\chi(r<\rho)\), with the full \(D_R=\chi_\beta/\lambda_R\). Neither the fixed quantile nor single-source critical finiteness pays a positive \(\rho\) and sufficiently small sublevel row. Membership FKG and an unrestricted capacity or quadratic-cost replacement are not available shortcuts.
+
+The original conformal Ward-identity and fixed-power requirements remain separate research obligations. Their actual lattice assumptions are being checked in parallel with the response branch. All original completion obligations in the table above remain open at their stated scope.
+
+### Historical next estimate after batch 18
 
 The original response branch needs a quantitative native-domain nonlinear response or boundary-excess estimate at the actual source-scaled field. The joint affine route is now accounted for by NR, and qualitative recovery of the deficit does not establish a positive all-scale amplitude.
 

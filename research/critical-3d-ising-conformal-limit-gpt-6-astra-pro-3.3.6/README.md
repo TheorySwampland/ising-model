@@ -8,6 +8,16 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-first batch](output/batch-21.md) retains the actual homogeneous full-normalizer and the original susceptibility endpoint current law. Its two complete mathematical manuscripts have separate nonauthor reviews.
+
+[HC](work/batch21-critical-homogeneous-normalizer.md) writes every fixed-hole ratio as a bounded local cavity expectation. Positive-field component suppression passes the exact covariance identity to criticality; critical continuity then supplies fixed-source component finiteness and full vertex-set total variation, without a tail rate. The remaining surviving-site magnetic cost is explicitly retained. The pressure-times-volume relaxation gives a transferred upper certificate at least \(1/(2u\sqrt{q_R})\), so it cannot close on the entire B20 FC field grid. An unrestricted quadratic Gaussian-loss replacement also fails on a fixed singleton in the actual critical model.
+
+[OC](work/batch21-current-occupancy.md) uses the credited two-visit source comparison, including its negative term, to prove an actual Gaussian mass second-moment bound and probability at least \(1/8\) of a specified full-deletion loss. The guaranteed threshold tends to zero and does not pay the IW low-loss tail. A single exact six-cycle demonstrates that the susceptibility-current law need not have positively associated root-membership events, despite its FK-matching one-site marginals. The source laws and the one-dimensional concentration calibration retain their finite/auxiliary scope.
+
+The [HC review](msg/batch21-review-critical-normalizer.md), [OC review](msg/batch21-review-current-occupancy.md), [source record](input/batch21-intake.md), and [exact calibration](check/batch21-finite-cycle-check.json) preserve the proof and attribution boundaries. The original positive connected four-point amplitude, fixed power, all-mesh field law and complete conformal covariance remain open.
+
+### Retained twentieth-batch interface
+
 The [twentieth batch](output/batch-20.md) follows a read-only survey of all fourteen units at current remote main. Its three complete mathematical manuscripts have separate nonauthor reviews with the stated source boundaries.
 
 [FC](work/batch20-finite-magnetic-certificate.md) proves that an ordered finite magnetic comparator with relative variance excess \(\epsilon=o(\sqrt\delta)\) recovers asymptotically all of the original fourth deficit through the reciprocal-response certificate. The full Gaussian source admits a predetermined finite field grid under the relaxed boundary bracket \(q_R^{3/4}\); the same grid works uniformly on every ordinary free domain retaining a fixed variance fraction, with the physical normalization unchanged. All original site fields tend to zero. A boundary-radius rate and a positive Binder floor remain open.

@@ -1,0 +1,124 @@
+{
+  "checks": [
+    "source normalizers cancel under the actual endpoint prior",
+    "full exact current law is normalized",
+    "all source normalizers equal independent Ising correlations",
+    "all six one-site marginals equal G on this transitive graph",
+    "exact first mass equals susceptibility",
+    "paid chain estimate bounds second mass",
+    "neighbor occupancy covariance is strictly negative",
+    "retained lower chain bound",
+    "retained upper chain bound",
+    "complete-component singleton formula",
+    "two-neighbor joint from singleton inclusion-exclusion",
+    "independent FK one-site marginal is the same G",
+    "FK and current joint membership differ",
+    "FK neighbor covariance nonnegative in this example"
+  ],
+  "checks_passed": 14,
+  "chi": "29792/8177",
+  "correlations": [
+    "1",
+    "5295/8177",
+    "225/481",
+    "3375/8177",
+    "225/481",
+    "5295/8177"
+  ],
+  "current_component_distribution": {
+    "0": "781250/7612787",
+    "0,1": "750000/7612787",
+    "0,1,2": "11250/155363",
+    "0,1,2,3": "21600/447811",
+    "0,1,2,3,4": "233442/7612787",
+    "0,1,2,3,4,5": "1632717/7612787",
+    "0,1,2,3,5": "154062/7612787",
+    "0,1,2,4,5": "129762/7612787",
+    "0,1,2,5": "259200/7612787",
+    "0,1,3,4,5": "154062/7612787",
+    "0,1,4,5": "259200/7612787",
+    "0,1,5": "33750/585599",
+    "0,2,3,4,5": "233442/7612787",
+    "0,3,4,5": "21600/447811",
+    "0,4,5": "11250/155363",
+    "0,5": "750000/7612787"
+  },
+  "current_neighbor_covariance": "-1344533994/62249759299",
+  "current_neighbor_joint": "3027753/7612787",
+  "current_singleton": "781250/7612787",
+  "enumeration": {
+    "fk_states": 64,
+    "single_current_states": 729,
+    "spin_states": 64,
+    "two_current_pairs": 12285,
+    "vacuum_states": 65,
+    "worm_states": 189
+  },
+  "fk_neighbor_joint": "99/221",
+  "graph": {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "induced_cubic_embedding": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "vertices": 6
+  },
+  "mean_mass": "29792/8177",
+  "product_of_marginals": "28037025/66863329",
+  "scope": "one exact finite uniform six-cycle, J=log(2), tanh J=3/5; no count truncation or parameter scan",
+  "second_mass": "9391874/585599",
+  "status": "PASS"
+}
