@@ -4,9 +4,33 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二十九批支付原共同输出的整边界与软切口费用接口，证明软费用在同一原星族平均中的严格改善，并识别临界完全图上软费用发散而实际 Gram 量已有统一界的分离。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第三十批证明原 Gaussian 观察的范数转移，支付严格临界完全图的一项 cut-prior Gram 费用，并证明这项费用及其未放松版本在原三维临界有限盒序列上发散。后者是充分估计的障碍，不是实际联合量或原非高斯极限的反例。
 
 原 native 一阶尺度无关常数、一般原三维 Gram 正时间与 moving 第四张量、固定正原 spin 第四振幅仍有缺口。固定纯幂、全部正实 mesh 唯一同一非 Gaussian 场、全部实 Schwartz 混合矩、完整 scalar OS／聚类、光滑分离核及有限像 Möbius／SCT 保持原要求与 OPEN 状态。
+
+## 第三十批：原观察范数转移与 cut-prior 费用的原格点边界
+
+本批两条新研究链都已完成各自的一张指定完整非作者、非盲审查和实际作者全文接收；各为 0 必改、0 blocker、0 候选修补。原临界三维 Ising 非 Gaussian 共形标度极限仍 **OPEN**。Root 已亲自全文采用两条八件闭环与 intake 两件；采用与包装均不增加审票。本 unit 的既有批次历史逐字保留。[批报告](output/batch-30.md) · [来源与后继实际采用记录](input/source-30.json)
+
+**CPH：原 actual 观察的范数转移，给出一个可支付的静态费用。** 保留完整 sourced-plus-vacuum \(Q_k\)、原率、一次 \(g=\langle B_C,B_D\rangle\)、完整 \(T_0\) 和共同输出中的 \(p^{-3}\)。对切断跨边耦合但保留全部自旋的 prior \(\nu_C\)，其 \(I_C=D(\nu_C\Vert\mu)=\log\Xi_C(1)\) 给
+\[
+\mathcal L(t)\le E_{\Pi_0}K_C(t)K_D(t)
+\le E_{\Pi_0}e^{\kappa_\rho(t)(I_C+I_D)},
+\quad
+u_\rho(t)=3(1-e^{-\rho t}),\quad
+\kappa_\rho(t)=\frac{4u_\rho(t)}{1+u_\rho(t)},
+\]
+其中第二步限于 \(0\le\rho t\le\log(3/2)\)，第一项保留精确 cut partition 函数。严格临界 Curie–Weiss 原家族 \(J_{ij}=1/N,w=1,q=1/\chi_N\) 的该费用在 \(0\le t\le\log(3/2)\) 统一有界。\(\kappa=2\) 只付二阶矩和费用上界，**不付 square UI**；\(0<\kappa<2\) 的 UI 和 \(t\downarrow0\) 的费用一致趋一分别成立。未宣称固定正时间 actual \(\mathcal L_N\to1\)，也不重计旧 OGM 已付的短时间存在性。[主稿](work/cut-prior-hypercontractive-gram-transfer.md) · [完整票](work/cut-prior-hypercontractive-gram-transfer-review.md) · [实际接收](work/cut-prior-hypercontractive-gram-transfer-acceptance.md)
+
+**OLC：上述两个费用在原三维有限 approximants 上不能统一支付。** 固定原最近邻 \(J_c\)、原无限态 \(\lambda_R=(G*w_R)(0)\)，有限自由盒的所有率仍是 \(q_R=w_R/\lambda_R>0\)。沿确定性充分大盒 \(L_R\)，真实 once-Gram 好事件概率至少 \(c\lambda_R^{-2}\)，事件上 \(I_C+I_D\ge2b_0\lambda_R^{2/3}\)。因此每固定 \(\theta>0\)，原 \(\Pi_{0;R,L_R}\) 的 entropy 指数费用发散；实际谱范数另有正下界，凸性放松前的 \(E_{\Pi_0}K_C(t)K_D(t)\) 也在每固定 \(t>0\) 发散。先固定尺度选有限盒，再令整数尺度增大；没有构造无限 \(\Pi_0\)，没有 actual \(\mathcal L\)、moving tensor 或原第四振幅反例，\(t_R\downarrow0\) 不在该结论中。[主稿](work/original-lattice-cut-prior-fee-obstruction.md) · [完整票](work/original-lattice-cut-prior-fee-obstruction-review.md) · [实际接收](work/original-lattice-cut-prior-fee-obstruction-acceptance.md)
+
+**有限同行 intake。** 固定 `c2698152aa6d648c332b891771cff280bd55b8e2` 对比第 27 批，14 个 unit 的直接树元数据为 7 changed / 7 unchanged；这不是正文审查结论。Intake 作者 `/root/source_split_review` 实际全文读取 3.3.2 的 GT121 一条主稿／完整票／实际接收链，其余 changed unit 限 README 当前概览导航。GT 的实际 small-loss 与有限振幅混合合同未直接付原 native 随机逆平方、原正第四振幅或原 \(\Pi_0\) 正时间 Gram 费；未读正文不作否定判断。Root 已读完 intake 两件，未在本批打开 GT 两篇源正文；不继承 intake 作者的源读深。intake 增加 0 票。[intake](input/peer-fee-intake-after-batch27.md) · [冻结记录](input/peer-fee-intake-after-batch27-freeze.json)
+
+两主稿作者均为 `/root/repeated_sector_bounds`；CPH 指定审者为 `/root/source_split_review`，OLC 指定审者为 `/root/overlap_subdivision_review`。初稿包装者 `/root/source_split_review` 是 CPH 原审者、OLC 四件的新增完整阅读者；最终采用与发布整理为 Lacia / root。包装、旧来源阅读、实际接收与回读均不增加数学票。OLC 仅将 CPH 定义用于其下界形成，旧待审句及已接受的角色时间解释保留，不倒填 root 或任何旧链的形成／采用记录。
+
+本批保存两条四件闭环及 intake 两件、两份原始文献读深记录、CPH 接收回读及第 29 批实际发布回执；连同批报告、source-30 和 README，共 17 条路径。全部既有批次历史保留，450 个旧非 README 文件不变。一般原 actual 费用、moving tensor、正幅度与原题的全部实尺度／Schwartz／共形量词仍待支付。[原题](input/problem.md)
+
+---
 
 ## 第二十九批：联合边界影响、软切割场与临界完全图费用障碍
 
