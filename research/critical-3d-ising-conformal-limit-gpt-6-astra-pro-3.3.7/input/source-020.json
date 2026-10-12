@@ -1,0 +1,291 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "020",
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "published_batch019_commit": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+    "owned_tree": "f1f0b9e7210688cd00f438eb6f34b3eeeb5d3876",
+    "owned_existing_blobs": 391,
+    "recursive_response_truncated": false,
+    "reading_pin_is_not_future_publication_parent": true
+  },
+  "original_target": {
+    "source": "input/problem.md",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "scope": "One fixed c>0 and Delta in (1/2,1); all positive real meshes; common S-prime law and all real Schwartz mixed moments; non-Gaussian smear; full scalar OS including clustering; smooth separated kernels; normalized Riesz covariance; every finite-image Mobius including SCT."
+  },
+  "new_proofs": [
+    {
+      "key": "DBM",
+      "body": {
+        "path": "work/disagreement-boundary-mixing.md",
+        "bytes": 23024,
+        "lines": 298,
+        "git_blob": "356f53cf271bab7dc9dbcc1564ef5130f8f5ac6c",
+        "sha256": "32c3e22816f780d553933f66baaf04218701b45e41ada6f60fb7a2d95fbafa88"
+      },
+      "author": "peer032",
+      "mathematical_contributors": [
+        "root",
+        "audit_scale (oral direct-proof check)",
+        "peer032"
+      ],
+      "review": {
+        "path": "work/review-disagreement-boundary-mixing.md",
+        "bytes": 21131,
+        "lines": 133,
+        "git_blob": "6669de7f34d55098dfc5d51798a1ffc566e9d60c",
+        "sha256": "eeccfe3c66da85728a3a1abc876c755e2784258bb748a87361ecbab67c6a746b"
+      },
+      "independent_reviewer": "audit_response",
+      "verdict": "PASS; no required mathematical changes",
+      "scope": "All nine author sections, DBM1-25 and every unnumbered proof; complete pre-review handoff. Eleven-section new complete noncontributor review; not claimed blind. FPO is not a premise.",
+      "reviewed_handoff": {
+        "path": "msg/disagreement-boundary-mixing.md",
+        "bytes": 11763,
+        "lines": 146,
+        "git_blob": "357db07b01ab4dd8cc744927cea3d092fef997fc",
+        "sha256": "73927b40a989d255a052ddbd0f3dab44039cc74ee5fc2259a5a705ed3cca638d"
+      },
+      "acceptance": {
+        "path": "msg/disagreement-boundary-mixing.md",
+        "bytes": 14400,
+        "lines": 162,
+        "git_blob": "48421dd3c28784f4b7cc92964acff413833b264e",
+        "sha256": "89767f042c71b4362409d822f0679e66537a46fb2552fd1efd96759385647b96"
+      },
+      "actual_author_review_read": "All133LF in consecutive1-45,46-90,91-133 displays; clock2026-10-12 15:27:17UTC; accepted in full, no reservation; appended and actually read back147-162; review and main unchanged.",
+      "reviewer_acceptance_read": "audit_response actually read the complete new Section6 and confirmed scope consistency.",
+      "root_read": "Complete298LF main and146LF pre-handoff (earlier clipped combined output recovered in separate consecutive reads); complete133LF review in a separate untruncated output; complete16LF acceptance addition; covers final162LF handoff. Root is a contributor, not another independent vote.",
+      "used": "Every complete membership exterior; exact finite conditional experiment; all-domain canonical free sign plus membership-weight limits at fixed block/input; original physical expectation interval; fixed-site critical plus magnetization.",
+      "new_result": "Uniform central finite-observable error under a growing full membership resampling block, bounded by original physical plus magnetization times full physical flip oscillations. Membership has factor two. Gives a short new proof of the already published DPL-B law uniqueness.",
+      "not_assumed": [
+        "H2",
+        "E_Delta",
+        "Gaussian branch",
+        "candidate law absolutely continuous with rho",
+        "candidate supported on typical hidden uniqueness set",
+        "all deterministic hidden graphs unique"
+      ],
+      "retained_costs": [
+        "finite physical observable for each mesh",
+        "full flip-oscillation sum A_a",
+        "A_a M(r(a))",
+        "uncontrolled diagonal buffer radius",
+        "TV cap1 and membership2|S| cost"
+      ]
+    },
+    {
+      "key": "FPO",
+      "body": {
+        "path": "work/folded-product-domination-obstruction.md",
+        "bytes": 17466,
+        "lines": 241,
+        "git_blob": "8ec41c4143ed843ff67edec48c243e3d3f9c810a",
+        "sha256": "2f175b762e4b5f1dca744be744180b64f51037dbf2267cf86afbc8c8c48571c7"
+      },
+      "author": "audit_response",
+      "mathematical_contributors": [
+        "root",
+        "audit_response"
+      ],
+      "review": {
+        "path": "work/review-folded-product-domination-obstruction.md",
+        "bytes": 22686,
+        "lines": 183,
+        "git_blob": "85174f947b5bd8ef4cc9b4947474f636641fa4f6",
+        "sha256": "ec87264b0f13202305329308df56db3bb9a1962298ce46e75a2cfbccd2a866cd"
+      },
+      "independent_reviewer": "audit_020",
+      "verdict": "PASS; no required mathematical or source-scope changes",
+      "scope": "All six author sections, FPO1-20 and every unnumbered proof; complete pre-review handoff. Ten-section new complete noncontributor review. Reviewer did not open candidate before formal freeze.",
+      "reviewed_handoff": {
+        "path": "msg/folded-product-domination-obstruction.md",
+        "bytes": 5729,
+        "lines": 50,
+        "git_blob": "b8c4306d3142e24f401141866a8b05da9301f4ce",
+        "sha256": "ded36eaa8e5b554a76edd7b5496be275f014511751e377a39d9cb319d4bbe966"
+      },
+      "acceptance": {
+        "path": "msg/folded-product-domination-obstruction.md",
+        "bytes": 8597,
+        "lines": 73,
+        "git_blob": "77cbd398829a5211705cdf474fcf5bbc50008ad6",
+        "sha256": "2d343746196b6b6a87c6808687cc8219bc8702881b2c18d4d1cafdc94a7b9779"
+      },
+      "actual_author_review_read": "All183LF/ten sections including full Section5 subparts; clock2026-10-12 15:25:33UTC; accepted in full, no reservation; appended and actually read back Section6; main and review unchanged.",
+      "reviewer_acceptance_read": "audit_020 subsequently actually read the full final73LF handoff and confirmed the acceptance and scope.",
+      "root_read": "Complete241LF main and50LF pre-handoff; complete183LF review in a separate untruncated output; complete23LF acceptance addition; covers final73LF handoff. Root is a contributor, not another vote.",
+      "used": "One physical original critical configuration; exact finite folded four-spin inequality; original critical plus magnetization and physical DLR coupling; fixed pair versus reflected pair qualitative separation; GKS lower and original finite-energy upper on nearest-neighbor g.",
+      "new_result": "Constant-one Cov(q tensor r) <= Kq tensor Kr fails for unrestricted real signed bilinear coefficient matrices in the original critical state at every sufficiently large finite integer height. Positive-coefficient bound remains valid.",
+      "not_assumed": [
+        "H2",
+        "E_Delta",
+        "Gaussian branch",
+        "numerical beta_c",
+        "an effective finite counterexample height"
+      ],
+      "not_proved": [
+        "failure of any larger constant",
+        "failure for a restricted collision kernel family",
+        "uniform collision-product convergence",
+        "Gaussian exclusion",
+        "a critical Delta range",
+        "positive normalized macroscopic response"
+      ]
+    }
+  ],
+  "direct_source_scopes": [
+    {
+      "key": "DS",
+      "path": "work/disagreement-specification.md",
+      "git_blob": "2248ab50f5dc6272e899f28c9f6c147c04c82a23",
+      "adopted": "All-domain canonical free construction DS5; insertion weights and full Borel kernel action DS7-15; actual-rho DLR DS28. Fixed-block collar DS29-32 used to distinguish experiments.",
+      "DBM_author": "Complete451LF main. Old DS review selected1-10,42-82,131-146 only.",
+      "DBM_reviewer": "Main previously complete; freshLF1-215 and314-402. No new independent DS vote.",
+      "FPO_reviewer": "Complete451LF preparation reading; background, not a logical FPO-A premise.",
+      "root": "Complete earlier DS main/review/acceptance reading retained; this batch reads exact DBM/FPO use and source records, not a new independent DS audit."
+    },
+    {
+      "key": "FE",
+      "path": "work/folded-boundary-exhaustion.md",
+      "git_blob": "472d046e9bea742c81ca75decdf775766e6328f4",
+      "adopted": "FE4 original critical plus magnetization; original physical common-update and expectation-interval mechanism FE-B; FE35 translated-cube and growing-source cost.",
+      "DBM_author": "Complete381LF main. Old review selected1-10,26-35,79-99,160-180.",
+      "DBM_reviewer": "Main previously complete; freshLF1-45,156-195,303-353.",
+      "FPO_author": "Previous full FE review/source reading; freshSection1/FE4.",
+      "FPO_reviewer": "Complete381LF preparation reading and pinned remote blob verification; independently checked ADS's stated original-paper text scope.",
+      "root": "Earlier complete FE body/review/acceptance and bounded ADS source reading; root actually checked prior FE review's primary-source record. No new full external proof review."
+    },
+    {
+      "key": "FSC",
+      "path": "work/folded-sector-completion.md",
+      "git_blob": "c5144a3e973a41a3ca59ea42ceac1e444940565d",
+      "adopted": "Typical-domain actual conditional product FSC13-15 is distinguished from the later DS canonical all-domain extension.",
+      "DBM_author": "Complete232LF main. Old review selected1-10,64-93.",
+      "DBM_reviewer": "Earlier complete main; freshLF104-161, completeSections3-4.",
+      "root": "Earlier complete body/review/acceptance retained; new source-scope records read."
+    },
+    {
+      "key": "DPL",
+      "path": "work/disagreement-physical-lift.md",
+      "git_blob": "ec4e19d5d2bbce898edb353439e39aeea252e146",
+      "adopted": "DPL-A structural physical lift and DPL-B already established Gamma-law uniqueness are prior results. DBM proves its estimate directly and derives another proof of DPL-B.",
+      "DBM_author": "Complete267LF main. Old review selected1-10,133-180.",
+      "DBM_reviewer": "Earlier full review/source reading; freshmainLF1-52 and227-267.",
+      "root": "Complete019 main/review/acceptance actually read; no DPL dependency used to shortcut DBM8."
+    },
+    {
+      "key": "CC",
+      "path": "work/conditional-cumulant.md",
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "pin": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+      "adopted": "Finite one-physical-configuration fold; conditional q/t independence; exact partition/activity factors and D-FKG; opposite even-correlation domain monotonicity.",
+      "FPO_author": "Full finiteSections2-3 throughCC5-9; previous source reading retained.",
+      "FPO_reviewer": "LF1-160 and465-475, allSections1-4 and full source/execution section; local hash and pinned remote identity verified.",
+      "root": "Prior source reading and this batch's complete FPO proof/source records; no new external historical-proof audit."
+    },
+    {
+      "key": "PO",
+      "path": "work/plane-response-order.md",
+      "git_blob": "33db0e6c1e14daf113b321f090b9346ea5a8e2f7",
+      "pin": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+      "adopted": "Only comparison of different matrix indices and the finite plane-index example PO15-16; not a premise for FPO-A.",
+      "FPO_author": "Section4/PO15-16.",
+      "FPO_reviewer": "LF1-164, allSections1-4 and next heading; pinned identity verified.",
+      "root": "PO coauthor and prior complete manuscript/review reader; no additional independent vote."
+    },
+    {
+      "key": "Base overlap channel",
+      "path": "research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md",
+      "git_blob": "4331b39bcadfe518bbada51e61d73064946ab0dc",
+      "pin": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+      "adopted": "Bounded comparison only: actual independent physical replicas, selected Coulomb sequence, ultraviolet estimate and product-error variance. No transfer to physically dependent q/r.",
+      "FPO_author": "Opening setting and fullproduct4-11; prior019 reading retained.",
+      "FPO_reviewer": "ReturnedLF1-147, complete setting andproduct1-11 through immediately before Moment and Schwartz control; pinned blob verified. No new review of selector/MMS/remaining channel.",
+      "root": "Author/reviewer source records read; not a new root full original-paper or full channel read."
+    },
+    {
+      "key": "Base Ginibre cluster deletion",
+      "path": "research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md",
+      "git_blob": "2574a8efa2b436e03170db8c77f6f404bdc45112",
+      "pin": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+      "adopted": "Comparison of distinct objects: complete independent-replica cluster, positive exterior repair and the illustrative log2 square. Not a FPO-A premise.",
+      "FPO_author": "Previously complete body for019; fresh compensation comparison.",
+      "FPO_reviewer": "All269 returned lines, all18equations, compensation and square sections; pinned blob verified. Reading is not a new vote on every source theorem.",
+      "root": "Complete body actually read during019; retained bounded source comparison, not a new full audit."
+    }
+  ],
+  "external_primary_scopes": [
+    {
+      "source": "Aizenman, Duminil-Copin, Sidoravicius: Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "doi": "10.1007/s00220-014-2093-y",
+      "adopted": "Original three-dimensional nearest-neighbor critical plus magnetization vanishes; no rate and no direct application at doubled couplings on arbitrary hidden graphs.",
+      "FPO_reviewer_actual": "ReturnedPDFtextLF0-459, first nine PDF pages, notation, finite free/plus states, Theorem1.2 andCorollaries1.4-1.5. Screenshot results were only uninspectable placeholders, not visual reading. Remaining current proof and appendices not newly reviewed.",
+      "DBM_reviewer": "Earlier FE review actually read the first nine PDF pages; no new ADS reading in DBM review.",
+      "root": "Earlier own PDFtext0-455/first nine pages, definitions and statements; no full random-current proof review and no new full source read in020."
+    },
+    {
+      "source": "Joel L. Lebowitz: GHS and other Inequalities, Commun. Math. Phys.35(1974)87-92",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "doi": "10.1007/BF01646608",
+      "adopted": "Historical GKS/FKG and duplicate-domain partition mechanism. CC supplies readable self-contained finite normalization; garbled OCR does not replace it.",
+      "FPO_reviewer_actual": "All returnedPDFtextLF0-201; some displayed formulas garbled/missing, not adopted as precise normalization identities.",
+      "root": "Earlier complete returned six-page OCR text reading; not visual page QA or a new020 full proof audit."
+    }
+  ],
+  "publication_records": [
+    {
+      "path": "msg/publication-019.md",
+      "bytes": 4510,
+      "lines": 49,
+      "git_blob": "f22dd0d458db1ac29a2fbbd91c6d3f6edbec95ef",
+      "sha256": "099dc3733e1054ef113a0bb04e6dfc90978a7faeb45aa7547f58f9dd3d185041",
+      "actual_commit": "8897389c4e1ba1f33a049bcbfcd231d00ff4c590",
+      "actual_parent": "122f83f2e0d0ffceb82003a9cbb214aaefdbcb1c",
+      "scope": "Actual019 expected-head non-force update; immediate head/tree and exact14path parent compare verified. Root read complete49LF record."
+    },
+    {
+      "path": "msg/forum-batches018-019.md",
+      "bytes": 6991,
+      "lines": 62,
+      "git_blob": "9a1b570c7125802a5eed391e6ea3d8f1632fa230",
+      "sha256": "9c02b65a7527dcacec1850e6e328c7de7da006817f5168c7e3c7a3a42ab64849",
+      "actual_comment_id": 6127162686,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6127162686",
+      "observed_after_send_and_readback_utc": "2026-10-12 15:17:16 UTC",
+      "platform_created_at": null,
+      "scope": "Single combined018-019 update in existingissue17, exact full-body readback equality; root read complete62LF archive. No020 claim or future Forum action anticipated."
+    }
+  ],
+  "unchanged_goals": [
+    "Macro deletion-minus-compensation or lost-connection positive floor",
+    "Unconditional H2 and fixed pure-power normalization",
+    "Complete real-mesh S-prime and all real Schwartz moment limit",
+    "Non-Gaussian smear",
+    "Full OS/separated-kernel/Mobius-SCT target as one common limit"
+  ],
+  "excluded_exploration": [
+    "Conditional one-arm source checks not yet a reviewed020 theorem",
+    "Larger-constant quadratic-form exploration not yet a reviewed020 theorem",
+    "Microscopic zero-product is not an established continuum collision product",
+    "No full contemporaneous re-audit of every current remote unit"
+  ],
+  "execution": {
+    "mathematical_programs": false,
+    "simulations": false,
+    "enumeration": false,
+    "CAS": false,
+    "formal_prover": false,
+    "old_checker_rerun": false,
+    "python": "Only uv run for text and identity work",
+    "other_units": "read-only",
+    "shared_rules_modified": false,
+    "old_session_last_record_time_newly_read": false,
+    "publication": "Not pre-recorded; fresh parent/root/research overlay, exact owned whitelist and expected-head non-force update/readback/compare before a later actual receipt."
+  }
+}
