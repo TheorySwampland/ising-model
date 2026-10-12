@@ -4613,3 +4613,62 @@ PMB 与 MCD 的真实 Edwards–Sokal 限制混合证明的方向是
 源奇簇的最便宜配对仅记录全响应的一部分。下界一致退零不构成真实响应的衰减上界；下一步应控制完整 parity 倾斜、当前图恢复贡献或其他保留宏观信息的量。第 32 批旧条件命题不修改；其实际游走/容量概率引理也不因证书路线被更强结果覆盖而失效。
 
 本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、无数学 R1；形成作者为 /root 与 /root/batch24_integration，实际审查接收与来源读深逐项见来源账。作者接收和导航均不增加独审票。 见[第三十四批报告](../output/batch-34.md)、[完整独审](../msg/batch34-uniform-matching-transfer-review.md)、[来源账](../input/batch34-source.json)、[采用范围](../msg/review-batch34-scope.md)及真实[第 33 批发布记录](../output/publication-batch-33.json)。原题的固定纯幂全实 mesh 极限、全部 Schwartz 混合矩、非高斯性、完整 OS/clustering 与 Möbius/SCT 继续 OPEN。
+
+
+## 41. 第三十五批：实际相关障碍的局部组成已控制，宏观响应比较仍待建立
+
+### 41.1 容量常数和相关性的精确消去
+
+[POP 主稿](protected-obstacle-patterns.md)固定实际普通 rate-one Green \(g=(-\Delta)^{-1}\) 及 \(P(\mathcal O^u\cap A=\varnothing)=e^{-u\operatorname{cap}_g(A)}\)。固定有限非空 \(B\subset\mathbb Z^3\setminus\{0\}\)，令 \(F=B\cup\{0\}\)、\(a=\operatorname{cap}_g\{0\}=g(0)^{-1}\)、\(b=\operatorname{cap}_g(B)\)、\(f=\operatorname{cap}_g(F)\)，要求 \(f-b>0\)。保护占据点指示量为 \(X_x=\mathbf1_{\{x\in\mathcal O^u,\ x+B\text{全局空缺}\}}\)，普通占据量为 \(Y_x=\mathbf1_{\{x\in\mathcal O^u\}}\)。
+
+对固定图样，Green 的离散 Fourier 分解给 \(g(z)=O(|z|^{-1})\)、固定差分 \(O(|z|^{-2})\)；实际平衡测度使容量逆矩阵公式合法。两块容量展开的首项为 \(-2c_Ac_Cg(z)\)。取
+
+\[
+d(u)=\frac{fe^{-uf}-be^{-ub}}{ae^{-ua}},\qquad
+D_x=X_x-d(u)Y_x,\qquad d_B=(f-b)/a,
+\tag{41.1}
+\]
+
+则 \(be^{-ub}-fe^{-uf}+d(u)ae^{-ua}=0\) 精确消去协方差的 \(g(z)\) 首项。余项与相交图样的近距离控制共同给
+
+\[
+|\operatorname{Cov}(D_x,D_y)|\le Cu(1+|x-y|)^{-2},\quad
+|ED_N|\le Cu^2N^3,\quad
+\operatorname{Var}(D_N)\le CuN^4.
+\tag{41.2}
+\]
+
+常数可以依赖固定 B；没有声称其对增长图样一致。
+
+### 41.2 实际正迹支付随机分母
+
+RWM32 中与 Ising 幅度无关的游走部分在 POP 中完整重建。整数距离层的边界命中概率给薄壳容量差；嵌入 walk 的位移与 local-time 几何尾给任意 \(s<2\) 的高概率访问点数。有限 out-flux Poisson 轨迹按良好命中 thinning，固定窗口与步数后再让外盒增大，以有限避集概率的 inclusion–exclusion 传递二进制律。
+
+故对固定 \(\alpha>0\)、\(0<\delta<T\)，\(u=\alpha/R\) 以及中心球/立方体两个族，
+
+\[
+\max_A\sup_{\delta R\le N\le TR}P(0<Y_N<N^s)\to0
+\quad(0<s<2),\qquad
+\inf_{A,N}P(Y_N>0)\ge1-e^{-c\alpha\delta}>0
+\tag{41.3}
+\]
+
+对所有充分大实 R 成立。选 \(3/2<s<2\)，(41.2) 的均值与方差分别除以 \(N^s,N^{2s}\) 后趋零，遂得
+
+\[
+\max_A\sup_{\delta R\le N\le TR}
+P\!\left(Y_N>0,\left|X_N/Y_N-d_B\right|>h\right)\to0 .
+\tag{41.4}
+\]
+
+条件命中版本由 (41.3) 的正下界支付。sup 在每个概率外，这一批没有估计观察同一障碍后选择窗口的样本最大值。每个 \(0<r<2\) 的保护点 \(N^r\) 增长也由选 \(\max(r,3/2)<s<2\) 得到。
+
+### 41.3 正增量的限制、混合小方格和剩余接口
+
+Schur 补给 \(f-b=(1-h_B(0))^2/[g(0)-v^TG_B^{-1}v]\)。若 B 包含全部六个邻居，分子为零；一般正比例不能无条件推广到所有图样。对于 \(B_{\mathrm{mix}}=\{e_1,e_1+e_2\}\)，两点 Green 矩阵严格正定给 \(h_B(0)<1\)，故 \(d_{\mathrm{mix}}>0\)。
+
+每个保护占据点 x 对应唯一正坐标小方格，其中一条边接触 \(\mathcal O^u\cap A_N\)，另一条边两端全局空缺。因此 \(X_N^{B_{\mathrm{mix}}}\le M(\mathcal O^u\cap A_N)\)，即使小方格伸出窗口也合法。得到 M/Y 的下界和 \(N^r\) 增长，不声称 M/Y 等于该常数，也不使用 M 的集合单调性。
+
+此批是相关障碍局部组成的概率定理。要控制原全 Gaussian 方差 \(V_R\) 的固定正比例，仍须把这些图样与真实 retained-response 或完整恢复贡献建立估计。UMT34 的 raw matching 下证书已经一致退零，局部图样数量不使该下证书变成响应上界。
+
+本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、无数学 R1；其历史 RWM32 作者身份与本批独立角色分别披露。各形成贡献和真实作者接收逐项见来源账，不叠加独审票。 见[第三十五批报告](../output/batch-35.md)、[完整独审](../msg/batch35-protected-obstacle-patterns-review.md)、[来源账](../input/batch35-source.json)、[采用范围](../msg/review-batch35-scope.md)和真实[第 34 批发布记录](../output/publication-batch-34.json)。原题的固定纯幂、全实网格场与 Schwartz 混合矩、非高斯、完整 OS/clustering 及 Möbius/SCT 继续 OPEN。

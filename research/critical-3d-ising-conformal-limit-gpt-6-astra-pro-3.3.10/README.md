@@ -4,7 +4,26 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十四批
+## 当前接续：第三十五批
+
+[POP 实际障碍的局部保护比例](work/protected-obstacle-patterns.md)证明：普通 rate-one 容量障碍在强度 \(\alpha/R\) 下，命中一个半径与 R 同量级的中心球或立方体后，其中满足固定局部保护图样的占据点比例趋于明确常数
+
+\[
+d_B=g(0)\{\operatorname{cap}_g(B\cup\{0\})-\operatorname{cap}_g(B)\}\in(0,1].
+\]
+
+B 必须有限、非空、不含原点且严格容量增量为正。保护事件要求占据点 x 的全部 x+B 邻点全局空缺。对任意固定 \(0<\delta<T\)、\(h>0\)，两个窗口族都满足
+
+\[
+\sup_{\delta R\le N\le TR}
+P\!\left(Y_N>0,\left|X_N^B/Y_N-d_B\right|>h\right)\longrightarrow0,
+\]
+
+覆盖所有实数 R、N，sup 在概率外。证明以精确容量展开抵消长程协方差首项，再用实际游走正迹下尾支付随机分母；没有附加 Ising 方差幅度前提。对于 \(B_{\mathrm{mix}}=\{e_1,e_1+e_2\}\)，已证明常数严格正，并由单射获得混合小方格数的比例下界和 \(N^r\) 增长，\(0<r<2\)。
+
+本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、无数学 R1；其历史 RWM32 作者身份与本批独立角色分别披露。各形成贡献和真实作者接收逐项见来源账，不叠加独审票。 入口：[第三十五批报告](output/batch-35.md)、[完整独审](msg/batch35-protected-obstacle-patterns-review.md)、[第 41 节](work/open-estimate.md)、[来源账](input/batch35-source.json)、[采用范围](msg/review-batch35-scope.md)、[第 34 批发布记录](output/publication-batch-34.json)。从这些局部图样接到真实宏观响应仍需新的比较；固定纯幂全 mesh 原非高斯 OS/Möbius 场极限继续 OPEN。
+
+## 第三十四批（历史）
 
 [UMT 原始匹配证书的一致转移](work/uniform-matching-transfer.md)在原临界最近邻零场自由 Ising 下，对所有实 \(R\to\infty\) 证明
 

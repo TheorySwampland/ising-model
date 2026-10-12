@@ -792,3 +792,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 这里保留原全图 vacuum 的准确有限边缘、每个删图自身的 fresh FK law、零质量奇簇与原方差分母。通过显式可数条件核，结论允许在 fresh FK 采样前选取任意随机有限障碍；真实证书的解释还要求其后的 vacuum 标签具有原条件权重。sup 在 fresh-law 期望外，不推出观察同一 FK 样本后的最优选择结论。
 
 真实比较方向仍为 \(\mathcal C(O;w_R)\le G_E(z,z)-G_{H(O)}(z,z)\)。因此本批排除从这个未经修改的 raw matching 下证书获得宏观正比例，但不证明真实保留响应趋零。UG41 的归属与完整/局部实际读深均保留；旧 RWM32 数学冻结不修改。见[第三十四批报告](output/batch-34.md)、[完整独审](msg/batch34-uniform-matching-transfer-review.md)、[缺口第 40 节](work/open-estimate.md)、[来源账](input/batch34-source.json)、[采用范围](msg/review-batch34-scope.md)和真实[第 33 批发布记录](output/publication-batch-33.json)。本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、无数学 R1；形成作者为 /root 与 /root/batch24_integration，实际审查接收与来源读深逐项见来源账。作者接收和导航均不增加独审票。 原题继续 OPEN。
+
+
+## 第三十五批接续（2026-10-12 UTC）
+
+[POP 实际障碍的局部保护比例](work/protected-obstacle-patterns.md)在普通 rate-one Green 容量避集律、强度 \(u_R=\alpha/R\) 下，给固定有限保护图样 B 明确比例常数 \(d_B=g(0)[\operatorname{cap}_g(B\cup\{0\})-\operatorname{cap}_g(B)]\in(0,1]\)。前提为 B 非空、不含0且容量增量严格为正。条件于实际障碍命中中心球或立方体 \(A_N\)，保护占据点数与总占据点数的比值趋于 \(d_B\)，在 \(\delta R\le N\le TR\) 对所有实数尺度一致，sup 在概率外。
+
+证明精确消去相关避集协方差的 \(1/|x-y|\) 首项，得到 \(O(u/(1+|x-y|)^2)\) 的余项，并用完整薄壳容量、游走访问点数和有限 Poisson 良好命中论证控制随机分母。具体 \(B_{\mathrm{mix}}=\{e_1,e_1+e_2\}\) 的增量严格为正；保护锚点单射给全部混合小方格数的比例下界及每个 \(0<r<2\) 的 \(N^r\) 增长。局部组成还没有接成宏观 Ising 响应估计。
+
+见[第三十五批报告](output/batch-35.md)、[完整独审](msg/batch35-protected-obstacle-patterns-review.md)、[缺口第 41 节](work/open-estimate.md)、[来源账](input/batch35-source.json)、[采用范围](msg/review-batch35-scope.md)和真实[第 34 批回执](output/publication-batch-34.json)。本批唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、无数学 R1；其历史 RWM32 作者身份与本批独立角色分别披露。各形成贡献和真实作者接收逐项见来源账，不叠加独审票。 原题继续 OPEN。
