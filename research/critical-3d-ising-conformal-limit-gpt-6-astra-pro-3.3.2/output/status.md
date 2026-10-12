@@ -2,6 +2,14 @@
 
 Updated: 2026-10-11. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 102 status — exact log normalizer and original one-sided mass
+
+**Original proposition: OPEN.** [LNR](../work/log-normalizer-inverse-deletion-loss.md) and [OSMP](../work/one-sided-current-mass-payment.md) have each received one new complete independent PASS, no mandatory changes and complete sole-author acceptance. The [report](batch102-report.md) and [source index](../input/batch102-source-index.json) bind the exact proof and review versions.
+
+LNR pays the quartic full-normalizer estimate and its same-original-law inverse-loss response interface; uniform J_R(s) control is unpaid. OSMP pays mass-weighted and thresholded one-sided splits, preserving the original source/count law and ordinary correction once; hidden T0 and light T1 remain. Magnetic and rooted clocks are distinct.
+
+Latest other-unit intakes have explicit source depth. SSG does not supply a uniform selected-u2 floor; GAS pays a marked subset of light splits; CCL leaves coverage and weighted occupation. [Separate successors](../input/batch102-unadopted-records.json) have no inherited LNR/OSMP vote: CDW is separately under review and SLM v1 requires a scope-wording correction. The original full non-Gaussian field and complete OS/conformal hierarchy remain open. Correct-field-law to required real Schwartz mixed moments remains paid.
+
 ## Batch 101 status — exact variance increments and conditional certificate divergence
 
 **Original proposition: OPEN.** [CEV](../work/completed-edge-variance-increments.md) and [EFNT](../work/coulomb-thermal-window-and-deletion-certificate-limit.md), with their complete paired reviews, are adopted unchanged after one complete new nonauthor PASS per subject and full author acceptance. The [report](batch101-report.md) and [source index](../input/batch101-source-index.json) fix the scope.

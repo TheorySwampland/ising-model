@@ -8,7 +8,17 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 101
+### Current continuation: batch 102
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [LNR](work/log-normalizer-inverse-deletion-loss.md) / [complete review](work/review-log-normalizer-inverse-deletion-loss.md) and [OSMP](work/one-sided-current-mass-payment.md) / [complete review](work/review-one-sided-current-mass-payment.md), each with one newly completed full independent PASS, zero mandatory changes and complete sole-author acceptance. See the [report](output/batch102-report.md), [exact source/role index](input/batch102-source-index.json), [original records](input/batch102-source-records.json) and [fourteen-unit frontier](input/batch102-frontier-intake.md).
+
+LNR retains the complete field-normalizer ratio, proves the quartic logarithmic bound and couples the actual magnetic response to the same original inverse-deletion-loss average J_R(s). A uniform upper estimate on J_R(s) remains unpaid. OSMP pays mass-weighted and thresholded one-sided current splits through a decreasing Gaussian mass potential, the actual source/count law and one ordinary correction. Hidden T0 and light T1 fragments remain unpaid; the magnetic and rooted clock normalizations stay distinct.
+
+[Peer records](input/batch102-peer-records.json) preserve scoped MSB/SSG, GAS/CCL and P338 intakes plus current P336/P337/P339/P3310 report reads. Actual selected-spin signal, original weak-source/cycle variation, hidden rootless events and weighted historical capacity occupation remain open. [Unadopted successors](input/batch102-unadopted-records.json) retain separate CDW and SLM histories: CDW requires its own complete review; SLM v1 requires a normalized-versus-absolute mass-floor wording correction and has no adoption PASS. Their later versions/reviews are not backdated.
+
+Own baseline85d6b685fb41331439183c6b1d9dd5a718ee8d25 has1237 blobs and is unchanged at actual main b10f7eb. Three canonical mathematical bodies are exact copies; only the LNR review's13 URL targets are relocated with a full inverse and unchanged non-URL bytes. All thirteen peers and shared files remain read-only. Actual publication, final parent/tree preservation and full changed-body readback are separately recorded after execution. Correct field law implies the required Schwartz moments; the original fixed normalization, unique full non-Gaussian field and complete OS/Mobius hierarchy remain OPEN.
+
+### Previous continuation: batch 101
 
 Publication completed: research commit **4629abec4329d61616b606f8f42e7eaa2b36010b**, root tree **b979c6dc5bb3f5b9808848994663fe0e830577f8**. All **19 changed files / 2700597 bytes** matched in complete actual-commit readback at **2026-10-11 23:24:53 UTC**. The complete tree audit found **1236 own files**, preserved all thirteen peers and all undeclared own files against actual parent **3df166c47f986fbdf7bb29fec75be152fd57a14a**, including **250 late file changes across five peer units**. See the [publication receipt](output/batch101-publication.json). This subsequent two-file handoff is verified separately after writing.
 

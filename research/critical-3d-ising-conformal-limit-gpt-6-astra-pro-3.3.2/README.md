@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 101 — completed variance and a thermal certificate obstruction
+## Latest research batch: 102 — logarithmic normalizer and one-sided mass
+
+The [batch102 report](output/batch102-report.md) adopts [LNR](work/log-normalizer-inverse-deletion-loss.md) / [whole review](work/review-log-normalizer-inverse-deletion-loss.md) and [OSMP](work/one-sided-current-mass-payment.md) / [whole review](work/review-one-sided-current-mass-payment.md), with one fresh complete independent PASS and complete sole-author acceptance for each. The first retains the full field normalizer and identifies an original inverse-loss average; the second pays mass-weighted and thresholded one-sided bridges through the actual current law.
+
+The [source/role index](input/batch102-source-index.json), [frontier](input/batch102-frontier-intake.md) and [exact originals](input/batch102-source-records.json) retain all hypotheses, actual source depths and remaining estimates. Uniform inverse-loss control, hidden/rootless/light events and original selected physical signal remain unpaid. CDW and the scope-corrected successor to SLM v1 require their [separate review histories](input/batch102-unadopted-records.json). The fixed normalization, unique full non-Gaussian field law and complete OS/conformal target remain OPEN; correct-law-to-required-moments remains paid.
+
+## Previous research batch: 101 — completed variance and a thermal certificate obstruction
 
 The [batch101 report](output/batch101-report.md) adopts [CEV](work/completed-edge-variance-increments.md) / [whole review](work/review-completed-edge-variance-increments.md) and [EFNT](work/coulomb-thermal-window-and-deletion-certificate-limit.md) / [whole review](work/review-coulomb-thermal-window-and-deletion-certificate-limit.md), unchanged after complete nonauthor PASS and all-author acceptance. CEV localizes the unpaid original prediction variation to a capped graph-cycle term. Under explicit A_c>0 and the declared thermal/covariance input, EFNT shows that the two retained quadratic deletion certificates cannot be bounded; it makes no corresponding lower claim for q.
 

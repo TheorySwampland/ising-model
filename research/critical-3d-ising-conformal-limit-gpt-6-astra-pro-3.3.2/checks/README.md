@@ -1,5 +1,11 @@
 # Reproducible finite mathematical checks
 
+## Batch 102 verification boundary
+
+The [adoption index](../input/batch102-source-index.json) binds LNR197LF/review157LF and OSMP263LF/review137LF to their sole formation authors, fresh complete independent reviews and complete author acceptances. Three canonical mathematical bodies are byte-exact; the LNR review changes only13 Markdown URL targets, with the exact raw review, complete inverse map and unchanged non-URL bytes. No mathematical prose or formulas are revised in publication.
+
+The [original records](../input/batch102-source-records.json) retain the116-row earlier LNR guard, the new121-row OSMP guard,55 bound OSMP source/author copies and three LNR acceptance rows. [Artifact checks](batch102-artifact-report.json) cover exact raw UTF-8 roundtrips, JSON, links, declared peer/successor freeze identities and five complete navigation inverses. These are metadata checks, not mathematical tests or extra review votes. No mathematical programs or received helpers ran. Actual commit/ref movement, complete-tree preservation and whole changed-body readback are recorded only after execution.
+
 ## Batch 101 verification boundary
 
 Four [CEV/EFNT mathematical bodies](../input/batch101-source-index.json) exactly match their author/review freezes. Each subject has one complete new nonauthor PASS with zero required changes and complete acceptance by every author. Root's entire mathematical and acceptance-text reception is distinct from the structured parsing of the long metadata. The [original records](../input/batch101-source-records.json) preserve142 original author/reviewer member checks and94 additional declared-member checks, with binary null LF fields treated as inapplicable while bytes/Git/SHA remain mandatory.
