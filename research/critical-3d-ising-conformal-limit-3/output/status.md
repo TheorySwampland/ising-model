@@ -1,6 +1,6 @@
 # 研究状态
 
-日期：2026-10-12。当前为第十五批，从已同步的 63a39a23 开始，起始工作树干净。恢复时已再次完整阅读 [ENTRY](../ENTRY.md)，保留 [固定题面](../input/problem.md) 的完整目标。上一批的原能量、热窗口、整张平面与自由接缝结果构成实质进展。本批取得无条件原能量方差和点态能量关联改进、完整自旋局部冷却的幂次窗口、真实交叉尺度的局部插入预算、原归一化场的均匀热输运，以及任意固定有限强度的完整体记录与随机后验极限。**本批未判定 \(A_c\) 的符号；完整联合命题尚未解决，完成一个研究批次不等同于达成目标。**
+日期：2026-10-12。当前为第十六批，从已同步的 354c8512 开始，起始工作树干净。恢复时已再次完整阅读 [ENTRY](../ENTRY.md)，保留 [固定题面](../input/problem.md) 的完整目标。上一批的无条件能量、原热窗口与完整后验结果构成实质进展。本批取得温度一致的能量方差速率、原比热与能量谱控制、特定复合量与原能量的正重叠、明确增长的完整体观测，以及全部固定局部偶观测的衰减与实际介观融合非一致性。**本批未判定 \(A_c\) 的符号；完整联合命题尚未解决，完成一个研究批次不等同于达成目标。**
 
 ## 完成条件
 
@@ -10,12 +10,142 @@
 | 存在固定 \(\Delta_\sigma\in(1/2,1)\) 和固定 \(c>0\) | 已证明 Coulomb 端点振幅 \(A_c\ge0\) 存在；其是否为零及零分支的异常指数、幅度仍未知 | 未完成 |
 | 全部实网格 \(a\downarrow0\) 的 \(\mathcal S'\) 场律收敛 | 经典 \(\Delta=1/2\) 归一化已有完整 Gaussian-or-zero 极限；原题允许范围内的非退化场尚未构造 | 未完成 |
 | 任意阶实 Schwartz 混合矩收敛 | 经典归一化已有全部矩收敛；原题的固定异常归一化仍未确定 | 未完成 |
-| 至少一个非高斯边缘律 | 原能量与点态能量关联有无条件改进；真实局部插入的绝对预算已支付，但非二次正下界及自适应外环的宏观容量下界仍缺失 | 未完成 |
+| 至少一个非高斯边缘律 | 真实局部插入与原能量已有正全自旋重叠，负 clock 项有原亏损上界；投影后的非二次正下界及原 native 宏观容量下界仍缺失 | 未完成 |
 | 完整 OS 性质，包括欧氏不变、反射正性和聚类 | 继承 tangent 与奇偶聚类结果保留其量词；原题的完整场仍未构造 | 未完成 |
 | 光滑分离点函数、单位 Riesz 二点和全部 Möbius 协变 | 分离点解析性有继承证明；次二次信息判据仍未支付，优化正包络也有二次代价。固定归一化与全律相似协变仍缺失 | 未完成 |
 | 或：严格否定确切模型与存在量词 | 若 \(A_c>0\)，已证明原题全部允许指数均不紧；尚未证明这一前提，故没有实际否定 | 未完成 |
 
 这份逐项判断是完成审计的当前结果：证据不足以将目标标记完成。工作仍在推进，不存在需要 Owner 补充资料才能继续的已确认阻塞。
+
+## 第十六批均匀温度的原能量与比热
+
+[原能量谱](../work/native-energy-spectrum.md) 直接在每个 homogeneous \(\beta\in[\beta_0,\beta_c]\)、\(\beta_0>0\)，使用其实际源方差 \(V_{\beta,N}\)、源势和 bubble。对覆盖能量盒的固定正 plateau 源 \(M_N=\sum_xg(x/N)\sigma_x\)，令
+\[
+d_N=-\kappa_{4,c}(M_N)/N^{10}\to0.
+\]
+这是原临界经典归一化的 raw deficit，两振幅分支都趋零。新证明保留
+\[
+V_{\beta,N}\asymp N^3\chi_{\beta,N},\qquad
+a=\chi_{\beta,N}/N^2,\quad b=B_{\beta,CN}/N,\quad b\le C\sqrt a.
+\]
+有限 native response 在准确方差取消后给
+\(\mathcal A\le CN^2\sqrt{\delta_\beta b}\)，同一温度的 plateau 则支付 \(\sqrt{V_{\beta,N}}/W_e\le CN^3\)。原 Gram 分散和普通 Lebowitz 分别给 \(N^{-1}+(\delta_\beta b)^{1/4}\) 与 \(b\) 上界。结合 raw \(D_{\beta,N}\le D_{c,N}\)，在 \(b=d_N^{1/7}\) 处分开，得到
+\[
+\boxed{\sup_{\beta_0\le\beta\le\beta_c}
+N^{-4}\operatorname{Var}_\beta(E_N)
+\le C[N^{-1}+d_N^{1/7}]\to0.}
+\]
+这里 \(E_N\) 每条 undirected 边计一次，不带额外 \(\beta_c\)。没有把局部有界倾斜当作整格温度的密度，也没有假设能量 covariance 随温度单调。
+
+前批完整星形的反射矩证明因此也对温度一致，给
+\(K_\beta(x)=o(|x|^{-2})\) 和梯度改进。原 spin transfer 的正谱支持于 \(r\le e^{-m_\beta}\)，与 MMS 组合支付
+\[
+G_\beta(x)\le C(1+|x|)^{-1}e^{-cm_\beta|x|},\qquad
+K_\beta(x)\le C(1+|x|)^{-2}e^{-cm_\beta|x|}.
+\]
+于是原 pressure 的二阶导数满足 \(p''(\beta)=\tfrac14\sum_xK_\beta(x)\) 及
+\[
+\boxed{m_\beta p''(\beta)\to0.}
+\]
+保留原整数平移 source cover \(d_M\le C(M/N)^2d_N\)，再取 \(R=L/m_\beta\)，可把它写成一个实际临界尺度的速率：
+\[
+\boxed{m_\beta p''(\beta)
+\le C d_{m_\beta^{-1}}^{1/7}
+[1+\log(1/d_{m_\beta^{-1}})]^{9/7}\to0.}
+\]
+所需 contact 项由 \(d_N\ge cN^{-7}\) 吸收；较大 cutoff 的代价已显式支付。此结论没有给出严格的比热指数不等式。
+
+## 第十六批实际能量 Fourier 与正谱
+
+同一 [原能量谱稿](../work/native-energy-spectrum.md#a-genuine-energy-fourier-axis) 将固定 oriented bond 的 covariance 视为完整局部 observable。允许镜面上的正矩表示给任意固定阶的方向差分
+\[
+|\Delta_v^a C_\beta(x)|
+\le C_a\eta(c|x|)|x|^{-2-a},\qquad \eta(R)\to0,
+\]
+只在保持完整支撑投影间隔的方向使用。有限角分割同时保留 \(v\cdot x\ge c|x|\) 和 Fourier 相位下界；两次离散分部求和使 dyadic annulus 的尾可和，构造连续离零的实际密度并证明
+\[
+\boxed{g_{E,\beta}(k)=o(|k|^{-1})}
+\]
+对 \(\beta\in[\beta_0,\beta_c]\) 一致。其临界值由局部一致热极限确定，不是在零测度动量轴上任意指定代表。
+
+选择 tangential single-layer bond，先在固定次临界温度构造完整 transverse-zero transfer。Lebowitz 与 spin mass 排除 \(r>e^{-2m_\beta}\)，故实际 Stieltjes 支持下端为
+\[
+\theta_\beta=2(\cosh(2m_\beta)-1)=4\tau_\beta+\tau_\beta^2.
+\]
+固定物理参考值的正测度 compactness，再由已确定的离零 Fourier 值识别临界测度；未求和可能发散的临界平面 covariance。最后得到
+\[
+\boxed{\sup_\beta\sqrt\lambda\,S_{E,\beta}(\lambda)\to0,
+\qquad
+\sup_\beta\frac{\nu_{E,\beta}([0,t])}{\sqrt t}\to0.}
+\]
+这是实际能量真空涨落谱。它与 spin excitation 中的热插入仍没有已付比较，不能单独改进 spin pole 的导数。
+
+## 第十六批原能量与负 clock 的直接联系
+
+[原能量重叠](../work/crossover-negative-response.md) 将上一批的局部异色路径重接推广到两个固定区域。对任意两个局部偶 monomial，准确事件是两份 overlap colour 的奇数标记均穿过两个区域、每个 FK cluster 的总标记为偶；必有正、负两条互不相交的跨域 cluster。两端有限 completion 保留外部路径，将事件接到两条指定 native 边，因此
+\[
+|\operatorname{Cov}(U,V)|
+\le C_{U,V}\operatorname{Cov}(\sigma_e,\sigma_f)
+\]
+对任意固定局部偶 polynomial 成立。常数依赖固定局部支撑，和两区间距无关；真实 replica normalizer 和 cluster 因子保留。
+
+应用到完整边界的 \(T_\theta\)，再用准确
+\(E_B-\mathcal H_{B,\theta}=\tfrac12K_\theta E_B\) 与局部正响应，得到
+\[
+\boxed{\begin{aligned}
+\operatorname{Var}_\theta T_\theta&\le C[\operatorname{Var}_\theta E_B+N^3],\\
+\operatorname{Cov}_\theta(T_\theta,E_B)&\ge c\operatorname{Var}_\theta E_B-CN^3,\\
+\operatorname{Var}_\theta E_B&\le C[\operatorname{Var}_\theta T_\theta+N^3].
+\end{aligned}}
+\]
+因此超过足够大 \(N^3\) 误差的原能量方差，有固定正比例被这个特定 \(T_\theta\) 的线性投影保留。原 heat-bath filter \(P_s\mathbf1_{[0,\lambda)}(K_\theta)\) 有同类比较，但误差扩大为 \(CN^3(1+s+\lambda^{-1})\)。真实交叉归一化还乘 \((\theta_N^*)^2\)，该量仍未被控制。
+
+同稿在准确 \(\mathbb Z_4\) Fourier flow 中沿固定 native 路径搬动局部中性 charge。正 edge coefficient 的比值一致有界，实际 character partition sums 因而给
+\[
+0\le\Lambda_C,C_P\le C\Delta_\theta,
+\qquad
+\int_0^{\theta_N^*}\mathcal N_T\,d\theta
+\le C\min\{1,N^3\theta_N^*D_0\}.
+\]
+该上界不支付减去 means 后的 covariance 下界，也尚无速率让右侧自动趋零。全自旋正重叠未被转成带噪非二次响应的正下限。
+
+## 第十六批明确增长的完整体观测
+
+[增长的体观测](../work/growing-bulk-response.md) 在固定观测盒使用 \(Y_x=\sqrt\alpha\,\sigma_x/N+\xi_x\)，参照保持当前真实 covariance \(C_{N,\nu}\)。原正 envelope 的 raw deficit \(d_N\) 对每个零场 ferromagnetic weakening 支配第四亏损。全阶 Wick remainder 的 \(L^1\) 由 \(d_N\) 控制，Coulomb kernel 则给一致 \(L^{5/2}\)；插值和全部 chaos 求和取得准确小强度锚点
+\[
+\sup_\nu\|L_{N,\nu,\alpha_0}-q_{N,\nu,\alpha_0}\|_{L^2(\gamma)}
+\le Cd_N^{1/6}.
+\]
+原白参照似然预算另给 \(p_\alpha-1\asymp(1+\alpha)^{-2}\) 与 \(\|\nabla(L-q)\|_{p_\alpha}\le C\alpha\)。精确 OU 降强度、显式 sector harmonic measure 和短时间梯度界组合，得到
+\[
+\boxed{\sup_\nu\|P_{N,\nu,\alpha}-N(0,I+\alpha C_{N,\nu})\|_{\rm TV}
+\le\frac C{1+\alpha}
++C\exp\{-c e^{-C\alpha\log(2+\alpha)}\log(1/d_N)\}.}
+\]
+因此 \(\alpha_N\to\infty\)、\(\alpha_N\log(2+\alpha_N)=o(\log\log(1/d_N))\) 支付完整记录比较，包括整条真实冷却交叉路径。一个明确选择是
+\(\alpha_N=\sqrt{\log\log(e^e+d_N^{-1})}\)，不是未定的对角选择。换成 continuum covariance 还需单独条件 \(\alpha_N\|C_{N,c}-C\|_{\rm HS}\to0\)。
+
+这仍是端点 TV 控制，不能对温度求导。由于 \(d_N\ge cN^{-7}\)，该窗口远小于 \(\log\log N\)。现有 sufficient energy recovery 上界为 \(C(\theta_N^*)^2N^5/\alpha_N\)，对 \(E_B/N^2\) 则为 \(CN/\alpha_N\)；两者尚未被新窗口支付，没有把这些 sufficient 条件报告成必要门槛。
+
+## 第十六批固定局部偶场与介观融合
+
+[局部偶融合](../work/local-even-fusion.md) 用两区域比较及原 bond-energy little-o，证明每个固定局部偶 observable 都有
+\[
+|\operatorname{Cov}_c(\Psi,\tau_x\Omega)|=o(|x|^{-2}),\qquad
+N^{-2}\sum_xh(x/N)(\tau_x\Psi-E\Psi)\to0\text{ in }L^2.
+\]
+任意实际 record 的条件投影也趋零。结论不需要其 Walsh 系数同号，且包括局部 heat-bath rate。普通更新率自平均本已由旧 \(O(r^{-2})\) 界支付，未被再次报告成动态极限定理。
+
+若 \(A_c>0\)，取原 block average \(m_R(x)=R^{-3}\sum_y\rho((y-x)/R)\sigma_y\)，构造同一实际量
+\[
+W_{N,R}(h)=N^{-2}\sum_xh(x/N)[m_R(x)^2-E m_R(x)^2].
+\]
+每个固定 \(R\) 时它趋零；每个固定 \(\epsilon>0\)、\(R=\epsilon N\) 时，原完整 Gaussian 场定理、明确的 Riemann 误差和高矩给出其平滑 Wick-square 极限。随后 \(\epsilon\downarrow0\) 的 Gaussian \(L^2\) 极限有严格正方差 \(2A_c^2\iint h(x)h(y)|x-y|^{-2}dxdy\)。两次分开的合法对角化给真实宽度
+\[
+R_N^\pm\to\infty,\quad R_N^\pm/N\to0,
+\qquad W_{N,R_N^-}\to0,\quad W_{N,R_N^+}\Longrightarrow:\!\mathsf G^2\!:(h)\ne0.
+\]
+正振幅分支因此迫使融合不一致。这不是对该分支的矛盾；只有额外支付一个排除这两种序列的 uniform fusion 估计，才能据此选择振幅。
 
 ## 第十五批无条件原能量与完整换律
 
@@ -1797,14 +1927,18 @@ e_p(n)=n^2\left(\frac{q_{n+1}-2q_n+q_{n-1}}{q_n}
 * 第十五批沿用同一个 arbitrary-observer NB2 和固定标记边 DSS Gram 恒等式，新加入实际冷却路径中方差因子的准确消去，以及通过截断 homogeneous susceptibility 支付的势下界。局部外壳转移另给完整 normalized 双副本／FK 推导，不把有限能量或连通性一句话当作宏观下界。有限二次加热的系数抽取只使用左侧 GKS 非负系数，没有把普通函数不等式升格为 coefficientwise 比较。
 * 第十五批点态能量结果使用已全文读取的 lattice-higher-point-convergence 矩 Hankel／local-cut 证明，新验证完整中心化星形与 shifted mirrors 的支撑条件；不依赖 composite MMS。原归一化窗口采用已有无振幅前提的相对 free-box capture。热谱积分与已全文读取的 TMI cutoff 结论区分；文中的 scalar Stieltjes 例子仅说明两种估计的差别，不是指定 Ising 反例。
 * 第十五批任意固定观测强度明确归功于已全文读取的 matched-sobolev-audit 续接，不将其再报成新方法；新增的是实际经典端点的完整续接与随机 posterior law。原白参照下正、逆密度矩分别保留各自 Bayes 漂移，双向熵 passage 单独支付。有限辅助读出强度在 lattice limit 后才送至无穷，没有隐藏随尺度增长的观测。
+* 第十六批均匀能量推导在每个 homogeneous law 中重新保留实际源 normalizer 和势，未把有限局部倾斜搬成整格温度换律。原 \(1/7\) 速率来自 subcritical bubble 的两种实际上界。能量 Fourier 证明以完整局部支撑的高阶镜面差分和 dyadic 求和选定离零代表，再构造 tangential single-layer 正谱，未先假设临界 transverse sum 有限。
+* 第十六批两区域局部偶 covariance 只保留一份完整重接证明，供原能量重叠与局部偶场两稿共用。负 clock 上界直接展开有限 \(\mathbb Z_4\) Fourier flow，保留 partition sum normalizer；它不提供 connected covariance 的下界。热浴 filter 的误差留在原谱算子下，没有套入未知谱隙。
+* 第十六批增长观测的全 chaos 锚点引用已修正的 Lee–Yang 高斯因子，而非较小的实际 Ising moment。OU contractive sector 已对照 [Carbonaro–Dragičević Proposition 5、41](https://arxiv.org/pdf/1609.03226) 的主文；新增的是显式 slit-sector harmonic measure、强度依赖的 Sobolev 预算及实际增长窗口。常数与衰减率没有从前批固定强度收敛中直接假定。
+* 第十六批融合稿保留两个不同的极限次序：固定有限 lattice width 后取尺度极限，以及固定 macroscopic smoothing 后再减小宽度。Riemann 误差、高矩、实际 centering 与两条全实尺度对角序列均写入正文。未从微观 Gibbs locality、已有分离点解析性或固定平滑场矩推断 uniform fusion。
 * 分离点光滑性并非另一个完全没有接口的障碍。本批完整阅读并沿用已有 [高阶解析性](../../critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)：在其平稳性、有限镜面多项式反射正性、二点离对角有界性和 Wick 上界前提下，每个已构造 tangent 的所有分离点矩核都有实解析代表。此继承结果不构造原题的固定纯幂、全序列极限，也不证明其共形性；没有为其组织额外独立复核。
 * 写入正文的新数学结论均给出解析推导。文件验收检查涉及引用路径、控制字符与基本排版，不构成定理认证。支线曾以小图枚举探索一般单边曲率不等式，但没有取得一般证明，也没有将有限观察用于指定临界模型的结论。按入口要求没有额外组织独立复核。
 
 ## 接续方向
 
-原题仍须进一步判定常数 \(A_c\)。若能证明 \(A_c>0\)，已有非退化经典场极限已经给出对原题全部允许指数的严格否定；若证明 \(A_c=0\)，则需控制无限逆刚度分支中的异常尺度与幅度。经典归一化的场唯一性和全阶矩收敛已支付，不应再次当作这条端点路线的未解接口。第十五批已取得不选振幅分支的原归一化热窗口，以及保持临界谱整个质量区间的 \(\Psi_c\) 约束；尚缺原第四亏损或原谱 profile 的速率，以及决定临界分支的新估计。单独的局部正质量不能被当作原协方差有谱隙。
+原题仍须进一步判定常数 \(A_c\)。若能证明 \(A_c>0\)，已有非退化经典场极限已经给出对原题全部允许指数的严格否定；若证明 \(A_c=0\)，则需控制无限逆刚度分支中的异常尺度与幅度。经典归一化的场唯一性和全阶矩收敛已支付，不应再次当作这条端点路线的未解接口。原归一化热窗口、临界谱积分 \(\Psi_c\)，以及第十六批 temperature-uniform 原比热／能量谱现都提供实际约束；尚缺决定临界分支的估计和原第四亏损或原谱 profile 的绝对速率。能量真空谱与 spin excitation 的热插入并非同一对象，需要新的原矩阵元比较。单独的局部正质量不能被当作原协方差有谱隙。
 
-平面／体比率给出原次临界可观测量对零振幅分支的必要条件，但没有正下界选择分支。第十五批已将特定 \(E_B/N^2\) 的方差小量推广到实际固定冷却区间，并使原能量点态 covariance 成为无条件的 \(o(|x|^{-2})\)；完整自旋局部稳定也已有幂次窗口。下一步仍须控制真实 \(\theta_N^*\) 尺度上的能量重叠与上积分性。局部偶插入的二次积分分母现已支付，其正第四残差的绝对积分趋零，负残差及完整带噪后验长度有有限预算。可用的新目标是这个准确负 clock 响应的非零下界，或能量重叠的实际紧性；不能再把上述已完成预算列为缺失。
+平面／体比率给出原次临界可观测量对零振幅分支的必要条件，但没有正下界选择分支。特定 \(E_B/N^2\) 的实际路径方差小量、完整自旋局部稳定幂次窗口及原能量点态 little-o 均已支付。第十六批又将特定 \(T_\theta\) 与原能量的方差、正全自旋重叠及 slow-sector 比较闭合到明确局部误差；不能继续把这一联系本身当作缺失。真正未付的仍是 \(\theta_N^*\) 归一化能量或该局部误差的紧性、上积分性，以及准确负 clock 响应在实际记录下的非零下界。局部二次积分分母、正第四残差趋零、有限负残差和后验长度预算均已存在；新的 \(N^3\int\Delta_\theta d\theta\) 上界也没有提供所需下限。
 
 原态非高斯性的具体目标进一步集中到 plaquette 恢复路径的条件差商 \((K_{e,+}-K_{e,-})/(V_{e,+}-V_{e,-})\)。其分子已非负，分配已承载几乎全部原亏损；还需它在承载固定比例方差的步骤上达到 \(V_N\) 量级。新 Gram 热响应关系提供可尝试结合的原二阶导数约束，但本身不下界这个四阶差商。桥的 source-average 校准和短回路平方增益均不足。实际非线性外部的集体条件关联损失和确定 plus 响应仍是其它可用路线，保留未证 wired 上界的范围。
 
@@ -1816,9 +1950,13 @@ e_p(n)=n^2\left(\frac{q_{n+1}-2q_n+q_{n-1}}{q_n}
 
 第十五批的几何尝试也未取得该下界。在 \(A_c>0\) 的已付热稳定窗口中，令 \(z=(\beta_c-\beta)N^2\sqrt{\delta_N}\to0\)，原谱估计反而给 \(m_\beta N\le Cz^{1/3}\to0\)。因此付得起的原记录转移处于相关长度以下，不能据此调用固定次临界的远场 OZ 几何。自由边界支线同样未支付完整二维界面的 fourth-response charge；没有另增重复障碍稿。
 
+第十六批的新能量 little-o 可使相邻移动两源的合并 positive-current support 连通概率趋一，但这份支撑还含 even-current 增广边和未标记外环。它并不等于两个原 native odd 分量的相交或空间变厚，故未被报告成容量下界。桥响应重求和也已与旧 single-copy bridge 恒等式去重，没有新增重复稿。
+
 局部补偿在满足 \(q_NL_N\to0\) 的增长时间已经有正亏损，尚需显著提前到固定时间，或取得更强的同源转移，才能改善原态结论。指定协方差输运后的 \(C_{\varepsilon,T}D_0\) 长度界现覆盖任意增长的正源分割；需要的是这个实际形状记录的独立正下界。反射双源的原始正长度来自协方差变化，同约束控制回路又准确返回原律。不同约束的交换子仍是原热残差。更多坐标和回路本身都不提供缺失的下界；另行重标度观测或能量时必须重新支付噪声与源预算。
 
-辅助场方向已支付稀疏分隔网和正振幅分支典型条带的完整记录压缩，也已给出准确删域权重及零外部到自由域的有符号比较。第十二批取得真正自由表面的 \(\chi_\partial=o(N)\) 与势平方 \(\mathcal B_N=o(N)\)，并直接控制 \(q\) 下的非恒定源似然和条件协方差。第十三批把有符号自由 covariance 写成 \(C_D+R\)、\(R\succeq0\)，其 \(L^2_{\rm loc}\) 修正由原界面正响应积分承载。整张原平面预测能量、一维接缝的完整物理耦合区间及加权切向均值已支付；第十五批又使完整 bulk record 和随机 posterior 覆盖每个固定有限强度，包含双向熵。这些不应再次列为缺失。真正未付的仍是二维界面 \(R=0\)、准确标量 \(z_{\mathrm f}/Z\) 内的自由体协方差，以及固定 lift 的 \(o(1)\) 势平方预算。随尺度增长的观测若被用于重建，还需新的预算。零 trace 与现有比较不足以推断内部调和性，仍需要原模型内部方程或整个二维界面响应估计。
+辅助场方向已支付稀疏分隔网和正振幅分支典型条带的完整记录压缩，也已给出准确删域权重及零外部到自由域的有符号比较。第十二批取得真正自由表面的 \(\chi_\partial=o(N)\) 与势平方 \(\mathcal B_N=o(N)\)，并直接控制 \(q\) 下的非恒定源似然和条件协方差。第十三批把有符号自由 covariance 写成 \(C_D+R\)、\(R\succeq0\)，其 \(L^2_{\rm loc}\) 修正由原界面正响应积分承载。整张原平面预测能量、一维接缝的完整物理耦合区间、加权切向均值和任意固定强度的完整 bulk posterior 均已支付；第十六批还给出一个明确增长且对实际冷却路径一致的完整记录窗口。这些不应再次列为缺失。新窗口尚未支付特定能量的重建或温度导数，也没有关闭二维界面 \(R=0\)、准确标量 \(z_{\mathrm f}/Z\) 内的自由体协方差及固定 lift 的 \(o(1)\) 势平方预算。零 trace 与现有比较不足以推断内部调和性，仍需要原模型内部方程或整个二维界面响应估计。
+
+局部偶代数现在提供另一条明确接口：每个固定局部偶 observable 的 \(N^{-2}\) 场为零，但 \(A_c>0\) 下有实际介观 block square 收敛到非零 Gaussian Wick square。两条趋于无穷且为 \(o(N)\) 的宽度序列已实现这两种行为，故 uniform fusion 不能被静默假定。若要由此排除正振幅，必须从原局部相互作用或 current 结构支付一个足够明确的融合宽度范围和误差；现有固定场矩、解析性及 microscopic Markov 性没有完成这一步。
 
 二点方向现有精确带符号漂移式；在 \(A_c=0\) 分支，实际中心曲率的条件收敛仍须与正二次漂移的可积控制配合，才能得到原题的固定归一化。本批从逆协方差流取得了经典端点的真实尺度结论，但不同动量之间的温度差仍没有符号，不能直接给出异常幅度。可以寻找同时控制该色散差与幅度漂移的原谱或 current 机制。只证明异常指数稳定，或只控制无符号曲率预算，仍未解决非零异常幅度。
 
@@ -1826,4 +1964,4 @@ e_p(n)=n^2\left(\frac{q_{n+1}-2q_n+q_{n-1}}{q_n}
 
 第八批曾探索 Gaussian 正源的尺度单调性。所得径向响应重写与既有 magnetic virial、pressure-flow 结果重叠，GKS 与反射正性没有补足空间衰减比率的排序；该尝试没有取得新控制不等式，因此未增加重复文档。第十批对磁压、wired 响应和自由半空间的检查同样没有取得决定 \(A_c\) 的上界，未将继承的条件饱和或一般压力判据重复写成新结果。
 
-第十五批构成实质进展：取得无条件实际路径能量方差和点态能量关联改进、完整自旋局部冷却幂次窗口、原归一化场与记录的均匀热输运、积分临界谱约束、真实交叉尺度的全边界局部插入预算，以及任意固定有限强度的完整 bulk record／随机 posterior 与双向熵极限。没有得到决定 \(A_c\) 的估计；原题异常指数与幅度、非高斯性和全部 Möbius 协变仍开放。目标保持 active；没有作出完成、暂停或阻塞声明。文件验收只涉及链接与排版，不是定理认证；没有新增独立复核流程。
+第十六批构成实质进展：取得均匀温度的原能量方差速率、单临界尺度比热约束及实际能量 Fourier／正谱，特定局部插入的正全自旋能量重叠与负 clock 亏损上界，明确增长的完整体观测窗口，以及全部固定局部偶场消失与真实介观融合的两种极限。没有得到决定 \(A_c\) 的估计；原题异常指数与幅度、非高斯性和全部 Möbius 协变仍开放。目标保持 active；没有作出完成、暂停或阻塞声明。文件验收只涉及链接与排版，不是定理认证；没有新增独立复核流程。
