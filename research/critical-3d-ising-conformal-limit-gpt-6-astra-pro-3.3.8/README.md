@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 36 已发布于 [a55f101d](https://github.com/ACACIA0047/ising-model/commit/a55f101d6bedfb2343391a50de0b8e6659af19f8)。[发布核对](msg/publication-batch-36.json)保存实际父提交 7eb25bf1、7 个文件共 183,523 字节的完整逐字与 Git blob 回读，以及其余十三个 unit 子树不变；从前一数学提交至实际父提交无并发增量。PM 全稿完整非作者 PASS 与作者实际全文接受均已保存，原始问题保持开放。
+
 批次 35 已发布于 [7eb25bf1](https://github.com/ACACIA0047/ising-model/commit/7eb25bf1a0a5a52027bb88ce7a51736962cd3374)。[发布核对](msg/publication-batch-35.json)保存实际父提交 3c981e22、9 个文件共 212,132 字节的完整逐字与 Git blob 回读，以及其余十三个 unit 子树不变；八个并发提交、144 个外部路径全部保留。完整非作者 PASS 与共同作者实际全文接受已保存，root 的个人收审继续如实 pending；临时接续没有代签或改写冻结形成记录。
 
 批次 34 已发布于 [8bf5e2c6](https://github.com/ACACIA0047/ising-model/commit/8bf5e2c6f47bfe2047300fd19d7754fe9d7fb713)。[发布核对](msg/publication-batch-34.json)保存实际父提交 3d596fcf、9 个文件共 246,023 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；七个并发提交、113 个外部路径全部保留。本批接续保存这份发表后生成的回执。
@@ -46,7 +48,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十六批把真正全 K 删除图上的全部 parity-odd 簇纳入一个集体响应下界：保留零质量奇簇，以源质量的最小完美匹配计费，再按原 vacuum 在 K 上的实际边际平均，得到 \(0\le\mathcal M_K\le R_K\le L_K\le V\)。有限条件单调耦合和无限局部极限均已支付；这个证书也适用于原 history 权重下的真正 far 源。实际匹配费用的宏观正平均仍未证明，完整原题继续开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第三十七批把完整奇簇匹配费用对标记数的二次预算改进为线性预算：对真正自由删边图、两个非负源及全部零质量奇簇，\(\mathbb E_Hm_A(f,g)\le\chi e^{2b}|A|F_{*,H}^fF_{*,H}^g\)。随机外部奇簇数的倒数和标记重数均在原概率下支付，常数不依赖删除集或其矩。在原真空标签与原高斯历史律下，全部 \(|\partial B|\le m_N=o(N)\) 扇区的匹配证书消失；这个标记数不是查询时钟，也不能由证书消失反推真实响应消失。完整匹配证书的宏观正平均仍未支付。
+
+本批采用保持候选文件名和形成时序不变的 [PMB 主稿](work/linear-parity-matching-budget-candidate.md)、[完整独审](msg/review-linear-parity-matching-budget-candidate.md)、[作者形成与实际接受](msg/formation-linear-parity-matching-budget-candidate.md)、[报告](output/batch-37.md)和[来源账](input/batch-37-source-ledger.json)；另保存此前的 [LC 探索](work/exploration-low-parity-cost-after-batch-36.md)。PMB 全稿 PASS、必修 0、完整非作者票 1；LC 保持探索地位，未增加独审票。
+
+第三十六批把真正全 K 删除图上的全部 parity-odd 簇纳入一个集体响应下界：保留零质量奇簇，以源质量的最小完美匹配计费，再按原 vacuum 在 K 上的实际边际平均，得到 \(0\le\mathcal M_K\le R_K\le L_K\le V\)。有限条件单调耦合和无限局部极限均已支付；这个证书也适用于原 history 权重下的真正 far 源。实际匹配费用的宏观正平均仍未证明，完整原题继续开放。
 
 [第三十六批报告](output/batch-36.md)、[PM 完整证明](work/parity-cluster-matching-response-batch-36.md)及[完整非作者 PASS](msg/review-parity-cluster-matching-batch-36.md)绑定 524-LF 冻结主稿，覆盖 PM1–PM25 与全部未编号论证，必修 0。[形成与作者接受](msg/formation-parity-cluster-matching-batch-36.md)和[来源账](input/batch-36-source-ledger.json)保留唯一作者 linear_response、唯一完整非作者审者 root、实际全读与接受次序，以及 true marginal 与未声称的 joint law 区别。单删边另得 \(R_e\ge G_H(u,v)L_e/[1+G_H(u,v)]\)；多删边的一致比例没有被推出。后置低 parity 与线性预算不回填为 PM 前件。
 
