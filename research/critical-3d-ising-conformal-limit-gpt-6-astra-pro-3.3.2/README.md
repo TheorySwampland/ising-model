@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 127 — original-row fifth occupation bound and actual moment limits
+## Latest research batch: 128 — the largest individual two-edge score is insufficient
+
+The [batch128 report](output/batch128-report.md) adopts the completely reviewed [ORX proof](work/maximum-two-cut-edge-certificate-scale-obstruction.md). Positive-definite Fourier inversion gives the full Gaussian potential maximum. The fourth-order sign bounds each true-hole two-edge score by \(2F_0^2\), and the exact original one-visit identity gives \(E_QT_S\le2F_0^2\). Jensen then proves a lower bound of order \(\sqrt R\) for the defined maximum-score certificate, with \(D_\chi=\chi/\lambda_R\), the prescribed temperature and critical normalization retained. The susceptibility estimate \(D_\chi\ge1/s\) is justified by finite degree-six integration and the actual critical limiting argument.
+
+The broader necessary score budget is confined to ORX10's stated class. Individually valid response bounds cannot simply be added. No actual inverse-row lower bound, favorable event probability, Binder floor or conformal scaling limit follows. The [complete reception record](work/review-maximum-two-cut-edge-certificate-scale-obstruction.md) retains the original acceptance and its separate later chronology supplement. The unreviewed OR companion remains context only. [Batch127](https://github.com/ACACIA0047/ising-model/commit/489b36996c61652e8de386bb74502abaa15f3ec9) has complete remote readback.
+
+## Previous research batch: 127 — original-row fifth occupation bound and actual moment limits
 
 The [batch127 report](output/batch127-report.md) adopts the fully reviewed [OF manuscript](work/original-susceptibility-row-fifth-occupation-moment.md). At every fixed subcritical temperature, the full susceptibility endpoint row and the complete sourced-plus-vacuum root component obey \(E_Q(N/\chi)^5\le C_5\), uniformly in temperature. The proof checks the finite fifth-trace hypotheses with constant source, then passes the exact finite root prior by complete-component total variation and bounded fifth truncations. No fifth-power uniform integrability is presumed.
 

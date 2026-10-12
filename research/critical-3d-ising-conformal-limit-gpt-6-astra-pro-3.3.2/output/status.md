@@ -2,6 +2,22 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 128 status — maximum two-cut-edge certificate obstruction adopted
+
+**Original proposition: OPEN.** The [batch128 report](batch128-report.md) adopts [ORX1–10](../work/maximum-two-cut-edge-certificate-scale-obstruction.md). Under the original row, \(0\le b_S\le2F_0^2\) and \(E_QT_S\le2F_0^2\). The resulting exact certificate inequality is
+
+\[
+\mathcal B\ge\frac{D_\chi\sqrt{C_R}}{2F_0}
+\ge\frac{D_\chi\sqrt R}{\rho\sqrt{32Le^{3/2}}}
+\ge\frac{\sqrt R}{s\sqrt{32Le^{3/2}}}.
+\]
+
+Every constant and normalization is retained on the all-real fixed-\(s\) tail. The proof supplies the finite susceptibility derivative bound with coefficient six, local absolute continuity, free critical passage and \(D_\chi\ge1/s\). A certificate using any \(0\le h_S\le A_RF_0^2\) has the corresponding denominator \(\sqrt{8Le^{3/2}(2+A_R)}\); boundedness requires \(2+A_R=\Omega(R)\). This is a restriction on that expression and score class. It gives no lower bound on actual \(\mathcal J\), no permission to sum individually compared scores, and no original small-loss estimate.
+
+The sole complete nonformer reviewer is microscopic_response_independent_review; inverse_loss_frontier formed ORX and actually accepted the full report. The later reading-sequence clarification and separate supplemental acceptance remain in chronological order as unchanged complete originals. Root's actual127-LF mathematical reception and subsequent39-LF document reception preserve their distinct scopes, with no extra vote. All five raw reader bodies, five reversible main edits, twenty displays,38 source objects,51 aliases and four immutable carriers are checked. OR286 remains unreviewed context and is not a premise. Root did not run the packager's assembler or inherit whole source-ancestor readings.
+
+The original inverse-row bound, Binder floor, fixed pure-power normalization, full real-mesh uniqueness and full non-Gaussian conformal/OS/clustering hierarchy remain open. The conditional field-law-to-required-Schwartz-moments transfer remains paid. [Batch127](https://github.com/ACACIA0047/ising-model/commit/489b36996c61652e8de386bb74502abaa15f3ec9) has complete remote readback; the fresh-parent publication preserves all other units, shared files and undeclared own-unit files.
+
 ## Batch 127 status — original susceptibility-row fifth occupation moment adopted
 
 **Original proposition: OPEN.** The [batch127 report](batch127-report.md) adopts [OF1–28](../work/original-susceptibility-row-fifth-occupation-moment.md) with a complete independent PASS, actual coauthor acceptance and the reviewer's later verification. The accepted finite F5 theorem is used with constant-source rates \(q_i=1/\chi_\beta\), weights \(w_i=1\) and \(F_i=\chi_\Lambda(i)\). GKS verifies the finite hypotheses. The rooted source law uses \(G_\Lambda(0,y)/\chi_\Lambda(0)\), including the physical root and all positive even current counts. The original infinite-volume row therefore satisfies

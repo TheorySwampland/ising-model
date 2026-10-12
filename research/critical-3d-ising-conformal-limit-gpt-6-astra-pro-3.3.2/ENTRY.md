@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 128 — scale obstruction for the maximum two-edge certificate
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch128 report](output/batch128-report.md) adopts [ORX](work/maximum-two-cut-edge-certificate-scale-obstruction.md). For the original full Gaussian and susceptibility row, the expression \(\mathcal B=\nu\sqrt{C_R/(T_S+b_S)}\), with \(b_S\) the maximum individual two-cut-edge response score, satisfies \(\mathcal B\ge D_\chi\sqrt{C_R}/(2F_0)\ge\sqrt R/[s\sqrt{32Le^{3/2}}]\) on the fixed-\(s\), all-real-scale tail. Its value therefore cannot remain bounded.
+
+The conclusion concerns this explicit certificate. It gives no lower bound on the actual inverse-loss row. ORX also proves that a pointwise score budget \(h_S\le A_RF_0^2\) needs \(2+A_R\) at least proportional to \(R\) for its associated expression to stay bounded. A joint loss comparison must justify any sum of scores. The [full review and actual reception](work/review-maximum-two-cut-edge-certificate-scale-obstruction.md) preserve the true denominator, original mass and unresolved small-loss problem. [Batch127](https://github.com/ACACIA0047/ising-model/commit/489b36996c61652e8de386bb74502abaa15f3ec9) has complete remote readback.
+
 ### Current continuation: batch 127 — fifth occupation moment in the original susceptibility row
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch127 report](output/batch127-report.md) adopts [OF](work/original-susceptibility-row-fifth-occupation-moment.md). For every fixed \(\beta<\beta_c\), the original susceptibility endpoint law and complete sourced-plus-vacuum root component satisfy \(E_Q(N/\chi)^5\le C_5\), with one constant independent of \(\beta\). The finite-volume construction retains its exact root denominator \(\chi_\Lambda(0)\); the accepted finite fifth-trace theorem is applied with constant-source rates \(1/\chi_\beta\). The subsequent original-row limit is proved explicitly.
