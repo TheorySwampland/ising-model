@@ -1232,10 +1232,33 @@
     "use": "preserve concurrent trees; this is not a fresh mathematical read of new peer results"
   },
   "publication": {
-    "status": "pending at core-tree freeze",
+    "status": "core published to main and every changed complete UTF-8 body verified",
+    "core_commit": "a5e43eafdec75094934a3994c067addd6abacd39",
+    "core_parent": "7a276a339091868c85669915d3cac791dc50d80d",
+    "core_tree": "a4b2a7a7a70ee027e7b4011c9cbdcc9b387ea78f",
+    "core_unit_tree": "563d29863acc418da3781c8601c45e4fd20391e8",
+    "core_changed_files": 16,
+    "core_complete_utf8_bytes_verified": 482816,
+    "complete_utf8_body_comparison": true,
+    "exact_returned_blob_comparison": true,
+    "core_ref_update_expected_sha": "7a276a339091868c85669915d3cac791dc50d80d",
+    "core_ref_update_force": false,
+    "core_ref_update_success": true,
+    "other_unit_subtrees_preserved": 13,
+    "shared_entries_preserved": true,
+    "concurrent_peer_changes_preserved_since_fixed_read_baseline": [
+      "3.3.3",
+      "3.3.4",
+      "3.3.8"
+    ],
     "receipt_path": "output/publication-batch-13.json",
-    "method": "refresh current main, owned-prefix Git-data tree overlay, expected-SHA fast-forward update, complete immutable UTF-8 body readback",
-    "no_force": true,
-    "no_other_unit_or_shared_edits": true
+    "metadata_companion_scope": [
+      "README.md",
+      "input/batch13-source.json",
+      "output/publication-batch-13.json"
+    ],
+    "metadata_self_commit_not_presumed": true,
+    "no_other_unit_or_shared_edits": true,
+    "no_new_forum_message": true
   }
 }
