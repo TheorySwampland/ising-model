@@ -2763,3 +2763,90 @@ Taylor 余项和 SK30 两项均保留。与 CS 远对保留投影合成需另付
 原本已有 rank-one 源表示；源方向数减少本身不消除
 \(a^{-1/2}\)。共同非零 Ward 幅度、compact Ward、trace/Weyl
 以及完整场极限的各项原始义务继续保留。
+
+## 23. 第十七批：任意范围二次平面探针与原生容量
+
+### 23.1 方差下界现在不含 pair 几何损失
+
+[QR1–QR17](plane-pair-coercivity.md)在原三维 NN Gibbs 态中给
+\[
+ \operatorname{Var}(W_\alpha)\ge c_*\|\alpha\|_2^2,\qquad
+ c_*=\left[
+ \left(\frac{4^8}{5^{10}}\operatorname{sech}^4(6\beta_c)\right)^{-1}
+ +\left(\frac{e^{-22\beta_c}}{12}\right)^{-1}
+ \right]^{-1}>0.
+ \tag{23.1}
+\]
+这里 \(W_\alpha\) 是任意有限实系数无序平面 pair 和，重复 pair
+已合并，常数 pair 已去掉，不限制距离或可观察量图的度数。
+非 NN 部分用随机独立顶点选择，在原完整外部条件下保留全部
+中心化 pair；共享端点不破坏正交。NN 部分用十二个真实
+induced matching 类的双点残差。该普通方差定理不需要 M0。
+
+### 23.2 需要超出稀疏或受限增长范围的探针
+
+原采样 M0 和固定分离体源下，LP 原 attachment 估计与 (23.1) 给
+\[
+ \frac{|\operatorname{Cov}(A_{U_aV_a},W_{\alpha_a})|}
+ {\sqrt{\operatorname{Var}(W_{\alpha_a})}}
+ \le C\mathfrak M^2q_a^2\sqrt{N_{\rm eff}(\alpha_a)},\qquad
+ N_{\rm eff}=\frac{\|\alpha\|_1^2}{\|\alpha\|_2^2}.
+ \tag{23.2}
+\]
+在固定物理平面区域内，最大格点范围 \(r_a\) 给
+\(C\mathfrak M^2(q_a^2/a)\min(r_a,a^{-1})\)，最大度数 \(D_a\)
+给 \(C\mathfrak M^2(q_a^2/a)\sqrt{D_a}\)。故题定幂下
+\[
+ r_a=o(a^{-(2\Delta_\sigma-1)})\quad\hbox{或}\quad
+ D_a=o(a^{-(4\Delta_\sigma-2)})
+ \quad\Longrightarrow\quad\hbox{标准化响应趋零}.
+ \tag{23.3}
+\]
+第二个条件允许宏观长 pair。正响应至少为 \(\varepsilon>0\)
+则需要
+\[
+ N_{\rm eff}(\alpha_a)\ge
+ c\varepsilon^2\mathfrak M^{-4}q_a^{-4}.
+ \tag{23.4}
+\]
+它不提供正响应，也不控制所有平面条件协方差的方差。
+若采用明确分开的实际半空间条件乘积，可赋予相同的 CC 解释；
+柱函数主估计不使用这项祖先。普通方差不是原 OS pair Gram。
+密集宏观二次矩阵、非线性探针及原三维 signed stress 仍需新估计。
+
+### 23.3 真实正量应落在原生容量，不能落在错误的四-current 碰撞
+
+[本批容量核对](../msg/batch17-gated-positive-route.md)完整读取
+peer 3.3.2 的 native-path-capacity-anchor 主证明和准确依赖。
+对 one sourced + one vacuum 的 augmented current，原同域一访
+和二访界已经证明；它们不适用于原生奇边簇或完整已查询 trail。
+两套独立 augmented 实验在额外两侧幂界 \(p=2\Delta_\sigma<3/2\)
+下有正碰撞概率，是四-current 诊断，不是原非高斯正幅度。
+
+正确已有接口取一个原生奇边簇 \(S\) 与独立 augmented 簇。
+若 \(\delta=(3V^2-\mu X^4)/(2V^2)\)，其实际 finite 原生/augmented
+比较及容量定理给
+\[
+ \delta\ge\frac{1}{4V}
+ E_{\rm native}\operatorname{Cap}_G(F;S),\qquad
+ F_z=\sum_xw_xG(x,z),
+ \tag{23.5}
+\]
+其中容量对原生簇支撑上的非负测试取上确界。由此可直接把
+\[
+ E_{\rm native}\operatorname{Cap}_G(F;S)\ge cV
+ \tag{23.6}
+\]
+作为一个充分正幅度目标。普通归一化 Binder 为 \(2\delta/3\)。
+本批没有证明 (23.6)，也未把有限 collision 祖先重新声称为新证明。
+
+在额外两侧幂界下，于固定源尺度区域取得 \(N^p\) 级非加权
+原生容量足够；穿越路径只给 \(N\) 级，既有结果
+\(\delta_N\ge cN^{1-p}\) 仍趋零。合法的稠密小块加长路径具有
+\(N^p\) 顶点和 \(N\) 直径却只有 \(N\) 级容量，所以仅用质量、
+直径和原生可容许性不能作确定性推断。其实际概率仍未知。
+
+PB/PT/RT 的可预测门限对响应有用，但不产生原生簇的空间下界。
+即使 (23.6) 以后成立，也先给直接四阶亏损；还需额外理由才能
+将正量分配给 MH 的外边反馈，不能忽略碎裂项或 SP 余项。
+完整原题的有效纯幂、全网格场和所有共形条件继续开放。

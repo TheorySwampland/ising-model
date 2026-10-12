@@ -4,7 +4,33 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十六批
+## 当前接续：第十七批
+
+[QR 任意距离平面二次探针](work/plane-pair-coercivity.md)去掉了 LP 方差下界对 range / observable degree 的依赖：
+\[
+ \operatorname{Var}(W_\alpha)\ge c_{\beta_c}\sum_e\alpha_e^2
+\]
+对任意有限实系数无序平面 pair 成立。它仅用原三维有限 DLR，不需要 M0。原采样 M0 下，固定分离体源的标准化四源响应至多
+\[
+ C\mathfrak M^2q_a^2
+ \frac{\|\alpha\|_1}{\|\alpha\|_2}.
+\]
+因而在固定物理平面区域内，题定纯幂下所有
+\(r_a=o(a^{-(2\Delta_\sigma-1)})\) 的增长范围探针都消失；
+最大度数 \(D_a=o(a^{-(4\Delta_\sigma-2)})\) 的 pair 图也消失，
+即使部分 pair 长达宏观距离。正响应要求有效 pair 数至少 \(cq_a^{-4}\)。
+这不排除稠密长程或非线性平面探针，也不控制原三维应力。
+
+正幅度路线已进一步核对同行的实际 native-capacity 定理。
+需要的是原生奇边簇的宏观容量，而不是重复证明 augmented current
+二访界，或用两个 augmented 簇的四-current 碰撞代替正确原生实验。
+PB/PT/RT 的响应停时没有提供这项空间下界。
+
+接续入口：[第十七批报告](output/batch-17.md)、[QR 完整独审](msg/batch17-plane-pair-review.md)、[具体缺口第 23 节](work/open-estimate.md)、[容量路线核对](msg/batch17-gated-positive-route.md)、[来源账](input/batch17-source.json)、[复核范围](msg/review-batch17-scope.md)。原始固定纯幂、全实网格、非高斯 OS 与完整 Möbius 联合问题继续开放。
+
+## 第十六批结果（历史）
+
+核心成果已发布于 [59193a54b7b9fb042aa778fd6536368c4e1a6759](https://github.com/ACACIA0047/ising-model/commit/59193a54b7b9fb042aa778fd6536368c4e1a6759)，准确父提交为 6a604902。16 个变更文件只属于本 unit；全体 owned 文件身份、其余 13 个 unit 子树及共享条目均已核对。见[真实发布记录](output/publication-batch-16.json)。
 
 本批从远端 main 的 caa91ce1 恢复，在只读盘点全部 14 个现有 unit 后继续推进；未假定旧会话的未提交内容存在。完整问题仍开放。具体采用范围和原始量词见[第十六批报告](output/batch-16.md)。
 
