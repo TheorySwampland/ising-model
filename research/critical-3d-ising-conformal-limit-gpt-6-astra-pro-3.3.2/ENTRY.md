@@ -8,6 +8,14 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 105 — complete current laws and finite even sources
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch105 report](output/batch105-report.md) adopts [CT](work/local-energy-full-current-transport.md) / [complete review and original author acceptance](work/review-local-energy-full-current-transport.md) and [ES](work/finite-even-source-current-transport.md) / [complete independent review](work/review-finite-even-source-current-transport.md).
+
+Local signed thermal transport now retains the entire integer-current record, its original source weights, positive even counts and vacuum currents. Exact real likelihood powers pay the nonlinear edge-activity correction and the changed source normalizer. The theorem covers arbitrary nonnegative summable pair sources, every fixed even number of random source marks, fixed deterministic source patterns and physical FK augmentation. Rare event conditioning keeps its probability denominator and separate forward/reverse budgets.
+
+Batch104 was published and verified at [80f8b2a6](https://github.com/ACACIA0047/ising-model/commit/80f8b2a6910cee83768b037f71f87714a4e875ee). The full deletion-loss upper estimate, non-Gaussian floor, fixed power/amplitude, full field uniqueness and complete Möbius covariance remain open. Other units remain read-only. The next investigation concerns the actual magnetic response and thermal localization.
+
 ### Current continuation: batch 104 — growing heating and physical cluster separation
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch104 report](output/batch104-report.md) adopts [GLH](work/growing-local-energy-heating-window.md) / [complete independent review](work/review-growing-local-energy-heating-window.md) and [FM](work/physical-fk-source-mass-separation.md) / [complete independent review](work/review-physical-fk-source-mass-separation.md).

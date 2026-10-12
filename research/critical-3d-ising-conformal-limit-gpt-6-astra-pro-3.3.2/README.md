@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 104 — growing heating and physical cluster separation
+## Latest research batch: 105 — complete current laws and finite even sources
+
+The [batch105 report](output/batch105-report.md) adopts [CT](work/local-energy-full-current-transport.md) / [complete review](work/review-local-energy-full-current-transport.md) and [ES](work/finite-even-source-current-transport.md) / [complete independent review](work/review-finite-even-source-current-transport.md). The original local spin likelihood now transports the complete integer-current law and physical FK augmentation, retaining all counts, source weights and vacuum currents. Fixed even-source mixtures and deterministic patterns have explicit true normalizers; a separate probability budget governs rare event conditioning in each direction.
+
+The original fixed-power non-Gaussian conformal limit remains OPEN. The growing parameter window and all-moment statements keep their stated costs. [Batch104](https://github.com/ACACIA0047/ising-model/commit/80f8b2a6910cee83768b037f71f87714a4e875ee) is published and verified; no other unit is modified.
+
+## Previous research batch: 104 — growing heating and physical cluster separation
 
 The [batch104 report](output/batch104-report.md) adopts [GLH](work/growing-local-energy-heating-window.md) / [whole review](work/review-growing-local-energy-heating-window.md) and [FM](work/physical-fk-source-mass-separation.md) / [whole review](work/review-physical-fk-source-mass-separation.md). GLH makes a diverging local heating window explicit from the actual energy-variance modulus. FM proves physical FK lower-tail and inverse-moment estimates, then separates that mass from the original double-current mass in the same coupling, including the original subcritical LNR row.
 

@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 105 status — complete integer currents and finite even sources
+
+**Original proposition: OPEN.** [CT](../work/local-energy-full-current-transport.md) / [complete review](../work/review-local-energy-full-current-transport.md) and [ES](../work/finite-even-source-current-transport.md) / [complete independent review](../work/review-finite-even-source-current-transport.md) are adopted in the [batch105 report](batch105-report.md). The full current/FK local likelihood pays every retained integer count, source normalizer and nonlinear edge-activity correction. Fixed higher source moments give source-uniform even-mark transport. Rare events retain their own forward/reverse probability costs.
+
+The original magnetic inverse-loss upper, non-Gaussian lower floor, fixed normalization, full-field uniqueness and complete Möbius covariance remain open. This finite-local comparison does not supply a homogeneous infinite-edge window. Batch104 was published and verified at [80f8b2a6](https://github.com/ACACIA0047/ising-model/commit/80f8b2a6910cee83768b037f71f87714a4e875ee); every peer unit stays read-only.
+
 ## Batch 104 status — growing heating and actual FK/current separation
 
 **Original proposition: OPEN.** [GLH](../work/growing-local-energy-heating-window.md) / [complete review](../work/review-growing-local-energy-heating-window.md) and [FM](../work/physical-fk-source-mass-separation.md) / [complete review](../work/review-physical-fk-source-mass-separation.md) are adopted in the [batch104 report](batch104-report.md). GLH controls a growing local coupling strength of order log log(1/v_R) with all signed likelihood costs. FM proves lower-tail and inverse-half-moment estimates for ordinary physical FK and an actual same-experiment mass separation from the original double current, including LNR's original endpoint row.
