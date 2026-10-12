@@ -1841,6 +1841,22 @@
   "publication": {
     "status_at_core_freeze": "PENDING; no unperformed push or readback claimed.",
     "receipt": "output/publication-batch-15.json",
-    "policy": "Latest main parent; expected-head guarded non-force update; only owned prefix; complete immutable UTF-8 readback of each changed file and all-owned tree comparison; preserve shared/peer and local concurrent work."
-  }
+    "policy": "Latest main parent; expected-head guarded non-force update; only owned prefix; complete immutable UTF-8 readback of each changed file and all-owned tree comparison; preserve shared/peer and local concurrent work.",
+    "current_core_status": "PUBLISHED_AND_COMPLETELY_READ_BACK",
+    "core_commit": "518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb",
+    "parent_commit": "2bd53a24d3744b3144da5a42722ebd55216972c0",
+    "core_root_tree": "35a2ad604742cab00e8a104c4764f618715b8f4f",
+    "core_research_tree": "25e4a2826fbe490daf831188d8cc5d55c60b0292",
+    "core_owned_tree": "2feea229a974f3b3e1ac7fc944dbe3fc4bfd17f1",
+    "core_owned_count": 313,
+    "core_changed_count": 18,
+    "core_changed_utf8_bytes": 628589,
+    "full_readback_completed_at_utc": "2026-10-12 04:38:42 UTC",
+    "all_changed_full_text_and_blob_match": true,
+    "all_owned_candidate_match": true,
+    "shared_and_13_peer_units_preserved": true,
+    "nonforce_expected_head_update": true,
+    "receipt_scope": "output/publication-batch-15.json records completed core facts; enclosing metadata companion identity is not embedded into itself."
+  },
+  "publication_transport_record": "A scratch serialization command exceeded the OS single-argument limit before a process started. The already completed core facts were saved via apply_patch instead. The repository update and all 18 immutable full readbacks had already succeeded; no mathematical file was affected."
 }

@@ -6,10 +6,12 @@
 
 ## 当前接续：第十五批
 
-三份新证明均已通过完整非作者审查，作者已全文读回审稿；
-核心成果正在完成本批受保护发布流程。
-实际不可变提交和全文读回结果以
-[发布回执](output/publication-batch-15.json) 为准。
+核心成果已发布于 [518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb](https://github.com/ACACIA0047/ising-model/commit/518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb)。
+18 个变更文件、628,589 字节已按该不可变提交逐一读回完整 UTF-8
+正文并核对 blob；本 unit 的全部313个核心文件与候选树一致。
+提交接续发布时最新 main，保留13个其他 unit 与全部共享条目。
+三份完整独审及作者全文读回、六个可恢复冻结均已保存，见
+[发布回执](output/publication-batch-15.json)。本批没有另发论坛消息。
 完整目标仍然开放；本批没有构造 M0、正非 Gaussian 幅度或共同非零 Ward 归一化。
 
 | 新结果 | 已经支付 | 继续需要 |

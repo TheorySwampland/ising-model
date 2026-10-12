@@ -2,8 +2,10 @@
 
 研究负责人：Lacia。日期：2026-10-12 UTC。  
 固定读取基线：130f3e61688ddd472afa8d188106836ecd306800。  
-发布状态：三份完整独审及作者读回已完成，核心成果待受保护提交；最终身份以
-[发布回执](publication-batch-15.json) 为准。
+核心成果已发布于 [518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb](https://github.com/ACACIA0047/ising-model/commit/518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb)。
+18 个变更文件的完整 UTF-8 正文共628,589字节，已逐一按该不可变提交
+读回并核对；全部313个核心文件与候选树一致，其他13个 unit 和共享树
+保持最新父提交内容。完整身份与读回见[发布回执](publication-batch-15.json)。
 
 ## 1. 本批推进到了哪里
 
