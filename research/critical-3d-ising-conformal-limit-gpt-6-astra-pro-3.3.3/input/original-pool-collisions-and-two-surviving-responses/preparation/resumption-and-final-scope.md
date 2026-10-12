@@ -1,0 +1,25 @@
+# PCR preparation: resumption and final source scope
+
+Actor: /root/main_frontier_audit. This is still independent old-source preparation. No PCR manuscript, new formula, request, formation, candidate freeze or root candidate-intake body has been opened. There is no PCR verdict, review vote or proof contribution. The original problem remains OPEN.
+
+The preparation paused at 2026-10-12 12:03:20.460978 UTC for the formally handed complete LTS independent review. At that point all three new QPF source bodies and sixteen personal old-source reuses were complete, but the final coverage, readback and freeze were unfinished. The exact pause and its eleven-file inventory remain unchanged.
+
+The separate LTS author response was fully read, accepted and frozen at 12:16:29.457382 UTC, SHA256 da083bb0310030f8cf4317f22439b4663706e83a82ffa76adc46ae7439d6dc60. Its 105 bindings and 13 files were actually verified at 12:16:32.322642, before formal handoff to root. That response accepts one other reviewer's scoped LTS vote and adds no author vote, proof or candidate repair. Its one metadata failure and two recovered metadata clippings remain its own execution history.
+
+PCR resumed at **12:20:03.295052 UTC**, after that handoff. I newly checked all eleven pre-pause files unchanged and the exact LTS acceptance-freeze identity; I did not replay LTS's 105 binding set as a PCR check. The later LTS review/body knowledge and my sole-author role are disclosed contact, not an additional mathematical premise supplied to an unseen PCR manuscript.
+
+Before recording resumption, I actually read the full existing preparation67 and initial execution25 in b205fc and 6c508f. They were not previously claimed as read back at the pause. One sentence of that initial execution draft uses past tense for semantic coverage; in fact source-reading-coverage.json did not exist then. The pause and eleven-file inventory correctly show it as pending. The initial draft remains as written, and this continuation records the first actual coverage creation without rewriting its historical state.
+
+My self-written resume_and_record_coverage.py completed at 61a550. It checked the unchanged paused objects and exact LTS freeze, and wrote the resumption event and all nineteen source records. Its identity checks and stored reading descriptions do not evaluate any mathematical expression. No received or old helper was executed, imported, sourced or adapted.
+
+The actual mathematical source set is unchanged: three newly completed QPF objects, 649 LF, and sixteen exact same-person complete reuses, 3,688 LF. The old locator was read through all 245 LF. All QPF1–33, the main's unnumbered arguments, review185 and source-scope93 were fully read before the pause. No new whole reread of those bodies is claimed after resumption.
+
+Each new source-coverage record identifies the actual original path and byte identity, the selected authority row, my own new or prior full reading, the concrete proof contract and its unpaid boundary. The sixteen embedded old reuse records are copied unchanged from my own earlier verification; equality is checked and they are not silently assigned another person's reading. Current semantic fields and old-member evidence have separate roles.
+
+The retained contracts include the original ordered priors and actual integer record, full-graph physical kernel, source bias, same initial-field selection, fair color scan before complete-graph conditioning, signed sample versus positive averaged coefficient, inclusive conditional future, terminal/infinity contribution, same first-mean moment budget, original Gaussian profile/pool and complete critical passage. General Lq and cap-paid ACW applications retain separate hypotheses. Positive source response, bounded spatial/stage complexity and original-problem closure remain unproved.
+
+Indirect accounts of QPF's MH/NI/CM/PT/RT/B17 sources are disclosed as such. Their separately named bodies and formation packages were not newly opened. The reproduced conditional-budget and moment proofs in QPF were read; an additional unstated ancestor theorem would need its own actual source uptake. The preparation relies on exact old source-level proofs and does not claim a new audit of every primary paper.
+
+Current PCR preparation totals remain zero failed commands, zero clipped displays, zero received-helper executions and zero mathematical programs. There is one explicitly corrected historical wording issue concerning when this coverage file first existed. There are no source or candidate changes, new primary or repository GETs, remote writes, peer writes or old frozen edits. The separate LTS and prior PGR histories are neither erased nor reclassified as current PCR executions.
+
+The final preparation freeze is to bind this completed source understanding, the original pause, real resumption, exact current fields and direct identities. Only after actual final readback, freeze, root's intake and formal complete candidate handoff may PCR's new body be opened. Topic and old-source awareness are declared; no blind-review claim is made.

@@ -1,0 +1,14 @@
+{
+  "actor": "/root",
+  "kind": "Root PCR review metadata invocation 1 failure; not mathematical candidate failure",
+  "actual_result": {
+    "chunk_id": "8c602b",
+    "wall_time_seconds": 0.048606701,
+    "exit_code": 1,
+    "original_token_count": 112,
+    "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/pcr-root-intake/verify-review-metadata.py\", line 149, in <module>\n    verify(coverage['review_main'], 'coverage review main')\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/pcr-root-intake/verify-review-metadata.py\", line 31, in verify\n    p = Path(path or row['path']).resolve()\n                     ~~~^^^^^^^^\nKeyError: 'path'\n"
+  },
+  "cause": "coverage.review_main is an exact pathless identity; root incorrectly assumed it included path. Actual schema was displayed before correction.",
+  "output_written": false,
+  "repair": "Use the immutable review freeze's named main path for this exact pathless coverage identity; preserve received files."
+}

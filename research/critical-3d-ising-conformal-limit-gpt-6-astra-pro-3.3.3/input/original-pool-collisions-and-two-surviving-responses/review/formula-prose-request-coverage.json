@@ -1,0 +1,448 @@
+{
+  "actor": "/root/main_frontier_audit",
+  "created_utc": "2026-10-12T12:52:47.877282+00:00",
+  "kind": "Complete independent mathematical coverage; prose is manual review, not executable proof",
+  "candidate_main": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/qpf-geometric-response-route/original-unit-pool-collisions-and-two-surviving-responses.md",
+    "bytes": 28303,
+    "LF": 310,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "807c0066d1523a9f5580d90c419dcfa4d1e41aea5a575df14cefe592172f43cf",
+    "git_blob": "c6930e350e0840197a33d90c9634ba1ced177cd1"
+  },
+  "review_main": {
+    "bytes": 24332,
+    "LF": 158,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "798677171492261b4ee10d6f7e76bc8fe27b1581db25501db8a35541934a6d17",
+    "git_blob": "1e6b64f215c3a50c49a98800cb85f80a09971349"
+  },
+  "formula_count": 27,
+  "formulas": [
+    {
+      "tag": "PCR1",
+      "start_LF": 10,
+      "end_LF": 18,
+      "actual_display": "\\[\n p^2\\mathcal R_R+\\mathcal J_R^{(4)}\n \\le\\mathcal J_R\n \\le p^{-1}\\mathcal R_R+\\mathcal J_R^{(4)}+\\varepsilon_R,\n \\qquad \\varepsilon_R\\longrightarrow0\n \\quad\\text{for a fixed completion bound }B,\n \\qquad p=\\tanh^2\\beta_c.\n \\tag{PCR1}\n\\]",
+      "independent_analysis": "Composition uses the nonnegative finite error and the two-sided diagonal/root comparison. The whole response retains both the root and original-unit FCC remainder; it has no root-only upper bound.",
+      "scope_and_evidence": "Review sections1,5–7; parity-measurable actual j and fixed critical B,p for the displayed vanishing error.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR2",
+      "start_LF": 24,
+      "end_LF": 28,
+      "actual_display": "\\[\n W=\\sum_z w_z,\\quad V=\\langle M_w^2\\rangle_G>0,\\quad\n \\pi(a,b)=w_aw_bG_G(a,b)/V,\\qquad \\lambda>0.\n \\tag{PCR2}\n\\]",
+      "independent_analysis": "Both ordered priors normalize by the unchanged V. The original first current is sourced and the second is vacuum; the independently drawn target pair has the same full prior. Colliding physical marks are retained.",
+      "scope_and_evidence": "Review section2; finite connected free graph, common positive J, nonzero nonnegative w, V>0 and lambda>0.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR3",
+      "start_LF": 34,
+      "end_LF": 40,
+      "actual_display": "\\[\n S_1=(a\\triangle b)\\triangle\\partial z_F^1,\n \\qquad S_2=\\partial z_F^2,\n \\qquad (m_1,m_2)\\mid\\beta_k\\sim\n P_{G\\setminus F}^{S_1}\\otimes P_{G\\setminus F}^{S_2}.\n \\tag{PCR3}\n\\]",
+      "independent_analysis": "The exposed integer boundaries produce the actual two residual source sets. The second sector can be nonempty at a live prefix. Ordinary completion, not proper stopping alone, empties both. The full original kernel restores exposed counts.",
+      "scope_and_evidence": "Review section2; original ordinary future and prospective-answer exclusion retained.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR4",
+      "start_LF": 46,
+      "end_LF": 51,
+      "actual_display": "\\[\n j\\text{ is }\\mathscr H_{\\rm par}\\text{-measurable},\\qquad\n \\mathscr H_{\\rm par}=\\sigma(\\bar\\beta,x,y),\\qquad\n m=E_Pj.\n \\tag{PCR4}\n\\]",
+      "independent_analysis": "The root comparison requires the stated parity field. The two exact RPF/IRM densities satisfy it because the common conditional count-magnitude laws cancel; arbitrary integer-sensitive selections do not.",
+      "scope_and_evidence": "Review sections2,6; general bounded pre-color j remains admissible only for the finite/error parts.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR5",
+      "start_LF": 57,
+      "end_LF": 63,
+      "actual_display": "\\[\n a_i=W_{K_i},\\quad b_i=\\sum_{z\\in K_i}v_z,\\quad\n b_\\Sigma=\\sum_i b_i,\\quad C_N=\\sum_i a_i^2,\\quad\n A_D=\\sum_{K_i\\subset D}a_i,\\quad B_D=\\sum_{K_i\\subset D}b_i,\n \\quad S_\\Omega=\\sum_D A_D^2,\\quad \\mathsf A_N=E_NS_\\Omega.\n \\tag{PCR5}\n\\]",
+      "independent_analysis": "Masses and their raw/augmented partitions are unnormalized and nonnegative. Sum b equals the actual pool weight when v=w1_E. First-sign averaging makes A_N the actual conditional physical variance.",
+      "scope_and_evidence": "Review section3; E_N keeps all pre-color data fixed and is not a record average at fixed total N.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR6",
+      "start_LF": 67,
+      "end_LF": 73,
+      "actual_display": "\\[\n f_{ij}=q_i1_{\\{K_i\\leftrightarrow K_j\\text{ in }\\Omega\\}},\\quad f_{ii}=q_i,\n \\qquad Q_a=\\sum_{i,j}a_i a_j f_{ij},\\quad Q_b=\\sum_{k,l}b_kb_l f_{kl},\n \\qquad D_a=\\sum_i a_i^2q_i,\\quad D_b=\\sum_i b_i^2q_i,\n \\quad O_a=Q_a-D_a,\\quad O_b=Q_b-D_b.\n \\tag{PCR6}\n\\]",
+      "independent_analysis": "At fixed coins each signed connection coefficient is increasing and globally odd in the independent raw colors, including the diagonal convention. The exact off-diagonal split retains all ordered terms.",
+      "scope_and_evidence": "Review section3; no independence after conditioning on Omega.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR7",
+      "start_LF": 77,
+      "end_LF": 81,
+      "actual_display": "\\[\n \\mathcal T_N(w,v)=E_N[Q_aQ_b]\n     +4E_N\\sum_{D<D':q_D=q_{D'}}A_DB_DA_{D'}B_{D'}.\n \\tag{PCR7}\n\\]",
+      "independent_analysis": "Distinct unordered first-spin pairs are orthogonal. Their two-replica color factor is four on equal-color pairs, giving the displayed whole mixed expectation.",
+      "scope_and_evidence": "Review section3; coefficient positivity is after the prescribed q/coin average, not samplewise.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR8",
+      "start_LF": 85,
+      "end_LF": 93,
+      "actual_display": "\\[\n \\begin{split}\n \\mathcal R_N^{(4)}(w,v)={}&4\\!\n \\sum_{\\substack{i<j,\\ k<l\\\\\\{i,j\\}\\cap\\{k,l\\}=\\varnothing}}\n a_i a_j b_k b_l E_N[f_{ij}f_{kl}]\\\\\n &+4E_N\\sum_{D<D':q_D=q_{D'}}h_Dh_{D'}.\n \\end{split}\n \\tag{PCR8}\n\\]",
+      "independent_analysis": "The retained object is exactly FCC17: unordered disjoint raw pairs have factor four; h_D h_Dprime uses two raw components in each of two different augmented components.",
+      "scope_and_evidence": "Review section3 and current FCC128–205; no source-hit or IIC substitution.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR9",
+      "start_LF": 97,
+      "end_LF": 103,
+      "actual_display": "\\[\n \\mathcal D_N(w,v):=E_N[Q_aD_b]\n =V\\sum_i b_i^2r_i(N),\\qquad\n r_i(N):=E_N[Uq_i]=V^{-1}E_N[Q_aq_i]\\ge0,\n \\qquad U=M_w^1M_w^2/V.\n \\tag{PCR9}\n\\]",
+      "independent_analysis": "Averaging first signs gives E[U q_i]=E[Q_a q_i]/V, and hence the retained diagonal is V times sum b_i squared r_i. Association gives r_i>=0.",
+      "scope_and_evidence": "Review section3; r_i contains augmented outside response and is not replaced by a_i squared/V.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR10",
+      "start_LF": 109,
+      "end_LF": 115,
+      "actual_display": "\\[\n \\boxed{\\quad\n 0\\le\\mathcal T_N(w,v)-\\mathcal D_N(w,v)-\\mathcal R_N^{(4)}(w,v)\n \\le b_\\Sigma^2\\left(C_N+8\\sqrt{C_N\\mathsf A_N}\\right).\n \\quad}\n \\tag{PCR10}\n\\]",
+      "independent_analysis": "Every discarded group is nonnegative after averaging. The three independently reconstructed bounds have coefficients1,4,4 and retain b_Sigma squared before any normalization.",
+      "scope_and_evidence": "Review section4; all fixed pre-color sources0<=v<=w, including zero b_Sigma.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR11",
+      "start_LF": 119,
+      "end_LF": 122,
+      "actual_display": "\\[\n Q_aQ_b=Q_aD_b+D_aO_b+O_aO_b.\n \\tag{PCR11}\n\\]",
+      "independent_analysis": "Expanding Q_b=D_b+O_b and Q_a=D_a+O_a only in the latter term yields exactly Q_aD_b+D_aO_b+O_aO_b. Nothing is omitted or duplicated.",
+      "scope_and_evidence": "Review section4; exact polynomial identity before expectation.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR12",
+      "start_LF": 124,
+      "end_LF": 127,
+      "actual_display": "\\[\n 0\\le E_N[D_aO_b]\\le C_N b_\\Sigma^2,\n \\tag{PCR12}\n\\]",
+      "independent_analysis": "The averaged monomial signs come from product association. Absolute values bound D_a by C_N and O_b by the sum of off-diagonal b products, at most b_Sigma squared.",
+      "scope_and_evidence": "Review section4; this bound is not asserted for retained Q_aD_b.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR13",
+      "start_LF": 131,
+      "end_LF": 137,
+      "actual_display": "\\[\n E_N\\sum_D c_D A_DB_D\n \\le\\sqrt{C_N}\\,E_N\\sum_D A_DB_D^2\n \\le b_\\Sigma^2\\sqrt{C_N}\\,E_N\\sqrt{S_\\Omega}\n \\le b_\\Sigma^2\\sqrt{C_N\\mathsf A_N}.\n \\tag{PCR13}\n\\]",
+      "independent_analysis": "For each of four cross-equalities, the product is a common-connection indicator. Enlarge sums, group as c_D A_D B_D, then c_D<=sqrt(C_N)B_D, A_D<=sqrt(S), sum B_D squared<=b_Sigma squared and Jensen.",
+      "scope_and_evidence": "Review section4; union overcounts only nonnegative terms and costs at most four copies.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR14",
+      "start_LF": 141,
+      "end_LF": 150,
+      "actual_display": "\\[\n \\begin{split}\n &4E_N\\sum_{D<D':q_D=q_{D'}}\n       (A_DB_DA_{D'}B_{D'}-h_Dh_{D'})\\\\\n &\\quad\\le4E_N\\sum_{D\\ne D'}c_D A_{D'}B_{D'}\n \\le4\\sqrt{C_N}\\,b_\\Sigma E_N\\sum_{D'}A_{D'}B_{D'}\n \\le4b_\\Sigma^2\\sqrt{C_N\\mathsf A_N}.\n \\end{split}\n \\tag{PCR14}\n\\]",
+      "independent_analysis": "With x_D=A_D B_D, x_Dx_Dprime-h_Dh_Dprime=c_Dx_Dprime+c_Dprime x_D-c_Dc_Dprime. Discarding the last term and color restriction gives an ordered sum with no further factor two.",
+      "scope_and_evidence": "Review section4; use sum c_D<=sqrt(C_N)b_Sigma and sum A_D B_D<=sqrt(S)b_Sigma; original factor four retained.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR15",
+      "start_LF": 156,
+      "end_LF": 161,
+      "actual_display": "\\[\n \\mathcal J=E_P\\frac{j\\mathcal T_N(w,w1_E)}{\\lambda V W_E},\\quad\n \\mathcal J^{\\rm diag}=E_P\\frac{j\\mathcal D_N(w,w1_E)}{\\lambda V W_E},\\quad\n \\mathcal J^{(4)}=E_P\\frac{j\\mathcal R_N^{(4)}(w,w1_E)}{\\lambda V W_E}.\n \\tag{PCR15}\n\\]",
+      "independent_analysis": "All three coefficients use identical j, both original priors and denominator lambda V W_E. Supported original records have positive W_E, and the zero convention handles formal exceptions.",
+      "scope_and_evidence": "Review section5; fixed-source quotient bounded by B W cubed/(lambda V); m=0 implies j=0 almost surely.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR16",
+      "start_LF": 167,
+      "end_LF": 176,
+      "actual_display": "\\[\n \\begin{split}\n 0\\le\\mathcal J-\\mathcal J^{\\rm diag}-\\mathcal J^{(4)}\n &\\le E_P\\!\\left[j\\frac{W_E}{\\lambda}\n       (X_N+8\\sqrt{X_NY_N})\\right]\\\\\n &\\le B L_E\\left[e_2^{1/2}\n             +8(e_2E_PY_N^2)^{1/4}\\right].\n \\end{split}\n \\tag{PCR16}\n\\]",
+      "independent_analysis": "The already proved W_E squared cancels one pool denominator. Apply j<=B on the nonnegative error, Cauchy with W_E/lambda, and another Cauchy to E[X Y]. The exponents1/2 and1/4 are correct.",
+      "scope_and_evidence": "Review section5; no reciprocal-pool moment or selected residual independence.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR17",
+      "start_LF": 180,
+      "end_LF": 186,
+      "actual_display": "\\[\n w_R(z)=e^{-|z|_2^2/(2R^2)},\\quad\n \\lambda_R=\\sum_z w_R(z)G_G(0,z),\\quad V_R=\\langle M_{w_R}^2\\rangle_G,\n \\quad d_R=E_PX_N,\n \\quad e_{2,R}\\le C_Xd_R^{2/3},\\quad C_X=(105\\sqrt3)^{1/3}.\n \\tag{PCR17}\n\\]",
+      "independent_analysis": "PPD8 explicitly retains both bubble/V and2lambda squared/V. L1/L4 interpolation with E X fourth<=105sqrt3 gives the exact C_X d to2/3 bound.",
+      "scope_and_evidence": "Review section5; same original homogeneous critical Gaussian source at every real R; no arbitrary-hole uniform bound.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR18",
+      "start_LF": 190,
+      "end_LF": 197,
+      "actual_display": "\\[\n L_{E,R}\\le\\frac{\\sqrt2}{p},\\qquad E_PY_N^2\\le\\sqrt{315},\n \\quad\n \\varepsilon_R:=\\frac{\\sqrt2B}{p}\n \\left[C_X^{1/2}d_R^{1/3}\n        +8(C_X\\sqrt{315})^{1/4}d_R^{1/6}\\right]\\longrightarrow0.\n \\tag{PCR18}\n\\]",
+      "independent_analysis": "PPD10 gives E Y squared<=sqrt315 under the original natural marginal. The actual original pool has L2 norm<=sqrt2/p. Substituting produces powers d to1/3 and1/6 with all stated constants.",
+      "scope_and_evidence": "Review section5; optional d=O(R to-1/3) gives O(B R to-1/18); variable B retains the explicit cost.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR19",
+      "start_LF": 199,
+      "end_LF": 205,
+      "actual_display": "\\[\n E_PW_K^2+\\sum_{u,v}w_u w_vE_P B_K(u,v)^2\n =\\frac2{V_R}\\sum_{u,v}w_uw_vG_G(u,v)F_uF_v\n \\le2\\lambda_R^2,\n \\quad p^2E_PW_E^2\\le E_PW_K^2.\n \\tag{PCR19}\n\\]",
+      "independent_analysis": "Multiply the fixed-pair GM equality by the original generating prior, keep all repeated physical labels, and sum the untranslated weights. The two polarized terms coincide. Retain the true exterior square until the inequality.",
+      "scope_and_evidence": "Review section5; homogeneous F_u<=lambda and genuine padding yield the pool bound; target prior is unselected here.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR20",
+      "start_LF": 215,
+      "end_LF": 218,
+      "actual_display": "\\[\n r_{K\\cup K_i}(N^+)\\ge r_K(N)+r_i(N).\n \\tag{PCR20}\n\\]",
+      "independent_analysis": "Conditioning two old raw colors equal gives the fused color law. The probability1/2 cancels with q_i times the equality indicator, producing r_K+r_i; forced joining contributes nonnegative2A_1A_2/V.",
+      "scope_and_evidence": "Review section6; same original coins, positive even support, already-connected and successful-coin branches covered.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR21",
+      "start_LF": 222,
+      "end_LF": 226,
+      "actual_display": "\\[\n E_{\\xi_e}r_{i(z)}=(1-p)r_z^0+pr_K^1\n \\le r_K^1\\le p^{-1}E_{\\xi_e}r_K.\n \\tag{PCR21}\n\\]",
+      "independent_analysis": "With the actual residuals and every other bit fixed, zero-anchor r_z is at most the positive-anchor root response. The one-bit mean is therefore at most r_K1, and nonnegative r_K0 gives the p inverse bound.",
+      "scope_and_evidence": "Review section6; core vertices are in the root for both bit values; no unrelated component monotonicity is invoked.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR22",
+      "start_LF": 230,
+      "end_LF": 234,
+      "actual_display": "\\[\n \\frac1{W_E}\\sum_i b_i^2r_i\n \\le\\sum_i b_i r_i=\\sum_{z\\in E}w_zr_{i(z)}.\n \\tag{PCR22}\n\\]",
+      "independent_analysis": "Each b_i<=W_E and r_i>=0, so b_i squared/W_E<=b_i termwise; summing source weights by their actual raw components gives the physical-vertex sum.",
+      "scope_and_evidence": "Review section6; zero-pool convention retained and countable positive sums use Tonelli.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR23",
+      "start_LF": 236,
+      "end_LF": 240,
+      "actual_display": "\\[\n \\mathcal J^{\\rm diag}\\le p^{-1}\\mathcal R,\n \\qquad \\mathcal R=E_P[j(W_E/\\lambda)r_K(N)].\n \\tag{PCR23}\n\\]",
+      "independent_analysis": "Parity conditioning fixes the original j, W_E and source weights. Multiply the one-anchor inequality for each vertex, then sum and average actual residuals to get exactly p inverse times R.",
+      "scope_and_evidence": "Review section6; only the retained diagonal is upper bounded.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR24",
+      "start_LF": 244,
+      "end_LF": 250,
+      "actual_display": "\\[\n E_\\xi[W_T^2r_K]\\ge E_\\xi W_T^2\\,E_\\xi r_K\n \\ge p^2W_E^2 E_\\xi r_K,\n \\qquad\n p^2\\mathcal R\\le\\mathcal J^{\\rm diag}\\le p^{-1}\\mathcal R.\n \\tag{PCR24}\n\\]",
+      "independent_analysis": "The root pool mass contains W_T. W_T squared and r_K are increasing nonnegative functions of genuine padding bits. Product association plus E W_T>=p W_E gives the p squared lower comparison.",
+      "scope_and_evidence": "Review section6; same parity-measurable j/W_E, identical bounded gates and original residuals; no integer-sensitive extension.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR25",
+      "start_LF": 258,
+      "end_LF": 264,
+      "actual_display": "\\[\n E\\!\\left[\\frac{jW_E}{\\lambda}\n        \\sum_i\\gamma_i^{\\rm diag}\\right]\n =E_P\\frac{jE_N[Q_aD_b]}{\\lambda VW_E}\n =\\mathcal J^{\\rm diag}.\n \\tag{PCR25}\n\\]",
+      "independent_analysis": "D_b and O_b split the next-bit conditional half-difference into two nonnegative parts. Apply the conditional covariance telescope to Q_a/V and D_b/W_E squared, whose initial means vanish and final covariance vanishes.",
+      "scope_and_evidence": "Review section7; average first and use bounded fixed-source countable martingale convergence; expectation identity only, terminal remainder retained.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR26",
+      "start_LF": 270,
+      "end_LF": 275,
+      "actual_display": "\\[\n p^2(\\mathcal R_R+\\mathcal J_R^{(4)})\n \\le\\mathcal J_R\n \\le p^{-1}(\\mathcal R_R+\\mathcal J_R^{(4)})+\\varepsilon_R.\n \\tag{PCR26}\n\\]",
+      "independent_analysis": "Because0<p<1, the coefficients of the sum of two nonnegative survivors can be weakened to p squared and p inverse. A positive whole liminf forces their sum, not a fixed branch, after the error vanishes.",
+      "scope_and_evidence": "Review section7; normalization retains epsilon/m and does not generate positive mass or response.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    },
+    {
+      "tag": "PCR27",
+      "start_LF": 285,
+      "end_LF": 291,
+      "actual_display": "\\[\n \\widetilde S_r=\\sum_{z\\in E}\\sqrt{w_z/W_E}\\,Y_z^r\n =\\sqrt{\\alpha/(\\lambda W_E)}M_{w1_E}^r+Z_r,\n \\qquad \\int U\\widetilde S_1\\widetilde S_2\\,d\\mathfrak F=\\alpha\\mathcal J,\n \\quad d\\mathfrak F=j\\,d\\overline P.\n \\tag{PCR27}\n\\]",
+      "independent_analysis": "The observable uses only beta and the actual Gaussian pool. Its coefficient vector has norm one; signal and two centered independent aggregate noises give response alpha J under the same unnormalized density.",
+      "scope_and_evidence": "Review sections7–8; original nonnegative alpha, zero-pool convention, no latent side information, nonlinear upper bound or native surplus.",
+      "outcome": "PASS within stated scope",
+      "required_change": null
+    }
+  ],
+  "continuous_prose_blocks": [
+    {
+      "start_LF": 1,
+      "end_LF": 4,
+      "section": "title and actual author scope",
+      "complete_unnumbered_review": "Whole title, sole author and zero historical review status were read. My current vote is separate and follows complete review.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 5,
+      "end_LF": 20,
+      "section": "## 1. The quantitative gap closed here",
+      "complete_unnumbered_review": "The advertised gap is the original reciprocal-pool normalization. The theorem leaves both survivors and states no positive lower bound.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 21,
+      "end_LF": 53,
+      "section": "## 2. Exact original probability and kernel",
+      "complete_unnumbered_review": "Original marks, two residual sources, proper/ordinary history, full kernel, two probability parameters and parity-only selection scope were checked in full.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 54,
+      "end_LF": 105,
+      "section": "## 3. The old nonnegative mixed expansion, with a different retained part",
+      "complete_unnumbered_review": "All raw/augmented masses, old association proof, first-sign expansion, literal FCC remainder and retained root coefficient were checked.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 106,
+      "end_LF": 152,
+      "section": "## 4. Finite collision estimate in pool units",
+      "complete_unnumbered_review": "All discarded collision groups, equal-index branches, grouping enlargements, nonnegative overcounts and constants1,4,4 were independently reconstructed.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 153,
+      "end_LF": 209,
+      "section": "## 5. Paid error under the original completed probability",
+      "complete_unnumbered_review": "All zero cases, integrability, original-law Cauchy steps, exact moment constants, fixed-source GM square, finite/deleted scope and all-real costs were checked.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 210,
+      "end_LF": 254,
+      "section": "## 6. The pool diagonal is comparable to the generating-root response",
+      "complete_unnumbered_review": "The original parity conditional law, anchor choices, residual independence, support-only fusion, per-vertex upper bound, lower association and identical gate scope were checked.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 255,
+      "end_LF": 281,
+      "section": "## 7. Relation to QPF feedback and the remaining positive payment",
+      "complete_unnumbered_review": "The q telescope, terminal part, survivor sum, liminf branch issue, normalized mass cost, RPF excess substitution and distinct V-squared remainder limit were checked.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 282,
+      "end_LF": 301,
+      "section": "## 8. Gaussian meaning, critical passage and all real scales",
+      "complete_unnumbered_review": "The same Gaussian statistic and alpha, fixed-source complete-record rather than cylinder passage, both prior cutoffs, countable sums and all-real order were checked.",
+      "outcome": "PASS within stated scope"
+    },
+    {
+      "start_LF": 302,
+      "end_LF": 310,
+      "section": "## 9. Contribution and nonconclusion",
+      "complete_unnumbered_review": "Complete contribution, indirect author topic contact, rejected routes, limited novelty and every unpaid original conclusion were read and kept distinct from the verdict.",
+      "outcome": "PASS within stated scope"
+    }
+  ],
+  "complete_requests": [
+    {
+      "group": 1,
+      "full_request": "**Complete object and roles.** Verify the exact frozen whole packet, every main formula and unnumbered argument, and actual source-reading/formation chronology. This actor is the new proof author and cannot independently review PCR; old reviewer identities and historical pending states are not new votes.",
+      "independent_response": "All310LF,27displays,all unnumbered clauses and the entire new packet were read. Direct41 plus author-checkpoint28 and own preparation joins were checked. Root/author/old reviewer roles remain distinct; no author verdict was inherited.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 2,
+      "full_request": "**Original laws and information.** Check both ordered physical-mark priors, collisions, integer counts, true second residual source, proper prospective exclusion, ordinary completion, restored full K_G, actual j, A/T/E/K distinctions and the two distinct conditioning fields.",
+      "independent_response": "Both original ordered priors, collisions, actual integer futures, nonempty live second source, proper prospective exclusion, ordinary completion, full kernel and A/T/E/K distinctions are retained. Padding uses only the smaller parity field.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 3,
+      "full_request": "**Old polynomial contracts.** Check f monotonicity/oddness and association at fixed coins, the first-sign expansion, the ordered-versus-unordered factor four, the precise original FCC remainder, and the pool diagonal Q_a D_b. A realized signed product must not become a positive summand.",
+      "independent_response": "Fixed-coin monotonicity and oddness justify averaged coefficient signs. Orthogonality gives factor four; FCC remainder and Q_aD_b are exactly retained. Signed realized products are not declared positive.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 4,
+      "full_request": "**Finite collision theorem.** Independently prove all of PCR10–14, including the identity PCR11, C_N b_Sigma squared bound, each of four cross-equalities, the enlarged component sums, c_D <= sqrt(C_N) B_D, Jensen and the second 4 coefficient. Determine whether any collision is omitted or counted with a wrong sign.",
+      "independent_response": "The full finite estimate was independently proved in review section4. All four possible cross-equalities are covered, positive sums may be enlarged, and ordered conversion of the pair correction costs exactly the existing four.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 5,
+      "full_request": "**Original unit and paid error.** Check division only after the b_Sigma squared factor, all Cauchy exponents in PCR16, exact old d_R/e_2/Y_N inputs, all constants and the optional R^{-1/18} rate. Do not move j through an unselected conditional law or silently use a reciprocal pool moment.",
+      "independent_response": "Division occurs only after W_E squared. Both Cauchy steps and all constants/exponents were checked against PPD8/10/19. No j is moved through an unselected conditional law and no reciprocal pool bound is assumed.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 6,
+      "full_request": "**Fixed-source GM and scope.** Check physical collisions and the true exterior square in PCR19, the untranslated Gaussian convolution, original two priors and genuine padding. Finite/deleted graphs must retain their own L_E and moments; no IIC or record-family estimate becomes an all-real original bound.",
+      "independent_response": "The full fixed-pair GM identity includes physical collisions and a true zero-extended exterior square. Only original homogeneous Gaussian convolution supplies F<=lambda. Original priors and actual padding are used; exact moments remain on arbitrary finite or deleted graphs.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 7,
+      "full_request": "**Anchor upper comparison.** Check PCR20–23 with original residuals and all other padding bits fixed, zero/positive anchor cases, already-connected components, source-independent positive even magnitudes, per-vertex integration and the exact p^{-1} cost. No unrelated monotonicity may be substituted.",
+      "independent_response": "The actual anchor bit is conditioned with residuals and all other bits fixed. The fusion coefficient uses probability one half correctly, positive even magnitude has no extra effect, and already-connected branches work. The sum yields p inverse, not a whole-moment monotonicity assertion.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 8,
+      "full_request": "**Lower padding and selection boundary.** Check PCR24, true product association, T inside K, all original weights and parity measurability of the two specified IRM j's. Determine whether the theorem overextends to integer-sensitive masks. Check identical gates, zero W_E, zero m/B and normalized error epsilon/m.",
+      "independent_response": "The two actual IRM densities are parity measurable by their original answer likelihood factorization. The lower product association uses increasing W_T squared and r_K. General count atoms are excluded. Same bounded gates, zero W_E/m/B and epsilon/m boundaries are all included.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 9,
+      "full_request": "**QPF and observer meaning.** Check the separate nonnegative diagonal/off-diagonal feedback, the martingale expectation identity PCR25 and terminal term, same q order, the unit-noise Gaussian statistic and original alpha, and all finite/source/countable/critical/all-real limit passages. No latent field is observer information.",
+      "independent_response": "The diagonal/off-diagonal q feedback and terminal pair remainder have their actual mean identity. The Gaussian statistic retains its profile, alpha and information domain. Complete current-component passage, fixed source, full priors, countable coordinates and all-real R follow the credited exact contracts.",
+      "outcome": "COVERED",
+      "required_change": null
+    },
+    {
+      "group": 10,
+      "full_request": "**Consequences, novelty and remaining gap.** Check PCR1/26, liminf and alternating-branch distinctions, relation to RPF excess and WPV/ACW upper bounds, exact normalization of FCC's remainder, and limited deduplication. No positive response/mass, whole-J root upper bound, optimal prediction upper bound, native surplus or conformal solution is claimed.",
+      "independent_response": "PCR1/26 follows with the stated constants and only a sum-of-survivors liminf implication. RPF weighted excess keeps its collapse error and unknown sign; WPV/ACW remain upper bounds. Original-unit four-component decay, positive response/mass, optimal prediction, native surplus and original closure are not inferred.",
+      "outcome": "COVERED",
+      "required_change": null
+    }
+  ],
+  "whole_verdict": "PASS within stated scope",
+  "independent_whole_review_votes": 1,
+  "ancestor_votes_added": 0,
+  "required_changes": 0,
+  "optional_changes": 0,
+  "mathematical_blockers": 0,
+  "unresolved_objections": 0,
+  "candidate_repairs": 0,
+  "original_problem": "OPEN"
+}

@@ -1,0 +1,67 @@
+# Independent old-source preparation before PCR candidate contact
+
+Actor: `/root/main_frontier_audit`. Stage: old-source preparation only. This record contains no PCR candidate formula, proof assessment or expected verdict. The original problem remains **OPEN**.
+
+## 1. Sequence and exact scope
+
+PGR's complete nonauthor review was frozen at 2026-10-12T11:55:13.225769 UTC, SHA256 `3c33cbcd6fcaeff3c27ce2f90e5fdcd24451209feca5ae3ee77963026fdb5bfc`, and all 133 bindings and 30 resident files were checked unchanged at 11:55:15.719991. The formal handoff to root preceded this new directory's opening at 11:56:20.821489. Its review and every earlier frozen object remain immutable.
+
+Only the formally offered PCR pure old locator was opened from qpf-geometric-response-route. It was read in full, all 245 LF, at 7386c4; its 11,212 bytes have SHA256 `5551be9cf6602958c4457a2f48f27fb78c59b4087763bc5241d519b4a751a766`, blob `a4cab7065ebba8a1478bdc9498020666b5c37895`. It names 19 old source objects and three exact old authority identities. No PCR main, request, formation, freeze or root candidate-intake record has been opened.
+
+The current first complete readings are QPF main371, full review185 and reviewer's source/role scope93: 649 LF in three objects. All QPF1–33 and unnumbered reasoning were included. The other 16 objects, 3,688 LF including the instruction and original problem, reuse this same actor's previously completed body reading. They were joined by exact bytes to the applicable own PGR, FCC, RPF, WPV or ACW-acceptance evidence. No duplicate body is counted as a new full read.
+
+The locator's labels “QPF own review,” “PPD own review,” and “ACW own review” refer to source_response_route's role. I am a reader of those reviews. My FCC, RPF and WPV roles were the complete nonauthor reviewer; my ACW role was sole author and later reader/respondent to its complete independent review. My LTS author role and PGR nonauthor role remain separate. This stage adds no QPF, source or PCR review vote.
+
+## 2. What was newly understood from QPF
+
+The original law keeps the full ordered generating prior, a sourced first current and a vacuum second current, the independent original target prior, all repeated marks, and the complete ordinary integer record. At an earlier prefix both actual residual sources remain. Even at ordinary completion, the exposed support is restored before applying the original full-graph physical kernel. A selected posterior retains the same pre-color density in its conditional numerator and denominator.
+
+QPF then fixes full current/mark/record data and all original augmentation coins, before scanning fair raw-component colors in a fixed measurable order. Its initial sigma-field is much larger than the actual Gaussian observation field. The selector, pool and weight Z are measurable in that initial field. The unrevealed colors remain conditionally fair there; they are not claimed independent after conditioning on the augmented graph. QPF's analytic scan changes neither the original ordinary stopping rule nor the observer's data.
+
+The old mixed first-sign expansion separates a signed product from a nonnegative terminal same-color component-pair sum. The mixed quantity itself can be negative after all colors and coins are fixed. The signed connection functions are coordinatewise increasing in the fair colors and odd under global reversal. Conditional product association supplies nonnegative covariance at each remaining-color prefix. Half-difference feedback gives the exact predictable covariance decrement; its expectation sum must include the terminal pair term to account for the whole coefficient.
+
+The positive feedback-plus-terminal sample sum equals the original mixed coefficient only after expectation with the unchanged Z weight. It is not a pointwise rewriting of the possibly signed mixed sample. The inclusive conditional future is bounded by twice the conditional full cluster-square mass, and its stage-zero mean has the sharper factor one. A future proof cannot replace these conditional potentials by realized signed martingale increments or discard the terminal mark.
+
+The exponential budget uses the correct output law. Under the base complete colored-FK field, both unweighted physical replicas form the original Ising product law; conditional Jensen and their even moments bound the normalized full-field cluster-square moments by factorials. Hiding the original generating marks multiplies this output law by one cluster-square density. The independent target prior contributes no second density to that unselected marginal, but still remains in selected expectations. The actual-law moments are therefore shifted by one order. The density is not a law on the full integer-current space.
+
+The first cutoff is at an excessive conditional full-field mass. It includes the random initial conditional value and keeps the increment that caused a subsequent crossing. Disintegration over deterministic crossing stages and the inclusive future bound account for the entire discarded feedback and terminal response. Conditional Jensen for the exponential martingale and tail integration supply its displayed absolute error. The actual cap and original pool L2 norm are retained; no current-component-size or history-length moment is inserted.
+
+The ordered-multiset argument keeps the same first response mean in every moment bound. Its terminal closure uses the conditional expectation of the terminal term at a finite horizon. Those approximate sums need not be monotone: Fatou passes the nonnegative weighted powers, while the first means converge by a separate tower and monotone-feedback argument. This is the contract supporting the later response-law normalization, including an infinity mark.
+
+The second prefix cutoff includes its crossing increment and treats the infinity mark separately. Its relative tail bound compares two specifically defined response laws. Finite marked-prefix conditioning cancels a predictable weight only after the full initial data and the finite mark are fixed. It does not cancel the global sample response tilt, nor supply the original IRM probability after forgetting those variables. The infinity mark is not a finite stopping prefix. Zero response mass permits unnormalized statements only.
+
+The original Gaussian observer retains the record, original pool, two original noise arrays and its prescribed profile. Its record-measurable unit-noise statistic has the whole coefficient as its averaged cross response. Latent cutoff contributions need not be separately observable statistics. Positive completion mass supplies no positive response floor. QPF does not pay spatial confinement, a bounded number of scanned raw components, or an upper estimate for optimal nonlinear prediction.
+
+## 3. Exact older contracts retained
+
+| Source family | Personally established old reading | Contract retained for preparation |
+| --- | --- | --- |
+| CFK main350 / review211 | Complete earlier body reading, exact own PGR source records reused | Original natural two-current kernel; source-dependent marked and hidden-mark output densities; complete fixed-source current components with internal integers and zero boundaries before critical nonlocal passage |
+| FCC main301 / review288 | Earlier complete nonauthor review by this actor | Mixed first-sign expansion, raw-color coordinate monotonicity and averaged positivity; separate raw-current certificate and complete physical response; older MPC credit remains |
+| PPD main296 / review197 | Complete earlier reading, current exact join to PGR evidence | Genuine padding and original-pool first/second moments under the unselected law; same unit-noise Gaussian statistic and complete original pool |
+| RPF main294 / review200 | Earlier complete nonauthor review by this actor | Actual whole-hit/minimum-hit selector, original priors and residual sectors, correct coarse parity conditioning, cap and ordinary-record measurability restrictions |
+| WPV main393 / review143 | Earlier complete nonauthor review by this actor | Whole original coefficient's upper control by complete colored-FK variance with its stated costs; direction is not reversible and unconditioned positivity need not hold at a fixed colored field |
+| ACW main310 / review140 | Own complete author work; complete later independent review received and accepted | Actual attachment-cost/moment requirements of the whole-response bridge; general Lq and cap-paid versions retain distinct hypotheses and the same original law and selector |
+| SP main278 / combined review239 | Complete earlier reading, exact PGR source evidence | Ordinary completion and its revealed counts; genuine padding at the coarse parity field, not independent padding after richer integer-sensitive conditioning |
+
+For the original critical homogeneous Gaussian source, the old fixed-mark component-square identity retains all physical collisions and its nonnegative exterior covariance square. Summing with the original generating prior and the untranslated Gaussian convolution bound pays the unselected pool second moment. Padding is first conditioned at the correct coarse field, then Jensen and integration apply; only afterward is the pointwise selector cap inserted. Thus arbitrary integer-sensitive pre-color selection does not need spurious padding independence. A finite box, deleted graph or changing coupling does not inherit the homogeneous all-real bound automatically.
+
+CFK's actual critical construction passes complete rooted components and their integer/zero-boundary records, not just cylinder events. At fixed source support and physical marks the outer free-volume passage comes first; at each fixed real scale the summable Gaussian priors are then restored. Given both pairs are retained in a source cutoff, their conditional current and appended kernel laws are unchanged. Actual selection functions are defined on the constructed limiting experiment rather than passed as arbitrary discontinuous thresholds through weak convergence.
+
+The countable color identities are then proved within that limiting probability, with bounded fixed-scale source sums, countable conditional versions and martingale convergence. The exponential moment can be derived directly there from the base physical-sign law; it is not passed through an unbounded weak-limit observable. Only afterward does the real scale grow. The fixed-root construction supplies no new growing-scale spatial tail rate.
+
+## 4. Source review uptake and attribution
+
+QPF's complete independent review is source_response_route's one scoped PASS, with no required changes or unresolved mathematical objections. I read its full proof checks as an old-source reader and checked their stated fields against the main. N1 is a nonblocking immediate-source attribution clarification: FCC already retains MPC ancestry, so “FCC owns” is not a claim of first discovery of every mixed identity. It requests no repair. This source preparation creates no second QPF vote.
+
+The review's earlier pending author-acceptance/root-reception state remains historical. Root's later QPF publication and readback report is coordination information, not my fresh remote evidence. QPF's chronology says its pre-B17 construction preceded that later reading, and assigns its refined complete-potential estimate and terminal closure to the later stage. I read that account in the delivered main/review/scope; I did not independently open the formation files or reconstruct the author's historical tool sequence.
+
+QPF reproduces the conditional-budget argument it adopts from PT/RT and the full-field moment calculation credited to BFV. I read those reproduced proofs in full. The newly read scope document's accounts of MH, NI, CM, PT, RT, B17 and their version history are indirect source contact here, not new complete readings of those bodies. No missing peer review ticket is inferred. A later use of an additional unstated theorem would require its own exact source uptake.
+
+## 5. Evidence and candidate boundary
+
+The offered locator's 19 old bodies, three authority identities and all 19 directly selected member relations were independently checked with zero differences; only the three newly read QPF bodies were copied. The sixteen personal-reuse joins, five own freeze identities and five own source-scope member identities also matched exactly. These are direct metadata checks and reading evidence, not replay of the authority packages' complete 136/93/159 binding sets or another actor's checks.
+
+Actual full and reused ranges, original paths, hashes, old member rows and actor distinctions are in source-reading-coverage.json, source-intake-verification.json and own-reuse-verification.json. The initial intake's pending-new-read labels preserve its time; the later coverage records the completed QPF reading. Every source is an actual body at an exact local frozen identity. No fresh fixed-commit GET, new primary retrieval or global repository novelty search was performed.
+
+At this stage I have no PCR formulas, body, proof contribution, author request or verdict. The preparation is source- and topic-aware, not blind. No positive native response, positive selected variance, geometry/stage bound, variance collapse or original-problem closure has been inferred from these old contracts. Formal PCR handoff must follow this preparation's immutable freeze and root's actual intake.

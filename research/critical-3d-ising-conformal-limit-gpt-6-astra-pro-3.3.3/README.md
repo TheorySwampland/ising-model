@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## PCR 接续：原池碰撞与两个保留响应
+
+完成接收PCR310 LF/27式、所有未编号证明、整篇独审及作者完整回应。有限误差保留池质量平方，原律矩预算支付随机池分母；parity-measurable原j下有p²根项+原单位四分量项≤J≤p⁻¹根项+四分量项+epsilon。固定密度界时epsilon消失，归一化仍保留质量成本；统一正响应与原题仍未证明。单票PASS、0候选修补；原题OPEN。[报告](output/continuation-original-pool-collisions-and-two-surviving-responses-2026-10-12.md) · [完整包](input/original-pool-collisions-and-two-surviving-responses/index.md)。
+
 ## PGR 接续：完成路径增长与原池 Gaussian 响应
 
 完成接收PGR316 LF/25式、所有未编号证明、整篇独审及作者回应。实际current-dependent j的Bayes后验、原始padding和Gaussian剂量均保留；J及原池未归一化预测能量有显式有限尺度正证书，固定质量/密度条件下为1/(V lambda^(2/3))及alpha²/V²量级下界。统一正响应和原始族存在性仍待证明。单票PASS、0修补；原题OPEN。[报告](output/continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md) · [完整包](input/completed-path-growth-and-native-gaussian-response/index.md)。

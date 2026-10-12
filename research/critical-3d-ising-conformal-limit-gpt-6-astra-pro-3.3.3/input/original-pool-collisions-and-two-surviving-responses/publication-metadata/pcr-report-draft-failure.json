@@ -1,0 +1,14 @@
+{
+  "actor": "/root",
+  "observed_after_failed_exec_utc": "2026-10-12 13:55:37 UTC",
+  "phase": "PCR new report/index drafting, after immutable root reception freeze",
+  "failed_operation": "functions.exec parsing a JavaScript String.raw template containing unescaped Markdown backticks",
+  "reported_error": "SyntaxError: Unexpected identifier 'main'",
+  "execution_started": false,
+  "filesystem_writes_by_failed_call": 0,
+  "remote_mutations_by_failed_call": 0,
+  "candidate_review_acceptance_root_freeze_changed": false,
+  "recovery": "Rewrite only the new report/index template without conflicting inline backticks, then fully read the actual saved texts before staging.",
+  "mathematical_programs": 0,
+  "received_helpers_executed_imported_sourced": 0
+}

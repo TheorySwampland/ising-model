@@ -1,0 +1,40 @@
+{
+  "unit": "Ising 3.3.3",
+  "package": "input/original-pool-collisions-and-two-surviving-responses",
+  "original_packets": [
+    {
+      "label": "author",
+      "source_directory": "oct11-source-response-route/qpf-geometric-response-route",
+      "freeze": "candidate-freeze.json",
+      "expected_sha256": "320862619ac0a8f44915dab2ffbc4772a7d2ac98978785ad9c646f800a5a951c",
+      "bound_count": 41,
+      "resident_files": 20
+    },
+    {
+      "label": "preparation",
+      "source_directory": "oct11-main-frontier-audit/pcr-review-preparation",
+      "freeze": "preparation-freeze.json",
+      "expected_sha256": "586ceeebf2d114c89e63cad56c19d4451ee2c699b63163e75bd990c0e46e953a",
+      "bound_count": 71,
+      "resident_files": 20
+    },
+    {
+      "label": "review",
+      "source_directory": "oct11-main-frontier-audit/pcr-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "c4c6452b1ce5f565124fcebef498855b29536934c94db4097b99a6554bdf69b8",
+      "bound_count": 81,
+      "resident_files": 36
+    },
+    {
+      "label": "acceptance",
+      "source_directory": "oct11-source-response-route/pcr-review-author-response",
+      "freeze": "acceptance-freeze.json",
+      "expected_sha256": "a9c2242a7c8c6d7c3c24401610019d1eec014dccb3e502fb416ea14968691cc1",
+      "bound_count": 140,
+      "resident_files": 12
+    }
+  ],
+  "original_problem": "OPEN",
+  "current_remote_leaf_verification": "Pending actual fixed-main complete source responses; no PCR publication pre-recorded"
+}
