@@ -1,8 +1,12 @@
 # Ising 3.3.8
 
+批次 16 已发布于 [ca654c91](https://github.com/ACACIA0047/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501)。[发布核对](msg/publication-batch-16.json)保存实际父提交 `caa91ce1`、16 个文件共 212,369 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十五批之后的两个并发提交、16 个外部路径均作为祖先保留。
+
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十六批证明原 source-history 与独立普通 FK 样本下的前缀方差截断：超过阈值 R 后的整个未来反馈，按原方差归一化，成本至多 `min(1,sqrt(2)(R+4)exp(-R/4))`，常数不依赖删边数或查询次数。配套四环构造证明，固定可比的两个 cavity 均值仍可来自同一大 core，不能替代真正分离两簇的共同质量。实际保留前缀中的正响应下界仍未证明；临界谱形状、有符号幅度原函数、固定纯幂及全序列场律、非高斯性和完整 OS／Möbius 也仍待支付。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十七批控制原 source-history 与独立普通 FK 样本下的随机总响应：`||T||_p<=p||S||_p`。方差截断后的矩保留实际首阶响应因子，因此可按累计响应再作一次真实前缀停止，以任意给定的相对误差保留响应质量，并在对应响应概率之间得到同样的总变差界；无需已保留响应的统一正下界。第一次方差截断仍只给原方差规范下的绝对成本。原历史的正宏观反馈、临界谱形状、有符号幅度原函数、固定纯幂、全序列场律、非高斯性及完整 OS／Möbius 仍未证明。
+
+[第十七批报告](output/batch-17.md)明确真实 marked/prefix/history/seed 法则、两个截断及其不同的误差规范。[RT 完整证明](work/response-weighted-tightness-batch-17.md)有绑定最终 618-LF 正文的完整非作者 PASS；[形成记录](msg/formation-and-acceptance-batch-17.md)保留作者交审后仅增加 19 行 seed 归一化说明的修订闭环。来源由[账本](input/batch-17-source-ledger.json)统一绑定。
 
 [第十六批报告](output/batch-16.md)给出准确的原概率法、条件未来恒等式、完整指数尾预算及两侧质量障碍。两份主证明各有完整非作者检查；[来源账本](input/batch-16-source-ledger.json)和[形成与接受](msg/formation-and-acceptance-batch-16.md)绑定冻结版本及实际阅读范围。固定方差截断局部化正反馈的推论保留另有正下界的条件，没有把绝对尾界升级为衰减响应下的相对尾界。
 
@@ -41,6 +45,12 @@
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
+
+1. [批次 17 报告](output/batch-17.md)：随机完整响应的矩，保留首阶响应因子的指数界，真正第二次前缀停止和响应法之间的 TV 控制。
+2. [响应加权分布与截断](work/response-weighted-tightness-batch-17.md)：RT1–35 的全部证明、原概率积、零分母分支、正确 seed 平均，以及全实尺度无限源。
+3. [最新并发 GS/RH 摄取](msg/postfreeze-concurrent-intake-batch-16.md)：实际 Gaussian 源空间余项与完整辅助空间反射层次；概率法和非结论保持各自范围。
+
+## 第十六批背景
 
 1. [批次 16 报告](output/batch-16.md)：原 FK 前缀的条件方差和全部未来响应的统一指数截断，明确尚缺的原历史正质量。
 2. [实际前缀方差局部化](work/prefix-variance-localization-batch-16.md)：同一上方法下的条件未来恒等式、公平自适应扫描、无限 Gaussian 源及原历史平均；真实两簇证书保留正确概率权重。
