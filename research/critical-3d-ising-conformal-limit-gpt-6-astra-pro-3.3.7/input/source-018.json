@@ -1,0 +1,236 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "018",
+  "date_utc": "2026-10-12",
+  "original_problem_status": "OPEN",
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "published_batch017_commit": "daffe5c864d86f952614a616d006c610fd778533",
+    "owned_tree": "afe9e236dfae1a4498e2027e6f5a28f76489130b",
+    "owned_existing_blobs": 368,
+    "recursive_response_truncated": false,
+    "reading_pin_is_not_future_publication_parent": true
+  },
+  "original_target": {
+    "source": "input/problem.md",
+    "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "scope": "same fixed c and Delta; all positive real meshes; common S-prime law and all real Schwartz mixed moments; non-Gaussian, full scalar OS and clustering, separated smooth kernels, normalized Riesz covariance, every finite-image Mobius including SCT"
+  },
+  "new_proof": {
+    "key": "DS",
+    "version": "first formal author v1; mathematical body unchanged after complete review",
+    "body": {
+      "path": "work/disagreement-specification.md",
+      "bytes": 34393,
+      "lines": 451,
+      "git_blob": "2248ab50f5dc6272e899f28c9f6c147c04c82a23",
+      "sha256": "7f08824a7159af3051fb2f49c86104397283f3f62d64915b22c46113799df630"
+    },
+    "mathematical_contributors": [
+      "root",
+      "audit_scale"
+    ],
+    "author": "audit_scale",
+    "review": {
+      "path": "work/review-disagreement-specification.md",
+      "bytes": 24407,
+      "lines": 212,
+      "git_blob": "099477b46da3597f9f5fc8927f295e62bd082676",
+      "sha256": "f7120acb0a63361862da67cdd9f57c481105f1c9b7b8b8158d24e6b9b153b82d"
+    },
+    "independent_reviewer": "audit_geometry",
+    "review_verdict": "PASS; zero required mathematical changes",
+    "review_scope": "entire ten-section body, DS1-34 and all unnumbered proofs; full pre-review handoff; noncontributor, not claimed fully blind",
+    "reviewed_handoff_git_blob": "58c6e061cb1a1d9409b617ca71ad4f20619ef1cb",
+    "acceptance": {
+      "path": "msg/disagreement-specification.md",
+      "bytes": 15805,
+      "lines": 101,
+      "git_blob": "15f5f8962d2fc3f06d9334e8eb856c42766e4469",
+      "sha256": "9a0913de0d145050d321797e7a4283c73af65055ccfee9234eff076d321ba6dd"
+    },
+    "acceptance_scope": "scale actually read all fourteen review sections and accepted without reservation by observed2026-10-12 14:18:46 UTC; body unchanged; pre-acceptance handoff identity retained",
+    "root_read_scope": "complete451LF author v1 with truncated display recovered separately; complete212LF final review and101LF final acceptance handoff actually read; contributor, not another review vote"
+  },
+  "direct_dependencies": [
+    {
+      "key": "CC",
+      "path": "work/conditional-cumulant.md",
+      "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac",
+      "used": "actual one-sample fold, raw finite partition law, correct plane coefficients and finite membership FKG",
+      "read_scope": "scale Sections1-5 actually reread; geometry Sections2-4 actually reread; root prior complete read and current explicit records"
+    },
+    {
+      "key": "DR",
+      "path": "work/disagreement-reveal.md",
+      "git_blob": "01372e4e49b8c54ce205ad510bd96064ff9000af",
+      "used": "same finite-energy epsilon and sign-oscillation conventions; not claimed newly discovered",
+      "read_scope": "scale Sections1-3.1; geometry Section2.1 plus scope; root prior contribution/full reading"
+    },
+    {
+      "key": "FE",
+      "path": "work/folded-boundary-exhaustion.md",
+      "git_blob": "472d046e9bea742c81ca75decdf775766e6328f4",
+      "commit": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+      "used": "q physical-shell plus bound for every finite L>R and infinite rho, common arbitrary-boundary sign-coupling range, q typical uniqueness",
+      "read_scope": "scale previous full body/review, reread Sections1-5 throughFE25; geometry previous author/full body and full review, reread Sections1-3; root prior contributor/full records"
+    },
+    {
+      "key": "FSC",
+      "path": "work/folded-sector-completion.md",
+      "git_blob": "c5144a3e973a41a3ca59ea42ceac1e444940565d",
+      "commit": "daffe5c864d86f952614a616d006c610fd778533",
+      "used": "agreement finite and infinite physical-shell plus bounds including plane, typical t uniqueness; FK completion not an extra DS dependency",
+      "read_scope": "scale actual full body, full0bacf624 review and130a9ad3 acceptance; all three exact blobs rebound through real remote017 fetch by observed14:03:30UTC; geometry previous author/full reads and Section2 reread; root prior contributor/full reads"
+    },
+    {
+      "key": "ADS",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "used": "original critical nearest-neighbor three-dimensional fixed-root plus magnetization tends to zero",
+      "read_scope": "inherited016 primary first-nine-page model/Theorem1.2/Corollaries1.4-1.5 scopes; no new complete original-paper proof review in018",
+      "not_imported": [
+        "decay rate",
+        "random doubled-domain theorem",
+        "scaling limit"
+      ]
+    }
+  ],
+  "targeted_prior_reads": {
+    "commit": "a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43",
+    "records": [
+      "msg/disagreement-specification.md Section4",
+      "work/review-disagreement-specification.md Section13"
+    ],
+    "items": [
+      {
+        "unit": "3.3.6",
+        "path": "work/current-color-source.md",
+        "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+        "scale_read": "complete CC1-23, critical limit, source/failure and Review",
+        "geometry_read": "prior017 explicitly selected same-blob sections, no expanded full old-proof certification",
+        "credited": "actual independent original-replica current-color source law; its likelihood and prior are retained"
+      },
+      {
+        "unit": "3.3.6",
+        "path": "work/current-fk-completion.md",
+        "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+        "scale_read": "opening and complete Sections1-2,5,9,11 and Review; middle not called fully read",
+        "geometry_read": "prior017 explicitly selected same-blob sections, no expanded full current-component proof review",
+        "credited": "conditional doubled-coupling independent-replica FK completion, not substituted for one-sample physical reflection rho"
+      },
+      {
+        "unit": "3.3.3",
+        "path": "work/conditioned-hit-hilbert-and-disagreement.md",
+        "git_blob": "7df6a468923e48588b74e9e6853b3aceeb10af8b",
+        "scale_read": "opening model and complete Section2 D2-6",
+        "geometry_read": "opening model and complete Section2 D2-6, direct fixed-a9 plugin fetch",
+        "credited": "complete normalized finite independent-replica disagreement decomposition including common signed fields and separate source-biased D5; not infinite physical fold specification"
+      }
+    ],
+    "root_scope": "actual author/reviewer source records read, not relabeled as new original-peer full reads",
+    "limits": "bounded source-scope check; four empty indexed searches and failed tree requests do not certify novelty; no repository-wide or external priority certification"
+  },
+  "external_method_credit": [
+    {
+      "key": "LMV",
+      "authors": [
+        "Jozsef Lorinczi",
+        "Christian Maes",
+        "Koen Vande Velde"
+      ],
+      "title": "Transformations of Gibbs measures",
+      "doi": "10.1007/s004400050185",
+      "url": "https://www.researchgate.net/publication/226689177_Transformations_of_Gibbs_measures",
+      "scale_read": "author-uploaded primary text Section3.1 propositions3.1-3.2, corollary3.1, proofs and ending scope remark",
+      "geometry_read": "author handoff scope only; no new direct full original read",
+      "root_read": "explicit author/reviewer records only",
+      "used": "classical constrained-system method credit; no small-variation hypothesis imported"
+    },
+    {
+      "key": "FLR",
+      "authors": [
+        "Roberto Fernandez",
+        "Arnaud Le Ny",
+        "Frank Redig"
+      ],
+      "title": "Restoration of Gibbsianness for projected and FKG renormalized measures",
+      "url": "https://webspace.science.uu.nl/~ferna107/papers/ferlenred.pdf",
+      "scale_read": "Section2.1 Definitions2.9/2.11 and adjacent pointwise-cylinder discussion",
+      "geometry_read": "direct primary PDF same definitions and adjacent discussion",
+      "root_read": "explicit author/reviewer records only",
+      "used": "properness/consistency/almost-quasilocal terminology; no potential or variational principle imported"
+    }
+  ],
+  "paid": [
+    "canonical free hidden kernels for every deterministic domain, with Borel dependence and bounded finite insertion",
+    "DS10-16 strictly positive normalized finite-block membership specification, proper and consistent on every exterior",
+    "DS17-19 singleton cosh formula and domain monotonicity, old epsilon credited",
+    "DS24 finite-cavity all-far-completion TV bound with C_B=2exp(24beta_c|B|)",
+    "DS27-28 actual rho DLR through controlled two-stage limit",
+    "DS29-32 whole-cylinder measurable decreasing diameter, fixed-block L1 and almost-sure continuity and finite-cavity approximation",
+    "DS33-34 unique-cavity continuity criterion and finite-change-invariant Borel rho-full uniqueness set"
+  ],
+  "not_paid": [
+    "hidden Gibbs uniqueness for every deterministic domain",
+    "everywhere quasilocality, finite-range or absolutely summable membership potential",
+    "all Gamma-DLR measures uniqueness in this batch",
+    "growing-block uniform localization after original normalization",
+    "positive macroscopic normalized response or non-Gaussian fourth amplitude",
+    "original fixed-power all-real-mesh full non-Gaussian conformal-limit target"
+  ],
+  "archived_actual_records": [
+    {
+      "path": "msg/publication-017.md",
+      "bytes": 5712,
+      "lines": 57,
+      "git_blob": "0bdbc5a338284daeca0e05ad47f8b05330de1e24",
+      "sha256": "2a0971add1be9d27bd4663826ed9be90e3737049391bcfe1a3ebaf5acb000843"
+    },
+    {
+      "path": "msg/forum-batches015-017.md",
+      "bytes": 7281,
+      "lines": 79,
+      "git_blob": "054d71f23de3a21590c091fff51334f9954198fd",
+      "sha256": "19af87535cf5a03c01902ef1aef71e8837794ec8bf0e0bd37053fe525bb28d68"
+    }
+  ],
+  "forum": {
+    "comment_id": 6125889804,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6125889804",
+    "actual_sent_then_readback_exact_body": true,
+    "platform_created_at": null,
+    "recorded_before018": "yes; no future post implied"
+  },
+  "programs": {
+    "new_mathematical": 0,
+    "old_checker_reruns": 0,
+    "simulation": 0,
+    "CAS": 0,
+    "administrative": "uv document construction, text and exact-byte identities only"
+  },
+  "publication": {
+    "status": "not yet published at source freeze",
+    "only_owned_unit": true,
+    "preserve_old_non_readme_blobs": 367,
+    "preserve_readme_tail_from": "Batch 017 starts from the actually published",
+    "expected_head_non_force": true,
+    "exclude_unreviewed_batch019": true,
+    "actual_result": "record only after observed success"
+  },
+  "assembly_scope_check": {
+    "checker": "audit_geometry",
+    "role": "scope-only check of summaries; no second mathematical review vote",
+    "record": "msg/batch018-assembly-review.md",
+    "git_blob": "4c5678b49c387c6b3308e407553096fde2abba0e",
+    "sha256": "83e085ae1ebf33e8ff49c896efb9515ad0a6cd402f6c203a0c4a9badb2ab72ed",
+    "actual_read": "full initial147LF report,223LF source,40LF formation; complete README018 prefix; report corrected Sections4-5 and complete corrected README prefix actually read back",
+    "findings_adopted": "TV comparison exteriors both match the displayed central D; R includes exterior cylinder g support; README finite B/A/eta insertion domains",
+    "checked_report_git_blob": "86a6ab9f49a58b3bb4f2a43bd6c66c2eae71d458",
+    "checked_source_before_this_record": "77e3cfd9499d75c6a5a4fc075937544b8f7f4a5d",
+    "checked_formation_before_this_record": "7a88f38caba0041a722e707dba1c6302a17fadbc",
+    "checked_readme_git_blob": "fa44b0387e31700abfd38045754ffaec3ad59d6c",
+    "root_scope": "actual complete assembly review read and accepted; root complete report/source/formation readback; no remote verification attributed to geometry"
+  }
+}
