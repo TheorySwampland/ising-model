@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-first batch](output/batch-31.md) proves quantitative native covariance and star-response statements on finite graphs with overlapping cycles, an exact signed two-terminal posterior comparison, and two actual bounded-response constructions. The four complete manuscripts NQ, TT, APR and NPR have one separate complete nonauthor PASS each and actual author-side receptions. The original proposition remains **OPEN**.
+
+[NQ1–32](work/batch31-native-kernel-covariance.md) give whole common-root association, a universal one-half even-vector covariance ceiling, shared-root/separator lower bounds, and stochastic increase of the old fixed row under finite star strengthening. General nonseparating disjoint-pair covariance remains open. [Complete review](msg/batch31-review-native-covariance.md).
+
+[T1–20](work/batch31-two-terminal-posterior-refinement.md) preserve the original marginal, both native coupling systems and the true exterior posterior tilt. The exact signed increment can be negative on a physical square even when its full coefficient is positive. [Complete review](msg/batch31-review-two-terminal.md).
+
+[APR1–30](work/batch31-collision-positive-pool-response.md) prove a positive decaying original j=1 full-pool coefficient, a legal one-site response and relative analytic localization. [NPR1–19](work/batch31-noncollision-path-bounded-response.md) construct a bounded unit-noise response of order at least alpha/V on PGR's actual noncollision path and stipulated mass/cap family. Neither pays a positive continuum response or constructs the IRM family. [APR review](msg/batch31-review-collision-response.md), [NPR review](msg/batch31-noncollision-response/independent-review.md).
+
+The [intake](input/batch31-intake.md), [formation](input/batch31-review-and-formation.json), [complete exact source archive](input/batch31-source-bodies.json), and [verified B30 receipt](msg/publication-batch30.json) retain all original sources, reading depths and completion gaps. Continue with the actual critical-law bridge and the remaining general covariance/augmentation costs.
+
+### Retained thirtieth-batch interface
+
 The [thirtieth batch](output/batch-30.md) proves every finite-cycle native coefficient with arbitrary finite nonnegative original strengths, the actual canonical pool response expansion, and a uniform cactus bound showing vanishing native Gaussian retention on the original critical law. The four manuscripts CE, CM, SR and CB have complete separate nonauthor PASS reviews and actual author acceptances. The original proposition remains **OPEN**.
 
 [CE1–17](work/batch30-single-lower-cycle-endpoints.md) pay the four single-lower endpoints and stronger original-product lines. [CM1–54](work/batch30-complete-cycle-coefficient.md) then pay the full original-product box, every finite-cycle coefficient and the exact finite physical-exterior free-cycle baseline. Earlier GC/CE/checkpoint open statements remain historical. [CE review](msg/batch30-review-single-lower.md), [CM review](msg/batch30-review-complete-cycle.md).

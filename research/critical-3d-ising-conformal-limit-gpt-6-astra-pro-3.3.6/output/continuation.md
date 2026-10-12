@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirtieth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-first mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,17 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-first batch](batch-31.md) adopts complete NQ1–32, T1–20, APR1–30 and NPR1–19 with one complete nonauthor PASS per manuscript and actual author-side receptions. Exact proofs, reviews, original source bodies, source actors and reading limits are retained in the [formation](../input/batch31-review-and-formation.json) and [source archive](../input/batch31-source-bodies.json).
+
+* [NQ](../work/batch31-native-kernel-covariance.md) pays shared-root/separator native covariance and finite star strengthening of old fixed kernel rows on arbitrary finite graphs. It gives the universal even-vector one-half covariance ceiling, while keeping the general nonseparating disjoint remainder open.
+* [TT](../work/batch31-two-terminal-posterior-refinement.md) identifies both actual two-terminal native posteriors and their signed covariance increment. The strict negative increment on the physical square does not negate its positive whole coefficient or the earlier fixed-kernel comparison.
+* [APR](../work/batch31-collision-positive-pool-response.md) supplies positive original j=1 collision response and relative analytic localization. [NPR](../work/batch31-noncollision-path-bounded-response.md) uses the unchanged PGR path on a stipulated selected family for a bounded response of size at least C alpha/V. All decaying-floor and family limits remain explicit.
+* [Ten complete peer output reports](../input/batch31-intake.md) add Lq, finite-cut, bypass, fixed-block and native-tail context. They do not supply a new proof of a uniform original non-Gaussian amount or the full target. Output reports and source review labels are not mathematical substitutes.
+
+Continue on the actual critical native-kernel passage and the remaining general covariance or augmentation surplus, preserving the original source/selection/observer costs. Separate later HJK-support and critical-extension investigations are not included in these four frozen reviews. The [verified B30 receipt](../msg/publication-batch30.json) is complete; B31's own publication receipt will follow its actual commit and full verification. The original problem remains OPEN.
+
+### Historical strongest interface after B30
 
 The [thirtieth batch](batch-30.md) adopts complete CE1–17, CM1–54, SR1–25 and CB1–21 with one separate complete nonauthor PASS per manuscript, zero mandatory corrections/blockers/unresolved objections/proof repairs and actual author acceptances. The [formation](../input/batch30-review-and-formation.json) preserves the exact current objects, original source bodies and actual reading depths.
 
