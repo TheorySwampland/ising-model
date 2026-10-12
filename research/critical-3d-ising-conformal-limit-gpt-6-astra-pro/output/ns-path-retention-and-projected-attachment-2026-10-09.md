@@ -956,3 +956,235 @@ AEV 的“全部真实第二流＋已查询第一流”粗信息，与这里的�
 下一批 P60 研究未命中目标的第一流分量质量，检验能否直接支付 OSMP 留下的一部分双端未命中区域。其作者形成、冻结、完整独审和采用另行记录；本 P59 不采用未完成的 P60。
 
 原 NS stopped capture/source-response 仍为主路线；唯一挑战路线保持 fixed-\(L\)、参考测度不变的原平面 fine-count KL 及原极限顺序。统一加权尾部、完整源费用、正捕获、非附着余项，以及原题 O1–O5 均保持 OPEN。本次只追加两件已有输出；formal ENTRY／plan／catalog 保持 P51，完整文件集维护待可执行环境恢复后完成。没有本地执行恢复证据，未运行一致性检查、zero-repack、数学程序或形式化验证。字节、JSON 与 Git 树核验只说明准确保存和写入范围。
+
+## 15. P60：目标未连接分量的截断质量支付
+
+本批保留原 NS 停止实验、实际源、Gaussian 权重及其归一化，在同一原测度下扩大可支付的物理分数。P60 已完成冻结正文与来源账的全文作者检查，以及一份新非作者完整审阅；研究范围内采用，O1–O5 仍全部 OPEN。正式 ENTRY／plan／catalog 仍为 P51，完整物化与既有一致性检查尚未执行。本节及同名 JSON 的 `p60_reviewed_research_delivery` 保存完整成果；没有新增 canonical work/input 路径。
+
+上一批实际发布是 P59，提交 [66db65ab170ca7b90a0975f4200100c215edb10d](https://github.com/ACACIA0047/ising-model/commit/66db65ab170ca7b90a0975f4200100c215edb10d)，提交时间 2026-10-12T03:55:35Z，父提交 `daa9de820bce9fc90b2a2e055a5bd7ec77c19199`。root 在 03:55:47 UTC 实际回读 commit 和 ref；原有 root/research/own 完整范围为 7/15/1455，仅两个既有输出叶改变，旧 JSON 27 字段与旧 Markdown 816 LF 前缀保持。完整实际回执归档在本批 JSON；旧 P59 组装时的 pending 记录保留其历史语义，没有改成事后预知成功。本 P60 的发布将在组装全文读回后另行验证，本节不预填自己的 commit 或成功状态。
+
+### 15.1 精确作者对象、独立审阅与来源深度
+
+作者为 `/root` 与 `/root/current_ns_peer_intake`。冻结作者对在审阅后没有更改。下列逻辑路径用于识别归档内容；五份精确原文完整嵌入同名 JSON，未作为本次 main 中的新文件建立。
+
+| 对象 | 精确 Git blob | UTF-8 bytes / LF | SHA256 |
+|---|---|---:|---|
+| P60 正文，`work/p60-target-free-component-mass-payment.md` | `203517a7055ce2837c21d5b926fdf3bc3db213d2` | 32,292 / 423 | `a9093cd4a79aeb9f18338d78f4ce5e1307cda8827db20f5069e0b9d6243404f8` |
+| P60 来源账，`input/sources/p60-target-free-component-mass-payment.json` | `c92b8be43d5fcbb66f2dcf67b2cee06b2ccd8fed` | 21,210 / 500 | `3e11f474731c17709702696efa7e7c485fcfbc7b0b16995f1c88a7c5cc7aa932` |
+| 完整审阅正文，`work/review-p60-target-free-component-mass-payment.md` | `f427cdc4a56f2f43fcddbacf40536c2e0bffbde2` | 34,543 / 228 | `eb8af1abc1a694f7b772e535231a00e71aecfd8242a6648de880b4bd0045caa1` |
+| 完整审阅账，`input/peer-audits/p60-target-free-component-mass-review.json` | `401afad9016b700ac3fe32dc5f5d39f756d5b2b6` | 31,795 / 1,184 | `bc15bf83dea6d3b5278aef2468c9a4cbeed4bb05c8912928b9e27bd8d099b664` |
+| 审阅全文自读后身份回执，`input/peer-audits/p60-target-free-component-mass-review-identities.json` | `1d3f435d9ec1f6c760ba25b433dfca083a0eee89` | 6,076 / 178 | `7816dc6744bd774b232cdb5b0912d3bbc5b4273651c8703bbc8b101a21e7fdff` |
+
+五个对象均为 0 CR、末尾有 LF。root 实际取回全文，重算 bytes、LF、SHA256 与 Git blob 身份，并逐一全文阅读正文、来源账和三份审阅对象。root 对精确对象与审阅的采用完成于 **2026-10-12 04:15:34 UTC**。
+
+新非作者 `/root/p60_nonauthor_review` 在收到冻结稿前只准备来源，没有提供 P60 的公式、方向、证明、措辞或修补。其 R01–R36 覆盖全部 28 个编号公式以及未编号论证、完整来源账与操作边界；结论为限定范围 PASS，0 必改、0 未解决的范围内问题。计 **1 个连续 P60 非作者票、0 祖先新票**；root 的作者采用不另计独立票。审阅者报告实际三份上传原文的完整自读、身份及范围核验完成于 2026-10-12T04:09:05.651Z；这作为其自身动作回执记录，root 另行核验实际对象。
+
+审阅者直接完整读了 FJA、BSP、SG、OSMP 四份正文及 BSP、OSMP、P59 三份使用中的完整审阅；P59 正文只读 LF1–186、267–421，共 341/466 LF。八份来源正文的实际语义阅读共 2,456 LF。P59 仅提供可选的有界命中归一化分数、补边成本和余项定义，其支付定理不是本 P60 上界的前提。ADC、KS、GN、SP、PAK、PRJ 等更深原文未被这位审阅者新读；相关接口保持所声明的来源继承，不把前人亲读记为自己的亲读。上述独审也不覆盖冻结后的候选探索或同行导航。
+
+作者与审阅者各自的未挂接传输都基于旧 root `1500132ea9fd72c06d2d4c18f2bfff30e13b45f0`。root 核验作者传输恰新增两叶、审阅传输恰新增三叶，旧叶和其他 unit 不变；这两个旧基树均不作为当前 main 的替换树。本批继续采用从新读远端基底追加两个既有输出的方式。
+
+### 15.2 新增的支付区域
+
+保留原 Gaussian 权重与 rooted 归一化
+\[
+ w_z=e^{-|z|_2^2/(2R^2)},\qquad
+ m_R(C)=\sum_{z\in C}w_z,\qquad
+ \lambda_R=\sum_z w_zG_0(0,z),\qquad
+ q_*=\lambda_R^2/V_R\le8\delta_R .
+\]
+这里的 \(\lambda_R\) 不是 \(V_R/\sum_z w_z\)。全部四个原有序标记及其重合情况均保留；目标对 \((x,y)\) 具有原联合分布，其两坐标不被视为独立。
+
+在删除当前查询边后的第一流中，令 \(\mathsf T_j\) 表示两根分量不连通，且恰有 \(j\) 个分量命中 \(B_L=Q_L(x)\cup Q_L(y)\)。这是 BSP／OSMP 的编号。若只有一侧命中，\(C_-\) 表示未命中侧；若两侧均未命中，用 \(C_u,C_v\) 表示两根分量。
+
+固定 \(0<\varepsilon\le1\)，取
+\[
+ s_\varepsilon=\varepsilon\lambda_R,\qquad
+ f_\varepsilon(m)=\min\{m/s_\varepsilon,1\},\qquad
+ \Delta_\varepsilon(m,n)=f_\varepsilon(m)+f_\varepsilon(n)-f_\varepsilon(m+n).
+\]
+\(0\le\Delta_\varepsilon\le1\)。新阈值分数为
+\[
+ F_\varepsilon^{\rm new}
+ =\mathbf1_{\mathsf T_2}
+  +\mathbf1_{\mathsf T_1}\mathbf1_{\{m_R(C_-)\ge s_\varepsilon\}}
+  +\mathbf1_{\mathsf T_0}
+     \mathbf1_{\{\min(m_R(C_u),m_R(C_v))\ge s_\varepsilon\}} .
+\]
+正文证明的包含关系是精确等式：
+\[
+ F_\varepsilon^{\rm new}
+ =F_\varepsilon^{\rm OSMP}
+   +\mathbf1_{\mathsf T_0}
+      \mathbf1_{\{\min(m_R(C_u),m_R(C_v))\ge\varepsilon\lambda_R\}} .
+\]
+两项处在不相交的分裂区域。新增区域此前未被 OSMP 的目标连接质量势支付；这里没有断言该新增区域在实际费用测度下具有正质量。
+
+### 15.3 一个共同样本上的质量势同时支付三个区域
+
+正计数比较完成后，恢复完整原 generating 双流样本，记其原分量为 \(K^{\rm orig}\)。令
+\[
+ Z=K^{\rm orig}\cap Z_L(x,y),\qquad
+ Z_L(x,y)=
+ \begin{cases}
+ \partial_{\rm in}Q_L(x)\cup\partial_{\rm in}Q_L(y),&L\ge1,\\
+ \{x,y\},&L=0 .
+ \end{cases}
+\]
+BSP 的原源路径持久性、SG 的实际查询源关系
+\(S_{1,k},S_{2,k}\subset\mathcal C_k\subset K^{\rm orig}\)，以及 Far 条件，保证非零原命中费用必有 \(Z\ne\varnothing\)。这包括命中路径位于第三个第一流分量的情形；没有把辅助双流分量换成 \(K^{\rm orig}\)。
+
+设 \(\mathscr P_k\) 为剩余第一流在 \(K^{\rm orig}\) 内的分量划分，保留孤立点。定义
+\[
+ \Xi_{k,\varepsilon}
+ =\sum_{\substack{C\in\mathscr P_k\\C\cap Z=\varnothing}}
+      f_\varepsilon(m_R(C)),
+ \qquad
+ 0\le\Xi_{k,\varepsilon}
+ \le\frac{m_R(K^{\rm orig})}{\varepsilon\lambda_R}.
+\]
+它统计未连接目标的分量的截断质量。该可数非负和由 Gaussian 可和性控制，不要求先给出分量个数上界。与已有的目标连接类数 \(N_k(Z)\) 合并，删除一条正第一流桥时：
+
+| 删除后的两侧 | \(N_k(Z)\) 的增量 | \(\Xi_{k,\varepsilon}\) 的增量 |
+|---|---:|---:|
+| 两侧都命中 \(Z\) | \(1\) | \(0\) |
+| 只有一侧命中 \(Z\) | \(0\) | \(f_\varepsilon(m_R(C_-))\) |
+| 两侧都未命中 \(Z\) | \(0\) | \(\Delta_\varepsilon(m_R(C_u),m_R(C_v))\) |
+
+所有增量均非负。在正第一计数的 Far 查询处，命中 \(B_L\) 与命中这个固定 \(Z\) 等价，因此上表恰好支付
+\[
+ F_\varepsilon^{\rm sat}
+ =\mathbf1_{\mathsf T_2}
+  +\mathbf1_{\mathsf T_1}f_\varepsilon(m_R(C_-))
+  +\mathbf1_{\mathsf T_0}\Delta_\varepsilon(m_R(C_u),m_R(C_v)),
+ \quad 0\le F_\varepsilon^{\rm new}\le F_\varepsilon^{\rm sat}\le1 .
+\]
+沿同一完整样本累加，得到
+\[
+ \mathbf1_{\{Z\ne\varnothing\}}
+ \sum_{k<\nu}
+   \mathbf1_{\mathsf{Far}_{k,L}}
+   \mathbf1_{\{N_{e_k}^{(1)}>0\}}F_{\varepsilon,k}^{\rm sat}
+ \le (|Z|-1)_+
+   +\mathbf1_{\{Z\ne\varnothing\}}
+       \frac{m_R(K^{\rm orig})}{\varepsilon\lambda_R}.
+\]
+先证明有限期限，再用非负单调收敛；没有加入查询寿命矩。原源仍可继续连接目标，故此势增量不被解释为 Boolean 附着的消失。
+
+### 15.4 原计数、完整系数与预算
+
+两个分数在正计数比较之前只依赖删除查询边后的第一流、目标及前缀，不依赖查询边的当前幅度，也不使用 \(K^{\rm orig}\) 或 \(Z\)。因此 BSP 的真实奇偶阶乘核给出
+\[
+ \mathcal C_R^+(F;b)
+ =\mathcal C_R^{(\eta=1)}(F;b)
+   +a_\beta\mathcal C_R^{(\eta=0)}(F;b)
+ \ge a_\beta\mathcal C_R(F;b),\qquad
+ a_\beta=1-\operatorname{sech}\beta_c .
+\]
+随后才恢复真实第二流、所有查询整数计数和同一完整样本。对原系数使用
+\[
+ h_\lambda d_C
+ =L_kq_{1-\eta}\widehat\rho_\lambda\mathfrak t_\lambda,
+ \qquad 0\le\widehat\rho_\lambda\le1 ,
+\]
+并在恢复后使用 \(L_k\le\Lambda\) 与上面的路径级估计。没有把未来 \(K^{\rm orig}\) 固定在幅度条件核内，也没有假定可能无界的 \(d_C\le1\)。完整 \(\mathcal W_\lambda\)、\(s_2/s'\)、实际 heavy 答案及原辅助源平方因子都保留。
+
+OSMP 已有的原两次访问估计，经其声明的 ADC 与 GN/SP 输入，给出
+\[
+ E_\mu\!\left[m_R(K^{\rm orig})\mathbf1_{\{y\in K^{\rm orig}\}}\right]
+ \le2\lambda_Rq_* .
+\]
+因
+\(c_L=48L^2+4\)（\(L\ge1\)）且 \(c_0=2\)，原有序标记平均后
+\[
+ E|Z|\le c_Lq_*,
+ \qquad
+ E\!\left[m_R(K^{\rm orig})\mathbf1_{\{Z\ne\varnothing\}}\right]
+ \le2\lambda_Rc_Lq_* .
+\]
+故对原允许的可预测限制 \(0\le b_\lambda\le1\)，\(F_\varepsilon^{\rm new}\) 及更大的 \(F_\varepsilon^{\rm sat}\) 均满足
+\[
+ \begin{aligned}
+ \mathcal C_R(F;b),\ \mathcal E_R(F;b)
+ &\le B_{R,\varepsilon}
+   :=a_\beta^{-1}\Lambda c_Lq_*
+       \left(1+\frac2\varepsilon\right),\\
+ \mathcal K_R(F;b)
+ &\le B_{R,\varepsilon}+t^{-2}\ell_R .
+ \end{aligned}
+\]
+这是**同一个** \(N+\Xi\) 预算，常数仍为 OSMP 原阈值预算的 \(1+2/\varepsilon\)。没有把新增部分的质量成本再加一次。仅新增的 \(\mathsf T_0\) 加权或阈值分数，其 \(C,E\) 成本至多
+\(2a_\beta^{-1}\Lambda c_Lq_*/\varepsilon\)；普通修正对整份 \(K\) 分数只加一次，且不乘这些常数。
+
+OSMP 拥有质量势、真实计数比较、完整原系数恢复与原两次访问预算的既有论证。P60 的具体延伸是不含固定目标边界的第一流分量截断质量势；它与原目标连通类计数合用，将双端均未命中、且两侧质量均达到阈值的子区域纳入同一个费用上界。更深的 ADC、KS、GN/SP 原始证明保持已声明的继承范围；不能继承来源审阅者的亲读范围或增加祖先审票。
+
+### 15.5 变尺度余项仍然明确保留
+
+在正文明确假定的正缺陷塌缩族上，保持原
+\(L=O(\log(1/\delta_R))\)、\(\Lambda=\delta_R^{-\theta}\)，并取
+\(\varepsilon_R=\delta_R^a\)，其中 \(0<a<1-\theta\)。已付部分满足
+\[
+ B_{R,\varepsilon_R}
+ =O\!\left(\delta_R^{\,1-\theta-a}\log^2(1/\delta_R)\right)=o(1).
+\]
+这仅选择分析分数，没有改动物理实验，也没有构造塌缩族。剩余的阈值分数恰为
+\[
+ F_\varepsilon^{\rm rem}
+ =\mathbf1_{\mathsf T_1}
+       \mathbf1_{\{m_R(C_-)<\varepsilon\lambda_R\}}
+  +\mathbf1_{\mathsf T_0}
+       \mathbf1_{\{\min(m_R(C_u),m_R(C_v))<\varepsilon\lambda_R\}} .
+\]
+在正费用支撑上 \(F_\varepsilon^{\rm new}+F_\varepsilon^{\rm rem}=1\)，阈值等号归已付侧。固定 \(R\) 时，Gaussian 点权重为正，令 \(\varepsilon\downarrow0\) 可耗尽费用；这不提供所需的变尺度轻分量尾界。
+
+P60 也写出与 P59 的精确组合，但只使用其有界比值定义。对任意原完成样本分数 \(0\le H^{\rm old}\le1\)，剩余量是
+\[
+ \begin{aligned}
+ &\mathcal C_R\!\left(
+ H^{\rm old}(1-g_{r,G})F_\varepsilon^{\rm rem};b\right)\\
+ &=\sum_{\lambda\in\mathscr I_+}
+ \mathcal W_\lambda|\mathfrak d|b_\lambda
+ \frac{\omega_\lambda}{\varpi_\lambda}
+ E_{\Pi_\lambda^{\rm orig}\otimes\beta_\lambda}\!\left[
+ H_\lambda^{\rm old}F_{\varepsilon,\lambda}^{\rm rem}
+ \mathbf1_{\mathsf E_\lambda}
+ \mathbf1_{\{\kappa_G>r\}}\right].
+ \end{aligned}
+\]
+若旧分数依赖真实第二流或查询计数，这些因素必须继续留在完整 \(\Pi_\lambda^{\rm orig}\) 内。新阈值分数可在已经证明的预算之后乘任意旧分数；没有把这些未来限制塞回正计数比较。
+
+### 15.6 后续检验没有被计作另一项新定理
+
+冻结后继续检查了两个候选。为区别 P59 的整数补边阈值，记原源乘积比给出的相对失配为
+\(d_{\rm rel}=1-\mathsf Q/\mathsf P\)，并令 \(0<\eta_0<1\)。它满足
+\[
+ d_{\rm rel}d_C\le\min(1,d_C),\qquad
+ \eta_0\,\mathbf1_{\{d_{\rm rel}\ge\eta_0\}}d_C\le\min(1,d_C).
+\]
+右侧已属 PRJ23–24 的最大物理子密度支付。这是对既有结果的适用性核对，不能再算新的支付机制。很小的相对失配仍不能上界未受控的原查询累积量；共同存活权重 \(L\) 也不能替代原 \(P\) 或 proper-\(Q\) 的 KL 权重。
+
+对轻分量，若 \(\mu<s\le M\)，则 \(\Delta_s(M,\mu)=\mu/s\)；若 \(M+\mu\le s\)，则增量为零。因此把该势提升为完整事件的支付，仍留下 \(s/\mu\)。这是精确代数边界，没有声称构造出正概率反例。SG 的源关系没有提供统一质量下界，第二颜色选择的查询也不能被假定为第一颜色源查询。
+
+另一个“命中目标或积累质量”的有限连通见证，可作为 P59 不变条件分组方法的直接应用。它仍只给出另一个截断分数，没有统一的变尺度补边成本尾。上述探索均未形成新稿、独审票或 P61 批次；本 P60 的冻结作者对象保持不变。
+
+### 15.7 冻结后的同行核对与原目标状态
+
+同行成果按其假设、论证与可核实来源评估。冻结后委托的只读接收没有参与 P60 证明，也没有增加独审票或 adopted premise；root 读了完整接收报告，没有把接收者的原文阅读当作自己的原文亲读。
+
+对 Ising 3.3.3，接收者在 P59 的实际 main 上核对了完整子树，并完整读了较早的 RCD、LCF 两份正文及各自完整审阅。相对前次 `616` 检查点，当前树只多一份发布回执，未出现更晚的分析正文或审阅；该新增回执正文未读。RCD 给出固定内部窗口、固定奇数外端口族下的局部原密度比较，常数随窗口和端口参数变化；它不提供任意 NS 删除域、原物理费用权重或增长窗口所需的一致尾界。LCF 的观测时间截断依赖其明确假定的两点幂律上界，正极限能量还需要同一子序列的 Riesz 前提；这两个前提均未被该稿证明。RCD 的使用中审阅有成稿贡献，不能登记为新的非作者票；LCF 的来源审阅身份按其原账记录，也未在接收时重新投票。
+
+对 Ising 3.3.7、3.3.8、3.3.9，只新读了各自完整 ENTRY 和 README 的完整当前导航部分（包括相邻旧导航至 LF65），没有新开分析正文或审阅。它们当前导航分别明确保留：原模型正三钉／条件波动见证、原查询历史的正宏观损失及共同场相对信息长度、实际响应根律下的正分离频率。导航报告的条件转换和具体未付前提均保留；未把正偶边的局部路径尾直接当作本 unit 原源加权的补边成本尾，也未把导航中的 PASS 当作亲读后的新票。三份历史 README 的未读尾部不计为全文阅读。
+
+
+上述同行接收分别以 04:01:42、04:08:07 UTC 的实际观测为界。发布基底复查在 04:17:56 UTC 又发现 [413e4ac79b8680607212e3304f6a9dd8f13594e0](https://github.com/ACACIA0047/ising-model/commit/413e4ac79b8680607212e3304f6a9dd8f13594e0)，其提交时间为 04:17:31 UTC，父提交为上述 P59。root 实际核验只有 3.3.3 的 research 子树改变，本 unit 的完整 1455 条目子树仍为 `14fc55bf099c652255405d19bea2411b009d24fb`。本批采用该新基底保留同行更改。新提交说明中的 PPD-v1 与 LPO-v1 已另行委托只读接收；此处只记录提交说明和目录事实，尚未把其新正文或审阅作为本 P60 前提，也未追溯扩大先前接收范围。
+
+本批 JSON 保存两轮接收的逐文件 blob、字节与行数、实际阅读范围、时间和限制。主路线仍为原 NS actual stopped capture/source-response；唯一 challenger 仍为固定 \(L\)、不更换参照、保留原极限次序的原平面 fine-count KL。没有引入第三路线。
+
+| 原始目标 | 本批后状态 |
+|---|---|
+| O1：固定 \(c>0\)、\(\Delta\in(1/2,1)\) 的纯幂归一化 | OPEN |
+| O2：全实网格唯一 strong-\(\mathcal S'\) 场极限及所有实 Schwartz 混合矩 | OPEN |
+| O3：同一极限场非高斯 | OPEN |
+| O4：完整标量 OS、Euclidean、反射正性及 clustering 合取 | OPEN |
+| O5：光滑分离点归一化相关层级及完整 Möbius／SCT 协变 | OPEN |
+
+P60 没有支付所有原物理命中，没有给出新的正捕获下界，也没有完成 attachment／nonattachment、整场 TV/KL 或原共形极限问题。后续实质性缺口是上述**原费用测度下、随尺度变化的轻分量／大补边成本联合余项**，以及独立需要的原模型正响应。
