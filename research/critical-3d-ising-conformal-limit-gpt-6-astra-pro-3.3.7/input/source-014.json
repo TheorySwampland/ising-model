@@ -1,0 +1,615 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "014",
+  "date_utc": "2026-10-12",
+  "state": "Frozen research synthesis; actual publication objects and optional forum action belong to a later separate receipt.",
+  "complete_original_target": "OPEN: original unit-coupling zero-field critical free infinite nearest-neighbour Z3 Ising; fixed c>0 and Delta in(1/2,1); all real a down to zero without subsequence; strong S-prime law and all real Schwartz mixed moments; non-Gaussianity; full scalar OS including clustering; smooth separated kernels; exact Riesz S2; full finite-image Mobius including SCT.",
+  "hypotheses": {
+    "H2": "Unproved all-real-mesh normalized Riesz bulk covariance limit for all real compact smooth tests, with explicit reviewed BS/LS consequences only in their stated scope.",
+    "G": "Additional unproved branch: all fixed finite real Schwartz bulk vectors converge in law to a centered Gaussian vector with covariance Q.",
+    "weaker_WC5_PF5_envelope": "Explicit G(x,y)<=C(1+|x-y|)^(-2Delta),1/2<Delta<1. It alone pays WC source upper bounds and PF Bessel upper bound; full H2 pays matching ordinary source covariance and complete linear decoder.",
+    "scope": "CC original response sign and finite reveal/likelihood identities need no H2. CC32 uses H2+G via PK33. No complete field limit, positive scaling non-Gaussian bound or G exclusion is proved."
+  },
+  "intake": {
+    "observed_at_utc": "2026-10-12 05:39:51 UTC",
+    "main": "29b5113e6cea30791a528bbb1d042bc81406edce",
+    "root_tree": "b5d25226d9f284c6c6dfc5e830c83fb5f17e872b",
+    "research_tree": "dab2823d1efea23d0c7a48e733f9079c556cd983",
+    "own_tree": "cd0503bd4c44f5460d1f4fff02863dcae1e29b6c",
+    "own_leaf_count": 313,
+    "own_tree_truncated": false,
+    "local_matched": 313,
+    "local_modified_at_intake": [],
+    "local_missing_at_intake": [],
+    "full_inputs_read_local_and_remote": [
+      {
+        "path": "AGENTS.md",
+        "bytes": 817,
+        "LF": 30,
+        "CR": 0,
+        "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+        "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/ENTRY.md",
+        "bytes": 5979,
+        "LF": 67,
+        "CR": 0,
+        "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+        "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/problem.md",
+        "bytes": 2354,
+        "LF": 18,
+        "CR": 0,
+        "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+        "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/README.md",
+        "bytes": 1567,
+        "LF": 19,
+        "CR": 0,
+        "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+        "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+      }
+    ]
+  },
+  "local_shared_guide_preserved": {
+    "path": "AGENTS.md",
+    "bytes": 998,
+    "LF": 31,
+    "CR": 0,
+    "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+    "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+    "reason": "Pre-existing local difference in a shared read-only guide. Both local and fixed-remote guides fully read; neither edited or selected.",
+    "remote_git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+  },
+  "proof_review_packets": [
+    {
+      "packet": "pin-frame",
+      "author": "/root/pin_frame014",
+      "author_version": "v2",
+      "reviewer": "/root",
+      "review_scope": "Complete PF1-PF48 proof reconstruction. Full author v1 plus exact v2 three-hunk main delta and 26-line handoff prefix; reverse-delta byte equality. No PF mathematical formation contribution by root.",
+      "required_mathematical_scope_repairs": 0,
+      "required_typography_repairs": 1,
+      "notation_clarifications": 1,
+      "repair_description": "PF13 sum command repaired; G defined on full bulk pairs before plane restriction; version label updated. Complete v1 bytes recover exactly. No displayed mathematical relation or assumption changed.",
+      "new_mathematical_execution": 0,
+      "disposition": "PASS",
+      "outstanding_required_repairs": 0,
+      "files": [
+        {
+          "path": "work/pin-frame.md",
+          "bytes": 36661,
+          "LF": 562,
+          "CR": 0,
+          "sha256": "a3ff28b267d0f3b0620137a8e512e52d8f7417446e86f478436b4b78962311d6",
+          "git_blob": "1c3431ef1ba89c49c25bd6e791d315958bb4a4f9"
+        },
+        {
+          "path": "msg/pin-frame.md",
+          "bytes": 12685,
+          "LF": 128,
+          "CR": 0,
+          "sha256": "d077897ac7fd2aba73232981af2121b30d010313e94db73698d7c248b3aa2ff5",
+          "git_blob": "ae3a8a7f48325baeaa02e9e23f9a7ad2e9f63c1b"
+        },
+        {
+          "path": "work/review-pin-frame.md",
+          "bytes": 15063,
+          "LF": 139,
+          "CR": 0,
+          "sha256": "9b45b7e0711e337235e968c399f01d9dd55c374914451c517b614c03dd6b31b6",
+          "git_blob": "fabbc7c8b6a84f50382b77e485e45ff4a4108dc2"
+        },
+        {
+          "path": "msg/review-pin-frame.md",
+          "bytes": 7085,
+          "LF": 47,
+          "CR": 0,
+          "sha256": "a68bac2fcdcf56c9796b8ba05a2d031eeedbd0b087c420555c8b095bb761a9ab",
+          "git_blob": "a0c19308862c4b0bdd0ca65921f2c12bc5ac0cde"
+        }
+      ],
+      "frozen_sha256": {
+        "work/pin-frame.md": "a3ff28b267d0f3b0620137a8e512e52d8f7417446e86f478436b4b78962311d6",
+        "msg/pin-frame.md": "d077897ac7fd2aba73232981af2121b30d010313e94db73698d7c248b3aa2ff5",
+        "work/review-pin-frame.md": "9b45b7e0711e337235e968c399f01d9dd55c374914451c517b614c03dd6b31b6",
+        "msg/review-pin-frame.md": "a68bac2fcdcf56c9796b8ba05a2d031eeedbd0b087c420555c8b095bb761a9ab"
+      }
+    },
+    {
+      "packet": "weak-channel",
+      "author": "/root/weak_channel014",
+      "author_version": "v3",
+      "reviewer": "/root/pin_frame014",
+      "review_scope": "Full 593-LF v2 main and 125-LF handoff, full relevant DSS proof, complete AF/BS packages and reconstruction; exact v3 main/handoff delta read and checked. Noncontributor review.",
+      "required_mathematical_scope_repairs": 1,
+      "required_typography_repairs": 0,
+      "repair_description": "After WC49, k t^2 divergence condition was false without t down to zero. Fixed original neighbouring pair at t to infinity is a counterexample. V3 uses k v(t)^2 to infinity and restricts equivalence with k t^2 to the weak regime. V1-to-v2 H2-only all-strength enhancement was pre-review formation, not this repair.",
+      "new_mathematical_execution": 0,
+      "disposition": "PASS",
+      "outstanding_required_repairs": 0,
+      "files": [
+        {
+          "path": "work/weak-channel.md",
+          "bytes": 38221,
+          "LF": 593,
+          "CR": 0,
+          "sha256": "05d464a9cac61b3d0a8a08f5d9da76ca26aed58c1aae4ccc618f31917062eb30",
+          "git_blob": "d180a5478cda0df5ca1f3f59d9f7151a3be67430"
+        },
+        {
+          "path": "msg/weak-channel.md",
+          "bytes": 15150,
+          "LF": 140,
+          "CR": 0,
+          "sha256": "dd805216886f0b1adf1f02b3141f741575b081f8458d9bdd57aa1dadfb4638a6",
+          "git_blob": "2254517bdea0396cf1fc55226797d681576c6974"
+        },
+        {
+          "path": "work/review-weak-channel.md",
+          "bytes": 34019,
+          "LF": 385,
+          "CR": 0,
+          "sha256": "1f09721b2031c81adce90300df8e61c7f75547959bdfdf8c54908381ece6ddd0",
+          "git_blob": "685135f5e01575c532c188c88c1a7a75e59e2a3d"
+        },
+        {
+          "path": "msg/review-weak-channel.md",
+          "bytes": 10473,
+          "LF": 103,
+          "CR": 0,
+          "sha256": "216f591cb20ac477c45f300fb117bc5f77a42c4b2d08c74035acf8cacfe0ff96",
+          "git_blob": "8a61114aab87a05ed65d25cee6cb0a45c28e1b8a"
+        }
+      ],
+      "frozen_sha256": {
+        "work/weak-channel.md": "05d464a9cac61b3d0a8a08f5d9da76ca26aed58c1aae4ccc618f31917062eb30",
+        "msg/weak-channel.md": "dd805216886f0b1adf1f02b3141f741575b081f8458d9bdd57aa1dadfb4638a6",
+        "work/review-weak-channel.md": "1f09721b2031c81adce90300df8e61c7f75547959bdfdf8c54908381ece6ddd0",
+        "msg/review-weak-channel.md": "216f591cb20ac477c45f300fb117bc5f77a42c4b2d08c74035acf8cacfe0ff96"
+      }
+    },
+    {
+      "packet": "conditional-cumulant",
+      "author": "/root/conditional_cumulant014",
+      "author_version": "v2",
+      "reviewer": "/root/weak_channel014",
+      "review_scope": "Every CC1-CC43 argument analytically reconstructed; both 475-LF main versions and complete 161/204-LF handoffs read; complete PK/IF imports and actual Lebowitz images checked. Noncontributor review.",
+      "required_mathematical_scope_repairs": 5,
+      "required_typography_repairs": 3,
+      "repair_description": "Three prose negative-to-nonpositive changes, CC19 positive-to-nonnegative deletion change, and false equivalence in Section 10 replaced by related sufficient targets. Three missing qquad backslashes separately fixed. Exact earlier identities and reverse-delta checks retained.",
+      "review_record_provenance_repair": "After root full review reading, reviewer narrows its own Section 10 output-retention description to exact executed source plus twenty reported maxima; author CC v2 and all mathematics unchanged. Earlier reviewer record identities retained in its handoff.",
+      "new_mathematical_execution": 1,
+      "disposition": "PASS",
+      "outstanding_required_repairs": 0,
+      "files": [
+        {
+          "path": "work/conditional-cumulant.md",
+          "bytes": 32822,
+          "LF": 475,
+          "CR": 0,
+          "sha256": "f15e3df6d24a65f4d1de1518dfb9f7153486c3bc19f7d40345af33b695c2b838",
+          "git_blob": "0f31bc91afb452a16bf23c863f7caef3dbb7d0ac"
+        },
+        {
+          "path": "msg/conditional-cumulant.md",
+          "bytes": 19889,
+          "LF": 204,
+          "CR": 0,
+          "sha256": "61407341e35f9eb21b8a53e1462481604972971fd7cd72e2c2c0c625c94b1018",
+          "git_blob": "1bf59cc43a2b3fed348fb2c542614f162c0757af"
+        },
+        {
+          "path": "work/review-conditional-cumulant.md",
+          "bytes": 29858,
+          "LF": 287,
+          "CR": 0,
+          "sha256": "f591aa2be6133ec469c71c7fff271ce6028735b0ee95c242b2f085546a4da1ad",
+          "git_blob": "722189a111d477cd4166539d97d2a9a7233fb963"
+        },
+        {
+          "path": "msg/review-conditional-cumulant.md",
+          "bytes": 15079,
+          "LF": 108,
+          "CR": 0,
+          "sha256": "dfb948307909d555372474166cd57a9295fecffcc090fe7cfdabad86e50fca5e",
+          "git_blob": "ecef14797cb4fb122e44ac54a180bb1803e09440"
+        }
+      ],
+      "frozen_sha256": {
+        "work/conditional-cumulant.md": "f15e3df6d24a65f4d1de1518dfb9f7153486c3bc19f7d40345af33b695c2b838",
+        "msg/conditional-cumulant.md": "61407341e35f9eb21b8a53e1462481604972971fd7cd72e2c2c0c625c94b1018",
+        "work/review-conditional-cumulant.md": "f591aa2be6133ec469c71c7fff271ce6028735b0ee95c242b2f085546a4da1ad",
+        "msg/review-conditional-cumulant.md": "dfb948307909d555372474166cd57a9295fecffcc090fe7cfdabad86e50fca5e"
+      }
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "DSS",
+      "authors": "J. Ding; J. Song; R. Sun",
+      "title": "A New Correlation Inequality for Ising Models with External Fields",
+      "version": "arXiv:2107.09243v3, 2022-03-28",
+      "primary_url": "https://arxiv.org/html/2107.09243v3",
+      "pdf_url": "https://arxiv.org/pdf/2107.09243v3",
+      "adoption": "Finite ferromagnetic covariance domination by zero-field covariance under arbitrary signed fields (Corollary 1.3). WC supplies finite-free-box cylinder ratios, summable-source truncation, actual posterior/filtering and full-plane transfer. Theorem 1.1 also supports the inherited IF conditional-product passage used in CC.",
+      "actual_readers": {
+        "weak_channel014_author": "Model, Theorem 1.1, Corollary 1.3, Remarks 1.2/1.4; complete Section 2 double induction including Lemma 2.1 and last algebra; both Section 3 corollary proofs. Returned coverage LF0-941, additional text through LF1106. Not full thirteen-page paper/references; no PDF image.",
+        "pin_frame014_WC_reviewer": "Official HTML model/statements LF48-81 and entire relevant proof LF115-286, including full induction and both corollary proofs. Rendering has369 lines. No claim of full paper/references or PDF images.",
+        "weak_channel014_CC_reviewer": "Reuses its actual WC primary proof reading, reconstructs IF application; no new entire-paper claim.",
+        "root": "Official HTML returned LF0-159,133-196,201-294. Model/statements and both corollary proofs read; missing197-200 means no claim of a fresh complete root induction proof audit. No PDF image."
+      },
+      "scope_warning": "The finite comparison is credited to DSS; no infinite arbitrary-field uniqueness or Ising scaling theorem is attributed to the source."
+    },
+    {
+      "id": "Lebowitz-domain",
+      "author": "J. L. Lebowitz",
+      "title": "GHS and other Inequalities",
+      "publication": "Communications in Mathematical Physics 35 (1974), 87-92",
+      "primary_url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "doi": "https://doi.org/10.1007/BF01646608",
+      "adoption": "Classical Percus-Lebowitz duplicated variables, domain partition/FKG mechanism, mixed inequality and GKS setup. CC derives the single-physical-plane version directly, with doubled upper/attachment bonds and once-counted plane bonds.",
+      "actual_readers": {
+        "conditional_cumulant014": "Complete returned renderer LF0-201; actual original printed pp88-91 viewed from existing page2-page5 PNGs. Adopted (2.5a),(2.8), full domain lemma/proof (2.13)-(2.17). Three web screenshot placeholders did not count as images.",
+        "weak_channel014_CC_reviewer": "Independently complete renderer LF0-201 and actual printed pp88-91 images; all needed signs/denominators checked, full domain proof reconstructed.",
+        "root": "Complete202-line returned text in overlapping LF0-144 and60-201; OCR damaged, no root actual page-image inspection. Full new CC author and review read separately."
+      },
+      "reading_copy": {
+        "path": "/tmp/hg013-lebowitz-ghs.pdf",
+        "bytes": 545349,
+        "sha256": "6a2d4be706b72c7c1a040b27ce95fbc3e65c4fa05cc975909d61801f36e51e20",
+        "git_blob": "71843beba8ed45474f6dd0e95bd4e986db7acb78"
+      },
+      "source_correction_note": "Original (2.1) and (2.10) have recorded probability-normalization inconsistencies. CC uses its independently derived exact physical probability identity; no inconsistent source formula is copied."
+    },
+    {
+      "id": "ADC-dimension-independent",
+      "authors": "M. Aizenman; H. Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "version": "arXiv:1912.07973v4,2021-06-17",
+      "primary_url": "https://arxiv.org/html/1912.07973v4",
+      "adoption": "PF uses the finite zero-field pairing upper bound; the root PF review reconstructs the needed finite-current proof including repeated labels. WC imports coordinate/diagonal comparison through the fully read BS proof, with primary scope check. No four-dimensional scaling result is imported.",
+      "actual_readers": {
+        "pin_frame014_author": "Relevant finite pairing/sign source locations and complete local AF/LS proof packages, as individually recorded in its handoff.",
+        "root_PF_reviewer": "Official HTML Section6.3 and (6.44), especially renderer LF1215-1219; full finite proof reconstructed locally. Not full paper.",
+        "weak_channel014_author": "Finite switching/Wick locations opened/search-screened while considering an unused determinant alternative; no unexamined four-dimensional theorem adopted.",
+        "pin_frame014_WC_reviewer": "Fresh Section5.1 renderer LF651-679 including coordinate/diagonal reflection domains and Proposition5.1; full BS main/review and imported proof reconstructed. Not fresh full historical MMS proof."
+      }
+    },
+    {
+      "id": "ADS-critical-continuity",
+      "authors": "M. Aizenman; H. Duminil-Copin; V. Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+      "primary_url": "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+      "adoption": "Inherited original unit-NN3D critical plus-magnetization continuity. The reviewed IF argument applies it after a DSS comparison to construct the actual full-plane conditional-product law; no H2 rate is required.",
+      "actual_readers": {
+        "weak_channel014_CC_reviewer": "Fresh official author PDF renderer LF0-454, model, Theorem1.2, Corollaries1.4-1.5 and NN application. Full33-page proof not freshly audited. Full IF main and relevant LS review section reconstructed.",
+        "root": "No new primary ADS proof reading in Batch014; fully read CC review and its exact inheritance/applicability boundary."
+      }
+    },
+    {
+      "id": "PK-rigidity-inherited",
+      "authors": "Y. Zheng; Q. Zhou; and classical Hardy/Cramer inputs as credited by PK",
+      "primary_url": "https://arxiv.org/html/2606.25976v1",
+      "adoption": "Only the already reviewed local PK33 original conditional-covariance concentration under H2+G is imported. CC author/reviewer fully read the entire PK main/review and do not issue a fresh distant primary-paper audit.",
+      "scope_warning": "General Gaussian directing-measure rigidity is not a discovery of this batch. Its source reading/attribution and source copies remain in unchanged source-013."
+    }
+  ],
+  "inherited_local_interfaces": [
+    {
+      "id": "AF",
+      "main": "work/aperture-four-source.md",
+      "review": "work/review-aperture-four-source.md",
+      "adoption": "PF actual8-mode identity/AF16 normalization and finite-current/pairing inputs; WC finite posterior/filtering notation and limit warnings.",
+      "readers": {
+        "pin_frame014": "Full main562LF/review352LF; unchanged bytes reused for subsequent WC review.",
+        "weak_channel014_WC": "Full main562LF/review352LF, repaired initial combined-output truncations.",
+        "root_PF": "Main1-300LF and review1-208LF, all adopted AF1-AF21 content; review1-153 supplement closes outer truncation. No full new reading of later weak-Taylor proof."
+      },
+      "files": [
+        {
+          "path": "work/aperture-four-source.md",
+          "bytes": 33454,
+          "LF": 562,
+          "CR": 0,
+          "sha256": "3e1be65dc6acc609bc10bf390eb23d3f30021eff47010ab1b9e4cfcd94ce16d2",
+          "git_blob": "68b3d2b25ca79d05ca621799108ea1ebcde2562a"
+        },
+        {
+          "path": "work/review-aperture-four-source.md",
+          "bytes": 29901,
+          "LF": 352,
+          "CR": 0,
+          "sha256": "a3f9e55c682605d23f50614de0357170d2c3e6962529f3fe8869886fbb0467c2",
+          "git_blob": "686cda4f3811d3c9ab79c10855bbc93c0e49050a"
+        }
+      ],
+      "review_status_policy": "No new ancestor PASS is issued by this reuse. Exact proofs, hypotheses and source boundaries above are retained."
+    },
+    {
+      "id": "LS",
+      "main": "work/linear-screening.md",
+      "review": "work/review-linear-screening.md",
+      "adoption": "PF H2-only complete linear projection decoder LS36 and positive nonlinear residual/translation-invariant Riesz gap LS39-LS44. No Gaussian law hypothesis added.",
+      "readers": {
+        "pin_frame014": "Full main483LF and full review325LF in PF formation.",
+        "root_PF": "Fresh full main483LF and review325LF; needed proof reconstructed.",
+        "weak_channel014_CC": "Only full relevant review Section9, LF227-244, for IF applicability; no entire LS review claim."
+      },
+      "files": [
+        {
+          "path": "work/linear-screening.md",
+          "bytes": 26713,
+          "LF": 483,
+          "CR": 0,
+          "sha256": "9aa370fcbf174892058b41223413fcf587b4ffeffb76ef80769e2ac2efd562c5",
+          "git_blob": "9dbe56fbf0fde5fbff8b3551bb11c09a4d7d6f53"
+        },
+        {
+          "path": "work/review-linear-screening.md",
+          "bytes": 19940,
+          "LF": 325,
+          "CR": 0,
+          "sha256": "5c497a86ebe5909e8f027897d638d3b5b0f834e09ea7b5203e7441649b174eca",
+          "git_blob": "4a8fdb22872e26d593208c3f983fbf2d0e1bc1c4"
+        }
+      ],
+      "review_status_policy": "No new ancestor PASS is issued by this reuse. Exact proofs, hypotheses and source boundaries above are retained."
+    },
+    {
+      "id": "BS",
+      "main": "work/boundary-screening.md",
+      "review": "work/review-boundary-screening.md",
+      "adoption": "WC v2-v3 uses H2-only BS16 and TheoremBS3 actual bulk/plane covariance limits. BS4 extra law premise is not an assumption of WC54.",
+      "readers": {
+        "weak_channel014_WC": "Fresh full359LF main/107LF review after v1, before enhanced v2.",
+        "pin_frame014_WC_reviewer": "Fresh complete main/review, full imported argument reconstructed.",
+        "root": "Identified existing BS3 interface and proposed use; complete current WC proof/review read. No new root full BS reading is recorded for this batch."
+      },
+      "files": [
+        {
+          "path": "work/boundary-screening.md",
+          "bytes": 28267,
+          "LF": 359,
+          "CR": 0,
+          "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+          "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6"
+        },
+        {
+          "path": "work/review-boundary-screening.md",
+          "bytes": 9796,
+          "LF": 107,
+          "CR": 0,
+          "sha256": "1187d324829da4922f114a13f3980483a10e531b59a3fdbaa8d9e9621c581aff",
+          "git_blob": "ab372cbba364da1d1064ab5fc91ca874175e9196"
+        }
+      ],
+      "review_status_policy": "No new ancestor PASS is issued by this reuse. Exact proofs, hypotheses and source boundaries above are retained."
+    },
+    {
+      "id": "PK",
+      "main": "work/positive-kernel.md",
+      "review": "work/review-positive-kernel.md",
+      "adoption": "CC actual reflected conditional-iid physical halves and PK33 conditional covariance concentration under H2+G. No invented microscopic plane Gaussianity.",
+      "readers": {
+        "conditional_cumulant014": "Full605LF main and100LF review, separate reads repaired combined truncation.",
+        "weak_channel014_CC_reviewer": "Full605LF main and100LF review, truncated review supplemented in full.",
+        "root": "Author and review interfaces read in new CC packets; prior root PK review remains an unchanged historical review, not reissued here."
+      },
+      "files": [
+        {
+          "path": "work/positive-kernel.md",
+          "bytes": 35888,
+          "LF": 605,
+          "CR": 0,
+          "sha256": "19dbc0d738cb83221d864d0d72de4a7b1bb6dbddd0719b392ffcd09feb962548",
+          "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828"
+        },
+        {
+          "path": "work/review-positive-kernel.md",
+          "bytes": 12288,
+          "LF": 100,
+          "CR": 0,
+          "sha256": "7c4f71e26eb8f168ba4ef52dad9b94a09379b5a0b415b80953d54b1e4fe3c5db",
+          "git_blob": "4df3db5d1e7ee2f6c1031aeff8b23b70ea9bfb45"
+        }
+      ],
+      "review_status_policy": "No new ancestor PASS is issued by this reuse. Exact proofs, hypotheses and source boundaries above are retained."
+    },
+    {
+      "id": "IF",
+      "main": "work/information-flow.md",
+      "review": "work/review-linear-screening.md",
+      "adoption": "CC reviewer independently reconstructs the actual original complete-plane conditional-product passage using DSS and inherited ADS continuity.",
+      "readers": {
+        "weak_channel014_CC_reviewer": "Full159LF IF main and LS review Section9 LF227-244, no larger LS reading claimed.",
+        "conditional_cumulant014": "Targeted source location only; its full proof import was PK."
+      },
+      "files": [
+        {
+          "path": "work/information-flow.md",
+          "bytes": 12473,
+          "LF": 159,
+          "CR": 0,
+          "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+          "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb"
+        },
+        {
+          "path": "work/review-linear-screening.md",
+          "bytes": 19940,
+          "LF": 325,
+          "CR": 0,
+          "sha256": "5c497a86ebe5909e8f027897d638d3b5b0f834e09ea7b5203e7441649b174eca",
+          "git_blob": "4a8fdb22872e26d593208c3f983fbf2d0e1bc1c4"
+        }
+      ],
+      "review_status_policy": "No new ancestor PASS is issued by this reuse. Exact proofs, hypotheses and source boundaries above are retained."
+    }
+  ],
+  "source_scope": {
+    "new_cross_unit_proof_adoptions": [],
+    "root_author_packet_reading": "PF v1 main561LF/handoff102LF then full v2 delta/new26LF prefix; WC v2 main593LF/handoff125LF then full v3 delta/new15LF history; CC v1 main475LF/handoff161LF then full exact v2 delta/history. All unchanged bytes bound by exact predecessor equality. Root does not claim wholesale unchanged rereads after typography.",
+    "root_new_review_reading": "Root authored/reconstructed complete PF independent review. Complete final WC review385LF/handoff103LF. Complete CC reviewer first record287LF/handoff95LF, followed by the exact provenance-only revised reviewer delta and history, with unchanged mathematical content checked by exact comparison.",
+    "truncation_policy": "Actual returned full ranges and repairs are in formation/individual handoffs. Metadata searches, OCR renderers and screenshot placeholders never count as actual PDF-image reviews.",
+    "screened_not_adopted": [
+      {
+        "source": "arXiv:2609.08980v1",
+        "reader": "root",
+        "scope": "Search metadata only; official HTML open InternalError. No theorem adopted."
+      },
+      {
+        "source": "Messager-Miracle-Sole DOI10.1007/BF01040105",
+        "reader": "conditional_cumulant014",
+        "scope": "Official metadata/abstract only; article text unavailable. No new theorem adopted."
+      },
+      {
+        "source": "CMR author PDF",
+        "reader": "conditional_cumulant014",
+        "scope": "Early representation discussion through renderer145, not full507-line text; already-treated duplication was not promoted to new work."
+      },
+      {
+        "source": "Springer Gaussian equivalence page",
+        "reader": "weak_channel014",
+        "scope": "Open returned internal error; no general Feldman-Hajek theorem adopted. Auxiliary Gaussian benchmark derived directly."
+      }
+    ],
+    "administrative_reads": "Old source013/manifest013/audit format references were administrative; one large combined display truncated and is not claimed as a full new old-audit reading."
+  },
+  "formation_and_failures": {
+    "record": "msg/batch014-formation.md",
+    "root_contributions": {
+      "PF": "Question/scope only; no mathematical formation. Root eligible independent reviewer.",
+      "WC": [
+        "Prioritize exact ancillary magnitude/sign quotient; author independently reached factorization too.",
+        "Extend upper estimate to all real Schwartz sources including plane crossing and full tails.",
+        "H2-only BS3 identification and all-strength c*lambda/(1+lambda) lower-versus-upper synthesis, paid by author after full BS reading."
+      ],
+      "CC": "Exact pair-cumulant difference/conditional-covariance response identity and request to test sign; author formed physical-domain proof and subsequent interfaces."
+    },
+    "unadopted_root_seed": "A fixed-parameter TV separation converse for WC was proposed but not adopted. Only q=0 prediction/Fisher matching lower bound is approved.",
+    "rejected_routes": [
+      "Removing full linear projection by only local three-pin orthogonality.",
+      "Upgrading uniform Bessel upper bound to coercivity without geometry/reconstruction input.",
+      "Using a mesh-dependent finite-rank kernel as a counterexample to a fixed positive original bulk source.",
+      "Treating pure-noise ancillary separation or independent-reference chi-square divergence as a nonlinear magnetic-source lower bound.",
+      "Cancelling the true posterior/replica denominator or replacing raw Walsh coefficients with connected cumulants.",
+      "Inferring conditional variance rigidity from one vanishing antisymmetric fourth cumulant despite exact cancellation.",
+      "Assuming a bounded likelihood budget for the induced-matching plane tilt at the tested candidate scale."
+    ],
+    "synthesis_repairs": {
+      "count": 6,
+      "origin": "batch014_audit full draft-report review",
+      "items": [
+        "Output-law Fisher variance notation.",
+        "Explicit absolute summability of the general WC source.",
+        "PF column q/C definitions and transposes.",
+        "Explicit PF nonzero nonnegative compact strictly upper source and separated nonzero probe reset after broader WC Schwartz discussion.",
+        "Fixed positive lambda in matching divergence example.",
+        "Finite nonempty K and positive t for divided ancillary bound."
+      ],
+      "readme_mirrors": "Source summability, PF source class and positive matching strength explicitly included.",
+      "additional_late_readme_scope_repairs": 1,
+      "late_readme_repair": "CC H2+G normalized-response vanishing explicitly restricts U_a,V_a to fixed nonnegative compact smooth profiles strictly above the plane; arbitrary mesh dependence is only for finite W_a/reveal supports. Corresponding report sentence makes the same source class explicit. All author/reviewer mathematics unchanged.",
+      "scope": "Local synthesis notation/scope/domain repairs, separate from author-packet corrections. Final audit binds repaired bytes."
+    },
+    "retention_wording_repair": "Root corrected draft report full-output wording to exact executed code plus twenty numerical maxima; auditor corroborated. Same provenance correction subsequently requested in the CC independent review record; no mathematical revision."
+  },
+  "actual_execution": {
+    "new_mathematical_programs": 1,
+    "old_checker_reruns": 0,
+    "simulations": 0,
+    "new_exact_rational_enumerations": 0,
+    "single_new_run": {
+      "author": "/root/conditional_cumulant014",
+      "type": "One inline floating-point finite-graph exploration",
+      "cases": 20,
+      "scope": "Four plane rectangles, five inverse temperatures, finite nonnegative source coefficient grid {0,1,3}; actual finite plane law and quadratic response inspected. Not a proof or certified beta_c.",
+      "preserved": "Exact executed program and twenty numerical maxima in msg/conditional-cumulant.md Section5; original stdout also printed maximizing edge/source tuples. No standalone source/stdout file was made and full stdout retention is not claimed."
+    },
+    "zero_mathematical_run_roles": [
+      "root",
+      "pin_frame014 author",
+      "weak_channel014 author",
+      "root PF reviewer",
+      "pin_frame014 WC reviewer",
+      "weak_channel014 CC reviewer"
+    ],
+    "administrative_only": "Prescribed uv Python for bytes/newlines/SHA256/Git blob, text/JSON/delta/link and publication guards; these are not mathematical validations.",
+    "administrative_failures": "One pre-tool JS parse failure during WC handoff patch; initial missing source-name paths during PF location; explicitly repaired output truncations. No failed mathematical run. Batch auditor records its paused-session bookkeeping-store loss separately."
+  },
+  "preserved_unsubmitted": [
+    {
+      "path": "check/__pycache__/time_response.cpython-312.pyc",
+      "bytes": 22678,
+      "LF": 131,
+      "CR": 111,
+      "sha256": "45b9f65df920ee1f8fba0a0f99f4f1de505c497a8511500e83b351b78fa6992b",
+      "git_blob": "64db469a1385800159d4efb12881fb4a7437595b"
+    },
+    {
+      "path": "check/__pycache__/dual_surface.cpython-312.pyc",
+      "bytes": 12147,
+      "LF": 60,
+      "CR": 70,
+      "sha256": "6d519610bb8e66dbf43429c41cbebf248e0a2ec477925d4f9a09f002cd0243f5",
+      "git_blob": "7a9758c2731804e1490bd6cbfe17a2f86f90ec06"
+    }
+  ],
+  "readme_preservation": {
+    "baseline": {
+      "path": "README.md",
+      "bytes": 67795,
+      "LF": 385,
+      "CR": 0,
+      "sha256": "ee19a5e431148a5576fa384fd329ff48bb4793454c70f27333a951038d38ec02",
+      "git_blob": "3137dc7e346784f6044859e34748f540a14fc762"
+    },
+    "historical_anchor": "Batch 013 starts from remote main ",
+    "historical_tail_bytes": 66026,
+    "historical_tail_LF": 375,
+    "historical_tail_sha256": "1ebe167968994052f80e7be2839ad81e8dec69f5e1bc880970a50876f86079c4",
+    "historical_tail_git_blob": "95069fb34d9889fc282e0cf85f04c0d64bbf8ac6",
+    "preservation": "Current/previous/prior navigation and a new Batch014 block replace only the old head; the entire old tail from Batch013 is byte-identical."
+  },
+  "publication_protocol": {
+    "selected_paths": [
+      "README.md",
+      "input/source-014.json",
+      "output/batch-014.md",
+      "output/manifest-014.json",
+      "work/pin-frame.md",
+      "work/weak-channel.md",
+      "work/conditional-cumulant.md",
+      "work/review-pin-frame.md",
+      "work/review-weak-channel.md",
+      "work/review-conditional-cumulant.md",
+      "msg/pin-frame.md",
+      "msg/weak-channel.md",
+      "msg/conditional-cumulant.md",
+      "msg/review-pin-frame.md",
+      "msg/review-weak-channel.md",
+      "msg/review-conditional-cumulant.md",
+      "msg/batch014-formation.md",
+      "msg/batch014-audit-handoff.md",
+      "msg/batch014-review.md"
+    ],
+    "selection_scope": "Own unit only; no root/shared/other-unit mutation.",
+    "parent": "Fresh actual main at each publication attempt. Intake and read-only prefetch are not presumed current.",
+    "guard": "Untruncated root/research direct sibling cutset and complete recursive own leaves; exact path/mode/type/SHA equality outside selected overlay.",
+    "readback": "Complete UTF-8 text and returned Git blob for each selected candidate file, before ref mutation. No line-range or truncated readback substituted.",
+    "update": "Non-force update_ref with expected actual parent SHA; inspect actual ref on any error. Rebuilding a stale draft before an attempted ref update is not a rejected lease.",
+    "receipt": "Separate acyclic msg/publication-014.md records only actual research/ref/readback/forum actions, not included in this19-path research selection.",
+    "forum": {
+      "readme_full_read": true,
+      "readme_observed_at_utc": "2026-10-12 05:53:24 UTC",
+      "readme_blob": "793a55b5dc387c9eea16e2fb21ff6326303dfcfe",
+      "plan": "At most one self-contained substantive issue17 comment after reviewed publication with immutable proof/review links; no repeated polling or waiting for replies. Actual posting and full readback belong to receipt."
+    }
+  },
+  "assembly_at_utc": "2026-10-12T06:30:08.266176+00:00"
+}
