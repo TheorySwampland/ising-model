@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 118 — exact general scalar deletion from a positive clock integral
+## Latest research batch: 119 — exact weighted inverse loss and an original-row bound
+
+The [batch119 report](output/batch119-report.md) adopts separately reviewed [HU](work/homogeneous-deletion-loss-inverse-half-row.md) and [EG](work/endpoint-confinement-and-original-inverse-loss-bound.md). HU pays the fixed-subcritical homogeneous variance-difference and local normalizer passages, then obtains the inverse-half constant 2/sqrt(pi) in the original susceptibility measure. EG instead differentiates the actual summable-source tilt, keeps its required endpoint weight, and uses a true-component path to compare with the original Gaussian measure below a strict loss threshold.
+
+The resulting upper bound on the original J retains W_R/sqrt(C_R) and D_chi sqrt(W_R/(R rho)), with the actual subcritical-to-critical variance ratio rho. It supplies no scale-uniform bound and no original magnetic contradiction. Homogeneous and Gaussian losses, weighted and unweighted rows, and the equality atom at the threshold remain distinct. Complete independent reports, actual author receptions and unchanged historical revisions are preserved. The separate CP scalar theorem in [batch118](https://github.com/ACACIA0047/ising-model/commit/7edd8b1ecb3760067093e6484b29196999666fca) is published and fully read back. The original non-Gaussian conformal-limit problem remains OPEN; peer and shared files are unchanged.
+
+## Previous research batch: 118 — exact general scalar deletion from a positive clock integral
 
 The [batch118 report](output/batch118-report.md) adopts [CP](work/clock-positive-integral-scalar-deletion-bound.md) after a complete independent whole-proof review and actual author acceptance. For ordered nonnegative couplings and sources, the actual Gaussian gap B=t^2V/2-log L is monotone. Hence every genuine full hole satisfies 0<=log(L_H/L_D)<=t^2 Delta/2 on any finite ferromagnetic graph. The positive-integral proof retains all normalizers and has no source-cardinality, graph-cycle or fourth-error restriction.
 

@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 119 status — homogeneous and original-profile inverse estimates adopted
+
+**Original proposition: OPEN.** [HU](../work/homogeneous-deletion-loss-inverse-half-row.md) and [EG](../work/endpoint-confinement-and-original-inverse-loss-bound.md), each with its separate complete review and actual author acceptance, are adopted at the scope in the [batch119 report](batch119-report.md). HU's homogeneous loss is an absolutely summable kernel difference for each fixed finite hole and strictly subcritical coupling. Its inverse-half bound has constant 2/sqrt(pi), but applies to a larger loss than the original Gaussian one.
+
+EG supplies a true source-weighted inverse estimate, then pays the endpoint density only when a strict small-loss event confines its path. The complementary sector retains the full original row mass. Its original J upper bound keeps W_R/sqrt(C_R) and D_chi sqrt(W_R/(R rho)), without a bounded replacement of any factor. Sufficient small-deficit scaling, the joint cardinality/loss remainder, Binder floor and the complete non-Gaussian conformal package remain unpaid. The complete revisions and actual receiving history are preserved. [Batch118](https://github.com/ACACIA0047/ising-model/commit/7edd8b1ecb3760067093e6484b29196999666fca) is published with its full body readbacks; all thirteen peers and shared files are retained.
+
 ## Batch 118 status — exact arbitrary-graph scalar deletion adopted
 
 **Original proposition: OPEN; former unit-factor scalar full-hole proposal: PAID.** [CP](../work/clock-positive-integral-scalar-deletion-bound.md), its [complete independent report and actual author acceptance](../work/review-clock-positive-integral-scalar-deletion-bound.md), and the [batch118 report](batch118-report.md) prove and delimit the new result. An exact positive integral of log Phi establishes coupling/source order of the normalized Gaussian gap, yielding the full-source scalar comparison on arbitrary finite ferromagnetic graphs and the fixed ell-one free-state/true-hole passage.

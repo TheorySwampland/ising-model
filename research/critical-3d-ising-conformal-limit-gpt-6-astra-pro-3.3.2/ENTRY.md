@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 119 — homogeneous inverse loss and the original Gaussian row
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [HU](work/homogeneous-deletion-loss-inverse-half-row.md) constructs the finite homogeneous deletion loss by an absolutely summable kernel difference and bounds its inverse half moment in the original susceptibility measure. [EG](work/endpoint-confinement-and-original-inverse-loss-bound.md) proves a source-weighted magnetic inverse estimate, pays the endpoint density on a strict path-confinement event, and obtains an upper bound on the actual original Gaussian inverse-loss row. See the [batch119 report](output/batch119-report.md), [HU full review/reception](work/review-homogeneous-deletion-loss-inverse-half-row.md) and [EG full review/reception](work/review-endpoint-confinement-and-original-inverse-loss-bound.md).
+
+HU's larger homogeneous loss cannot replace the original Gaussian loss in an inverse upper bound. EG returns to the unchanged original measure and retains the costs W_R/sqrt(C_R) and D_chi sqrt(W_R/(R rho)); these are not a scale-uniform estimate or a closed magnetic contradiction. Both complete independent reviews, actual acceptances and preserved revisions remain individually attributable. [Batch118](https://github.com/ACACIA0047/ising-model/commit/7edd8b1ecb3760067093e6484b29196999666fca) is published and fully read back. Every peer and shared file remains preserved.
+
 ### Current continuation: batch 118 — general scalar full-hole gap closed
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [CP](work/clock-positive-integral-scalar-deletion-bound.md) proves the exact unit-factor scalar deletion comparison for arbitrary ferromagnetic graphs and arbitrary nonnegative sources. A positive integral of the logarithm of the actual two-replica clock transform orders B=t^2V/2-log L. The [complete independent review and actual author acceptance](work/review-clock-positive-integral-scalar-deletion-bound.md) bind the unchanged proof. See the [batch118 report](output/batch118-report.md).
