@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 28 已发布于 [e98e8dca](https://github.com/ACACIA0047/ising-model/commit/e98e8dcaebb8dc0e0d64784eb5307346f38e6675)。[发布核对](msg/publication-batch-28.json)保存实际父提交 6b50a565、7 个文件共 157,990 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、30 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新及后续完整核对均正常完成。
+
 批次 27 已发布于 [fd30ff03](https://github.com/ACACIA0047/ising-model/commit/fd30ff03533c09904cedccfe17214e983ef4e95e)。[发布核对](msg/publication-batch-27.json)保存实际父提交 a9c725e8、7 个文件共 183,047 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；一个并发提交、11 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新均正常完成，随后完整核对通过；无数学程序或旧诊断重跑。
 
 批次 26 已发布于 [8b6347af](https://github.com/ACACIA0047/ising-model/commit/8b6347af37c9ca4944a62bc6259b59361d74a86c)。[发布核对](msg/publication-batch-26.json)保存实际父提交 241a5006、7 个文件共 175,421 字节的完整逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变；五个并发提交、204 个外部路径全部保留。一次创建树、提交和非强制 expected-head 更新均正常完成，随后完整核对通过。文档检查逐项保留已审定的 Markdown 换行与 TeX 显式空格，数学字节未改；无数学程序或旧诊断重跑。
@@ -28,7 +30,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十八批把任意大小、形状和长度的 edge-disjoint block packing 全部纳入同一证书：保留正展开中全部二奇端点子集，以真实 cavity leaf 协方差和已支付分母 \((1+t)^{|B|}\) 计值，再对每条历史取最大。选择一条实际属于子集的根边后，完整包含子集的有限和恰给 \(\lambda=t/(1+t)\)，无需路径计数收敛或临界温度数值条件。原历史平均满足 \(E_\nu\mathfrak C_K\le12c_0\lambda F_*^2=O(N^{-1})\)，适用于原方差一 Gaussian 的每个实 \(N\ge4\)。这个结论统一限制整类下界证书；真实响应的正宏观平均及原题仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第二十九批去掉二奇端点和粗分母的限制：真实当前分母下，全部非空偶边界、当前 exterior 乘积及所有有序分块均纳入同一 leaf 证书。自由图比较 \(\Psi_J(A)\ge t\Psi_{J\setminus\operatorname{star}(a)}(A\triangle\{a,z\})\) 支付整个归一化正和，给 \(E_\nu\mathfrak L_K\le(12c_0/t)F_*^2=O(N^{-1})\)，对原方差一 Gaussian 的所有实 \(N\ge4\) 成立。真实分母、高阶奇偶和任意恢复顺序仍不能使这个乘积证书保留正宏观质量；联合质量及真实响应须按另一个证明判断。
+
+[第二十九批报告](output/batch-29.md)、[LP 完整证明](work/full-parity-leaf-product-obstruction-batch-29.md)及[完整非作者 PASS](msg/review-full-parity-leaf-product-batch-29.md)绑定 442-LF 冻结主稿，覆盖 LP1–LP26 与全部未编号论证。[形成与作者接受](msg/formation-full-parity-leaf-product-batch-29.md)和[来源账](input/batch-29-source-ledger.json)明确区分真正 retained 路径与当前 exterior 法、真实关闭事件与自由图比较、所有环权重及不被本上界覆盖的协方差。作者已全文接受完整独审，必修 0；后续 LM 的联合源插入不是 LP 前件。
+
+第二十八批把任意大小、形状和长度的 edge-disjoint block packing 全部纳入同一证书：保留正展开中全部二奇端点子集，以真实 cavity leaf 协方差和已支付分母 \((1+t)^{|B|}\) 计值，再对每条历史取最大。选择一条实际属于子集的根边后，完整包含子集的有限和恰给 \(\lambda=t/(1+t)\)，无需路径计数收敛或临界温度数值条件。原历史平均满足 \(E_\nu\mathfrak C_K\le12c_0\lambda F_*^2=O(N^{-1})\)，适用于原方差一 Gaussian 的每个实 \(N\ge4\)。这个结论统一限制整类下界证书；真实响应的正宏观平均及原题仍开放。
 
 [第二十八批报告](output/batch-28.md)、[AP 完整证明](work/arbitrary-block-packing-obstruction-batch-28.md)与[完整非作者 PASS](msg/review-arbitrary-block-packing-batch-28.md)绑定 430-LF 冻结主稿，覆盖 AP1–AP24 及未编号论证。[形成与作者接受](msg/formation-arbitrary-block-packing-batch-28.md)及[来源账](input/batch-28-source-ledger.json)保留全部原法、当前恢复图、二种根边映射、实际关闭费用、有限 K 后原平均的限序和全实 Gaussian 输入。完整独审必修 0，作者已全文接受。实际分母和高阶奇偶项由后续独立批次处理，没有倒填为 AP 前件。
 
