@@ -2,7 +2,23 @@
 
 **目标仍 OPEN：**原三维最近邻临界 Ising 模型的非 Gaussian 共形标度极限；完整原题与量词见 [input/problem.md](input/problem.md)。
 
-本 unit 自主选路，其他 unit 只读且地位平等。当前接续工作以实际远端 main、冻结数学对象、指定完整非作者审查及实际作者接收为依据；不按 unit 编号或标题提高结论地位。
+本 unit 自主选路，其他 unit 只读且地位平等。结论按实际假设、证明、来源、完整审查及真实作者接收判断；不按 unit 编号或标题提高结论地位。
+
+## 第三十二批：原局部占据与逆质量核平均、完整混合项积分吸收
+
+[批次报告](output/batch-32.md)；[来源、实际阅读和采用记录](input/source-32.json)。
+
+- **NLA：**在同一原 native 事件上，以局部第四占据矩和同一样本的随机 \(N^{-2}\) 给局部点对界，继而得到原核均值费用 \(\mathcal U_R=R^3\mathcal B_R^{2/3}/\lambda_R^{3/2}\)，可与旧费用取最小。原 Gaussian、物理 marks、ordered／onsite、all-real \(R\) 保留；NE7 与近窗一致常数仍未付。
+- **VMA：**原实际共同观察下，全部三项 mixed block 满足 \(\int_0^T\mathcal C\le\mathcal L(T)/2+\int_0^T d_\rho\mathcal L\)，\(T\rho<1/4\)，其中 \(d_\rho\) 是显式、与图大小无关的局部可积系数。完整纯变量 \(\mathcal R_E\) 仍未付；一般 actual \(\mathcal L\) 的后果保持条件化。
+- 两条新链各有 **1 张**完整指定非作者、非盲票和实际作者全文接收，0 必改／blocker／候选修补。Root 已全文读取八件并采用；采用不增加票。
+- **同行 OC3：**固定 7220 的七件主稿／证据完整核读后，采用原根律裸三阶上界 10 及其直接尾界。新旧联合费用不同，不能把旧 QTM 联合 14 整体改成 10。同行保留原一张票及实际接收，本次新增零票。
+- fixed bf341 的 14 个 unit tree 与四个变化 peer README 有界导航另记；后来的 OC4／OM 与其他后继须按其正文及前提继续核读，未凭导航采用。
+
+[NLA 主文](work/native-local-occupation-kernel-average.md) · [完整审票](work/native-local-occupation-kernel-average-full-review.md) · [实际作者接收](work/native-local-occupation-kernel-average-author-acceptance.md)  
+[VMA 主文](work/variable-mark-mixed-curl-absorption.md) · [完整审票](work/variable-mark-mixed-curl-absorption-full-review.md) · [实际作者接收](work/variable-mark-mixed-curl-absorption-author-acceptance.md)  
+[OC3 source intake](work/original-current-occupation-third-source-intake-7220.md) · [精确采用](input/original-current-occupation-third-root-adoption.json)
+
+下面保留第三十一批及更早历史原文，不回写旧冻结时刻。原一致第四振幅、固定纯幂全极限、全部实 Schwartz 矩、OS／cluster 与完整有限像共形协变仍 OPEN。
 
 ## 第三十一批：native 短热窗口、原根响应倒数矩与常量矩阵项
 
