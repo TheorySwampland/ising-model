@@ -1,0 +1,494 @@
+{
+  "schema": "ising333-complete-nonauthor-review-source-freeze-v1",
+  "unit": "Ising 3.3.3",
+  "logical_directory": "review-natural-fk-original-prefix-kernel/",
+  "review_filename": "review-natural-fk-input-and-original-prefix-kernel.md",
+  "metadata_filename": "source-and-freeze.json",
+  "reviewer": "/root",
+  "sole_author": "/root/tgt_independent_review",
+  "prepared_utc": "2026-10-09 11:21:26 UTC",
+  "verdict": {
+    "decision": "PASS",
+    "mandatory_count": 0,
+    "unresolved_count": 0,
+    "new_complete_reviews": 1,
+    "new_ancestor_votes": 0,
+    "original_goal": "OPEN"
+  },
+  "review": {
+    "blob_sha": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde",
+    "bytes": 19627,
+    "LF": 108,
+    "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+    "actual_main_create_utc": "2026-10-09 11:20:37 UTC",
+    "complete_draft_semantic_read": true,
+    "two_precreation_label_clarifications": "NFK1–11 corrected to NF1–11; source references written explicitly as CCS equations CC5–10 and CFK equations F3–7. These are reviewer-text edits only, no author edit."
+  },
+  "author_objects": [
+    {
+      "role": "whole frozen author main",
+      "blob_sha": "9c6b2678cc3f2fbc002f526e283f94165c496d62",
+      "bytes": 23801,
+      "LF": 242,
+      "sha256": "4ceaf8268fb3eb2760086719ed99ca45fd2239df304a16ba4e562d3c5de48a67",
+      "root_complete_read_ranges": [
+        [
+          1,
+          242
+        ]
+      ]
+    },
+    {
+      "role": "whole frozen author metadata",
+      "blob_sha": "a2998432d759ed9b0f99e9f45badeb5848985f03",
+      "bytes": 36183,
+      "LF": 213,
+      "sha256": "48d075f1e455d71c564037606b21ba65044808ee11276468227301da09800467",
+      "root_complete_read_ranges": [
+        [
+          1,
+          213
+        ]
+      ]
+    }
+  ],
+  "actual_exposure_order": {
+    "author_main_create_reported": "2026-10-09 10:44:53 UTC",
+    "author_both_freeze_reported": "2026-10-09 10:50:31 UTC",
+    "author_full_identity_readback_reported": "2026-10-09 10:50:39 UTC",
+    "author_full_semantic_readback_reported": "2026-10-09 10:51:53 UTC",
+    "root_actual_whole_object_retrieval": "2026-10-09 10:53:49 UTC",
+    "root_new_proof_read": "Only after that full frozen-object retrieval; no prefreeze new proof exposure or contribution.",
+    "root_complete_main_reread_before": "2026-10-09 11:15:47 UTC"
+  },
+  "roles": {
+    "prefreeze_root": "Task scope, source priorities and navigation only; no NF7–9 witness, estimate, draft or repair supplied.",
+    "source_child": "Author's source-reconnaissance child supplied existing-source locations/scope only; not counted as a proof coauthor or reviewer.",
+    "author": "TGT sole new proof author; cannot supply independent review of this manuscript.",
+    "reviewer": "Root first complete nonauthor reviewer of this candidate. Separate CQT authorship and older proof/review work retained, not new ancestor votes.",
+    "source_authors": "All units remain coequal. Source theorem contracts, proofs and exact scope determine their use; no hierarchy or status-only adoption.",
+    "later_work": "Both author and reviewer may continue independent later research; this does not alter the recorded NFK freeze/exposure order."
+  },
+  "binding": {
+    "commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498",
+    "root_tree": "e192a4d5c6605356f8691aa88318fbb673e42118",
+    "complete_entries": 13006,
+    "truncated": false,
+    "method": "Actual B122 commit/tree and complete root-authored assembled tree, independently verified during publication. Each of the15 listed published source paths checked for actual mode/type/blob/size; no source author's tree or reading ledger is inherited."
+  },
+  "sources": [
+    {
+      "label": "CFK",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+      "blob_sha": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "bytes": 26387,
+      "LF": 350,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh complete",
+        "ranges": [
+          [
+            1,
+            350
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "FG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md",
+      "blob_sha": "ba88f645fb378c56c22c4420c8fd65858e53e2f3",
+      "bytes": 26734,
+      "LF": 462,
+      "sha256": "baa67a46550faca34a948eddfaf6a7bb62f767fd0f41de4e92cdafc579005080",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh complete",
+        "ranges": [
+          [
+            1,
+            462
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "FG-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-fourth-geometry-review.md",
+      "blob_sha": "931337ce8f3c15e2b3c25891b846c45bb528c360",
+      "bytes": 11473,
+      "LF": 107,
+      "sha256": "57e0bff30be78838dae99f16e7ebc5c2279f71bee184c6afc340e7eec7e3f221",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh complete existing source review",
+        "ranges": [
+          [
+            1,
+            107
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "RI",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md",
+      "blob_sha": "325ed098f4a826fdc8781f794325f5224ea56b4d",
+      "bytes": 18117,
+      "LF": 246,
+      "sha256": "6b9c5a01793dea85b579abd4b7a9ddb7dc2100d85c9723dbbd847d5e0035d44a",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh complete",
+        "ranges": [
+          [
+            1,
+            246
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "P45",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+      "blob_sha": "6a2fa624bb439879c99a224837abe566b779cc5c",
+      "bytes": 27373,
+      "LF": 350,
+      "sha256": "3384ab0d9ac68ed0190a42fb631da7722853a1da3de7dca09718a3bbb4842210",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh complete",
+        "ranges": [
+          [
+            1,
+            350
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "MPK",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/marked-prefix-kernel-obstruction-batch35.md",
+      "blob_sha": "61a1b66cc9d27697a206a0b410f155bedbfa8d6c",
+      "bytes": 15527,
+      "LF": 154,
+      "sha256": "c1bde88dae3457f80aa75c020301c5c16fb6ed35e8506f3da631d5262c16e11b",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh complete bounded deduplication",
+        "ranges": [
+          [
+            1,
+            154
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "CCS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md",
+      "blob_sha": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+      "bytes": 16496,
+      "LF": 289,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh selected",
+        "ranges": [
+          [
+            1,
+            140
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "IH",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "blob_sha": "20a46f1520944cf769ff1b7f05be05c2660df841",
+      "bytes": 26198,
+      "LF": 420,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh selected",
+        "ranges": [
+          [
+            1,
+            145
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "P44-bounded",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md",
+      "blob_sha": "7a76d3fc509bd189691b52dfcafc95068150f138",
+      "bytes": 23178,
+      "LF": 344,
+      "sha256": "7e02325b9fb52d54d14ff3f331b05850755a8c4beafbf3b45395f589f19e5a06",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh selected",
+        "ranges": [
+          [
+            1,
+            98
+          ],
+          [
+            225,
+            286
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "P44-common",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-mask-potential-budget.md",
+      "blob_sha": "1112a4787fb0287bac8bed9772dab416da5a1d40",
+      "bytes": 16519,
+      "LF": 246,
+      "sha256": "b27c07288179bdc1ba055d5de5740be858c6d1b690220ac6f1bbf998cc7e91d0",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh selected",
+        "ranges": [
+          [
+            1,
+            49
+          ],
+          [
+            207,
+            234
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "B90",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-set-connection-completion-bound.md",
+      "blob_sha": "765ed186afbae5e615000e8762f5c478e34c4028",
+      "bytes": 33651,
+      "LF": 378,
+      "sha256": "e5d65cfb4c5c999c7fc8a3303737abd97aa60ebc468da462491f723001b625d3",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "fresh selected",
+        "ranges": [
+          [
+            174,
+            320
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "UC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "blob_sha": "8b6a578e0e6900d54739d293d8f5ae418f88095c",
+      "bytes": 16083,
+      "LF": 188,
+      "sha256": "b04e456b2983a3642d6a649c422e39475ac69cf707eacf005d5bb0e6996bf69d",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "retained earlier complete personal read",
+        "ranges": [
+          [
+            1,
+            188
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "UC-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "blob_sha": "53dcc85ff54bd0b0fccebfc2c1e9546be5872b3b",
+      "bytes": 18943,
+      "LF": 85,
+      "sha256": "ae774d5070524bb2541978e37afef0dce572e86d89eb82e7c84575a0608623ff",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "retained earlier complete personal read",
+        "ranges": [
+          [
+            1,
+            85
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "CK",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md",
+      "blob_sha": "f273bec454e0d0542f28bcdbd86ccc6eacd58d4b",
+      "bytes": 19731,
+      "LF": 215,
+      "sha256": "e6fe739cb60abf8bd7a0d13bc60fcb090bb72ac3343be1753c504fd300139976",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "retained earlier complete personal read",
+        "ranges": [
+          [
+            1,
+            215
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    },
+    {
+      "label": "CK-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-current-kernels-and-iic-exterior-disintegration.md",
+      "blob_sha": "14c7f41e5d2d023e27729fd0a5a3e5478b9f9cc4",
+      "bytes": 20336,
+      "LF": 97,
+      "sha256": "fa1b6b9c2465980512b52320c5e6732ecc22c65ccb0f79476b273832981729bd",
+      "mode": "100644",
+      "type": "blob",
+      "root_personal_read": {
+        "kind": "retained earlier complete personal read",
+        "ranges": [
+          [
+            1,
+            97
+          ]
+        ]
+      },
+      "source_binding_commit": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498"
+    }
+  ],
+  "personal_reading_totals": {
+    "candidate_main_full": 242,
+    "candidate_metadata_full": 213,
+    "root_whole_main_reread_completed_before": "2026-10-09 11:15:47 UTC",
+    "fresh_full_source_LF": 1669,
+    "fresh_selected_source_LF": 669,
+    "retained_full_UC_CK_LF": 585,
+    "postfreeze_B39_context_full_LF": 429,
+    "all_sources_guarded": true,
+    "root_review_complete_draft_read_and_two_exact_label_edits_utc": "2026-10-09 11:20:36 UTC",
+    "verdict": "PASS",
+    "mandatory_count": 0,
+    "unresolved_count": 0
+  },
+  "proof_coverage": {
+    "NF1_3": "Original critical full Gaussian, original normalized P and proper Q, exact conditional versus global RN factors, all repeated physical marks, original nominal policy and prospective pre-separation stop.",
+    "NF4_6": "Actual fixed-pair CFK output with one g, critical source/complete-component passage, actual conditional fair first-replica signs, original positive spin densities and T_spin conditional moment.",
+    "NF7_8": "Earliest-plaquette root/edge construction, all preceding zero answers, original policy and last answer, direct-edge/three-edge connectivity, fixed-prefix positive probabilities, finite energy strict gamma<1, exact g gamma ratio and analytic finite specialization.",
+    "NF9": "Positive domination under every common Markov kernel, common forgetting/randomization and actual spin projection, positive-tuple disintegration, exact boundaries for hidden/different mark laws and nonuniform witness mass.",
+    "NF10": "Already chosen CR sufficient guard conditions, ordinary last-answer value, no assertion for arbitrary smaller nu or selected completed submeasure; correct future terminal Bayes factor and actual answered loss/compensator distinction.",
+    "NF11": "Both nonnegative input densities in the common reference joint law, supported output density ratio R/xi, no input mutual absolute continuity assumption; necessary contract only.",
+    "unnumbered": "All source scopes, fixed critical law, normalizers, positivity, finite specialization, reference/current direction and original-goal limits reviewed."
+  },
+  "retained_primary_contracts": "No new external primary paper retrieval in this review. CFK/FG's finite source/coloring and actual critical nonpercolation inputs remain expressly attributed. The displayed finite normalization and critical conditional proofs were directly read; no claim of whole deeper primary audits.",
+  "selected_source_boundary": "P44 selections verify its exact defined scores, family hypotheses and theorem statement, not a new full source review. B90 selected174–320 verifies the actual fixed-window/root-mass comparison and remaining hypotheses; its earlier internal-set proof was not personally re-audited here. Complete blob fetching of CFK-review or other unused sources does not count as a complete proof read.",
+  "later_sources": {
+    "author_B38_card": {
+      "blob_sha": "f881dc0149096e9f956a7f8c554e617b2ce03d92",
+      "bytes": 10350,
+      "LF": 93,
+      "sha256": "7ac2c8d104fbcdfe529820e949872484e286ece558bb0b5feafde36fc5ffb825",
+      "root_whole_card_read": true,
+      "scope": "Author's separate postfreeze source-intake card93 LF, unchanged; its claimed603 LF source read is the author's, not root's."
+    },
+    "root_B39_context": [
+      {
+        "key": "ROOT122_B39_FCS",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-common-stop-fresh-spin-batch39.md",
+        "blob_sha": "0ae74c68f7692adb94d2798277bb5fb2ac6bf3cc",
+        "bytes": 12079,
+        "LF": 95,
+        "sha256": "b88c046a1839fab97e00e5f7f59a04a12111424eefea461b474a06f849dbc08b",
+        "whole_read": true
+      },
+      {
+        "key": "ROOT122_B39_FCSR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-common-stop-fresh-spin-batch39.md",
+        "blob_sha": "a004a1284ea4ad5cd54b0d6720eb9c4da4baf0cf",
+        "bytes": 13359,
+        "LF": 91,
+        "sha256": "e64bbdc490f44e751b118b1bb089ebef5101cf319b5e276f955365ede6ed5d06",
+        "whole_read": true
+      },
+      {
+        "key": "ROOT122_B39_SCS",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwartz-fresh-spin-completion-batch39.md",
+        "blob_sha": "d5b1ae4c0908a5590bd312edca85df9307376d95",
+        "bytes": 14101,
+        "LF": 152,
+        "sha256": "4e8889db97ca34edf6fd9dd56c4dc167c4811828b101c9dc43b16e9b2fd81ab4",
+        "whole_read": true
+      },
+      {
+        "key": "ROOT122_B39_SCSR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-schwartz-fresh-spin-completion-batch39.md",
+        "blob_sha": "ff33a88a89b8b4ebb1b5b9c2e06c8f64ddc520b7",
+        "bytes": 11206,
+        "LF": 91,
+        "sha256": "c81314080b75ec645632401b0c8eaff08ff6837ba4312ad59b520aa5913e3a35",
+        "whole_read": true
+      }
+    ],
+    "root_B39_personal_whole_LF": 429,
+    "root_B39_completed_before": "2026-10-09 11:10:15 UTC",
+    "relationship": "Full actual proper-Q fresh-spin and fixed deterministic Schwartz tails in B39 do not reverse a current-to-fresh-spin extension into a common physical-input-to-prefix kernel. No B39 result is a new NF7–9 premise.",
+    "B91": "Only source navigation/commit context known here; no root primary proof adoption based on title or NI reading."
+  },
+  "instructions": {
+    "AGENTS_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "AGENTS_UTF8_bytes": 997,
+    "AGENTS_LF": 30,
+    "AGENTS_SHA256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+    "root_whole_read": true,
+    "AGENTS2_read": false,
+    "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/"
+  },
+  "execution": {
+    "mathematical_programs": false,
+    "simulation_or_enumeration": false,
+    "symbolic_or_proof_checker": false,
+    "received_helper_run": false,
+    "filesystem_or_shell": false,
+    "only_root_authored_text_hash_tree_operations": true,
+    "root_SHA256_helper": {
+      "bytes": 1898,
+      "LF": 8,
+      "sha256": "729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34"
+    },
+    "Git_blob_identities": "Fetched actual identities; root does not claim independently recomputed Git SHA1.",
+    "author_objects_modified": false,
+    "peer_objects_modified": false,
+    "tree_ref_or_forum_mutation_by_this_review": false
+  },
+  "freeze_protocol": "Complete review is an actual new orphan blob. Store this full metadata string, create it as the second new orphan, retrieve both full actual strings and independently check UTF8/LF/SHA256/equality. Actual final creation and readback times are reported only after completion; no circular metadata self hash.",
+  "adoption_boundary": "One route-specific original-model common-kernel obstruction; no new coupling, source lower-amplitude theorem, Binder floor, all-real-mesh fixed-power limit or conformal covariance. Original goal OPEN."
+}

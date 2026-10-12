@@ -1,0 +1,369 @@
+# Continuation checkpoint
+
+Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the eighteenth mathematical batch. This is a resumable research record; the original problem is still active.
+
+## Governing target
+
+Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md), and [frozen intake instructions](../input/README.md) before extending this work. The target is the prescribed critical nearest-neighbor Ising free state on the full cubic lattice: a pure-power normalization with an exponent strictly between one half and one, convergence for every mesh tending to zero in the space of tempered distributions, convergence of every real Schwartz mixed moment, a non-Gaussian limit, the full stated Osterwalder–Schrader package, smooth separated kernels with exactly normalized Riesz two-point function, and full admissible Möbius covariance. None of the finite-graph obstructions below negates that statement.
+
+The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
+
+## Strongest accepted interface
+
+The [eighteenth batch](batch-18.md) has three complete frozen manuscript/review pairs, all PASS with no required author-text amendment. The [interface audit](../msg/batch18-interface-audit.md) and [limited synthesis reader](../msg/batch18-integration-reader-note.md) keep mathematical review separate from coordinating integration.
+
+* [NR](../work/batch18-nonlinear-domain-response.md) controls actual source mass and actual local slope jointly on nonempty ordinary domains. Its large-real-scale certificate ceiling is \(Cr^{-3}\chi(R)^2R^{-3}\min\{1,R/(rL)\}\), and its exact radiuswise comparison is \(r^{-3}v^{-2}\). Near-full one-current variance retention controls all radii at once. Full nonlinear plus-box exhaustion recovers the original fixed-scale deficit; completed finite-domain boxes and native boxes have different limiting response laws.
+* [TS](../work/batch18-three-source-compensation.md) supplies the full positive-charge remainder for coefficient \(7/3\) at three source positions, coefficient \((m+4)/3\) at general finite support, and coefficient two under an explicit three-position balance condition. Actual effective weights and articulation counterterms yield corresponding cactus classes. The cubic M-matrix hypothesis and any support-independent constant remain unpaid.
+* [VA](../work/batch18-vacuum-survivor-attachment.md) supplies a stronger original separation kernel with its direct-edge cost and an exact old-kernel product \(E[\rho\lambda]\). Erosion can create internal current sources under the original law. A decorated graph family keeps all core moments while its actual mass-biased attachment and separation vanish; this is not a counterexample to a moving cubic annulus.
+
+The next priority is quantitative native nonlinear response or original source-inserted escape jointly with FK attachment. The separate [post-freeze routing assessment](../msg/batch18-vacuum-next-route.md) credits the un-eroded two-vacuum zero-cut law already in VCB. No abstract factorization transfers the reflected one-current estimate or pays the missing fixed-ratio floor. The two exact TS model executions were both first-success runs; NR, VA and integration replay no mathematical program.
+
+### Retained seventeenth-batch interface
+
+The following B17 record is historical; B18 addresses its paired-domain and three-source follow-ups at the precise scopes just stated.
+
+The [seventeenth batch](batch-17.md), [direction/intake](../msg/batch17-direction-and-intake.md) and [interface audit](../msg/batch17-interface-audit.md) are the current starting point. BC, EE and CM each have a complete nonparticipant PASS review of the unchanged author freeze.
+
+* [BC](../work/batch17-boundary-certificate-cost.md) proves \(\kappa_L\asymp\chi(L)\), \(b_L^2\kappa_L\ge c\), \(\kappa_{L_R(\gamma)}\asymp_\gamma\chi(R)\), and \(A_R(\eta)\ge c_\eta R^{3/2}/\chi(R)\). The entire common affine certificate, optimized over every radius and positive field, is bounded by \(C\chi(R)^2/R^3\), with \(R/L\) decay beyond source scale. This is a ceiling on that lower-certificate family, not on \(\delta_R\). Actual nonlinear or paired realized-domain coefficients remain possible new inputs.
+* [EE](../work/batch17-even-posterior-certificate.md) proves \(V_m\le K_eaA_e\) for every degree of the centered original source-square posterior under the explicit distinct-site row/trace geometry, with arbitrary strength, hard records and fixed-scale countable completion. The complete local deficit obeys \(0\le\delta_Y=\mathcal J-V_m\le\delta\), and \(\delta_Y\ge3A_e/4\) at the displayed constants. The enlarged \(\rho<1\) domain is for energy; the earlier HO function estimate keeps its own domain. On the original separated grid, \(\delta_Y=A_e[1+O(R^{-2/3})]\) and \(\delta_Y/\delta_R=O(m_R^2)\to0\).
+* [CM](../work/batch17-cactus-endpoint-margin.md) proves an exact nonnegative endpoint remainder for arbitrary two-position nonnegative sources when the full physical overlap precision is an M-matrix. Positional balance is removed. The actual CC effective-source and articulation identities give \(\mathcal E_I+D_0\le2K\) on every finite cactus with at most two positive effective positions per cycle, with arbitrary observers. A violating cactus must have a cycle with at least three effective positions; no three-position counterexample is asserted. B16's unrestricted physical failure remains unchanged.
+
+The next original-model effort should retain the nonlinear plus-box response, compare the actual \(W_{S,R}\) and \(B_{R,L}(S)\) together on the variance-retention event, or bound the normalized amplitude directly. A matching estimate \(b_{L_R}\asymp\chi(R)^{-1/2}\) would still need all-scale \(\chi(R)\ge cR^{3/2}\) before it supplies that amplitude. The finite follow-up is a paid many-source cycle compensation. Repeating common-radius optimization or sparse local-posterior expansion has no new evidence of helping.
+
+The exact initial and later Forum routing scopes are preserved. The new VCB and MDS links are not adopted proofs in this batch and remain candidates for a future complete source intake. Only three new successful mathematical program executions occurred, all in CM; its upgraded certificate reads saved original rational moments and does not re-enumerate spins. No previous-batch checker was replayed.
+
+### Retained sixteenth-batch interface
+
+The following B16 checkpoint is historical; its proofs and counterexample remain unchanged.
+
+The [sixteenth batch](batch-16.md), [direction/intake](../msg/batch16-direction-and-intake.md) and [interface audit](../msg/batch16-interface-audit.md) are the current starting point. All three author manuscripts have complete nonparticipant PASS reviews and unchanged author freezes.
+
+* [CF](../work/batch16-cycle-retained-margin-counterexample.md) supplies an exact positive-source counterexample to \(\mathcal E+D_0\le2K\) on a homogeneous 256-cycle. Its response lies on the genuine atomic physical cone, so the old universal CB35 sign question is closed negatively. Bare-cycle \(\mathcal E<2K\), retained unicycle coefficient three and balanced two-source coefficient two survive. A sufficient compensated cactus coefficient is unproved and must satisfy \(\alpha\ge\alpha_{\rm req}>2.002\).
+* [MC](../work/batch16-magnetic-crossover-boundary.md) defines the exact normalized magnetic crossover \(u_R(\theta)\), giving \(\delta_{S,R}\ge3u_R(\theta)^{-2}(1/\theta-1/\eta)\) when \(r_{S,R}\ge\eta>\theta\). Bounded crossover is equivalent to MR23's fixed-amplitude comparison and necessarily requires all-scale \(\chi(R)\ge cR^{3/2}\). The natural radius \(L_R(\gamma)=\max\{L:B_{R,L}\le\gamma C_R\}\) satisfies \(c_\gamma\sqrt{\chi(R)}\le L_R\le C_\gamma R\). The missing bound is \(W_Rb_{L_R(\eta/2)}/\sqrt{C_R}=O(1)\).
+* [HO](../work/batch16-posterior-off-diagonal.md) controls the complete original overlap posterior for independent symmetric physical-site channels at any strength, including hard records. For \(A_{ij}=G(i,j)\) off the diagonal and \(A_{ii}=0\), fixed row bound \(0<\rho<1/\sqrt3\) and \(\operatorname{Tr}A^2\le L<2(1-\rho^2)\log2\) give \(\mathcal J\le K\sum_i\varepsilon_i s_i^2\) and full nonlinear error at most \(K'a^2\sum_i\varepsilon_i s_i^2\). No Gaussian covariance with matrix \(A\) is used. Actual countable densities are constructed at fixed scale. Uniform geometry gives \(\mathcal J_R/\delta_R=O(m_R^2)\), including an \(N_R\asymp R\) hard window with spacing \(R^{2/3}\).
+
+The next original-model estimate is the displayed boundary amplitude or a direct positive ordinary Binder event on the unchanged six-face domain. A posterior lower route must leave HO's vanishing geometry, preserve the actual density and control the even sector. Root's possible Markov trace route and the raw-spin upper-budget route were stopped after precise peer deduplication; their existing formulations are not new B16 discoveries. All source, channel and limit restrictions in the complete manuscripts remain binding.
+
+### Retained fifteenth-batch interface
+
+The following B15 checkpoint is historical. Its physical CB35 open question is now refuted; no historical proof has been altered.
+
+The [fifteenth batch](batch-15.md), [direction/intake](../msg/batch15-direction-and-intake.md) and [complete interface audit](../msg/batch15-interface-audit.md) are the current starting point. All five new manuscripts have complete nonparticipant PASS reviews.
+
+* [MR](../work/batch15-spatial-magnetic-response.md) gives an exact finite Lee–Yang response inequality on every ordinary free domain retaining a fixed fraction of the original variance. It yields uniform relative Binder improvement and the same-domain current probability statement with \(n/R\to\infty\).
+* [FI](../work/batch15-posterior-fk-incidence.md) bounds the complete original odd posterior through independent erasures and two original FK layers. The marked law biases configurations by squared source mass. Its occupation bound \(\mathcal J\le3s_*(B^2+B)\) covers hard records, copied sites and countable records. Revealing partitions introduces a genuine loss.
+* [LC](../work/batch15-relative-deficit-capture.md) uses \(m_R=m_c(W_R/C_R)\to0\) to prove, for all sufficiently large real \(R\), \(\delta_R\ge3C_R/(4m_R^2W_R^2)\) and uniform \(\delta_S/s_{*,S}\ge c_\eta/m_R^2\). Thus \(B=o(m_R^{-1})\) captures \(o(\delta)\). Under SOA's exact rate and common strict spin-norm margin, fractional capture requires its explicit logarithmic trace cost. A fixed Binder floor and a quantitative equation of state remain open.
+* [CB](../work/batch15-cycle-source-cone-budget.md) proves a bare-cycle coefficient below 2, retained-source unicycle coefficient 3, the exact physical circle source cone and monotone refinement envelope. The retained coefficient 2 is proved for balanced two-source cycles and arbitrary observers. The general physical CB35 sign remains open.
+* [RV](../work/batch15-radial-matched-source.md) computes a strictly positive macroscopic source second coefficient after exact finite local variance matching. Its thermodynamic and small-mass limits are ordered after finite differentiation. It supplies no uniform interpolation interval or Taylor remainder.
+
+For new work, retain the exact experiment at each step: the original full source; ordinary free replicas on a realized \(S_n\); the actual posterior before FK revelation; the source-squared enhanced connection; and the auxiliary finite Gaussian matching law are distinct. The all-real-scale statement is part of MR/FI/LC. Countable observations are constructed at fixed scale before \(R\to\infty\).
+
+MR23 at a fixed normalized magnetic amplitude is the first original-model estimate. A posterior route must exceed the proved insufficient relative budgets while keeping the denominator and controlling the even subtraction. CB35 must be tested on its genuine atomic source cone. Any radial use at scale-dependent positive time must first pay a uniform remainder. These are new estimates; completed retention, transport and prior scans need no repetition without new evidence.
+
+### Retained fourteenth-batch interface
+
+The [fourteenth batch](batch-14.md) and [complete direction/intake record](../msg/batch14-direction-and-intake.md) are the current starting point. Four final manuscripts have complete distinct nonparticipant PASS reviews:
+
+* [SF](../work/batch14-spatial-field-transport.md) compares the original full critical field with ordinary free Ising on the same actual \(S_n\). One envelope coupling controls the whole field in the explicit oscillator norm and every fixed Schwartz mixed moment at the unchanged deterministic amplitude. Its Binder relation makes a positive conditional Binder probability sufficient for a full-source floor. Such a probability and SD33/34 boundary payment remain open.
+* [LR](../work/batch14-local-record-ceiling.md) pays arbitrary same-site processing of all copied direct/quotient records before adding across sites. In the specified PS strong/weak norm domain its energy is \(O(R^{-1})\) for the original complete Gaussian source. The exact genuinely multisite odd remainder remains. SOC/PAI source identities are credited, and SOC closes the older direct operator/time possibility.
+* [CM](../work/batch14-posterior-critical-mixture.md) proves an actual density floor and complete all-degree even-source bound in a connected critical Curie–Weiss family where every spin is source-active. A fixed observation time remains useful while old spin norm/trace costs diverge. Its exact latent representation is not a cubic theorem.
+* [CC](../work/batch14-cycle-source-compensation.md) uses a source compensation with the exact same block counterterm as fourth deficit and precision energy. It strengthens the forest and already represented classes, derives the complete physical-cycle transfer identity, and leaves one coupled residual inequality open. The separate loop sign is disproved by a preserved rational four-cycle.
+
+Read the [interface audit](../msg/batch14-interface-audit.md) before composing these results. It fixes all four actual laws, the difference between original and conditional Binder denominators, the confining Hilbert norm, the fixed-moment and full-real-mesh conditions, the two observation covariance matrices, the source-filled cycle port restriction, and the finite-versus-cubic boundary. SF's [full original](../msg/batch14-spatial-field-transport-v1.md), [one-sentence amendment](../msg/batch14-spatial-scope-amendment.md) and final complete review are preserved together.
+
+Primary next effort is an actual same-domain Binder or boundary lower bound, and a genuinely multisite or beyond-PS actual cubic posterior estimate. Focused auxiliary effort is the coupled CC29 residual under its physical source constraint. No new evidence justifies repeating completed transport, local-pooling optimization, initial M4, fixed articulation subtraction, bounded physical forest covers, or the isolated loop-sign scan.
+
+### Retained thirteenth-batch interface
+
+The [thirteenth batch](batch-13.md) and its [complete direction/intake record](../msg/batch13-direction-and-intake.md) are the current starting point. All five new manuscripts have complete distinct nonparticipant reviews:
+
+* [SD](../work/batch13-spatial-current-domain.md): one actual six-direction reflected-current domain preserves the finite-source normalization, interior susceptibility and bubble with relative error \(Cr/n\), and the full original Gaussian variance with relative error \(CR/n\). The same-domain boundary-response payments SD33 and SD34 remain open. No independent erasure law is introduced.
+* [PS](../work/batch13-posterior-marked-source-budget.md): an all-degree marked Gaussian generating function pays the whole actual posterior while keeping A, with explicit \(\rho=\|D_uGD_u\|\) and \(\Xi=\operatorname{Tr}(D_uGD_u)^2\). QNB's norm bridge and other prior inputs retain their attribution. The finite deficit certificate is \(A/(40000\sqrt\Xi)\).
+* [CB](../work/batch13-posterior-cost-boundary.md): for the original full critical Gaussian source, every finite or countable finite-cost copied profile has \(A_R\le C\sqrt{\Xi_R}/R\). Positive A requires Xi of order at least R squared. The optimized PS24 certificate vanishes; the actual deficit and the entire PS23 operator/time route are not ruled out.
+* [CQ](../work/batch13-cycle-positive-charge.md): arbitrary finite cacti have an inverse overlap M-matrix and an exact nonnegative source-charge identity. Every distinct-site window retains the full source and has coincident signed/positive/diagonal/obstacle optima. The unique obstacle is the original response. Constant 32 is inherited only in the UC class; the general cactus contrast budget is open.
+* [TP](../work/batch13-two-terminal-source.md): components with at most two retained terminal vertices give an exact effective pair-ferromagnetic law, nonnegative linear source and controlled energy insertion. The original denominator, all common-output identities and A scaling are retained. The generated energy prevents the uncorrected affine identity and automatic deficit transfer.
+
+The [interface audit](../msg/batch13-interface-audit.md) is mandatory reading before composing these routes. It distinguishes G from G squared and the two trace costs; preserves the full Gaussian C; separates the random-domain auxiliary experiment from the original allocation posterior; and states the extra cactus and energy premises of a TP transfer. It is not an additional proof vote.
+
+Next primary effort: same-domain boundary payment, and source-sensitive normalized posterior control or a proved useful joint A/rho/Xi/time regime. Focused finite-graph effort: the exact cactus response contrast and generated energy insertion. Do not repeat completed retention, initial M4, global diagonal geometry, old physical forest covers or fixed anchored-counterterm scans without new evidence.
+
+### Retained twelfth-batch interface
+
+Begin with [batch 12](batch-12.md), its six complete new manuscripts and distinct complete nonparticipant reviews. The [direction and source record](../msg/batch12-direction-and-intake.md) fixes the updated priorities and the credit for adopted results.
+
+1. **General finite M4 is now available by adoption.** The complete Defect clock proof and review are archived and independently reconstructed in [CKI](../msg/batch12-clock-source-audit.md). It gives raw fourth-Ursell pair monotonicity, including absent edges and repeated labels. The already known TD composition supplies \(R\le0\), \(\|L\|^2\le2304A\), and \(V_m''''(0)\le2496A\). The [fixed-matching intake](../work/batch12-thermal-fixed-matching-intake.md) gives a separate credited cancellation. Neither is a positive-time posterior theorem. Older statements below describing M4 as missing are historical and superseded by this adoption.
+2. **Actual spatial target: normalized reflected flux.** [RF1–RF21](../work/batch12-spatial-reflected-flux.md) proves \(\mathcal F_n\le C\chi(n)n^{-3/2}\sqrt{B(n)}\) and equivalence of eventual \(\mathcal F_n\ge cB(n)\) with the strict all-relative-scale growth in HG. Its positive condition remains open. Preserve the original reflection, ordered internal edges and onsite term. A new reflected-current contribution must accumulate on the bubble scale. The [SC calibration](../work/batch12-spatial-spectral-endpoint.md) verifies the listed positivity inputs while \(\mathcal F_n\asymp1\) and \(B(n)\asymp\log n\); neither its covariance nor its sign field is a NN Gibbs substitute.
+3. **Arbitrary single-cycle components are controlled.** [UC1–UC23](../work/batch12-linear-unicyclic-budget.md) gives \(\mathcal O\le32\delta\) for heterogeneous unicyclic free graphs with arbitrary nonnegative original sources, attachments and observer sets. At strength one sixth the original covariance is at most \(-\delta/9\). The graph-size constant is uniform; the source normalization is unchanged. Extensive cycles remain a different task.
+4. **All-time exact reduction across a single attachment.** [AP1–AP17](../work/batch12-thermal-articulation-reduction.md) gives \(m_Y=1-\alpha+\alpha\widetilde m_Y\), \(d_Y=\alpha\widetilde d_Y\) for any common retained-allocation channel. At all Gaussian times, even variance and squared source Hessian scale exactly as \(A=\alpha^2\widetilde A\), with unchanged M and denominator. The geometry permits internal cycles but at most one retained neighbor per removed component. The full critical cubic exterior does not have that geometry. Investigate genuinely multiply attached cores rather than replaying a pendant spectator test.
+5. **Two proposed extensions are excluded precisely.** [FC1–FC20](../work/batch12-forest-cover-transfer.md) transfers a positive quadratic forest cover of mass B to \(\mathcal O\le2B^2\delta\), but actual free physical subforests require \(B_R\ge cR^2\) (linear mass at least cR). [AO1–AO16](../work/batch12-linear-articulation-obstruction.md) proves exact gluing counterterms yet refutes a universal bound after subtracting the physical shared-vertex term. Neither refutes the unanchored original source budget. Different effective couplings, signed combinations or a variable articulation obstacle would need new source/normalizer proofs.
+
+The six complete review objects are linked in the batch report and bind every new mathematical freeze. The root clock adoption, thermal matching reconstruction and spatial peer-bubble reconstruction preserve full original texts and explicit scope; they are not counted as new theorem priority. No numerical scan or old checker was replayed. All pre-B12 mathematical files remain unchanged.
+
+The preferred continuation is the bubble-sized native reflected-current lower bound, the true positive-time source-Hessian estimate on multiply attached cores, or a direct original-source comparison for extensive cycles using a new compensation. More observer geometry optimization, a bounded positive physical-forest cover, fixed anchored subtraction and initial M4 special cases have no remaining justification without a new mechanism.
+
+### Retained eleventh-batch interface
+
+Begin with [batch 11](batch-11.md), its seven complete proofs and their distinct nonparticipant reviews:
+
+* [Global diagonal observations](../work/batch11-spatial-global-observers.md): for the actual full critical Gaussian source, arbitrary finite observer sets and every trace budget \(\tau\ge0\) have optimal coefficient \(\asymp\min\{\lambda_R^2/[R^3B(2R)],\sqrt\tau\lambda_R^2/R^{9/2}\}\). The original ball with uniformly scaled strengths attains this order. The global constraint \(r_2\ge cRA^2\) excludes bounded-trace escape by location, spacing or cardinality.
+* [Positive linear variational identity](../work/batch11-positive-linear-optimization.md): on each finite window, \(\sup_u A=\max_{a\ge0,a^Tca\le1}(a^Ts)^2=\mathcal O(c,s):=\min_{z\ge s}z^Tc^{-1}z\), with an optimal aligned realization. The best fixed one-third logistic signal squared is between \(4\mathcal O/81\) and \(\mathcal O/9\). Consequently GO5 applies to all finitely supported nonnegative normalized linear probes, with no transferred trace constraint. On a cyclic graph the precise deficit target is \(\delta\ge c_0\mathcal O\); the stronger raw energy agrees only when its source charge is nonnegative.
+* [Growth criterion](../work/batch11-spatial-growth-criterion.md): the actual Hardy identity \(B(2^n)\asymp\sum_{j\le n}\chi(2^j)^2/2^{3j}\) makes nonvanishing optimized signal equivalent to \(\chi(R)/\chi(r)\ge c_g(R/r)^{3/2+\varepsilon}\) for some positive epsilon and every relative scale pair. The equivalent fixed-dilation criterion is also proved. No actual lower growth at this strength is established.
+* [Source-pair localization](../work/batch11-source-pair-localization.md): deterministic masks satisfy \(\operatorname{Var}(m_K),Ed_K^2\le\Theta(K)\) and \(0\le\delta-\delta_{1-K}\le\Theta+4\sqrt\Theta\). For the original Gaussian source, \(\Theta\le Cv/R^3\) when each site has v partners. Short pairs with \(r=o(R)\) therefore have vanishing effect on both modes and the original deficit. The same absolute error is uniform after every common Markov channel of allocation. The mean pair mass need not vanish; keep the original denominator and the accepted mark factor \(p_{1-K}^2\).
+* [Forest linear budget](../work/batch11-linear-forest-budget.md): every finite free zero-field ferromagnetic forest with nonnegative source has \(\delta\le s^Tc^{-1}s\le2\delta\) and \(c^{-1}(F^2)\ge0\). Hence \(\delta\ge A/2\). Every nonnegative linear statistic of variance at most one has logistic signal \(b_{1/3}^2\le2\delta/9\); a canonical positive precision-charge probe also has \(b_{1/3}^2\ge4\delta/81\). The full cyclic graph extension remains open.
+* [Forest and bridge thermal sign](../work/batch11-thermal-forest-monotonicity.md): at a finite forest, any inserted pair, including a nonedge, gives \(\partial_{xy}U_4\le0\). Existing bridges have the same coupling sign on arbitrary finite graphs. The conclusions \(R_+=0\) and initial \(2304A\), \(2496A\) hold for every forest source and for a source supported on the two endpoints of an existing bridge. That single bridge monotonicity can be integrated, but no positive-time posterior bound follows. A general source flow can create cycles.
+* [Six-root failure](../work/batch11-thermal-rooted-upper-attempt.md): the root minimum before source smearing, exact constant-diagonal removal and complete displayed subtraction respect independent components but still have unbounded squared A cost on connected finite induced cubic combs with actual \(R_+=0\). The obstruction tests a new strengthened upper, not the old source-first bound again.
+
+For continuation, prioritize the precision-energy loss due to cycles or the actual normalized thermal response; use source-pair localization if it helps retain separated original marks with an error below the intended bound. The spatial lower-growth criterion is an independent unsolved input. More diagonal geometry optimization, arbitrary odd-bit positivity, six-root averaging without a new cancellation, and completed tree-threshold scans do not address the remaining gaps.
+
+The [bounded intake and role record](../msg/batch11-direction-and-intake.md) identifies the one adopted peer input: Ising 3.3.7's CF7–CF13 weighted Gaussian trace calculation, completely read, archived and independently reconstructed before extending it to both original allocation modes. Other peer summaries remain routing information. The global spatial theorem's spectral input is credited to the fixed Aizenman–Duminil-Copin v4, with its actual Gaussian Fourier application rebuilt explicitly.
+
+### Retained tenth-batch checkpoint
+
+The latest quantitative narrowing is in [batch 10](batch-10.md). Read its four new proofs before reopening an older candidate:
+
+* [Spatial diagonal bound](../work/batch10-spatial-response-bridge.md): on the actual full Gaussian source and its radius-\(R\) observer ball, \(\sup_{D_ucD_u\preceq I}A(u)\asymp\lambda_R^2/[R^3\mathcal B(2R)]\), comparable to both earlier choices. The remaining nonvanishing condition is \(\sum_x\nu_R(x)^2\le C/|I_R|\), where \(\nu_R\) is the two-point mass normalized on the ball. The classical current two-visit estimate gives an enlarged collision lower bound \(A/4\), but its comparison with \(\delta\) points in the wrong direction.
+* [Source covariance](../work/batch10-logistic-source-covariance.md): a dominant source weight gives the sign for every odd bounded bit and \(\delta\ge4A/81\) for the fixed LD channel. The diffuse Gaussian source is not covered. The generic stronger \((E|d|)^2\le\delta\) and \(E[d^2/m]\le\delta\) are false on actual long free paths, with limiting ratio \(1730/(541\pi)>1\) for the first at \(\tanh J=9/10\). The counterexample uses \(\operatorname{sign}d\), or a sharp logistic of d. On the same paths the fixed weak aligned linear logistic instead has \(\limsup b^2/\delta\le4/27\). Do not silently substitute one channel for the other.
+* [Thermal trace estimate](../work/batch10-positive-thermal-response.md): \(\|R_+\|_{\rm HS}\le[24+\sqrt{48r_2+96}]\sqrt A\), with \(r_2=\operatorname{Tr}M^2\). Its exact intermediate source-Ursell upper retains a source-deficit times spectator-pair term. Even on connected induced paths this upper has unbounded squared norm relative to A while the actual \(R_+\) is zero. Neither connectedness alone nor retaining the explicit negative term fixes that upper.
+* [Trace compatibility](../work/batch10-trace-spatial-compatibility.md): the actual Gaussian-source ball satisfies \(r_2\ge cRA^2\). Bounded \(r_2\) therefore forces \(A=O(R^{-1/2})\), so the preceding thermal special case cannot also provide nonvanishing A there. For an arbitrary nonempty finite observer set, \(r_2\ge cR^4A^2/|I|\) is only a necessary condition, not a construction of a better scheme.
+
+Each manuscript has a complete nonparticipant review. The source-covariance review retains a coordinator objection that was rejected by independent algebra: the author's geometric moment formulas were correct and unchanged. The spatial review distinguishes the finite two-sourced-current identity from the already completed source-plus-vacuum record law used in the critical inequality. No new review of an old certificate is required to continue from these results.
+
+The most focused tasks remain a cancellation for the actual positive thermal response or normalized positive-time even kernel, the fixed weak linear logistic covariance for diffuse original sources, and a genuine actual spatial anti-concentration estimate. Repeating diagonal-weight choices on the same ball, bounded-trace closure, arbitrary odd-bit positivity, or the already explicit spectator estimate does not address these gaps.
+
+Fix a nonzero nonnegative finite or summable source w, let X and Y be the same smearing of two independent original spin replicas, and let C=E(X²). The physical normalized fourth deficit is
+
+δ=(3C²−E(X⁴))/(2C²).
+
+All original marks are averaged with ordered-pair weights w_x w_y G(x,y)/C, including repeated labels. The current experiment has one original pair-sourced current and one original vacuum current at the original coupling. Their complete components are colored by independent fair allocation signs. The [allocation proof](../work/query-bridge.md) and [current-color proof](../work/current-color-source.md) identify the resulting source densities f, g, m=(f+g)/2 and d=(f−g)/2, with
+
+δ=E(d²)−Var(m),  Var(f)=δ+2 Var(m).
+
+The [current–FK completion](../work/current-fk-completion.md) adds only the specified Bernoulli edges after coloring. It does not add another integer current. For the full allocation/FK observation (q,Ω), against its actual two-replica base law B, the unforced output density is
+
+ρ=C⁻¹ Σ_D (Σ_{x∈D} w_x)².
+
+The complete original-current components, their integer records at every fixed finite collection of roots, their actual fair coloring, and this FK source output are identified in the prescribed critical state. The proof separates local current generating functions from complete-component convergence. The frozen actual typed-FK nonpercolation result is used only at its established scope. Whole infinite current configurations are not asserted to converge in total variation.
+
+For a fixed summable source, retaining both original marks in a finite set A has probability C_A/C. The full marked-current laws satisfy the exact truncation bound TV=1−C_A/C, uniformly in the sufficiently large outer box. This restores full Gaussian sources at each fixed scale. The scale is allowed to grow only after that fixed-source limit; no scale-uniform tail estimate is inferred.
+
+The [independently reviewed information strengthening](../work/fk-source-information-sharpening.md) proves the additional full-observation projection
+
+ρ=E[(X²+Y²)/(2C) | q,Ω].
+
+Consequently E(ρ²)≤2−δ, D(ρB||B)≤log(2−δ)≤log 2, E(ρ^k)≤k!, and E(exp(λρ))≤(1−λ)⁻¹ for 0≤λ<1. These constants concern the observed output after hiding the marks and integer currents. The source-averaged comparison of current escape with the containing FK escape event has coefficient √(2−δ). It is an upper-tail comparison and cannot be reversed into a geometric lower bound.
+
+The exact conditional edge-information budget is
+
+D(ρB||B)=D(mμ||μ)+E_{mμ} D(B^ρ(·|q)||B(·|q)),
+
+where the conditional edge density is ρ/m. This is a statement about actual disintegrations. It supplies no nonnegative fourth-deficit telescope for edge queries by itself.
+
+## Current weak-observation checkpoint
+
+The [binary observation](../work/weak-allocation-observation.md) and [Gaussian filtering](../work/gaussian-allocation-observation.md) manuscripts are now complete and independently reviewed. For a fixed finite observation set, define \(c_{ij}=G_{ij}^2\), \(s_i=(EX\sigma_i)^2/C\), \(M=D_ucD_u\preceq I\), and \(A=\sum_i u_i^2s_i^2\). This \(A\) is a weak-observation coefficient, distinct from the earlier augmented-current collision probability with the same letter.
+
+Both actual channels preserve posterior allocation FKG and have
+\[
+0\le\mathcal D_I(t)=E d_t^2-\operatorname{Var}(m_t)\le\delta,
+\qquad E d_t^2\ge\frac{tA}{1+t}.
+\]
+The binary channel has conditional output mean \(\sqrt t\,u_iq_i\), \(0\le t<1\). Its actual covariance is \(I+t(M-D_u^2)\). The Gaussian experiment is \(O_i(t)=t u_iq_i+B_i(t)\), with normalized output covariance \(I+tM\). These two matrices must not be interchanged.
+
+The source-adapted strengths \(u_i^2=s_i/(cs)_i\) on positive responses, and zero on zero responses, are admissible and give
+\[
+A_{\rm ad}\ge\frac{(\sum_i s_i^2)^2}{s^Tcs}
+\ge\frac{\sum_i s_i^2}{B_I},
+\qquad B_I=\max_i\sum_jc_{ij}.
+\]
+The binary zero-field even coefficient is at most \(2A\), and the complete second-order deficit coefficient is at most \(3A\). These do not include a uniform remainder.
+
+The Gaussian flow isolates the missing averaged kernel. With
+\[
+H_{ij}^m(t)=u_iu_jE_t[(m-m_t)(q_i-E_tq_i)(q_j-E_tq_j)],
+\]
+the accepted inequality is
+\[
+\delta\ge\frac{tA}{1+t}
+-\int_0^t(t-s)E\|H^m(s)\|_{\rm HS}^2\,ds.
+\]
+The initial bound is \(\|H^m(0)\|_{\rm HS}^2\le4A\). The proposed uniform positive-time bound, or a sufficient integrated form, is unproved. Exact averaged covariance budgets \(ER_t\preceq M\) and \(E[m_tR_t^m]\preceq M+H_0^m\) are available. They are first-moment matrix bounds, not bounds on the required square. The positive source-density floor used in their identities comes from the reviewed FK projection, not a new unproved full-spin conditional factorization.
+
+The [directional theorem](../work/allocation-directional-laplace.md) proves convergent all-order estimates. With \(T_v=\sum_i u_iv_iq_i\), \(\kappa=\|v\|_2\), and \(|\theta|\kappa<1\),
+\[
+Ee^{\theta T_v}\le(1-\theta^2\kappa^2)^{-1/2},
+\]
+\[
+|E[(m-1)e^{\theta T_v}]|
+\le\frac{\theta^2\sqrt A\,\kappa^2}{(1-\theta^2\kappa^2)^{3/2}},
+\qquad
+|E[d e^{\theta T_v}]|
+\le\frac{|\theta|\sqrt A\,\kappa}{(1-\theta^2\kappa^2)^{3/2}}.
+\]
+The connected source coefficient is bounded before its Gaussian comparison, so no subtraction of unrelated estimates occurs. The source-aligned choice \(v=us/\sqrt A\) at \(\theta=1/4\) gives a deterministic separation of the forced source means. This does not bound the original deficit. A random vector field must still satisfy the directional radius condition, and a scalar Gaussian observation of \(T_v\) adds a nonconstant negative quadratic term to its posterior.
+
+The [original Gaussian-source proof](../work/weak-observation-gaussian-source.md) uses actual critical translation invariance and positive definiteness:
+\[
+w_R(i)\lambda_R\le(G*w_R)(i)\le\lambda_R,\qquad
+\lambda_RW_{R/\sqrt2}\le C_R\le\lambda_RW_R,
+\]
+\[
+A_{\rm ad}(R)\ge A_{\rm unif}(R)
+\ge c\frac{\lambda_R^2}{R^3\mathcal B(2R)},\qquad A\le1.
+\]
+Here \(w_R(x)=e^{-|x|^2/(2R^2)}\), \(\lambda_R=(G*w_R)(0)\), and \(\mathcal B(2R)=\sum_{|z|\le2R}G(z)^2\). No critical exponent is assumed. A nonvanishing actual ratio remains a separate spatial obligation; the two-sided power-law threshold calculation in that proof is explicitly conditional.
+
+Two new exact failures constrain the next method. An independently checked \(K_{64}\) ferromagnet disproves pathwise preservation \(R_t\preceq I\) under the original covariance normalization, while leaving averaged estimates open. The [fixed-source block proof](../work/weak-observation-linked-blocks.md) and [positive-response source-adapted extension](../work/weak-observation-active-blocks.md) show that an isolated inverse output density and an unweighted even numerator can grow exponentially even while their correctly normalized posterior has the desired variance scale. In the extension, \(\delta,A,\operatorname{Var}(m_t)\) all have order \(1/n\). These are precise finite-graph calibration results, not failures of the intended normalized bound.
+
+## Connected tensor and bounded-observation checkpoint
+
+The [connected hierarchy](../work/connected-observation-hierarchy.md) proves exact reduction to connected finite models. If the original graph has independent components b and \(p_b=C_b/C\), the actual base output factors, with
+\[
+\delta=\sum_b p_b^2\delta_b,\qquad
+A=\sum_b p_b^2A_b,\qquad
+V_m(t)=\sum_b p_b^2V_{m_b}(t).
+\]
+The source-tilted full output need not itself be a product. Source-free components contribute no even variance. Thus the normalized ratio is a weighted combination of connected-component ratios, and more disconnected-block calibrations do not test the remaining connected estimate.
+
+At zero time put \(Z_i=u_iq_i\),
+\(H_{ij}=\operatorname{cum}(m,Z_i,Z_j)\) and
+\(L_{ijkl}=\operatorname{cum}(m,Z_i,Z_j,Z_k,Z_l)\).
+The exact hierarchy gives
+\[
+V_m'''(0)=-6\operatorname{tr}(MH^2)\in[-24A,0],
+\qquad
+V_m''''(0)\le\|L\|_{\rm HS}^2+192A.
+\]
+The [repeated-position appendix](../work/source-cumulant-repeated-indices.md) proves
+\(\sum_{\rm repeated}L_{ijkl}^2\le384A\), hence the alternative bound
+\(V_m''''(0)\le S_{\rm distinct}+576A\).
+These are exact fixed-experiment derivatives, not a scale-uniform remainder.
+
+The [thermal decomposition](../work/source-cumulant-thermal-decomposition.md) is now the most focused initial-tensor interface. For a four-position tuple J,
+\[
+L_J=P_J+R_J,\qquad
+R_J=\frac{u_JG_J}{C}D_XU_4(J),\qquad
+0\le P_J\le S_J,\qquad
+\|S\|_{\rm HS}\le24\sqrt A.
+\]
+Here \(G_J=\langle\prod_{a\in J}\sigma_a\rangle\), \(u_J=\prod_{a\in J}u_a\), and \(D_X\) is the single-spin derivative under the bounded tilt \(e^{\lambda X^2}\), with baseline C retained. The chain tensor S sums the 24 formal permutations of
+\[
+u_i u_j u_k u_l\sqrt{s_i s_l}\,G_{ij}G_{jk}G_{kl}.
+\]
+Its single-chain squared norm is \((us)^TM^3(us)\le A\).
+
+The [classical source intake](../msg/shlosman-ursell-sign-intake.md) and [full nonparticipant review](../msg/sixth-ursell-sign-independent-review.md) verify Sylvester 1975, Theorem 3.1 for the needed sixth-order sign. The original relevant proof, including complex Fourier signs and repeated physical sites, was obtained and checked. Shlosman's general proof was not obtained, and is not an adopted premise. The verified S6 input yields the unconditional conclusions
+\[
+\|L_-\|_{\rm HS}^2\le2304A,\qquad
+\|R_+\|_{\rm HS}\le\|L\|_{\rm HS}
+\le\|R_+\|_{\rm HS}+48\sqrt A.
+\]
+The positive and negative parts are entrywise. The next initial estimate is
+\(\|R_+\|_{\rm HS}^2\le K_+A\).
+If it held, the fourth derivative would be bounded by
+\(((48+\sqrt{K_+})^2+192)A\).
+It is not presently proved.
+
+The stronger pointwise input \(D_XU_4\le0\), denoted M4, would give the full constants 2304 and 2496. The [direct attempt](../work/fourth-ursell-derivative-attempt.md) proves M4 for all repeated observation patterns using GKS, so \(R_+\) can be nonzero only for four distinct observations. For them, with the standard unnormalized connected two-current weight N, the exact required derivative bracket is \(\partial_{J_e}N-2G_eN\), or its sum with weights \(2w_xw_y\). The denominator is the square of the vacuum-current partition function. Increase of N alone is not enough.
+
+The offered general monotonicity source was audited before adoption. The [CJN source audit](../msg/source-cumulant-thermal-decomposition-review.md), [query reconstruction](../msg/cjn-ursell-source-note.md), and [independent review](../msg/cjn-proposition2-independent-review.md) confirm a counterexample to the written auxiliary Proposition 2(43). The same counterexample was subsequently found in the already public Borgnia–Chung–Shapiro 2026 Appendix A, which receives priority credit. The constrained sum is +1 where a nonpositive sign is claimed; the unconstrained sum on that graph is -2 and has the correct sign. This does not refute the main monotonicity theorem. It blocks adopting its supplied induction without a repair or another proof. The exact finite certificate was replayed once, and no more scan of this example is needed.
+
+The [low-dimensional observation](../work/low-dimensional-allocation-observation.md) provides a different exact interface. For \(A>0\), set \(v=us/\sqrt A\), \(T=\sum_i u_iv_iq_i\), and observe a normalized bit with
+\[
+P(Y=y\mid q)=\frac{1+y\tanh(T/3)}2.
+\]
+Writing \(b=E[d\tanh(T/3)]\), the result is
+\[
+b\ge\frac29\sqrt A,\qquad m_Y=1,\qquad
+\|\operatorname{Law}_f(Y)-\operatorname{Law}_g(Y)\|_{\rm TV}=b.
+\]
+The exact residual is \(\operatorname{Cov}(f,g\mid Y=y)=b^2-\delta\). Its required nonpositive sign is unproved. The manuscript constructs two conditionally independent center bits after a positive-probability finite checkerboard pin in the actual critical cubic allocation. Logistic and Poisson likelihoods then fail the posterior lattice condition on this face. This rules out the generic preservation argument, but does not prove nonassociation of the unpinned posterior or failure of the special source covariance. A revealed single-coordinate alternative does preserve FKG, with gain \(\lambda^2\sum_i\pi_i s_i^2\); the natural allocation strengths give \(\lambda^2 A/\sum_i u_i^2\), retaining the trace cost.
+
+All of the new physical tensor and channel conclusions cover the actual critical law at each fixed finite observation window and each fixed nonnegative summable source. None establishes the positive-time uniform even bound, a nonvanishing actual spatial ratio, or the full scaling-limit target.
+
+## Earlier quantitative obstruction
+
+The non-Gaussianity bridge still needs a positive macroscopic deficit in the original smooth-source critical model. The common even variance in δ=E(d²)−Var(m) is not paid by the available absolute information ceiling.
+
+The [current-cluster comparison](../work/current-cluster-comparison.md) makes a relevant missing weight explicit. If A is collision probability for two independent original source-plus-vacuum clusters, then the inherited component decomposition gives a nonnegative correction A−δ. Exact conditional coloring kernels give
+
+2(δ+Var(m))=B_col−J_col,  J_col≥0,
+
+with a same-color likelihood-weighted collision B_col. Replacing that weight by unweighted collision is an additional estimate. The complete induced-path family proves Var(m)/(A−δ) tends to infinity at every fixed positive finite coupling. That family has δ and A tending to one half and Var(m) tending to zero; it does not disprove a comparison with δ or A.
+
+The seventh batch resolves the direct complete-FK refinement question. With \(\widehat r=C^{-1}\sum_Dq_DW_D^2\) and \(H=C^{-2}\sum_DW_D^4\), the [fourth-geometry theorem](../work/fk-fourth-geometry.md) proves
+\[
+\delta=E\widehat r^2-\operatorname{Var}\rho
+=EH-\frac32\operatorname{Var}\rho,\qquad
+\operatorname{Var}(\rho\mid q)=\operatorname{Var}(\widehat r\mid q).
+\]
+The positive FK cluster mass has an original-source interpretation, but its lower bound alone does not pay the variance subtraction. The exact sector identity is
+\[
+D_{\rm sect}(q)=2E(H\mid q)-3\operatorname{Var}(\rho\mid q)\ge0,
+\qquad ED_{\rm sect}=2\delta+3\operatorname{Var}m.
+\]
+The complete actual conditional FK kernel at full allocation is identified with the product free color-domain kernel by an averaged finite boundary approximation. The almost-everywhere statement and fixed-source limit order are part of the proof.
+
+The [edge-response theorem](../work/fk-edge-response.md) gives the actual conditional density \(U/C_q=\rho/m\) and, after every legal fixed-allocation contraction/deletion prefix,
+\[
+b_e-a_e=\frac{p_e}{2C_h}\operatorname{Cov}_h(M^2,s_us_v)\ge0.
+\]
+This response has a bounded conditional source-information cost. Its physical cross response is nevertheless exactly zero after complete allocation, since a queried edge affects only one color's forced-source predictor. Revealing only geometry first has source-deficit expression \(-\operatorname{Var}(E(\rho\mid\mathscr A))\). The common kernel/reveal-order results were independently obtained in both manuscripts and count once.
+
+The [quotient-color theorem](../work/fk-quotient-color-law.md) gives the reverse conditional finite law
+\[
+\nu_\Omega(s)\ \propto\
+\exp\!\left[-\sum_{D<D'}K_{DD'}s_Ds_{D'}\right],
+\qquad
+K_{DD'}=\sum_{e:D\leftrightarrow D'}J_e.
+\]
+These antiferromagnetic couplings are the original \(J\), and their quotient may be frustrated. In the actual critical state the proved assertion is a finite-block conditional specification, without a selected free or unique quotient state. The original source density depends only on geometry, so it leaves colors given geometry unchanged.
+
+The [CMR sufficiency theorem](../work/cmr-source-sufficiency.md) credits the classical blue/red representation and appends its red kernel to the same current-source output. Its complete hidden-mark likelihood remains \(\rho(\Omega)\), with exactly the same entropy and moment bounds. The marked sign is independent of the full uncolored red/blue geometry. No grey-component finiteness, independent infinite grey orientations or reverse current containment is used.
+
+## Retained boundary and stopping decision
+
+* The [abstract product construction](../work/soft-source-information-boundary.md) satisfies the generic monotonicity and likelihood-moment constraints with deficit tending to zero and even variance staying positive. It is not an actual Ising source. It rules out those generic axioms as a sufficient proof.
+* The [physical path calibration](../work/physical-even-mode-calibration.md) and [tree proof](../work/query-even-mode.md) show that a universal Var(f)/δ comparison, if true on all finite graphs, requires a constant at least (32√2−33)/3. The [threshold appendix](../work/tree-threshold-appendix.md) closes the proposed divergence at the regular binary moment threshold, including joint depth/coupling limits and the regular branching comparison. Do not repeat that scan without a new mechanism.
+* The [energy tree](../work/energy-bridge.md) and [complete odd-cut loop](../work/odd-cut-energy.md) show that conditioning the original physical thermal energy can retain negative insertion layers. The odd-cut construction keeps the one-source/three-source partition. These are finite induced cubic graphs, not the full homogeneous critical lattice or its macroscopic collar.
+* The [endpoint branch](../work/endpoint-bridge.md) improves the retained source-response power from R^−8 to R^−6 and its inherited final response from R^−27 to R^−23. A lacunary spectral construction proves that the listed axial inputs do not force the desired relative decrement. A new spatial or reflection input is needed.
+* The [attempt record](../msg/global-transfer-attempt.md) preserves finite-graph probes and their exact scope. No broad sweep is currently justified. Existing exact checks, rational certificates and independent proof reviews are retained; their PASS labels do not replace checking the assumptions of any proposed reuse.
+
+## Source and review boundary
+
+The coupling ancestry is credited to the primary current/Edwards–Sokal literature in the manuscripts. The [literature note](../msg/source-variance-literature-note.md) is a limited source audit, not an absence theorem. The [peer-scope audit](../msg/current-completion-peer-scope.md) records that Ising 3.3.3 already supplied broader FE/ID qualitative current-record and summable-mixture completion. The independent reconstruction here carries no priority claim for that qualitative completion and uses no unreviewed peer theorem silently.
+
+The sixth-batch strengthening was developed by the endpoint contributor, with root development of the conditional edge-information part. Its FI1–FI12 proof was reviewed in full by the nonparticipant query contributor. The [separate review](../msg/fk-source-information-sharpening-review.md) freezes the mathematical text and final canonical hash. The reviewer of the earlier weaker FK theorem is not counted as an independent reviewer of the strengthening developed afterward.
+
+## Active continuation
+
+The active mathematical checkpoint is B18. Its three author freezes, three complete nonparticipant reviews, complete source archives, development/failure records and exact synthesis revisions are preserved. The [B18 navigation record](../input/batch18-navigation-integration.json) preserves all five prior navigation bodies and the precise current changes. The original ENTRY, problem, frozen-start README, predecessor and all older mathematical files remain unchanged.
+
+The actual preceding B17 commit is 21277f0b6d197d5035ccc7b6703dc06f89cfd48e, with its [publication receipt](../msg/publication-batch17.json) and [Forum readback](../msg/forum-publication-batch17.json) copied byte for byte. B18 began at actual main 21ef5526a928359cec59b66170d99004c56966b8, after 28 further commits. All 360 published own-unit leaves matched the 363-file local baseline, including preservation of three unpublished cache files. The comparison's 300 changed-path list was capped; full root/research and own-unit tree identities establish the actual boundary. Publication must use a newly refreshed actual parent, retain all concurrent subtrees and unselected local work, and verify every selected body at the resulting commit.
+
+### Historical B15 active-continuation record
+
+The mathematical checkpoint is B15, with five complete frozen main/review pairs. Its [integration revision](../input/batch15-integration-revision.json) preserves the original report drafts and corrections distinguishing absolute decay from fractional capture and distinguishing the repeated test site from the hard-observation site. The original FI body and one-paragraph source/scope amendment remain separately bound.
+
+B14's [actual receipt](../msg/publication-batch14.json) and [exact Forum body](../msg/forum-update-batch14.md) are retained. Before B15 work, the 234-file baseline was verified. The initial actual main 96ba7624f113684ccb593facf70e3261f019304d contained twelve additional peer commits and 428 changed non-tree paths, with no own-unit or root-guide conflict. [The full remote intake](../input/batch15-remote-intake.json) records the untruncated comparison. Publication must use a newly read actual parent and the immutable B15 selected content, preserving every unselected local file and remote parent entry.
+
+### Retained publication and earlier continuation record
+
+Owner requested continued research after the sixth checkpoint and again during subsequent development. The seventh-batch fourth geometry, quotient-color law, legal edge response and CMR sufficiency are published at 52fb9880fe2dca935f3ecab9d35b721b64af177e. Their complete reviews and inherited proof boundaries remain unchanged.
+
+The eighth batch is published at ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2. It freezes binary weak observation, Gaussian filtering, uniform directional Laplace bounds, the original Gaussian-source geometry, and both exact output-cancellation calibrations. Its complete nonparticipant reviews and mathematical freezes remain unchanged.
+
+The ninth batch is published at 3a3508a4335e81173eb42b3517cce6b2e4fddad2. It completes the connected hierarchy, repeated-index appendix, thermal decomposition and TD20 extension, bounded logistic observation, and the exact direct derivative attempt. Each has a complete nonparticipant review. The classical Sylvester proof intake has its own independent primary-proof review; its reviewer is disclosed as a thermal codeveloper and is not counted again as the thermal reviewer. The CJN obstruction is independently checked and credited as a prior public result. Its discovery agreement, source review and exact enumeration are not counted as separate new results.
+
+The tenth batch is published at 334fed705beb3628b100d100db9cda712b7ce2ee. It adds the four separately reviewed quantitative results retained above. The source and trace obstructions have their actual finite-model scope, while its original-ball theorem and compatibility apply directly to the critical Gaussian source. The [tenth intake](../msg/batch10-direction-and-intake.md) records its source refresh and review roles. Its twenty published files and all unselected local work were verified, as recorded in the [receipt](../msg/publication-batch10.json).
+
+The eleventh batch is published at 2fb25beaf5786d42a502d798d1b724bf7f97befc. Its 27 selected blobs, three original instructions and preserved unselected local files were verified against the final remote tree; all 18 intervening peer commits were retained. The [complete receipt](../msg/publication-batch11.json) includes both unsuccessful expected-parent attempts and the successful fresh-parent recovery. Its seven proofs and older mathematical files remain frozen. A [consolidated Forum update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6070257651) already reported the fixed ninth-batch results.
+
+The twelfth batch is published at 009526ef8b64a2f777a3fdf6db9b485290c2c8dd. Its 29 selected blobs, 19 canonical evidence files, three original instructions and all unselected local work were verified; the [complete receipt](../msg/publication-batch12.json) retains the exact parent and checks. One [consolidated Forum update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6072873797) was read back exactly, with its [body retained](../msg/forum-update-batch12.md). Before B13 writes, that snapshot passed again and the 178-file local baseline was fixed. The initial B13 remote read retained 16 further peer commits and 520 changed peer paths, established with complete untruncated trees after the compare cap; no own-unit conflict was found. B13 was subsequently published at 21b35719a4f99dc453e73a9f04e88e6cba3affb5, with its full receipt and exact Forum body retained below.
+
+No overlap-only uniform actual positive-time even-mode bound for the original cubic source, scale-uniform Taylor remainder there, or nonvanishing actual spatial ratio is presently accepted. The complete PS theorem remains valid, but credited SOC plus LR exhaust the specified direct/local additive certificate domain. CM supplies an actual connected source-active calibration beyond those old costs; it does not supply the missing cubic estimate. The current tasks are a positive ordinary Binder probability or bubble-sized boundary response on the same actual reflected domain, a genuinely multisite or beyond-PS source posterior estimate, and the coupled source-compensated cycle residual. General initial M4, global diagonal geometry, old forest-cover obstructions and the exact TP energy insertion retain their proved scopes. Do not restart completed reductions or sign scans without new evidence.
+
+B13's [complete publication receipt](../msg/publication-batch13.json) verifies 32 selected contents, 23 canonical evidence files, all unselected local work and original instructions, including its expected-parent recovery. Its [Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6073892108) was read back exactly and has an [archived body](../msg/forum-update-batch13.md). Before B14 writes, its full 205-file local snapshot passed. The initial B14 remote tree retained 13 further peer commits and 275 changed peer paths with no own conflict; its [full intake](../input/batch14-remote-intake.json) preserves the untruncated comparison. B14 was subsequently published at 0c683707cc4ddedc252f4b73759ff85fe62d47ea; its complete receipt is retained in this checkpoint. Its four mathematical proof/review pairs remain unchanged.
+
+The [bounded peer intake](../input/batch07-peer-frontier.json) fixes four read-only manuscripts at commit 78f6b73a64659dce9db4ea8d816ecd09305727e4. Their remaining gaps are retained, and they are not new proof premises. The [weak-observation literature intake](../msg/weak-observation-literature-intake.md) distinguishes verified primary theorem scope from unavailable full text. The [new bounded intake](../msg/batch09-literature-and-forum-intake.md) records the additional primary sources and the single new Forum reply read after the earlier [unit update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544). Any new Forum communication must follow a fixed publication and another relevant remote-state refresh; continuation does not depend on a response.
+
+Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-15.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.

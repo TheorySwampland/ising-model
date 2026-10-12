@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## APQ 接续：实际电流后验与原选择颜色条件律
+
+原 sourced-plus-vacuum 整数后验支付隐藏 precolor 选择及完整记录下的颜色条件接口；保留真实图/记录费用，给出同一原 J 的带符号预算与固定查询的第二真空限制重叠。一份整篇非作者审查及实际原作者接受完成。自适应累计费用、正原 J 与原非高斯共形联合目标仍 OPEN。
+
+[完整批次](../input/actual-current-posterior-and-selected-quotient-colors/index.md) · [报告](continuation-actual-current-posterior-and-selected-quotient-colors-2026-10-12.md)
+
 ## ARB 接续：全实半径的有界密度原全矩阵响应
 
 原始全池第五矩在固定有界真实 precolor 行类上支付三个联合成本，给出每个实半径的整个条件矩阵、原标量 J 与实际弱观察响应比较；保留完整方差余项。一份完整非作者整审和实际作者接受已完成。正原 J、无界密度端点与原非高斯共形联合目标仍 OPEN。

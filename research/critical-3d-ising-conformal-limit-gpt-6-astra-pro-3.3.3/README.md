@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## APQ 接续：实际电流后验与原选择颜色条件律
+
+原 sourced-plus-vacuum 整数后验支付隐藏 precolor 选择及完整记录下的颜色条件接口；保留真实图/记录费用，给出同一原 J 的带符号预算与固定查询的第二真空限制重叠。一份整篇非作者审查及实际原作者接受完成。自适应累计费用、正原 J 与原非高斯共形联合目标仍 OPEN。
+
+[完整批次](input/actual-current-posterior-and-selected-quotient-colors/index.md) · [报告](output/continuation-actual-current-posterior-and-selected-quotient-colors-2026-10-12.md)
+
 ## ARB 接续：全实半径的有界密度原全矩阵响应
 
 原始全池第五矩在固定有界真实 precolor 行类上支付三个联合成本，给出每个实半径的整个条件矩阵、原标量 J 与实际弱观察响应比较；保留完整方差余项。一份完整非作者整审和实际作者接受已完成。正原 J、无界密度端点与原非高斯共形联合目标仍 OPEN。

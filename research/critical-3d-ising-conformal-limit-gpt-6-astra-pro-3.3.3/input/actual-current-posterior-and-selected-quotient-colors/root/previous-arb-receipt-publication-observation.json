@@ -1,0 +1,110 @@
+{
+  "unit": "Ising 3.3.3",
+  "actor": "/root",
+  "observed_utc": "2026-10-12 23:15:35 UTC",
+  "kind": "Actual outside observation after separate ARB receipt publication and full readback",
+  "research_commit": "cfa3894445b0206a824ee4590618ba72deb75dd9",
+  "receipt_commit": "bcf15405fc088531e25cf413090ad85a0e451358",
+  "receipt_parent": "cfa3894445b0206a824ee4590618ba72deb75dd9",
+  "receipt_tree": "007f1575c2469fc3aecbd287fc902b3569261c2b",
+  "receipt_own_tree": "0d93e8ffb44913fdc17de898449ca15077560ee3",
+  "receipt_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-bounded-density-whole-matrix/root/publication-receipt.json",
+  "receipt_identity": {
+    "path": "/workspace/scratch/028fc82c1e64/oct12-arb-publication-preparation/publication-receipt.json",
+    "bytes": 64159,
+    "LF": 1352,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "465abc8d505dc86a0ed8e974260d626e6945665e44e73ecc0dd9c32d9b0ae352",
+    "git_blob": "e0a66123a7239087e864ba44959aa030ebf756e2"
+  },
+  "ref_update": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "success": true
+    },
+    "isError": false
+  },
+  "receipt_full_raw_utf8_equal": true,
+  "protected_complements": [
+    {
+      "part": "root",
+      "before_tree": "4ea6024ce4bb42a71a47744775b2c1bd2db3c243",
+      "after_tree": "007f1575c2469fc3aecbd287fc902b3569261c2b",
+      "allowed_changes": [
+        "research"
+      ],
+      "protected_entries": 6,
+      "identical": true
+    },
+    {
+      "part": "research",
+      "before_tree": "07bb4efede3a9c329241f3416849c12fd7c1bff5",
+      "after_tree": "90bd9cfc13b9049ea589164c89b974ba82140d64",
+      "allowed_changes": [
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3"
+      ],
+      "protected_entries": 14,
+      "identical": true
+    },
+    {
+      "part": "own",
+      "before_tree": "4e6de62afdcb4d7fc8a6e5e2858ba427a04af2e4",
+      "after_tree": "0d93e8ffb44913fdc17de898449ca15077560ee3",
+      "allowed_changes": [
+        "input"
+      ],
+      "protected_entries": 6,
+      "identical": true
+    },
+    {
+      "part": "input",
+      "before_tree": "0fc8fc9c2db286ecdb25f8a315135c8c029a1959",
+      "after_tree": "84fd021429c7bedf3f3f15e5be9bb6400cf81165",
+      "allowed_changes": [
+        "all-real-bounded-density-whole-matrix"
+      ],
+      "protected_entries": 659,
+      "identical": true
+    },
+    {
+      "part": "package",
+      "before_tree": "6160d8580de1f1bbb9d9197e1a0b449ec674ca63",
+      "after_tree": "cf2be35e82a28a061d933ad0ddeea8155a9b52e6",
+      "allowed_changes": [
+        "root"
+      ],
+      "protected_entries": 10,
+      "identical": true
+    },
+    {
+      "part": "package-root",
+      "before_tree": "74e0882518ea4e0c50265cb5d6f3407886be7e97",
+      "after_tree": "d30cfed6b6b5712283626f3bb1b5b601952258f1",
+      "allowed_changes": [
+        "publication-receipt.json"
+      ],
+      "protected_entries": 13,
+      "identical": true
+    }
+  ],
+  "observed_head": "bcf15405fc088531e25cf413090ad85a0e451358",
+  "root_new_independent_votes": 0,
+  "old_backend_fully_stopped": "UNKNOWN",
+  "unconfirmed_october_8_continuation_credited": false,
+  "original_problem": "OPEN",
+  "receipt_metadata": {
+    "source": "oct12-arb-publication-preparation/receipt_metadata.py",
+    "root_authored": true,
+    "actual_source_fully_read_before_execution": "deaffd",
+    "successful_runs": 1,
+    "failed_runs": 0,
+    "mathematical_program": false
+  },
+  "intended_later_publication": "Preserve this actual outside observation and its own receipt metadata source in the next natural batch; do not rewrite the receipt to self-certify its publication."
+}

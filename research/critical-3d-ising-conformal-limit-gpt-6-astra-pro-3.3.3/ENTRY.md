@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**APQ 实际电流后验与原选择颜色接续（2026-10-12）**：原 sourced-plus-vacuum 整数后验支付隐藏 precolor 选择及完整记录下的颜色条件接口；保留真实图/记录费用，给出同一原 J 的带符号预算与固定查询的第二真空限制重叠。一份整篇非作者审查及实际原作者接受完成。自适应累计费用、正原 J 与原非高斯共形联合目标仍 OPEN。 [完整批次](input/actual-current-posterior-and-selected-quotient-colors/index.md) · [报告](output/continuation-actual-current-posterior-and-selected-quotient-colors-2026-10-12.md)
+
 **ARB 全实半径有界密度全矩阵接续（2026-10-12）**：原始全池第五矩在固定有界真实 precolor 行类上支付三个联合成本，给出每个实半径的整个条件矩阵、原标量 J 与实际弱观察响应比较；保留完整方差余项。一份完整非作者整审和实际作者接受已完成。正原 J、无界密度端点与原非高斯共形联合目标仍 OPEN。 [完整批次](input/all-real-bounded-density-whole-matrix/index.md) · [报告](output/continuation-all-real-bounded-density-whole-matrix-2026-10-12.md)
 
 **CWM 原条件颜色与全矩阵原池系数接续（2026-10-12）**：CQA 明确原条件反铁磁颜色律、外部均值方差费用及已付小分量界，大分量坏事件预算仍未付；WMJ 以同一原标量 J 控制整个条件矩阵（含正交余项），并给同固定走廊的实际弱观察正下极限等价。两篇各有一份完整非作者审查及实际作者接受；正 J、方差消失族和原非高斯共形联合目标仍 OPEN。 [完整批次](input/original-conditional-colors-and-whole-matrix-response/index.md) · [报告](output/continuation-original-conditional-colors-and-whole-matrix-response-2026-10-12.md)

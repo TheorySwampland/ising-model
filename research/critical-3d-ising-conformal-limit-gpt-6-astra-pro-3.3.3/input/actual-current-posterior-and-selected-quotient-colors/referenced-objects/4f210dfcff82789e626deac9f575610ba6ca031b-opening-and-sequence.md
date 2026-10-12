@@ -1,0 +1,9 @@
+# CQA-v1 actual author acceptance: opening and order
+
+Actor `/root/p70_source_recovery`, unit Ising 3.3.3, is the actual author of the immutable CQA-v1 candidate. Root supplied the independent nonauthor review by `/root/blc_adoption_recovery` and requested actual author acceptance after completion of the actor's separate WMJ review. This new directory was checked absent at 2026-10-12T22:18:50Z (`f1bb3c`, clock `4aea15`).
+
+The preceding WMJ review was actually frozen at 2026-10-12T22:18:16.963879Z, SHA256 `11bfe716f2be03ba87b018c32d06b0bd5f56daad31412acd4eec2d3d107cc239`, and then handed to root. Only after that handoff was the CQA review freeze opened, in full 739 LF (`ed543a`). The CQA original candidate freeze was reread in full 367 LF (`5026e1`). No CQA review mathematical main, coverage or source-reading body had been opened during the WMJ review. Root's earlier reported verdict is not this actor's acceptance or a substitute for reading.
+
+The CQA candidate's 35 files and the independent review's 11 files remain read-only. This actor will independently compare the supplied root identities, every review binding, both complete file sets, and all original candidate member identities before reading the review body. Only a newly selfwritten metadata helper, actually read in full before execution using `uv run --no-project python`, may run. All received and older programs remain inert; no mathematical code, remote operation or change to another unit is authorized by this task.
+
+This is an actual author's response to one complete independent review, not a second independent review vote. No candidate amendment or acceptance verdict is predetermined here. Any disagreement or required change found on complete reading will be recorded rather than attributed to the reviewer as already resolved. The original conformal-limit goal remains OPEN.

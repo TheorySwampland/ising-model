@@ -1,0 +1,52 @@
+{
+  "root_packets": [
+    {
+      "directory": "oct12-actual-posterior-root-intake",
+      "role": "Actual root APQ reception, no new proof or independent votes",
+      "resident_members": [
+        "opening.md",
+        "receive_candidate_and_preparation.py",
+        "direct-candidate-and-old-preparation-reception.json",
+        "receive_review.py",
+        "direct-review-reception.json",
+        "actual-reading-and-role.md",
+        "receive_acceptance.py",
+        "direct-author-acceptance-reception.json",
+        "actual-author-acceptance-received.md",
+        "final-readback.md"
+      ],
+      "source_freezes": [
+        {
+          "path": "oct12-post-wmj-original-response-floor/candidate-freeze.json",
+          "expected_sha256": "5e7126ae43a33fd69f821c2e804b7a0827823e92087ef9848c881e48b9d2e076",
+          "purpose": "Unchanged actual complete APQ candidate"
+        },
+        {
+          "path": "oct12-posterior-old-source-preparation/preparation-freeze.json",
+          "expected_sha256": "430e8d92a58c3c9e9f0fd251afa2006a68d858907468ff5e4e132e37f75041a2",
+          "purpose": "Pure old-source preparation frozen before whole review"
+        },
+        {
+          "path": "oct12-actual-posterior-complete-review/review-freeze.json",
+          "expected_sha256": "7e4a1936fabc1423bdb04eda8693aadd44bc9efc090a539c78060228117132e9",
+          "purpose": "One actual complete nonauthor review"
+        },
+        {
+          "path": "oct12-actual-posterior-author-acceptance/author-acceptance-freeze.json",
+          "expected_sha256": "29ed30e30d2ba9480a27877748f01fdaf81090a22c244ca0ddac8fcb689f9bd5",
+          "purpose": "Actual writing-author acceptance received afterward"
+        }
+      ]
+    },
+    {
+      "directory": "oct12-forum-whole-matrix-exchange",
+      "role": "One authorized exchange about completed CWM/ARB; no new proof or votes",
+      "resident_members": [
+        "comment.md",
+        "publication-observation.json",
+        "later-status-observation.json"
+      ],
+      "source_freezes": []
+    }
+  ]
+}
