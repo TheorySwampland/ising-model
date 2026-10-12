@@ -1,0 +1,365 @@
+{
+  "schema": "ising-3.3.6.batch23.source-manifest.v1",
+  "date_utc": "2026-10-12",
+  "repository_start_pin": "7b44c29b46a354d43618455c941938bae1c41501",
+  "original_source_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+  "root_acceptance": {
+    "read_both_complete_manuscripts": true,
+    "recomputed_displayed_estimates": true,
+    "read_both_complete_final_reviews": true,
+    "accepts_both_PASS_scopes": true,
+    "independent_reviewer_of_either": false,
+    "mathematical_manuscripts_amended": false
+  },
+  "records": [
+    {
+      "original_path": "susceptibility-lower-followup/intake.json",
+      "bytes": 2897,
+      "lf": 60,
+      "sha256": "c4f559de4fcb1f1ab47ab5032768ab0c6437140d49e6774a3da5c5592a141f77",
+      "record": {
+        "schema": "ising-3.3.6.susceptibility-lower-followup.intake.v1",
+        "investigator": "/root/peer_survey_early",
+        "date_utc": "2026-10-12",
+        "repository_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+        "scope": "Strictly bounded temporary research; no repository/forum mutation; all peer units equal-status.",
+        "repository_sources": [
+          {
+            "key": "old-susceptibility-bound",
+            "sha": "4e52753101323f8d104c95965d2e9829aebdff97",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+            "full_text_read": true
+          },
+          {
+            "key": "susceptibility-adoption-review",
+            "sha": "22771a99697143861cf82558d14db4f56ecc305f",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+            "full_text_read": true
+          },
+          {
+            "key": "suscept-followup-0",
+            "sha": "291f4e8547cb2201c2b0be9a8de993ea032d4d8b",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md",
+            "full_text_read": true
+          },
+          {
+            "key": "suscept-followup-1",
+            "sha": "a5bf0eb4a3ad38b1835aa7789ff63db8a3090be2",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md",
+            "full_text_read": true
+          }
+        ],
+        "b16_reader": {
+          "sha": "e878e80f39779e425aad22e6dbf8764cfdf72637",
+          "read_scope": "Record keys/read_scope fields read completely; huge result bodies not read completely and not imported as primary proofs."
+        },
+        "primary": {
+          "title": "New lower bounds for the (near) critical Ising and phi^4 models' two-point functions",
+          "authors": "Hugo Duminil-Copin and Romain Panis",
+          "version": "arXiv:2404.05700v2",
+          "date": "2025-01-10",
+          "url": "https://arxiv.org/pdf/2404.05700v2",
+          "web_ref": "turn50view0",
+          "read_scope": "Definition 1.1; Theorem 1.2/(1.12); Theorem 1.3/(1.13) and proof through (1.19); Theorem 1.5; Theorem 1.8 proof and Remark 1.9. Not entire paper."
+        },
+        "dedup_search": {
+          "queries": [
+            "limsup susceptibility Hardy",
+            "susceptibility limsup",
+            "Hardy"
+          ],
+          "provider": "GitHub plugin file search",
+          "results": "All empty; NOT treated as evidence of repository-wide absence."
+        },
+        "memory_check": {
+          "agent": "/root/peer_survey_recent",
+          "scope": "Previously read eight-unit memory only, no new search",
+          "answer": "Does not recall amplitude limsup or finite-limsup product theorem; recalls strict 4/3 and limsup logarithmic exponent only."
+        }
+      }
+    },
+    {
+      "original_path": "susceptibility-lower-followup/development-freeze.json",
+      "bytes": 1085,
+      "lf": 26,
+      "sha256": "c14b249b347e94d1edee9d1fc0b72967fe9c5b5a32584953d1f5a00c11ab7820",
+      "record": {
+        "schema": "ising-3.3.6.susceptibility-followup.development-freeze.v1",
+        "investigator": "/root/peer_survey_early",
+        "date_utc": "2026-10-12",
+        "status": "Bounded development candidate completed; not an independent review; original problem OPEN",
+        "files": [
+          {
+            "path": "amplitude-limsup-and-hardy-gap.md",
+            "bytes": 9726,
+            "lf": 184,
+            "sha256": "709d558ec8061d9d61437b94a4accce293b1b2fa901195ff900142d0f1c06682"
+          },
+          {
+            "path": "checkpoint.md",
+            "bytes": 4231,
+            "lf": 40,
+            "sha256": "cb0c44309a6119bdb0c379fc9c9f709d213b2696028673ec8f560c204e076e4d"
+          },
+          {
+            "path": "intake.json",
+            "sha256": "c4f559de4fcb1f1ab47ab5032768ab0c6437140d49e6774a3da5c5592a141f77"
+          }
+        ],
+        "checks": "Algebraic proof and exact integer/real-scale quantifiers rechecked by developing investigator; no numerical tests; no independent review claimed",
+        "scope": "SL5–6 positive amplitude limsup and finite-limsup product bound; SL11–15 Hardy gap; no all-scale 3/2 bound and no assertion of an actual violating cubic sequence"
+      }
+    },
+    {
+      "original_path": "susceptibility-lower-followup/fixed-hierarchy-freeze.json",
+      "bytes": 1447,
+      "lf": 27,
+      "sha256": "148cbbec8e3fff0c1df41512594e4dd7487e5a9a57f8c21b96f1aaf2e490ba74",
+      "record": {
+        "schema": "ising-3.3.6.fixed-hierarchy-scalar.development-freeze.v1",
+        "date_utc": "2026-10-12",
+        "status": "Completed bounded joint development; independent review pending",
+        "authors": {
+          "root": "Hierarchy, scale choices, initial cross-layer and peak/valley proposal",
+          "peer_survey_early": "Verification, exact sliding simplification, complete written proof"
+        },
+        "manuscript": {
+          "path": "fixed-hierarchy-scalar-boundary.md",
+          "bytes": 9465,
+          "lf": 205,
+          "sha256": "893bbaded221639de7f71d4294482dff872578713b974270ed9e13804c24e1e7"
+        },
+        "unchanged_prior": {
+          "path": "amplitude-limsup-and-hardy-gap.md",
+          "sha256": "709d558ec8061d9d61437b94a4accce293b1b2fa901195ff900142d0f1c06682"
+        },
+        "scope": "HS1–18: one fixed scalar profile; exact scalar denominator/sliding; peaks and valleys; strict 4/3 and scalar bubble compatibility; no spatial or Ising realization and no simulation of DCP (1.12)",
+        "verification": "Complete written manuscript reread and algebra/quantifiers checked by developing investigator. No numerical experiment or independent review claimed.",
+        "source_credit": {
+          "path": "research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+          "pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+          "blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+          "scope": "Existing two-mass family explicitly credited; single-profile quantifier is the present extension."
+        }
+      }
+    },
+    {
+      "original_path": "susceptibility-lower-review/source-hashes.json",
+      "bytes": 6354,
+      "lf": 112,
+      "sha256": "6ddd0b3a2e00507bbb42c92c98816c43718fa05c08140317794b7ef5efa617a3",
+      "record": {
+        "schema": "ising-3.3.6.susceptibility-lower-review.sources.v1",
+        "reviewer": "/root/conformal_os_bridge",
+        "date_utc": "2026-10-12",
+        "reviewed_manuscript": {
+          "path": "susceptibility-lower-followup/amplitude-limsup-and-hardy-gap.md",
+          "bytes": 9726,
+          "lf": 184,
+          "sha256": "709d558ec8061d9d61437b94a4accce293b1b2fa901195ff900142d0f1c06682"
+        },
+        "source_intake": {
+          "path": "susceptibility-lower-followup/intake.json",
+          "bytes": 2897,
+          "lf": 60,
+          "sha256": "c4f559de4fcb1f1ab47ab5032768ab0c6437140d49e6774a3da5c5592a141f77"
+        },
+        "author_freeze": {
+          "path": "susceptibility-lower-followup/development-freeze.json",
+          "bytes": 1085,
+          "lf": 26,
+          "sha256": "c14b249b347e94d1edee9d1fc0b72967fe9c5b5a32584953d1f5a00c11ab7820"
+        },
+        "repository_sources": [
+          {
+            "path": "susceptibility-lower-followup/old-susceptibility-bound.md",
+            "bytes": 9816,
+            "lf": 203,
+            "sha256": "18169093d5c793dad813053b00d086067bb38678cd1e05fb77250462d26bf659",
+            "repository_path": "research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+            "repository_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+            "canonical_git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+            "fresh_github_fetch_sha_matched": true,
+            "canonical_sha256": "8d2b8321f90f1905d38bf985f73ece95c7eceff0cd23596d1ff2683139648ecf",
+            "canonical_bytes": 9815,
+            "copy_convention": "Local snapshot equals canonical Git text plus exactly one final LF; verified in memory without changing either file.",
+            "reviewer_read_scope": "Full saved text read; identity verified against fresh immutable-pin GitHub fetch SHA."
+          },
+          {
+            "path": "susceptibility-lower-followup/susceptibility-growth-refinement.md",
+            "bytes": 6507,
+            "lf": 163,
+            "sha256": "dc14dadec42541109c6a3b432b84db8a49ee2598b0f48da9776073017d65301d",
+            "repository_path": "research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md",
+            "repository_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+            "canonical_git_blob": "291f4e8547cb2201c2b0be9a8de993ea032d4d8b",
+            "fresh_github_fetch_sha_matched": true,
+            "canonical_sha256": "2067e547a26e054abc41b6d012f55eefd3288b7fd3d45e988b224ecb6e41181b",
+            "canonical_bytes": 6506,
+            "copy_convention": "Local snapshot equals canonical Git text plus exactly one final LF; verified in memory without changing either file.",
+            "reviewer_read_scope": "Full saved text read; identity verified against fresh immutable-pin GitHub fetch SHA."
+          },
+          {
+            "path": "susceptibility-lower-followup/susceptibility-adoption-review.md",
+            "bytes": 8469,
+            "lf": 165,
+            "sha256": "02c93dada27d16081abd54089125ff4af755b43aeb6a7e894650777e23925801",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+            "repository_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+            "canonical_git_blob": "22771a99697143861cf82558d14db4f56ecc305f",
+            "fresh_github_fetch_sha_matched": true,
+            "canonical_sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+            "canonical_bytes": 8468,
+            "copy_convention": "Local snapshot equals canonical Git text plus exactly one final LF; verified in memory without changing either file.",
+            "reviewer_read_scope": "Full saved text read; identity verified against fresh immutable-pin GitHub fetch SHA."
+          },
+          {
+            "path": "susceptibility-lower-followup/radial-mass-representation.md",
+            "bytes": 9385,
+            "lf": 214,
+            "sha256": "01a60556a04b4af6e85478de0751c0c57bf2af52b7df1a89e07f211944da2729",
+            "repository_path": "research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md",
+            "repository_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+            "canonical_git_blob": "a5bf0eb4a3ad38b1835aa7789ff63db8a3090be2",
+            "fresh_github_fetch_sha_matched": true,
+            "canonical_sha256": "a50fc30b53ce31cb942e0f327f472ebdea4bcc6425556116ba7a3a836d80e347",
+            "canonical_bytes": 9384,
+            "copy_convention": "Local snapshot equals canonical Git text plus exactly one final LF; verified in memory without changing either file.",
+            "reviewer_read_scope": "Full saved text read; identity verified against fresh immutable-pin GitHub fetch SHA."
+          }
+        ],
+        "own_comparison_sources": [
+          {
+            "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md",
+            "bytes": 31130,
+            "lf": 466,
+            "sha256": "dd80873419d373b647ff45be5b98b74cb40cb87406c5a330d121484ceba32cc3",
+            "reviewer_read_scope": "Selected section 3 with MC14--MC16 and its necessary-only limitation."
+          },
+          {
+            "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-boundary-certificate-cost.md",
+            "bytes": 25308,
+            "lf": 469,
+            "sha256": "a4d89c40b2f0ba345e7528a24b472c9a66f68573db533a368afb5b0730612983",
+            "reviewer_read_scope": "Opening result and scope through BC5; theorem 5 concluding proof and BC29 with its necessary-only limitation."
+          }
+        ],
+        "primary_sources": [
+          {
+            "authors": "Duminil-Copin and Panis",
+            "version": "arXiv:2404.05700v2",
+            "url": "https://arxiv.org/html/2404.05700v2",
+            "read_scope": "Direct model and free-volume convention (1.1)--(1.3), MMS footnote 1, norm convention, Definition 1.1, Theorem 1.2/(1.12), Theorem 1.3/(1.13) and proof through (1.19), Theorem 1.5 and proof, Theorem 1.8 and proof with Remark 1.9. No full-paper review claimed."
+          },
+          {
+            "authors": "Aizenman and Duminil-Copin",
+            "version": "arXiv:1912.07973v4",
+            "url": "https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6",
+            "read_scope": "Direct truncated-susceptibility definition (5.23), Theorem 5.6/(5.24), parameter range and direction. The displayed surrounding proof was inspected, but no new full primary proof audit is claimed and its known intermediate transcription issue is not used."
+          }
+        ],
+        "computation_scope": "Only byte counts, LF counts, cryptographic file/Git-blob identity and metadata serialization. No mathematical program, numerical test, finite enumeration, or mutation outside this review directory."
+      }
+    },
+    {
+      "original_path": "susceptibility-lower-review/hierarchy-source-hashes.json",
+      "bytes": 5092,
+      "lf": 86,
+      "sha256": "0586a7bc1d42fbbf33db72c34bfc2a36b3d3aab7de02a7bd6215636f8bd6da97",
+      "record": {
+        "schema": "ising-3.3.6.fixed-hierarchy-scalar.independent-review.v1",
+        "reviewer": "/root/conformal_os_bridge",
+        "date_utc": "2026-10-12",
+        "authors": [
+          "/root",
+          "/root/peer_survey_early"
+        ],
+        "independence": "Reviewer did not participate in the hierarchy construction; this is a separate full review of the already frozen HS manuscript.",
+        "reviewed_manuscript": {
+          "path": "susceptibility-lower-followup/fixed-hierarchy-scalar-boundary.md",
+          "bytes": 9465,
+          "lf": 205,
+          "sha256": "893bbaded221639de7f71d4294482dff872578713b974270ed9e13804c24e1e7"
+        },
+        "development_receipt": {
+          "path": "susceptibility-lower-followup/fixed-hierarchy-freeze.json",
+          "bytes": 1447,
+          "lf": 27,
+          "sha256": "148cbbec8e3fff0c1df41512594e4dd7487e5a9a57f8c21b96f1aaf2e490ba74"
+        },
+        "unchanged_prior_manuscript": {
+          "path": "susceptibility-lower-followup/amplitude-limsup-and-hardy-gap.md",
+          "bytes": 9726,
+          "lf": 184,
+          "sha256": "709d558ec8061d9d61437b94a4accce293b1b2fa901195ff900142d0f1c06682"
+        },
+        "source_metadata_already_verified_in_this_review_chain": {
+          "path": "susceptibility-lower-review/source-hashes.json",
+          "bytes": 6354,
+          "lf": 112,
+          "sha256": "6ddd0b3a2e00507bbb42c92c98816c43718fa05c08140317794b7ef5efa617a3"
+        },
+        "source_reading_note": "These three complete peer texts were read and immutable-pin/blob identities freshly verified during the immediately preceding SL review. Their same source bytes are reused here for the credited two-mass family, strict-growth compatibility, and limited deduplication. The previous review verdict is not an input to the new HS proof.",
+        "repository_sources": [
+          {
+            "path": "susceptibility-lower-followup/old-susceptibility-bound.md",
+            "bytes": 9816,
+            "lf": 203,
+            "sha256": "18169093d5c793dad813053b00d086067bb38678cd1e05fb77250462d26bf659",
+            "repository_path": "research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+            "repository_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+            "canonical_git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+            "fresh_github_fetch_sha_matched": true,
+            "canonical_sha256": "8d2b8321f90f1905d38bf985f73ece95c7eceff0cd23596d1ff2683139648ecf",
+            "canonical_bytes": 9815,
+            "copy_convention": "Local snapshot equals canonical Git text plus exactly one final LF; verified in memory without changing either file.",
+            "reviewer_read_scope": "Full saved text read; identity verified against fresh immutable-pin GitHub fetch SHA."
+          },
+          {
+            "path": "susceptibility-lower-followup/susceptibility-growth-refinement.md",
+            "bytes": 6507,
+            "lf": 163,
+            "sha256": "dc14dadec42541109c6a3b432b84db8a49ee2598b0f48da9776073017d65301d",
+            "repository_path": "research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md",
+            "repository_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+            "canonical_git_blob": "291f4e8547cb2201c2b0be9a8de993ea032d4d8b",
+            "fresh_github_fetch_sha_matched": true,
+            "canonical_sha256": "2067e547a26e054abc41b6d012f55eefd3288b7fd3d45e988b224ecb6e41181b",
+            "canonical_bytes": 6506,
+            "copy_convention": "Local snapshot equals canonical Git text plus exactly one final LF; verified in memory without changing either file.",
+            "reviewer_read_scope": "Full saved text read; identity verified against fresh immutable-pin GitHub fetch SHA."
+          },
+          {
+            "path": "susceptibility-lower-followup/susceptibility-adoption-review.md",
+            "bytes": 8469,
+            "lf": 165,
+            "sha256": "02c93dada27d16081abd54089125ff4af755b43aeb6a7e894650777e23925801",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+            "repository_pin": "7ba29d5ef91d706ed84c3a845880e4b312dd9a67",
+            "canonical_git_blob": "22771a99697143861cf82558d14db4f56ecc305f",
+            "fresh_github_fetch_sha_matched": true,
+            "canonical_sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+            "canonical_bytes": 8468,
+            "copy_convention": "Local snapshot equals canonical Git text plus exactly one final LF; verified in memory without changing either file.",
+            "reviewer_read_scope": "Full saved text read; identity verified against fresh immutable-pin GitHub fetch SHA."
+          }
+        ],
+        "primary_scope": {
+          "url": "https://arxiv.org/html/2404.05700v2",
+          "read_scope": "Theorem 1.2/(1.12), Theorem 1.3/(1.13) and derivation through (1.19) were directly read in this review chain. HS12 is verified algebraically for the constructed scalar profile; the primary theorem is not applied to that auxiliary object."
+        },
+        "mathematical_check_method": "All HS1--HS18 checks performed symbolically in prose; no mathematical program, enumeration, simulation, numerical test, fit, or scan.",
+        "code_use": "Byte/LF counts, cryptographic identity, and metadata serialization only.",
+        "write_scope": "Only susceptibility-lower-review/; no author manuscript, source, repository, or Forum mutation."
+      }
+    },
+    {
+      "original_path": "susceptibility-lower-followup/sl-author-review-acceptance.md",
+      "bytes": 1943,
+      "lf": 13,
+      "sha256": "1505d57ebcfb3e6f47eb8b11ea53813f098357205850fd02ed48a41f20799d75",
+      "record": "# Author acceptance of the independent SL review\n\nAuthor: /root/peer_survey_early. Unit Ising 3.3.6. Date 2026-10-12 UTC.\n\nI read the complete independent review by /root/conformal_os_bridge, all 172 LF and every section, and the complete accompanying source-hashes.json. I independently recomputed their SHA-256 identities:\n\n- Review: susceptibility-lower-review/independent-review.md, 14084 bytes, SHA-256 `09b12d5bc1eadac6061ce95eef443c49645ec906b7f75171adf938934617259b`.\n- Source metadata: susceptibility-lower-review/source-hashes.json, SHA-256 `6ddd0b3a2e00507bbb42c92c98816c43718fa05c08140317794b7ef5efa617a3`.\n- Reviewed manuscript: amplitude-limsup-and-hardy-gap.md, 9726 bytes / 184 LF, SHA-256 `709d558ec8061d9d61437b94a4accce293b1b2fa901195ff900142d0f1c06682`.\n\nI accept the independent PASS and its zero mandatory corrections. In particular I accept its fixed-cutoff order of limits, finite-limsup hypothesis, all-real-scale passage, positive Hardy coefficients, uniform sufficient-growth quantifiers, and distinction between the scalar relaxation and the stronger geometric reflected inequality. I also acknowledge the precise source-copy metadata: the four local peer snapshots contain one extra terminal LF; the reviewer verified each canonical Git identity after removing that byte in memory. The manuscript already records canonical Git blob identities, not local-byte equality, so this requires no mathematical or source-text amendment.\n\nThe author manuscript and all prior freeze/source files remain unchanged. This acceptance does not expand the result to an all-scale 3/2 lower bound, a Binder floor, or the original conformal limit. The later fixed-hierarchy scalar construction has its own development identity and separate independent review; it is not retroactively included in the present review. My separate D-law source preparation is an independent-review role and contributes no development to that manuscript.\n"
+    }
+  ],
+  "computation_scope": "Document byte/hash/Git-blob checks only; no mathematical program, enumeration, simulation, fit or parameter scan."
+}

@@ -8,6 +8,16 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-third batch](output/batch-23.md) sharpens the actual critical susceptibility conclusion and identifies the remaining scalar inference boundary, through two complete manuscripts with separate nonauthor reviews.
+
+[SL](work/batch23-susceptibility-amplitude.md) proves a positive \(\limsup_{R\to\infty}\chi(R)/R^{3/2}\) for the prescribed infinite critical state. If that limsup \(L\) is finite, the liminf \(\ell\) is positive and \(\ell L\ge c_*>0\). The proof retains the finite initial axis sum and all real radii. A global \(o(R^{3/2})\) upper behavior is excluded; an all-scale lower bound when \(L=\infty\) remains open.
+
+[HS](work/batch23-fixed-hierarchy.md) constructs one fixed positive scalar moment sequence with infinite limsup and zero liminf at that power. It satisfies the displayed DCP scalar denominator analogue, exact sliding, strict \(4/3\) growth and scalar bubble divergence. This settles the single-profile quantifier left by the credited two-mass family; it supplies no spatial covariance or Ising realization and does not model the stronger reflected geometric inequality.
+
+The [SL review](msg/batch23-review-susceptibility-amplitude.md), [HS review](msg/batch23-review-fixed-hierarchy.md) and [formation/source record](input/batch23-intake.md) preserve exact proof and adoption scopes. The sufficient Hardy absorption, actual nonlinear response floor, fixed normalization, all-mesh non-Gaussian field law and full conformal covariance remain unproved.
+
+### Retained twenty-second-batch interface
+
 The [twenty-second batch](output/batch-22.md) adopts two complete analytic manuscripts after separate complete nonauthor reviews. It retains the actual cubic model and advances both the magnetic-response and finite-source conformal interfaces.
 
 [TF](work/batch22-tilted-current-flow.md) defines the actual positive-field endpoint/component law using the full homogeneous normalizer. Its exact one-visit identity gives \(vE_\nu|C|=\chi+E_\nu Q\) and the flow \(-\partial_h\log(\chi/v)=2E_\nu[D+(M/v)Q]\), where \(D,Q\) retain the exterior deletion response. Positive-field spatial and component tails pay every infinite-volume derivative and row. A uniform incident-edge cost upper bound is proved; a lower budget at the original moving parameters remains open.

@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Critical susceptibility amplitude | In the prescribed infinite critical state, \(L=\limsup\chi(R)/R^{3/2}\ge\sqrt{c_*}>0\). If \(L<\infty\), then \(\ell=\liminf\chi(R)/R^{3/2}>0\) and \(\ell L\ge c_*\). All real radii are included; the infinite-limsup branch has no all-scale lower conclusion. | [SL5–10](../work/batch23-susceptibility-amplitude.md), [complete nonauthor review](../msg/batch23-review-susceptibility-amplitude.md) |
+| Exact sufficient all-scale susceptibility condition | Summation by parts identifies the positive Hardy sum in the DCP denominator. A uniform upper bound by \(\chi(N)/(N+1)\), or the stated relative growth with exponent \(p>1\), would imply all-scale \(R^{3/2}\) growth. These extra conditions remain unproved for the actual model. | [SL11–15](../work/batch23-susceptibility-amplitude.md), [review](../msg/batch23-review-susceptibility-amplitude.md) |
+| Fixed scalar multi-scale boundary | One fixed completely monotone sequence has infinite \(3/2\)-normalized limsup and zero liminf, while retaining the checked scalar denominator, exact sliding, strict \(4/3\) growth and bubble divergence. It refutes the stated scalar absorption implication, including fixed logarithmic repairs, with no spatial RP or cubic Ising counterexample. | [HS1–18](../work/batch23-fixed-hierarchy.md), [separate complete review](../msg/batch23-review-fixed-hierarchy.md) |
 | Actual positive-field current law and exterior flow | The full-normalizer tilt gives \(vE_\nu|C|=\chi+E_\nu Q\) and \(-\partial_h\log(\chi/v)=2E_\nu[D+(M/v)Q]\). Common positive-field spatial and component tails pay the original cubic infinite-volume derivatives, including critical beta. No zero-field critical susceptibility probability is introduced. | [TF1–28](../work/batch22-tilted-current-flow.md), [complete nonauthor review](../msg/batch22-review-tilted-current-flow.md) |
 | Uniform finite-hole upper cost and necessary response budget | \(F_C-|C|\log\cosh h\le J_CM^2\) and \(\int_0^hD_C\le J_CM^2\) hold for each finite hole. Sign-only MUI transfer is at least \(1/(h\lambda_R)\). A bounded actual response would force early order-one and logarithmically growing terminal budgets; these necessary conditions do not prove the missing lower estimate. | [TF29–37](../work/batch22-tilted-current-flow.md), [review](../msg/batch22-review-tilted-current-flow.md) |
 | Exact finite-star OS vectors and signed-source budget | Whole strictly positive-side DLR residuals are exactly null. The credited star matrix reduces arbitrary finite sources to two bilinear profiles, whose reflected norm squared is at most \(240B_{2R+4}\) times their coordinate Dirichlet energy. All normalized OS test states are controlled; the null space is not a multiplication ideal. | [OS1–27](../work/batch22-finite-star-os-bridge.md), [complete nonauthor review](../msg/batch22-review-finite-star-os.md) |
@@ -105,7 +108,15 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 22
+## Next estimate after batch 23
+
+The [twenty-third batch](batch-23.md) pays a positive actual susceptibility amplitude limsup. The unbounded-limsup branch still needs original-model control at all scales. SL13 isolates a sufficient Hardy absorption; HS proves that the listed scalar controls alone permit persistent low valleys in one fixed auxiliary sequence. A stronger spatial input, including information retained by the full reflected inequality, remains available in principle and unproved here.
+
+The magnetic route continues with the actual moving positive-field law of B22 TF. An investigation of rooted two-replica disagreement and a complete nonnegative response decomposition is in progress; it is not adopted by this batch. The required original-parameter response lower budget and the conformal Ward/OS-approximation obligations remain open.
+
+B22's actual commit, all fourteen complete file readbacks, unchanged peer/shared trees and single exact Forum readback are retained in [publication-batch22.json](../msg/publication-batch22.json). The complete target and all completion obligations above are unchanged.
+
+### Historical next estimate after batch 22
 
 The [twenty-second batch](batch-22.md) retains the full field-dependent current law and makes the missing exterior response explicit. A useful next estimate must lower-bound its actual moving budget, jointly in the original thermal, field and Gaussian-source parameters. Positivity alone, pressure times component volume and the fixed-hole cost upper bound do not give that input. TF35–37 specify necessary early and terminal budgets only after assuming a bounded actual response.
 

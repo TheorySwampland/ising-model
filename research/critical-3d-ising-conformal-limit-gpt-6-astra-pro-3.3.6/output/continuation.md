@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-second mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-third mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,18 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-third batch](batch-23.md) adopts the complete SL and HS manuscript/review pairs. It continues verified B22 without changing any earlier proof.
+
+* [SL](../work/batch23-susceptibility-amplitude.md), SL1–10: for the exact critical infinite-state spatial susceptibility, \(L=\limsup\chi(R)/R^{3/2}\ge\sqrt{c_*}>0\). If \(L<\infty\), \(\ell=\liminf\chi(R)/R^{3/2}>0\) and \(\ell L\ge c_*\). Fix the eventual upper constant and finite cutoff before the radius limit; only then approach \(L\). This pays real radii and excludes a global little-o upper behavior, without closing the \(L=\infty\) case.
+* SL11–15: the DCP axis denominator is exactly comparable to \(\chi(N)/(N+1)+\sum_{k<N}\chi(k)/(k+1)^2\). Uniform Hardy absorption, or the stated all-relative-scale upper control with \(p>1\), would prove an all-scale \(3/2\) lower bound. Both are unpaid in the original model. The known sliding inequality has a different direction.
+* [HS](../work/batch23-fixed-hierarchy.md), HS1–18: one fixed positive scalar sequence with \(w_j=2^{-3^j}\), \(L_j=w_j^{-4}\) has peak ratio at least \(cw_j^{-1}\) and valley ratio of order \(w_j^{1/2}\) at \(N_j=w_j^{-5}\). It preserves the listed scalar denominator, exact sliding, strict \(4/3\) growth and bubble divergence. No spatial covariance, reflection-positive field or original-model realization is supplied, and geometric DCP (1.12) is not simulated.
+
+The [SL review](../msg/batch23-review-susceptibility-amplitude.md) and [HS review](../msg/batch23-review-fixed-hierarchy.md) bind separate full mathematical examinations. The [intake](../input/batch23-intake.md) records original-unit attribution, direct primary scopes, exact hashes and formation roles. B22's [verified receipt](../msg/publication-batch22.json) includes its published Forum comment. No mathematical program or numerical experiment supports this batch.
+
+Next continue the actual positive-field disagreement-domain response investigation and seek a genuine moving-scale lower budget or stronger spatial estimate. The prospective conditional \(2\beta\) sector must be identified through the actual original-state boundary error; uniqueness at doubled coupling cannot be assumed. The finite-star conformal result still needs the actual virial/Ward object and its same-OS-norm approximation. Neither a scalar example nor a bounded finite-block projection settles those tasks.
+
+### Historical strongest interface after B22
 
 The [twenty-second batch](batch-22.md) continues published B21 and adopts two complete manuscript/review pairs. The original problem remains active and open.
 
