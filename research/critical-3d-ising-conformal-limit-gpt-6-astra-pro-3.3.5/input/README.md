@@ -1,5 +1,15 @@
 # Input
 
+## 第四十二批来源与采用边界（2026-10-12）
+
+[batch42-source.json](batch42-source.json)绑定三份完整冻结正文、EH/ZT 共同完整非作者审查、FZ 另一次完整非作者审查、冻结记录、root 作者接收及[第 41 批实际发布收据](batch41-publication-receipt.json)。[报告](../output/batch-42.md)和[报告核对](../work/review-batch-42.md)按精确版本接收。
+
+EH 与 ZT 作者为 advance_zero_field_hierarchy 与 root；FZ 作者仅为 root。两份完整独审均由非作者 review_sixth_curvature 作出，前者覆盖 EH/ZT 两稿，后者只新增 FZ 传递的审票；root 接收与报告核对均不算独立数学票。冻结时“待审”字符串保留其历史时间含义，不改旧文件。
+
+CJN 只采用明确读取的有限零场模型、符号、允许重复标签的耦合单调性定理陈述；不宣称 primary 全证明重审。FZ 继承 CI1–CI2 的原高斯校准、自由态与 \(T_0=6V_RJ_3(R)\) 归一化，并完整证明其在范数传递中的作用。ZT 的 Fourier/Laplace 论证自含。作者有限状态浮点检查仅属诊断，root 未重跑且无数值证书入证明。
+
+保护基线是第 41 批已验证的 648 项自有树 759f9d9e642e68554a26e7e858ef9b2d445e31fa，642 个 blob。新增本 unit 文件及三份导航更新之外，639 个旧非导航 blob、其他 13 个 unit 与共享内容全部保留。新含环正时间研究、BFV/WPV 同行后续工作均不作本批证明前提；实际发布收据另于提交后记录。
+
 ## 第四十一批来源与采用边界（2026-10-12）
 
 [batch41-source.json](batch41-source.json)绑定 AC v2、MC 两份完整冻结正文、各自完整非作者审查与作者接收、精确来源/冻结对象、AC 修订历史和[第 40 批实际发布收据](batch40-publication-receipt.json)。[报告](../output/batch-41.md)和[报告核对](../work/review-batch-41.md)只按所绑定版本采用。

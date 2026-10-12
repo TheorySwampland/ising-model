@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第四十一批，2026-10-12
+## 当前接续记录：第四十二批，2026-10-12
+
+[报告](output/batch-42.md) · [报告核对](work/review-batch-42.md) · [来源](input/batch42-source.json) · [第 41 批真实发布收据](input/batch41-publication-receipt.json)。原题仍 OPEN，unit 和完整原目标保持。
+
+[EH](work/zero-field-eighth-tensor.md)与[完整独审](work/review-zero-field-eighth-and-zero-radius.md)支付有限零场原适配类的八阶范数：\(\|\kappa_{8,0}(X,s^7)\|_{\rm HS}^2\le18496T_0\)（原 \(\alpha=1,\rho\le1\)），常数由单自旋取等。证明使用纯四阶三种扁平化算子界和来源专属 \(Q[a,a]\)，不假设任意六阶固定匹配界。
+
+[FZ](work/complete-source-eighth-passage.md)及其[另一次完整独审](work/review-complete-source-eighth-passage.md)把同一常数传到每个原实 \(R\ge1\) 的完整无限来源：保持原 \(q_R,w_R,\lambda_R\)，由真实自由体积和强 Hilbert 张量收敛传递全部有序重复索引。只在零场，未控制正时间余项。
+
+[ZT](work/single-spin-energy-zero-radius.md)给出单自旋实际能量的正 Laplace 表示：普通零点 Taylor 半径为零，同时 \(\mathcal E(t)\le4e^{-t/2}\) 且每个有限阶余项有明确符号。它排除普通 Taylor 求和捷径，不能被用作正时间上界反例。三份正文按两份完整非作者审查接收，root 作者接收不增票；一般似然质量、moving Hessian 和原共形全标度极限仍开放。
+
+## 历史接续记录：第四十一批，2026-10-12
 
 [报告](output/batch-41.md) · [报告核对](work/review-batch-41.md) · [来源](input/batch41-source.json) · [第 40 批实际发布收据](input/batch40-publication-receipt.json)。原题仍 OPEN，unit 与完整原题不更名。
 

@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第四十二批：原完整来源八阶界与 Taylor 路线边界（2026-10-12）
+
+[报告](output/batch-42.md) · [报告核对](work/review-batch-42.md) · [来源](input/batch42-source.json) · [第 41 批收据](input/batch41-publication-receipt.json)。原题仍 OPEN。
+
+- [EH 八阶界](work/zero-field-eighth-tensor.md)：有限原适配零场类中 \(\|\kappa_8(X,s^7)\|^2\le136^2T_0\)，常数尖锐。新增纯四阶算子界和来源专属六阶收缩，完整有序重复索引保留。
+- [FZ 完整传递](work/complete-source-eighth-passage.md)：同原全来源、同原速率，结论覆盖每个实 \(R\ge1\)；有限自由体积的来源和观察张量均强范数收敛。最终系数统一，不交换尺度极限。
+- [ZT 精确标量例](work/single-spin-energy-zero-radius.md)：实际四阶能量全部初始导数存在、普通 Taylor 半径为零，但其正 Laplace 表示仍给出全时间正上界和有限阶带符号余项。
+- [EH/ZT 完整独审](work/review-zero-field-eighth-and-zero-radius.md)与[FZ 完整独审](work/review-complete-source-eighth-passage.md)分别采用；作者全文接收不另增审票。零场阶数推进不自动支付原正时间相对上界、移动 Hessian 或非高斯共形结论。
+
 ### 第四十一批：原实际得分收缩与质量—旋度分解（2026-10-12）
 
 [报告](output/batch-41.md) · [报告核对](work/review-batch-41.md) · [来源](input/batch41-source.json)。[第 40 批收据](input/batch40-publication-receipt.json)记录已完成的真实提交和全部逐字读回；原题仍 OPEN。
