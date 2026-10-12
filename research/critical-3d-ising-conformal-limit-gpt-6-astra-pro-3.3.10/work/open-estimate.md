@@ -4884,3 +4884,81 @@ ORM 的全诱导域统一固定源近似仅用于实际物理协方差的截断�
 这是控制真实损失上界中的消失误差。正有限腔系数不推出正 retained Ising 响应；条件预算 \(\mathcal W_{w_R}(u_R)\) 仍未获得规模一致估计。native 振幅、Binder 正下界、固定纯幂与完整场极限均未支付。
 
 本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收完整审票及交接；形成、接收与整合不增加独审票。 见[第三十八批报告](../output/batch-38.md)、[完整独审](../msg/batch38-finite-cavity-first-order-review.md)、[来源账](../input/batch38-source.json)、[采用范围](../msg/review-batch38-scope.md)与[第 37 批发布回执](../output/publication-batch-37.json)。固定纯幂、全实网格场与全部 Schwartz 混合矩、非高斯、完整 OS/clustering 和 Möbius/SCT 原问题继续 OPEN。
+
+
+## 45. 第三十九批：几何概率已有逐阶导数，Ising 响应仍无同类结论
+
+### 45.1 真实有限窗口和统一低强度区间
+
+[PWS 主稿](poisson-window-smoothness.md)定义 \(q_L(u)\) 为原点不能在 \(Q_L\) 的空域中到达内部边界的概率，原点占据也计入失败。一个 Poisson atom 是一条完整双向轨迹，保留它对窗口的所有返回；不是把不同 excursion 当作独立轨迹。DRS 给出一个固定 \(b>0\) 和
+
+\[
+0\le q(u)-q_L(u)\le A e^{-aL^\eta}
+\quad(0\le u\le b,\ L\ge1),
+\qquad c_L=\operatorname{cap}_g(Q_L)\le A_0L.
+\tag{45.1}
+\]
+
+原点占据不属于差事件；差事件正是原点的有限空簇仍到达该内部边界。native u 对应标准 \(6u\)，区间和常数统一覆盖零点。
+
+### 45.2 无零点奇性的有限 Poisson 导数
+
+对总质量 c 的有限 atom 测度及 \([0,1]\) 值观测 F，令 \(a_n\) 为 n 个独立归一化 atoms 的 F 期望。atom law 与 u 无关，因此
+
+\[
+p(u)=e^{-cu}\sum_{n\ge0}a_n\frac{(cu)^n}{n!},\qquad
+p^{(k)}(u)=c^ke^{-cu}\sum_{n\ge0}(\Delta^ka)_n\frac{(cu)^n}{n!},
+\quad |p^{(k)}(u)|\le(2c)^k.
+\tag{45.2}
+\]
+
+有限窗级数及逐固定阶导数局部一致收敛；对非负实数 u 的界使用 Poisson 权重和为一，故零点也成立。对 \(q_L\) 有 \(|q_L^{(k)}|\le(BL)^k\)。这里没有对无限强度过程作形式求导。
+
+### 45.3 单侧差分、导数识别和所有整数窗口
+
+固定 \(k\ge1\)、\(0<b_0<b\)。有限光滑函数 f 的前向差分给
+
+\[
+\|f^{(k)}\|_{[0,b_0]}
+\le2^k\|f\|_{[0,b]}h^{-k}
+  +kh\|f^{(k+1)}\|_{[0,b]},
+\qquad kh\le b-b_0.
+\tag{45.3}
+\]
+
+将它用于 \(f=q_{2L}-q_L\)，取 \(h=L^{-1}e^{-aL^\eta/(k+1)}\)。式(45.1)和(45.2)使 kth 导数增量由
+\(C_kL^ke^{-aL^\eta/(k+1)}\) 控制，沿倍增尺度可和。于是每阶有限窗导数一致收敛。对有限窗的 FTC 等式取一致极限，逐阶识别为 q 的真实导数，并处理零点右导数与不同紧区间的相容性。
+
+从任意整数 L 开始对 \(2^jL\) 重复同一证明，吸收有限个小窗口，得到
+
+\[
+q\in C^\infty([0,b)),\qquad
+\sup_{0\le u\le b_0}|q_L^{(k)}(u)-q^{(k)}(u)|
+\le A_{k,b_0}e^{-a_{k,b_0}L^\eta}
+\tag{45.4}
+\]
+
+对每个固定 k 和所有整数 L 成立。证明没有假定高阶导数符号或窗口单调性；有序函数 \(q_L\uparrow q\) 的单调性不能传给其所有导数。
+
+### 45.4 有限 signed 系数与固定阶余项
+
+\(q_L^{(m)}(0)\) 精确等于有限 product trajectory measure 上的 m 次 add-one 差分积分。每个有限窗口都绝对可积，式(45.4)给出这些有限 signed 数值向 \(q^{(m)}(0)\) 的收敛与误差。没有把该极限改写成未证明可积的 \(\nu_g^{\otimes m}\) 无限空间积分。
+
+对固定 m，
+
+\[
+q(u)=\sum_{j=1}^m\frac{q^{(j)}(0)}{j!}u^j+\mathcal R_m(u),
+\qquad
+|\mathcal R_m(u)|\le
+\frac{u^{m+1}}{(m+1)!}
+\sup_{0\le t\le b_0}|q^{(m+1)}(t)|.
+\tag{45.5}
+\]
+
+有限多个系数可再换成有限窗系数，附加一个伸展指数窗口误差。代入 \(u=\alpha/R\) 得所有充分大实数 R 的固定阶展开；这只是标量函数代入，没有物理共同截断速率。减去解析占据项 \(1-e^{-u/\gamma}\) 后，有限空腔概率继承同样的结论。
+
+### 45.5 仍缺的宏观接口
+
+每个 q_L 整函数不使其无限窗口极限自动解析；本批没有控制阶数增长、复邻域或无限 Taylor 级数。这里的光滑性属于普通障碍的几何概率，也不证明 Ising 响应密度、条件预算导数或场的空间正则性。严格正的第一空腔系数和第38批比较是另外已记录的结果，本批的导数证明没有借用它们作为前提。
+
+本批唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1。两位形成作者均已实际全文接收完整审票与交接；审查者兼任文档编辑，文档与接收均不增加票数。 见[第三十九批报告](../output/batch-39.md)、[完整独审](../msg/batch39-poisson-window-smoothness-review.md)、[来源账](../input/batch39-source.json)、[采用范围](../msg/review-batch39-scope.md)与[第 38 批发布回执](../output/publication-batch-38.json)。条件 FK 预算、正宏观保留响应、native 方差幅度、Binder 缺口以及原固定纯幂全实网格的非高斯 OS/clustering/Möbius 极限继续 OPEN。

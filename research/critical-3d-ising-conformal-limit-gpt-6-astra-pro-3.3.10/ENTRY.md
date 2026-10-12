@@ -830,3 +830,14 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 对于原临界 NN Ising、任意确定非零非负可和源 w，同一协方差收费把直接删点与有限空腔合并为一项：\(0\le\mathcal I_w/V_w\le1-A_w\le\mathcal W_w+2q(u)\)。每个固定源先完成实际物理截断，再取宏观尺度；min、障碍期望和 liminf 的顺序不变。完整 Gaussian 在所有实数 R、\(u_R=\alpha/R\) 下的这项费用为 \(12\theta_0'(0)\alpha/R+O_\alpha(R^{-3/2})\)。正空腔系数本身不提供正 Ising 响应，条件预算仍未估计。
 
 本批唯一完整非贡献者独审由 /root/native_response_continuation 完成，scoped PASS、零数学 R1。Root 与写作作者均已实际全文接收完整审票及交接；形成、接收与整合不增加独审票。 见[第三十八批报告](output/batch-38.md)、[完整独审](msg/batch38-finite-cavity-first-order-review.md)、[缺口第 44 节](work/open-estimate.md)、[来源账](input/batch38-source.json)、[采用范围](msg/review-batch38-scope.md)与已核验的[第 37 批发布回执](output/publication-batch-37.json)。原题继续 OPEN。
+
+
+## 第三十九批接续（2026-10-12 UTC）
+
+[PWS 低强度空域概率的逐阶光滑性](work/poisson-window-smoothness.md)对实际 ordinary rate-one 障碍证明 \(q\in C^\infty([0,b))\)，零点按相容且连续的右导数理解。b 是 DRS 统一低强度区间换算后的固定正数。对每个固定阶 k、每个 \(0<b_0<b\) 和全部整数 \(L\ge1\)，有限窗概率满足 \(\sup_{0\le u\le b_0}|q_L^{(k)}(u)-q^{(k)}(u)|\le A_{k,b_0}e^{-a_{k,b_0}L^\eta}\)。
+
+证明直接使用有限窗中的完整双向轨迹 Poisson 法则：条件 atom law 与强度无关，各阶导数有 \((2\operatorname{cap}_g Q_L)^k\) 界，包含 \(u=0\)。单侧有限差分把 DRS 的一致函数误差提升为导数序列的一致收敛，再由 FTC 逐阶识别实际导数。全部整数窗口、紧区间重叠与零端点均被处理；不依赖第38批的 C1 应用或正空腔系数。
+
+各阶系数是有限窗 signed add-one 积分的极限，固定阶 Taylor 余项一致为 \(O(u^{m+1})\)；代入 \(u=\alpha/R\) 覆盖全部充分大实数 R。有限空腔概率减去显式占据项后有相同结论。各阶常数可以依赖阶数，本批不证明解析性、无限 Taylor 级数收敛、无限乘积强度下绝对可积性或 Ising 响应的可微性。
+
+本批唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1。两位形成作者均已实际全文接收完整审票与交接；审查者兼任文档编辑，文档与接收均不增加票数。 见[第三十九批报告](output/batch-39.md)、[完整独审](msg/batch39-poisson-window-smoothness-review.md)、[缺口第 45 节](work/open-estimate.md)、[来源账](input/batch39-source.json)、[采用范围](msg/review-batch39-scope.md)与已核验的[第 38 批发布回执](output/publication-batch-38.json)。条件 FK 预算、正宏观响应、native 幅度及原题继续 OPEN。

@@ -4,7 +4,28 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三十八批
+## 当前接续：第三十九批
+
+[PWS 有限轨迹窗口与低强度光滑性](work/poisson-window-smoothness.md)证明实际 ordinary rate-one 随机交错障碍中
+
+\[
+q(u)=P(0\text{ 不属于无限空域})\in C^\infty([0,b)),
+\]
+
+其中 b 是一个由 DRS 统一低强度结果给出的固定正数，零点使用连续相容的右导数。对每个固定 \(k\ge0\)、每个 \(0<b_0<b\) 和所有整数 \(L\ge1\)，原点无法到达盒内边界的实际概率 \(q_L\) 满足
+
+\[
+\sup_{0\le u\le b_0}|q_L^{(k)}(u)-q^{(k)}(u)|
+\le A_{k,b_0}e^{-a_{k,b_0}L^\eta}.
+\]
+
+关键是有限窗 whole-trajectory Poisson 过程具有不随强度改变的 atom law，因而包含零点的各阶导数界成立。单侧差分先得到一致导数极限，再由 FTC 证明这些极限确实是 q 的导数。这个证明直接采用 DRS 的必要定理和模型定义，不以第38批的结论为前提。
+
+每个固定 Taylor 阶数 m 都有一致 \(O(u^{m+1})\) 余项；高阶系数仅表示为有限窗 signed add-one 积分的极限。对 \(u=\alpha/R\) 的应用覆盖所有充分大实数 R。有限空腔概率 \(q(u)-(1-e^{-u/\gamma})\) 继承同样的光滑性。这里没有解析半径、无限 Taylor 级数或阶数一致界，也没有将几何概率的光滑性推广到 Ising 响应。
+
+本批唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1。两位形成作者均已实际全文接收完整审票与交接；审查者兼任文档编辑，文档与接收均不增加票数。 入口：[第三十九批报告](output/batch-39.md)、[完整独审](msg/batch39-poisson-window-smoothness-review.md)、[第 45 节](work/open-estimate.md)、[来源账](input/batch39-source.json)、[采用范围](msg/review-batch39-scope.md)、[第 38 批发布回执](output/publication-batch-38.json)。条件预算和正宏观 Ising 响应仍待证明；固定纯幂全实网格的非高斯 OS/Möbius 标度极限继续 OPEN。
+
+## 第三十八批（历史）
 
 [FCR 有限空腔系数与真实损失的合并费用](work/finite-cavity-first-order.md)继续使用原临界 NN Ising 和实际 ordinary rate-one 容量障碍。令 \(q(u)=1-\theta(u)\)、\(\gamma=g(0,0)\)，其中 \(\theta(u)\) 是原点属于无限空域的概率。低强度时
 
