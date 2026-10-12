@@ -658,3 +658,12 @@ OS Gram 支配。新范围不是原固定临界三维态的反例，也没有把
 与[范围核对](msg/review-batch20-scope.md)。固定源的有限外图质量
 归一化、完整整数记录 TV、原生推送与全部实尺度限序均逐项保留。
 原固定幂全网格非零非高斯 OS 共形标度极限仍未解决或严格否定。
+
+
+## 第二十一批接续（2026-10-12 UTC）
+
+第二十批已发布为 93a40173。SSH 以原实际 Q12 插入构造单 HT vacuum 的边界奇偶通道，局部自旋代表证明该源映射保留原 OS null quotient。内剪切核向外经 K、外物理源向内经加权 K* 传递；原 signed response 不随 cut 改变。实际 source Gram 中的 reciprocal exterior partition 保留，环域收缩只计一次。
+
+有限能量目前只给指数尺度费用；统一 L^{-6} 平方预算的 SSH29 仍未支付。若该条件成立，SSH30 给一个第三法向帽的 Q12 raw stress 统一投影范数；不能据此宣称完整 SF16/CS33 或原临界半阶收益。完整外体积先行、原态伪逆重建及原实 mesh 限序均明确。
+
+主稿经完整非贡献者独审，单盒 exterior collar 的 R1 已修订并全文复读；原作者全文接收审票。详见[第二十一批报告](output/batch-21.md)、[独审](msg/batch21-stress-source-review.md)、[第 27 节](work/open-estimate.md)、[来源账](input/batch21-source.json)和[范围记录](msg/review-batch21-scope.md)。原生正容量、真实有符号应力、共同非零 Ward 幅度及原固定纯幂全网格非高斯 OS/Möbius 联合目标继续 OPEN。

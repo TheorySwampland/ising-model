@@ -4,7 +4,20 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二十批
+## 当前接续：第二十一批
+
+[SSH 实际剪切源的环域传递](work/stress-source-halforder.md)在原临界自由态、单个第三法向帽的真实 Q12 上建立内核向外 K、原源向内 K* 的精确关系。局部自旋代表证明原 OS 零范数源严格映为零，故 reciprocal exterior partition 的源矩阵确实定义在原 OS quotient 上。
+
+\[
+\|P_V\theta Q_x\|_\theta^2\le\kappa_\beta^2
+\left(\prod_j\eta_{L_j,L_{j+1}}\right)^2\mathfrak c_{L_m}(V,x).
+\]
+
+同一环域的两端收缩只计一次。有限能量仅给指数增长的源范数费用；单帽足够条件 SSH29 的平方预算 L_m^{-6} 仍未证。固定局部数据先取原自由态外体积，再在所得原态形成 Gram 伪逆，最后取原 mesh 与 R 限序。没有把普通方差、Gaussian Gram 或其他 current 律替换为原 OS 源。
+
+完整非贡献者审查要求并关闭了单盒完整 exterior collar 的 R1 修订，作者已全文接收。接续入口：[第二十一批报告](output/batch-21.md)、[全文独审](msg/batch21-stress-source-review.md)、[缺口第 27 节](work/open-estimate.md)、[来源账](input/batch21-source.json)、[复核范围](msg/review-batch21-scope.md)。原始非高斯共形联合问题继续 OPEN。
+
+## 第二十批（历史）
 
 [NSR 原生空间响应](work/native-spatial-response.md)在正确原生奇边
 分量 S 上，给任意非负测试 g 的源一致比较

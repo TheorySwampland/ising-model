@@ -3109,3 +3109,58 @@ NA/NT 的数值 Binder 率明确是先例。新增范围为实际 S 的加权
 仍保留的实际 source/stress covector。任何条件量缩小，都须
 落实到原临界态、相同源和相同记录；不以状态标签、有限图
 类比或不相干 Gibbs 律取代这一步。原完整联合问题继续 OPEN。
+
+
+## 27. 第二十一批：原剪切字符与 reciprocal 源范数
+
+### 27.1 原态空间切割
+
+[SSH1–SSH30](stress-source-halforder.md)保留真实第三法向帽的 Q12、原中心化二次源和其原 OS Gram M。原边分为 E_L 与 E_L^out，边界自旋共享；每个 D_L 均要求 D_(L+1) 位于自由外盒内。单 vacuum HT 的边界律为 π_L(A)=Z_in(A)Z_out(A)/Z_0。完整 CF shear insertion 给有界内核 u_L；外物理源的 J_B,L=Z_out(A△B)/Z_out(A) 保留其原 G(B) 质量。
+
+切向两个反射的负号与坐标交换的正号给实际剪切字符 χ。原物理 pairing 是 E_π[u_L J_B,L]；对复原源取正确共轭。字符投影只作用于边界参数，不改变原 source family 或 Gram。
+
+### 27.2 原 OS quotient 的合法源映射
+
+SSH13 的局部自旋代表
+\[
+\mathcal R_{L,h}(\sigma)=
+\frac{\sum_Ah(A)Z_L^{\rm in}(A)\sigma_A}
+     {\prod_{e\in E_L}(1+\tau\sigma_e)}
+\]
+严格满足原自旋期望等于边界 pairing。完整端点在 source 的反射另一侧，原 RP 因而给 null descent。实际源矩阵和费用为
+\[
+(C_L^\chi)_{jk}=E_{\pi_L}[\overline{J_{j,L}^\chi}J_{k,L}^\chi],\qquad
+\mathfrak c_L=\|M^{+/2}C_L^\chi M^{+/2}\|_{\rm op}.
+\tag{27.1}
+\]
+该定义可处理冗余、零空间与小 Gram 特征值，且不依赖生成族。准确展开中保留 Z_in(A)/(Z_0 Z_out(A)) 及两个真实 signed source numerators。有限性并非临界统一范数界。
+
+### 27.3 环域补偿与所需衰减
+
+原 vacuum 联合律给 K 与其 π 加权伴随。物理源在较大内盒外时，
+\[
+u_{L'}=K_{L,L'}u_L,\qquad J_L^\chi=K_{L,L'}^*J_{L'}^\chi.
+\tag{27.2}
+\]
+记 χ 空间上的 K 范数为 η，则
+\[
+\|P_V\theta Q_x\|_\theta^2\le\kappa_\beta^2\mathfrak X_m,
+\quad\mathfrak X_m=\left(\prod_j\eta_{L_j,L_{j+1}}\right)^2\mathfrak c_{L_m},
+\quad\mathfrak c_{L_0}\le\mathfrak X_m.
+\tag{27.3}
+\]
+每个环域只贡献一次收缩；把 K 与 K* 的估计再相乘会重复计数。η=0 时响应为零，无除零。原有限能量只给 η≤1−exp(−O(L³)) 和 c_L≤exp(O(L³))，未获得需要的多项式上界。
+
+单帽的充分条件为 SSH29：对其所有原小 mesh、大固定 R、实际 retained source span 与所声称紧源族，统一有
+\[
+\sup_{x\ {
+m in\ cap}}\mathfrak X_m(V,x)\le C L_m^{-6},\qquad L_m\asymp R/a.
+\tag{27.4}
+\]
+于是局部投影 O(L_m^{-3}) 可支付帽内 O((R/a)^3) 个 raw 插入，得到 Q12 分量的统一范数；SF Gevrey amplitude 可和，保留 mode 数不另收费。(27.4) 仍未证明，也不是 SF16 的必要条件。
+
+### 27.4 限序与后续
+
+固定内盒、源和系数时，局部代表给 π_L 和 π_LJ_B,L 的原自由态极限，严格正分母由固定更大盒 minorization 保留。先取该外体积，再在无限原自旋态重证 null/range、形成有限 M 的伪逆，最后取原 a 和 R 限序。没有传递变秩伪逆或额外假设无限 HT tail-state 唯一性。
+
+完整[独审](../msg/batch21-stress-source-review.md)与作者接收覆盖全部 SSH1–30，单盒 collar 已按真实零分母反例修正。同行 MCC48 只按已核查的边/三角单割点图范围接收；后续并发主稿没有凭提交标题被采用。下一步需要直接改善 (27.3) 的真实 χ 扇区与源范数，或原生容量的实际随机几何。完整张量、其他帽、四个源导数、共同 Ward 幅度和原非高斯共形联合问题继续 OPEN。
