@@ -1,0 +1,77 @@
+{
+  "schema": "ising-3.3.6/nw-R1-single-span-author-revision/v2",
+  "formed_at_utc": "2026-10-12T20:26:36.461816+00:00",
+  "actor": "/root/noncollision_response_review",
+  "coauthor": "/root",
+  "reviewer": "/root/two_terminal_review",
+  "authorization": "Root directed a separate complete v2 after actual reception of the complete frozen v1 review; original author nineteen and reviewer v1 eight remain immutable.",
+  "author_v1_packet_reception_completed_at_utc": "2026-10-12T20:26:07+00:00",
+  "source_main": {
+    "path": "five-site-native-compensation-development/three-parameter-wheel-native-compensation.md",
+    "bytes": 23176,
+    "LF": 328,
+    "cr_count": 0,
+    "sha256": "7c98fa074428c41d4786524eabda269badaadafbc02a0d10cacfe3f0a77e5880",
+    "git_blob": "aa65abf277a4f2627a42be7dc39fcc2805cbbc74"
+  },
+  "revised_main": {
+    "path": "five-site-native-compensation-revision/three-parameter-wheel-native-compensation.md",
+    "bytes": 23297,
+    "LF": 328,
+    "cr_count": 0,
+    "sha256": "c418d41c2c8aeabb8c51efe0f4dcddf1c7d2113c119401a5925bf79f8dd6500f",
+    "git_blob": "fa72c096764df8a9d87b86460c0a457b95d4f9a5"
+  },
+  "required_item": "R1",
+  "review_report": {
+    "path": "five-site-wheel-compensation-review/independent-review-v1.md",
+    "sha256": "614d90a1944b8af24f8ec9819c5f8db0f31141cb2ee989badf1f84bd3fd005d8",
+    "LF": 393
+  },
+  "review_receipt": {
+    "path": "five-site-wheel-compensation-review/review-receipt-v1.json",
+    "sha256": "f42dd3a13a56b5af735e0ef7e464450d1b4c4a18b5fddfd87987a368376a9e4c",
+    "LF": 404
+  },
+  "change": {
+    "LF_1_based": 116,
+    "byte_start_0_based": 8255,
+    "old_utf8": "In particular, the four rows are not equally weighted.",
+    "new_utf8": "The displayed probabilities use the actual graph-determined weights, without an equal-weight assumption; at p=q=y=0, all four scaled weights are 4 and each probability is 1/4.",
+    "old_byte_length": 54,
+    "new_byte_length": 175,
+    "byte_length_delta": 121,
+    "changed_lines_1_based": [
+      116
+    ],
+    "contiguous_replacement_spans": 1,
+    "unchanged_prefix_bytes": 8255,
+    "unchanged_suffix_bytes": 14867,
+    "unchanged_prefix_sha256": "26943ba76937cda03766d36abf6dd60c7c2d131736a888979bc2fc05997a2aef",
+    "unchanged_suffix_sha256": "c223b9a063909c0e4740490512fe56ac5394cbf6d3c735d64c6f41b5b3922b8f"
+  },
+  "analytic_reason": "At finite allowed p=q=y=0, u=v=2 and Q=1, the displayed four scaled weights F,H,W_A,W_B are all 4, T is 16 and all four conditional probabilities are 1/4. The actual-weight formulas are correct; the previous universal non-equal-weight prose was not. The new text states the actual normalization and its all-zero endpoint.",
+  "verification": {
+    "exact_forward_replacement": true,
+    "exact_reverse_restores_all_v1_bytes": true,
+    "reverse_sha256": "7c98fa074428c41d4786524eabda269badaadafbc02a0d10cacfe3f0a77e5880",
+    "same_LF_count": true,
+    "same_CR_count": true,
+    "only_changed_LF": 116,
+    "no_other_byte_changes": true
+  },
+  "status": {
+    "v1_disposition": "REVISION REQUIRED",
+    "required_R1_total": 1,
+    "author_addressed_R1": 1,
+    "reviewer_verified_R1_after_v2": 0,
+    "v2_complete_review": "PENDING actual frozen v2 whole reading in the same TT continuation",
+    "optional_items": 0,
+    "mathematical_formula_or_proof_repairs": 0,
+    "accepted_v2_review_votes": 0,
+    "maximum_continuing_NW_nonauthor_vote": 1,
+    "author_votes": 0
+  },
+  "formation_boundary": "The old pre-freeze LF166 encoding correction remains exactly the already frozen v1 history; it is distinct from this required LF116 revision. All other v1 wording, including historical pending-status sentences, is retained literally. AW is separate development, not a v2 proof source.",
+  "execution": "Text/byte replacement and JSON/hash metadata only, uv run --no-project; no mathematical program or received helper."
+}

@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-fifth batch](output/batch-35.md) establishes the same-corridor whole-pool prediction bound, the actual weak-dose conditional matrix and a finite wheel compensation theorem with its nine-site planar-grid transfer. JP and WD each have one complete nonauthor PASS with no required changes. NW v2 has one continuing complete nonauthor PASS after one required prose correction; v1 retains its revision-required history. All writing-author and root receptions are complete. The original non-Gaussian conformal-limit problem remains **OPEN**.
+
+[JP1–22](work/batch35-joint-pool/fixed-corridor-whole-pool-prediction.md) pay the original entire-pool nonlinear prediction and bounded-test upper bounds for uncapped j<=xi on one fixed corridor, with exact visible-gate splittings and fixed-order tails. No positive response is supplied. [Complete review](msg/batch35-joint-pool/independent-review.md).
+
+[WD1–30](work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md) identify the actual hidden-selection conditional matrix, give uniform weak-dose errors and an original bounded quadratic sign test, and separate the old scalar coefficient from record variance and the orthogonal matrix remainder. A positive lower limit of the actual matrix mass remains the unresolved estimate. [Complete review](msg/batch35-whole-pool-weak-dose/independent-review.md).
+
+[NW1–28, v2](work/batch35-wheel-compensation/three-parameter-wheel-native-compensation.md) prove the exact three-parameter five-site compensation and strictness, then transfer it through genuine original degree-two marginals to the finite nine-vertex planar grid. The four-terminal center is retained; no exterior or infinite-volume conclusion is added. [Complete continuing review](msg/batch35-wheel-compensation/independent-review-v2.md).
+
+The [source map](input/batch35-source-map.md), [exact archive](input/batch35-source-bodies.json), [formation](input/batch35-review-and-formation.json), [bounded main intake](input/batch35-peer-intake/intake-report.md) and [B34 publication receipt](msg/publication-batch34.json) preserve all exact versions, actual source-reading depth, corrections and receptions. Continue toward a positive same-family matrix mass, all-real moment payment and compensation beyond the present finite family.
+
+### Retained thirty-fourth-batch interface
+
 The [thirty-fourth batch](output/batch-34.md) proves an original uncapped fixed-corridor response lower bound, a complete finite four-site native covariance compensation theorem, and the optimal one-block response ceiling for the same uncapped density class. CP/NG/UB each have one complete nonauthor stated-scope PASS and actual author reception. The original non-Gaussian conformal-limit problem remains **OPEN**.
 
 [CP1–16](work/batch34-corridor-response/corridor-scale-original-irm-response.md) retain the actual original parity-measurable density, pay an R-scale path block and its genuine padding, and give distinct coefficient, bounded-response and full-observer-energy lower certificates. They may vanish with scale. [Complete review](msg/batch34-corridor-response/independent-review.md).

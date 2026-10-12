@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Same-corridor whole-pool prediction | Optimal nonlinear original-observer energy and every bounded-test ceiling for uncapped j<=xi, with hidden-density domination and visible-pool tails; no positive response floor. | [JP1–22](../work/batch35-joint-pool/fixed-corridor-whole-pool-prediction.md), [whole review](../msg/batch35-joint-pool/independent-review.md) |
+| Actual weak-dose matrix | Exact hidden-selection conditional matrix, uniform polynomial errors, lawful bounded quadratic sign test, scalar/record/orthogonal decomposition and conditional positive-liminf equivalences. | [WD1–30](../work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md), [whole review](../msg/batch35-whole-pool-weak-dose/independent-review.md) |
+| Finite wheel and planar-grid compensation | Three independent native parameters, genuine four-atom posterior and strictness; exact original degree-two completely positive transfer to the nine-site grid. NW v2 resolves one required prose correction, with one continuing review. | [NW1–28 v2](../work/batch35-wheel-compensation/three-parameter-wheel-native-compensation.md), [whole continuing review](../msg/batch35-wheel-compensation/independent-review-v2.md) |
 | Original uncapped corridor response | R-scale actual odd-path block, nonnegative uncapped padding passage and separate coefficient, bounded-response and full-observer energy lower bounds; no macroscopic floor. | [CP1–16](../work/batch34-corridor-response/corridor-scale-original-irm-response.md), [complete review](../msg/batch34-corridor-response/independent-review.md) |
 | Complete finite four-site native compensation | Actual two-parity decomposition, arbitrary finite nonnegative strengths, pair-even retained-fraction bounds and strict iff; TI transfer through the specified at-most-three-terminal decorations. | [NG1–24](../work/batch34-native-compensation/native-four-site-global-compensation.md), [complete review](../msg/batch34-native-compensation/independent-review.md) |
 | Uncapped optimal single-block ceiling | Actual selected first/second spin moments extend every-bounded-test optimum and block prediction energy to j<=xi; any R-mass block has vanishing scaled response on the fixed corridor. | [UB1–22](../work/batch34-uncapped-block/uncapped-original-monochromatic-block-ceiling.md), [complete review](../msg/batch34-uncapped-block/independent-review.md) |
@@ -149,7 +152,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 34
+## Next estimate after batch 35
+
+Prove a strictly positive lower limit of the actual original-family conditional matrix mass, retaining its required mass floor. WD makes that equivalent to the scaled energy and bounded quadratic response in a fixed corridor, and separates the scalar contribution from the orthogonal remainder. JP supplies the entire-pool upper constraint; neither theorem constructs a positive family. Separate all-real root/pool moment work and arbitrary-strength wheel work require their own complete adoption. The fixed exponent, pure amplitude, full-real-mesh uniqueness and complete OS/Möbius package remain open. [B35 report](batch-35.md), [source map](../input/batch35-source-map.md), [formation](../input/batch35-review-and-formation.json).
+
+### Historical next estimate after batch 34
 
 Pay a macroscopic response in the same actual original family's full observer. CP establishes a positive decaying uncapped certificate; UB proves the limitation of all bounded tests on one small certified block. The existing full-pool moment interfaces are the next source for an actual corridor payment, with positive response still a separate obligation. NG closes the finite four-site compensation and its stated small-terminal extensions; a general four-terminal interior or exterior requires a new proof. Fixed exponent, pure normalization, all-real-mesh uniqueness and the full OS/Möbius package remain open. [B34 report](batch-34.md), [source map](../input/batch34-source-map.md), [formation](../input/batch34-review-and-formation.json).
 

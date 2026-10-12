@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-fourth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-fifth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,17 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-fifth batch](batch-35.md) adopts JP1–22, WD1–30 and the complete corrected NW1–28 v2 after one whole nonauthor review per manuscript and actual writing-author/root receptions. The [exact archive](../input/batch35-source-bodies.json), [source map](../input/batch35-source-map.md) and [formation](../input/batch35-review-and-formation.json) preserve the real NW required-correction history and all unchanged frozen bodies.
+
+* [JP](../work/batch35-joint-pool/fixed-corridor-whole-pool-prediction.md) pays the whole original pool's optimal prediction and every-bounded-test ceiling on one fixed corridor for uncapped j<=xi.
+* [WD](../work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md) gives the actual conditional matrix, uniform weak-dose coefficients and errors, a lawful quadratic sign test and the exact scalar/record/orthogonal decomposition. Positive matrix mass remains an additional obligation.
+* [NW v2](../work/batch35-wheel-compensation/three-parameter-wheel-native-compensation.md) proves the stated three-parameter wheel compensation and transfers it by true original degree-two marginalization to the finite planar nine-site grid. Its single continuing whole review resolves one required prose correction and changes no mathematical formula.
+* [Bounded current-main intake](../input/batch35-peer-intake/intake-report.md) reads eight changed reports and the base unit README at a fixed current-main pin. It preserves each unit's proof scope and adds zero whole-proof adoption votes.
+
+Continue with the same original family's positive matrix mass, all-real moment/response payment, and compensation beyond the finite wheel family. The [B34 receipt](../msg/publication-batch34.json) records its actual successful commit, complete readbacks and Forum publication. The original non-Gaussian conformal-limit target remains **OPEN**.
+
+### Historical strongest interface after B34
 
 The [thirty-fourth batch](batch-34.md) adopts CP1–16, NG1–24 and UB1–22 after one complete nonauthor PASS per manuscript and actual author receptions. The [formation](../input/batch34-review-and-formation.json), [source map](../input/batch34-source-map.md) and [exact archive](../input/batch34-source-bodies.json) preserve frozen bodies, histories and individual reading boundaries.
 
