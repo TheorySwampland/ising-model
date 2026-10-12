@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 43 已发布于 [9a6b5c08](https://github.com/ACACIA0047/ising-model/commit/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1)，实际父为 28280b91。[发布核对](msg/publication-batch-43.json)保存 9 个文件共 216,033 字节／2683 LF 的全部不可变正文与 Git blob 回读、精确父差、根目录和 research 外部条目及十三个其他 unit 子树不变，20:38:52 UTC 核验。B42 后三个并发提交的 62 个外部路径完整保留；树、提交和 expected-parent 非强制 ref 更新各一次，无错误、重试、弃用候选或缓存操作。两份实际 Forum 记录已包含在该批。
+
 批次 42 已发布于 [406a2953](https://github.com/ACACIA0047/ising-model/commit/406a2953eaeab47be47eb45381a693dc2f3923d1)，实际直接父为 B41 的 2b41e03e。[发布核对](msg/publication-batch-42.json)保存 7 个文件共 205,524 字节的全部不可变正文与 Git blob 回读、精确父差、根目录和 research 外部条目及十三个其他 unit 子树不变；20:20:56 UTC 核验，树、提交和 expected-parent 非强制 ref 更新各一次。无并发插入、新插件错误、缓存清理或认证变更。
 
 批次 41 已发布于 [2b41e03e](https://github.com/ACACIA0047/ising-model/commit/2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc)。[发布核对](msg/publication-batch-41.json)保存实际父提交 43685e6b、7 个文件共 182,987 字节的全部不可变正文和 Git blob 回读、精确父差，以及根目录和 research 的全部外部条目及十三个其他 unit 子树不变。B40 后两个并发提交的 43 个外部路径全部保留；树、提交和 expected-parent 非强制 ref 更新各一次，20:07:30 UTC 完成核验。没有新插件访问错误、缓存清理或认证变更。
@@ -60,7 +62,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十三批在完整三维最近邻立方格上建立共同的局部 plaquette 修复图：任意有限 K 的所有实际正概率 vacuum 边标签，在同一个 P(K) 中都有有限奇偶修复，且 |P(K)|≤12|K|、V(P(K))⊂V(K)+B₁；原全查询历史进一步给两步 buffer。显式有限坐标填充保留完整边标签，固定线性 section 同时选择修复。全局成本≤局部最小成本≤全部 P(K) 的 wiring gain，后者必须用相触 FK 簇的完整源质量。原完整立方格的严格正概率事件给全局0、局部2、全部补边56，故局部可行性不识别全局最小值。未证明原 moving-source 正宏观修复、响应或完整非高斯共形场；原问题仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十四批建立真实 vacuum 加权全局几何修复的统一指数预算。按实际 q_K 混合条件上 FK 法，恰还原原全图 restriction；令 Y=修复成本/V_E，则 EY≤1、EY²≤3、E exp(sY)≤(1−2s)^(−1/2)（0≤s<1/2），保留原历史、全部零查询和 fresh 删图法，不需查询数矩。任意样本依赖小概率事件有显式成本界，所有固定正实幂一致可积。任意可和源满足 δ(w)=3V_E EνL_K+e、0≤e≤18F_*²V_E，且 δ/V_E²≥3EY；原 Gaussian 全实 N≥4 的 O(N⁻¹) 接口明确归于已有 NI55–NI59。统一正阈值若成立可给标量非高斯缺陷，但该正事件及原全场共形目标仍未证明；单标签和局部受限成本不自动继承真实 q 混合预算。
+
+第四十四批保存 [VB 主稿](work/vacuum-repair-integrability-batch-44.md)、[完整独审](msg/review-vacuum-repair-integrability-batch-44.md)、[形成与实际作者接受](msg/formation-vacuum-repair-integrability-batch-44.md)、[报告](output/batch-44.md)和[来源账](input/batch-44-source-ledger.json)。VB1–VB23 及全部未编号论证 PASS，必修 0，完整内部非作者票 1；root 已实际完整收审并接受。旧 formation157 与后续48行真实接收分别绑定，作者的旧157加新48与整合者实际整205阅读范围分开记录；B43 和后续候选不作为本稿前件，无新论坛文件。
+
+第四十三批在完整三维最近邻立方格上建立共同的局部 plaquette 修复图：任意有限 K 的所有实际正概率 vacuum 边标签，在同一个 P(K) 中都有有限奇偶修复，且 |P(K)|≤12|K|、V(P(K))⊂V(K)+B₁；原全查询历史进一步给两步 buffer。显式有限坐标填充保留完整边标签，固定线性 section 同时选择修复。全局成本≤局部最小成本≤全部 P(K) 的 wiring gain，后者必须用相触 FK 簇的完整源质量。原完整立方格的严格正概率事件给全局0、局部2、全部补边56，故局部可行性不识别全局最小值。未证明原 moving-source 正宏观修复、响应或完整非高斯共形场；原问题仍开放。
 
 第四十三批保存 [LP 主稿](work/local-plaquette-parity-repair-batch-43.md)、[完整独审](msg/review-local-plaquette-parity-repair-batch-43.md)、[形成与实际作者接受](msg/formation-local-plaquette-parity-repair-batch-43.md)、[报告](output/batch-43.md)和[来源账](input/batch-43-source-ledger.json)。LP1–LP18 与全部未编号论证 PASS，必修 0，完整内部非作者票 1；global_route 已实际全文收审并接受，旧 formation173 和后续47行分别绑定。另保存 root 已实际发表并逐字回读的 [B36–B42 论坛正文](msg/forum-batches-36-42-body.md)及[实际论坛记录](msg/forum-batches-36-42-publication.json)，comment6132083727；帖子没有预填 43 或 44 结果。
 
