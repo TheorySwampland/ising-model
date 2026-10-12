@@ -1,0 +1,14 @@
+{
+  "actor": "/root",
+  "observed_utc_call": "2026-10-12 12:10:15 UTC",
+  "command": "uv run --no-project python oct11-root-continuation/pgr-root-intake/verify-review-metadata.py",
+  "exit_code": 1,
+  "result_chunk": "2e6c61",
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/pgr-root-intake/verify-review-metadata.py\", line 145, in <module>\n    main()\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/pgr-root-intake/verify-review-metadata.py\", line 59, in main\n    pd, pm = bundle(P, 70, 13)\n             ^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/028fc82c1e64/oct11-root-continuation/pgr-root-intake/verify-review-metadata.py\", line 52, in bundle\n    require(set(d[key]) == actual, 'declared file set', path=str(p))\n            ^^^^^^^^^^^\nTypeError: 'int' object is not iterable\n",
+  "cause": "Root helper assumed the preparation resident_files_including_this_freeze field was a path list; its actual schema uses the integer 13.",
+  "state": "Stopped before writing review-verification.json; no received file changed.",
+  "original_helper_preserved": "verify-review-metadata.initial.py",
+  "repair_scope": "Root metadata helper only; explicitly distinguish the actual declared count and declared path-list schemas.",
+  "mathematical_program": false,
+  "received_helper_executed_imported_sourced": false
+}

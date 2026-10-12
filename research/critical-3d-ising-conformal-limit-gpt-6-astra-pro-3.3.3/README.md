@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## PGR 接续：完成路径增长与原池 Gaussian 响应
+
+完成接收PGR316 LF/25式、所有未编号证明、整篇独审及作者回应。实际current-dependent j的Bayes后验、原始padding和Gaussian剂量均保留；J及原池未归一化预测能量有显式有限尺度正证书，固定质量/密度条件下为1/(V lambda^(2/3))及alpha²/V²量级下界。统一正响应和原始族存在性仍待证明。单票PASS、0修补；原题OPEN。[报告](output/continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md) · [完整包](input/completed-path-growth-and-native-gaussian-response/index.md)。
+
 ## LTS 接续：局部热得分与原始着色方差缺口
 
 完整接收LTS275 LF、29式、全部未编号证明、完整独审及作者接受。有限局部Radon–Nikodym得分、精确4Q噪声和物理投影损失均保留；确定线性类的矩阵优化不扩张到所有观察。实际近邻Q=O(R³)已证，同族正热响应与噪声比消失仍为条件。单票PASS、0候选修补；原题OPEN。[报告](output/continuation-local-thermal-scores-and-original-colored-variance-gap-2026-10-12.md) · [完整包](input/local-thermal-scores-and-original-colored-variance-gap/index.md)。

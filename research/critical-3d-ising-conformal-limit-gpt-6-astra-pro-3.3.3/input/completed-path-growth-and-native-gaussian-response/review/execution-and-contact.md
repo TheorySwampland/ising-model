@@ -1,0 +1,44 @@
+# PGR independent review: execution and contact
+
+Actor: /root/main_frontier_audit. Current role: complete nonauthor reviewer of PGR-v1, not candidate author or publisher.
+
+## Sequence and immutable boundary
+
+1. My complete independent PGR old-source preparation froze before candidate contact, at 11:06:22.872134 UTC, SHA2185f3b30a89c902cfa1bbece8ea94741ee7186214110799d38903135621e167. It contains the actual38-source and24-new/14-reuse reading split and earlier source-stage failures; none of those files was modified here.
+2. After root reported actual preparation reception and formally delivered the whole candidate, I confirmed pgr-review/ absent and opened it at 11:17:24.122290 UTC. No PGR new proof/request/formation was read before that handoff. Topic awareness and old pure-locator contact are disclosed, not called blind review.
+3. I wrote and ran my own receive_candidate.py once. At 11:18:57.366436 UTC it completed94 direct author binding checks,78-file inventory,38 same-person source guards, own preparation-freeze identity and10 exact top-level copies, all zero differences. It did not review mathematics or open other authority payloads.
+4. I read the entire main316LF in two complete passes, all25 formulas and unnumbered proofs, the full10-group request17LF, roles88LF, execution24LF, author opening24LF and author readback18LF. Exact display evidence is recorded in the coverage and source scope. The full mathematical displays were not clipped.
+5. I reused only my own prior complete old-source reading. Nine exact source objects received focused current proof rereads; IRM198/review95 were reread in full. CFK complete-component passage, the original Gaussian comparisons and the actual padding/kernel contracts were explicitly checked. All hand derivations of constants/conditionals/limits are in the complete review and coverage.
+6. I read the received pgr_metadata.py in its entirety as text291LF. I did not execute, import, source or adapt its execution into a personal checker. Its author's full execution ledger was read as a separate actor's history.
+7. I independently wrote verify_source_relations.py. Its first attempt failed before writing because I incorrectly assumed the explicit saved GET request had only three fields. All21 actual explicit requests also contain encoding=utf-8; I then read every complete saved request/ref/return field, corrected only my own assertion and reran successfully.
+8. That successful run checked24 saved complete content/blob relations,14 exact selected old-member/copy relations,3 authority identities,7 source17 publication triples,38 locator/source identities, the saved head-parent/unit relation and18 relevant source tree leaves. There were zero differences. This is saved-evidence verification, not new remote retrieval.
+9. I wrote the complete analytic report and25-formula/28-unnumbered/eight-section/ten-request coverage only after completing the actual proof checks. Verdict: PASS within stated scope, one complete PGR nonauthor vote, no mandatory/optional finding, blocker, unresolved in-scope mathematical issue or candidate repair.
+10. During actual report readback I corrected my own unfrozen Markdown delimiter loss. A first text pass fixed132 occurrences, then actual displayed lines showed9 nested parenthetic expressions on7 lines. The text normalizer first expected20 delimiter tokens rather than the actual18 and stopped before writing; correcting only that metadata assertion allowed the second successful text pass. The mathematics, candidate and sources were unchanged. Details and before/after hashes are preserved in review-formatting-repair.json.
+11. I wrote build_review_records.py independently to serialize38 exact source scopes,94 object scopes,9 preparation-evidence identities and the complete failure log. It performs no mathematical evaluation and imports no received code. It completed once successfully.
+12. The final readback and freeze operate only on this review's files and explicitly declared immutable external identities. They verify the final body/request coverage and bytes; they do not reenact all historical ancestor package checks. Exact final execution is recorded in final-readback.md and prefreeze-verification.json.
+
+## Actual reviewer failures, display limits and recovery
+
+The reviewer had three failed code attempts, all confined to self-written metadata/text assertions before their target writes: the saved-request field-count assumption, the report's nested-delimiter count, and the final disclosure's punctuation assertion. All were corrected using actual displayed fields or text. None is an author correction, a failed mathematical experiment or an unresolved proof issue.
+
+Three combined metadata display calls clipped output. The first omitted part of the author freeze binding projection; all rows25–32 were redisplayed at210679. The second combined replay of old prep metadata and own intake exceeded the outer budget, and the prep constituent also exceeded its own budget. Its actual semantic records were recovered at936aac/455ca6, intake records1–94 at8bffbb/8804ba, and10 copy/38 source guards atfb31c0. The third combined call, during final source/object readback, reported 12,569 tokens and clipped a middle part of object rows; all 94 object memberships and every distinct scope were then fully redisplayed as a grouped projection. All nine preparation evidence identities were present in the retained tail. The recovered domains are recorded without falsely claiming every duplicate old JSON field was shown as a new raw reading.
+
+An initial metadata filter for kind=external found nothing because the actual label is external_exact_old_member_or_authority; it was corrected by reading the real schema. A text rg search in metadata returned no match/exit1. Those are routine navigation outcomes, separately identified from failed execution.
+
+The original preparation's three clipping events and the author's own five clips, two guessed filenames, schema KeyError, expected-hash transcription repair and prefreeze wording changes remain their earlier histories. They are not counted as reviewer attempts in this stage and were not reproduced.
+
+## Sources, computation and roles
+
+No mathematical program, symbolic checker, numerical probe, graph enumeration, simulation, received helper execution, import or source operation occurred. The reviewer supplied the actual mathematical assessments in prose. All Python was invoked with uv run --no-project python and limited to identities, inventory, coverage serialization or review-document formatting. Plain reads used sed, rg, cat or self-written metadata projections.
+
+No new primary body was retrieved. No new remote GET, repository mutation, peer edit, message to external persons or remote publication was performed. All writes stayed in pgr-review/. Candidate, old preparation and other frozen directories were read-only.
+
+My source manifest and freeze counts are actual local checks. Root's reported396 checks and the author's checks are not relabeled my execution. The three external authority JSONs were used only for their exact identities and14 selected old member rows; no whole QPF/PPD/BCR deep package replay or new QPF proof reading is claimed.
+
+The current review is source-aware and nonauthor. My sole ACW/LTS authorship and old MPC/WPV/GCV review roles remain their historical roles, not PGR authorship or additional current tickets. No mathematical repair was transmitted to the candidate author. Review reconstruction checks existing proofs rather than filling a missing theorem.
+
+During PGR, parent sent future PCR old-locator path/count/hash metadata. I acknowledged the queue but did not open the locator or any PCR candidate body, formula, request, formation or freeze. That future stage has no reading or verdict here. Other unoffered successor proofs, AGENTS2 and Forum bodies remain unopened.
+
+Final disposition: the same immutable PGR-v1 receives one complete scoped PASS. The original critical three-dimensional fixed-power/all-real-mesh/non-Gaussian conformal-limit problem remains OPEN. Parent alone controls any later remote publication; later author acceptance and root receipt are distinct from this vote.
+
+During this final disclosure update, a reviewer-owned text assertion initially required a period immediately after the display-clipping phrase; the main actually continues with a comma. That attempt stopped before any file write. The corrected literal prefix was inspected and the text-only update succeeded. Together with the earlier request-field and delimiter-count assertions, there were three reviewer-owned failed metadata/text attempts, each corrected without touching a candidate, source or old freeze. Later QPF publication and PCR coordination messages are recorded separately in late-coordination-contact.json; the reported files and PCR locator remain unopened in this stage.

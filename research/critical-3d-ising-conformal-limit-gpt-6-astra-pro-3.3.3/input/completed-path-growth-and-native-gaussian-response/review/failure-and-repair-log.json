@@ -1,0 +1,127 @@
+{
+  "actor": "/root/main_frontier_audit",
+  "created_utc": "2026-10-12T11:42:44.554892+00:00",
+  "events": [
+    {
+      "id": "N01",
+      "domain": "routine metadata navigation",
+      "event": "Initial filter kind==external found no rows because delivered kind is external_exact_old_member_or_authority.",
+      "evidence": [
+        "1ae2f9",
+        "aae8d1"
+      ],
+      "resolution": "Inspected actual kind values and read all17 external rows. No command failure or source correction."
+    },
+    {
+      "id": "N02",
+      "domain": "routine text navigation",
+      "event": "Exploratory rg for mathematical tags in source-identities metadata returned no match/exit1.",
+      "evidence": [
+        "f26b7a"
+      ],
+      "resolution": "Normal no-match navigation; no source body was missed or fabricated."
+    },
+    {
+      "id": "D01",
+      "domain": "reviewer metadata display clipping",
+      "event": "Combined schema/freeze projection output exceeded outer budget (reported10408tokens);408token portion of freeze rows25–31 clipped.",
+      "evidence": [
+        "de186e",
+        "84552e"
+      ],
+      "recovery": [
+        "210679:all rows25–32 exact fields"
+      ],
+      "resolved": true,
+      "mathematical_body_affected": false
+    },
+    {
+      "id": "E01",
+      "domain": "reviewer source-identity code execution",
+      "event": "First relation verifier asserted a three-field request; actual21 saved explicit requests include fourth field encoding=utf-8. Assertion failed before any output write.",
+      "failure_tool": "53b537",
+      "inspection": "615808:all24 saved request/ref+return fields",
+      "repair": "Only reviewer-owned unfrozen assertion changed to the actual four fields.",
+      "success_tool": "f6e7ab",
+      "final_differences": 0,
+      "candidate_or_source_changed": false
+    },
+    {
+      "id": "D02",
+      "domain": "reviewer metadata display clipping",
+      "event": "Combined old prep scope replay and own intake projection exceeded outer budget (reported28229tokens); the prep constituent also exceeded its individual budget (reported15163tokens).",
+      "evidence": [
+        "726634",
+        "combined subsequent own-intake output"
+      ],
+      "recovery": [
+        "936aac:prep semantic records1–19",
+        "455ca6:prep semantic records20–38",
+        "8bffbb:intake globals/records1–47",
+        "8804ba:intake records48–94",
+        "fb31c0:all10copies and38source guards"
+      ],
+      "resolved": true,
+      "mathematical_body_affected": false,
+      "scope": "These are metadata projection recoveries, not a claim to have re-displayed every duplicate raw identity field in old nested evidence."
+    },
+    {
+      "id": "T01",
+      "domain": "reviewer unfrozen report formatting",
+      "event": "Initial report emission lost some inline Markdown math delimiter backslashes. Actual complete report readback exposed this.",
+      "inspection": [
+        "d9e749",
+        "2d6737"
+      ],
+      "first_repair": "f8e521:self-owned formatting helper repaired132 occurrences, but enclosed9 already-in-math parenthetic expressions;879c40 displayed all7 affected lines.",
+      "normalization_first_failure": "d3e9cb:reviewer incorrectly expected20 nested delimiter tokens; actual18; stopped before write.",
+      "normalization_success": "1842a7:exact18 nested delimiter tokens restored to parentheses, after self-owned assertion correction.",
+      "details": "review-formatting-repair.json",
+      "mathematical_content_changed": false,
+      "candidate_or_source_changed": false,
+      "resolved": true
+    },
+    {
+      "id": "A01",
+      "domain": "received author execution history",
+      "event": "Complete author execution24LF and source ledger88LF report their own five display clips, two guessed filenames, one schema KeyError, one expected-SHA transcription repair, and prefreeze prose clarifications.",
+      "scope": "Read as author disclosure; not inherited as reviewer execution and not reenacted. Author helper291LF read only."
+    },
+    {
+      "id": "Q01",
+      "domain": "later task coordination",
+      "event": "Future PCR pure locator announced during current PGR review.",
+      "scope": "Locator path/hash/topic metadata only; no locator file, candidate, request, formula, formation or freeze opened before this PGR final handoff."
+    },
+    {
+      "id": "D03",
+      "domain": "reviewer final metadata display clipping",
+      "event": "A combined final source/object display returned 12,569 tokens; the outer output clipped a middle portion across two individually completed commands.",
+      "evidence": "The first constituent was e210be; the outer returned output explicitly reported 2,569 tokens truncated.",
+      "resolution": "All 94 memberships and every complete distinct review_domain/actual_scope/kind/difference/vote field were then fully displayed in one bounded grouped projection. All nine preparation evidence records were fully visible in the retained original tail. No candidate proof display or source body was affected."
+    },
+    {
+      "id": "E03",
+      "domain": "reviewer text disclosure metadata assertion",
+      "event": "At80b49c the first final disclosure-update attempt expected a period after the phrase about combined clipped output; the main uses a comma. It stopped at the first assertion before any file write.",
+      "resolution": "Used the exact inspected common literal prefix without punctuation, then completed the current unfrozen disclosure updates; mathematical candidate and sources unchanged."
+    }
+  ],
+  "reviewer_failed_code_attempts": 3,
+  "reviewer_failed_code_domains": [
+    "saved request metadata assertion",
+    "review-draft delimiter metadata assertion",
+    "own disclosure text punctuation assertion"
+  ],
+  "reviewer_combined_display_calls_with_clipping": 3,
+  "constituent_and_outer_clipping_distinguished": true,
+  "routine_no_match_navigation_not_failure": true,
+  "candidate_math_repairs": 0,
+  "required_author_repairs": 0,
+  "received_helpers_executed_imported_sourced": 0,
+  "mathematical_programs": 0,
+  "old_frozen_remote_peer_writes": 0,
+  "all_relevant_display_ranges_recovered": true,
+  "proof_scope": "Mathematical PASS arises from hand review, not execution. Self text repairs concern only current unfrozen reviewer artifacts.",
+  "final_metadata_recovery_completed_utc": "2026-10-12T11:51:47.846248+00:00"
+}

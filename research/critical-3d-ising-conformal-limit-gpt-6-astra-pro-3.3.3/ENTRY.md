@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**PGR 完成路径增长与原池 Gaussian 响应接续（2026-10-12）**：[报告](output/continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md) · [完整包](input/completed-path-growth-and-native-gaussian-response/index.md)。原始已回答路径块给出同一池系数与原 Gaussian 预测能量的显式正下界；固定正质量/有界密度族上的证书仍随尺度衰减。完整非作者PASS和作者接受，0候选修补；原题OPEN。
+
 **LTS 局部热得分与原始着色方差缺口接续（2026-10-12）**：[报告](output/continuation-local-thermal-scores-and-original-colored-variance-gap-2026-10-12.md) · [完整包](input/local-thermal-scores-and-original-colored-variance-gap/index.md)。原始局部倾斜得分、q投影与物理投影下界已获完整非作者PASS并由作者接受；实际近邻噪声O(R³)已支付，正热响应及原池观测桥仍待证明。原题OPEN。
 
 **QPF 原始 q 前缀反馈与完整终末池响应定位接续（2026-10-12）**：[报告](output/continuation-actual-q-prefix-feedback-and-whole-pool-localization-2026-10-12.md) · [完整包](input/actual-q-prefix-feedback-and-whole-pool-localization/index.md)。完整原池平均响应的非负反馈/终端分解、实际尾部成本和相对响应停止已获完整非作者PASS并由作者接受；保留MPC/FCC及PT/RT来源信用。正响应下界仍缺，原题OPEN。

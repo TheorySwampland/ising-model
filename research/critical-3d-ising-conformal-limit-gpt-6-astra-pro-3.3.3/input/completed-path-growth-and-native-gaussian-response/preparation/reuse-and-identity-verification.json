@@ -1,0 +1,908 @@
+{
+  "kind": "Selected exact same-person reuse and byte guards, not deep ancestor replay",
+  "actor": "/root/main_frontier_audit",
+  "checked_utc": "2026-10-12T10:55:06.572223+00:00",
+  "old_freeze_identity_guards": [
+    {
+      "name": "LTS",
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/lts-freeze.json",
+      "identity": {
+        "bytes": 22336,
+        "LF": 536,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "bbf4198a1572ebd7f7010e81ea5ba2b0d9ae63a1c655861abd4081333a66aeb5",
+        "git_blob": "9a05b2a264c1e54be5056e100c6aca4bfbadc69e"
+      },
+      "current_scope": "Exact freeze identity and selected member/role/reading fields only; no full old payload reexecution."
+    },
+    {
+      "name": "WPV",
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+      "identity": {
+        "bytes": 41638,
+        "LF": 949,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "8208b91d158c6b4dfcda71a30256821c061101a550699de257f1f3962c44cc3d",
+        "git_blob": "dd631e60173a54d428b6d7d9404244fa7e6817e9"
+      },
+      "current_scope": "Exact freeze identity and selected member/role/reading fields only; no full old payload reexecution."
+    },
+    {
+      "name": "MPC",
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+      "identity": {
+        "bytes": 23979,
+        "LF": 694,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "bea7b2c8b4c64db420866855a0e7090a790c581fb583ee89dc51fa47d4374c0b",
+        "git_blob": "c2dd5c15936cb581b3a3525bf0d05fe1a80dbfca"
+      },
+      "current_scope": "Exact freeze identity and selected member/role/reading fields only; no full old payload reexecution."
+    }
+  ],
+  "current_evidence_objects": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/source-identity-and-reuse.json",
+      "identity": {
+        "bytes": 39266,
+        "LF": 939,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "dba059e8931edacbdfe431181a76a723d4686be0ed8eb655405dc68f2c3fed9e",
+        "git_blob": "4a9cba4ae01ab151b4e794b37c0dacdb8bea79f9"
+      },
+      "current_read_domain": "Six source_records for governance, CFK pair and SSG pair; all fields displayed in 310a3d. Other LTS mathematics is not a PGR preparation premise.",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/lts-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/source-identity-and-reuse.json",
+        "identity": {
+          "bytes": 39266,
+          "LF": 939,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "dba059e8931edacbdfe431181a76a723d4686be0ed8eb655405dc68f2c3fed9e",
+          "git_blob": "4a9cba4ae01ab151b4e794b37c0dacdb8bea79f9"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      }
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/source-object-coverage.json",
+      "identity": {
+        "bytes": 90240,
+        "LF": 1911,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "7c197f1a6fce146def2a5f3eabe57d662dc81323c0a7f88211aa2f8c38196630",
+        "git_blob": "e6fd282a7b07ec019f2837aa9dfbdc676970d648"
+      },
+      "current_read_domain": "SP pair records7/8, PPD pair11/12, IRM pair18/19 in full selected fields; roles records13/29 also inspected, then their current source bodies fully reread. Not the whole1911LF raw JSON.",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/source-object-coverage.json",
+        "identity": {
+          "bytes": 90240,
+          "LF": 1911,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "7c197f1a6fce146def2a5f3eabe57d662dc81323c0a7f88211aa2f8c38196630",
+          "git_blob": "e6fd282a7b07ec019f2837aa9dfbdc676970d648"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      }
+    }
+  ],
+  "reuse_records": {
+    "cfk-main.md": {
+      "same_person_prior_complete_LF": 350,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/sources/cfk-main.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/lts-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/sources/cfk-main.md",
+        "identity": {
+          "bytes": 26387,
+          "LF": 350,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+          "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/source-identity-and-reuse.json",
+      "reading_evidence_label": "CFK main",
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Original base coins, hidden generating-pair density, complete critical raw/FK construction, and fixed summable-source passage; no new primary-paper audit.",
+      "historical_reading_record": {
+        "object": 17,
+        "prior_complete_LF": 350,
+        "old_same_actor_complete_read_reused": true,
+        "current_complete_body_read": false,
+        "current_read_ranges": [
+          [
+            1,
+            170
+          ]
+        ],
+        "reading_kind": "same actor exact old source full scope reused; current proof rereads specified",
+        "scope": "Complete same-person old main/review understanding from the preparation is retained. Current listed intervals were reread through the exact candidate alias, not counted again as separate original-body reads. Review verdicts alone do not prove the adopted contract."
+      },
+      "inherited_fixed_locators": [
+        {
+          "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+          "status": "Inherited fixed-object locator; no WPV GET or inherited reading."
+        }
+      ]
+    },
+    "cfk-review.md": {
+      "same_person_prior_complete_LF": 211,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/sources/cfk-review.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/lts-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/sources/cfk-review.md",
+        "identity": {
+          "bytes": 21413,
+          "LF": 211,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+          "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/source-identity-and-reuse.json",
+      "reading_evidence_label": "CFK complete review",
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Previously read all 211 LF, including exact parameter and separate complete-component/summable-source contracts; no new CFK review vote.",
+      "historical_reading_record": {
+        "object": 18,
+        "prior_complete_LF": 211,
+        "old_same_actor_complete_read_reused": true,
+        "current_complete_body_read": false,
+        "current_read_ranges": [],
+        "reading_kind": "same actor exact old source full scope reused; current proof rereads specified",
+        "scope": "Complete same-person old main/review understanding from the preparation is retained. Current listed intervals were reread through the exact candidate alias, not counted again as separate original-body reads. Review verdicts alone do not prove the adopted contract."
+      },
+      "inherited_fixed_locators": [
+        {
+          "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+          "status": "Inherited fixed-object locator; no WPV GET or inherited reading."
+        }
+      ]
+    },
+    "ssg-main.md": {
+      "same_person_prior_complete_LF": 421,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/sources/ssg-main.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/lts-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/sources/ssg-main.md",
+        "identity": {
+          "bytes": 38355,
+          "LF": 421,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+          "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/source-identity-and-reuse.json",
+      "reading_evidence_label": "SSG main",
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "SSG1-4 actual current-color-FK-spin kernel and physical density; unchanged selected completion and original Gaussian observation boundaries retained from prior complete reading.",
+      "historical_reading_record": {
+        "object": 21,
+        "prior_complete_LF": 421,
+        "old_same_actor_complete_read_reused": true,
+        "current_complete_body_read": false,
+        "current_read_ranges": [
+          [
+            1,
+            95
+          ],
+          [
+            347,
+            363
+          ]
+        ],
+        "reading_kind": "same actor exact old source full scope reused; current proof rereads specified",
+        "scope": "Complete same-person old main/review understanding from the preparation is retained. Current listed intervals were reread through the exact candidate alias, not counted again as separate original-body reads. Review verdicts alone do not prove the adopted contract."
+      },
+      "inherited_fixed_locators": []
+    },
+    "ssg-review.md": {
+      "same_person_prior_complete_LF": 261,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/sources/ssg-review.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/lts-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-even-variance-actual-selector/sources/ssg-review.md",
+        "identity": {
+          "bytes": 41439,
+          "LF": 261,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+          "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/source-identity-and-reuse.json",
+      "reading_evidence_label": "SSG complete review",
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Previously read all 261 LF in the formal later-source uptake. The original reviewer remains source_response_route, not this author.",
+      "historical_reading_record": {
+        "object": 22,
+        "prior_complete_LF": 261,
+        "old_same_actor_complete_read_reused": true,
+        "current_complete_body_read": false,
+        "current_read_ranges": [],
+        "reading_kind": "same actor exact old source full scope reused; current proof rereads specified",
+        "scope": "Complete same-person old main/review understanding from the preparation is retained. Current listed intervals were reread through the exact candidate alias, not counted again as separate original-body reads. Review verdicts alone do not prove the adopted contract."
+      },
+      "inherited_fixed_locators": []
+    },
+    "agents.md": {
+      "same_person_prior_complete_LF": 30,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/root-agents.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/lts-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/root-agents.md",
+        "identity": {
+          "bytes": 817,
+          "LF": 30,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+          "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/source-identity-and-reuse.json",
+      "reading_evidence_label": "Root AGENTS",
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Full exact root AGENTS read before exploration; uv-only Python and no received-helper or mathematical-program execution followed.",
+      "historical_reading_record": {
+        "object": 40,
+        "prior_complete_LF": 30,
+        "old_same_actor_complete_read_reused": true,
+        "current_complete_body_read": false,
+        "current_read_ranges": [],
+        "reading_kind": "same actor exact old source full scope reused; current proof rereads specified",
+        "scope": "Personally full 30/18 LF in just-frozen preparation; governing/original-problem contract, no new whole reread in this review."
+      },
+      "inherited_fixed_locators": []
+    },
+    "own-problem.md": {
+      "same_person_prior_complete_LF": 18,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/own-problem.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/lts-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/own-problem.md",
+        "identity": {
+          "bytes": 2519,
+          "LF": 18,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+          "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/next-actual-geometry-variance-gap/source-identity-and-reuse.json",
+      "reading_evidence_label": "Original problem",
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Current complete 18 LF reread restores the exact critical free nearest-neighbor, full-real-mesh, Schwartz, OS/clustering, non-Gaussian and full-Mobius obligations, all still OPEN.",
+      "historical_reading_record": {
+        "object": 39,
+        "prior_complete_LF": 18,
+        "old_same_actor_complete_read_reused": true,
+        "current_complete_body_read": false,
+        "current_read_ranges": [],
+        "reading_kind": "same actor exact old source full scope reused; current proof rereads specified",
+        "scope": "Personally full 30/18 LF in just-frozen preparation; governing/original-problem contract, no new whole reread in this review."
+      },
+      "inherited_fixed_locators": []
+    },
+    "sp-main.md": {
+      "same_person_prior_complete_LF": 278,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/sp-main.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/sp-main.md",
+        "identity": {
+          "bytes": 19713,
+          "LF": 278,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+          "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/source-object-coverage.json",
+      "reading_evidence_record": 7,
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Actual parity-only ordinary trace, empty trace for repeated generating mark, independent genuine double-even padding and original terminal vacua.",
+      "historical_reading_record": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-boundary-pair-mass-budget/sources/sp-main.md",
+          "identity": {
+            "bytes": 19713,
+            "LF": 278,
+            "CR": 0,
+            "final_LF": true,
+            "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+            "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+          },
+          "own_preparation_bound_row": true,
+          "current_differences": 0
+        },
+        {
+          "evidence": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/source-reading-coverage.json",
+          "collection": "BFV_source_records",
+          "record_id": 5,
+          "literal_historical_scope_reused": true,
+          "other_actor_reading_inherited": false
+        }
+      ],
+      "inherited_fixed_locators": [
+        {
+          "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/input-retention-and-native-prediction-contrast/contrast-review/independent-preparation/sources/SP.md",
+          "status": "Inherited fixed-object locator; no WPV GET or inherited reading."
+        }
+      ]
+    },
+    "sp-review.md": {
+      "same_person_prior_complete_LF": 239,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/sp-review.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/sp-review.md",
+        "identity": {
+          "bytes": 31503,
+          "LF": 239,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960",
+          "git_blob": "fed141c144440dab2c29f080e5b66b1e5bd5b086"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/source-object-coverage.json",
+      "reading_evidence_record": 8,
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Actual parity-only ordinary trace, empty trace for repeated generating mark, independent genuine double-even padding and original terminal vacua.",
+      "historical_reading_record": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-boundary-pair-mass-budget/sources/sp-review.md",
+          "identity": {
+            "bytes": 31503,
+            "LF": 239,
+            "CR": 0,
+            "final_LF": true,
+            "sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960",
+            "git_blob": "fed141c144440dab2c29f080e5b66b1e5bd5b086"
+          },
+          "own_preparation_bound_row": true,
+          "current_differences": 0
+        },
+        {
+          "evidence": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/source-reading-coverage.json",
+          "collection": "BFV_source_records",
+          "record_id": 6,
+          "literal_historical_scope_reused": true,
+          "other_actor_reading_inherited": false
+        }
+      ],
+      "inherited_fixed_locators": [
+        {
+          "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/input-retention-and-native-prediction-contrast/contrast-review/independent-preparation/sources/SP-review.md",
+          "status": "Inherited fixed-object locator; no WPV GET or inherited reading."
+        }
+      ]
+    },
+    "ppd-main.md": {
+      "same_person_prior_complete_LF": 296,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/ppd-main.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/ppd-main.md",
+        "identity": {
+          "bytes": 28613,
+          "LF": 296,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+          "git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/source-object-coverage.json",
+      "reading_evidence_record": 11,
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Unselected actual pool second moment from SP padding and fixed-source GM; legal original unit-noise statistic, denominator and Rayleigh direction.",
+      "historical_reading_record": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-boundary-pair-mass-budget/sources/ppd-main.md",
+          "identity": {
+            "bytes": 28613,
+            "LF": 296,
+            "CR": 0,
+            "final_LF": true,
+            "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+            "git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72"
+          },
+          "own_preparation_bound_row": true,
+          "current_differences": 0
+        },
+        {
+          "evidence": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/source-reading-coverage.json",
+          "collection": "BFV_source_records",
+          "record_id": 9,
+          "literal_historical_scope_reused": true,
+          "other_actor_reading_inherited": false
+        }
+      ],
+      "inherited_fixed_locators": []
+    },
+    "ppd-review.md": {
+      "same_person_prior_complete_LF": 197,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/ppd-review.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/ppd-review.md",
+        "identity": {
+          "bytes": 31709,
+          "LF": 197,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad",
+          "git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/source-object-coverage.json",
+      "reading_evidence_record": 12,
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Unselected actual pool second moment from SP padding and fixed-source GM; legal original unit-noise statistic, denominator and Rayleigh direction.",
+      "historical_reading_record": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-boundary-pair-mass-budget/sources/ppd-review.md",
+          "identity": {
+            "bytes": 31709,
+            "LF": 197,
+            "CR": 0,
+            "final_LF": true,
+            "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad",
+            "git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733"
+          },
+          "own_preparation_bound_row": true,
+          "current_differences": 0
+        },
+        {
+          "evidence": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/source-reading-coverage.json",
+          "collection": "BFV_source_records",
+          "record_id": 10,
+          "literal_historical_scope_reused": true,
+          "other_actor_reading_inherited": false
+        }
+      ],
+      "inherited_fixed_locators": []
+    },
+    "irm-main.md": {
+      "same_person_prior_complete_LF": 198,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/irm-main.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/irm-main.md",
+        "identity": {
+          "bytes": 18056,
+          "LF": 198,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+          "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/source-object-coverage.json",
+      "reading_evidence_record": 18,
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Actual stipulated fixed corridor, original cap/guard, prospective-answer exclusion, retained crossing answer, late mask and bounded completed density.",
+      "historical_reading_record": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-boundary-pair-mass-budget/sources/irm-main.md",
+          "identity": {
+            "bytes": 18056,
+            "LF": 198,
+            "CR": 0,
+            "final_LF": true,
+            "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+            "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+          },
+          "own_preparation_bound_row": true,
+          "current_differences": 0
+        },
+        {
+          "evidence": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/source-reading-coverage.json",
+          "collection": "BFV_source_records",
+          "record_id": 16,
+          "literal_historical_scope_reused": true,
+          "other_actor_reading_inherited": false
+        }
+      ],
+      "inherited_fixed_locators": [
+        {
+          "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+          "status": "Inherited fixed-object locator; no WPV GET or inherited reading."
+        }
+      ]
+    },
+    "irm-review.md": {
+      "same_person_prior_complete_LF": 95,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/irm-review.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-whole-pool-colored-variance/sources/irm-review.md",
+        "identity": {
+          "bytes": 18760,
+          "LF": 95,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+          "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review/source-object-coverage.json",
+      "reading_evidence_record": 19,
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Actual stipulated fixed corridor, original cap/guard, prospective-answer exclusion, retained crossing answer, late mask and bounded completed density.",
+      "historical_reading_record": [
+        {
+          "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-boundary-pair-mass-budget/sources/irm-review.md",
+          "identity": {
+            "bytes": 18760,
+            "LF": 95,
+            "CR": 0,
+            "final_LF": true,
+            "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+            "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+          },
+          "own_preparation_bound_row": true,
+          "current_differences": 0
+        },
+        {
+          "evidence": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/wpv-review-preparation/source-reading-coverage.json",
+          "collection": "BFV_source_records",
+          "record_id": 17,
+          "literal_historical_scope_reused": true,
+          "other_actor_reading_inherited": false
+        }
+      ],
+      "inherited_fixed_locators": [
+        {
+          "repository_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+          "status": "Inherited fixed-object locator; no WPV GET or inherited reading."
+        }
+      ]
+    },
+    "mpc-main.md": {
+      "same_person_prior_complete_LF": 390,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/received-bound/42-mixed-source-pool-prediction-and-current-certificate-decay.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/received-bound/42-mixed-source-pool-prediction-and-current-certificate-decay.md",
+        "identity": {
+          "bytes": 35224,
+          "LF": 390,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7",
+          "git_blob": "9944565c63581cc78e7e9cae5fb3650603d08706"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+      "reading_evidence_fields": [
+        "candidate_main",
+        "semantic_readback",
+        "reviewer",
+        "candidate_author"
+      ],
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Own complete MPC nonauthor review of all390LF and own complete298LF report: actual mixed-source same-pool information, true completed j, physical kernel, original Gaussian profile, complete critical passage and current-certificate decay. No new MPC vote.",
+      "historical_reading_record": {
+        "reviewer": "/root/main_frontier_audit",
+        "candidate_author": "/root/selected_spin_route",
+        "semantic_readback": {
+          "review_LF": 298,
+          "review_coverage": "whole main1–150 and151–298, then actual corrected diagonal-index line readback",
+          "source_scope_LF": 100,
+          "execution_LF": 60,
+          "formula_request_coverage_LF": 364,
+          "source_object_coverage_LF": 908,
+          "actual_record": "final-readback-record.md",
+          "hashing_not_mathematical_checking": true
+        }
+      },
+      "inherited_fixed_locators": []
+    },
+    "mpc-review.md": {
+      "same_person_prior_complete_LF": 298,
+      "exact_prior_alias": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/complete-independent-review.md",
+      "member_guard": {
+        "freeze": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+        "member_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/complete-independent-review.md",
+        "identity": {
+          "bytes": 31209,
+          "LF": 298,
+          "CR": 0,
+          "final_LF": true,
+          "sha256": "7c27b837a2d6c5c2307b305e326850ce061c8ace2cf6f1141e8f2707a19961d9",
+          "git_blob": "bf284df18fecfa470aa3a4590b44dc49e803f31e"
+        },
+        "compared_fields": [
+          "bytes",
+          "LF",
+          "CR",
+          "final_LF",
+          "sha256",
+          "git_blob"
+        ],
+        "differences": {},
+        "deep_nested_payload_sets_reexecuted": false
+      },
+      "reading_evidence_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/mpc-review/review-freeze.json",
+      "reading_evidence_fields": [
+        "candidate_main",
+        "semantic_readback",
+        "reviewer",
+        "candidate_author"
+      ],
+      "current_PGR_body_read_ranges": [],
+      "prior_complete_scope": "Own complete MPC nonauthor review of all390LF and own complete298LF report: actual mixed-source same-pool information, true completed j, physical kernel, original Gaussian profile, complete critical passage and current-certificate decay. No new MPC vote.",
+      "historical_reading_record": {
+        "reviewer": "/root/main_frontier_audit",
+        "candidate_author": "/root/selected_spin_route",
+        "semantic_readback": {
+          "review_LF": 298,
+          "review_coverage": "whole main1–150 and151–298, then actual corrected diagonal-index line readback",
+          "source_scope_LF": 100,
+          "execution_LF": 60,
+          "formula_request_coverage_LF": 364,
+          "source_object_coverage_LF": 908,
+          "actual_record": "final-readback-record.md",
+          "hashing_not_mathematical_checking": true
+        }
+      },
+      "inherited_fixed_locators": []
+    }
+  },
+  "source17_publication_member_guards": [
+    {
+      "repo_path": "work/ctr-relative-block-scout.md",
+      "delivered_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-actual-contact-growth-comparison/sources/relative-scout.md",
+      "compared_fields": [
+        "git_blob",
+        "sha256",
+        "bytes"
+      ],
+      "differences": {}
+    },
+    {
+      "repo_path": "work/ctr-relative-block-strengthening.md",
+      "delivered_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-actual-contact-growth-comparison/sources/relative-main.md",
+      "compared_fields": [
+        "git_blob",
+        "sha256",
+        "bytes"
+      ],
+      "differences": {}
+    },
+    {
+      "repo_path": "work/response-relative-review.md",
+      "delivered_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-actual-contact-growth-comparison/sources/relative-review.md",
+      "compared_fields": [
+        "git_blob",
+        "sha256",
+        "bytes"
+      ],
+      "differences": {}
+    },
+    {
+      "repo_path": "work/contact-path-growth.md",
+      "delivered_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-actual-contact-growth-comparison/sources/cpg-main.md",
+      "compared_fields": [
+        "git_blob",
+        "sha256",
+        "bytes"
+      ],
+      "differences": {}
+    },
+    {
+      "repo_path": "work/contact-path-growth-review.md",
+      "delivered_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-actual-contact-growth-comparison/sources/cpg-review.md",
+      "compared_fields": [
+        "git_blob",
+        "sha256",
+        "bytes"
+      ],
+      "differences": {}
+    },
+    {
+      "repo_path": "msg/intake-17.md",
+      "delivered_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-actual-contact-growth-comparison/sources/intake-17.md",
+      "compared_fields": [
+        "git_blob",
+        "sha256",
+        "bytes"
+      ],
+      "differences": {}
+    },
+    {
+      "repo_path": "output/batch-17.md",
+      "delivered_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-actual-contact-growth-comparison/sources/batch17-report.md",
+      "compared_fields": [
+        "git_blob",
+        "sha256",
+        "bytes"
+      ],
+      "differences": {}
+    }
+  ],
+  "source_copy_identity_checks": 38,
+  "reused_alias_byte_and_member_checks": 14,
+  "selected_evidence_member_checks": 2,
+  "old_freeze_identity_checks": 3,
+  "identity_differences": 0,
+  "whole_old_payload_collection_rechecks": 0,
+  "remote_GET": 0,
+  "received_helper_execute_import_source": 0,
+  "mathematical_programs": 0,
+  "source_body_reading_inferred_from_hashes": false
+}
