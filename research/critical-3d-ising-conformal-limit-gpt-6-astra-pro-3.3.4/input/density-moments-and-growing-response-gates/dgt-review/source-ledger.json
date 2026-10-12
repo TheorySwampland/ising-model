@@ -1,0 +1,1632 @@
+{
+  "schema": "ising-3.3.4-DGT-independent-complete-review-source-ledger-v1",
+  "reviewer": "/root/frontier_review",
+  "unit": "Ising 3.3.4",
+  "candidate": "DGT-v1",
+  "sole_DGT_author": "/root",
+  "created_at_UTC": "2026-10-12T08:30:35.302844+00:00",
+  "disposition": {
+    "verdict": "PASS within exact frozen stated scope",
+    "mandatory": [],
+    "optional": [],
+    "blockers": [],
+    "author_repairs": [],
+    "new_DGT_complete_nonauthor_votes": 1,
+    "new_ancestor_votes": 0,
+    "original_problem": "OPEN"
+  },
+  "chronology": {
+    "author_freeze_UTC": "2026-10-12 08:06:56 UTC",
+    "prior_RADM_source_only_freeze_UTC": "2026-10-12 08:09:28 UTC",
+    "prior_RADM_full_self_read_and_guard_complete_UTC": "2026-10-12 08:09:45 UTC",
+    "first_actual_DGT_pre_access_clock_UTC": "2026-10-12 08:15:36 UTC",
+    "first_three_identity_and_exact_copy_receipt_UTC": "2026-10-12 08:15:36 UTC",
+    "main_full_read_complete_UTC": "2026-10-12 08:19:02 UTC",
+    "author_ledger_full_read_complete_UTC": "2026-10-12 08:19:14 UTC",
+    "author_freeze_full_read_complete_UTC": "2026-10-12 08:18:54 UTC",
+    "four_direct_full_rereads_complete_UTC": "2026-10-12 08:20:01 UTC",
+    "two_targeted_source_rereads_complete_UTC": "2026-10-12 08:21:38 UTC",
+    "author24_input_guard_UTC": "2026-10-12T08:20:30.398059+00:00",
+    "raw_GRC_binding_UTC": "2026-10-12T08:22:15.719061+00:00",
+    "analytic_disposition_UTC": "2026-10-12 08:22:42 UTC",
+    "report_written_by_UTC": "2026-10-12 08:26:05 UTC",
+    "report_full_self_read_complete_UTC": "2026-10-12 08:27:17 UTC",
+    "clock_semantics": "Actual observed enclosing clocks. Later ledger read, freeze and final guard to be recorded only after occurring; no future author/root reception preclaimed."
+  },
+  "independence": {
+    "DGT_pre_freeze_contribution": false,
+    "proof_or_formula_received_before_freeze": false,
+    "prior_contact": "Administrative nonauthor/wait boundary and separate RADM source-only six exact objects only. Formal handoff after that phase had frozen and self-read.",
+    "same_reviewer_prior_roles": [
+      "OPRM complete nonauthor reviewer",
+      "ICT complete nonauthor reviewer",
+      "PRT complete nonauthor reviewer",
+      "RGT source-only reader and later full matching review reader",
+      "RADM source-only reader, zero RADM votes"
+    ],
+    "sole_new_author_prior_roles": [
+      "OPRM coauthor",
+      "RGT coauthor",
+      "ICT coauthor",
+      "PRT sole author"
+    ],
+    "new_DGT_vote_is_separate": true,
+    "no_root_author_acceptance_or_publication_preclaimed": true,
+    "RRC_SP_CFK_NPF": "Motivation named in author history, not DGT premises; not accessed or explored here."
+  },
+  "author_formation_history_as_received": {
+    "scope": "Reported author history only, not reviewer observation of every prior action.",
+    "provisional_formation": "Author reports preliminary hand derivation07:43:53–07:47:29 while RADM independent review pending; final actual review adoption later.",
+    "RADM_adoption": "Author reports full exact RADM review/provenance reception and85-object guard by07:55:54; one existing activation vote, no new root vote.",
+    "prefreeze_changes": {
+      "original_draft_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/history/dgt-prefreeze-notation-draft.md",
+      "original_identity": {
+        "bytes": 16882,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "f4fce045d4cd514a632012a207d89b525d29be4a",
+        "sha256": "514b4f8c3062f1d716ddb16382120d9e91d06d8aabb14a59959d389bac363039"
+      },
+      "changes": [
+        "Corrected the source label RADM12 to RADM, RAD12; no mathematical change.",
+        "Qualified the norm-one observation vector by nonzero pool; zero-pool branch already separately specified."
+      ],
+      "independent_reviewer_requested": false,
+      "initial_main_full_self_read": [
+        [
+          1,
+          248
+        ]
+      ],
+      "initial_main_complete_by_utc": "2026-10-12 08:01:25 UTC"
+    },
+    "pending_history_preserved": true,
+    "reviewer_requested_changes": false,
+    "history_draft_current_access": "bytes/hash only; no semantic reading or diff execution of historical draft"
+  },
+  "candidate_subjects": [
+    {
+      "id": "DGT-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/fractional-attachment-density-moments-and-growing-response-gates.md",
+      "own_exact_received_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates.md",
+      "identity": {
+        "bytes": 16908,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "cdc7d527ed92d1c69c504132979c494e9725cd72",
+        "sha256": "a113c7b8512ffe97256326bac339f5f465fb7ca598f7f63f8629310a78c25f11"
+      },
+      "copy_identity": {
+        "bytes": 16908,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "cdc7d527ed92d1c69c504132979c494e9725cd72",
+        "sha256": "a113c7b8512ffe97256326bac339f5f465fb7ca598f7f63f8629310a78c25f11"
+      },
+      "match": true,
+      "reading": {
+        "mode": "new complete personal semantic reading after formal handoff",
+        "path_actually_displayed": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates.md",
+        "inclusive_LF_ranges": [
+          [
+            1,
+            140
+          ],
+          [
+            141,
+            248
+          ]
+        ],
+        "completed_by_observed_UTC": "2026-10-12 08:19:02 UTC",
+        "clipped": false
+      }
+    },
+    {
+      "id": "DGT-author-ledger",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/fractional-attachment-density-moments-and-growing-response-gates-source-ledger.md",
+      "own_exact_received_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates-source-ledger.md",
+      "identity": {
+        "bytes": 27569,
+        "LF": 262,
+        "CR": 0,
+        "git_blob": "fad76284d4c3521a05b0832beac2389e1de520fc",
+        "sha256": "3771ce6b58d444fb42a98bfc443dda773917ce4030a73b3fc70f755f270b276f"
+      },
+      "copy_identity": {
+        "bytes": 27569,
+        "LF": 262,
+        "CR": 0,
+        "git_blob": "fad76284d4c3521a05b0832beac2389e1de520fc",
+        "sha256": "3771ce6b58d444fb42a98bfc443dda773917ce4030a73b3fc70f755f270b276f"
+      },
+      "match": true,
+      "reading": {
+        "mode": "new complete personal semantic reading after formal handoff",
+        "path_actually_displayed": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates-source-ledger.md",
+        "inclusive_LF_ranges": [
+          [
+            1,
+            135
+          ],
+          [
+            136,
+            262
+          ]
+        ],
+        "completed_by_observed_UTC": "2026-10-12 08:19:14 UTC",
+        "clipped": false
+      }
+    },
+    {
+      "id": "DGT-author-freeze",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/freeze.json",
+      "own_exact_received_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/freeze.json",
+      "identity": {
+        "bytes": 16336,
+        "LF": 409,
+        "CR": 0,
+        "git_blob": "4ba61214434da097bd6999371de76530bf8b5596",
+        "sha256": "85eac64e3138b405fdc17ea6c6d76652ecb4fbc9936d927f55521549cfe6a212"
+      },
+      "copy_identity": {
+        "bytes": 16336,
+        "LF": 409,
+        "CR": 0,
+        "git_blob": "4ba61214434da097bd6999371de76530bf8b5596",
+        "sha256": "85eac64e3138b405fdc17ea6c6d76652ecb4fbc9936d927f55521549cfe6a212"
+      },
+      "match": true,
+      "reading": {
+        "mode": "new complete personal semantic reading after formal handoff",
+        "path_actually_displayed": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/freeze.json",
+        "inclusive_LF_ranges": [
+          [
+            1,
+            210
+          ],
+          [
+            211,
+            409
+          ]
+        ],
+        "completed_by_observed_UTC": "2026-10-12 08:18:54 UTC",
+        "clipped": false
+      }
+    }
+  ],
+  "direct_math_main_review_objects": [
+    {
+      "id": "RADM-main",
+      "category": "primary proof",
+      "pair": "RADM",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments.md",
+      "identity": {
+        "bytes": 23288,
+        "LF": 308,
+        "CR": 0,
+        "git_blob": "b7aa77e26e44c34eded36427c005723c75c4e931",
+        "sha256": "047c0d420f865495ad5214dca4aff29dc4cc859f060a3630939a3d18f5829c97"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own immediately preceding full source-only reading, plus current targeted reread",
+        "inclusive_display_ranges": [
+          [
+            1,
+            175
+          ]
+        ],
+        "completion_clock_UTC": "2026-10-12 08:21:38 UTC",
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 308,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 08:02:07 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Original P two-pair sourced-plus-vacuum law; complete union roots; exact admitted finite cap, actual h-plus/hit/allocation; RAD12 and RAD18-21 fractional density theorem.",
+      "limits_and_role": "No conditional rare-history root moment, no unweighted full-space clock or source substitution; positive response and small kappa remain unpaid.",
+      "new_ancestor_votes": 0,
+      "canonical_binding": {
+        "current_basis": "Exact local author/reviewer frozen source only; no new RADM publication assertion."
+      }
+    },
+    {
+      "id": "RADM-review",
+      "category": "complete matching review",
+      "pair": "RADM",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/review-original-p-root-clock-and-attachment-density-moments.md",
+      "identity": {
+        "bytes": 29744,
+        "LF": 221,
+        "CR": 0,
+        "git_blob": "a50de2cab631f7be10cdf502d272449c232d26bb",
+        "sha256": "c0785d800b66ae470117883db4be03b2d2d3775d5efdf35dec06ad6bbcc9023b"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own immediately preceding whole review reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 221,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 08:02:33 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Activation complete stated-scope review of exact RADM-v1; verifies original-law projection-before-root sequence and corrections already in author freeze.",
+      "limits_and_role": "One existing activation RADM vote only; source-only receipt and DGT review add zero RADM votes.",
+      "new_ancestor_votes": 0,
+      "canonical_binding": {
+        "current_basis": "Exact local author/reviewer frozen source only; no new RADM publication assertion."
+      }
+    },
+    {
+      "id": "OPRM-main",
+      "category": "primary proof",
+      "pair": "OPRM",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/original-p-two-source-gaussian-root-moments.md",
+      "identity": {
+        "bytes": 26121,
+        "LF": 372,
+        "CR": 0,
+        "git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+        "sha256": "73dc4f884b1cf06153e8256afe636d809001f9d59a512c8f947e72deb2f27734"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "fresh complete reread of own previously fully read exact source",
+        "inclusive_display_ranges": [
+          [
+            1,
+            190
+          ],
+          [
+            191,
+            372
+          ]
+        ],
+        "completion_clock_UTC": "2026-10-12 08:19:54 UTC",
+        "current_whole_object_display": true,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 372,
+        "completed_by_UTC_if_repeated_here": null,
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Original P higher union-root moments under a fixed general envelope; one open path with V cancellation; OPRM28-32 exact record family and original joint Holder.",
+      "limits_and_role": "Proper Q moments or later IIC statements are not P input; no endpoints, rare-history conditioning, arbitrary-family intersection or all-real upgrade.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 1,
+        "old_personal_reading": {
+          "mode": "fresh complete reread of an already personally fully read source",
+          "whole_object_LF": 372,
+          "new_semantic_display_ranges": [
+            [
+              1,
+              130
+            ],
+            [
+              131,
+              260
+            ],
+            [
+              261,
+              372
+            ]
+          ],
+          "no_inherited_reading": true,
+          "actual_read_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/sources/01-original-p-two-source-gaussian-root-moments.md",
+          "completed_by_UTC": "2026-10-12 06:41:29 UTC",
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-two-source-gaussian-root-moments.md",
+        "current_basis": "Exact earlier local frozen main/review subject and my personal full read; current five-identity check.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "OPRM-review",
+      "category": "complete matching review",
+      "pair": "OPRM",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/review-original-p-two-source-gaussian-root-moments.md",
+      "identity": {
+        "bytes": 26137,
+        "LF": 211,
+        "CR": 0,
+        "git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+        "sha256": "cea5140814dc7f05c4d160ba1130ee898548bb788ebbc84162e765482f7eefe7"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "fresh complete reread of own previous full independent review",
+        "inclusive_display_ranges": [
+          [
+            1,
+            110
+          ],
+          [
+            111,
+            211
+          ]
+        ],
+        "completion_clock_UTC": "2026-10-12 08:20:01 UTC",
+        "current_whole_object_display": true,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 211,
+        "completed_by_UTC_if_repeated_here": null,
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "My exact complete OPRM review binds the372-LF main and32 numbered statements; no extra ancestor vote.",
+      "limits_and_role": "Old complete OPRM ticket does not automatically supply a DGT ticket or inherit deeper source reads to a recipient.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 8,
+        "old_personal_reading": {
+          "mode": "retained own earlier complete personal reading; current byte/copy guard only",
+          "whole_object_LF": 211,
+          "new_semantic_display_ranges": [],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-two-source-gaussian-root-moments.md",
+        "current_basis": "Exact earlier local frozen main/review subject and my personal full read; current five-identity check.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "RGT-main",
+      "category": "primary proof",
+      "pair": "RGT",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/root-moment-response-gates/conditional-root-moments-and-pool-response-gates.md",
+      "identity": {
+        "bytes": 21306,
+        "LF": 280,
+        "CR": 0,
+        "git_blob": "0d2c6d6486c281757feb0b32252304320596cfaf",
+        "sha256": "ac63682212ec45ce40c0656e81137d99c63b23ed74c0ff624c6fb1e868d45466"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "fresh complete reread of own previously fully read exact source",
+        "inclusive_display_ranges": [
+          [
+            1,
+            145
+          ],
+          [
+            146,
+            280
+          ]
+        ],
+        "completion_clock_UTC": "2026-10-12 08:19:42 UTC",
+        "current_whole_object_display": true,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 280,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:18:51 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Conditional original-P padding, Lq response tails, unbounded-density sine payment, actual observer and actual finite-measure mass energy; all RGT1-27 read.",
+      "limits_and_role": "RGT itself remains conditional HYP; DGT separately pays its moment premise on E_eta. Positive response and native surplus are not furnished.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 4,
+        "old_personal_reading": {
+          "mode": "fresh complete reread of an already personally fully read source",
+          "whole_object_LF": 280,
+          "new_semantic_display_ranges": [
+            [
+              1,
+              145
+            ],
+            [
+              146,
+              280
+            ]
+          ],
+          "no_inherited_reading": true,
+          "actual_read_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/sources/04-conditional-root-moments-and-pool-response-gates.md",
+          "completed_by_UTC": "2026-10-12 06:41:29 UTC",
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-root-moments-and-pool-response-gates.md",
+        "current_basis": "Exact earlier local frozen main/review subject and my personal full read; current five-identity check.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "RGT-review",
+      "category": "complete matching review",
+      "pair": "RGT",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/review-conditional-root-moments-and-pool-response-gates.md",
+      "identity": {
+        "bytes": 25547,
+        "LF": 187,
+        "CR": 0,
+        "git_blob": "7c75f81c664cdc19cc357e8f26db5cc37f437d23",
+        "sha256": "29ee1d3b37130513b4a55bdab57fcdb97335e8ba99b89394c19382763203dda0"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "fresh complete reread of own previously fully read exact review",
+        "inclusive_display_ranges": [
+          [
+            1,
+            96
+          ],
+          [
+            97,
+            187
+          ]
+        ],
+        "completion_clock_UTC": "2026-10-12 08:19:47 UTC",
+        "current_whole_object_display": true,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 187,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:39:19 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Occupation exact complete conditional RGT review, actual four frozen subjects; source roles and no-OPRM-at-formation history retained.",
+      "limits_and_role": "One existing RGT vote; this source read does not add a RGT, OPRM or DGT vote by itself.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 11,
+        "old_personal_reading": {
+          "mode": "new full later-delivered source review/provenance reading",
+          "whole_object_LF": 187,
+          "new_semantic_display_ranges": [
+            [
+              1,
+              100
+            ],
+            [
+              101,
+              187
+            ]
+          ],
+          "no_inherited_reading": true,
+          "actual_read_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/received/rgt-review/review.md",
+          "completed_by_UTC": "2026-10-12 06:39:19 UTC",
+          "source_copy_note": "This separately archived numbered copy is byte-identical to the received copy actually displayed in full."
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-conditional-root-moments-and-pool-response-gates.md",
+        "current_basis": "Exact earlier local frozen main/review subject and my personal full read; current five-identity check.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "GRC-main",
+      "category": "additional adopted theorem",
+      "pair": "GRC",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-main.md",
+      "identity": {
+        "bytes": 28323,
+        "LF": 369,
+        "CR": 0,
+        "git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+        "sha256": "80e58ccf761745286ab9b1a9de084736aa141c9038d3133dc40624aad1c28db9"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own whole canonical source, plus current targeted reread",
+        "inclusive_display_ranges": [
+          [
+            1,
+            115
+          ]
+        ],
+        "completion_clock_UTC": "2026-10-12 08:21:38 UTC",
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 369,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:01:00 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Exact strict records, half-open full-real selected intervals, upper/lower logarithmic density, full-displacement envelope and original mark-only xi moment.",
+      "limits_and_role": "Uses original p marginal part of GRC11 only; Q root moment and completed-loss conclusions not renamed P root theorem.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 18,
+        "old_personal_reading": {
+          "mode": "retained own whole canonical source and complete review reading, plus current targeted reread",
+          "whole_object_LF": 369,
+          "new_semantic_display_ranges": [
+            [
+              1,
+              112
+            ]
+          ],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+          "prior_six_sources_complete_by_UTC": "2026-10-12 06:01:00 UTC",
+          "actual_read_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/sources/18-GRC-main.md",
+          "current_targeted_read_complete_by_UTC": "2026-10-12 06:41:29 UTC"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md",
+        "own_prior_fixed_ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+        "current_operation": "Exact local bytes rebound to my retained prior canonical/main and complete-review reading; no new connector call.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "GRC-review",
+      "category": "complete matching review",
+      "pair": "GRC",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-review.md",
+      "identity": {
+        "bytes": 25651,
+        "LF": 137,
+        "CR": 0,
+        "git_blob": "9a53fd280d1edff7269235f0dac11628ceff798f",
+        "sha256": "0249f67fbd8e8ca052bbb5099ed0ce7858f6bdd3aad60c7e53598419cb529760"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own whole canonical review; current raw identity string binding only",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 137,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:01:00 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Complete original record theorem review; raw367-LF subject recovered from369-LF canonical by only its2-LF publication prefix.",
+      "limits_and_role": "No fresh entire review display claim; no new GRC or ancestor vote.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 19,
+        "old_personal_reading": {
+          "mode": "retained own earlier complete personal reading; current byte/copy guard only",
+          "whole_object_LF": 137,
+          "new_semantic_display_ranges": [],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+          "prior_six_sources_complete_by_UTC": "2026-10-12 06:01:00 UTC"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md",
+        "own_prior_fixed_ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+        "current_operation": "Exact local bytes rebound to my retained prior canonical/main and complete-review reading; no new connector call.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "PPD-main",
+      "category": "additional adopted construction",
+      "pair": "PPD",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/genuine-padding-pool-mass-and-response-certificate-decay.md",
+      "identity": {
+        "bytes": 28613,
+        "LF": 296,
+        "CR": 0,
+        "git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72",
+        "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own whole direct source reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 296,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:23:02 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Original two-pair law; nominal/ordinary pool including isolated observed vertices; unselected H_par padding; T contained in generating root; full physical kernel and fixed-source passage.",
+      "limits_and_role": "No selection inside padding, no fresh deleted-graph response replacement, no whole-infinite-configuration countability claim.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 20,
+        "old_personal_reading": {
+          "mode": "retained own earlier complete personal reading; current byte/copy guard only",
+          "whole_object_LF": 296,
+          "new_semantic_display_ranges": [],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+          "prior_preparation_four_sources_complete_by_UTC": "2026-10-12 06:23:02 UTC"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md",
+        "own_prior_fixed_ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+        "current_operation": "Exact local bytes rebound to my retained prior canonical/main and complete-review reading; no new connector call.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "PPD-review",
+      "category": "complete matching review",
+      "pair": "PPD",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/review-genuine-padding-pool-mass-and-response-certificate-decay.md",
+      "identity": {
+        "bytes": 31709,
+        "LF": 197,
+        "CR": 0,
+        "git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733",
+        "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own whole matching review reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 197,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:23:02 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Exact complete PPD review and whole canonical/raw main identity retained.",
+      "limits_and_role": "Existing nonblocking countable-coordinate versus whole-configuration wording note remains source history; not a DGT repair.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 21,
+        "old_personal_reading": {
+          "mode": "retained own earlier complete personal reading; current byte/copy guard only",
+          "whole_object_LF": 197,
+          "new_semantic_display_ranges": [],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+          "prior_preparation_four_sources_complete_by_UTC": "2026-10-12 06:23:02 UTC"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-genuine-padding-pool-mass-and-response-certificate-decay.md",
+        "own_prior_fixed_ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+        "current_operation": "Exact local bytes rebound to my retained prior canonical/main and complete-review reading; no new connector call.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "MGC-main",
+      "category": "additional adopted physical moment",
+      "pair": "MGC",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/uniform-pool-response-mass-gate-and-density-cost.md",
+      "identity": {
+        "bytes": 19103,
+        "LF": 278,
+        "CR": 0,
+        "git_blob": "cb8107ac0aa92aaa0fd10aa58f5799756f474fb1",
+        "sha256": "c9e88ffec1bf252d21607f54ef2f9369ea8e3a99a4358c90b089977b0f93de57"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own whole direct source reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 278,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:23:02 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Actual original P exponential Y bound and D<=ZY with lambda V W_E normalization; original MCE ancestry retained at contract depth.",
+      "limits_and_role": "No changed source law or fresh Gaussian proof inferred; older bounded/high-q density mechanism not directly extended to current unbounded q<2.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 23,
+        "old_personal_reading": {
+          "mode": "retained own earlier complete personal reading; current byte/copy guard only",
+          "whole_object_LF": 278,
+          "new_semantic_display_ranges": [],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+          "prior_preparation_four_sources_complete_by_UTC": "2026-10-12 06:23:02 UTC"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-pool-response-mass-gate-and-density-cost.md",
+        "own_prior_fixed_ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+        "current_operation": "Exact local bytes rebound to my retained prior canonical/main and complete-review reading; no new connector call.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "MGC-review",
+      "category": "complete matching review",
+      "pair": "MGC",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/review-uniform-pool-response-mass-gate-and-density-cost.md",
+      "identity": {
+        "bytes": 21358,
+        "LF": 193,
+        "CR": 0,
+        "git_blob": "f768ca1e12a69d7d11ab6ee2585dd80ac9288775",
+        "sha256": "ab79f0e534057010f151872b0868fc01756655f91864706c2859c4e070db43c7"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own whole matching review reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 193,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:23:02 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Complete MGC matching review; same actual law and normalized response/exponential input.",
+      "limits_and_role": "No fresh deeper MCE/SP/CFK/NPF primary-body audit in DGT phase and zero new ancestor votes.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 22,
+        "old_personal_reading": {
+          "mode": "retained own earlier complete personal reading; current byte/copy guard only",
+          "whole_object_LF": 193,
+          "new_semantic_display_ranges": [],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+          "prior_preparation_four_sources_complete_by_UTC": "2026-10-12 06:23:02 UTC"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-pool-response-mass-gate-and-density-cost.md",
+        "own_prior_fixed_ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+        "current_operation": "Exact local bytes rebound to my retained prior canonical/main and complete-review reading; no new connector call.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "ICT-main",
+      "category": "comparison only",
+      "pair": "ICT",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/initial-crossed-pair-tails-and-attachment-transfer.md",
+      "identity": {
+        "bytes": 26244,
+        "LF": 427,
+        "CR": 0,
+        "git_blob": "c4555b7a576a1079f672990494362f8356e9bd37",
+        "sha256": "9ac1c4e5de2991d9478a319a77b5ef568fca1561f66c9d2b4a7929fa73657351"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own exact full independent-review subject reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 427,
+        "completed_by_UTC_if_repeated_here": null,
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Old q=2s/(s+1), q-prime=2s/(s-1) density cost and finite-cap actual kappa interface, only for explicit method comparison.",
+      "limits_and_role": "No E1 feasibility inferred through this old interface, no universal method impossibility or priority claim.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 24,
+        "old_personal_reading": {
+          "mode": "retained own whole ICT main and complete independent review, plus current targeted reread",
+          "whole_object_LF": 427,
+          "new_semantic_display_ranges": [
+            [
+              1,
+              55
+            ],
+            [
+              180,
+              302
+            ],
+            [
+              303,
+              345
+            ]
+          ],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/source-ledger.json",
+          "actual_read_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/sources/24-initial-crossed-pair-tails-and-attachment-transfer.md",
+          "current_targeted_read_complete_by_UTC": "2026-10-12 06:41:29 UTC"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/initial-crossed-pair-tails-and-attachment-transfer.md",
+        "own_prior_fixed_ref": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+        "current_operation": "Exact frozen/local bytes and my retained earlier two-file connector binding; no new remote call.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "ICT-review",
+      "category": "complete comparison-source review",
+      "pair": "ICT",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/review-initial-crossed-pair-tails-and-attachment-transfer.md",
+      "identity": {
+        "bytes": 25854,
+        "LF": 185,
+        "CR": 0,
+        "git_blob": "e0f70980c7480e3a0c559f728544a2ba12da748c",
+        "sha256": "1899a731019f7cd1c42802ebf94c7d38efc8caeaa7acaf6ebe3c0b2c13ae0145"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own exact full review/self-reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 185,
+        "completed_by_UTC_if_repeated_here": null,
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "My one complete ICT review remains bound to427-LF original main.",
+      "limits_and_role": "No new ICT vote or DGT vote inherited.",
+      "new_ancestor_votes": 0,
+      "prior_PRT_personal_record_exact_reference": {
+        "ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "old_index": 25,
+        "old_personal_reading": {
+          "mode": "retained own earlier complete personal reading; current byte/copy guard only",
+          "whole_object_LF": 185,
+          "new_semantic_display_ranges": [],
+          "no_inherited_reading": true,
+          "retained_personal_read_evidence": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/source-ledger.json"
+        },
+        "current_claim": "Own earlier record reuse, not a fresh repeat of all older displays or deeper sources."
+      },
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-initial-crossed-pair-tails-and-attachment-transfer.md",
+        "own_prior_fixed_ref": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+        "current_operation": "Exact frozen/local bytes and my retained earlier two-file connector binding; no new remote call.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "PRT-main",
+      "category": "comparison only",
+      "pair": "PRT",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/root-moment-response-synthesis/original-p-moments-and-actual-attachment-response-tails.md",
+      "identity": {
+        "bytes": 11680,
+        "LF": 182,
+        "CR": 0,
+        "git_blob": "1ea542ddd411fecefa076d3d544e643a68766047",
+        "sha256": "1919e98460d93db4ae8de2ae95ae165bbc1578634ed6c027d675bef031734ee4"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own exact full independent-review subject reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 182,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:36:43 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "Earlier OPRM/RGT/ICT composition retains actual sqrt(kappa_f) cost; can be better when actual kappa is small.",
+      "limits_and_role": "Not a new DGT proof prerequisite; no universal dominance, positive response, small kappa or full-scale closure supplied.",
+      "new_ancestor_votes": 0,
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-moments-and-actual-attachment-response-tails.md",
+        "current_basis": "Exact earlier local frozen main/review subject and my personal full read; current five-identity check.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    },
+    {
+      "id": "PRT-review",
+      "category": "complete comparison-source review",
+      "pair": "PRT",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/review-original-p-moments-and-actual-attachment-response-tails.md",
+      "identity": {
+        "bytes": 20589,
+        "LF": 146,
+        "CR": 0,
+        "git_blob": "b7cfb1567fffc281b5cb02fdfd3ed5d54fb01404",
+        "sha256": "594548ee649d19696e97fa03a73607bc84783a184574769f239702face1e4d16"
+      },
+      "matches_author_five_identity": true,
+      "whole_body_personally_read": true,
+      "current_reading": {
+        "mode": "retained own exact full review/self-reading",
+        "inclusive_display_ranges": [],
+        "completion_clock_UTC": null,
+        "current_whole_object_display": false,
+        "clipped": false
+      },
+      "retained_prior_personal_reading": {
+        "owner": "/root/frontier_review",
+        "whole_LF": 146,
+        "completed_by_UTC_if_repeated_here": "2026-10-12 06:48:56 UTC",
+        "exact_own_immutable_anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/freeze.json",
+        "not_another_actors_reading": true
+      },
+      "adopted_exact_contract": "My one complete PRT review and its original182-LF main binding; retained own self-read.",
+      "limits_and_role": "No old PRT ticket moved to DGT and no author/root reception treated as independent vote.",
+      "new_ancestor_votes": 0,
+      "canonical_binding": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-moments-and-actual-attachment-response-tails.md",
+        "current_basis": "Exact earlier local frozen main/review subject and my personal full read; current five-identity check.",
+        "author_reported_later_tree": "ff7c027213b03b57523195eac10fd019792729ca",
+        "later_tree_not_newly_audited_here": true
+      }
+    }
+  ],
+  "retained_complete_RADM_provenance": [
+    {
+      "id": "RADM-author-ledger",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "identity": {
+        "bytes": 67427,
+        "LF": 1309,
+        "CR": 0,
+        "git_blob": "30b650e3443d4781702be4802c5e2113e1f7f608",
+        "sha256": "b8c6a0153ea29601a7cb341a6267c63901052931626b236c184f8e132c530904"
+      },
+      "matches_expected": true,
+      "prior_personal_read": {
+        "owner": "/root/frontier_review",
+        "phase": "separate immediately preceding RADM source-only preparation",
+        "whole_object": true,
+        "inclusive_actual_display_ranges": [
+          [
+            1,
+            350
+          ],
+          [
+            351,
+            700
+          ],
+          [
+            701,
+            1050
+          ],
+          [
+            1051,
+            1309
+          ]
+        ],
+        "completed_by_UTC": "2026-10-12 08:03:22 UTC",
+        "anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-ledger.json"
+      },
+      "current_operation": "byte/identity reuse only, not a new whole-body semantic display",
+      "scope": "Full formation/source/read-domain provenance retained; author/reviewer nested source reading not inherited; zero new RADM or ancestor votes."
+    },
+    {
+      "id": "RADM-author-freeze",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/freeze.json",
+      "identity": {
+        "bytes": 11199,
+        "LF": 209,
+        "CR": 0,
+        "git_blob": "e8ce13721ca93b101458fcdf65db3c44427d0374",
+        "sha256": "bce40d91e24abd2e69cfcd23ff4f394611ac4f207778af967c2e593bc9fd882b"
+      },
+      "matches_expected": true,
+      "prior_personal_read": {
+        "owner": "/root/frontier_review",
+        "phase": "separate immediately preceding RADM source-only preparation",
+        "whole_object": true,
+        "inclusive_actual_display_ranges": [
+          [
+            1,
+            209
+          ]
+        ],
+        "completed_by_UTC": "2026-10-12 08:02:07 UTC",
+        "anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-ledger.json"
+      },
+      "current_operation": "byte/identity reuse only, not a new whole-body semantic display",
+      "scope": "Full formation/source/read-domain provenance retained; author/reviewer nested source reading not inherited; zero new RADM or ancestor votes."
+    },
+    {
+      "id": "RADM-review-ledger",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/source-ledger.json",
+      "identity": {
+        "bytes": 92447,
+        "LF": 1831,
+        "CR": 0,
+        "git_blob": "bb1b536938aaa60cd181064c1ca1efd5379b6d3b",
+        "sha256": "9776c11cb20588b866b62836527a5c0e8da1a1fa960c035ebf7f27808b00b21d"
+      },
+      "matches_expected": true,
+      "prior_personal_read": {
+        "owner": "/root/frontier_review",
+        "phase": "separate immediately preceding RADM source-only preparation",
+        "whole_object": true,
+        "inclusive_actual_display_ranges": [
+          [
+            1,
+            380
+          ],
+          [
+            381,
+            760
+          ],
+          [
+            761,
+            1140
+          ],
+          [
+            1141,
+            1500
+          ],
+          [
+            1501,
+            1831
+          ]
+        ],
+        "completed_by_UTC": "2026-10-12 08:04:08 UTC",
+        "anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-ledger.json"
+      },
+      "current_operation": "byte/identity reuse only, not a new whole-body semantic display",
+      "scope": "Full formation/source/read-domain provenance retained; author/reviewer nested source reading not inherited; zero new RADM or ancestor votes."
+    },
+    {
+      "id": "RADM-review-freeze",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/freeze.json",
+      "identity": {
+        "bytes": 16912,
+        "LF": 473,
+        "CR": 0,
+        "git_blob": "a985d6bc62a58ec302ceef04ecb1b6f93a03365c",
+        "sha256": "bea53fda4d3663ed49a9dcdb3aee87125c9036571cce277ebcc24466e959be1f"
+      },
+      "matches_expected": true,
+      "prior_personal_read": {
+        "owner": "/root/frontier_review",
+        "phase": "separate immediately preceding RADM source-only preparation",
+        "whole_object": true,
+        "inclusive_actual_display_ranges": [
+          [
+            1,
+            260
+          ],
+          [
+            261,
+            473
+          ]
+        ],
+        "completed_by_UTC": "2026-10-12 08:02:52 UTC",
+        "anchor": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-ledger.json"
+      },
+      "current_operation": "byte/identity reuse only, not a new whole-body semantic display",
+      "scope": "Full formation/source/read-domain provenance retained; author/reviewer nested source reading not inherited; zero new RADM or ancestor votes."
+    }
+  ],
+  "canonical_raw_binding": {
+    "clock": "2026-10-12T08:22:15.719061+00:00",
+    "source": "GRC-main",
+    "canonical_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-main.md",
+    "canonical_identity": {
+      "bytes": 28323,
+      "LF": 369,
+      "CR": 0,
+      "git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+      "sha256": "80e58ccf761745286ab9b1a9de084736aa141c9038d3133dc40624aad1c28db9"
+    },
+    "prefix_bytes": 335,
+    "prefix_LF": 2,
+    "raw_identity": {
+      "bytes": 27988,
+      "LF": 367,
+      "CR": 0,
+      "git_blob": "8446450998210312479edbe531ea356ed31ba6d4",
+      "sha256": "280422f2b177321c2ea9b682a6224660576ed0c87d5b8af46ea4ab160dd9110e"
+    },
+    "raw_expected": {
+      "bytes": 27988,
+      "LF": 367,
+      "CR": 0,
+      "git_blob": "8446450998210312479edbe531ea356ed31ba6d4",
+      "sha256": "280422f2b177321c2ea9b682a6224660576ed0c87d5b8af46ea4ab160dd9110e"
+    },
+    "raw_match": true,
+    "reconstruction_matches": true,
+    "review_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-review.md",
+    "review_identity": {
+      "bytes": 25651,
+      "LF": 137,
+      "CR": 0,
+      "git_blob": "9a53fd280d1edff7269235f0dac11628ceff798f",
+      "sha256": "0249f67fbd8e8ca052bbb5099ed0ce7858f6bdd3aad60c7e53598419cb529760"
+    },
+    "review_names_raw_blob": true,
+    "review_names_raw_sha256": true,
+    "operation": "self-authored text/byte binding only; prior whole main/review reading retained; current main targeted LF1-115 only; review text string-search is not a fresh whole review reading"
+  },
+  "identity_only_author_guard_objects": [
+    {
+      "id": "B23",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/history/dgt-prefreeze-notation-draft.md",
+      "identity": {
+        "bytes": 16882,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "f4fce045d4cd514a632012a207d89b525d29be4a",
+        "sha256": "514b4f8c3062f1d716ddb16382120d9e91d06d8aabb14a59959d389bac363039"
+      },
+      "matches_expected": true,
+      "current_reading": "bytes/hash only; historical draft and root publication ledger not semantically read in DGT phase"
+    },
+    {
+      "id": "B24",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-prt/continuation-original-p-moments-and-response-tails-2026-10-12.json",
+      "identity": {
+        "bytes": 124476,
+        "LF": 2450,
+        "CR": 0,
+        "git_blob": "60a107addb5375e4329f0f357a497de7c7bf150c",
+        "sha256": "8c927c3d8181ea1e1c00004170c664e4db786d4bd744bb2786c5ba61fc106907"
+      },
+      "matches_expected": true,
+      "current_reading": "bytes/hash only; historical draft and root publication ledger not semantically read in DGT phase"
+    }
+  ],
+  "complete_author_input_identity_receipt": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/input-identity-check.json",
+    "identity": {
+      "bytes": 17646,
+      "LF": 490,
+      "CR": 0,
+      "git_blob": "99abfb92c817565c4805a8056909c3fa634e8896",
+      "sha256": "27113bba2f5f52475c493f0ac06768e95909ed9f40b308b6731aaa696b8671a8"
+    },
+    "named_objects": 24,
+    "failures": [],
+    "all_named_source_main_review_provenance_and_history_objects_match": true,
+    "scope": "Named exact inputs only. No whole workspace/repository inventory, no current-head claim, no reading inferred from hashes."
+  },
+  "own_prior_reading_anchor_identities": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+      "identity": {
+        "bytes": 49758,
+        "LF": 1086,
+        "CR": 0,
+        "git_blob": "6313fb8251666bbd0c9ccede9d9a9ba81e87c428",
+        "sha256": "a80f117c448452e3d1fca71ee769b6fafdda81f0135e180eda408c6f9057f328"
+      },
+      "current_operation": "byte/hash and own earlier reading receipt lookup; not current fresh whole-body reading"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+      "identity": {
+        "bytes": 31388,
+        "LF": 632,
+        "CR": 0,
+        "git_blob": "6eee544f7865b08c22c821d1b91824678856c4d1",
+        "sha256": "f689eae84e0eff626fa91e86bedfebdabc5d7831285457dbc517e4fb7a5554fc"
+      },
+      "current_operation": "byte/hash and own earlier reading receipt lookup; not current fresh whole-body reading"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/source-ledger.json",
+      "identity": {
+        "bytes": 69806,
+        "LF": 1692,
+        "CR": 0,
+        "git_blob": "9e61d4aaae7835922b63bb82574843f814aedf90",
+        "sha256": "fb5fe644a29dad5271a3fe4a5034a679f942a873dc85c14ac05d969e9f36df93"
+      },
+      "current_operation": "byte/hash and own earlier reading receipt lookup; not current fresh whole-body reading"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+      "identity": {
+        "bytes": 64960,
+        "LF": 1411,
+        "CR": 0,
+        "git_blob": "09f23ecfc5d7462848ea78f8e96321031a95790a",
+        "sha256": "0eb8d52ef1af8f1707dee871182237fb218d6f3b4bc933d51393aeeee938912f"
+      },
+      "current_operation": "byte/hash and own earlier reading receipt lookup; not current fresh whole-body reading"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/freeze.json",
+      "identity": {
+        "bytes": 28022,
+        "LF": 735,
+        "CR": 0,
+        "git_blob": "b82b0936c257446713c68c662d0d696da4cf5f6b",
+        "sha256": "ef9b38b98159e9dfb84601e723f0e2ed1b4a354a71b3a6446ef050f484c19a65"
+      },
+      "current_operation": "byte/hash and own earlier reading receipt lookup; not current fresh whole-body reading"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-only-radm-preparation.md",
+      "identity": {
+        "bytes": 7450,
+        "LF": 58,
+        "CR": 0,
+        "git_blob": "96b2ea9b106b062d6690e5f450a88a165015f822",
+        "sha256": "3a0e9c07d9cc41bbc01c221d4670ee521c64a758087195793bf7c80f060cc02f"
+      },
+      "current_operation": "byte/hash and own earlier reading receipt lookup; not current fresh whole-body reading"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-ledger.json",
+      "identity": {
+        "bytes": 37798,
+        "LF": 777,
+        "CR": 0,
+        "git_blob": "5d065b1fc8146490668083330143768607723074",
+        "sha256": "9128120ee437d0bc35901ce604b41e7e4b952ae5a7cb17d5720ba08476bd8ec4"
+      },
+      "current_operation": "byte/hash and own earlier reading receipt lookup; not current fresh whole-body reading"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/freeze.json",
+      "identity": {
+        "bytes": 11426,
+        "LF": 299,
+        "CR": 0,
+        "git_blob": "84ec2b96192c32da6bb57b76df8171de800aead9",
+        "sha256": "e4c41813692fa98051709b14786548af7cc79ef3f6395f3ef53713c48d8f4e9a"
+      },
+      "current_operation": "byte/hash and own earlier reading receipt lookup; not current fresh whole-body reading"
+    }
+  ],
+  "read_totals": {
+    "candidate_objects_fully_read": 3,
+    "candidate_LF": 919,
+    "distinct_direct_main_review_objects_with_personal_full_read": 16,
+    "distinct_direct_main_review_LF": 3989,
+    "current_full_reread_source_objects": 4,
+    "current_full_reread_source_LF": 1050,
+    "retained_full_source_objects": 12,
+    "retained_full_source_LF": 2939,
+    "current_targeted_RADM_LF": 175,
+    "current_targeted_GRC_LF": 115,
+    "targeted_reading_is_overlap_not_additional_whole_objects": true,
+    "retained_RADM_provenance_objects": 4,
+    "retained_RADM_provenance_LF": 3822,
+    "no_other_actor_reading_inherited": true,
+    "no_new_whole_old_1411_LF_PRT_ledger_semantic_read": true
+  },
+  "numbered_coverage": [
+    {
+      "item": "DGT1",
+      "scope": "Original P, complete Gaussian normalizers and degree",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT2",
+      "scope": "Exact supported density, finite cap, pre-color score and separate alive/loss bounds",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT3",
+      "scope": "Complete union roots, one-root inclusion and actual possible pool",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT4",
+      "scope": "Actual full-graph physical kernel, normalized D, D<=ZY, exponential Y and zero pool",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT5",
+      "scope": "Same strict records and full-real selected intervals; different Xi width",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT6",
+      "scope": "Fixed strict original-mark and original-root moments",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT7",
+      "scope": "Compatible fixed same-family exponents and score envelope",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT8",
+      "scope": "RADM projection-before-root and joint Holder with slack; exact Cden and m<=3",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT9",
+      "scope": "Unselected padding and Jensen; p^(-r_g) root-to-pool bound",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT10",
+      "scope": "Positive gamma and three conjugate exponents; actual response definitions",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT11",
+      "scope": "Full two-term tail split, total integrability, zero cases and lambda cost",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT12",
+      "scope": "E5/4 strict parameter arithmetic",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT13",
+      "scope": "Fixed n27 sixth-root moment, density norm and tail",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT14",
+      "scope": "E1 strict149/100,39/10,27/20, gamma1/90,tau351",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT15",
+      "scope": "Fixed n61 margin1/310 and E1 tail",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT16",
+      "scope": "Separate actual positive response premise and relative retention",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT17",
+      "scope": "Explicit growing gate without lambda growth assumption",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT18",
+      "scope": "Unchanged channel, original observer, unit coefficients and zero pool",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT19",
+      "scope": "Paid frequency versus signal/error constants",
+      "disposition": "PASS within precise source and stated premise scope"
+    },
+    {
+      "item": "DGT20",
+      "scope": "Actual centered response, actual mass conditional expectation, m<=3 and energy cost",
+      "disposition": "PASS within precise source and stated premise scope"
+    }
+  ],
+  "complete_unnumbered_coverage": [
+    "All opening authorship, OPEN and claim declarations",
+    "Entire Section1 original probability, current-source distinction, coincidences, alive/loss cap, pool and physical-kernel construction",
+    "Entire Section2 same-family strict exponents, density projection ordering, unselected pool transfer and finite-cap scope",
+    "Entire Section3 low/high-Y proof, exponential supremum, finite total response, zero cases and retained lambda cost",
+    "Entire Section4 two finite odd-order payments, strict arithmetic, lower/upper density distinction, nested record-family argument and method-only ICT/PRT comparison",
+    "Entire Section5 relative and absolute gate limits, no radius inference, original observation, unbounded-density sine extension, centering, true positive mass and zero-intensity conventions",
+    "Entire Section6 exact source depth, fixed-R infinite construction before R variation, finite horizon/cap distinctions and all open original-target obligations",
+    "Whole262-LF author ledger and409-LF freeze, actual formation/source ownership, old pending states and author metadata assertions"
+  ],
+  "analytic_checks": {
+    "original_probability": "P_R=pi_R(a,b)pi_R(x,y)P^{a triangle b,empty}; target pair is not a second current-source pair. All current counts, collisions and Gaussian tails retained.",
+    "normalizers": "xi original mark likelihood; Zcup=W_Kcup/lambda; Z=W_E/lambda; Y=A_N/V; D=T_N/(lambda V W_E); no V^2 swap or new source normalization.",
+    "density_order": "RADM legal actual-hit unread-first coarse projection precedes same-sample complete-root clock; one allocation in j, joint Holder has slack constant one.",
+    "padding_order": "Conditional Jensen under original unselected H_par, not under jP; T subset K_a subset Kcup.",
+    "E5_4": "Fixed s5/3,rd=rg6,q3/2;59/60<1;alpha1/3,gamma1,tau6; n27 tail125/31>4,lower logdensity1/21. All arithmetic checked by hand.",
+    "E1": "Fixed s149/100,rd=rg39/10,q27/20;qprime27/7;11573/11622<1;alpha7/27,gamma1/90,tau351;n61 tail59/31 exceeds19/10 by1/310; lower/upper densities1/6,1/4. All arithmetic checked by hand.",
+    "tail_integrability": "Three-factor Holder gives finite E[jZY] before literal response subtraction; zero B/K/W_E branches separate.",
+    "growing_gate": "A_R=1+R+lambda; L_R=2A_R^(alpha/gamma+epsilon) gives absolute tail; ratios alpha/gamma1/3 and70/3 retained. Relative retention requires actual positive a_R.",
+    "observer_and_energy": "Original visible statistic and kernel, E[jY]<=HqBq, exact signal/error quarter coefficients, actual conditional probability jP/m only if m>0, finite-measure Cauchy and m<=3 give denominator48.",
+    "limits": "Fixed physical source construction/full original priors and fixed-R sums already built; only admitted finite caps; no new whole-current total variation, rare-history uniform moment, infinite-cap process or R-uniform moving-hole limit."
+  },
+  "remaining_obligations": [
+    "Actual positive full-pool/selected response is an independent premise",
+    "Unscaled density UI and fixed response gate do not follow from lambda-powered norm",
+    "Growing L_R and shrinking theta_R retain all observation-energy losses",
+    "Actual lambda times hit-probability rate and small kappa remain unpaid",
+    "Full-space query-origin escape and arbitrary-history conditional root normalizer remain unpaid",
+    "Native-versus-physical response comparison remains unpaid",
+    "No arbitrary collapse-family intersection or all-real-scale upgrade",
+    "Original fixed-power all-positive-real-mesh unique real tempered field, all real Schwartz mixed moments, non-Gaussianity, scalar OS/clustering, smooth separated kernels and normalized2-point/full finite-admissible Mobius/SCT covariance remain OPEN"
+  ],
+  "source_faults_and_recovery": {
+    "candidate_body_clipping": 0,
+    "mathematical_source_body_clipping": 0,
+    "current_metadata_display_clipping": [
+      {
+        "time": "2026-10-12 08:20:53 UTC",
+        "source": "own prior PRT source-ledger selected key dump",
+        "reported_original_tokens": 11184,
+        "budget": 8000,
+        "lost_middle_recovery": "direct_source_objects indices12-21 fully displayed separately by08:21:07; no unseen output used",
+        "candidate_or_source_body_clipping": false
+      }
+    ],
+    "metadata_identity_failures": 0,
+    "canonical_raw_failures": 0,
+    "unresolved_faults": [],
+    "author_or_source_historical_faults": "Preserved in exact older ledgers/freezes, not relabeled as this reviewers current failures or newly requested repairs.",
+    "received_helpers": "No code body read, execution, import or mathematical recomputation."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "CAS_enumeration_simulation_formal_checkers": 0,
+    "received_helper_code_body_read_execution_import": 0,
+    "Git_CLI": 0,
+    "remote_reads_current_DGT_phase": 0,
+    "remote_mutations": 0,
+    "peer_common_author_or_old_frozen_mutations": 0,
+    "AGENTS2": 0,
+    "Python": "uv run --no-project python, self-authored text/JSON/path/byte/hash only",
+    "new_writes_scope": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt",
+    "analysis_method": "Written analytic reconstruction; no computed proof or numerical verification."
+  },
+  "report_artifact": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/review-fractional-attachment-density-moments-and-growing-response-gates.md",
+    "identity": {
+      "bytes": 20192,
+      "LF": 154,
+      "CR": 0,
+      "git_blob": "9ce48d9a949f0c0931d79b9fe158c0329c92d867",
+      "sha256": "57cd318f85bcb4b3d1b9596dbcc6c2acf904de791ef62800bbc842713ab57fc5"
+    },
+    "full_self_read_ranges": [
+      [
+        1,
+        82
+      ],
+      [
+        83,
+        154
+      ]
+    ],
+    "complete_by_observed_UTC": "2026-10-12 08:27:17 UTC",
+    "report_changes_after_self_read": 0
+  },
+  "administrative_artifacts": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/initial-candidate-identities.json",
+      "identity": {
+        "bytes": 2716,
+        "LF": 55,
+        "CR": 0,
+        "git_blob": "643c582fb9ff15ffc79128a67599dc66f127b9e2",
+        "sha256": "914416ea541c03282ad5812fda311262480d904767a39b8979f32d88bc402404"
+      },
+      "role": "Self-authored text/JSON/byte metadata; no mathematics run and no extra semantic ancestor credit."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/input-identity-check.json",
+      "identity": {
+        "bytes": 17646,
+        "LF": 490,
+        "CR": 0,
+        "git_blob": "99abfb92c817565c4805a8056909c3fa634e8896",
+        "sha256": "27113bba2f5f52475c493f0ac06768e95909ed9f40b308b6731aaa696b8671a8"
+      },
+      "role": "Self-authored text/JSON/byte metadata; no mathematics run and no extra semantic ancestor credit."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/canonical-raw-bindings.json",
+      "identity": {
+        "bytes": 1580,
+        "LF": 41,
+        "CR": 0,
+        "git_blob": "1b902853e67a22c56a909a7f62f9af2902f14dc0",
+        "sha256": "925c33189f1b3c27d1d9e1fd131920bbac91b14fbe03dbbc7cffaeeab67d0e4b"
+      },
+      "role": "Self-authored text/JSON/byte metadata; no mathematics run and no extra semantic ancestor credit."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/prior-personal-read-evidence.json",
+      "identity": {
+        "bytes": 22477,
+        "LF": 445,
+        "CR": 0,
+        "git_blob": "032a8d4b7c8ea2bbb483e785988780bc1f480345",
+        "sha256": "f1787423f4f44d196c7d476270604b912c8d6b7be0786db5f47587623ea5228c"
+      },
+      "role": "Self-authored text/JSON/byte metadata; no mathematics run and no extra semantic ancestor credit."
+    }
+  ],
+  "no_reading_inheritance": "A recipient must personally read the final three delivered objects. Reading this review or ledger does not confer the reviewers underlying direct or ancestral source reading.",
+  "finalization": "This complete ledger is now written; its complete semantic self-read, immutable-input guard and final freeze will be recorded only after occurring. Author/root reception and publication remain unasserted."
+}

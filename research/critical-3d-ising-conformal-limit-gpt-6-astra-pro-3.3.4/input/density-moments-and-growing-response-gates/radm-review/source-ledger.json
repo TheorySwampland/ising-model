@@ -1,0 +1,1831 @@
+{
+  "schema": "ising-3.3.4-RADM-complete-independent-review-source-ledger-v1",
+  "unit": "Ising 3.3.4",
+  "candidate": "RADM-v1",
+  "reviewer": "/root/explore_activation",
+  "metadata_created_UTC": "2026-10-12T07:46:57.388966+00:00",
+  "original_problem_status": "OPEN",
+  "verdict": {
+    "decision": "PASS within exact frozen stated and adopted-source scope",
+    "analytical_completion_observed_UTC": "2026-10-12 07:33:46 UTC",
+    "new_complete_RADM_votes": 1,
+    "new_ancestor_votes": 0,
+    "mandatory_findings": [],
+    "optional_findings": [],
+    "unresolved_blockers": [],
+    "author_repairs_requested": [],
+    "author_versions_reviewed": [
+      "RADM-v1 final frozen main b7aa77e26e44c34eded36427c005723c75c4e931"
+    ],
+    "original_problem_solved": false,
+    "author_or_parent_reception_or_publication_preclaimed": false
+  },
+  "review_main": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/review-original-p-root-clock-and-attachment-density-moments.md",
+    "identity": {
+      "bytes": 29744,
+      "LF": 221,
+      "CR": 0,
+      "git_blob": "a50de2cab631f7be10cdf502d272449c232d26bb",
+      "sha256": "c0785d800b66ae470117883db4be03b2d2d3775d5efdf35dec06ad6bbcc9023b"
+    },
+    "scope": "Complete report; whole self-read and subsequent freeze will be recorded separately after actual completion."
+  },
+  "formation_and_independence": {
+    "RADM_sole_new_author": "/root/explore_occupation",
+    "parent_RADM_role": "Question and status only; no new proof formation or repair disclosed by author/parent. Old root AGO/AD2/OPRM contributions remain attributed there.",
+    "reviewer_clock_before_first_RADM_access": "2026-10-12 07:22:35 UTC",
+    "reviewer_preassignment_RADM_body_or_derivation_access": false,
+    "reviewer_RADM_proof_formation_or_repair": false,
+    "reviewer_prefreeze_proof_correspondence_with_author": false,
+    "reviewer_prior_roles": [
+      "MWA author",
+      "ICT coauthor with root",
+      "RGT coauthor with root",
+      "RRC author",
+      "AGO complete independent nonauthor reviewer",
+      "Prior read-only source intakes and author receptions"
+    ],
+    "old_roles_not_new_votes": true,
+    "topic_blindness_not_claimed": true,
+    "RGT_RRC_not_used_as_RADM_proof_sources": true,
+    "separate_RRC_kept_frozen": true,
+    "PRT_synthesis_access": false
+  },
+  "candidate_subjects": [
+    {
+      "name": "original-p-root-clock-and-attachment-density-moments.md",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments.md",
+      "identity": {
+        "bytes": 23288,
+        "LF": 308,
+        "CR": 0,
+        "git_blob": "b7aa77e26e44c34eded36427c005723c75c4e931",
+        "sha256": "047c0d420f865495ad5214dca4aff29dc4cc859f060a3630939a3d18f5829c97"
+      },
+      "all_five_identities_match_original_copy_and_parent_notice": true,
+      "reviewer_complete_semantic_read": true,
+      "reviewer_read_ranges": [
+        [
+          1,
+          308
+        ]
+      ],
+      "reviewer_read_completed_by_UTC": "2026-10-12 07:23:25 UTC",
+      "additional_current_full_reread": [
+        [
+          1,
+          308
+        ]
+      ],
+      "additional_reread_by_UTC": "2026-10-12 07:31:31 UTC"
+    },
+    {
+      "name": "original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "identity": {
+        "bytes": 67427,
+        "LF": 1309,
+        "CR": 0,
+        "git_blob": "30b650e3443d4781702be4802c5e2113e1f7f608",
+        "sha256": "b8c6a0153ea29601a7cb341a6267c63901052931626b236c184f8e132c530904"
+      },
+      "all_five_identities_match_original_copy_and_parent_notice": true,
+      "reviewer_complete_semantic_read": true,
+      "reviewer_read_ranges": [
+        [
+          1,
+          430
+        ],
+        [
+          431,
+          850
+        ],
+        [
+          851,
+          1309
+        ]
+      ],
+      "reviewer_read_completed_by_UTC": "2026-10-12 07:24:20 UTC",
+      "additional_current_full_reread": [],
+      "additional_reread_by_UTC": null
+    },
+    {
+      "name": "freeze.json",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/freeze.json",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/freeze.json",
+      "identity": {
+        "bytes": 11199,
+        "LF": 209,
+        "CR": 0,
+        "git_blob": "e8ce13721ca93b101458fcdf65db3c44427d0374",
+        "sha256": "bce40d91e24abd2e69cfcd23ff4f394611ac4f207778af967c2e593bc9fd882b"
+      },
+      "all_five_identities_match_original_copy_and_parent_notice": true,
+      "reviewer_complete_semantic_read": true,
+      "reviewer_read_ranges": [
+        [
+          1,
+          209
+        ]
+      ],
+      "reviewer_read_completed_by_UTC": "2026-10-12 07:23:25 UTC",
+      "additional_current_full_reread": [],
+      "additional_reread_by_UTC": null
+    }
+  ],
+  "author_history_preservation": {
+    "author_freeze_created_UTC": "2026-10-12T07:05:54.680206+00:00",
+    "author_final_freeze_selfread_guards_by": "2026-10-12 07:06:25 UTC",
+    "semantics": "These times and author history are fully read author declarations, not reviewer-witnessed executions.",
+    "whole_author_ledger_copy_preserved": {
+      "name": "original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "identity": {
+        "bytes": 67427,
+        "LF": 1309,
+        "CR": 0,
+        "git_blob": "30b650e3443d4781702be4802c5e2113e1f7f608",
+        "sha256": "b8c6a0153ea29601a7cb341a6267c63901052931626b236c184f8e132c530904"
+      },
+      "all_five_identities_match_original_copy_and_parent_notice": true,
+      "reviewer_complete_semantic_read": true,
+      "reviewer_read_ranges": [
+        [
+          1,
+          430
+        ],
+        [
+          431,
+          850
+        ],
+        [
+          851,
+          1309
+        ]
+      ],
+      "reviewer_read_completed_by_UTC": "2026-10-12 07:24:20 UTC",
+      "additional_current_full_reread": [],
+      "additional_reread_by_UTC": null
+    },
+    "author_new_proof_formation_declaration": {
+      "author": "/root/explore_occupation",
+      "parent_role": "/root assigned a bounded post-OPRM analytic question and received progress descriptions; no proof step or repair from parent in this candidate.",
+      "prior_roles_retained": [
+        "Current parent and this author coauthored AGO, AD2 and OPRM; these are separately credited accepted sources, not shared current RADM formation.",
+        "This author independently reviewed conditional RGT before this task. That role and the later RGT author-reception administrative message do not contribute a RADM proof or new vote."
+      ],
+      "new_step": "Fractional power of actual hit-retaining density -> original coarse fee projection -> weighted concavity of actual losses -> same-P rooted query clock -> original joint root/initial moment.",
+      "not_new": [
+        "Weighted convexity, Holder, nonnegative monotone convergence and Markov truncation as general analysis.",
+        "AGO actual allocation/projection/support, LC original monotonicity/genealogy, OPRM higher original-P root moment and GRC exact initial moment/scale family.",
+        "ICT prior cap-free lower-q density norms and its initial-tail result; AEV early-index/finite-depth paid sectors."
+      ],
+      "prospective_reviewers": "No new proof body or formula was sent directly to any prospective RADM reviewer before freeze.",
+      "PRT_synthesis_boundary": "No reading, opening, copying, modification, review or proof formation of PRT / root-moment-response-synthesis."
+    },
+    "author_failure_revision_history": {
+      "new_source_fetch_failures": 0,
+      "source_byte_mismatches": 0,
+      "unresolved_display_truncations": 0,
+      "prefreeze_author_scope_corrections": 1,
+      "correction_detail": "The initial draft unnecessarily identified L0 and all Lk with the truncated loss ceiling Z0. The full sources only needed separate sum h+<=Z0 and Lk<=xi. This author removed that strengthening and replaced the intermediate Z0^q cost by Z0 xi^(q-1), leaving all final displayed density/hit bounds unchanged. The initial draft is preserved exactly, never submitted as a reviewed frozen version.",
+      "formatting_repairs": [
+        "Two literal LaTex escapes in the first text write were detected on full self-read: the admitted substack was split by an rm escape and a Psi backslash was missing. They were repaired as text; no mathematical program was used.",
+        "A literal escaped apostrophe was cleaned before final identity calculation; notation for delta_R, ordinary t and the attachment/test normalizer was clarified."
+      ],
+      "not_chosen_routes": [
+        "The coarse-known-root fee moment was a preliminary analytic direction only; it did not become a separate candidate or vote.",
+        "Directly replacing a hit posterior by an unconditional original P hit probability remained invalid.",
+        "No new entropy/KL allocation payment or product-of-means estimate was adopted."
+      ],
+      "upstream_histories_retained": [
+        "AEV v1 had one mandatory supported-h+ correction, resolved in final v2; not a zero-issue v1 claim.",
+        "LC v1 had one mandatory stopped-index correction, resolved in final v2; not a new after-nu comparison.",
+        "AGO/AD2/OPRM/ICT frozen author pending-language reflects their formation history; matching later reviews are bound separately and old text remains unchanged."
+      ]
+    },
+    "prefreeze_history_main": {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/history/author-draft-before-alive-envelope-scope-check.md",
+      "identity": {
+        "bytes": 21688,
+        "LF": 309,
+        "CR": 0,
+        "git_blob": "1a8424a6b92397bfbc0f8476bed05e87fd47ee40",
+        "sha256": "f4bcb71044374529c10ac60900c25f7bd438a9846d130f2a7c7e70dba7c4e5d1"
+      },
+      "scope": "Full byte identity checked; current semantic LF1-75 only. Unsubmitted author history, not another reviewed version or vote."
+    },
+    "prefreeze_correction_record": {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/author-scope-correction.json",
+      "identity": {
+        "bytes": 2158,
+        "LF": 48,
+        "CR": 0,
+        "git_blob": "514ab200f8c2493b2482834b4d00f336d190a506",
+        "sha256": "f4a8cae3d315fdd703c1a590bdcbdd9712f73eb07a44031d7410b6f86fbe3a13"
+      },
+      "scope": "Current full semantic LF1-48 read by07:30:09. Author self-correction, not reviewer requested."
+    },
+    "correction_scope": "Final separates Lk<=xi from sum h+<=Z0. Correct intermediate joint cost is Z0 xi^(q-1), then xi^q; no L0=Z0 or Lk<=Z0 inference from decrement cap.",
+    "historical_author_draft_independent_votes": 0,
+    "old_ancestor_repairs": [
+      "LC v1 one mandatory stopped-index correction, resolved in v2, one continuing review.",
+      "AEV v1 one mandatory supported-loss correction, resolved in v2, one continuing review."
+    ],
+    "preserved_pending_words": "Old author mains/ledgers keep their actual pending review history; later exact reviewed objects are bound separately."
+  },
+  "reviewer_actual_chronology": [
+    {
+      "at": "07:22:35",
+      "event": "Standalone clock before any RADM file access."
+    },
+    {
+      "at": "07:23:16.987910",
+      "event": "Candidate three five identities and copies matched."
+    },
+    {
+      "by": "07:23:25",
+      "event": "Main308 and author freeze209 fully read."
+    },
+    {
+      "by": "07:24:20",
+      "event": "Source ledger1309 fully read; candidate total1826LF."
+    },
+    {
+      "at": "07:24:59.599071",
+      "event": "14source original/author/reviewer copy identity checks,28 metadata-only guards."
+    },
+    {
+      "by": "07:25:40",
+      "event": "OPRM main372/review211 freshly fully read."
+    },
+    {
+      "by": "07:25:59",
+      "event": "JH147/EL168 freshly fully read."
+    },
+    {
+      "between": [
+        "07:29:36",
+        "07:32:24"
+      ],
+      "event": "Own old source-read evidence verified; six old bodies1408LF entirely reread, targeted old source and author-correction reads."
+    },
+    {
+      "by": "07:33:33",
+      "event": "P57 two exact-byte sources checked against own old complete read records; direct normalizer verified."
+    },
+    {
+      "at": "07:33:46",
+      "event": "Analytical review of31numbered items and all unnumbered proofs/scope complete; stated-scope PASS formed."
+    },
+    {
+      "by": "07:39:46",
+      "event": "First complete new review report written."
+    },
+    {
+      "at": "07:43:17",
+      "event": "Metadata dict schema assertion before source-ledger write; no author or source mutation."
+    },
+    {
+      "at": "07:44:15",
+      "event": "Compact named-five-field check confirmed42source copies and28guards unchanged; event preserved."
+    }
+  ],
+  "chronology_date_timezone": "All above clock times 2026-10-12 UTC; later final self-read/freezing recorded afterward.",
+  "reading_totals": {
+    "cumulative_full_bodies": 16,
+    "cumulative_full_LF": 3977,
+    "author_declared_direct_bodies": 14,
+    "author_declared_direct_LF": 3403,
+    "additional_P57_bodies": 2,
+    "additional_P57_LF": 574,
+    "fresh_first_full_bodies": 4,
+    "fresh_first_full_LF": 898,
+    "retained_full_bodies": 12,
+    "retained_full_LF": 3079,
+    "retained_full_bodies_currently_entirely_reread": 6,
+    "retained_full_LF_currently_entirely_reread": 1408,
+    "current_full_body_reads_including_rereads": 10,
+    "current_full_LF_including_rereads": 2306,
+    "candidate_complete_bodies": 3,
+    "candidate_complete_LF": 1826,
+    "identity_does_not_imply_semantic_reading": true
+  },
+  "sources": [
+    {
+      "label": "AGO-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/AGO-main.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/AGO-main.md",
+      "identity": {
+        "bytes": 31224,
+        "LF": 457,
+        "CR": 0,
+        "git_blob": "c8d12faf593679a356f3433978612c2fe481df3c",
+        "sha256": "84850a05746fcf427ee870565ed7c6b55e69e4b2fa8126488cde6429deea04cd"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "AGO-main",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-allocation-cost-and-gaussian-occupation.md",
+          "ref": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "c8d12faf593679a356f3433978612c2fe481df3c",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-allocation-cost-and-gaussian-occupation.md",
+          "displayed_first_line": "# Physical allocation cost and Gaussian query occupation",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "AGO-main",
+        "classification": "retained_complete_current_full_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            457
+          ]
+        ],
+        "cumulative_distinct_LF": 457,
+        "current_continuous_ranges": [
+          [
+            1,
+            250
+          ],
+          [
+            251,
+            457
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:30:09 UTC",
+        "retained_personal_read_evidence": "Own AGO complete nonauthor review; own ICT source-ledger LF63,117,153 at same identity.",
+        "adopted_use_and_limits": "Actual loss budget, physical projection, allocation cancellation, same-sample root genealogy and attachment support.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/0/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Direct proof input: AGO3 separate actual supported-loss budget, AGO4–5 true coarse physical projection, AGO7–8 one-allocation cancellation, AGO23–24 actual hit support and full attachment restoration. No fresh proper-Q future transfer and no reuse of an unbounded-score ordinary comparison.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "AGO-review",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/review-physical-allocation-cost-and-gaussian-occupation.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/AGO-review.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/AGO-review.md",
+      "identity": {
+        "bytes": 32279,
+        "LF": 213,
+        "CR": 0,
+        "git_blob": "a6a6a1720c1fea0389d523d303932912f6d6f23d",
+        "sha256": "6fa8fa9407de602bbe9b9dbb4399a2544eca32b57838626ea3281a5fcf1535e8"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "AGO-review",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-allocation-cost-and-gaussian-occupation.md",
+          "ref": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "a6a6a1720c1fea0389d523d303932912f6d6f23d",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-allocation-cost-and-gaussian-occupation.md",
+          "displayed_first_line": "# Complete independent nonauthor review: physical allocation cost and Gaussian occupation",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "AGO-review",
+        "classification": "retained_complete_current_partial_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            213
+          ]
+        ],
+        "cumulative_distinct_LF": 213,
+        "current_continuous_ranges": [
+          [
+            1,
+            130
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:32:24 UTC",
+        "retained_personal_read_evidence": "Own prior full report and self-read before04:36:11 freeze; retained by own ICT ledger LF65,119.",
+        "adopted_use_and_limits": "Complete source accepted scope and role history; this is my own old AGO ticket, not a new one.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/1/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Complete matching nonauthor review: independently accepted exact physical coarse law, h+ repair, m/source restoration, origin genealogy, support and bounded ordinary-comparison boundary. Its ancestor reading is not inherited.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "AD2-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/attachment-density-second-moment-and-certificate-cost.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/AD2-main.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/AD2-main.md",
+      "identity": {
+        "bytes": 13453,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "1ba8d33782aa4eff3b30ef1267d35fb52328c56f",
+        "sha256": "ea3c3b41830e3b88ecd61cf1f29efd53acdaf0a7cd4a709653f7c88d45f65769"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "AD2-main",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/attachment-density-second-moment-and-certificate-cost.md",
+          "ref": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "1ba8d33782aa4eff3b30ef1267d35fb52328c56f",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/attachment-density-second-moment-and-certificate-cost.md",
+          "displayed_first_line": "# Attachment completion density: second moments and explicit certificate costs",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "AD2-main",
+        "classification": "retained_complete_current_full_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            201
+          ]
+        ],
+        "cumulative_distinct_LF": 201,
+        "current_continuous_ranges": [
+          [
+            1,
+            201
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:30:49 UTC",
+        "retained_personal_read_evidence": "Own ICT source-ledger LF67,90,121: fresh full201LF at exact identity.",
+        "adopted_use_and_limits": "Actual density, m squared allocation, old weighted/finite-cap L2, pre-color extension and zero/normalization cases.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/2/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Direct density definition and same original pre-color probability; comparison with its samplewise weighted second moment, finite-cap L2 norm, normalization and raw occupation distinction. Its optional MCE rate is not adopted for a new certificate theorem here.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "AD2-review",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ad2/review-attachment-density-second-moment-and-certificate-cost.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/AD2-review.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/AD2-review.md",
+      "identity": {
+        "bytes": 24627,
+        "LF": 272,
+        "CR": 0,
+        "git_blob": "fbeb83e16da84ed4801829473f532dfc41d96145",
+        "sha256": "447407e3e4301c79ac78471e1c3e83c81c27f1a41b9e6d300fb711b9635cbc32"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "AD2-review",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-attachment-density-second-moment-and-certificate-cost.md",
+          "ref": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "fbeb83e16da84ed4801829473f532dfc41d96145",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-attachment-density-second-moment-and-certificate-cost.md",
+          "displayed_first_line": "# AD2-v1 完整独立非作者审查：实际 attachment 密度的二阶矩与证书成本",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "AD2-review",
+        "classification": "retained_complete",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            272
+          ]
+        ],
+        "cumulative_distinct_LF": 272,
+        "current_continuous_ranges": [],
+        "current_ranges_complete_by_UTC": null,
+        "retained_personal_read_evidence": "Own ICT source-ledger LF76-78,90,130-132,155 records full final review/source-ledger/freeze.",
+        "adopted_use_and_limits": "Old final subject/disposition and exact scope; no inherited deeper source read.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/3/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Complete matching review read to preserve the true two-allocation-factor second cost, actual-heavy/count mixture, event and finite-cap boundaries. Existing AD2 vote remains its own.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "ICT-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/sources/ICT-main.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/ICT-main.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/ICT-main.md",
+      "identity": {
+        "bytes": 26244,
+        "LF": 427,
+        "CR": 0,
+        "git_blob": "c4555b7a576a1079f672990494362f8356e9bd37",
+        "sha256": "9ac1c4e5de2991d9478a319a77b5ef568fca1561f66c9d2b4a7929fa73657351"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "ICT-main",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/initial-crossed-pair-tails-and-attachment-transfer.md",
+          "ref": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "c4555b7a576a1079f672990494362f8356e9bd37",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/initial-crossed-pair-tails-and-attachment-transfer.md",
+          "displayed_first_line": "# Initial crossed-pair tails and attachment-density transfer",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "ICT-main",
+        "classification": "retained_complete_current_partial_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            427
+          ]
+        ],
+        "cumulative_distinct_LF": 427,
+        "current_continuous_ranges": [
+          [
+            210,
+            350
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:31:31 UTC",
+        "retained_personal_read_evidence": "Own coauthored main fully self-read before05:13:05freeze; own final-review author reception binds exact427LF.",
+        "adopted_use_and_limits": "Compare same-P q_s, old cap removal, initial tails and real sqrt(lambda) cost; own author role disclosed.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/4/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Direct existing-result comparison: ICT23–34 original completion, already cap-free q=2s/(s+1) transfer, strict E_eta moment range and retained lambda cost. Exact pair-law/source discussion also checked. No new MCE/response consequence is imported.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "ICT-review",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/sources/ICT-final-review.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/ICT-review.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/ICT-review.md",
+      "identity": {
+        "bytes": 25854,
+        "LF": 185,
+        "CR": 0,
+        "git_blob": "e0f70980c7480e3a0c559f728544a2ba12da748c",
+        "sha256": "1899a731019f7cd1c42802ebf94c7d38efc8caeaa7acaf6ebe3c0b2c13ae0145"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "ICT-review",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-initial-crossed-pair-tails-and-attachment-transfer.md",
+          "ref": "693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "e0f70980c7480e3a0c559f728544a2ba12da748c",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/693be88fc9fbb52a58e1b5cdbd56b2cf75ad9f79/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-initial-crossed-pair-tails-and-attachment-transfer.md",
+          "displayed_first_line": "# ICT-v1 完整非作者独立复核",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "ICT-review",
+        "classification": "retained_complete",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            185
+          ]
+        ],
+        "cumulative_distinct_LF": 185,
+        "current_continuous_ranges": [],
+        "current_ranges_complete_by_UTC": null,
+        "retained_personal_read_evidence": "Own author-reception LF25-48 records full review LF1-100/101-185 completed by05:37:14 at exact identity.",
+        "adopted_use_and_limits": "Old exact complete nonauthor review, personally received; no new ICT independent vote.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/5/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Complete matching independent review; confirms ICT actual finite-cap scope, original P, fixed exponents and existing q range. Its original early-source/new-source reading and old AD2 vote do not become current RADM source reading or votes.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "OPRM-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/original-p-two-source-gaussian-root-moments.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/OPRM-main.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/OPRM-main.md",
+      "identity": {
+        "bytes": 26121,
+        "LF": 372,
+        "CR": 0,
+        "git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+        "sha256": "73dc4f884b1cf06153e8256afe636d809001f9d59a512c8f947e72deb2f27734"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "exact local frozen author/final-review object",
+        "remote_ref": null,
+        "note": "Main and final review both fully read; subject identities matched. This phase does not claim OPRM remote publication."
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "OPRM-main",
+        "classification": "fresh_complete",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            372
+          ]
+        ],
+        "cumulative_distinct_LF": 372,
+        "current_continuous_ranges": [
+          [
+            1,
+            200
+          ],
+          [
+            201,
+            372
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:25:40 UTC",
+        "retained_personal_read_evidence": null,
+        "adopted_use_and_limits": "Same original sourced-plus-vacuum P root union, exact E_eta, strict root moments, initial mark moments and joint original-P Holder.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/6/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Direct new root input: OPRM4–5 exact original sourced-plus-vacuum P, complete root union and lambda normalization; OPRM28–32 exact E_eta, original initial-mark moments and same-P joint-moment condition. Sixth root moment at eta=5/4 is adopted from the newly independently reviewed theorem.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "OPRM-review",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/review-original-p-two-source-gaussian-root-moments.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/OPRM-review.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/OPRM-review.md",
+      "identity": {
+        "bytes": 26137,
+        "LF": 211,
+        "CR": 0,
+        "git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+        "sha256": "cea5140814dc7f05c4d160ba1130ee898548bb788ebbc84162e765482f7eefe7"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "exact local frozen author/final-review object",
+        "remote_ref": null,
+        "note": "Main and final review both fully read; subject identities matched. This phase does not claim OPRM remote publication."
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "OPRM-review",
+        "classification": "fresh_complete",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            211
+          ]
+        ],
+        "cumulative_distinct_LF": 211,
+        "current_continuous_ranges": [
+          [
+            1,
+            211
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:25:40 UTC",
+        "retained_personal_read_evidence": null,
+        "adopted_use_and_limits": "Fresh full final nonauthor source review matched to372LFmain; no proper-Q relabeling/conditional-history bound/family intersection inherited.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/7/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Complete final nonauthor review, bound to the same original main. All 32 equation/limit conclusions were reread, especially no Q-to-P relabeling, no root equality requirement, no arbitrary conditional-history moment and no family-intersection assertion. Source votes remain OPRM only.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "LC-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/sources/LC.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/LC-main.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/LC-main.md",
+      "identity": {
+        "bytes": 15923,
+        "LF": 197,
+        "CR": 0,
+        "git_blob": "2d07f11cd00e83175838285793609b2d17a27f97",
+        "sha256": "904ffc6100cebcc358e80a29aa9a39251ca27727aaa4ef061e6044b1f7683d78"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "LC-main",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/common-loss-late-clock-payment-v2-batch43.md",
+          "ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "2d07f11cd00e83175838285793609b2d17a27f97",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/76ceb465a295f60f4cd03e9441ae3df6f8499cb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/common-loss-late-clock-payment-v2-batch43.md",
+          "displayed_first_line": "# Late Gaussian-clock payment for the original common-prefix loss",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "LC-main",
+        "classification": "retained_complete_current_full_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            197
+          ]
+        ],
+        "cumulative_distinct_LF": 197,
+        "current_continuous_ranges": [
+          [
+            1,
+            197
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:30:09 UTC",
+        "retained_personal_read_evidence": "Own AGO review source JSON exact LC.md row FULL1-197, also own ICT source-ledger.",
+        "adopted_use_and_limits": "Alive ceiling<=xi, original stop, deterministic rooted-origin containment; proper-Q root moments not imported.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/8/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Direct alive monotonicity Lk<=1_A xi and stopped k<nu convention. Its original rooted-origin argument is a deterministic mechanism under the original nominal policy. Its Q moment and first-hit tail theorem are not new RADM estimates.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "LC-review",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/sources/LC_review.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/LC-review.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/LC-review.md",
+      "identity": {
+        "bytes": 18149,
+        "LF": 108,
+        "CR": 0,
+        "git_blob": "1e2b7a1123f26bb536ce6ad297f2fab19ada2cde",
+        "sha256": "cc373141729b7dc2fec3518f22936feeef3a53a1f9ae199d983de54718e8504c"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "LC-review",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-common-loss-late-clock-payment-batch43.md",
+          "ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "1e2b7a1123f26bb536ce6ad297f2fab19ada2cde",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/76ceb465a295f60f4cd03e9441ae3df6f8499cb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-common-loss-late-clock-payment-batch43.md",
+          "displayed_first_line": "# Complete nonauthor review: common-loss late-clock payment",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "LC-review",
+        "classification": "retained_complete_current_full_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            108
+          ]
+        ],
+        "cumulative_distinct_LF": 108,
+        "current_continuous_ranges": [
+          [
+            1,
+            108
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:30:49 UTC",
+        "retained_personal_read_evidence": "Own AGO review source JSON exact LC_review.md row FULL1-108.",
+        "adopted_use_and_limits": "Complete continuing review including one historical mandatory stopped-index repair resolved in v2.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/9/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Complete continuing v1-to-v2 review; one historical mandatory stopped-index correction was resolved. Only final v2 adopted; no unqualified after-nu density comparison. No independent LC vote supplied here.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "JH-checkpoint",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/next-exploration/joint-hit-cost-checkpoint.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/JH-checkpoint.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/JH-checkpoint.md",
+      "identity": {
+        "bytes": 13503,
+        "LF": 147,
+        "CR": 0,
+        "git_blob": "ae9d6300becb42a543de079cf6063064fe95e7c6",
+        "sha256": "63be908dee805b76681f300967112a5df7600cf14ca4223f67e1ee46ccebea07"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "exact local frozen unreviewed author checkpoint",
+        "remote_ref": null,
+        "note": "No existing matching independent review; not represented as an accepted theorem."
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "JH-checkpoint",
+        "classification": "fresh_complete",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            147
+          ]
+        ],
+        "cumulative_distinct_LF": 147,
+        "current_continuous_ranges": [
+          [
+            1,
+            147
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:25:59 UTC",
+        "retained_personal_read_evidence": null,
+        "adopted_use_and_limits": "Entire unreviewed author diagnostic of original posterior theta/kappa boundary; zero theorem votes. Direct PJP5 normalizer audited separately.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/10/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Full bounded author checkpoint, zero independent theorem votes. Compared exact original kappa/heavy-posterior interface and joint-hit obstruction; RAD30 is also directly algebraically reconstructed in the new main. Not a premise for RAD12.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "EL-checkpoint",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/entropy-exploration/likelihood-loss-allocation-entropy-checkpoint.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/EL-checkpoint.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/EL-checkpoint.md",
+      "identity": {
+        "bytes": 12580,
+        "LF": 168,
+        "CR": 0,
+        "git_blob": "5b18d6223d018312754408e066066457f21b27d9",
+        "sha256": "2bb32916bf4566e36fa9ae4cab08fdc22e87b7f8e19721c103f4f1e655b89e45"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "exact local frozen unreviewed author checkpoint",
+        "remote_ref": null,
+        "note": "No existing matching independent review; not represented as an accepted theorem."
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "EL-checkpoint",
+        "classification": "fresh_complete",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            168
+          ]
+        ],
+        "cumulative_distinct_LF": 168,
+        "current_continuous_ranges": [
+          [
+            1,
+            168
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:25:59 UTC",
+        "retained_personal_read_evidence": null,
+        "adopted_use_and_limits": "Entire unreviewed entropy/allocation cost diagnostic; no premise for RAD12, no new physical counterexample or theorem vote.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/11/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Full bounded author checkpoint, zero independent theorem votes. Read to avoid claiming the old weighted Holder/log/fractional-allocation interpolation as new and to preserve the unpaid information/entropy term. No entropy improvement asserted.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "AEV-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/sources/AEV_main.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/AEV-main.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/AEV-main.md",
+      "identity": {
+        "bytes": 23680,
+        "LF": 301,
+        "CR": 0,
+        "git_blob": "78a3b414abf42d4a9ca6921908da1369306292d6",
+        "sha256": "f3ea3edc3bd4c6d8e9016df685f5849f230bfd10e66b9267f5bbb33abce8cfcd"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "AEV-main",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-unread-edge-activation-budget.md",
+          "ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "78a3b414abf42d4a9ca6921908da1369306292d6",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/76ceb465a295f60f4cd03e9441ae3df6f8499cb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-unread-edge-activation-budget.md",
+          "displayed_first_line": "# Physical fee budget for a finite unread-edge activation depth",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "AEV-main",
+        "classification": "retained_complete_current_full_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            301
+          ]
+        ],
+        "cumulative_distinct_LF": 301,
+        "current_continuous_ranges": [
+          [
+            40,
+            190
+          ],
+          [
+            191,
+            301
+          ],
+          [
+            1,
+            39
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:31:31 UTC",
+        "retained_personal_read_evidence": "Own MWA/AGO retained full source, exact row AEV_main.md and own ICT source-ledger.",
+        "adopted_use_and_limits": "Actual supported h+, separate decrement budget, coarse physical kernel, zero convention and original source/normalizer scope.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/12/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Additional direct scope check: AEV3 actual decrement cap and original heavy coefficient, AEV4–6 original coarse sigma field, AEV15 actual source/test normalizer. Prompted author removal of an unnecessary stronger alive-cap identification. Existing activation/early-index windows remain paid and unchanged.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "AEV-review",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/sources/AEV_review.md",
+      "author_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/sources/AEV-review.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/AEV-review.md",
+      "identity": {
+        "bytes": 24457,
+        "LF": 144,
+        "CR": 0,
+        "git_blob": "6b5e064b5192ebc81295ef5377101a8fb0ec2372",
+        "sha256": "d20600c7b3b242fd862221d592798689d1f895ff9e49ddf030cea75d1a815ee2"
+      },
+      "all_copies_match": true,
+      "author_declared_binding": {
+        "type": "fresh fixed-ref connector full-blob identity, requested display only LF1",
+        "details": {
+          "label": "AEV-review",
+          "repository": "ACACIA0047/ising-model",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-unread-edge-activation-budget.md",
+          "ref": "76ceb465a295f60f4cd03e9441ae3df6f8499cb2",
+          "requested_lines": [
+            1,
+            1
+          ],
+          "complete_file_git_blob": "6b5e064b5192ebc81295ef5377101a8fb0ec2372",
+          "display_url": "https://github.com/ACACIA0047/ising-model/blob/76ceb465a295f60f4cd03e9441ae3df6f8499cb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-unread-edge-activation-budget.md",
+          "displayed_first_line": "# Complete nonauthor review of the physical unread-edge activation budget",
+          "scope": "One-line connector binding only; full source body read separately from exact local file."
+        }
+      },
+      "binding_semantics": "Exact local five identities independently verified here; author fixed-ref one-line connector statements remain author provenance, not fresh reviewer remote observations.",
+      "reviewer_actual_reading": {
+        "label": "AEV-review",
+        "classification": "retained_complete_current_full_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            144
+          ]
+        ],
+        "cumulative_distinct_LF": 144,
+        "current_continuous_ranges": [
+          [
+            1,
+            144
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:32:24 UTC",
+        "retained_personal_read_evidence": "Own MWA/AGO retained full review at exact AEV_review.md identity.",
+        "adopted_use_and_limits": "Complete continuing review; historical h+ mandatory correction resolved, no new ancestor vote.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "author_actual_reading_declaration_location": {
+        "reviewed_author_ledger_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/received/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+        "JSON_pointer": "/sources/13/actual_reading",
+        "scope": "Entire author ledger personally read; this author declaration is not added to reviewer read credit."
+      },
+      "author_source_use_scope_preserved": "Complete matching continuing review with its historical one mandatory h+-support correction. Confirms that the cap is an actual decrement budget and not a cap on another clock/compensator. No new AEV vote.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "P57-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/sources/P57.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/P57-main.md",
+      "identity": {
+        "bytes": 29899,
+        "LF": 423,
+        "CR": 0,
+        "git_blob": "d4c9e4fdeeb3e2593b4cb0fcc49ff4751a3e1881",
+        "sha256": "60f61dfb5a25e30c9aad3c24cd3824a72fe72284d8dba42e4dca311e1accac7c"
+      },
+      "all_copies_match": true,
+      "binding": {
+        "repository": "ACACIA0047/ising-model",
+        "canonical_path": null,
+        "reported_ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+        "prior_binding_evidence": "Author acquisition ledger's fixed canonical carrier; reviewer independently parsed exact raw_text pointers and matched UTF-8 bytes.",
+        "fresh_reviewer_remote_request": false
+      },
+      "reviewer_actual_reading": {
+        "label": "P57-main",
+        "classification": "retained_complete_current_partial_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            423
+          ]
+        ],
+        "cumulative_distinct_LF": 423,
+        "current_continuous_ranges": [
+          [
+            70,
+            147
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:32:24 UTC",
+        "retained_personal_read_evidence": "Own AGO source JSON exact P57.md row FULL1-215/216-423, matched five identities again.",
+        "adopted_use_and_limits": "Direct PJP4-6: actual heavy completion and E_alpha t=varpi f<=varpi for RAD30. No full old-source persistence substitution.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "old_personal_full_read_exact_source_row": {
+        "classification": "fresh_complete",
+        "semantic_ranges": [
+          [
+            1,
+            215
+          ],
+          [
+            216,
+            423
+          ]
+        ],
+        "complete_body": true,
+        "distinct_LF": 423
+      },
+      "old_evidence_ledger": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/physical-allocation-cost-and-gaussian-occupation-review-sources.json",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "P57-review",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/sources/P57_review.md",
+      "review_copy_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/sources/P57-review.md",
+      "identity": {
+        "bytes": 18005,
+        "LF": 151,
+        "CR": 0,
+        "git_blob": "1fb11d30ff1d45f5831ae5c932e22d34b6f38974",
+        "sha256": "19a5151063141660a54aabbdba1a5935ea39ddd17548db08125d987e54bdb527"
+      },
+      "all_copies_match": true,
+      "binding": {
+        "repository": "ACACIA0047/ising-model",
+        "canonical_path": null,
+        "reported_ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+        "prior_binding_evidence": "Author acquisition ledger's fixed canonical carrier; reviewer independently parsed exact raw_text pointers and matched UTF-8 bytes.",
+        "fresh_reviewer_remote_request": false
+      },
+      "reviewer_actual_reading": {
+        "label": "P57-review",
+        "classification": "retained_complete_current_partial_reread",
+        "complete_body_personally_read": true,
+        "cumulative_semantic_ranges": [
+          [
+            1,
+            151
+          ]
+        ],
+        "cumulative_distinct_LF": 151,
+        "current_continuous_ranges": [
+          [
+            42,
+            57
+          ]
+        ],
+        "current_ranges_complete_by_UTC": "2026-10-12 07:32:24 UTC",
+        "retained_personal_read_evidence": "Own AGO source JSON exact P57_review.md row FULL1-151, matched five identities again.",
+        "adopted_use_and_limits": "Existing complete review of exact P57 main; targeted current normalizer/completion cross-check only.",
+        "author_and_old_reviewer_reading_not_inherited": true,
+        "new_ancestor_votes": 0
+      },
+      "old_personal_full_read_exact_source_row": {
+        "classification": "fresh_complete",
+        "semantic_ranges": [
+          [
+            1,
+            151
+          ]
+        ],
+        "complete_body": true,
+        "distinct_LF": 151
+      },
+      "old_evidence_ledger": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/physical-allocation-cost-and-gaussian-occupation-review-sources.json",
+      "new_ancestor_votes": 0
+    }
+  ],
+  "own_prior_personal_read_evidence": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-ago/physical-allocation-cost-and-gaussian-occupation-review-sources.json",
+      "identity": {
+        "bytes": 35855,
+        "LF": 817,
+        "CR": 0,
+        "git_blob": "9d90b061e5750c5c5095e3966966a9b7d27308f7",
+        "sha256": "b038cfe9afab4964e3fa19503a96604a9fb43a7a0d7660ce69fb1f7ef015c956"
+      },
+      "scope": "Own previously fully authored/self-read817LF source ledger. Current structured AEV/LC/P57 exact source rows and five-identity evidence only; other bodies not imported."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/initial-crossed-pair-tails-and-attachment-transfer-source-ledger.md",
+      "identity": {
+        "bytes": 38894,
+        "LF": 203,
+        "CR": 0,
+        "git_blob": "92f322586a7f66a5a637fe25152a90c5bce7d29c",
+        "sha256": "c97c32be738e644e2b7238f8d913b713e19d50fbd826f15cd0f58746597ed884"
+      },
+      "scope": "Own previously fully authored/self-read203LF source ledger. Current matching retained AGO/AD2/LC/AEV records and identities inspected; current keyword display not a fresh whole-ledger read."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/author-reception/author-acceptance-initial-crossed-pair-tails-and-attachment-transfer.md",
+      "identity": {
+        "bytes": 10830,
+        "LF": 78,
+        "CR": 0,
+        "git_blob": "b53ae6e1c28aa8cb7b80b0a7e13a2f09ee37fc25",
+        "sha256": "53771ad1759acd115a88f43dd32325894ae8347879008d93d90a0691fef41a54"
+      },
+      "scope": "Own previously full author reception of ICT final review; current LF25-48 complete reread plus navigation verifies exact prior complete185LF review/subject binding."
+    }
+  ],
+  "proof_coverage": [
+    {
+      "items": "RAD1-3",
+      "scope_checked": "Exact original double prior, sourced-plus-vacuum currents, complete positive support union and lambda normalization.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD4",
+      "scope_checked": "Separate alive xi ceiling and capped decrement budget; k<nu and preserved prefreeze correction.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD5-6",
+      "scope_checked": "True allocation/test denominator, once-only m, actual heavy/second mixtures, pre-color completed score and zero branches.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD7",
+      "scope_checked": "Samplewise allocation cancellation, h+ a<=L<=xi, no a<=1 assertion.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD8-9",
+      "scope_checked": "Exact coarse field, actual alpha completion, nonnegative score truncation, per-history restoration.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD10",
+      "scope_checked": "Same original sample rooted-origin containment and degree-six weighted clock; no Q moment transfer.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD11-12",
+      "scope_checked": "General fractional envelope, extended joint cost and zero/finiteness cases.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD13",
+      "scope_checked": "Finite-list convexity, h+ t weights, completed F envelope and retained t.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD14-15",
+      "scope_checked": "Exact fee score with m^q, coarse measurability, projection before root majorization.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD16-17",
+      "scope_checked": "Concavity on q-1<=1, zero lists/q2 endpoint, H<=Z0, same-P clock and monotone horizon limit.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD18",
+      "scope_checked": "Gaussian envelope inclusion, lambda power and genuine joint Mq.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD19-21",
+      "scope_checked": "Exact strict record family, fixed strict source moments, same-P Holder including slack; no conditioned-history upgrade.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD22-24",
+      "scope_checked": "eta5/4,s5/3,r6,q3/2;59/60;OPRM n27 sixth moment, lower logarithmic density1/21; exact constants and admitted finite-cap quantifier.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD25-26",
+      "scope_checked": "Actual selected mass tail at B and Hlambda, not unscaled UI or fixed bounded-density theorem.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD27-29",
+      "scope_checked": "Same-sample post-source physical support, original hit bound, event Holder and local Gaussian envelope with unpaid rate/escape.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD30",
+      "scope_checked": "Direct PJP5 normalizer E_alpha t=varpi f, actual heavy integral and m^2 rho omega theta.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "RAD31",
+      "scope_checked": "Conditional root-weighted normalizer, raw occupation and entropy/full-space/positive-response boundaries.",
+      "status": "checked; no requested correction"
+    },
+    {
+      "items": "All unnumbered arguments",
+      "scope_checked": "All support/null/repeated/forced branches, finite R critical law and limit order, source priors, finite-cap quantifier, actual selected mass, one ordinary comparison, source/role/history/execution and original OPEN obligations.",
+      "status": "checked; no requested correction"
+    }
+  ],
+  "metadata_only_untouched_guards": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation.md",
+      "identity": {
+        "bytes": 31224,
+        "LF": 457,
+        "CR": 0,
+        "git_blob": "c8d12faf593679a356f3433978612c2fe481df3c",
+        "sha256": "84850a05746fcf427ee870565ed7c6b55e69e4b2fa8126488cde6429deea04cd"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/physical-allocation-cost-and-gaussian-occupation-source-ledger.md",
+      "identity": {
+        "bytes": 23741,
+        "LF": 159,
+        "CR": 0,
+        "git_blob": "034254b3a03f640bb0dabfa57848585b96722371",
+        "sha256": "43526b21f4a60e6d701fb3c353a14d317be73a59d67028e026bbcb6813345d22"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/freeze.json",
+      "identity": {
+        "bytes": 2581,
+        "LF": 53,
+        "CR": 0,
+        "git_blob": "ae25aed7726d58be32db943bce0a926b6244907f",
+        "sha256": "3d161ba14ad69657c784c2b19bceeffc8a7fad917a626750271c0f7c13800be8"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/history/ago-v0-fine-eligibility-candidate.md",
+      "identity": {
+        "bytes": 24085,
+        "LF": 352,
+        "CR": 0,
+        "git_blob": "4461f74ccbe03f1795dfada9a3bdde80289b1433",
+        "sha256": "fc53e67db6f3561fb49d48f42cf3eb5693cff595aa4fb2e41eab5fd7c657b761"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/attachment-density-second-moment-and-certificate-cost.md",
+      "identity": {
+        "bytes": 13453,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "1ba8d33782aa4eff3b30ef1267d35fb52328c56f",
+        "sha256": "ea3c3b41830e3b88ecd61cf1f29efd53acdaf0a7cd4a709653f7c88d45f65769"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/attachment-density-second-moment-and-certificate-cost-source-ledger.md",
+      "identity": {
+        "bytes": 13814,
+        "LF": 103,
+        "CR": 0,
+        "git_blob": "0fab3dc6b252b59632b9f81b565a39f68ec6effb",
+        "sha256": "a9767e941db8230d62896d41d85de456520498620687b33658132d53aae5f5ed"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/freeze.json",
+      "identity": {
+        "bytes": 4019,
+        "LF": 88,
+        "CR": 0,
+        "git_blob": "d8a728140dc47f3093867bf6c3b6b4b18afeb229",
+        "sha256": "4364a7379c7d75ead05bbb6adc0f94cf913a387a4e237fd965c34442f8630aa1"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/author-acceptance-ago.json",
+      "identity": {
+        "bytes": 8231,
+        "LF": 183,
+        "CR": 0,
+        "git_blob": "cd9419373ab7cf6e9ceb5d2a6e288adfc958f919",
+        "sha256": "840a5de24f0d97a6f16f9c25fd80ddf1584ed67fa0bbb231a545faccfefe0c8b"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/followup-density/author-acceptance-ad2.json",
+      "identity": {
+        "bytes": 19337,
+        "LF": 417,
+        "CR": 0,
+        "git_blob": "4fa14f7b8d2f1e3c1ad67c7d255258425e4d1301",
+        "sha256": "6af087a43a1d072b1651157c32453f43505ba967d6153990bb55d08f94cb92e4"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/next-exploration/joint-hit-cost-checkpoint.md",
+      "identity": {
+        "bytes": 13503,
+        "LF": 147,
+        "CR": 0,
+        "git_blob": "ae9d6300becb42a543de079cf6063064fe95e7c6",
+        "sha256": "63be908dee805b76681f300967112a5df7600cf14ca4223f67e1ee46ccebea07"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/next-exploration/joint-hit-cost-checkpoint-receipt.json",
+      "identity": {
+        "bytes": 19467,
+        "LF": 56,
+        "CR": 0,
+        "git_blob": "cba1e3d795677979131df563d261035e94f6473d",
+        "sha256": "d8a2e79e09d5affee6403fd650aad8f9e7420e041420d27408fa7c278404666e"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/entropy-exploration/likelihood-loss-allocation-entropy-checkpoint.md",
+      "identity": {
+        "bytes": 12580,
+        "LF": 168,
+        "CR": 0,
+        "git_blob": "5b18d6223d018312754408e066066457f21b27d9",
+        "sha256": "2bb32916bf4566e36fa9ae4cab08fdc22e87b7f8e19721c103f4f1e655b89e45"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/entropy-exploration/likelihood-loss-allocation-entropy-checkpoint-receipt.json",
+      "identity": {
+        "bytes": 18211,
+        "LF": 46,
+        "CR": 0,
+        "git_blob": "d4f93722fb74c40c0c6d762532bd06b425e8d0c1",
+        "sha256": "3cdac425f59977af5a7005cb03d210b3fa6db95ddd2748fc3c17e85fd63d69ca"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/original-p-two-source-gaussian-root-moments.md",
+      "identity": {
+        "bytes": 26121,
+        "LF": 372,
+        "CR": 0,
+        "git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+        "sha256": "73dc4f884b1cf06153e8256afe636d809001f9d59a512c8f947e72deb2f27734"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/original-p-two-source-gaussian-root-moments-source-ledger.json",
+      "identity": {
+        "bytes": 36005,
+        "LF": 595,
+        "CR": 0,
+        "git_blob": "3fb58f1c01e78e9be6d86e32e8eab48ce8dbf60d",
+        "sha256": "79171a679291a2930741c6c3ff56940f2fd8b906a587335cfb5a46b5b6e8ba86"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/freeze.json",
+      "identity": {
+        "bytes": 8060,
+        "LF": 201,
+        "CR": 0,
+        "git_blob": "efdf5a3ffd75b9adbcee0766cdb0de01e169774c",
+        "sha256": "4990528e54e15c3cc5d5166eea1c385f1b01967a50e3c19bfc5e9d529e39cb6c"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/author-reception/author-acceptance-original-p-two-source-gaussian-root-moments.json",
+      "identity": {
+        "bytes": 39473,
+        "LF": 831,
+        "CR": 0,
+        "git_blob": "51c104ae323bc1bb2f7ea2f10c99e51f3c1203f5",
+        "sha256": "7b5b5e205e9a14d42d581714dd8155fc957ea661fac695f713d5a5663e6871d9"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/author-reception/freeze.json",
+      "identity": {
+        "bytes": 7236,
+        "LF": 172,
+        "CR": 0,
+        "git_blob": "fc528ed9b1e1330270a9aeea625a54149bc7b0d9",
+        "sha256": "1e6d0b1457db198c97951ecdcac364502f8d8f3ae08a3ffc2dd34dc15ca97727"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/review-original-p-two-source-gaussian-root-moments.md",
+      "identity": {
+        "bytes": 26137,
+        "LF": 211,
+        "CR": 0,
+        "git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+        "sha256": "cea5140814dc7f05c4d160ba1130ee898548bb788ebbc84162e765482f7eefe7"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+      "identity": {
+        "bytes": 49758,
+        "LF": 1086,
+        "CR": 0,
+        "git_blob": "6313fb8251666bbd0c9ccede9d9a9ba81e87c428",
+        "sha256": "a80f117c448452e3d1fca71ee769b6fafdda81f0135e180eda408c6f9057f328"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/freeze.json",
+      "identity": {
+        "bytes": 15302,
+        "LF": 422,
+        "CR": 0,
+        "git_blob": "999c7e846e40c41ef0e7c2bc25449a7ca71d6733",
+        "sha256": "c0fccb4d3a8013419b174656a398aaa503f751ae57f6f7a48dfab48513b1d76b"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/review-conditional-root-moments-and-pool-response-gates.md",
+      "identity": {
+        "bytes": 25547,
+        "LF": 187,
+        "CR": 0,
+        "git_blob": "7c75f81c664cdc19cc357e8f26db5cc37f437d23",
+        "sha256": "29ee1d3b37130513b4a55bdab57fcdb97335e8ba99b89394c19382763203dda0"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/conditional-root-moments-and-pool-response-gates-review-source-ledger.json",
+      "identity": {
+        "bytes": 55684,
+        "LF": 1277,
+        "CR": 0,
+        "git_blob": "da052d7531696a01653340a0b7a588d017052f11",
+        "sha256": "531eb3973e8aaba7b7fc0512ac7c10aafae516c2119717bbd4f785dc4550b184"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/freeze.json",
+      "identity": {
+        "bytes": 8364,
+        "LF": 204,
+        "CR": 0,
+        "git_blob": "ac374a88dc3bce1d2e7cbdb7f9d7c20b9f350386",
+        "sha256": "480d8421c8f9c94fd08e0a82e0a0fce18aa588f3120e5f96bbf29c80e965c83e"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/baseline.json",
+      "identity": {
+        "bytes": 20457,
+        "LF": 489,
+        "CR": 0,
+        "git_blob": "46e58a6f157c94eab71af8696b001329c3d4c3d8",
+        "sha256": "d896daa40f20d6f8a8aace9444a53e54ebca1ccb02e52c7def926745d653e818"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/canonical-bindings.json",
+      "identity": {
+        "bytes": 8659,
+        "LF": 145,
+        "CR": 0,
+        "git_blob": "f845c2364454d516747d4f4777bb25b654061dd1",
+        "sha256": "b216fdc4d3057d19b9f6283c076170481078d5b4261b1fa4c0f4f1cf23c89bf6"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/author-scope-correction.json",
+      "identity": {
+        "bytes": 2158,
+        "LF": 48,
+        "CR": 0,
+        "git_blob": "514ab200f8c2493b2482834b4d00f336d190a506",
+        "sha256": "f4a8cae3d315fdd703c1a590bdcbdd9712f73eb07a44031d7410b6f86fbe3a13"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/history/author-draft-before-alive-envelope-scope-check.md",
+      "identity": {
+        "bytes": 21688,
+        "LF": 309,
+        "CR": 0,
+        "git_blob": "1a8424a6b92397bfbc0f8476bed05e87fd47ee40",
+        "sha256": "f4bcb71044374529c10ac60900c25f7bd438a9846d130f2a7c7e70dba7c4e5d1"
+      },
+      "matches_initial_review_guard": true,
+      "operation": "Byte identity only; no new semantic source reading inferred."
+    }
+  ],
+  "guard_scope": "Full byte hashes only; these guards do not imply whole semantic source reading. Final freeze rechecks them.",
+  "navigation_and_metadata_history": {
+    "old_source_navigation_clipping": [
+      "Batched old AGO metadata and ICT keyword output exceeded outer cap; exact required AEV/LC rows redisplayed compactly. No current entire-old-ledger full read claim.",
+      "Old ICT author-reception keyword output clipped; actual read/identity table LF25-48 reread completely."
+    ],
+    "reviewer_metadata_event": {
+      "metadata_at_UTC": "2026-10-12T07:44:15.224469+00:00",
+      "first_ledger_write_attempt_observed_failure_UTC": "2026-10-12 07:43:17 UTC",
+      "error": "AssertionError comparing a five-field fresh identity dict with a six-field stored dict additionally carrying final_LF=true.",
+      "no_ledger_file_written_by_failed_attempt": true,
+      "five_identity_mismatches": [],
+      "source_copy_checks": 42,
+      "guard_checks": 28,
+      "resolution": "Compare the explicitly named five identity fields; final_LF remains auxiliary metadata. Source and author bytes did not change.",
+      "diagnostic_display": "Verbose schema diagnostic was clipped; this compact complete result replaces it as metadata evidence. It contained no mathematical body or new semantic reading."
+    },
+    "body_reading_gaps": "No unrecovered gap in candidate3, fresh4 complete sources or six full source rereads; partial ranges remain explicit.",
+    "author_events_not_relabelled_as_reviewer_events": true
+  },
+  "review_auxiliary_metadata": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/intake-check.json",
+      "identity": {
+        "bytes": 1901,
+        "LF": 39,
+        "CR": 0,
+        "git_blob": "17baf8e08931ff8c8e67f76bd771be519bb9e86b",
+        "sha256": "9d4be1a7fe6c14587eed930ecc674471383181ff58f988675ef1d07860fb9440"
+      },
+      "scope": "Receipt before semantic reading; its then-incomplete field preserved."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/source-binding-check.json",
+      "identity": {
+        "bytes": 23603,
+        "LF": 544,
+        "CR": 0,
+        "git_blob": "da2570196ff9f6c36cc130ce754938ea5134dffa",
+        "sha256": "f0a34bb09ac13660be018061bfb3c0c7c1948b0980b57ac2988ce6012e67d5b0"
+      },
+      "scope": "Initial14source and28guard identity map."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/additional-source-binding-check.json",
+      "identity": {
+        "bytes": 4808,
+        "LF": 115,
+        "CR": 0,
+        "git_blob": "066e1dd6c89672a5d0f7dd3e8fb4d1e18c6bcd1d",
+        "sha256": "32fd0b1b6cd4f0c4d1f6b6894ed24d80593535a9c131f6e07d5301b1ad202c41"
+      },
+      "scope": "Exact retained P57 source/copy/old personal reading records."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/reviewer-source-reading-profile.json",
+      "identity": {
+        "bytes": 13574,
+        "LF": 398,
+        "CR": 0,
+        "git_blob": "df730b903ddd1823735c9aab9205c137750974e5",
+        "sha256": "da9b3d49974a7dd46ec8b63c7b01311b41fa274db4c6d1f455c8fa7f099d6180"
+      },
+      "scope": "This reviewers actual current and retained source ranges, fully embedded above."
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/reviewer-metadata-events.json",
+      "identity": {
+        "bytes": 749,
+        "LF": 11,
+        "CR": 0,
+        "git_blob": "d427b019c2159871f500b71866ace27b615135ff",
+        "sha256": "600105f098b69ec1854d92514f6f896299e81c7d703af1cdae2362a88d267785"
+      },
+      "scope": "Own harmless five-vs-six-field assertion and compact recovery; no math execution."
+    }
+  ],
+  "execution": {
+    "fresh_remote_GitHub_requests": 0,
+    "Git_CLI": 0,
+    "remote_writes": 0,
+    "external_person_messages": 0,
+    "extra_agents": 0,
+    "mathematical_programs_enumeration_simulation_CAS_formal_checkers": 0,
+    "received_helper_execution_import_or_code_body_read": 0,
+    "AGENTS2_body_reads": 0,
+    "PRT_synthesis_access": 0,
+    "author_peer_or_old_frozen_edits": 0,
+    "Python": "uv run --no-project python, self-written text/JSON/copy/hash/identity administration only.",
+    "new_write_directory": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm",
+    "no_remote_head_tree_audit_claimed": true,
+    "no_author_or_parent_reception_claimed": true
+  },
+  "remaining_obligations": [
+    "Unscaled actual j fixed-cutoff UI or bounded density across all R is not proved.",
+    "Infinite-cap process/stop limit is not constructed.",
+    "Record-family root/initial moments do not imply all-real bounds or arbitrary collapse-family intersections.",
+    "The lambda_R times actual hit probability balance with all growing radius costs remains unpaid.",
+    "Unweighted query-origin escape and full-space root clock remain unpaid.",
+    "Arbitrary-history conditional root-weighted normalizer, kappa_w=o(lambda), raw CCL Lq, allocation-entropy or full-space C(a^r) remain unpaid.",
+    "Actual positive selected mass/native response/physical remainder comparison is not supplied.",
+    "Fixed power, all-real mesh unique non-Gaussian field, complete Schwartz mixed moments, OS/clustering and full Mobius/SCT remain OPEN."
+  ],
+  "freeze_policy": "Whole report and this full ledger are to be personally self-read before final freeze, followed by full freeze read. Hash matching alone is not reading; later actual clocks will be used."
+}

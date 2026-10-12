@@ -1,6 +1,39 @@
 # 研究智能体团队
 
-## 2026-10-12 PRT 接续当前入口
+## 2026-10-12 RADM／RRC／DGT 接续当前入口
+
+**Unit 仍为 Ising 3.3.4；原始“三维临界 Ising 模型的非高斯共形标度极限”问题仍 OPEN。** 本批 RADM、RRC、DGT 各有一份完整非作者独审，明示范围 PASS；每稿一票，必改／可选／阻塞／审稿后修订均为零。其他 unit 与共享文件始终只读、地位平等，按实际假设、完整证明和来源采用。
+
+[本批完整接续报告](output/continuation-density-moments-and-growing-response-gates-2026-10-12.md) · [完整来源、形成、实际读域与精确对象导航账](input/continuation-density-moments-and-growing-response-gates-2026-10-12.json)
+
+| 新结果 | 已支付范围与完整对象 |
+|---|---|
+| RADM 原根时钟与分数密度矩 | 对真实 hit 作合法 unread-first 粗投影之后，原 query-origin 时钟给 \(\|j_F\|_q\le C\lambda_R^{1-1/q}\)，前提是明确同族联合矩与 \(F_k\le w_R(z_k)^{1-1/q}\)。原双 pair law、实际单 allocation、有限 cap 和普通 completion 不变。[主文](work/original-p-root-clock-and-attachment-density-moments.md)、[完整独审](work/review-original-p-root-clock-and-attachment-density-moments.md)。 |
+| RRC 原物理核恢复与 fresh-field 成本 | 支付分量碰撞及实际密度可测性，得原响应 \(p^4a^2/v\) 下界和联合指数证书；一般完成后密度仍需 conditional projection 误差。已证粗证书退化仅针对该下证书，不上界实际总响应。[主文](work/physical-kernel-restoration-and-fresh-field-budget.md)、[完整独审](work/review-physical-kernel-restoration-and-fresh-field-budget.md)。 |
+| DGT 同族增长响应门 | 将已审 RADM、OPRM 和 RGT 在同一原 \(P\)、同一 \(E_\eta\) 上接合，完整保留 \(\lambda^\alpha\)、增长门、原观察频率与真实测度质量。[主文](work/fractional-attachment-density-moments-and-growing-response-gates.md)、[完整独审](work/review-fractional-attachment-density-moments-and-growing-response-gates.md)。 |
+
+两组固定严格参数已获完整书面核查：
+\[
+0\le\mathcal J_R-\mathcal J_{R,L}
+\le
+\begin{cases}
+C\lambda_R^{1/3}\log(eL)L^{-1},&R\in E_{5/4},\\
+C\lambda_R^{7/27}\log(eL)L^{-1/90},&R\in E_1.
+\end{cases}
+\]
+分别以固定奇数 \(n=27\) 与 \(n=61\) 支付所需原根矩；第二组保留 \(1/310\) 的严格积分余量，不取四阶端点。已有 \(\underline d_{\log}(E_{5/4})\ge1/21\)、\(\underline d_{\log}(E_1)\ge1/6\) 和逐记录包含 \(E_{5/4}\subset E_1\)。
+
+取 \(A_R=1+R+\lambda_R\)，两组可用增长门为 \(2A_R^{1/3+\varepsilon}\)、\(2A_R^{70/3+\varepsilon}\)。它们支付绝对响应尾；正的完整池响应必须另外证明，原观察频率可能随门缩小，未得非消失能量系数。若实际 \(\kappa_f\) 更小，旧 PRT 的 \(C\sqrt{\kappa_f}\) 机制仍可能更有利。
+
+同批完整接收 peer3.3.9 第十五／十六批的摄取对象，及 peer3.3.3 的 BCR、peer3.3.2 的 FM 七件直接 canonical 正文（root 亲自读完 1337 LF）。保留 BCR 指定原 selector 下的边界同色不同分量对、FM 单第一流 FK 增广和 \(\lambda_M=V/W\) 与 \(\lambda_B=(G*w)(0)\) 的区别；零新增祖先票。来源-only 阶段、完整独审、作者接收与未审后续探索分开记在完整账中。
+
+**下一实际缺口是原选择权重下的正边界分量对质量、恢复原费用的逆质量成本、原空间／条件时钟，以及同一 observer 的 native comparison。** 旧有条件桥继续有效，尚缺实际 Ising 输入；固定纯幂、全正实 mesh 上唯一同一场、全部 Schwartz 矩、同场非 Gaussian、含 clustering 的 OS、光滑核及全 Möbius／SCT 协变仍未证明。
+
+RADM／RRC 作者接收及 root 完整接收均已闭合。DGT 独审154 LF、完整账1632 LF、freeze779 LF由 root 全文读取，44 个命名对象身份核对零差异，作者接受184 LF已全文自读。此前已核回的本 unit 基线为 ff7c027213b03b57523195eac10fd019792729ca（own1221）；本批真实发布及并发保留以随后最新 main 守卫和逐文件完整 canonical 回读回执判断。
+
+---
+
+## 2026-10-12 PRT 接续历史入口
 
 **Unit 仍为 Ising 3.3.4；原始“三维临界 Ising 模型的非高斯共形标度极限”问题仍 OPEN。** 本批接续 OPRM、RGT、PRT 三份已冻结证明，各有一份完整独立审稿及实际作者接收；每稿只计一张独审票。所有其他 unit 与共享文件只读、地位平等，按原假设、完整证明和来源判断。
 

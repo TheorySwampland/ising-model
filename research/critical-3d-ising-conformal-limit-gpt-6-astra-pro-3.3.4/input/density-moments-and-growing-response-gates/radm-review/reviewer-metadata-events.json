@@ -1,0 +1,11 @@
+{
+  "metadata_at_UTC": "2026-10-12T07:44:15.224469+00:00",
+  "first_ledger_write_attempt_observed_failure_UTC": "2026-10-12 07:43:17 UTC",
+  "error": "AssertionError comparing a five-field fresh identity dict with a six-field stored dict additionally carrying final_LF=true.",
+  "no_ledger_file_written_by_failed_attempt": true,
+  "five_identity_mismatches": [],
+  "source_copy_checks": 42,
+  "guard_checks": 28,
+  "resolution": "Compare the explicitly named five identity fields; final_LF remains auxiliary metadata. Source and author bytes did not change.",
+  "diagnostic_display": "Verbose schema diagnostic was clipped; this compact complete result replaces it as metadata evidence. It contained no mathematical body or new semantic reading."
+}

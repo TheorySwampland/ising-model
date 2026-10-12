@@ -1,0 +1,787 @@
+{
+  "schema": "ising-3.3.4-RADM-author-reception-v1",
+  "unit": "Ising 3.3.4",
+  "candidate": "RADM-v1",
+  "actor": "/root/explore_occupation",
+  "role": "Original RADM author receiving a completed nonauthor review; this is not an independent review.",
+  "created_at_UTC": "2026-10-12T08:08:08.345067+00:00",
+  "disposition": {
+    "author_accepts_exact_frozen_review_scope": true,
+    "received_verdict": "PASS within exact frozen stated/adopted-source scope",
+    "mandatory": 0,
+    "optional": 0,
+    "blockers": 0,
+    "reviewer_requested_author_repairs": 0,
+    "new_RADM_independent_votes_from_this_reception": 0,
+    "new_ancestor_votes_from_this_reception": 0,
+    "existing_RADM_complete_nonauthor_votes": 1,
+    "existing_author_or_review_objects_modified": 0,
+    "original_problem": "OPEN",
+    "reception_package_parent_acceptance_preclaimed": false
+  },
+  "strict_phase_order": {
+    "prior_task": "RRC-v1 complete independent nonauthor review",
+    "RRC_freeze_created_UTC": "2026-10-12T07:54:18.485469+00:00",
+    "RRC_post_full_read_guard_UTC": "2026-10-12T07:58:20.822448+00:00",
+    "RRC_guard_following_observed_clock": "2026-10-12 07:58:21 UTC",
+    "RRC_formal_delivery": "Completed by message and final response before the parent issued this RADM reception assignment.",
+    "current_clock_before_file_access": "2026-10-12 08:01:17 UTC",
+    "first_actual_RADM_review_metadata_access_UTC": "2026-10-12T08:01:18.047030+00:00",
+    "first_RADM_review_body_display_UTC": "2026-10-12T08:01:18.048858+00:00",
+    "no_RADM_review_body_or_proof_access_before_RRC_freeze_and_delivery": true,
+    "old_RRC_and_source_only_three_each_preserved": true
+  },
+  "roles_and_independence_received": {
+    "RADM_new_proof_author": "/root/explore_occupation",
+    "RADM_parent_role": "Question/status/navigation only; no RADM proof step or repair. Earlier AGO/AD2/OPRM coauthorship remains on those sources.",
+    "independent_RADM_reviewer": "/root/explore_activation",
+    "reviewer_role_disclosure_as_received": {
+      "RADM_sole_new_author": "/root/explore_occupation",
+      "parent_RADM_role": "Question and status only; no new proof formation or repair disclosed by author/parent. Old root AGO/AD2/OPRM contributions remain attributed there.",
+      "reviewer_clock_before_first_RADM_access": "2026-10-12 07:22:35 UTC",
+      "reviewer_preassignment_RADM_body_or_derivation_access": false,
+      "reviewer_RADM_proof_formation_or_repair": false,
+      "reviewer_prefreeze_proof_correspondence_with_author": false,
+      "reviewer_prior_roles": [
+        "MWA author",
+        "ICT coauthor with root",
+        "RGT coauthor with root",
+        "RRC author",
+        "AGO complete independent nonauthor reviewer",
+        "Prior read-only source intakes and author receptions"
+      ],
+      "old_roles_not_new_votes": true,
+      "topic_blindness_not_claimed": true,
+      "RGT_RRC_not_used_as_RADM_proof_sources": true,
+      "separate_RRC_kept_frozen": true,
+      "PRT_synthesis_access": false
+    },
+    "author_confirmation": "I supplied no RADM proof or formula to this prospective reviewer before freeze, and exchanged no new RADM/RRC proof during the two subsequent independent-review phases. Topic blindness is not claimed.",
+    "author_old_roles": "AGO, AD2 and OPRM author/coauthor; prior conditional RGT and just-completed RRC nonauthor reviewer. None supplies a new RADM independent vote.",
+    "RRC_not_RADM_premise": true,
+    "PRT_or_root_moment_response_synthesis_access": false
+  },
+  "personally_completed_final_review_reading": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/review-original-p-root-clock-and-attachment-density-moments.md",
+      "identity": {
+        "bytes": 29744,
+        "LF": 221,
+        "CR": 0,
+        "git_blob": "a50de2cab631f7be10cdf502d272449c232d26bb",
+        "sha256": "c0785d800b66ae470117883db4be03b2d2d3775d5efdf35dec06ad6bbcc9023b",
+        "final_LF": true
+      },
+      "complete_LF_ranges": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          221
+        ]
+      ],
+      "actual_untruncated_output_UTC": [
+        "2026-10-12T08:01:18.048858+00:00",
+        "2026-10-12T08:01:27.143472+00:00"
+      ],
+      "semantic_read_completed_before_observed_UTC": "2026-10-12 08:01:35 UTC",
+      "complete_personal_read": true,
+      "unrecovered_gaps": 0
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/source-ledger.json",
+      "identity": {
+        "bytes": 92447,
+        "LF": 1831,
+        "CR": 0,
+        "git_blob": "bb1b536938aaa60cd181064c1ca1efd5379b6d3b",
+        "sha256": "9776c11cb20588b866b62836527a5c0e8da1a1fa960c035ebf7f27808b00b21d",
+        "final_LF": true
+      },
+      "complete_LF_ranges": [
+        [
+          1,
+          400
+        ],
+        [
+          401,
+          800
+        ],
+        [
+          801,
+          1200
+        ],
+        [
+          1201,
+          1600
+        ],
+        [
+          1601,
+          1831
+        ]
+      ],
+      "actual_untruncated_output_UTC": [
+        "2026-10-12T08:01:36.063460+00:00",
+        "2026-10-12T08:01:43.120564+00:00",
+        "2026-10-12T08:01:50.384546+00:00",
+        "2026-10-12T08:01:58.382176+00:00",
+        "2026-10-12T08:02:18.697161+00:00"
+      ],
+      "semantic_read_completed_before_observed_UTC": "2026-10-12 08:03:33 UTC",
+      "complete_personal_read": true,
+      "unrecovered_gaps": 0
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/freeze.json",
+      "identity": {
+        "bytes": 16912,
+        "LF": 473,
+        "CR": 0,
+        "git_blob": "a985d6bc62a58ec302ceef04ecb1b6f93a03365c",
+        "sha256": "bea53fda4d3663ed49a9dcdb3aee87125c9036571cce277ebcc24466e959be1f",
+        "final_LF": true
+      },
+      "complete_LF_ranges": [
+        [
+          1,
+          473
+        ]
+      ],
+      "actual_untruncated_output_UTC": [
+        "2026-10-12T08:02:18.723675+00:00"
+      ],
+      "semantic_read_completed_before_observed_UTC": "2026-10-12 08:03:33 UTC",
+      "complete_personal_read": true,
+      "unrecovered_gaps": 0
+    }
+  ],
+  "reading_scope": {
+    "three_final_objects_LF": 2525,
+    "three_final_objects": "221 + 1831 + 473 LF; each displayed and personally read entirely in this reception phase.",
+    "additional_complete_current_history_read": {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/author-scope-correction.json",
+      "LF_ranges": [
+        [
+          1,
+          48
+        ]
+      ],
+      "output_UTC": "2026-10-12T08:03:33.825381+00:00",
+      "complete_before_this_record": true
+    },
+    "additional_partial_metadata_reads": [
+      "Own author ledger complete failure_and_revision_history, auxiliary_metadata_and_history and chronology fields, not a new full1309LF read.",
+      "Own author freeze LF173-185, complete historical self-check section, not a new full209LF read.",
+      "Seven exact main-SHA locations in source reviews are metadata subject bindings, not new full source reads."
+    ],
+    "reviewer_3977_LF_reading_not_inherited": true,
+    "own_earlier_mathematical_reading": "Retained only as already recorded under exact author-ledger bindings. This reception creates no new complete mathematical-source read credit.",
+    "no_received_helper_code_body_read": true
+  },
+  "itemwise_author_reception": [
+    {
+      "item": "RAD1",
+      "response": "接受原完整 Gaussian 的 w、lambda、V 与固定实 R 的可求和性；不改 Gaussian 宽度或归一化。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD2",
+      "response": "接受原两个有序 pair prior 与 sourced-plus-vacuum 电流法；独立目标 pair 仅为无作用标记，物理重合槽保留。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD3",
+      "response": "接受完整正支撑根并集 K_a union K_b，含正偶数边和根单点；不要求两根相等或使用 proper-Q 根矩。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD4",
+      "response": "接受分别有来源的 L_k<=1_A xi 与 sum h+<=Z0<=xi；明确撤回旧未送审稿的 L0=Z0 或 Lk<=Z0 识别，保留 k<nu。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD5",
+      "response": "接受实际 allocation/test normalizer 与 rho 的原定义；辅助测试源不改变实际第二流。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD6",
+      "response": "接受真实 completed attachment density、唯一一次 m、原 heavy/第二答案/大小混合；F 为后加着色前可测，零源分支先置零。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD7",
+      "response": "接受逐样本 h+ a<=L<=xi 的一次损失因子抵消；未断言 a<=1 或把 heavy 事件预先换成概率。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD8",
+      "response": "接受实际粗信息场和未读第一流 alpha 的真实条件核，保留完整第二流及全部已读大小。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD9",
+      "response": "接受非负粗 score 的单调截断投影；逐历史恢复，无须把各粗场组成过滤，也不把未读未来固定为粗系数。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD10",
+      "response": "接受同一样本的已根连通查询原点与度数六时钟；查询双零之前原点已在根历史内，不创造 vacuum restart。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD11",
+      "response": "接受 1<q<=2 及 F_k^q<=f(z_k)^(q-1) 的逐样本包络；完成 score 不必可预测。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD12",
+      "response": "接受扩展联合成本 Delta^(q-1) E[Z0 xi^(q-1) W_K(f)^(q-1)] 再上界为 xi^q 的形式；有限性须由另列输入证明。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD13",
+      "response": "接受有限指标上的带 h+ t 权凸性；保留真实 hit 分数 t 和零权重分支。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD14",
+      "response": "接受精确费用 score 的恢复与总 m^q 幂次；原密度一个 allocation，额外 score 为 q-1 次。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD15",
+      "response": "接受先作真实粗核投影、后处理根量的顺序；m bar-d<=1 只在投影后使用。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD16",
+      "response": "接受 q-1 的凹性及 H_N<=Z0；q=2 单独为恒等式，避免 0^0。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD17",
+      "response": "接受在恢复后的同一原 P 上才使用根时钟，再以非负单调收敛移去指标上限；不交换无限 cap/停止极限。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD18",
+      "response": "接受 Gaussian 包络与 lambda^(q-1) 的真实增长；旧 sqrt(w) score 包含在所述 q<=2 范围内。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD19",
+      "response": "接受 OPRM/GRC 的精确严格 record family、半开尺度窗和固定严格指数；不将 Xi 与 lambda 视为相等。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD20",
+      "response": "接受同一原 P 的初始矩和根矩联合费用，不假设其独立或任意稀有历史条件高矩。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD21",
+      "response": "接受 q/s+(q-1)/r<=1 的 Holder 条件及以常数一补齐余量；所有指数先固定再令 R 变化。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD22",
+      "response": "接受 eta=5/4,s=5/3,r=6,q=3/2 的严格输入范围与 59/60 余量；第六根矩归已审 OPRM。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD23",
+      "response": "接受同一 E_(5/4) 及至少 1/21 下 logarithmic density；不推出任意 collapse 家族交集。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD24",
+      "response": "接受实际 j 的 L^(3/2) 成本 Delta^(1/3) C_xi^(3/5) C_K^(1/18) lambda^(1/3)，对每个已允许有限 cap 一致；无无限-cap 构造。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD25",
+      "response": "接受真实选中质量在任意 B>0 的尾估计；不是未缩放 j 的全尺度固定 cutoff 一致可积。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD26",
+      "response": "接受 H lambda 阈值上的 H^(-1/2) 选中质量尾；保留全部常数及尺度族。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD27",
+      "response": "接受 post-heavy 实际第一源到原根的同一样本命中支撑，必要时恢复当前真实正奇边；辅助测试 union 不冒充原根。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD28",
+      "response": "接受只在已恢复的原 P 积分中应用事件 Holder；原目标命中概率不进入未读第一流的粗投影。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD29",
+      "response": "接受局部查询区域的显式 Gaussian 半径成本及一次最终 bounded ordinary 比较；所需 lambda times hit 衰减仍未证。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD30",
+      "response": "接受直接 PJP5 支撑的 theta in [0,1] 与原 normalizer，以及实际 heavy completion 后 m^2 rho omega theta 的平方成本。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    },
+    {
+      "item": "RAD31",
+      "response": "接受保留真实第一源、完整第二流、历史与 denominator 的条件根量仍未支付；全局根矩不推出更强 posterior 估计。",
+      "author_accepts_reviewed_stated_scope": true,
+      "new_proof_or_repair_supplied": false
+    }
+  ],
+  "all_unnumbered_scope_responses": [
+    "接受所有 source-null/zero-normalizer、重合物理标记、forced 查询及费用为零分支；只在原正支撑上除法。",
+    "接受全部有限和、扩展非负积分、粗可测截断、零权重分支与逐层单调极限；未证明的新 UI 或无限 cap 极限不作补填。",
+    "真实 completed F 在 physical coloring/noise 之前可测，保留 hit 分数 t；概率为一的后加 kernel 仅保留边缘和范数，不自动产生正质量。",
+    "只有最终 bounded excess/connected restriction 采用一次旧 ordinary 比较；不将其用于 RAD14 无界 score，也不赋予另定义的密度同样高矩。",
+    "归一化密度必须除以真实正质量，零质量只给零密度；根质量门不等于半径门，weighted 不等于全空间 unweighted。",
+    "与 ICT 及旧二阶根合同的比较只限已经逐项核对的来源范围，不声明全仓优先权或不可能有更高矩。"
+  ],
+  "remaining_limits_individually_accepted": [
+    {
+      "limitation": "Unscaled actual j fixed-cutoff UI or bounded density across all R is not proved.",
+      "author_response": "Accepted as unresolved outside this result; no missing estimate or closure asserted by this reception."
+    },
+    {
+      "limitation": "Infinite-cap process/stop limit is not constructed.",
+      "author_response": "Accepted as unresolved outside this result; no missing estimate or closure asserted by this reception."
+    },
+    {
+      "limitation": "Record-family root/initial moments do not imply all-real bounds or arbitrary collapse-family intersections.",
+      "author_response": "Accepted as unresolved outside this result; no missing estimate or closure asserted by this reception."
+    },
+    {
+      "limitation": "The lambda_R times actual hit probability balance with all growing radius costs remains unpaid.",
+      "author_response": "Accepted as unresolved outside this result; no missing estimate or closure asserted by this reception."
+    },
+    {
+      "limitation": "Unweighted query-origin escape and full-space root clock remain unpaid.",
+      "author_response": "Accepted as unresolved outside this result; no missing estimate or closure asserted by this reception."
+    },
+    {
+      "limitation": "Arbitrary-history conditional root-weighted normalizer, kappa_w=o(lambda), raw CCL Lq, allocation-entropy or full-space C(a^r) remain unpaid.",
+      "author_response": "Accepted as unresolved outside this result; no missing estimate or closure asserted by this reception."
+    },
+    {
+      "limitation": "Actual positive selected mass/native response/physical remainder comparison is not supplied.",
+      "author_response": "Accepted as unresolved outside this result; no missing estimate or closure asserted by this reception."
+    },
+    {
+      "limitation": "Fixed power, all-real mesh unique non-Gaussian field, complete Schwartz mixed moments, OS/clustering and full Mobius/SCT remain OPEN.",
+      "author_response": "Accepted as unresolved outside this result; no missing estimate or closure asserted by this reception."
+    }
+  ],
+  "complete_preserved_correction_and_failure_history": {
+    "author_prefreeze_failure_revision_history_exact_field": {
+      "new_source_fetch_failures": 0,
+      "source_byte_mismatches": 0,
+      "unresolved_display_truncations": 0,
+      "prefreeze_author_scope_corrections": 1,
+      "correction_detail": "The initial draft unnecessarily identified L0 and all Lk with the truncated loss ceiling Z0. The full sources only needed separate sum h+<=Z0 and Lk<=xi. This author removed that strengthening and replaced the intermediate Z0^q cost by Z0 xi^(q-1), leaving all final displayed density/hit bounds unchanged. The initial draft is preserved exactly, never submitted as a reviewed frozen version.",
+      "formatting_repairs": [
+        "Two literal LaTex escapes in the first text write were detected on full self-read: the admitted substack was split by an rm escape and a Psi backslash was missing. They were repaired as text; no mathematical program was used.",
+        "A literal escaped apostrophe was cleaned before final identity calculation; notation for delta_R, ordinary t and the attachment/test normalizer was clarified."
+      ],
+      "not_chosen_routes": [
+        "The coarse-known-root fee moment was a preliminary analytic direction only; it did not become a separate candidate or vote.",
+        "Directly replacing a hit posterior by an unconditional original P hit probability remained invalid.",
+        "No new entropy/KL allocation payment or product-of-means estimate was adopted."
+      ],
+      "upstream_histories_retained": [
+        "AEV v1 had one mandatory supported-h+ correction, resolved in final v2; not a zero-issue v1 claim.",
+        "LC v1 had one mandatory stopped-index correction, resolved in final v2; not a new after-nu comparison.",
+        "AGO/AD2/OPRM/ICT frozen author pending-language reflects their formation history; matching later reviews are bound separately and old text remains unchanged."
+      ]
+    },
+    "author_prefreeze_self_check_history_exact_field": {
+      "prefreeze_mathematical_scope_corrections": 1,
+      "detail": "Removed an unnecessary alive-density/capped-loss identification; final proof uses Lk<=xi separately from sum h+<=Z0. The initial unfrozen draft and correction metadata remain preserved exactly.",
+      "final_mathematical_main_changed_after_latest_full_read": false,
+      "text_format_repairs": "Exact LaTex and punctuation repairs are recorded in the complete ledger; they were prefreeze author changes, not reviewer repairs.",
+      "final_ledger_prose_clarifications": 2,
+      "metadata_display_error": {
+        "clock": "2026-10-12 07:03:30 UTC",
+        "description": "A read-only metadata print used x[clock] on a chronology item without that key and raised KeyError. It made no file writes. The corrected x.get(clock) display then succeeded; no source, proof or guard mismatch occurred."
+      },
+      "received_reviewer_repairs": 0,
+      "independent_votes_added_by_this_self_check": 0
+    },
+    "author_correction_record": {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/author-scope-correction.json",
+      "identity": {
+        "bytes": 2158,
+        "LF": 48,
+        "CR": 0,
+        "git_blob": "514ab200f8c2493b2482834b4d00f336d190a506",
+        "sha256": "f4a8cae3d315fdd703c1a590bdcbdd9712f73eb07a44031d7410b6f86fbe3a13",
+        "final_LF": true
+      },
+      "current_read_LF": [
+        [
+          1,
+          48
+        ]
+      ]
+    },
+    "initial_unsubmitted_draft": {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/history/author-draft-before-alive-envelope-scope-check.md",
+      "identity": {
+        "bytes": 21688,
+        "LF": 309,
+        "CR": 0,
+        "git_blob": "1a8424a6b92397bfbc0f8476bed05e87fd47ee40",
+        "sha256": "f4bcb71044374529c10ac60900c25f7bd438a9846d130f2a7c7e70dba7c4e5d1"
+      },
+      "current_operation": "Metadata-only full byte guard; original author history retained. This is not a newly reviewed version or a new current full309LF read.",
+      "independent_votes": 0
+    },
+    "upstream_corrections": "LC-v1 one mandatory stopped-index correction and AEV-v1 one mandatory supported-loss correction were resolved in their final v2 continuing reviews. Do not rewrite either v1 as having no issue; add no ancestor votes.",
+    "reviewer_navigation_and_metadata_history_exact_field": {
+      "old_source_navigation_clipping": [
+        "Batched old AGO metadata and ICT keyword output exceeded outer cap; exact required AEV/LC rows redisplayed compactly. No current entire-old-ledger full read claim.",
+        "Old ICT author-reception keyword output clipped; actual read/identity table LF25-48 reread completely."
+      ],
+      "reviewer_metadata_event": {
+        "metadata_at_UTC": "2026-10-12T07:44:15.224469+00:00",
+        "first_ledger_write_attempt_observed_failure_UTC": "2026-10-12 07:43:17 UTC",
+        "error": "AssertionError comparing a five-field fresh identity dict with a six-field stored dict additionally carrying final_LF=true.",
+        "no_ledger_file_written_by_failed_attempt": true,
+        "five_identity_mismatches": [],
+        "source_copy_checks": 42,
+        "guard_checks": 28,
+        "resolution": "Compare the explicitly named five identity fields; final_LF remains auxiliary metadata. Source and author bytes did not change.",
+        "diagnostic_display": "Verbose schema diagnostic was clipped; this compact complete result replaces it as metadata evidence. It contained no mathematical body or new semantic reading."
+      },
+      "body_reading_gaps": "No unrecovered gap in candidate3, fresh4 complete sources or six full source rereads; partial ranges remain explicit.",
+      "author_events_not_relabelled_as_reviewer_events": true
+    },
+    "reception_own_event": {
+      "at": "2026-10-12 08:04:02 UTC",
+      "event": "A broad rg metadata-navigation output was truncated. It was not any of the three complete final review bodies.",
+      "recovery": "Needed author freeze historical section LF173-185 and complete structured author chronology were redisplayed without clipping at2026-10-12T08:04:29.337595Z; author failure/format fields were already fully displayed at08:03:33.",
+      "unrecovered_required_gap": false,
+      "source_or_frozen_byte_change": false,
+      "new_author_repair": false
+    },
+    "old_pending_words": "All historical author pending-review and pre-self-read freeze wording remains unchanged; this new later reception is separately dated.",
+    "new_reception_mathematical_or_source_findings": 0
+  },
+  "identity_guards": {
+    "first_guard": "2026-10-12T08:01:18.047030Z: final review3, author3 and old RRC3 five identities matched.",
+    "complete_guard_UTC": "2026-10-12T08:03:33.824673Z",
+    "repeated_before_record_UTC": "2026-10-12T08:08:08.345067+00:00",
+    "raw_named_checks": 123,
+    "unique_paths": 91,
+    "mismatches": 0,
+    "all_final_LF": true,
+    "complete_source_main_review_subject_bindings": [
+      {
+        "pair": "AGO",
+        "main_sha256": "84850a05746fcf427ee870565ed7c6b55e69e4b2fa8126488cde6429deea04cd",
+        "exact_main_SHA256_in_review_LF": [
+          9
+        ],
+        "review_blob": "a6a6a1720c1fea0389d523d303932912f6d6f23d",
+        "scope": "Metadata-only exact subject binding; no new complete source reading or independent source vote."
+      },
+      {
+        "pair": "AD2",
+        "main_sha256": "ea3c3b41830e3b88ecd61cf1f29efd53acdaf0a7cd4a709653f7c88d45f65769",
+        "exact_main_SHA256_in_review_LF": [
+          13
+        ],
+        "review_blob": "fbeb83e16da84ed4801829473f532dfc41d96145",
+        "scope": "Metadata-only exact subject binding; no new complete source reading or independent source vote."
+      },
+      {
+        "pair": "ICT",
+        "main_sha256": "9ac1c4e5de2991d9478a319a77b5ef568fca1561f66c9d2b4a7929fa73657351",
+        "exact_main_SHA256_in_review_LF": [
+          17
+        ],
+        "review_blob": "e0f70980c7480e3a0c559f728544a2ba12da748c",
+        "scope": "Metadata-only exact subject binding; no new complete source reading or independent source vote."
+      },
+      {
+        "pair": "OPRM",
+        "main_sha256": "73dc4f884b1cf06153e8256afe636d809001f9d59a512c8f947e72deb2f27734",
+        "exact_main_SHA256_in_review_LF": [
+          15
+        ],
+        "review_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+        "scope": "Metadata-only exact subject binding; no new complete source reading or independent source vote."
+      },
+      {
+        "pair": "LC",
+        "main_sha256": "904ffc6100cebcc358e80a29aa9a39251ca27727aaa4ef061e6044b1f7683d78",
+        "exact_main_SHA256_in_review_LF": [
+          13
+        ],
+        "review_blob": "1e2b7a1123f26bb536ce6ad297f2fab19ada2cde",
+        "scope": "Metadata-only exact subject binding; no new complete source reading or independent source vote."
+      },
+      {
+        "pair": "AEV",
+        "main_sha256": "f3ea3edc3bd4c6d8e9016df685f5849f230bfd10e66b9267f5bbb33abce8cfcd",
+        "exact_main_SHA256_in_review_LF": [
+          7
+        ],
+        "review_blob": "6b5e064b5192ebc81295ef5377101a8fb0ec2372",
+        "scope": "Metadata-only exact subject binding; no new complete source reading or independent source vote."
+      },
+      {
+        "pair": "P57",
+        "main_sha256": "60f61dfb5a25e30c9aad3c24cd3824a72fe72284d8dba42e4dca311e1accac7c",
+        "exact_main_SHA256_in_review_LF": [
+          13
+        ],
+        "review_blob": "1fb11d30ff1d45f5831ae5c932e22d34b6f38974",
+        "scope": "Metadata-only exact subject binding; no new complete source reading or independent source vote."
+      }
+    ],
+    "recipe_bound_to_exact_received_JSONs": {
+      "review_freeze": "All26 bound_directory_files resolved relative to activation/review-radm.",
+      "review_ledger_subjects": "Each candidate_subjects original_path and review_copy_path.",
+      "review_ledger_sources": "Each of16 sources original_path, available author_copy_path and review_copy_path.",
+      "review_ledger_other_arrays": [
+        "metadata_only_untouched_guards (28 rows)",
+        "own_prior_personal_read_evidence (3 rows)",
+        "review_auxiliary_metadata (5 rows)"
+      ],
+      "review_ledger_author_history": [
+        "prefreeze_history_main",
+        "prefreeze_correction_record"
+      ],
+      "additional": "Review freeze itself plus the exact three old RRC and three source-only objects listed in critical_objects."
+    },
+    "scope": "Named local objects only; checks do not create semantic reading or repository/head/state audit. A different parent guard count has its own stated domain."
+  },
+  "critical_objects": [
+    {
+      "role": "final RADM independent review object, personally fully read",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/review-original-p-root-clock-and-attachment-density-moments.md",
+      "identity": {
+        "bytes": 29744,
+        "LF": 221,
+        "CR": 0,
+        "git_blob": "a50de2cab631f7be10cdf502d272449c232d26bb",
+        "sha256": "c0785d800b66ae470117883db4be03b2d2d3775d5efdf35dec06ad6bbcc9023b",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "final RADM independent review object, personally fully read",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/source-ledger.json",
+      "identity": {
+        "bytes": 92447,
+        "LF": 1831,
+        "CR": 0,
+        "git_blob": "bb1b536938aaa60cd181064c1ca1efd5379b6d3b",
+        "sha256": "9776c11cb20588b866b62836527a5c0e8da1a1fa960c035ebf7f27808b00b21d",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "final RADM independent review object, personally fully read",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/freeze.json",
+      "identity": {
+        "bytes": 16912,
+        "LF": 473,
+        "CR": 0,
+        "git_blob": "a985d6bc62a58ec302ceef04ecb1b6f93a03365c",
+        "sha256": "bea53fda4d3663ed49a9dcdb3aee87125c9036571cce277ebcc24466e959be1f",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged final RADM author object; retained author full read, current identity guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments.md",
+      "identity": {
+        "bytes": 23288,
+        "LF": 308,
+        "CR": 0,
+        "git_blob": "b7aa77e26e44c34eded36427c005723c75c4e931",
+        "sha256": "047c0d420f865495ad5214dca4aff29dc4cc859f060a3630939a3d18f5829c97",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged final RADM author object; retained author full read, current identity guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "identity": {
+        "bytes": 67427,
+        "LF": 1309,
+        "CR": 0,
+        "git_blob": "30b650e3443d4781702be4802c5e2113e1f7f608",
+        "sha256": "b8c6a0153ea29601a7cb341a6267c63901052931626b236c184f8e132c530904",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged final RADM author object; retained author full read, current identity guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/freeze.json",
+      "identity": {
+        "bytes": 11199,
+        "LF": 209,
+        "CR": 0,
+        "git_blob": "e8ce13721ca93b101458fcdf65db3c44427d0374",
+        "sha256": "bce40d91e24abd2e69cfcd23ff4f394611ac4f207778af967c2e593bc9fd882b",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged prior RRC or source-only phase object; current metadata guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rrc/review-physical-kernel-restoration-and-fresh-field-budget.md",
+      "identity": {
+        "bytes": 24347,
+        "LF": 185,
+        "CR": 0,
+        "git_blob": "3fc27dade32b1a34e0f599fea06101558c9e407f",
+        "sha256": "ae8193aa4d6fcb7549760c923a0d6e60a1c40d8edf7633a11103d0d3143b90d1",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged prior RRC or source-only phase object; current metadata guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rrc/review-source-ledger.json",
+      "identity": {
+        "bytes": 120978,
+        "LF": 2483,
+        "CR": 0,
+        "git_blob": "28100309ecbc643b6e2fa32f5e254f57ee7c68f5",
+        "sha256": "d89e722b07596e56d9e3534665c17eaa14c53305555d90e1d36cae80016c96da",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged prior RRC or source-only phase object; current metadata guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rrc/freeze.json",
+      "identity": {
+        "bytes": 20365,
+        "LF": 488,
+        "CR": 0,
+        "git_blob": "d1a7d39e8f6a82d16e8827286e5b9c11750f437a",
+        "sha256": "d829f6fb105653f2649446e35a33f3b78e37f2fb1c5674ad721a4541b58643bc",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged prior RRC or source-only phase object; current metadata guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/source-only-next-review-preparation/source-only-preparation.md",
+      "identity": {
+        "bytes": 10388,
+        "LF": 61,
+        "CR": 0,
+        "git_blob": "afcf52da62ae291cf6acd900495f5da50cbe8b4a",
+        "sha256": "eecb5b21d4702fcae9b583e82b4fe61d0c95b8cc68d53fbf337a5bca762f9ced",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged prior RRC or source-only phase object; current metadata guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/source-only-next-review-preparation/source-only-preparation-ledger.json",
+      "identity": {
+        "bytes": 56380,
+        "LF": 1201,
+        "CR": 0,
+        "git_blob": "004d3a603636084790a873b3f09f6ae00b5cf639",
+        "sha256": "8603664ee76d3d5c4c8a97130de012c2d485a5ba3634e38f1c0e5aa5577f9c14",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged prior RRC or source-only phase object; current metadata guard",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/source-only-next-review-preparation/freeze.json",
+      "identity": {
+        "bytes": 17801,
+        "LF": 426,
+        "CR": 0,
+        "git_blob": "df1aadf8928346aef5fee144debdcf4b4965f234",
+        "sha256": "bd58e11a9de7924d78522d4845924891216825eb88d1d04c06dfecd085d40cbe",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged author prefreeze history",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/history/author-draft-before-alive-envelope-scope-check.md",
+      "identity": {
+        "bytes": 21688,
+        "LF": 309,
+        "CR": 0,
+        "git_blob": "1a8424a6b92397bfbc0f8476bed05e87fd47ee40",
+        "sha256": "f4bcb71044374529c10ac60900c25f7bd438a9846d130f2a7c7e70dba7c4e5d1",
+        "final_LF": true
+      }
+    },
+    {
+      "role": "unchanged author prefreeze history",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/author-scope-correction.json",
+      "identity": {
+        "bytes": 2158,
+        "LF": 48,
+        "CR": 0,
+        "git_blob": "514ab200f8c2493b2482834b4d00f336d190a506",
+        "sha256": "f4a8cae3d315fdd703c1a590bdcbdd9712f73eb07a44031d7410b6f86fbe3a13",
+        "final_LF": true
+      }
+    }
+  ],
+  "parent_message_provenance": {
+    "received_statement": "Parent reports full review-package reading completed by07:55:02 and85identity guards0failures by07:55:54, adopting only stated scope.",
+    "evidence_type": "Parent task message, not this author witnessing those executions or reading any root report.",
+    "new_reception_package_received_by_parent": false
+  },
+  "execution": {
+    "mathematical_programs_CAS_enumeration_simulation_formal_checkers": 0,
+    "received_helper_code_body_read_execute_import": 0,
+    "Git_CLI": 0,
+    "remote_requests_or_writes": 0,
+    "external_person_messages": 0,
+    "extra_agents": 0,
+    "old_object_or_peer_modifications": 0,
+    "AGENTS2_body_reads": 0,
+    "PRT_synthesis_access": 0,
+    "Python": "uv run --no-project python; only self-written text/JSON/hash/identity and reading administration.",
+    "new_write_directory": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/author-reception"
+  },
+  "freeze_policy": "This newly written reception record will be fully personally read before a separate freeze is created. Freeze own identity and later full-read clock are reported after those actions occur; no future root reception or publication is prefilled."
+}

@@ -1,0 +1,779 @@
+{
+  "schema": "ising-3.3.4-DGT-independent-review-final-freeze-v1",
+  "reviewer": "/root/frontier_review",
+  "unit": "Ising 3.3.4",
+  "candidate": "DGT-v1",
+  "sole_candidate_author": "/root",
+  "frozen_at_UTC": "2026-10-12 08:33:06 UTC",
+  "status": "Final complete independent nonauthor review frozen after report154LF and complete ledger1632LF personal self-reading and exact42-path guard; this freeze will be fully read next.",
+  "disposition": {
+    "verdict": "PASS within exact frozen stated scope",
+    "mandatory": [],
+    "optional": [],
+    "blockers": [],
+    "author_repairs": [],
+    "new_DGT_complete_nonauthor_votes": 1,
+    "new_ancestor_votes": 0,
+    "original_problem": "OPEN"
+  },
+  "exact_candidate_subjects": [
+    {
+      "id": "DGT-main",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/fractional-attachment-density-moments-and-growing-response-gates.md",
+      "own_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates.md",
+      "identity": {
+        "bytes": 16908,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "cdc7d527ed92d1c69c504132979c494e9725cd72",
+        "sha256": "a113c7b8512ffe97256326bac339f5f465fb7ca598f7f63f8629310a78c25f11"
+      },
+      "original_copy_expected_match": true,
+      "complete_personal_read": {
+        "mode": "new complete personal semantic reading after formal handoff",
+        "path_actually_displayed": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates.md",
+        "inclusive_LF_ranges": [
+          [
+            1,
+            140
+          ],
+          [
+            141,
+            248
+          ]
+        ],
+        "completed_by_observed_UTC": "2026-10-12 08:19:02 UTC",
+        "clipped": false
+      }
+    },
+    {
+      "id": "DGT-author-ledger",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/fractional-attachment-density-moments-and-growing-response-gates-source-ledger.md",
+      "own_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates-source-ledger.md",
+      "identity": {
+        "bytes": 27569,
+        "LF": 262,
+        "CR": 0,
+        "git_blob": "fad76284d4c3521a05b0832beac2389e1de520fc",
+        "sha256": "3771ce6b58d444fb42a98bfc443dda773917ce4030a73b3fc70f755f270b276f"
+      },
+      "original_copy_expected_match": true,
+      "complete_personal_read": {
+        "mode": "new complete personal semantic reading after formal handoff",
+        "path_actually_displayed": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates-source-ledger.md",
+        "inclusive_LF_ranges": [
+          [
+            1,
+            135
+          ],
+          [
+            136,
+            262
+          ]
+        ],
+        "completed_by_observed_UTC": "2026-10-12 08:19:14 UTC",
+        "clipped": false
+      }
+    },
+    {
+      "id": "DGT-author-freeze",
+      "original_path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/freeze.json",
+      "own_copy": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/freeze.json",
+      "identity": {
+        "bytes": 16336,
+        "LF": 409,
+        "CR": 0,
+        "git_blob": "4ba61214434da097bd6999371de76530bf8b5596",
+        "sha256": "85eac64e3138b405fdc17ea6c6d76652ecb4fbc9936d927f55521549cfe6a212"
+      },
+      "original_copy_expected_match": true,
+      "complete_personal_read": {
+        "mode": "new complete personal semantic reading after formal handoff",
+        "path_actually_displayed": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/freeze.json",
+        "inclusive_LF_ranges": [
+          [
+            1,
+            210
+          ],
+          [
+            211,
+            409
+          ]
+        ],
+        "completed_by_observed_UTC": "2026-10-12 08:18:54 UTC",
+        "clipped": false
+      }
+    }
+  ],
+  "final_artifacts_before_this_freeze": [
+    {
+      "role": "complete independent review",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/review-fractional-attachment-density-moments-and-growing-response-gates.md",
+      "identity": {
+        "bytes": 20192,
+        "LF": 154,
+        "CR": 0,
+        "git_blob": "9ce48d9a949f0c0931d79b9fe158c0329c92d867",
+        "sha256": "57cd318f85bcb4b3d1b9596dbcc6c2acf904de791ef62800bbc842713ab57fc5"
+      },
+      "full_self_read_ranges": [
+        [
+          1,
+          82
+        ],
+        [
+          83,
+          154
+        ]
+      ],
+      "full_self_read_complete_UTC": "2026-10-12 08:27:17 UTC",
+      "post_read_changes": 0
+    },
+    {
+      "role": "complete source/formation/identity/personal-reading ledger",
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/source-ledger.json",
+      "identity": {
+        "bytes": 77943,
+        "LF": 1632,
+        "CR": 0,
+        "git_blob": "3fe4de344438eaa3452a644e29ea704968282bbe",
+        "sha256": "4522fcdf9de38b7b141625e98d158b525a88c7dc9f371deb01741c5393c41136"
+      },
+      "full_self_read_ranges": [
+        [
+          1,
+          260
+        ],
+        [
+          261,
+          520
+        ],
+        [
+          521,
+          780
+        ],
+        [
+          781,
+          1040
+        ],
+        [
+          1041,
+          1300
+        ],
+        [
+          1301,
+          1560
+        ],
+        [
+          1561,
+          1632
+        ]
+      ],
+      "full_self_read_complete_UTC": "2026-10-12 08:31:26 UTC",
+      "clipping": false,
+      "post_read_changes": 0
+    }
+  ],
+  "continuous_review_history": {
+    "first_actual_pre_access_clock_UTC": "2026-10-12 08:15:36 UTC",
+    "initial_receipt_preserved": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/initial-candidate-identities.json",
+    "initial_state": "Pending, no semantic candidate reading or verdict yet.",
+    "candidate_revision": "Only exact DGT-v1 was reviewed; author historical notation draft bytes bound as history only.",
+    "analytic_disposition_UTC": "2026-10-12 08:22:42 UTC",
+    "reviewer_report_revisions": 0,
+    "reviewer_ledger_revisions": 0,
+    "author_repairs_requested_or_received": 0,
+    "no_substitution_of_previous_votes": true,
+    "no_prior_reading_or_pending_status_rewritten": true
+  },
+  "independence_and_phase_boundary": {
+    "DGT_pre_freeze_contribution": false,
+    "proof_or_formula_received_before_freeze": false,
+    "prior_contact": "Administrative nonauthor/wait boundary and separate RADM source-only six exact objects only. Formal handoff after that phase had frozen and self-read.",
+    "same_reviewer_prior_roles": [
+      "OPRM complete nonauthor reviewer",
+      "ICT complete nonauthor reviewer",
+      "PRT complete nonauthor reviewer",
+      "RGT source-only reader and later full matching review reader",
+      "RADM source-only reader, zero RADM votes"
+    ],
+    "sole_new_author_prior_roles": [
+      "OPRM coauthor",
+      "RGT coauthor",
+      "ICT coauthor",
+      "PRT sole author"
+    ],
+    "new_DGT_vote_is_separate": true,
+    "no_root_author_acceptance_or_publication_preclaimed": true,
+    "RRC_SP_CFK_NPF": "Motivation named in author history, not DGT premises; not accessed or explored here."
+  },
+  "prior_RADM_source_only_boundary": {
+    "freeze_UTC": "2026-10-12 08:09:28 UTC",
+    "full_self_read_and_final_guard_complete_UTC": "2026-10-12 08:09:45 UTC",
+    "DGT_contact_during_that_phase": false,
+    "RADM_votes_added": 0,
+    "role": "Only six exact old source bodies/provenance read before current formal candidate handoff."
+  },
+  "coverage": {
+    "candidate_all_numbered": "DGT1–20",
+    "candidate_all_unnumbered": [
+      "All opening authorship, OPEN and claim declarations",
+      "Entire Section1 original probability, current-source distinction, coincidences, alive/loss cap, pool and physical-kernel construction",
+      "Entire Section2 same-family strict exponents, density projection ordering, unselected pool transfer and finite-cap scope",
+      "Entire Section3 low/high-Y proof, exponential supremum, finite total response, zero cases and retained lambda cost",
+      "Entire Section4 two finite odd-order payments, strict arithmetic, lower/upper density distinction, nested record-family argument and method-only ICT/PRT comparison",
+      "Entire Section5 relative and absolute gate limits, no radius inference, original observation, unbounded-density sine extension, centering, true positive mass and zero-intensity conventions",
+      "Entire Section6 exact source depth, fixed-R infinite construction before R variation, finite horizon/cap distinctions and all open original-target obligations",
+      "Whole262-LF author ledger and409-LF freeze, actual formation/source ownership, old pending states and author metadata assertions"
+    ],
+    "candidate_full_LF": 919,
+    "direct_main_review_full_personal_read_objects": 16,
+    "direct_main_review_LF": 3989,
+    "current_full_source_reread_LF": 1050,
+    "current_targeted_overlap_LF": 290,
+    "retained_complete_RADM_provenance_LF": 3822,
+    "source_depth": "Exact complete RADM/OPRM/RGT contracts with GRC/PPD/MGC complete pairs; ICT/PRT comparison only. Same reviewers actual old reads reused, no others inherited.",
+    "RRC_SP_CFK_NPF_not_accessed_as_DGT_input": true,
+    "no_new_ancestor_votes": true
+  },
+  "identity_guard": {
+    "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/pre-freeze-identity-guard.json",
+    "identity": {
+      "bytes": 32820,
+      "LF": 839,
+      "CR": 0,
+      "git_blob": "7377a5febc22f03e2e72e331980e9a83e2578fc3",
+      "sha256": "5ce53bd55e120e55430d09ab4639d2aa57c5b948a622904a53d8e05febbedf75"
+    },
+    "completed_UTC": "2026-10-12T08:32:16.096634+00:00",
+    "unique_named_paths": 42,
+    "failures": [],
+    "direct_main_review_pair_bindings": 7,
+    "direct_main_review_binding_failures": [],
+    "GRC_raw_binding": {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/canonical-raw-bindings.json",
+      "identity": {
+        "bytes": 1580,
+        "LF": 41,
+        "CR": 0,
+        "git_blob": "1b902853e67a22c56a909a7f62f9af2902f14dc0",
+        "sha256": "925c33189f1b3c27d1d9e1fd131920bbac91b14fbe03dbbc7cffaeeab67d0e4b"
+      },
+      "canonical_and_raw_and_exact_review_match": true
+    },
+    "scope": "Named exact original/copy/anchor/admin/report/ledger byte guards, not whole-tree audit or new semantic source reading."
+  },
+  "bound_named_objects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/fractional-attachment-density-moments-and-growing-response-gates.md",
+      "identity": {
+        "bytes": 16908,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "cdc7d527ed92d1c69c504132979c494e9725cd72",
+        "sha256": "a113c7b8512ffe97256326bac339f5f465fb7ca598f7f63f8629310a78c25f11"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/fractional-attachment-density-moments-and-growing-response-gates-source-ledger.md",
+      "identity": {
+        "bytes": 27569,
+        "LF": 262,
+        "CR": 0,
+        "git_blob": "fad76284d4c3521a05b0832beac2389e1de520fc",
+        "sha256": "3771ce6b58d444fb42a98bfc443dda773917ce4030a73b3fc70f755f270b276f"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments.md",
+      "identity": {
+        "bytes": 23288,
+        "LF": 308,
+        "CR": 0,
+        "git_blob": "b7aa77e26e44c34eded36427c005723c75c4e931",
+        "sha256": "047c0d420f865495ad5214dca4aff29dc4cc859f060a3630939a3d18f5829c97"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/review-original-p-root-clock-and-attachment-density-moments.md",
+      "identity": {
+        "bytes": 29744,
+        "LF": 221,
+        "CR": 0,
+        "git_blob": "a50de2cab631f7be10cdf502d272449c232d26bb",
+        "sha256": "c0785d800b66ae470117883db4be03b2d2d3775d5efdf35dec06ad6bbcc9023b"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/original-p-two-source-gaussian-root-moments.md",
+      "identity": {
+        "bytes": 26121,
+        "LF": 372,
+        "CR": 0,
+        "git_blob": "41e5d8f7738f737a0c23a4773cadcfdc95efb780",
+        "sha256": "73dc4f884b1cf06153e8256afe636d809001f9d59a512c8f947e72deb2f27734"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/review-original-p-two-source-gaussian-root-moments.md",
+      "identity": {
+        "bytes": 26137,
+        "LF": 211,
+        "CR": 0,
+        "git_blob": "4bf516d1d0477d1ba139defb2827d2430815a03d",
+        "sha256": "cea5140814dc7f05c4d160ba1130ee898548bb788ebbc84162e765482f7eefe7"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/root-moment-response-gates/conditional-root-moments-and-pool-response-gates.md",
+      "identity": {
+        "bytes": 21306,
+        "LF": 280,
+        "CR": 0,
+        "git_blob": "0d2c6d6486c281757feb0b32252304320596cfaf",
+        "sha256": "ac63682212ec45ce40c0656e81137d99c63b23ed74c0ff624c6fb1e868d45466"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/review-conditional-root-moments-and-pool-response-gates.md",
+      "identity": {
+        "bytes": 25547,
+        "LF": 187,
+        "CR": 0,
+        "git_blob": "7c75f81c664cdc19cc357e8f26db5cc37f437d23",
+        "sha256": "29ee1d3b37130513b4a55bdab57fcdb97335e8ba99b89394c19382763203dda0"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-main.md",
+      "identity": {
+        "bytes": 28323,
+        "LF": 369,
+        "CR": 0,
+        "git_blob": "cd2c9334925db68b2392f00d050228f206eabfe0",
+        "sha256": "80e58ccf761745286ab9b1a9de084736aa141c9038d3133dc40624aad1c28db9"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-review.md",
+      "identity": {
+        "bytes": 25651,
+        "LF": 137,
+        "CR": 0,
+        "git_blob": "9a53fd280d1edff7269235f0dac11628ceff798f",
+        "sha256": "0249f67fbd8e8ca052bbb5099ed0ce7858f6bdd3aad60c7e53598419cb529760"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/genuine-padding-pool-mass-and-response-certificate-decay.md",
+      "identity": {
+        "bytes": 28613,
+        "LF": 296,
+        "CR": 0,
+        "git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72",
+        "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/review-genuine-padding-pool-mass-and-response-certificate-decay.md",
+      "identity": {
+        "bytes": 31709,
+        "LF": 197,
+        "CR": 0,
+        "git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733",
+        "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/uniform-pool-response-mass-gate-and-density-cost.md",
+      "identity": {
+        "bytes": 19103,
+        "LF": 278,
+        "CR": 0,
+        "git_blob": "cb8107ac0aa92aaa0fd10aa58f5799756f474fb1",
+        "sha256": "c9e88ffec1bf252d21607f54ef2f9369ea8e3a99a4358c90b089977b0f93de57"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/review-uniform-pool-response-mass-gate-and-density-cost.md",
+      "identity": {
+        "bytes": 21358,
+        "LF": 193,
+        "CR": 0,
+        "git_blob": "f768ca1e12a69d7d11ab6ee2585dd80ac9288775",
+        "sha256": "ab79f0e534057010f151872b0868fc01756655f91864706c2859c4e070db43c7"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/initial-crossed-pair-tails-and-attachment-transfer.md",
+      "identity": {
+        "bytes": 26244,
+        "LF": 427,
+        "CR": 0,
+        "git_blob": "c4555b7a576a1079f672990494362f8356e9bd37",
+        "sha256": "9ac1c4e5de2991d9478a319a77b5ef568fca1561f66c9d2b4a7929fa73657351"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/review-initial-crossed-pair-tails-and-attachment-transfer.md",
+      "identity": {
+        "bytes": 25854,
+        "LF": 185,
+        "CR": 0,
+        "git_blob": "e0f70980c7480e3a0c559f728544a2ba12da748c",
+        "sha256": "1899a731019f7cd1c42802ebf94c7d38efc8caeaa7acaf6ebe3c0b2c13ae0145"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/root-moment-response-synthesis/original-p-moments-and-actual-attachment-response-tails.md",
+      "identity": {
+        "bytes": 11680,
+        "LF": 182,
+        "CR": 0,
+        "git_blob": "1ea542ddd411fecefa076d3d544e643a68766047",
+        "sha256": "1919e98460d93db4ae8de2ae95ae165bbc1578634ed6c027d675bef031734ee4"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/review-original-p-moments-and-actual-attachment-response-tails.md",
+      "identity": {
+        "bytes": 20589,
+        "LF": 146,
+        "CR": 0,
+        "git_blob": "b7cfb1567fffc281b5cb02fdfd3ed5d54fb01404",
+        "sha256": "594548ee649d19696e97fa03a73607bc84783a184574769f239702face1e4d16"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments-source-ledger.json",
+      "identity": {
+        "bytes": 67427,
+        "LF": 1309,
+        "CR": 0,
+        "git_blob": "30b650e3443d4781702be4802c5e2113e1f7f608",
+        "sha256": "b8c6a0153ea29601a7cb341a6267c63901052931626b236c184f8e132c530904"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/freeze.json",
+      "identity": {
+        "bytes": 11199,
+        "LF": 209,
+        "CR": 0,
+        "git_blob": "e8ce13721ca93b101458fcdf65db3c44427d0374",
+        "sha256": "bce40d91e24abd2e69cfcd23ff4f394611ac4f207778af967c2e593bc9fd882b"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/source-ledger.json",
+      "identity": {
+        "bytes": 92447,
+        "LF": 1831,
+        "CR": 0,
+        "git_blob": "bb1b536938aaa60cd181064c1ca1efd5379b6d3b",
+        "sha256": "9776c11cb20588b866b62836527a5c0e8da1a1fa960c035ebf7f27808b00b21d"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/freeze.json",
+      "identity": {
+        "bytes": 16912,
+        "LF": 473,
+        "CR": 0,
+        "git_blob": "a985d6bc62a58ec302ceef04ecb1b6f93a03365c",
+        "sha256": "bea53fda4d3663ed49a9dcdb3aee87125c9036571cce277ebcc24466e959be1f"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/history/dgt-prefreeze-notation-draft.md",
+      "identity": {
+        "bytes": 16882,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "f4fce045d4cd514a632012a207d89b525d29be4a",
+        "sha256": "514b4f8c3062f1d716ddb16382120d9e91d06d8aabb14a59959d389bac363039"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/publication-prt/continuation-original-p-moments-and-response-tails-2026-10-12.json",
+      "identity": {
+        "bytes": 124476,
+        "LF": 2450,
+        "CR": 0,
+        "git_blob": "60a107addb5375e4329f0f357a497de7c7bf150c",
+        "sha256": "8c927c3d8181ea1e1c00004170c664e4db786d4bd744bb2786c5ba61fc106907"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates.md",
+      "identity": {
+        "bytes": 16908,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "cdc7d527ed92d1c69c504132979c494e9725cd72",
+        "sha256": "a113c7b8512ffe97256326bac339f5f465fb7ca598f7f63f8629310a78c25f11"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/fractional-attachment-density-moments-and-growing-response-gates-source-ledger.md",
+      "identity": {
+        "bytes": 27569,
+        "LF": 262,
+        "CR": 0,
+        "git_blob": "fad76284d4c3521a05b0832beac2389e1de520fc",
+        "sha256": "3771ce6b58d444fb42a98bfc443dda773917ce4030a73b3fc70f755f270b276f"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/fractional-density-response-gates/freeze.json",
+      "identity": {
+        "bytes": 16336,
+        "LF": 409,
+        "CR": 0,
+        "git_blob": "4ba61214434da097bd6999371de76530bf8b5596",
+        "sha256": "85eac64e3138b405fdc17ea6c6d76652ecb4fbc9936d927f55521549cfe6a212"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/received/freeze.json",
+      "identity": {
+        "bytes": 16336,
+        "LF": 409,
+        "CR": 0,
+        "git_blob": "4ba61214434da097bd6999371de76530bf8b5596",
+        "sha256": "85eac64e3138b405fdc17ea6c6d76652ecb4fbc9936d927f55521549cfe6a212"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/source-ledger.json",
+      "identity": {
+        "bytes": 49758,
+        "LF": 1086,
+        "CR": 0,
+        "git_blob": "6313fb8251666bbd0c9ccede9d9a9ba81e87c428",
+        "sha256": "a80f117c448452e3d1fca71ee769b6fafdda81f0135e180eda408c6f9057f328"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/rgt-source-preparation/source-ledger.json",
+      "identity": {
+        "bytes": 31388,
+        "LF": 632,
+        "CR": 0,
+        "git_blob": "6eee544f7865b08c22c821d1b91824678856c4d1",
+        "sha256": "f689eae84e0eff626fa91e86bedfebdabc5d7831285457dbc517e4fb7a5554fc"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/source-ledger.json",
+      "identity": {
+        "bytes": 69806,
+        "LF": 1692,
+        "CR": 0,
+        "git_blob": "9e61d4aaae7835922b63bb82574843f814aedf90",
+        "sha256": "fb5fe644a29dad5271a3fe4a5034a679f942a873dc85c14ac05d969e9f36df93"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/source-ledger.json",
+      "identity": {
+        "bytes": 64960,
+        "LF": 1411,
+        "CR": 0,
+        "git_blob": "09f23ecfc5d7462848ea78f8e96321031a95790a",
+        "sha256": "0eb8d52ef1af8f1707dee871182237fb218d6f3b4bc933d51393aeeee938912f"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/freeze.json",
+      "identity": {
+        "bytes": 28022,
+        "LF": 735,
+        "CR": 0,
+        "git_blob": "b82b0936c257446713c68c662d0d696da4cf5f6b",
+        "sha256": "ef9b38b98159e9dfb84601e723f0e2ed1b4a354a71b3a6446ef050f484c19a65"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-only-radm-preparation.md",
+      "identity": {
+        "bytes": 7450,
+        "LF": 58,
+        "CR": 0,
+        "git_blob": "96b2ea9b106b062d6690e5f450a88a165015f822",
+        "sha256": "3a0e9c07d9cc41bbc01c221d4670ee521c64a758087195793bf7c80f060cc02f"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/source-ledger.json",
+      "identity": {
+        "bytes": 37798,
+        "LF": 777,
+        "CR": 0,
+        "git_blob": "5d065b1fc8146490668083330143768607723074",
+        "sha256": "9128120ee437d0bc35901ce604b41e7e4b952ae5a7cb17d5720ba08476bd8ec4"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/radm-source-preparation/freeze.json",
+      "identity": {
+        "bytes": 11426,
+        "LF": 299,
+        "CR": 0,
+        "git_blob": "84ec2b96192c32da6bb57b76df8171de800aead9",
+        "sha256": "e4c41813692fa98051709b14786548af7cc79ef3f6395f3ef53713c48d8f4e9a"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/initial-candidate-identities.json",
+      "identity": {
+        "bytes": 2716,
+        "LF": 55,
+        "CR": 0,
+        "git_blob": "643c582fb9ff15ffc79128a67599dc66f127b9e2",
+        "sha256": "914416ea541c03282ad5812fda311262480d904767a39b8979f32d88bc402404"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/input-identity-check.json",
+      "identity": {
+        "bytes": 17646,
+        "LF": 490,
+        "CR": 0,
+        "git_blob": "99abfb92c817565c4805a8056909c3fa634e8896",
+        "sha256": "27113bba2f5f52475c493f0ac06768e95909ed9f40b308b6731aaa696b8671a8"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/canonical-raw-bindings.json",
+      "identity": {
+        "bytes": 1580,
+        "LF": 41,
+        "CR": 0,
+        "git_blob": "1b902853e67a22c56a909a7f62f9af2902f14dc0",
+        "sha256": "925c33189f1b3c27d1d9e1fd131920bbac91b14fbe03dbbc7cffaeeab67d0e4b"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/prior-personal-read-evidence.json",
+      "identity": {
+        "bytes": 22477,
+        "LF": 445,
+        "CR": 0,
+        "git_blob": "032a8d4b7c8ea2bbb483e785988780bc1f480345",
+        "sha256": "f1787423f4f44d196c7d476270604b912c8d6b7be0786db5f47587623ea5228c"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/review-fractional-attachment-density-moments-and-growing-response-gates.md",
+      "identity": {
+        "bytes": 20192,
+        "LF": 154,
+        "CR": 0,
+        "git_blob": "9ce48d9a949f0c0931d79b9fe158c0329c92d867",
+        "sha256": "57cd318f85bcb4b3d1b9596dbcc6c2acf904de791ef62800bbc842713ab57fc5"
+      },
+      "matched_frozen_expected": true
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt/source-ledger.json",
+      "identity": {
+        "bytes": 77943,
+        "LF": 1632,
+        "CR": 0,
+        "git_blob": "3fe4de344438eaa3452a644e29ea704968282bbe",
+        "sha256": "4522fcdf9de38b7b141625e98d158b525a88c7dc9f371deb01741c5393c41136"
+      },
+      "matched_frozen_expected": true
+    }
+  ],
+  "source_faults_and_recovery": {
+    "candidate_body_clipping": 0,
+    "mathematical_source_body_clipping": 0,
+    "current_metadata_display_clipping": [
+      {
+        "time": "2026-10-12 08:20:53 UTC",
+        "source": "own prior PRT source-ledger selected key dump",
+        "reported_original_tokens": 11184,
+        "budget": 8000,
+        "lost_middle_recovery": "direct_source_objects indices12-21 fully displayed separately by08:21:07; no unseen output used",
+        "candidate_or_source_body_clipping": false
+      }
+    ],
+    "metadata_identity_failures": 0,
+    "canonical_raw_failures": 0,
+    "unresolved_faults": [],
+    "author_or_source_historical_faults": "Preserved in exact older ledgers/freezes, not relabeled as this reviewers current failures or newly requested repairs.",
+    "received_helpers": "No code body read, execution, import or mathematical recomputation."
+  },
+  "mathematical_scope": {
+    "paid": "Same original P on one strict E_eta; RADM joint density norm substituted into RGT quantitative response tail; explicit E5/4 and E1 strict parameters; growing gate and full observation costs retained.",
+    "separate_premise": "Actual positive full-pool response a_R remains a separately supplied premise for retention and positive signal.",
+    "not_proved": [
+      "Actual positive full-pool/selected response is an independent premise",
+      "Unscaled density UI and fixed response gate do not follow from lambda-powered norm",
+      "Growing L_R and shrinking theta_R retain all observation-energy losses",
+      "Actual lambda times hit-probability rate and small kappa remain unpaid",
+      "Full-space query-origin escape and arbitrary-history conditional root normalizer remain unpaid",
+      "Native-versus-physical response comparison remains unpaid",
+      "No arbitrary collapse-family intersection or all-real-scale upgrade",
+      "Original fixed-power all-positive-real-mesh unique real tempered field, all real Schwartz mixed moments, non-Gaussianity, scalar OS/clustering, smooth separated kernels and normalized2-point/full finite-admissible Mobius/SCT covariance remain OPEN"
+    ],
+    "zero_cases": "Zero mass or norm yields zero unnormalized response, no normalized null law. Zero pool convention preserved. Zero channel intensity gives only zero signal.",
+    "original_problem": "OPEN"
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "CAS_enumeration_simulation_formal_checkers": 0,
+    "received_helper_code_body_read_execution_import": 0,
+    "Git_CLI": 0,
+    "remote_reads_current_DGT_phase": 0,
+    "remote_mutations": 0,
+    "peer_common_author_or_old_frozen_mutations": 0,
+    "AGENTS2": 0,
+    "Python": "uv run --no-project python, self-authored text/JSON/path/byte/hash only",
+    "new_writes_scope": "/workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-dgt",
+    "analysis_method": "Written analytic reconstruction; no computed proof or numerical verification."
+  },
+  "final_closure": "Created only after complete report and source-ledger self-reading and42-path guard. This newly created freeze is to be completely read next; its own five identity and actual completion/final guard clock are supplied after those events without rewriting this object. No author/root reception or publication is pre-recorded."
+}
