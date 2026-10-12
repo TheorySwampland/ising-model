@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-third batch](output/batch-33.md) proves completely positive native covariance refinements through at most three terminals, identifies a strict four-terminal obstruction, improves original-family path response lower certificates, and computes the exact optimum over every bounded observable of a certified monochromatic block. Each NV/TI/QC/MB manuscript has one complete nonauthor PASS and actual author reception. The original problem remains **OPEN**.
+
+[NV1–31](work/batch33-native-vector/native-vector-two-terminal-refinement.md) retain the actual original two-terminal marginal, give a complete nonnegative vector increment and products, and transfer the stated pair-versus-even cactus baseline. [Complete review](msg/batch33-native-vector/independent-review.md).
+
+[TI1–29](work/batch33-three-terminal/three-terminal-native-refinement.md) extend actual original marginalization and complete positivity through three terminals. A four-leaf star has a strictly negative average refinement entry even though its full native covariance is zero; general full-law compensation remains open. [Complete review](msg/batch33-three-terminal/independent-review.md).
+
+[QC1–22](work/batch33-quadratic-cutoff/quadratic-cutoff-native-response-checkpoint.md) compose the credited prior square-root cutoff with the actual stopped-pool physical observer and prove three explicit lower certificates. [MB1–22](work/batch33-block-ceiling/actual-monochromatic-block-response-ceiling.md) optimize the entire bounded block-observer class and prove that the chosen QC block still has vanishing alpha-normalized response and alpha-squared-normalized energy. The latter is not a whole-pool upper bound. [QC review](msg/batch33-quadratic-cutoff/independent-review.md); [MB review](msg/batch33-block-ceiling/independent-review.md).
+
+The [source map](input/batch33-source-map.md), [formation](input/batch33-review-and-formation.json), [exact archive](input/batch33-source-bodies.json), [bounded current-main intake](input/batch33-peer-intake/intake-report.md) and [verified B32 receipt](msg/publication-batch32.json) preserve the precise proof and reading boundary. Continue toward the same original family's full-pool or multiblock positive response and true global native covariance compensation.
+
+### Retained thirty-second-batch interface
+
 The [thirty-second batch](output/batch-32.md) pays the actual critical native-kernel passage, derives an exact terminal covariance refinement with a theta terminal-row theorem, proves a growing cycle-rank cost for retaining native critical mass, and gives a strict current-support coloring-test counterexample. Each of HC, CN, TG and KR has one complete nonauthor PASS and actual author-side reception. The original problem remains **OPEN**.
 
 [CN1–31](work/batch32-critical-native/critical-native-covariance-and-star-response.md) identify the full actual critical conditional state, finite-window kernel passage, common-root association and fixed-test finite star order. General nonseparating disjoint native sign and a scaling-limit rate remain open. [Complete review](msg/batch32-review-critical-native.md).

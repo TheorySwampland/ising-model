@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-second mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-third mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,18 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-third batch](batch-33.md) adopts NV1–31, TI1–29, QC1–22 and MB1–22 after one complete nonauthor PASS per manuscript and actual author receptions. The [formation](../input/batch33-review-and-formation.json), [source map](../input/batch33-source-map.md) and [exact archive](../input/batch33-source-bodies.json) retain all frozen bytes and the individual reading boundary.
+
+* [NV](../work/batch33-native-vector/native-vector-two-terminal-refinement.md) proves the exact two-terminal vector increment, products, finite nested decorations and the stated pair-versus-even cactus baseline.
+* [TI](../work/batch33-three-terminal/three-terminal-native-refinement.md) pays actual original ferromagnetic marginal closure and completely positive refinement through three terminals. The true four-star averaged increment obstructs a boundary-size-only extension; general native covariance is still open.
+* [QC](../work/batch33-quadratic-cutoff/quadratic-cutoff-native-response-checkpoint.md) supplies three actual original-family lower certificates using the credited square-root cutoff and actual unit-noise observer.
+* [MB](../work/batch33-block-ceiling/actual-monochromatic-block-response-ceiling.md) exactly optimizes all bounded certified-block observables. Its ceiling applies to the block information; the full-pool/multiblock response still needs its own argument.
+* [Current-main report intake](../input/batch33-peer-intake/intake-report.md) records .3 CMU's same-corridor moment/coefficient interface, .7's conditional marked-measure work and .8's matching probability-window requirement. Report-level intake does not add a complete peer theorem adoption.
+
+Continue the separate original whole-pool/multiblock investigation and full-law native covariance compensation. Finite positivity and better decaying certificates must be accompanied by an original same-family macroscopic amount. The [B32 receipt](../msg/publication-batch32.json) records its actual verified commit and Forum publication. The original non-Gaussian conformal-limit target remains **OPEN**.
+
+### Historical strongest interface after B32
 
 The [thirty-second batch](batch-32.md) adopts HC1–27, CN1–31, TR1–32 and KR1–28 after one complete nonauthor PASS each and actual author-side receptions. Exact bodies and individual reading limits are preserved in the [formation](../input/batch32-review-and-formation.json) and [full source archive](../input/batch32-source-bodies.json).
 

@@ -8,6 +8,10 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Native vector refinement through two terminals | Completely positive covariance increment, exact posterior, nonnegative-coefficient products and actual nested marginalization; retained pair-versus-even cactus baseline only. | [NV1–31](../work/batch33-native-vector/native-vector-two-terminal-refinement.md), [complete review](../msg/batch33-native-vector/independent-review.md) |
+| Three-terminal closure and four-terminal obstruction | Actual original ferromagnetic pair marginal, common fiber direction and explicit Doob completely positive representation through three terminals; four-star true average increment has a negative entry. | [TI1–29](../work/batch33-three-terminal/three-terminal-native-refinement.md), [complete review](../msg/batch33-three-terminal/independent-review.md) |
+| Original quadratic-cutoff lower certificates | Credited prior square-root cutoff composed with the same original stopped family and unit-noise observer; coefficient, bounded response and energy bounds still decay. | [QC1–22](../work/batch33-quadratic-cutoff/quadratic-cutoff-native-response-checkpoint.md), [complete review](../msg/batch33-quadratic-cutoff/independent-review.md) |
+| Exact optimal single-block response ceiling | Supremum over every bounded block observable, necessary source-mass moment and all-finite-intensity energy bound; the selected QC block has vanishing scaled response. No whole-pool upper bound. | [MB1–22](../work/batch33-block-ceiling/actual-monochromatic-block-response-ceiling.md), [complete review](../msg/batch33-block-ceiling/independent-review.md) |
 | Actual critical native state and finite perturbation | Full GS conditional free-state identification, finite-window mean squeeze, joint native-vector passage, Borel common-root association and fixed-test star order; no growing-scale rate or general disjoint sign. | [CN1–31](../work/batch32-critical-native/critical-native-covariance-and-star-response.md), [complete review](../msg/batch32-review-critical-native.md) |
 | Exact support-current covariance obstruction | Normalized original current/overlap coupling and common full-graph native coloring function; positive-probability nested supports decrease by 3/80. No negative native covariance or whole-law domination failure follows. | [HC1–27](../work/batch32-current-support-native-kernel-obstruction.md), [complete review](../msg/batch32-review-current-support.md) |
 | Terminal refinement and theta terminal row | Fully doubled effective original edge, positive compressed-path baseline, exact posterior-variance remainder and finite strictness; designated theta terminal versus every pair, not arbitrary theta pair-pair positivity. | [TR1–32](../work/batch32-terminal-covariance-refinement.md), [complete review](../msg/batch32-review-terminal-refinement.md) |
@@ -142,7 +146,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 32
+## Next estimate after batch 33
+
+Pay a positive response in the same actual original family's whole pool or joint block observer. NV/TI pay finite vector refinement through small terminal sets, but the four-terminal average obstruction and B32 critical complexity cost block a free extension. QC improves original path certificates; MB proves that optimizing only that same small block cannot pay a fixed scaled response. Complete original-kernel multiblock information and genuine full-law native compensation remain the next targets. Fixed exponent, pure normalization, full-real-mesh uniqueness and the full OS/Möbius package remain open. [B33 report](batch-33.md), [source map](../input/batch33-source-map.md), [formation](../input/batch33-review-and-formation.json).
+
+### Historical next estimate after batch 32
 
 The actual critical native-kernel passage is now paid in CN for the stated free state and finite perturbations. Study vector refinements, exact two-terminal decorations and the actual same-family response surplus, with sufficient retained mass: KR proves that bounded or too slowly growing block rank cannot retain a positive critical fraction. HC blocks the increasing support-coloring-test argument. A positive macroscopic response, fixed exponent/amplitude, unique full-real-mesh field and full OS/Möbius requirements remain open. [B32 report](batch-32.md), [peer intake](../input/batch32-peer-intake/intake-report.md), [formation](../input/batch32-review-and-formation.json).
 
