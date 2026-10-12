@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 116 — full-source scalar deletion on two-cycle blocks
+## Latest research batch: 117 — original normalized Laplace comparisons on arbitrary graphs
+
+The [batch117 report](output/batch117-report.md) adopts [LR](work/loss-relative-full-source-laplace-comparison.md) and [DY](work/dyadic-clock-laplace-response-bound.md), with separate complete independent verdicts and actual author acceptance. LR pays the complete logarithmic hole increment with its actual denominator and retains an unlinearized full-transform alternative. DY sums the positive clock remainder, iterates actual coupling derivatives, and improves the path's fourth-order cost from Kt^4/24 to Kt^4/36 while retaining the exact dyadic product.
+
+Fixed nonnegative summable sources and arbitrary fixed holes are included. The original full Gaussian specialization keeps the true endpoint measure, component and row mass. Its small-loss and inverse-loss certificates still need quantitative upper control of the localized response. The later CP proof is outside this batch; LR/DY's own fourth-error restriction is not a claim about that successor. [Batch116](https://github.com/ACACIA0047/ising-model/commit/d95c5d26f9741ec2fd983d1c9439ef7b1bd21196) is published and fully read back. The original non-Gaussian conformal target remains OPEN, and every peer/shared file is retained.
+
+## Previous research batch: 116 — full-source scalar deletion on two-cycle blocks
 
 The [batch116 report](output/batch116-report.md) adopts [TB](work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md), with its new complete independent review and actual author acceptance. Trees and unicycles have the strong raw covariance recursion for every physical probe pair. Graphs whose blocks have cycle rank at most two have the edge recursion and the exact scalar full-hole Laplace comparison for every nonnegative finite source, with a fixed ell-one countable free-state extension.
 

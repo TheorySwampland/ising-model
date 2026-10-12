@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 117 — arbitrary-graph complete-source comparisons
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [LR](work/loss-relative-full-source-laplace-comparison.md) and [DY](work/dyadic-clock-laplace-response-bound.md) give full-source scalar hole comparisons on arbitrary ferromagnetic graphs with explicit fourth-order costs. DY retains a convergent product of actual transforms and bounds its error by 2B/3 and Kt^4/36. The [complete review and actual author acceptance](work/review-loss-relative-and-dyadic-full-source-laplace-comparisons.md) contain separately reconstructed whole-manuscript verdicts, with unchanged mathematics. See the [batch117 report](output/batch117-report.md).
+
+Both retain the actual Gaussian source, complete positive current component, original susceptibility measure and critical variance. Their lower ratio bounds give small-loss upper certificates through the actual localized covariance row; a sufficient response upper estimate remains unpaid. The fourth-order resolution restriction is specific to LR/DY; the later separately reviewed CP proof is not adopted in this batch. [Batch116](https://github.com/ACACIA0047/ising-model/commit/d95c5d26f9741ec2fd983d1c9439ef7b1bd21196) is published and all six new bodies were read back. All thirteen peers and shared files remain read-only.
+
 ### Current continuation: batch 116 — arbitrary-probe unicycles and two-cycle blocks
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** [TB](work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) proves arbitrary-pair raw recursion on trees and unicycles, then edge recursion and the exact complete-source scalar hole bound on graphs whose blocks have cycle rank at most two. Its [complete independent review and actual author acceptance](work/review-two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) bind unchanged author-v1. The [batch116 report](output/batch116-report.md) preserves the strong/edge distinction, fixed ell-one free-state passage, method obstruction and exact source scopes.

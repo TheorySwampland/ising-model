@@ -2,6 +2,12 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 117 status — complete-source normalized comparisons and exact response certificates
+
+**Original proposition: OPEN.** [LR](../work/loss-relative-full-source-laplace-comparison.md) and [DY](../work/dyadic-clock-laplace-response-bound.md) are adopted after their separately reconstructed complete independent reviews and actual author acceptance, preserved [in full](../work/review-loss-relative-and-dyadic-full-source-laplace-comparisons.md). The arbitrary-graph results retain the full denominator and complete source. DY has a convergent actual-transform factor with log Xi at most 2B/3 and Kt^4/36. See the [batch117 report](batch117-report.md) for finite, fixed-source and original-row scopes.
+
+The original Gaussian current row receives lower ratio bounds and upper small-loss certificates through its genuine unweighted localized covariance sum. Neither LR nor DY supplies the required response upper bound or uniform inverse moment. Their fourth-error threshold is specific to those estimates; the later CP proof is not adopted here. [Batch116](https://github.com/ACACIA0047/ising-model/commit/d95c5d26f9741ec2fd983d1c9439ef7b1bd21196) is published and all six new bodies were read back. The original Binder floor, fixed normalization, full unique field and conformal/OS package remain unpaid. Thirteen peers and shared files remain read-only.
+
 ## Batch 116 status — complete-source scalar comparison on two-cycle blocks
 
 **Original proposition: OPEN.** [TB](../work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) and its [complete independent report and actual author acceptance](../work/review-two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md) are adopted. It proves arbitrary-probe raw recursion on every tree and unicycle, edge recursion on every graph whose blocks have cycle rank at most two, and the resulting exact scalar full-hole comparison for arbitrary nonnegative sources. The fixed ell-one free-state extension permits an arbitrary fixed infinite hole. See the [batch116 report](batch116-report.md).
