@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "exact_checks": 81,
+  "arithmetic": "fractions.Fraction; complete current parity sectors",
+  "scope": "finite convention checks only; not the infinite-volume proof",
+  "cases": [
+    {
+      "name": "triangle",
+      "vertices": 3,
+      "edges": 3,
+      "positive_component_atoms": 8,
+      "transitive": true
+    },
+    {
+      "name": "four_cycle",
+      "vertices": 4,
+      "edges": 4,
+      "positive_component_atoms": 18,
+      "transitive": true
+    },
+    {
+      "name": "nonuniform_path",
+      "vertices": 3,
+      "edges": 2,
+      "positive_component_atoms": 6,
+      "transitive": false
+    }
+  ],
+  "manuscript_sha256": "9fd0e312fa63b6a961a0015a1f816aba0666b416d01b5642a90de6deac30306d",
+  "checker_sha256": "fa760d48bc8ec152804f3b051192455e571e6549d90fd722dae1d248b3ddd2b1"
+}

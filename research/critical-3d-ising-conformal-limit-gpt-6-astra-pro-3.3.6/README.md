@@ -8,6 +8,16 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-second batch](output/batch-22.md) adopts two complete analytic manuscripts after separate complete nonauthor reviews. It retains the actual cubic model and advances both the magnetic-response and finite-source conformal interfaces.
+
+[TF](work/batch22-tilted-current-flow.md) defines the actual positive-field endpoint/component law using the full homogeneous normalizer. Its exact one-visit identity gives \(vE_\nu|C|=\chi+E_\nu Q\) and the flow \(-\partial_h\log(\chi/v)=2E_\nu[D+(M/v)Q]\), where \(D,Q\) retain the exterior deletion response. Positive-field spatial and component tails pay every infinite-volume derivative and row. A uniform incident-edge cost upper bound is proved; a lower budget at the original moving parameters remains open.
+
+[OS](work/batch22-finite-star-os-bridge.md) applies P3310's credited six-to-two star algebra in the native reflection Hilbert space. Whole positive-side DLR residuals are exactly null vectors. An explicit \(240B_{2R+4}\) Dirichlet source bound controls pairings with every normalized OS state. One bounded nonnegative-bump variance and \(a^{5/2}/|b_a|\to0\) suffice for the stated dimension-two norm to vanish; the target-normalization bound and actual virial approximation remain unproved.
+
+The [TF review](msg/batch22-review-tilted-current-flow.md), [OS review](msg/batch22-review-finite-star-os.md), [formation/source record](input/batch22-intake.md) and [exact finite calibration](check/batch22-tilted-current-flow-check.json) preserve the actual assumptions and proof boundaries. Neither the sign of the response flow nor a zero finite-star OS vector establishes a positive Binder amplitude or full Möbius covariance. The original fixed-power, full-mesh non-Gaussian field limit remains open.
+
+### Retained twenty-first-batch interface
+
 The [twenty-first batch](output/batch-21.md) retains the actual homogeneous full-normalizer and the original susceptibility endpoint current law. Its two complete mathematical manuscripts have separate nonauthor reviews.
 
 [HC](work/batch21-critical-homogeneous-normalizer.md) writes every fixed-hole ratio as a bounded local cavity expectation. Positive-field component suppression passes the exact covariance identity to criticality; critical continuity then supplies fixed-source component finiteness and full vertex-set total variation, without a tail rate. The remaining surviving-site magnetic cost is explicitly retained. The pressure-times-volume relaxation gives a transferred upper certificate at least \(1/(2u\sqrt{q_R})\), so it cannot close on the entire B20 FC field grid. An unrestricted quadratic Gaussian-loss replacement also fails on a fixed singleton in the actual critical model.

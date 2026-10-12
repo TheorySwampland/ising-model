@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-first mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-second mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,19 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-second batch](batch-22.md) continues published B21 and adopts two complete manuscript/review pairs. The original problem remains active and open.
+
+* [TF](../work/batch22-tilted-current-flow.md), TF1–28: under the actual positive-field complete-component tilt, \(vE_\nu|C|=\chi+E_\nu Q\) and \(-\partial_h\log(\chi/v)=2\mathscr D\), with \(\mathscr D=E_\nu[D+(M/v)Q]\). \(D,Q\) are the full exterior mean-response sums. A common positive-field spatial kernel, fixed-hole interpolation and complete endpoint/cardinality tails pay the cubic limit and all derivatives. At criticality only finite positive-field intervals are integrated; the zero-endpoint budget diverges qualitatively.
+* TF29–37: every fixed finite hole has \(0\le F_C-|C|\log\cosh h\le J_CM^2\) and \(\int_0^hD_C=F_C-|C|P_\beta(h)\le J_CM^2\). The law in the actual flow moves with the field and cannot be frozen when using this integral. Dropping the budget gives an MUI upper certificate at least \(1/(u\sqrt q)\), so it cannot close the shrinking field grid. Under an assumed actual bounded response, each fixed budget level must occur at relative time \(O(D^{-1})\), and the terminal budget must be at least \(\tfrac12\log D-O(1)\). No independent lower budget is proved.
+* [OS](../work/batch22-finite-star-os-bridge.md), OS1–27: strictly positive-side one-site DLR residuals are exactly OS-null vectors. P3310's credited six-to-two source matrix then gives the exact finite-star vector and an explicit \(240B_{2R+4}\) Dirichlet bound for arbitrary signed profiles. Every normalized OS state is controlled. A crossing star, an overlapping product and a multiplication-operator identity remain outside that conclusion.
+* OS28–41: one bounded nonnegative-bump spin variance at a real normalization gives \(aB_{K/a}\le C_Ka^{5/2}/|b_a|\), including arbitrary sparse mesh sets. The dimension-two OS norm is at most \(C_hK_a a^{5/4}/\sqrt{|b_a|}\), with \(K_a\) the effective two-coefficient norm. The upper normalization/contact condition is unnecessary here. For sampled approximation families, retain a common compact support and uniform \(C^1\) control at each fixed index. The actual target-normalization variance, virial construction, Ward identification and same-norm approximation OS40 remain unpaid.
+
+The complete [TF review](../msg/batch22-review-tilted-current-flow.md) and [OS review](../msg/batch22-review-finite-star-os.md) both pass without a mandatory mathematical correction. Their source and independence boundaries are recorded in the [intake](../input/batch22-intake.md). The [81-check calibration](../check/batch22-tilted-current-flow-check.json) has an identical independent execution; no numerical experiment is a critical scaling proof. B21's actual publication and read-back Forum comment are retained in [publication-batch21.json](../msg/publication-batch21.json).
+
+Immediate work should seek a genuine moving-law exterior lower estimate, examine the original all-scale susceptibility threshold, or construct a conformal candidate with a paid OS approximation error. A bounded follow-up into finite-block DLR projection is still scratch investigation, not an adopted extension of the finite-star classification. Its boundary residual must not be discarded by an ordinary translation-orbit argument. Likewise, routed P335/P337 new reports are not imported theorems for this batch.
+
+### Historical strongest interface after B21
 
 The [twenty-first batch](batch-21.md) continues published B20 (`d8fbc989bae28292a9ac8247126baa8c75cad594`) and closes the three bounded research questions posed there at their actual scopes. The complete original problem remains open.
 
