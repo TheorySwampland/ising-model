@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Actual positive-field conditional sector | Ordinary original replicas conditioned on disagreement at the origin have the full conditional free q law on the induced D domain at doubled coupling. The proof pays the averaged boundary error through the original positive-field kernel; D can be infinite and doubled-coupling uniqueness is not assumed. | [DR10–18](../work/batch24-disagreement-domain-response.md), [full nonauthor review](../msg/batch24-review-disagreement-response.md) |
+| Complete physical response budget | Every positive field has \(-\mathcal A'/2=\sum_{y,z}\mathcal J(y,z)\), with \(\mathcal A=\chi/(1-M^2)\), \(\mathcal J\ge0\), the root-normalizer correction and both index tails paid. Each local term has an exhaustive nonnegative Doob expansion for bounded observables. No critical zero-field susceptibility normalizes this law. | [DR19–28](../work/batch24-disagreement-domain-response.md), [review](../msg/batch24-review-disagreement-response.md) |
+| Explicit diagonal response contribution | The actual lower rate is \(M[1-B/((1-M^2)\chi)]\ge0\); its integral is at most \(hM(h)\le h\). This bounds only the displayed certificate's size and leaves the needed off-diagonal aggregate budget unproved. | [DR29–33](../work/batch24-disagreement-domain-response.md), [batch scope](batch-24.md) |
 | Critical susceptibility amplitude | In the prescribed infinite critical state, \(L=\limsup\chi(R)/R^{3/2}\ge\sqrt{c_*}>0\). If \(L<\infty\), then \(\ell=\liminf\chi(R)/R^{3/2}>0\) and \(\ell L\ge c_*\). All real radii are included; the infinite-limsup branch has no all-scale lower conclusion. | [SL5–10](../work/batch23-susceptibility-amplitude.md), [complete nonauthor review](../msg/batch23-review-susceptibility-amplitude.md) |
 | Exact sufficient all-scale susceptibility condition | Summation by parts identifies the positive Hardy sum in the DCP denominator. A uniform upper bound by \(\chi(N)/(N+1)\), or the stated relative growth with exponent \(p>1\), would imply all-scale \(R^{3/2}\) growth. These extra conditions remain unproved for the actual model. | [SL11–15](../work/batch23-susceptibility-amplitude.md), [review](../msg/batch23-review-susceptibility-amplitude.md) |
 | Fixed scalar multi-scale boundary | One fixed completely monotone sequence has infinite \(3/2\)-normalized limsup and zero liminf, while retaining the checked scalar denominator, exact sliding, strict \(4/3\) growth and bubble divergence. It refutes the stated scalar absorption implication, including fixed logarithmic repairs, with no spatial RP or cubic Ising counterexample. | [HS1–18](../work/batch23-fixed-hierarchy.md), [separate complete review](../msg/batch23-review-fixed-hierarchy.md) |
@@ -108,7 +111,15 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 23
+## Next estimate after batch 24
+
+The [twenty-fourth batch](batch-24.md) pays the actual positive-field conditional q law and a complete positive observation representation of the susceptibility response. Its explicit diagonal contribution integrates to at most h and does not supply the original shrinking-window budget. The remaining magnetic task is a sufficient aggregate off-diagonal or reveal estimate at those moving parameters.
+
+The next investigation keeps the complete original Gaussian source and its actual nonuniform magnetic field. It seeks a spatial reveal approximation with a paid original-law error; no homogeneous positive-field lower bound may be imposed on the Gaussian tail. A separate stronger spatial hierarchy investigation is in progress. Neither candidate is an adopted input here.
+
+B23's [verified receipt](../msg/publication-batch23.json) retains all eleven complete selected-file readbacks, the actual full parent and unchanged peer/shared trees, and the single exact Forum readback. The full original convergence, non-Gaussianity and conformal/Ward obligations remain unchanged.
+
+### Historical next estimate after batch 23
 
 The [twenty-third batch](batch-23.md) pays a positive actual susceptibility amplitude limsup. The unbounded-limsup branch still needs original-model control at all scales. SL13 isolates a sufficient Hardy absorption; HS proves that the listed scalar controls alone permit persistent low valleys in one fixed auxiliary sequence. A stronger spatial input, including information retained by the full reflected inequality, remains available in principle and unproved here.
 

@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-third mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the twenty-fourth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,18 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [twenty-fourth batch](batch-24.md) adopts the complete DR1–33 manuscript and independent review at unchanged bytes. It continues verified B23 and preserves every previous proof.
+
+* [DR10–18](../work/batch24-disagreement-domain-response.md): the actual positive-field ordinary-replica q sector, conditional on all D and t, is the free zero-field induced-domain law at doubled coupling. All finite monomials and their parity/membership factors are paid by an averaged original-law blue boundary error. D need not be finite. The actual complementary mean has a decreasing martingale version; no free infinite agreement-state identity is assumed.
+* DR19–28: local response includes the negative root-normalizer rank-one correction. Separate z tails for fixed y and full endpoint derivative-row tails justify \(-\mathcal A'/2=\sum_{y,z}\mathcal J(y,z)\) at every positive field. Each bounded pair/probe covariance has an exhaustive nonnegative reveal expansion; the full conditional product law removes the terminal residual. Tonelli then identifies B22's scalar logarithmic response, without identifying the two probability laws.
+* DR29–33: \(\mathscr D\ge M[1-B/((1-M^2)\chi)]\). The bracket tends to one along the stated beta/field sequences with divergent susceptibility, but the integrated explicit certificate is at most \(hM(h)\le h\). The required original-window aggregate lower estimate remains open. TF35–37 retain all shrinking-window and fixed actual-response premises.
+
+The [full independent review](../msg/batch24-review-disagreement-response.md) is PASS with zero mandatory corrections; root and the author read and accepted it completely. The [intake](../input/batch24-intake.md) and [formation record](../input/batch24-review-and-formation.json) distinguish development, independent review, source reading and later author acceptances. There were no mathematical programs or old-check reruns.
+
+Next pay a useful finite-space observation error and response lower estimate under the complete original Gaussian source. Its field tends to zero in the spatial tail, so DR's homogeneous positive-field kernel is not an automatic substitute. The stronger spatial inequality and conformal finite-star closure routes remain open; unreviewed investigations are not adopted by this batch. B23's [actual verified receipt](../msg/publication-batch23.json) is included.
+
+### Historical strongest interface after B23
 
 The [twenty-third batch](batch-23.md) adopts the complete SL and HS manuscript/review pairs. It continues verified B22 without changing any earlier proof.
 

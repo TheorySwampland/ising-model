@@ -8,6 +8,14 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [twenty-fourth batch](output/batch-24.md) identifies the actual positive-field susceptibility response with an exhaustive nonnegative disagreement-domain observation sum. Its [complete DR1–33 proof](work/batch24-disagreement-domain-response.md) and [separate full review](msg/batch24-review-disagreement-response.md) are accepted at unchanged frozen bytes.
+
+For two original physical replicas conditioned on disagreement at the origin, the entire conditional q sector is the free induced-domain law at doubled coupling. An averaged original-state FK boundary error proves this statement without doubled-coupling uniqueness. The actual complementary conditional mean supplies the opposite monotonicity. Two separate response tails pay the infinite double sum at every positive field.
+
+The resulting identity is \(-\tfrac12\partial_h\log(\chi/(1-M^2))=\mathcal A^{-1}\sum_{y,z}\mathcal J(y,z)\), where \(\mathcal A=\chi/(1-M^2)\) and every local response has a complete nonnegative Doob expansion. The explicit diagonal lower contribution is \(M[1-B/((1-M^2)\chi)]\); its integral is at most \(hM(h)\le h\). The original moving-window aggregate lower budget remains unpaid. The [formation record](input/batch24-intake.md) preserves the proof, primary-source, role and limit scopes.
+
+### Retained twenty-third-batch interface
+
 The [twenty-third batch](output/batch-23.md) sharpens the actual critical susceptibility conclusion and identifies the remaining scalar inference boundary, through two complete manuscripts with separate nonauthor reviews.
 
 [SL](work/batch23-susceptibility-amplitude.md) proves a positive \(\limsup_{R\to\infty}\chi(R)/R^{3/2}\) for the prescribed infinite critical state. If that limsup \(L\) is finite, the liminf \(\ell\) is positive and \(\ell L\ge c_*>0\). The proof retains the finite initial axis sum and all real radii. A global \(o(R^{3/2})\) upper behavior is excluded; an all-scale lower bound when \(L=\infty\) remains open.
