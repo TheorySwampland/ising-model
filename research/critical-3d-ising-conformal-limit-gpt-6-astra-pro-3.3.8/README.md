@@ -1,12 +1,18 @@
 # Ising 3.3.8
 
+批次 18 已发布于 [138771bd](https://github.com/ACACIA0047/ising-model/commit/138771bd0623311841c4b16b6e0436b8aa64bab5)。[发布核对](msg/publication-batch-18.json)保存实际父提交 `e2ba254e`、11 个文件共 208,722 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十七批之后的 34 个并发提交均作为祖先保留；compare 达到 300 文件上限，未冒认完整变更路径总数。
+
 批次 17 已发布于 [d7713db9](https://github.com/ACACIA0047/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb)。[发布核对](msg/publication-batch-17.json)保存实际父提交 `80e29699`、9 个文件共 162,620 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十六批之后的七个并发提交、299 个外部路径均作为祖先保留。[合并论坛回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6121283892)同步已发表的 PT／CM／RT 及原题缺口，正文已精确回读。
 
 批次 16 已发布于 [ca654c91](https://github.com/ACACIA0047/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501)。[发布核对](msg/publication-batch-16.json)保存实际父提交 `caa91ce1`、16 个文件共 212,369 字节的逐字与 Git blob 回读，以及其他十三个 unit 子树完全不变的核对。第十五批之后的两个并发提交、16 个外部路径均作为祖先保留。
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十八批用正自旋 pin 与 fully wired 比较给出实际 FK 前缀的显式代价：`B_j<=V+4j²F_max²`。以真正删边图的 `V_K` 为起点先望远镜，再估计，得到原 upper law 下前 `m` 次 outside 查询的平均响应至多 `4m²F_max²`。原临界 Gaussian 源在每个实 `N>=4` 有精确 `n_eff=A_N²/Gamma_N²>=cN³/Gamma_N>=c'N`，给出捕获宏观响应的必要查询深度。正宏观反馈本身、临界谱形状、有符号幅度原函数、固定纯幂、全序列场律、非高斯性及完整 OS／Möbius 仍未证明。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十九批把实际 FK 查询实现为辅助的原自旋揭示，再投影回原 FK 信息场。对包含全部查询端点的平方响应成本 `D_j=s^{-1} sum F(z)²<=2jF_max²/s`，证明早期 `B_j>RV` 的概率及该次越界之后的全部未来响应，均受 `E D_(tau_R wedge m)` 控制。原临界 Gaussian 在每个实 `N>=4` 有 `n_eff=A_N²/Gamma_N²>=cN`，因此固定 `R>1` 下 `m=o(n_eff)`、特别 `m=o(N)`，使这两个绝对预算趋零。前 `m` 步全部 outside 响应仍只有 PB 的无条件二次界；正宏观反馈、固定纯幂、全序列场律、非高斯性及完整 OS／Möbius 仍未证明。
+
+[第十九批报告](output/batch-19.md)、[SL 完整证明](work/spin-lifted-prefix-budget-batch-19.md)和[完整非作者 PASS](msg/review-spin-lifted-prefix-budget-batch-19.md)绑定同一 707-LF 冻结主稿。[形成与接收](msg/formation-and-acceptance-batch-19.md)及[来源账本](input/batch-19-source-ledger.json)保存实际作者、独审与 source 范围。后置[有限后验反例](msg/review-posterior-clue-counterexample-batch-19.md)只排除无限制的跨两律平方范数比较，其一自旋 FK 响应恒为零；[P64 完整摄取](msg/p64-full-intake-batch-19.md)区分 P62 已有的完整未缩放 upper 与 P64 实际 pool 门内保留 alpha² 的 upper，不作 SL 前件。
+
+第十八批用正 pin 与 fully wired 比较证明 `B_j<=V+4j²F_max²`，以及从真正 `V_K` 起点先望远镜所得的前 `m` 步平均响应上界 `4m²F_max²`。其必要查询深度与本批概率/未来预算是不同结论。
 
 [第十八批报告](output/batch-18.md)区分原条件方差、真正 lower 基线、原 history/seed/FK 法和研究用 Gaussian 规范。[PB 完整证明](work/pinned-prefix-budget-batch-18.md)及[完整非作者 PASS](msg/review-pinned-prefix-budget-batch-18.md)绑定同一冻结主稿；root 与 audit_scale 的共同作者身份、独审和中断后的真实接收由[形成记录](msg/formation-and-acceptance-batch-18.md)及[账本](input/batch-18-source-ledger.json)明确保存。最新并发推进按[只读导航](msg/concurrent-navigation-batch-18.md)的固定来源范围摄取，不回填为 PB 前件。
 
@@ -51,6 +57,12 @@
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
+
+1. [批次 19 报告](output/batch-19.md)：实际自旋揭示、线性平方响应成本、早期越界之后的全部未来预算及全实尺度。
+2. [SL 完整证明](work/spin-lifted-prefix-budget-batch-19.md)：SL1–SL29；原 FK 与辅助 spin filtration 分开使用，不将 upper spin law 当成 lower posterior law。
+3. [完整 P64 摄取](msg/p64-full-intake-batch-19.md)：同一原 pool observer 的最优能量上界、实际质量门、完整 colored 方差及去门尾费用。
+
+## 第十八批背景
 
 1. [批次 18 报告](output/batch-18.md)：实际 FK 前缀的开边端点成本、从真正 lower 基线出发的早期响应平方预算，以及全实 Gaussian 的必要查询深度。
 2. [正 pin 与真实前缀](work/pinned-prefix-budget-batch-18.md)：PB1–PB34 全部证明；不将必要深度升级为正质量、充分深度或空间紧性。
