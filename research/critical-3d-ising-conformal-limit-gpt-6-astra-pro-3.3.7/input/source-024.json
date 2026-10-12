@@ -1,0 +1,276 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "024",
+  "original_target": {
+    "path": "input/problem.md",
+    "status": "OPEN",
+    "normalization": "One fixed c>0 and Delta_sigma in (1/2,1); Phi_a(g)=c a^(3-Delta_sigma) sum_x g(ax)sigma_x, all positive real a->0.",
+    "required": "One non-Gaussian S'(R^3) law, every real Schwartz mixed moment, complete scalar OS/Euclidean/reflection positivity/regularity/symmetry/clustering, smooth separated Schwinger kernels, normalized Riesz two-point function, and every finite-image Mobius covariance including special conformal transformations.",
+    "no_promotion": "Conditional source geometry, failed shortcuts and comparator models neither prove nor refute this conjunction."
+  },
+  "baseline": {
+    "actually_published_commit": "9db468e0d56076985074c8eab732cbdee21574b1",
+    "actual_parent": "aa25b32022c465d36711f75ffb99e84d7bb6b079",
+    "own_tree": "9eff01ec2d55365973782bcc943b8d1bd1b2afec",
+    "own_blobs": 444,
+    "old_non_readme_to_preserve": 443,
+    "publication_readback_clock": "2026-10-12 18:05:26 UTC",
+    "scope": "Only own unit files. All thirteen peer-unit trees and all shared/root paths remain read-only. A fresh main parent must still be checked at actual publication."
+  },
+  "file_inputs": [
+    {
+      "path": "work/marked-continuum-intersection.md",
+      "bytes": 36090,
+      "lf": 385,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "01da6d801aff9e57a05fe68ffae6207a795c1937",
+      "sha256": "1f634c558cac53ab8b979f25f72a630ee96dadf3db7933c1fd60c43f105fad2c"
+    },
+    {
+      "path": "work/review-marked-continuum-intersection.md",
+      "bytes": 36446,
+      "lf": 270,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "92558c60b3d4b196dc6fc6ee5bb286b00abef4f1",
+      "sha256": "0edefdb8d42eee04b4ebc85fe8825df4db24fabe9c670bfdae7de0d3a4156dde"
+    },
+    {
+      "path": "msg/marked-continuum-intersection.md",
+      "bytes": 23458,
+      "lf": 127,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "3976b8796aada15213b57aee142ca3f34eb5e82c",
+      "sha256": "6f0e71e629e950f3f52c0a37f50160f01530dfab808a0d0b9e7d82371d57b5b9"
+    },
+    {
+      "path": "msg/publication-023.md",
+      "bytes": 9103,
+      "lf": 71,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "c450c51e7cce9e70099a7f563844138a8572b843",
+      "sha256": "46a40db53e67946319b52af70042fd286ea30c98c0328770e9bf9d588f82f052"
+    },
+    {
+      "path": "msg/forum-batches022-023.md",
+      "bytes": 12873,
+      "lf": 102,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "12afd6cb18c680773bb52bfde53b2866f7ef4f3c",
+      "sha256": "301c239c6d544a21915b1135b4945cd7d412629599f201f5ff97fe8d1810adec"
+    }
+  ],
+  "mathematical_object": {
+    "id": "MCI024",
+    "main": "work/marked-continuum-intersection.md",
+    "mathematical_contributors": [
+      "root / Lacia",
+      "audit_response"
+    ],
+    "author": "audit_response",
+    "new_noncontributor_reviewer": "peer032",
+    "complete_review": "work/review-marked-continuum-intersection.md",
+    "verdict": "PASS for the entire unchanged frozen main and prehandoff; no required correction.",
+    "review_scope": "All eight sections, MCI1-35, every unnumbered proof, both actual source interfaces, the entire general compact theorem, all constants and limit orders.",
+    "author_acceptance": "Actually completed after the entire new review was read; final handoff section9 only, preserving its original115 LF.",
+    "preacceptance_handoff": {
+      "bytes": 20368,
+      "lf": 115,
+      "git_blob": "dfd3581233f4fbd497d40df253373cc65c2a7c76",
+      "sha256": "702daf13f838d25ca2523b6086a68e5cd2942fde5eb34c8ca42debef884551d2"
+    },
+    "hypotheses": [
+      "Original nearest-neighbor unit-coupling zero-field critical free Ising state and previously proved actual folded FK source law.",
+      "H2 for one fixed c>0 and one fixed 1/2<Delta<3/4: covariance convergence for all compact real smooth tests and all positive real meshes to Q(g,h)=integral g(u)h(v)|u-v|^(-2Delta). H2 remains unproved.",
+      "One fixed nonzero nonnegative f in C_c^infinity(H); K=supp f has positive volume and diameter, positive distance d0 from the plane; w_a=c a^(3-Delta)f(ax).",
+      "Choose any respective law subsequences of the actual single-source q/t probabilities on P(K), then explicitly take their independent product. The two sequences may differ.",
+      "General analytic lemma: independent random probabilities on one fixed compact K, with ordinary pair-intensity densities in L2(R6), extended by zero outside K^2; fixed nonnegative even compact smooth probability mollifiers."
+    ],
+    "exact_intensities": {
+      "z": "z_+/-=1/2[Q(f,f)+/-Q(f,theta f)]>0; no additional c^2 after H2 normalization.",
+      "k": "k_+/-=f(u)f(v)[|u-v|^(-2Delta)+/-|u-theta v|^(-2Delta)]/(2z_+/-).",
+      "scope": "All-real-mesh weak convergence of ordinary pair probability measures; every corresponding law-subsequence limit has the same Borel second intensity and marginal m_+/-=integral k_+/-.",
+      "repeated_marks": "Diagonal activity is [1+/-G(x,theta x)]/2 at each finite mesh; these are ordinary moments, not factorial moments.",
+      "t_interface": "A complete t component may contain plane sites; source marks stay on the upper K. HH/HP exponent2beta_c and PP beta_c are the actual conditional graph coefficients."
+    },
+    "construction": {
+      "definition": "tau_epsilon(du)=(phi_epsilon*eta)(u)nu(du). Each fixed-epsilon map is positive, finite and weakly continuous on input pairs.",
+      "cross_moment": "E[tau_epsilon^phi(h)tau_delta^psi(g)] = integral (h tensor g) k_nu [(phi_epsilon tensor psi_delta)*k_eta].",
+      "cost": "Joint strong L2 approximate-identity convergence; sup_epsilon E[tau_epsilon(K)^2] <= ||k_nu||2 ||k_eta||2.",
+      "common_measure": "A countable dense unit-ball test family including1 and a deterministic summably accurate sequence give one Borel full-probability event, bounded masses and a positive finite weak limit via Riesz representation. Set zero off the event.",
+      "convergence": "Every fixed continuous test converges in L2 along the entire epsilon family; full-family weak convergence in probability; chosen deterministic sequence converges weakly almost surely on one event.",
+      "canonicity": "Each other fixed admissible mollifier gives the same measure almost surely; countably many prescribed choices may share an event. Evenness and modulus of continuity give input-swap symmetry.",
+      "borel_intensities": "E tau=m_nu*m_eta pointwise times du; E(tau tensor tau)=k_nu*k_eta pointwise times du dv. Finite expected mass square pays the Borel pair identification.",
+      "support": "Pathwise closed-neighborhood restrictions on the common weak-limit event give supp tau subset supp nu intersection supp eta."
+    },
+    "ising_mass_and_energy": {
+      "pair_density": "b=k_- k_+=f(u)^2 f(v)^2[|u-v|^(-4Delta)-|u-theta v|^(-4Delta)]/(4 z_- z_+), a nonnegative integrable density.",
+      "first_mass": "ell=integral m_-m_+ >= z_-/(z_+|K|)>0.",
+      "second_mass": "b0=integral b = E[tau(K)^2] >= ell^2>0 and finite.",
+      "positive_event": "P{tau(K)>=ell/2} >= ell^2/(4b0)>0; constants depend only on f and Delta, not on either selected law.",
+      "strict_threshold": "s*=3-4Delta in (0,1); 0<E I_s(tau)<infinity for0<s<s*, and E I_s(tau)=infinity for s>=s*.",
+      "upper_bound": "||f||infinity^4 |K|/(4 z_- z_+) * 4pi D_K^(3-s-4Delta)/(3-s-4Delta).",
+      "divergent_side": "On a positive source ball and for separation <=min(R0/2,2d0*2^(-1/(4Delta))), the positive bracket is >=1/2 direct singularity. Radial integration gives logarithmic endpoint and power divergence without subtracting infinite integrals.",
+      "dimension": "On a common rational-energy event and only when L=tau(K)>0, tau/L has finite strict energies samplewise. The deterministic MSC lemma gives intersection support dimension>=3-4Delta on the measurable event of probability >=ell^2/(4b0). No inverse mass expectation is used."
+    },
+    "nonclaims": [
+      "No proof of H2, no Gaussian hypothesis used or excluded, no E_Delta premise of the new continuum theorem.",
+      "No unique full marked law, no almost-sure nonzero intersection mass, no exact dimension or dimension upper bound.",
+      "Infinite expected high-exponent energy is not almost-sure infinite energy, including after restricting to positive mass.",
+      "No normalization at zero mass and no expected energy identity for tau/L inferred from the unnormalized one.",
+      "No full-family almost-sure mollifier limit or uncountable universal null-set removal.",
+      "No finite-mesh L_a collision passage, arbitrary simultaneous mesh/smoothing schedule, quantitative uniform FK tail, or interchange of the two limits.",
+      "No identification with the actual double-source prior or its changed marginals; no geometric independence inferred from Gaussian spin fields.",
+      "No passage of microscopic q_x r_x=0 to a continuum product; weakly converging disjoint supports can intersect in the limit.",
+      "No lower bound for the original FCS deletion-minus-positive-rung-compensation response; original conformal target remains OPEN."
+    ]
+  },
+  "repository_primary_sources": [
+    {
+      "path": "work/marked-source-limit-intensity.md",
+      "bytes": 30560,
+      "lf": 454,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "6b59d7bc65b2c553458e852c708a47cd6912fc72",
+      "sha256": "166dd652c6715eb00d6dde460271be5220b5532e93b132692e9f24ad4020cce4",
+      "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md",
+      "adopted": "Established H2-only q single-source pair-intensity passage, all-real meshes, and every law-subsequence Borel identity. Its ordinary marks include repeated activity. The new t proof follows the same bounded product-test method with its own actual source law."
+    },
+    {
+      "path": "work/marked-independent-overlap.md",
+      "bytes": 29990,
+      "lf": 379,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "42c26b53e10d47258a852008b3836532f2900898",
+      "sha256": "6c63ba311b4996a3270718cf24fb37a607b947ea7994e62ec0f95e8f7733b178",
+      "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md",
+      "adopted": "Exact actual q/t complete-component single-source laws and fixed-source volume-first passage, MIO1-10. The later lattice overlap/TV theorem is only a scope comparison and keeps H2+E_Delta and Delta<3/4."
+    },
+    {
+      "path": "work/marked-source-capacity.md",
+      "bytes": 29176,
+      "lf": 372,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "7102850fb1d4f4e3f1b0e571c695d59a93895990",
+      "sha256": "e146566f1a2d60abda7f19438a8dc635aa326c9d6627e7f50906937916e985d6",
+      "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-capacity.md",
+      "adopted": "Only the fully proved deterministic potential-sublevel covering implication MSC26-28 is adopted for dimension. The separate lattice-capacity theorem keeps its own hypotheses."
+    },
+    {
+      "path": "work/folded-sector-completion.md",
+      "bytes": 22279,
+      "lf": 232,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "c5144a3e973a41a3ca59ea42ceac1e444940565d",
+      "sha256": "6180450ba2793426034ad160d405c5713a90cde0b5bd21a6096b6c08e841e892",
+      "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md",
+      "adopted": "Actual conditional t and joint q/t identification, almost-sure finite active canonical FK components, fair colors; no all-deterministic-domain uniqueness or quantitative growing-source tail."
+    },
+    {
+      "path": "work/folded-cluster-source-law.md",
+      "bytes": 37217,
+      "lf": 422,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+      "sha256": "1f9809d26e2a380bf40b3a95272726d56a9a2747ee71f256e12ca0b8cf33b1be",
+      "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md",
+      "adopted": "Actual complete q marking, reverse ES and fixed-source volume-first law. The physical deletion plus positive reflection-edge response remains outside the new continuum comparator."
+    },
+    {
+      "path": "work/positive-kernel.md",
+      "bytes": 35888,
+      "lf": 605,
+      "CR": 0,
+      "finalLF": true,
+      "git_blob": "bd7ecb55c8e1e88e30d93ef7287000d8c5630828",
+      "sha256": "19dbc0d738cb83221d864d0d72de4a7b1bb6dbddd0719b392ffcd09feb962548",
+      "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md",
+      "adopted": "Precise fixed-c, all-real H2 and its separation from extra G. G and later positive-kernel response results are not premises of MCI."
+    }
+  ],
+  "actual_reading": {
+    "author": {
+      "MCI_main": "Complete final385 LF in1-130,131-260,261-385; author post-read clock17:35:07 UTC.",
+      "MCI_prehandoff": "Complete115 LF in1-65,66-115; post-read/identity clock17:40:06 UTC.",
+      "MCI_review": "Actually all270 LF in1-90,91-180,181-270; post-read clock17:53:48 UTC, then unreserved acceptance.",
+      "MCI_acceptance": "Only116-127 appended; actual append readback and identity checks before17:54:41 UTC. Main, review and original115 LF unchanged.",
+      "source_reading": "Before MCI, actually complete MSIL/MIO mains, full reviews and accepted handoffs, at the exact ranges in MCI handoff section2. Fresh MSC250-340 and PK32-65 after retained prior1-111. FSC earlier complete independent review and FCS prior authorship/actual review acceptance are retained; no new reading of all their ancestors.",
+      "report": "Complete saved194 LF in1-100,101-194; post-read18:05:57 UTC; contributor summary only."
+    },
+    "reviewer": {
+      "MCI_main": "Complete1-100,101-195,196-290,291-385.",
+      "MCI_prehandoff": "Complete1-60,61-115.",
+      "MCI_review_self_readback": "Complete1-90,91-180,181-270; post-read17:52:19 UTC, with frozen identities verified.",
+      "new_source_ranges": "MIO1-127; MSIL109-233; MSC250-340; FSC1-55,56-125,126-218; FCS168-224; PK32-53.",
+      "retained_sources": "Prior complete author/reviewer source readings and four historical source review/reception records are disclosed separately in MCI review sections1-2; byte checking is not a new proof reading.",
+      "prior_roles": "Earlier MIO coauthor, MSIL/MSC/CDG independent reviewer, DBM/CWR coauthor and FQE reviewer; no MCI formation contribution. The present vote is a new whole-object noncontributor review at the disclosed non-blind scope."
+    },
+    "root": {
+      "MCI_main_and_pre": "Actually entire main1-130,131-260,261-385 and entire prehandoff1-65,66-115; post-read17:47:24 UTC. Contributor reading.",
+      "MCI_review_and_acceptance": "Actually complete review1-90,91-180,181-270 and actual acceptance116-127; post-read18:00:23 UTC. Subsequently recomputed full main/review/final handoff identities and exact115-LF prefix; contributor acceptance, no new independent vote.",
+      "retained_sources": "Actual complete MSIL/MIO main/review/acceptance readings from022, MSC from021, FSC017 and FCS019, and PK1-111 at recorded scopes; no new entire-source readings claimed solely from these source tables.",
+      "report": "Actually complete1-100,101-194 before observed18:10:04 UTC; frozen identity verified unchanged.",
+      "administrative_inputs": "Actually complete publication0231-71 and Forum archive1-102 before observed18:13:43 UTC.",
+      "separate_work": "Root also actually read the separately frozen AMJ025 main392 LF and prehandoff141 LF, before18:11:37 UTC. None of that later candidate is adopted by MCI or included in this batch."
+    }
+  },
+  "administrative_records": {
+    "publication023": {
+      "commit": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "actual_parent": "aa25b32022c465d36711f75ffb99e84d7bb6b079",
+      "committer_date": "2026-10-12T18:05:03Z",
+      "changed_paths": 11,
+      "own_blobs": 444,
+      "verification_clock": "2026-10-12 18:05:26 UTC",
+      "first_attempt": "An earlier expected-ref attempt for created commit1401320f92d326210b18535da4c4657de647c6b7 returned generic GitHub UNKNOWN error; a subsequent read showed a peer advance. No success or error cause was assumed. Fresh-parent rebuilding and new complete preservation checks preceded the actual successful expected-head non-force update.",
+      "scope": "The receipt binds actual23 operations only; it does not pre-verify batch024."
+    },
+    "forum": {
+      "issue": 17,
+      "comment_id": 6129886960,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6129886960",
+      "exact_body_readback": true,
+      "comments_before": 15,
+      "comments_after": 16,
+      "returned_created_at": null,
+      "readback_clock": "2026-10-12 18:08:38 UTC",
+      "contents": "Published022 MSIL/MIO and023 CDG only, with original hypotheses, immutable source credits and the remaining compensated physical response gap. No024/025 result posted."
+    }
+  },
+  "scientific_report": {
+    "path": "output/batch-024.md",
+    "bytes": 23145,
+    "lf": 194,
+    "CR": 0,
+    "finalLF": true,
+    "git_blob": "68c1bba53ade7bcccdb97ddbecccf8cf2a564761",
+    "sha256": "10d4acabbad7e7b830231991f74bd05765d0281cb059d73c214974f68ca5de42"
+  },
+  "unexecuted_work": [
+    "Final complete assembly/scope check and root actual reception are separate forthcoming acts at this source freeze.",
+    "Final manifest, fresh actual-parent tree checks, any024 commit/ref update and its readback have not yet occurred.",
+    "AMJ025 and the separate smooth-intensity realization026 are outside the whitelist and this mathematical review."
+  ],
+  "execution": {
+    "write_boundary": "Only the existing research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7 unit; no other unit or shared/root modification.",
+    "github": "All GitHub retrieval and publication use the GitHub plugin. Shell network/git checkout is not used.",
+    "python": "Only uv run for document text/bytes/hash/JSON processing; no mathematical program, enumeration, simulation, CAS, formal checker, numerical experiment or old tests.",
+    "reading": "No AGENTS2 content or stopped-session last-record time newly read. Tree metadata is not counted as a content reading.",
+    "literature_discovery": "A separate bounded three-query primary-domain discovery returned search excerpts; no new external theorem, exhaustive literature-absence claim or MCI premise was adopted from those results."
+  }
+}
