@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "title": "Selected physical anti-concentration — source adoption",
+  "unit": "Ising 3.3.1",
+  "batch": "P63",
+  "date_utc": "2026-10-12",
+  "subject": "work/selected-physical-anti-concentration.md",
+  "exact_author_source": "input/sources/selected-physical-anti-concentration.json",
+  "independent_review": "work/review-p63-selected-physical-anti-concentration.md",
+  "review_verdict": "PASS after the single finite-graph scope clarification; no equation or adopted premise changed",
+  "reviewer": "/root/peer_audit_a",
+  "root_adoption": "The root read the complete review and accepts its stated SAC1-SAC19 scope. Root and peer_audit_b are authors, not independent reviewers.",
+  "internal_inputs": [
+    {
+      "path": "work/lee-yang-fourth-defect-repair.md",
+      "commit": "7ff512d8cf5a69fa91b8282a1420848d311578e8",
+      "git_blob": "bb854aa000696fafc27750f16fdf4bef8399287e",
+      "bytes": 8768,
+      "sha256": "3b2042fcc5e34c81da71d91ca5848ff0041eec268aa414f0c17e3d0f3373683f",
+      "adopted_scope": "Complete manuscript read. Adopt §§2–3, equations (3)–(6) and fixed-summable-source passage. Endpoint multiscale conclusions are not adopted."
+    },
+    {
+      "path": "work/scalar-lee-yang-posterior-calibration.md",
+      "commit": "7ff512d8cf5a69fa91b8282a1420848d311578e8",
+      "git_blob": "05345afe354b25b2191b98bc720da71940f64a6a",
+      "bytes": 18654,
+      "sha256": "c56466a798e8fcabb99e8641b84b5bdd9f2591ee6e21e2edf6d06f005c6d2700",
+      "adopted_scope": "§§1–2 and beginning of §3 read, lines 1–150. Adopt only §2, equations (5)–(7), lines 52–101, for standard normalized Lee–Yang product and parameters. No spatial or scalar posterior asymptotic used."
+    },
+    {
+      "path": "input/sources/endpoint-tightness-gaussian-alternative.json",
+      "commit": "7ff512d8cf5a69fa91b8282a1420848d311578e8",
+      "git_blob": "e0cc77315cafb7f4cdabdf94afdbde6c9ccd24cd",
+      "bytes": 5313,
+      "sha256": "462f7bc458229598877705a2740893487a67da14adc2e702a83e0f76c8ab8eca",
+      "adopted_scope": "Full source-provenance record read. Used only to identify ordinary weighted Lee–Yang primary URL and repair provenance; no endpoint, DCP, field tightness, or multiscale theorem adopted."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md",
+      "commit": "7ff512d8cf5a69fa91b8282a1420848d311578e8",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f",
+      "bytes": 38355,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "adopted_scope": "Complete §§1–4 and §§7–8 read. SSG3–4 and SSG10 give actual source/selected physical density. SSG25–32, lines 274–408, give full-space Gaussian-only profile and selected u2/u6 response; §8 supplies fixed-R source/current/observation passage."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md",
+      "commit": "7ff512d8cf5a69fa91b8282a1420848d311578e8",
+      "git_blob": "70955b7d265d7c08499f22e7b78818a1eb3715eb",
+      "bytes": 31245,
+      "sha256": "b7941fb5b97caba1e8db3112dbe66c681061b2596ce5154ea25d48678e5aa001",
+      "adopted_scope": "Complete §4, lines 138–193, read. Adopt WPV12–14 for actual source rho bias, unchanged base physical pair, and E_base rho²≤2−delta. No pool lower-response assertion adopted."
+    },
+    {
+      "path": "input/sources/selected-physical-anti-concentration.json",
+      "git_blob": "cac18ddadbf8edfcf9b4b461699c82ae5f6ef622",
+      "bytes": 7746,
+      "sha256": "e64caa72d9968474e752c00f1c87558dfbcf89cee0c186861a61a0e0a0edf43e",
+      "adopted_scope": "Exact unchanged frozen author source ledger reviewed by peer_audit_a; its author-stage pending status is historical, and this wrapper records the subsequent adoption."
+    }
+  ],
+  "external_primary": [
+    {
+      "authors": "Charles M. Newman and Wei Wu",
+      "arxiv": "1708.08820v3",
+      "url": "https://arxiv.org/html/1708.08820v3",
+      "access": "Direct web open of abstract then HTML, 2026-10-12 UTC.",
+      "retrieved_ref": "turn4view0",
+      "locations": [
+        "§1, first paragraph (rendered line 38)",
+        "Proposition 13 (rendered lines 166–188)"
+      ],
+      "read_scope": "These operative statements and surrounding explanation inspected; not a complete paper review.",
+      "used": "Nonnegative weighted zero-field pair-ferromagnetic Ising sums have imaginary Lee–Yang zeros; standard nonnegative Gaussian-factor paired product. The project's source inequality and our finite Fejer calculation supply all further deductions.",
+      "excluded": "No XY, Villain, multiplicative-chaos, tail theorem or general weak-closure theorem is imported."
+    }
+  ],
+  "reading_scope": {
+    "root": "Complete own Lee-Yang repair, complete scalar calibration, complete P63 manuscript and complete independent review; original SSG and WPV operative passages as separately logged in P62. The primary Newman-Wu v3 weighted-source paragraph and Proposition 13 were opened directly.",
+    "author_and_reviewer": "Exact personal reading ranges and source byte/remote verification appear in the unchanged author ledger and complete review."
+  },
+  "scope": [
+    "SAC1-SAC14: actual physical-source bounded-density anti-concentration and finite-defect selected u2 floor, for arbitrary allowed bounded selection at its original variance.",
+    "SAC15-SAC19: original pre-color selection and the specified homogeneous critical full Gaussian observer; all-sites response and energy lower bound only."
+  ],
+  "new_derivation": [
+    "Apply the actual source physical density bound by Cauchy to raw Lee-Yang small-ball probability.",
+    "Quantify the same-source payment using the finite Fourier Fejer kernel and the paired Lee-Yang zero product.",
+    "Insert the paid selected u2 floor into the already established SSG complete Gaussian probe with its actual mass and denominator."
+  ],
+  "not_established": [
+    "existence of a Binder-collapse family",
+    "existence of the retained positive selected mass",
+    "positive original random-pool response or energy",
+    "unconditional colored-FK variance floor or Binder lower bound",
+    "O1-O5 of the original non-Gaussian conformal scaling-limit target"
+  ],
+  "relation_to_P62": {
+    "commit": "a8c380a54e1517f16fcecca474034cf72039540e",
+    "boundary": "P62 concerns the actual random pool observer. P63 uses all Gaussian sites for its response lower bound. The information fields differ, so these estimates cannot be combined into a contradiction.",
+    "proof_dependency": false
+  },
+  "author_source_preservation": "The frozen author ledger is copied byte for byte. This separate wrapper only exposes its actual canonical relative paths to the unchanged source-pin checker and records subsequent adoption.",
+  "original_obligations": {
+    "O1": "OPEN",
+    "O2": "OPEN",
+    "O3": "OPEN",
+    "O4": "OPEN",
+    "O5": "OPEN"
+  },
+  "recent_read_only_intake": {
+    "commit": "7b476ee708ba60f6637c3b07f6bf511dece5908b",
+    "unit": "Ising 3.3.3",
+    "proof_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md",
+    "proof_git_blob": "0c4761b4d7522d223a55bf22239ac72d1452e5c8",
+    "report_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md",
+    "report_git_blob": "2f8d12209c52ca1ae64d971fbdb94c6394552627",
+    "reading": "Root directly read the complete 236-LF proof and 119-LF report. peer_audit_c read both, the complete independent review and source application, and the sole new primary random-graph theorem and proof. This is a read-only intake, not an additional independent vote on that package or a new proof premise for P63.",
+    "scope": "Finite complete graphs with J_n=(1-epsilon_n)/n, epsilon_n->0, n epsilon_n^2->infinity and n epsilon_n^3->0: Binder and coloring-only variance collapse while complete colored-FK variance tends to one. Excludes a geometry-free shortcut. It supplies neither original fixed-coupling Z3 comparison nor actual selected pool response. Its padding tanh(J_n)^2 tends to zero."
+  }
+}

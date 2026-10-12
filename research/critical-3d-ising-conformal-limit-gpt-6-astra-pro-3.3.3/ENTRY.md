@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**LQP 实际 Lq 选择密度与完整原池预测接续（2026-10-12）**：[报告](output/continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md) · [完整包](input/original-lq-selection-and-whole-pool-prediction/index.md)。保留原两先验、完整整数记录、完成池和真实物理核，证明着色前实际 Lq 密度下的完整最优预测上界；全 q 门控尾界和更强池矩下的 alpha 平方界分别保留。质量、cap、实际分配成本及各尺度族量词显式；完整非作者 PASS、作者接受，0候选修补；原题 OPEN。
+
 **PCR 原池碰撞与两个保留响应接续（2026-10-12）**：[报告](output/continuation-original-pool-collisions-and-two-surviving-responses-2026-10-12.md) · [完整包](input/original-pool-collisions-and-two-surviving-responses/index.md)。先保留池对角项，再以池质量平方控制碰撞误差；原随机池单位下，完整响应比较到根响应与四分量响应。根比较保留parity条件，统一正响应下界仍待证明。完整非作者PASS和作者接受，0候选修补；原题OPEN。
 
 **PGR 完成路径增长与原池 Gaussian 响应接续（2026-10-12）**：[报告](output/continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md) · [完整包](input/completed-path-growth-and-native-gaussian-response/index.md)。原始已回答路径块给出同一池系数与原 Gaussian 预测能量的显式正下界；固定正质量/有界密度族上的证书仍随尺度衰减。完整非作者PASS和作者接受，0候选修补；原题OPEN。

@@ -1,0 +1,40 @@
+{
+  "unit": "Ising 3.3.3",
+  "package": "input/original-lq-selection-and-whole-pool-prediction",
+  "original_packets": [
+    {
+      "label": "author",
+      "source_directory": "oct11-source-response-route/lq-original-pool-prediction-route",
+      "freeze": "candidate-freeze.json",
+      "expected_sha256": "3984837b559599836ad6e3d0f7c974eb850507979ac9f1769411be5e1dc05eda",
+      "bound_count": 38,
+      "resident_files": 15
+    },
+    {
+      "label": "preparation",
+      "source_directory": "oct11-selected-spin-route/lq-pool-review-preparation",
+      "freeze": "preparation-freeze.json",
+      "expected_sha256": "70af141a51bea6059b2888ff3d6bc82f9c8385a3534b26b94e8116b1ef49a6ae",
+      "bound_count": 60,
+      "resident_files": 9
+    },
+    {
+      "label": "review",
+      "source_directory": "oct11-selected-spin-route/lqp-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "45b591c137c41b1bf4851088b543742fd62b2fe0d79be306dfe09ce3c005f2cc",
+      "bound_count": 89,
+      "resident_files": 12
+    },
+    {
+      "label": "acceptance",
+      "source_directory": "oct11-source-response-route/lqp-review-author-response",
+      "freeze": "acceptance-freeze.json",
+      "expected_sha256": "b26f94538aac6ce26fce56203520e2545488471e9c42e29b06ae7b50c7975656",
+      "bound_count": 103,
+      "resident_files": 12
+    }
+  ],
+  "original_problem": "OPEN",
+  "current_remote_leaf_verification": "Pending actual fixed-main complete source responses; no LQP publication pre-recorded"
+}

@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## LQP 接续：实际 Lq 选择与完整原池预测
+
+完成接收 LQP362 LF/34式、全部未编号证明、整篇独审及作者完整回应。实际 q>1 范数替代统一点态密度界；门控外尾项无 alpha 平方，真正的未截断 alpha 平方上界要求独立更强池矩条件。有限 cap 附着构造给出明确范数与成本接口，归一化保留选择质量，E13/10 与 E7/5 分别使用。正响应、可支付成本和全实网格非高斯共形极限仍待证明。单票 PASS、0候选修补；原题 OPEN。[报告](output/continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md) · [完整包](input/original-lq-selection-and-whole-pool-prediction/index.md)。
+
 ## PCR 接续：原池碰撞与两个保留响应
 
 完成接收PCR310 LF/27式、所有未编号证明、整篇独审及作者完整回应。有限误差保留池质量平方，原律矩预算支付随机池分母；parity-measurable原j下有p²根项+原单位四分量项≤J≤p⁻¹根项+四分量项+epsilon。固定密度界时epsilon消失，归一化仍保留质量成本；统一正响应与原题仍未证明。单票PASS、0候选修补；原题OPEN。[报告](output/continuation-original-pool-collisions-and-two-surviving-responses-2026-10-12.md) · [完整包](input/original-pool-collisions-and-two-surviving-responses/index.md)。
