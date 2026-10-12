@@ -1,0 +1,3561 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "CMS-QAC-ACM-v1",
+  "original_problem": "OPEN",
+  "fixed_research_commit": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+  "current_preparation_note": "MSB and SSG full manuscripts and actual receipts already published; own unit verified stable at b10f7eb58c63387bfd38798ed2ff0c23eda58f5f. Fresh main and true root will be read again before publication.",
+  "roles_and_adoption": {
+    "authors": [
+      "root",
+      "selected_spin_route"
+    ],
+    "CMS_reviewer": "source_response_route",
+    "QAC_ACM_reviewer": "main_frontier_audit",
+    "review": "Each complete PASS within exact stated scope; zero mandatory corrections/blockers",
+    "root": "Coauthor, full reader and publisher; no extra vote",
+    "current_complete_nonauthor_reviews": {
+      "CMS": 1,
+      "QAC": 1,
+      "ACM": 1
+    },
+    "new_ancestor_votes": 0
+  },
+  "native_groups": [
+    {
+      "source_directory": "oct11-selected-spin-route/next-selected-moment",
+      "freeze": "cms-freeze.json",
+      "expected_sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+      "destination": "input/component-small-ball-response/author/cms",
+      "role": "CMS author",
+      "bound_files": 12,
+      "freeze_identity": {
+        "bytes": 23247,
+        "LF": 577,
+        "CR": 0,
+        "sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+        "git_blob": "c1856d31da5c5bc2428d598b2b387f301fbf67f1"
+      }
+    },
+    {
+      "source_directory": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "freeze": "qac-freeze.json",
+      "expected_sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "destination": "input/component-small-ball-response/author/qac",
+      "role": "QAC author",
+      "bound_files": 5,
+      "freeze_identity": {
+        "bytes": 26060,
+        "LF": 637,
+        "CR": 0,
+        "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+        "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+      }
+    },
+    {
+      "source_directory": "oct11-root-continuation/antic",
+      "freeze": "candidate-freeze.json",
+      "expected_sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+      "destination": "input/component-small-ball-response/author/acm",
+      "role": "ACM author",
+      "bound_files": 22,
+      "freeze_identity": {
+        "bytes": 8686,
+        "LF": 258,
+        "CR": 0,
+        "sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+        "git_blob": "924492c79d3e62b3341b9913e407d89ce5967198"
+      }
+    },
+    {
+      "source_directory": "oct11-source-response-route/cms-review-preparation",
+      "freeze": "preparation-freeze.json",
+      "expected_sha256": "05f5265a8e9f2f1fa958bb9da9c4b5a6da79130abfa3ca9e84349ffe2a9d4349",
+      "destination": "input/component-small-ball-response/review/cms/preparation",
+      "role": "CMS independent old-source preparation",
+      "bound_files": 5,
+      "freeze_identity": {
+        "bytes": 2307,
+        "LF": 76,
+        "CR": 0,
+        "sha256": "05f5265a8e9f2f1fa958bb9da9c4b5a6da79130abfa3ca9e84349ffe2a9d4349",
+        "git_blob": "44ac96978a68a5c0c2a57913adc15b880014a161"
+      }
+    },
+    {
+      "source_directory": "oct11-source-response-route/cms-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b",
+      "destination": "input/component-small-ball-response/review/cms/candidate",
+      "role": "CMS complete independent review",
+      "bound_files": 22,
+      "freeze_identity": {
+        "bytes": 8454,
+        "LF": 261,
+        "CR": 0,
+        "sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b",
+        "git_blob": "6077a8160536fd7c3cd2fc4af2834a85547f0046"
+      }
+    },
+    {
+      "source_directory": "oct11-main-frontier-audit/antic-preparation",
+      "freeze": "freeze.json",
+      "expected_sha256": "86ab2a27fbadb48a9ba6ab219b720dce4447914f5a3d4177d2cc5d76b4ee01d3",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation",
+      "role": "QAC ACM independent old-source preparation",
+      "bound_files": 32,
+      "freeze_identity": {
+        "bytes": 14290,
+        "LF": 362,
+        "CR": 0,
+        "sha256": "86ab2a27fbadb48a9ba6ab219b720dce4447914f5a3d4177d2cc5d76b4ee01d3",
+        "git_blob": "b2bc1a6ca0d779c9a92ff470ca4c52e7e24f2527"
+      }
+    },
+    {
+      "source_directory": "oct11-main-frontier-audit/antic-review",
+      "freeze": "qac-review-freeze.json",
+      "expected_sha256": "d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate",
+      "role": "QAC complete independent review",
+      "bound_files": 17,
+      "freeze_identity": {
+        "bytes": 6350,
+        "LF": 180,
+        "CR": 0,
+        "sha256": "d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e",
+        "git_blob": "13b080929ff79d85658b1db277c3bb6d498dd16f"
+      }
+    },
+    {
+      "source_directory": "oct11-main-frontier-audit/antic-review",
+      "freeze": "acm-review-freeze.json",
+      "expected_sha256": "4c86c6159b78503a79c1f78834d215cd110b2c938ffb89689ac10d124a3c337b",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate",
+      "role": "ACM complete independent review",
+      "bound_files": 30,
+      "freeze_identity": {
+        "bytes": 10463,
+        "LF": 298,
+        "CR": 0,
+        "sha256": "4c86c6159b78503a79c1f78834d215cd110b2c938ffb89689ac10d124a3c337b",
+        "git_blob": "df1fbc6aeba6c03763c2f9866cd2e7f75df66927"
+      }
+    },
+    {
+      "source_directory": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance",
+      "freeze": "acceptance-freeze.json",
+      "expected_sha256": "4c0857881878c0ee61a55ee119b201b85a197b27876f2d25d728c28dbda5ed82",
+      "destination": "input/component-small-ball-response/root/selected-acm-acceptance",
+      "role": "Separate post-TPG ACM coauthor complete-reading acceptance",
+      "bound_files": 2,
+      "freeze_identity": {
+        "bytes": 40887,
+        "LF": 912,
+        "CR": 0,
+        "sha256": "4c0857881878c0ee61a55ee119b201b85a197b27876f2d25d728c28dbda5ed82",
+        "git_blob": "5f5fec1dcd4b8be7e7f9aa0a0ce84f3c9067b97a"
+      }
+    }
+  ],
+  "native_memberships_including_shared_paths": [
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "component-square-and-ordinary-bubble.md",
+      "destination": "input/component-small-ball-response/author/cms/component-square-and-ordinary-bubble.md",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "cms-complete-review-request.md",
+      "destination": "input/component-small-ball-response/author/cms/cms-complete-review-request.md",
+      "bytes": 7553,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "ddb514aa4a5481146aaaf7d3995d6fadb4244bed01e364d484fe69f0e12049de",
+      "git_blob": "e9ddfddfe9f77bc3671b30f30946f2126c08c23b"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "cms-provenance-and-reading.md",
+      "destination": "input/component-small-ball-response/author/cms/cms-provenance-and-reading.md",
+      "bytes": 11370,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "85d080946f3ff17b8eb4ee26fbe78636062a51499272b1796a7d5eef55d2c0b4",
+      "git_blob": "49d554fdab2fc6771d85bdab31a429d4b05ad186"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "current-source-cw.md",
+      "destination": "input/component-small-ball-response/author/cms/current-source-cw.md",
+      "bytes": 7613,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "5dfd56657e479d5ab355bf2db014538213fd335bd6e4831226ed9588b808f0d8",
+      "git_blob": "c546e16008819c70effb2ab6a4465b3b19c7fdd1"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "freeze_cms.py",
+      "destination": "input/component-small-ball-response/author/cms/freeze_cms.py",
+      "bytes": 6279,
+      "LF": 122,
+      "CR": 0,
+      "sha256": "81ed2f0c14cc85ff60ea17ba852bfc342231e11bbc2d3f22632e1e932fc4a4b7",
+      "git_blob": "6a77ca6a74369cbc6e4711ffef529979526978a0"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "history/incomplete-critical-fourth-copy.md",
+      "destination": "input/component-small-ball-response/author/cms/history/incomplete-critical-fourth-copy.md",
+      "bytes": 20022,
+      "LF": 470,
+      "CR": 0,
+      "sha256": "b3d7937c5cda205fc307b4c712a174377555d80278c1ac84b1e546b243e93500",
+      "git_blob": "ccd72073d1e8e48767ca5a491fe0e5a42405c4f4"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "old-sources/original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/author/cms/old-sources/original-input-retention-on-sq-corridors.md",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "old-sources/review-original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/author/cms/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "old-sources/gaussian-detection-repair.md",
+      "destination": "input/component-small-ball-response/author/cms/old-sources/gaussian-detection-repair.md",
+      "bytes": 12247,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d",
+      "git_blob": "c8033128742b87b2667aa6690c7bfe916492bdbe"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "old-sources/review-gaussian-detection-repair.md",
+      "destination": "input/component-small-ball-response/author/cms/old-sources/review-gaussian-detection-repair.md",
+      "bytes": 13269,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "d8d5cae7615f01f3a8cbde5439f68a73464de476b97ac1881d5498857505b6ad",
+      "git_blob": "a7e079101125c811a99444452979824f955c9ec1"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "old-sources/fixed-odd-degree-binder-budget.md",
+      "destination": "input/component-small-ball-response/author/cms/old-sources/fixed-odd-degree-binder-budget.md",
+      "bytes": 27308,
+      "LF": 370,
+      "CR": 0,
+      "sha256": "62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7",
+      "git_blob": "86757448b5cd6219ddf1c062a62f7247c12813b3"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "old-sources/critical-fourth-lower-bound-attempt.md",
+      "destination": "input/component-small-ball-response/author/cms/old-sources/critical-fourth-lower-bound-attempt.md",
+      "bytes": 28536,
+      "LF": 657,
+      "CR": 0,
+      "sha256": "e44da8db8934dba05ec7cbc3b71b410fcdff91d2d0accccc17e7f494f4ea38ed",
+      "git_blob": "93cab85a1f115e4af4f5e263c8646bd757e7d915"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment",
+      "relative_path": "cms-freeze.json",
+      "destination": "input/component-small-ball-response/author/cms/cms-freeze.json",
+      "bytes": 23247,
+      "LF": 577,
+      "CR": 0,
+      "sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+      "git_blob": "c1856d31da5c5bc2428d598b2b387f301fbf67f1"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "relative_path": "quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "destination": "input/component-small-ball-response/author/qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "relative_path": "qac-complete-independent-review-request.md",
+      "destination": "input/component-small-ball-response/author/qac/qac-complete-independent-review-request.md",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "relative_path": "qac-source-reading-and-contributions.md",
+      "destination": "input/component-small-ball-response/author/qac/qac-source-reading-and-contributions.md",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "relative_path": "old-gap-scope.md",
+      "destination": "input/component-small-ball-response/author/qac/old-gap-scope.md",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "relative_path": "freeze_qac.py",
+      "destination": "input/component-small-ball-response/author/qac/freeze_qac.py",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "relative_path": "qac-freeze.json",
+      "destination": "input/component-small-ball-response/author/qac/qac-freeze.json",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "author-self-check.json",
+      "destination": "input/component-small-ball-response/author/acm/author-self-check.json",
+      "bytes": 755,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "5ebe0c32ebc9cc558cfc95e5f5862c4942c73782a7f2caf78edfd4be4aca93fd",
+      "git_blob": "b9c97db60cd8b4fd3c1e5e7554568636fdbc5775"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "companion-qac/freeze_qac.py",
+      "destination": "input/component-small-ball-response/author/acm/companion-qac/freeze_qac.py",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "companion-qac/old-gap-scope.md",
+      "destination": "input/component-small-ball-response/author/acm/companion-qac/old-gap-scope.md",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "companion-qac/qac-complete-independent-review-request.md",
+      "destination": "input/component-small-ball-response/author/acm/companion-qac/qac-complete-independent-review-request.md",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "companion-qac/qac-freeze.json",
+      "destination": "input/component-small-ball-response/author/acm/companion-qac/qac-freeze.json",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "companion-qac/qac-source-reading-and-contributions.md",
+      "destination": "input/component-small-ball-response/author/acm/companion-qac/qac-source-reading-and-contributions.md",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "destination": "input/component-small-ball-response/author/acm/companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "complete-independent-review-request.md",
+      "destination": "input/component-small-ball-response/author/acm/complete-independent-review-request.md",
+      "bytes": 8145,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "683760bd0a045bdf8eb7c76afd3c6be90c2b88e2662d5394c3eec01cad43ccff",
+      "git_blob": "72537e47bd64d4d736e9fb7df0ba2141b0a04568"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "freeze_acm.py",
+      "destination": "input/component-small-ball-response/author/acm/freeze_acm.py",
+      "bytes": 7589,
+      "LF": 128,
+      "CR": 0,
+      "sha256": "ff50553a48a78d30143b44a46744795f3945ecc6939c296dcf0132fd70129728",
+      "git_blob": "90b78b1548efd05f2b5183c8d256ed249bfa7bd4"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "selected-moment-anti-concentration-and-gaussian-response.md",
+      "destination": "input/component-small-ball-response/author/acm/selected-moment-anti-concentration-and-gaussian-response.md",
+      "bytes": 19771,
+      "LF": 244,
+      "CR": 0,
+      "sha256": "0d79591776326344b5ce20e6b9b15d29995c79d84b65c28f0bf1e833895cf974",
+      "git_blob": "55c9dd0d7164e5353f22eaa93e4c08a0bef09ce8"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "source-manifest.json",
+      "destination": "input/component-small-ball-response/author/acm/source-manifest.json",
+      "bytes": 12705,
+      "LF": 251,
+      "CR": 0,
+      "sha256": "64893350edf5d29f8a7423e9409cef3599d28cbbc5ce55bc9b113a5e526d8a9c",
+      "git_blob": "94b1db1f97b1a0ae0b4ae18386fc6779421c7ab3"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "source-reading-and-contributions.md",
+      "destination": "input/component-small-ball-response/author/acm/source-reading-and-contributions.md",
+      "bytes": 10647,
+      "LF": 55,
+      "CR": 0,
+      "sha256": "166456606b61f806723583a8a9a76a7519c64aa0e4cec225846bbbc0a568d091",
+      "git_blob": "5df13be890c25325d33bcf7c8c8926f60c4deb31"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/cms-context/component-square-and-ordinary-bubble.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/cms-context/component-square-and-ordinary-bubble.md",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/msb-author/candidate/contribution-and-execution.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/msb-author/candidate/contribution-and-execution.md",
+      "bytes": 11517,
+      "LF": 70,
+      "CR": 0,
+      "sha256": "d9ae2552b9c60165d29307da85a849085ba6ec13a484ca09213e13e6556fd1f7",
+      "git_blob": "dccc8bdf5467699503290b249c58360feb3a0a3a"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "bytes": 31961,
+      "LF": 528,
+      "CR": 0,
+      "sha256": "b3d38e006f9637651b05b303836f60f7b8eb4342e5a189b6063f4fb8c1277589",
+      "git_blob": "bd3f92801947669b23c872dfafa1e0064bfec587"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/msb-review/complete-independent-review.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/msb-review/complete-independent-review.md",
+      "bytes": 29033,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "4a20fc69f38408c415dc4bd410daf5b72e54100aa1f4f303e0f54b4b97659734",
+      "git_blob": "e05a751590a20f9bccd7258d471fd64d8ade89cc"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/ssg-author/contribution-and-execution-ledger.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/ssg-author/contribution-and-execution-ledger.md",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/ssg-author/post-preparation-source-disclosure.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/ssg-author/post-preparation-source-disclosure.md",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "sources/ssg-review/complete-independent-review.md",
+      "destination": "input/component-small-ball-response/author/acm/sources/ssg-review/complete-independent-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "native_base": "oct11-root-continuation/antic",
+      "relative_path": "candidate-freeze.json",
+      "destination": "input/component-small-ball-response/author/acm/candidate-freeze.json",
+      "bytes": 8686,
+      "LF": 258,
+      "CR": 0,
+      "sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+      "git_blob": "924492c79d3e62b3341b9913e407d89ce5967198"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review-preparation",
+      "relative_path": "contact-history.md",
+      "destination": "input/component-small-ball-response/review/cms/preparation/contact-history.md",
+      "bytes": 5450,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "513724da9822ed2a2c03f462783746c79072faecee6c9a5c96bddcf7dbffedce",
+      "git_blob": "90a97bc17d3d14926f0820b0f04e42bb63a8dd2c"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review-preparation",
+      "relative_path": "freeze_preparation.py",
+      "destination": "input/component-small-ball-response/review/cms/preparation/freeze_preparation.py",
+      "bytes": 5549,
+      "LF": 130,
+      "CR": 0,
+      "sha256": "682b671fac4d0ad897cf8499664b00122db1ad91ead9ea8ff8ac21b548888854",
+      "git_blob": "d92e3814230eca3c65acd046e02c7dd92876041a"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review-preparation",
+      "relative_path": "preparation.md",
+      "destination": "input/component-small-ball-response/review/cms/preparation/preparation.md",
+      "bytes": 15998,
+      "LF": 120,
+      "CR": 0,
+      "sha256": "56198cefce34e96794604a91b32a824346005983ca03badff2ceee4a527ee4b2",
+      "git_blob": "03ae19484144ae185d05f1df362ac28c5e7859b7"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review-preparation",
+      "relative_path": "prior-freezes-verified.json",
+      "destination": "input/component-small-ball-response/review/cms/preparation/prior-freezes-verified.json",
+      "bytes": 2644,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "9a7f1a7fa192f15879f470c39f3044208c66b5f493b7a92087a1431b2b50a22f",
+      "git_blob": "6539452dc6fc45b5ba103d0e67ee7f22b9937687"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review-preparation",
+      "relative_path": "source-reuse.json",
+      "destination": "input/component-small-ball-response/review/cms/preparation/source-reuse.json",
+      "bytes": 21572,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "98af7a1c54c920e877b1fd48f509b19c6eb57b1dd68eb5a6b8fb75ded6563cd2",
+      "git_blob": "4ecca8015bf52b174170786a6f0e465a20b0c1d0"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review-preparation",
+      "relative_path": "preparation-freeze.json",
+      "destination": "input/component-small-ball-response/review/cms/preparation/preparation-freeze.json",
+      "bytes": 2307,
+      "LF": 76,
+      "CR": 0,
+      "sha256": "05f5265a8e9f2f1fa958bb9da9c4b5a6da79130abfa3ca9e84349ffe2a9d4349",
+      "git_blob": "44ac96978a68a5c0c2a57913adc15b880014a161"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "complete-independent-review.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/complete-independent-review.md",
+      "bytes": 34316,
+      "LF": 207,
+      "CR": 0,
+      "sha256": "56f5cf1684a9a3ab1e0cfc35e7759b2d7086f75e674bac5aae387470b77139ee",
+      "git_blob": "1c36a6318d4cf39d91bd36fb48ebcbc53fd76ef8"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "coverage.json",
+      "destination": "input/component-small-ball-response/review/cms/candidate/coverage.json",
+      "bytes": 18194,
+      "LF": 453,
+      "CR": 0,
+      "sha256": "780aea478b7d7dcf4739856327a3bd956db23f3cc7bbbe8e06925cd7e01deb93",
+      "git_blob": "eecf45b7966e2916cb485756cdc2c459556b7cfd"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "execution-and-contact.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/execution-and-contact.md",
+      "bytes": 11605,
+      "LF": 61,
+      "CR": 0,
+      "sha256": "3b8e9bfe9d2a419821e9768bc2a3cb96eb130136ca46f018dac44adea63d4064",
+      "git_blob": "b4c02978f845b9f33e7d6b406a25daea16c3d60b"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "final-integrity.json",
+      "destination": "input/component-small-ball-response/review/cms/candidate/final-integrity.json",
+      "bytes": 20530,
+      "LF": 540,
+      "CR": 0,
+      "sha256": "97d00fb74377c92ba54ef07eba5c9f48a7821405e13ff3b58a0d66497d34cc98",
+      "git_blob": "b9b9b9128d4f8b9a3d885c8f5375e2e4f8a75f16"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "freeze_review.py",
+      "destination": "input/component-small-ball-response/review/cms/candidate/freeze_review.py",
+      "bytes": 10476,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "f3fa066ae0df4a2623dc7872705fb06e70f851fc784d7dd395fcfb6abac36889",
+      "git_blob": "7935ba78ddd2904220b6c2d7d66cea4223df934e"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "history-prefix-verification.json",
+      "destination": "input/component-small-ball-response/review/cms/candidate/history-prefix-verification.json",
+      "bytes": 582,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "37e7221d19d24acecb5d8a8be0e0e894d12bbe1472c950f28dca26b6556fe262",
+      "git_blob": "59c846109ae03fd9c7ffb1cada21110f173452a4"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "intake-identities.json",
+      "destination": "input/component-small-ball-response/review/cms/candidate/intake-identities.json",
+      "bytes": 4961,
+      "LF": 152,
+      "CR": 0,
+      "sha256": "230961d1b0698d68b67ea49fe1bfd12e9719d4ab48b3752ea5ee31d1af087e0e",
+      "git_blob": "257eff22e7287bacea04451e17eebbe2f60e39de"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "intake_bytes.py",
+      "destination": "input/component-small-ball-response/review/cms/candidate/intake_bytes.py",
+      "bytes": 3561,
+      "LF": 79,
+      "CR": 0,
+      "sha256": "8f975f7efef9feef064a1da583ff92fb1be304b35d67779a00493622af093054",
+      "git_blob": "28146057fb0124103a2700c49d8cb3d0c138e4a0"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "post-preparation-source-identities.json",
+      "destination": "input/component-small-ball-response/review/cms/candidate/post-preparation-source-identities.json",
+      "bytes": 11229,
+      "LF": 231,
+      "CR": 0,
+      "sha256": "fb41f508b38f31d6fd370017093e1584a2753cd2ccd233e8e61b8b663f2b95f8",
+      "git_blob": "c24d6c3898c64c207472bf0186defcbd1dd43458"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/cms-complete-review-request.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/cms-complete-review-request.md",
+      "bytes": 7553,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "ddb514aa4a5481146aaaf7d3995d6fadb4244bed01e364d484fe69f0e12049de",
+      "git_blob": "e9ddfddfe9f77bc3671b30f30946f2126c08c23b"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/cms-freeze.json",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/cms-freeze.json",
+      "bytes": 23247,
+      "LF": 577,
+      "CR": 0,
+      "sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+      "git_blob": "c1856d31da5c5bc2428d598b2b387f301fbf67f1"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/cms-provenance-and-reading.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/cms-provenance-and-reading.md",
+      "bytes": 11370,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "85d080946f3ff17b8eb4ee26fbe78636062a51499272b1796a7d5eef55d2c0b4",
+      "git_blob": "49d554fdab2fc6771d85bdab31a429d4b05ad186"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/component-square-and-ordinary-bubble.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/component-square-and-ordinary-bubble.md",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/current-source-cw.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/current-source-cw.md",
+      "bytes": 7613,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "5dfd56657e479d5ab355bf2db014538213fd335bd6e4831226ed9588b808f0d8",
+      "git_blob": "c546e16008819c70effb2ab6a4465b3b19c7fdd1"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/freeze_cms.py",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/freeze_cms.py",
+      "bytes": 6279,
+      "LF": 122,
+      "CR": 0,
+      "sha256": "81ed2f0c14cc85ff60ea17ba852bfc342231e11bbc2d3f22632e1e932fc4a4b7",
+      "git_blob": "6a77ca6a74369cbc6e4711ffef529979526978a0"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/history/incomplete-critical-fourth-copy.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/history/incomplete-critical-fourth-copy.md",
+      "bytes": 20022,
+      "LF": 470,
+      "CR": 0,
+      "sha256": "b3d7937c5cda205fc307b4c712a174377555d80278c1ac84b1e546b243e93500",
+      "git_blob": "ccd72073d1e8e48767ca5a491fe0e5a42405c4f4"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/old-sources/critical-fourth-lower-bound-attempt.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/old-sources/critical-fourth-lower-bound-attempt.md",
+      "bytes": 28536,
+      "LF": 657,
+      "CR": 0,
+      "sha256": "e44da8db8934dba05ec7cbc3b71b410fcdff91d2d0accccc17e7f494f4ea38ed",
+      "git_blob": "93cab85a1f115e4af4f5e263c8646bd757e7d915"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/old-sources/fixed-odd-degree-binder-budget.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/old-sources/fixed-odd-degree-binder-budget.md",
+      "bytes": 27308,
+      "LF": 370,
+      "CR": 0,
+      "sha256": "62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7",
+      "git_blob": "86757448b5cd6219ddf1c062a62f7247c12813b3"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/old-sources/gaussian-detection-repair.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/old-sources/gaussian-detection-repair.md",
+      "bytes": 12247,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d",
+      "git_blob": "c8033128742b87b2667aa6690c7bfe916492bdbe"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/old-sources/original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/old-sources/original-input-retention-on-sq-corridors.md",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/old-sources/review-gaussian-detection-repair.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/old-sources/review-gaussian-detection-repair.md",
+      "bytes": 13269,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "d8d5cae7615f01f3a8cbde5439f68a73464de476b97ac1881d5498857505b6ad",
+      "git_blob": "a7e079101125c811a99444452979824f955c9ec1"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "received/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/review/cms/candidate/received/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "native_base": "oct11-source-response-route/cms-review",
+      "relative_path": "review-freeze.json",
+      "destination": "input/component-small-ball-response/review/cms/candidate/review-freeze.json",
+      "bytes": 8454,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b",
+      "git_blob": "6077a8160536fd7c3cd2fc4af2834a85547f0046"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "contacts-and-independence.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/contacts-and-independence.json",
+      "bytes": 8170,
+      "LF": 160,
+      "CR": 0,
+      "sha256": "9641835dcf5319726460062a90bc7d8d32935fb9a62fb74ab5bdf8396dbf3e8d",
+      "git_blob": "3575cf144d08a17ec01a2cc7b1e49961366fe704"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "contract-supplement-manifest.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/contract-supplement-manifest.json",
+      "bytes": 13173,
+      "LF": 217,
+      "CR": 0,
+      "sha256": "f7bfd7f4c58d2533a636889656e829395d0b8c929ca4e19dcd0ee2c8fbbd256e",
+      "git_blob": "46216cb06afd321a55f8b251194e6b98b81a7bc2"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "fixed-source-manifest.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/fixed-source-manifest.json",
+      "bytes": 30860,
+      "LF": 504,
+      "CR": 0,
+      "sha256": "34dd10c3d780a7a647acdc5bca7c3ed15f3699756e590c12c6421fe6420eb3bc",
+      "git_blob": "c7af74b570083910407bc887cbfc765cb7339cd3"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "local-inspection-manifest.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/local-inspection-manifest.json",
+      "bytes": 3817,
+      "LF": 102,
+      "CR": 0,
+      "sha256": "d37e21c08f4ea0b62ddeea0dcfcc961bc926f02a0dfd8cda2c7f2289b1ff522a",
+      "git_blob": "b1b0e876b4409653c66675e1b9f274f4fb87b0ed"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "msb-retained-source/candidate-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/msb-retained-source/candidate-freeze.json",
+      "bytes": 3786,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "ba0d522c7389bee910c657de8f697c1a00e92eb82f25f4cf03bf91f620858238",
+      "git_blob": "0a775b98883f783ada782ec34403719ce8c96f71"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "msb-retained-source/complete-independent-review.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/msb-retained-source/complete-independent-review.md",
+      "bytes": 29033,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "4a20fc69f38408c415dc4bd410daf5b72e54100aa1f4f303e0f54b4b97659734",
+      "git_blob": "e05a751590a20f9bccd7258d471fd64d8ade89cc"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "msb-retained-source/minimum-lift-source-budget-and-response-denominator.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/msb-retained-source/minimum-lift-source-budget-and-response-denominator.md",
+      "bytes": 31961,
+      "LF": 528,
+      "CR": 0,
+      "sha256": "b3d38e006f9637651b05b303836f60f7b8eb4342e5a189b6063f4fb8c1277589",
+      "git_blob": "bd3f92801947669b23c872dfafa1e0064bfec587"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "msb-retained-source/review-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/msb-retained-source/review-freeze.json",
+      "bytes": 8119,
+      "LF": 215,
+      "CR": 0,
+      "sha256": "124ea4dbd710abcceea004c8b64d5659272c05f2d9b574da35b36fb16f652a3f",
+      "git_blob": "34eb5a8673ae65ce9e0e54d850924fead519615e"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "old-source-preparation.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/old-source-preparation.md",
+      "bytes": 37742,
+      "LF": 296,
+      "CR": 0,
+      "sha256": "e0bac883090f5c2e4a8f4ce8058a3c62c028397a5a41c9eec522242c62f5f2ee",
+      "git_blob": "5330048f77799e2e31eb7bb5543fc1466f606234"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "primary/retrieval-boundary.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/primary/retrieval-boundary.json",
+      "bytes": 2979,
+      "LF": 54,
+      "CR": 0,
+      "sha256": "fbc3841074a4311747c6fade576d94bc7fb245d5bd3fcfc59865a446ce32699d",
+      "git_blob": "fac1e4f32b221f08f544283497e827b8bfcad4c1"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "publication-boundary.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/publication-boundary.md",
+      "bytes": 1146,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "0f8e64827b3312747e639831f352a478997c509d60ea50ac15ce3d043f726f8c",
+      "git_blob": "2ce04b231011ab707ee56348e3457086eea907dd"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-byte-verification.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-byte-verification.json",
+      "bytes": 14430,
+      "LF": 339,
+      "CR": 0,
+      "sha256": "c533156a1dba1aed05a78c30b656ad048ccfa38b2e4d7285c992558e34a2399d",
+      "git_blob": "676334a8dbce60e8db323a1b3dc3eff6ee1b0fad"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md",
+      "bytes": 17010,
+      "LF": 297,
+      "CR": 0,
+      "sha256": "6bda67ca06a11041cd036a573e822ddb3c74447af322a64391b2b98336117eb2",
+      "git_blob": "a0bc902f8d873a57e828254676ca3b4edf3f3c60"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md",
+      "bytes": 8768,
+      "LF": 117,
+      "CR": 0,
+      "sha256": "3b2042fcc5e34c81da71d91ca5848ff0041eec268aa414f0c17e3d0f3373683f",
+      "git_blob": "bb854aa000696fafc27750f16fdf4bef8399287e"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "bytes": 16855,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "bytes": 26198,
+      "LF": 420,
+      "CR": 0,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "bytes": 19713,
+      "LF": 278,
+      "CR": 0,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "bytes": 19570,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-fk-input-and-original-prefix-kernel.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-fk-input-and-original-prefix-kernel.md",
+      "bytes": 24570,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "bytes": 13131,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "bytes": 19627,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-terminal-full-pool-contact-and-prediction.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-terminal-full-pool-contact-and-prediction.md",
+      "bytes": 16021,
+      "LF": 67,
+      "CR": 0,
+      "sha256": "756f7c5944f4c235a54f58d426ab51eaea380d30fcbf323edae4eafc2b6d23f1",
+      "git_blob": "5fc9cdcc1061b263021d7a2d7e56924454aefda3"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "bytes": 33886,
+      "LF": 499,
+      "CR": 0,
+      "sha256": "3136ec2d478b6c505302ba248d2155c1c9e6a17a13fc4ca183043e4bef2511da",
+      "git_blob": "cda7221b3a09f35cf785af12faf4fa9e2b39a30b"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/terminal-full-pool-contact-and-prediction.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/terminal-full-pool-contact-and-prediction.md",
+      "bytes": 15201,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "6bd74cfdea820388ae47e4822346a0d948c1b13e556978dd0e6e6955fa3ff23f",
+      "git_blob": "7e4f05c563318ef147954c1c366c64bcb58b18b4"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "ssg-new-source/candidate-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/ssg-new-source/candidate-freeze.json",
+      "bytes": 10827,
+      "LF": 309,
+      "CR": 0,
+      "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+      "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "ssg-new-source/contribution-and-execution-ledger.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/ssg-new-source/contribution-and-execution-ledger.md",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "ssg-new-source/post-preparation-source-disclosure.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/ssg-new-source/post-preparation-source-disclosure.md",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "ssg-new-source/selected-physical-spins-and-gaussian-observations.md",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/ssg-new-source/selected-physical-spins-and-gaussian-observations.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-preparation",
+      "relative_path": "freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation/freeze.json",
+      "bytes": 14290,
+      "LF": 362,
+      "CR": 0,
+      "sha256": "86ab2a27fbadb48a9ba6ab219b720dce4447914f5a3d4177d2cc5d76b4ee01d3",
+      "git_blob": "b2bc1a6ca0d779c9a92ff470ca4c52e7e24f2527"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "initial-acquisition.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/initial-acquisition.json",
+      "bytes": 3850,
+      "LF": 84,
+      "CR": 0,
+      "sha256": "1b6c625e8e6d19e229163e771a23e41f4f8aba5b0eb511ea6c6173e07bb6b902",
+      "git_blob": "fc91766bcf2188c43bb90afecb56cbc555ef1814"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-qac/qac-complete-independent-review-request.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-qac/qac-complete-independent-review-request.md",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-qac/qac-source-reading-and-contributions.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-qac/qac-source-reading-and-contributions.md",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-qac/old-gap-scope.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-qac/old-gap-scope.md",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-qac/freeze_qac.py",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-qac/freeze_qac.py",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-qac/qac-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-qac/qac-freeze.json",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "post-preparation-source-uptake/ssg-review/complete-independent-review.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/ssg-review/complete-independent-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "post-preparation-source-uptake/ssg-review/review-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/ssg-review/review-freeze.json",
+      "bytes": 14520,
+      "LF": 415,
+      "CR": 0,
+      "sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d",
+      "git_blob": "c35b1c14d0b7f1d01b255a6af18e7bc1d8644f25"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "post-preparation-source-uptake/ssg-and-own-prep-integrity.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/ssg-and-own-prep-integrity.json",
+      "bytes": 13175,
+      "LF": 372,
+      "CR": 0,
+      "sha256": "21e2e2418700f9493ccc5daeb83ad4fa0d9f0ba52377c756e5e2febc7c022c0b",
+      "git_blob": "b16e7f48717ee07f64ee3ab6e8a975e7f24070c9"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "post-preparation-source-uptake/repository-sources/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/repository-sources/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md",
+      "bytes": 12247,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d",
+      "git_blob": "c8033128742b87b2667aa6690c7bfe916492bdbe"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "post-preparation-source-uptake/repository-sources/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-detection-repair.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/repository-sources/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-detection-repair.md",
+      "bytes": 13269,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "d8d5cae7615f01f3a8cbde5439f68a73464de476b97ac1881d5498857505b6ad",
+      "git_blob": "a7e079101125c811a99444452979824f955c9ec1"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "qac-complete-independent-review.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/qac-complete-independent-review.md",
+      "bytes": 26370,
+      "LF": 225,
+      "CR": 0,
+      "sha256": "b2a84cf62bb66f10856a4816f9a96a10c13f1c86a40095ee200ae1242a955c15",
+      "git_blob": "a0f2df8047ddc7531f97b2a0ec8024b9c9d7009a"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "qac-execution-and-contact.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/qac-execution-and-contact.md",
+      "bytes": 5836,
+      "LF": 38,
+      "CR": 0,
+      "sha256": "7773f6fb1d379e928be89b82a1ad83ecfa3186ef3bae7a5daa04f11ec3633f48",
+      "git_blob": "ad023127a82a33a4259ddc6888c7ff2e6c5c2a84"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "qac-coverage.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/qac-coverage.json",
+      "bytes": 7027,
+      "LF": 307,
+      "CR": 0,
+      "sha256": "a6078773132afd3fce2adcdfd0fb2accbdf2ec55c7191e1df7918a774a6625f8",
+      "git_blob": "9b32c96ea2a17e5a835a8c38494cc2e7ef91da4e"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "qac-source-scope.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/qac-source-scope.json",
+      "bytes": 4719,
+      "LF": 97,
+      "CR": 0,
+      "sha256": "fb867520b6749c0d23b7e7c2238d8c119f38ea736ab789edb099d95c265716b8",
+      "git_blob": "ff0d878a78ca1da0026ada6599f7e58957814f26"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "qac-final-integrity.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/qac-final-integrity.json",
+      "bytes": 12674,
+      "LF": 274,
+      "CR": 0,
+      "sha256": "8e05e6ce4d034a5e1d184077872504c414be6e10668d241f47a61f667c9ed074",
+      "git_blob": "948e7a8eebb07d7e35d5205704bfc98c346b2f74"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "qac-review-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/qac-review-freeze.json",
+      "bytes": 6350,
+      "LF": 180,
+      "CR": 0,
+      "sha256": "d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e",
+      "git_blob": "13b080929ff79d85658b1db277c3bb6d498dd16f"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "acm-initial-acquisition.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/acm-initial-acquisition.json",
+      "bytes": 9912,
+      "LF": 213,
+      "CR": 0,
+      "sha256": "9b7d24bf41bed78de37d4c1f3da9d353334366015c48ae79ddc93c66eef6eb8c",
+      "git_blob": "f28dcfb1ee442651b707663214c37f5ee609a4d1"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "acm-own-prior-source-equivalence.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/acm-own-prior-source-equivalence.json",
+      "bytes": 9598,
+      "LF": 158,
+      "CR": 0,
+      "sha256": "0c1d3ee83d7a1fd361d43278af2e587d1f1fd66a7e10900cd3bbaa287279d2ab",
+      "git_blob": "c2a2117a4e0eac5145583b5f9e8f9f92ddbeb40c"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/author-self-check.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/author-self-check.json",
+      "bytes": 755,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "5ebe0c32ebc9cc558cfc95e5f5862c4942c73782a7f2caf78edfd4be4aca93fd",
+      "git_blob": "b9c97db60cd8b4fd3c1e5e7554568636fdbc5775"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/companion-qac/freeze_qac.py",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/freeze_qac.py",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/companion-qac/old-gap-scope.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/old-gap-scope.md",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/companion-qac/qac-complete-independent-review-request.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/qac-complete-independent-review-request.md",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/companion-qac/qac-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/qac-freeze.json",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/companion-qac/qac-source-reading-and-contributions.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/qac-source-reading-and-contributions.md",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/complete-independent-review-request.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/complete-independent-review-request.md",
+      "bytes": 8145,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "683760bd0a045bdf8eb7c76afd3c6be90c2b88e2662d5394c3eec01cad43ccff",
+      "git_blob": "72537e47bd64d4d736e9fb7df0ba2141b0a04568"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/freeze_acm.py",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/freeze_acm.py",
+      "bytes": 7589,
+      "LF": 128,
+      "CR": 0,
+      "sha256": "ff50553a48a78d30143b44a46744795f3945ecc6939c296dcf0132fd70129728",
+      "git_blob": "90b78b1548efd05f2b5183c8d256ed249bfa7bd4"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/selected-moment-anti-concentration-and-gaussian-response.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/selected-moment-anti-concentration-and-gaussian-response.md",
+      "bytes": 19771,
+      "LF": 244,
+      "CR": 0,
+      "sha256": "0d79591776326344b5ce20e6b9b15d29995c79d84b65c28f0bf1e833895cf974",
+      "git_blob": "55c9dd0d7164e5353f22eaa93e4c08a0bef09ce8"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/source-manifest.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/source-manifest.json",
+      "bytes": 12705,
+      "LF": 251,
+      "CR": 0,
+      "sha256": "64893350edf5d29f8a7423e9409cef3599d28cbbc5ce55bc9b113a5e526d8a9c",
+      "git_blob": "94b1db1f97b1a0ae0b4ae18386fc6779421c7ab3"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/source-reading-and-contributions.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/source-reading-and-contributions.md",
+      "bytes": 10647,
+      "LF": 55,
+      "CR": 0,
+      "sha256": "166456606b61f806723583a8a9a76a7519c64aa0e4cec225846bbbc0a568d091",
+      "git_blob": "5df13be890c25325d33bcf7c8c8926f60c4deb31"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/cms-context/component-square-and-ordinary-bubble.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/cms-context/component-square-and-ordinary-bubble.md",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/msb-author/candidate/contribution-and-execution.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/msb-author/candidate/contribution-and-execution.md",
+      "bytes": 11517,
+      "LF": 70,
+      "CR": 0,
+      "sha256": "d9ae2552b9c60165d29307da85a849085ba6ec13a484ca09213e13e6556fd1f7",
+      "git_blob": "dccc8bdf5467699503290b249c58360feb3a0a3a"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "bytes": 31961,
+      "LF": 528,
+      "CR": 0,
+      "sha256": "b3d38e006f9637651b05b303836f60f7b8eb4342e5a189b6063f4fb8c1277589",
+      "git_blob": "bd3f92801947669b23c872dfafa1e0064bfec587"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/msb-review/complete-independent-review.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/msb-review/complete-independent-review.md",
+      "bytes": 29033,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "4a20fc69f38408c415dc4bd410daf5b72e54100aa1f4f303e0f54b4b97659734",
+      "git_blob": "e05a751590a20f9bccd7258d471fd64d8ade89cc"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/ssg-author/contribution-and-execution-ledger.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/ssg-author/contribution-and-execution-ledger.md",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/ssg-author/post-preparation-source-disclosure.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/ssg-author/post-preparation-source-disclosure.md",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/sources/ssg-review/complete-independent-review.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/ssg-review/complete-independent-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "received-acm/candidate-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/received-acm/candidate-freeze.json",
+      "bytes": 8686,
+      "LF": 258,
+      "CR": 0,
+      "sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+      "git_blob": "924492c79d3e62b3341b9913e407d89ce5967198"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "acm-complete-independent-review.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/acm-complete-independent-review.md",
+      "bytes": 39674,
+      "LF": 305,
+      "CR": 0,
+      "sha256": "92f1d4cdda69e6f1d82395af9c4b96e16c9552e75ff63c736a72295fa3c3982e",
+      "git_blob": "e7f772397ba1b034d3eee005071b1e7c10d39232"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "acm-coverage.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/acm-coverage.json",
+      "bytes": 16308,
+      "LF": 516,
+      "CR": 0,
+      "sha256": "e3daca74ba977a42900ebc780989d60925a66e31ddf4ab6f06515fc076246aaa",
+      "git_blob": "ff3878f9fc902d6dc36c25fe14dff041a02ed857"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "acm-execution-and-contact.md",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/acm-execution-and-contact.md",
+      "bytes": 8868,
+      "LF": 52,
+      "CR": 0,
+      "sha256": "3552d55f1c2b72f86d057b3f51380301493057c4d6f5af575fd6486f56e8779c",
+      "git_blob": "06d64e23c612ae34ce80db95505d9fa6270acc51"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "acm-source-scope.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/acm-source-scope.json",
+      "bytes": 8645,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "2a637d1e3c8a5581aee0a7ea3357b10e48a52495a3a564504f8aeda2a8f72a24",
+      "git_blob": "6416dfadd91ef415e54c68004ead7e1d26af05c4"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "acm-final-integrity.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/acm-final-integrity.json",
+      "bytes": 4730,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "7e97daad5895a271e4f2f708210897f8acd8fd10d1ad19b9ad9aeee859339aa5",
+      "git_blob": "248df3628eafc1c19a8c8328d52c1c44d34d3f2f"
+    },
+    {
+      "native_base": "oct11-main-frontier-audit/antic-review",
+      "relative_path": "acm-review-freeze.json",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate/acm-review-freeze.json",
+      "bytes": 10463,
+      "LF": 298,
+      "CR": 0,
+      "sha256": "4c86c6159b78503a79c1f78834d215cd110b2c938ffb89689ac10d124a3c337b",
+      "git_blob": "df1fbc6aeba6c03763c2f9866cd2e7f75df66927"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance",
+      "relative_path": "acm-review-author-acceptance.md",
+      "destination": "input/component-small-ball-response/root/selected-acm-acceptance/acm-review-author-acceptance.md",
+      "bytes": 4488,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "f3dfe5d0efc44fec26e951498e47c075f1ad15915d624b70e4ec829eb143eae1",
+      "git_blob": "6074c9e0431ef7c9fe2367b613483149b388a30f"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance",
+      "relative_path": "freeze_acceptance.py",
+      "destination": "input/component-small-ball-response/root/selected-acm-acceptance/freeze_acceptance.py",
+      "bytes": 3774,
+      "LF": 76,
+      "CR": 0,
+      "sha256": "35d1eaf0dbb373e5822db2afba738409853951c3e6482b879a5d7a0103c88576",
+      "git_blob": "752179f1640f5757256d79d0af0c6969e5d44147"
+    },
+    {
+      "native_base": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance",
+      "relative_path": "acceptance-freeze.json",
+      "destination": "input/component-small-ball-response/root/selected-acm-acceptance/acceptance-freeze.json",
+      "bytes": 40887,
+      "LF": 912,
+      "CR": 0,
+      "sha256": "4c0857881878c0ee61a55ee119b201b85a197b27876f2d25d728c28dbda5ed82",
+      "git_blob": "5f5fec1dcd4b8be7e7f9aa0a0ce84f3c9067b97a"
+    }
+  ],
+  "native_unique_destination_count": 156,
+  "native_membership_count": 156,
+  "declared_files_before_manifest_itself": [
+    {
+      "path": "ENTRY.md",
+      "source": "oct11-root-continuation/cqa-publication-preparation/navigation/ENTRY.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 171222,
+      "LF": 428,
+      "CR": 0,
+      "sha256": "897137158f7de2de3fe90d84bdab6a98d7c2582f97e1e31c19799dca1cdb703d",
+      "git_blob": "3f6bfd177196135934d2befba7ac5ceafe3b2629"
+    },
+    {
+      "path": "README.md",
+      "source": "oct11-root-continuation/cqa-publication-preparation/navigation/README.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 424039,
+      "LF": 3391,
+      "CR": 0,
+      "sha256": "c3ba01de180347658dd2496569d367b8a4b3650c723fa0291eca5419e126d590",
+      "git_blob": "8b4bc47a9fe603c62f1ea0453dfdd4fb0bbff8f6"
+    },
+    {
+      "path": "input/component-small-ball-response-source-audit.md",
+      "source": "oct11-root-continuation/cqa-source-audit.md",
+      "role": "Actual source and role audit",
+      "bytes": 9266,
+      "LF": 66,
+      "CR": 0,
+      "sha256": "8c8da93f81f7f322cc8f9da9c7f8f2026cb8e496d0b2a2d72845cdc8db3370b5",
+      "git_blob": "cb8a129d3c9bf4885d44c717e8303be103c6ba31"
+    },
+    {
+      "path": "input/component-small-ball-response/README.md",
+      "source": "oct11-root-continuation/cqa-package-readme.md",
+      "role": "Native package entry",
+      "bytes": 2895,
+      "LF": 31,
+      "CR": 0,
+      "sha256": "e3435b0d9e517a5008687452843cf9363edac07da5f7b6686516633d68a4b3de",
+      "git_blob": "1174e52872c90d62f67bccb445636d9244188147"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/author-self-check.json",
+      "source": "oct11-root-continuation/antic/author-self-check.json",
+      "role": "ACM author",
+      "bytes": 755,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "5ebe0c32ebc9cc558cfc95e5f5862c4942c73782a7f2caf78edfd4be4aca93fd",
+      "git_blob": "b9c97db60cd8b4fd3c1e5e7554568636fdbc5775"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/candidate-freeze.json",
+      "source": "oct11-root-continuation/antic/candidate-freeze.json",
+      "role": "ACM author: freeze",
+      "bytes": 8686,
+      "LF": 258,
+      "CR": 0,
+      "sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+      "git_blob": "924492c79d3e62b3341b9913e407d89ce5967198"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/companion-qac/freeze_qac.py",
+      "source": "oct11-root-continuation/antic/companion-qac/freeze_qac.py",
+      "role": "ACM author",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/companion-qac/old-gap-scope.md",
+      "source": "oct11-root-continuation/antic/companion-qac/old-gap-scope.md",
+      "role": "ACM author",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/companion-qac/qac-complete-independent-review-request.md",
+      "source": "oct11-root-continuation/antic/companion-qac/qac-complete-independent-review-request.md",
+      "role": "ACM author",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/companion-qac/qac-freeze.json",
+      "source": "oct11-root-continuation/antic/companion-qac/qac-freeze.json",
+      "role": "ACM author",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/companion-qac/qac-source-reading-and-contributions.md",
+      "source": "oct11-root-continuation/antic/companion-qac/qac-source-reading-and-contributions.md",
+      "role": "ACM author",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "source": "oct11-root-continuation/antic/companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "role": "ACM author",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/complete-independent-review-request.md",
+      "source": "oct11-root-continuation/antic/complete-independent-review-request.md",
+      "role": "ACM author",
+      "bytes": 8145,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "683760bd0a045bdf8eb7c76afd3c6be90c2b88e2662d5394c3eec01cad43ccff",
+      "git_blob": "72537e47bd64d4d736e9fb7df0ba2141b0a04568"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/freeze_acm.py",
+      "source": "oct11-root-continuation/antic/freeze_acm.py",
+      "role": "ACM author",
+      "bytes": 7589,
+      "LF": 128,
+      "CR": 0,
+      "sha256": "ff50553a48a78d30143b44a46744795f3945ecc6939c296dcf0132fd70129728",
+      "git_blob": "90b78b1548efd05f2b5183c8d256ed249bfa7bd4"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/selected-moment-anti-concentration-and-gaussian-response.md",
+      "source": "oct11-root-continuation/antic/selected-moment-anti-concentration-and-gaussian-response.md",
+      "role": "ACM author",
+      "bytes": 19771,
+      "LF": 244,
+      "CR": 0,
+      "sha256": "0d79591776326344b5ce20e6b9b15d29995c79d84b65c28f0bf1e833895cf974",
+      "git_blob": "55c9dd0d7164e5353f22eaa93e4c08a0bef09ce8"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/source-manifest.json",
+      "source": "oct11-root-continuation/antic/source-manifest.json",
+      "role": "ACM author",
+      "bytes": 12705,
+      "LF": 251,
+      "CR": 0,
+      "sha256": "64893350edf5d29f8a7423e9409cef3599d28cbbc5ce55bc9b113a5e526d8a9c",
+      "git_blob": "94b1db1f97b1a0ae0b4ae18386fc6779421c7ab3"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/source-reading-and-contributions.md",
+      "source": "oct11-root-continuation/antic/source-reading-and-contributions.md",
+      "role": "ACM author",
+      "bytes": 10647,
+      "LF": 55,
+      "CR": 0,
+      "sha256": "166456606b61f806723583a8a9a76a7519c64aa0e4cec225846bbbc0a568d091",
+      "git_blob": "5df13be890c25325d33bcf7c8c8926f60c4deb31"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/cms-context/component-square-and-ordinary-bubble.md",
+      "source": "oct11-root-continuation/antic/sources/cms-context/component-square-and-ordinary-bubble.md",
+      "role": "ACM author",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "source": "oct11-root-continuation/antic/sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "role": "ACM author",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "source": "oct11-root-continuation/antic/sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "role": "ACM author",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/msb-author/candidate/contribution-and-execution.md",
+      "source": "oct11-root-continuation/antic/sources/msb-author/candidate/contribution-and-execution.md",
+      "role": "ACM author",
+      "bytes": 11517,
+      "LF": 70,
+      "CR": 0,
+      "sha256": "d9ae2552b9c60165d29307da85a849085ba6ec13a484ca09213e13e6556fd1f7",
+      "git_blob": "dccc8bdf5467699503290b249c58360feb3a0a3a"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "source": "oct11-root-continuation/antic/sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "role": "ACM author",
+      "bytes": 31961,
+      "LF": 528,
+      "CR": 0,
+      "sha256": "b3d38e006f9637651b05b303836f60f7b8eb4342e5a189b6063f4fb8c1277589",
+      "git_blob": "bd3f92801947669b23c872dfafa1e0064bfec587"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/msb-review/complete-independent-review.md",
+      "source": "oct11-root-continuation/antic/sources/msb-review/complete-independent-review.md",
+      "role": "ACM author",
+      "bytes": 29033,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "4a20fc69f38408c415dc4bd410daf5b72e54100aa1f4f303e0f54b4b97659734",
+      "git_blob": "e05a751590a20f9bccd7258d471fd64d8ade89cc"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/ssg-author/contribution-and-execution-ledger.md",
+      "source": "oct11-root-continuation/antic/sources/ssg-author/contribution-and-execution-ledger.md",
+      "role": "ACM author",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/ssg-author/post-preparation-source-disclosure.md",
+      "source": "oct11-root-continuation/antic/sources/ssg-author/post-preparation-source-disclosure.md",
+      "role": "ACM author",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "source": "oct11-root-continuation/antic/sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "role": "ACM author",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "path": "input/component-small-ball-response/author/acm/sources/ssg-review/complete-independent-review.md",
+      "source": "oct11-root-continuation/antic/sources/ssg-review/complete-independent-review.md",
+      "role": "ACM author",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/cms-complete-review-request.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/cms-complete-review-request.md",
+      "role": "CMS author",
+      "bytes": 7553,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "ddb514aa4a5481146aaaf7d3995d6fadb4244bed01e364d484fe69f0e12049de",
+      "git_blob": "e9ddfddfe9f77bc3671b30f30946f2126c08c23b"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/cms-freeze.json",
+      "source": "oct11-selected-spin-route/next-selected-moment/cms-freeze.json",
+      "role": "CMS author: freeze",
+      "bytes": 23247,
+      "LF": 577,
+      "CR": 0,
+      "sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+      "git_blob": "c1856d31da5c5bc2428d598b2b387f301fbf67f1"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/cms-provenance-and-reading.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/cms-provenance-and-reading.md",
+      "role": "CMS author",
+      "bytes": 11370,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "85d080946f3ff17b8eb4ee26fbe78636062a51499272b1796a7d5eef55d2c0b4",
+      "git_blob": "49d554fdab2fc6771d85bdab31a429d4b05ad186"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/component-square-and-ordinary-bubble.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/component-square-and-ordinary-bubble.md",
+      "role": "CMS author",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/current-source-cw.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/current-source-cw.md",
+      "role": "CMS author",
+      "bytes": 7613,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "5dfd56657e479d5ab355bf2db014538213fd335bd6e4831226ed9588b808f0d8",
+      "git_blob": "c546e16008819c70effb2ab6a4465b3b19c7fdd1"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/freeze_cms.py",
+      "source": "oct11-selected-spin-route/next-selected-moment/freeze_cms.py",
+      "role": "CMS author",
+      "bytes": 6279,
+      "LF": 122,
+      "CR": 0,
+      "sha256": "81ed2f0c14cc85ff60ea17ba852bfc342231e11bbc2d3f22632e1e932fc4a4b7",
+      "git_blob": "6a77ca6a74369cbc6e4711ffef529979526978a0"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/history/incomplete-critical-fourth-copy.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/history/incomplete-critical-fourth-copy.md",
+      "role": "CMS author",
+      "bytes": 20022,
+      "LF": 470,
+      "CR": 0,
+      "sha256": "b3d7937c5cda205fc307b4c712a174377555d80278c1ac84b1e546b243e93500",
+      "git_blob": "ccd72073d1e8e48767ca5a491fe0e5a42405c4f4"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/old-sources/critical-fourth-lower-bound-attempt.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/old-sources/critical-fourth-lower-bound-attempt.md",
+      "role": "CMS author",
+      "bytes": 28536,
+      "LF": 657,
+      "CR": 0,
+      "sha256": "e44da8db8934dba05ec7cbc3b71b410fcdff91d2d0accccc17e7f494f4ea38ed",
+      "git_blob": "93cab85a1f115e4af4f5e263c8646bd757e7d915"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/old-sources/fixed-odd-degree-binder-budget.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/old-sources/fixed-odd-degree-binder-budget.md",
+      "role": "CMS author",
+      "bytes": 27308,
+      "LF": 370,
+      "CR": 0,
+      "sha256": "62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7",
+      "git_blob": "86757448b5cd6219ddf1c062a62f7247c12813b3"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/old-sources/gaussian-detection-repair.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/old-sources/gaussian-detection-repair.md",
+      "role": "CMS author",
+      "bytes": 12247,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d",
+      "git_blob": "c8033128742b87b2667aa6690c7bfe916492bdbe"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/old-sources/original-input-retention-on-sq-corridors.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/old-sources/original-input-retention-on-sq-corridors.md",
+      "role": "CMS author",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/old-sources/review-gaussian-detection-repair.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/old-sources/review-gaussian-detection-repair.md",
+      "role": "CMS author",
+      "bytes": 13269,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "d8d5cae7615f01f3a8cbde5439f68a73464de476b97ac1881d5498857505b6ad",
+      "git_blob": "a7e079101125c811a99444452979824f955c9ec1"
+    },
+    {
+      "path": "input/component-small-ball-response/author/cms/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "role": "CMS author",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "path": "input/component-small-ball-response/author/qac/freeze_qac.py",
+      "source": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/freeze_qac.py",
+      "role": "QAC author",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "path": "input/component-small-ball-response/author/qac/old-gap-scope.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/old-gap-scope.md",
+      "role": "QAC author",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "path": "input/component-small-ball-response/author/qac/qac-complete-independent-review-request.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/qac-complete-independent-review-request.md",
+      "role": "QAC author",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "path": "input/component-small-ball-response/author/qac/qac-freeze.json",
+      "source": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/qac-freeze.json",
+      "role": "QAC author: freeze",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "path": "input/component-small-ball-response/author/qac/qac-source-reading-and-contributions.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/qac-source-reading-and-contributions.md",
+      "role": "QAC author",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "path": "input/component-small-ball-response/author/qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "role": "QAC author",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/complete-independent-review.md",
+      "source": "oct11-source-response-route/cms-review/complete-independent-review.md",
+      "role": "CMS complete independent review",
+      "bytes": 34316,
+      "LF": 207,
+      "CR": 0,
+      "sha256": "56f5cf1684a9a3ab1e0cfc35e7759b2d7086f75e674bac5aae387470b77139ee",
+      "git_blob": "1c36a6318d4cf39d91bd36fb48ebcbc53fd76ef8"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/coverage.json",
+      "source": "oct11-source-response-route/cms-review/coverage.json",
+      "role": "CMS complete independent review",
+      "bytes": 18194,
+      "LF": 453,
+      "CR": 0,
+      "sha256": "780aea478b7d7dcf4739856327a3bd956db23f3cc7bbbe8e06925cd7e01deb93",
+      "git_blob": "eecf45b7966e2916cb485756cdc2c459556b7cfd"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/execution-and-contact.md",
+      "source": "oct11-source-response-route/cms-review/execution-and-contact.md",
+      "role": "CMS complete independent review",
+      "bytes": 11605,
+      "LF": 61,
+      "CR": 0,
+      "sha256": "3b8e9bfe9d2a419821e9768bc2a3cb96eb130136ca46f018dac44adea63d4064",
+      "git_blob": "b4c02978f845b9f33e7d6b406a25daea16c3d60b"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/final-integrity.json",
+      "source": "oct11-source-response-route/cms-review/final-integrity.json",
+      "role": "CMS complete independent review",
+      "bytes": 20530,
+      "LF": 540,
+      "CR": 0,
+      "sha256": "97d00fb74377c92ba54ef07eba5c9f48a7821405e13ff3b58a0d66497d34cc98",
+      "git_blob": "b9b9b9128d4f8b9a3d885c8f5375e2e4f8a75f16"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/freeze_review.py",
+      "source": "oct11-source-response-route/cms-review/freeze_review.py",
+      "role": "CMS complete independent review",
+      "bytes": 10476,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "f3fa066ae0df4a2623dc7872705fb06e70f851fc784d7dd395fcfb6abac36889",
+      "git_blob": "7935ba78ddd2904220b6c2d7d66cea4223df934e"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/history-prefix-verification.json",
+      "source": "oct11-source-response-route/cms-review/history-prefix-verification.json",
+      "role": "CMS complete independent review",
+      "bytes": 582,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "37e7221d19d24acecb5d8a8be0e0e894d12bbe1472c950f28dca26b6556fe262",
+      "git_blob": "59c846109ae03fd9c7ffb1cada21110f173452a4"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/intake-identities.json",
+      "source": "oct11-source-response-route/cms-review/intake-identities.json",
+      "role": "CMS complete independent review",
+      "bytes": 4961,
+      "LF": 152,
+      "CR": 0,
+      "sha256": "230961d1b0698d68b67ea49fe1bfd12e9719d4ab48b3752ea5ee31d1af087e0e",
+      "git_blob": "257eff22e7287bacea04451e17eebbe2f60e39de"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/intake_bytes.py",
+      "source": "oct11-source-response-route/cms-review/intake_bytes.py",
+      "role": "CMS complete independent review",
+      "bytes": 3561,
+      "LF": 79,
+      "CR": 0,
+      "sha256": "8f975f7efef9feef064a1da583ff92fb1be304b35d67779a00493622af093054",
+      "git_blob": "28146057fb0124103a2700c49d8cb3d0c138e4a0"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/post-preparation-source-identities.json",
+      "source": "oct11-source-response-route/cms-review/post-preparation-source-identities.json",
+      "role": "CMS complete independent review",
+      "bytes": 11229,
+      "LF": 231,
+      "CR": 0,
+      "sha256": "fb41f508b38f31d6fd370017093e1584a2753cd2ccd233e8e61b8b663f2b95f8",
+      "git_blob": "c24d6c3898c64c207472bf0186defcbd1dd43458"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/cms-complete-review-request.md",
+      "source": "oct11-source-response-route/cms-review/received/cms-complete-review-request.md",
+      "role": "CMS complete independent review",
+      "bytes": 7553,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "ddb514aa4a5481146aaaf7d3995d6fadb4244bed01e364d484fe69f0e12049de",
+      "git_blob": "e9ddfddfe9f77bc3671b30f30946f2126c08c23b"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/cms-freeze.json",
+      "source": "oct11-source-response-route/cms-review/received/cms-freeze.json",
+      "role": "CMS complete independent review",
+      "bytes": 23247,
+      "LF": 577,
+      "CR": 0,
+      "sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+      "git_blob": "c1856d31da5c5bc2428d598b2b387f301fbf67f1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/cms-provenance-and-reading.md",
+      "source": "oct11-source-response-route/cms-review/received/cms-provenance-and-reading.md",
+      "role": "CMS complete independent review",
+      "bytes": 11370,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "85d080946f3ff17b8eb4ee26fbe78636062a51499272b1796a7d5eef55d2c0b4",
+      "git_blob": "49d554fdab2fc6771d85bdab31a429d4b05ad186"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/component-square-and-ordinary-bubble.md",
+      "source": "oct11-source-response-route/cms-review/received/component-square-and-ordinary-bubble.md",
+      "role": "CMS complete independent review",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/current-source-cw.md",
+      "source": "oct11-source-response-route/cms-review/received/current-source-cw.md",
+      "role": "CMS complete independent review",
+      "bytes": 7613,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "5dfd56657e479d5ab355bf2db014538213fd335bd6e4831226ed9588b808f0d8",
+      "git_blob": "c546e16008819c70effb2ab6a4465b3b19c7fdd1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/freeze_cms.py",
+      "source": "oct11-source-response-route/cms-review/received/freeze_cms.py",
+      "role": "CMS complete independent review",
+      "bytes": 6279,
+      "LF": 122,
+      "CR": 0,
+      "sha256": "81ed2f0c14cc85ff60ea17ba852bfc342231e11bbc2d3f22632e1e932fc4a4b7",
+      "git_blob": "6a77ca6a74369cbc6e4711ffef529979526978a0"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/history/incomplete-critical-fourth-copy.md",
+      "source": "oct11-source-response-route/cms-review/received/history/incomplete-critical-fourth-copy.md",
+      "role": "CMS complete independent review",
+      "bytes": 20022,
+      "LF": 470,
+      "CR": 0,
+      "sha256": "b3d7937c5cda205fc307b4c712a174377555d80278c1ac84b1e546b243e93500",
+      "git_blob": "ccd72073d1e8e48767ca5a491fe0e5a42405c4f4"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/old-sources/critical-fourth-lower-bound-attempt.md",
+      "source": "oct11-source-response-route/cms-review/received/old-sources/critical-fourth-lower-bound-attempt.md",
+      "role": "CMS complete independent review",
+      "bytes": 28536,
+      "LF": 657,
+      "CR": 0,
+      "sha256": "e44da8db8934dba05ec7cbc3b71b410fcdff91d2d0accccc17e7f494f4ea38ed",
+      "git_blob": "93cab85a1f115e4af4f5e263c8646bd757e7d915"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/old-sources/fixed-odd-degree-binder-budget.md",
+      "source": "oct11-source-response-route/cms-review/received/old-sources/fixed-odd-degree-binder-budget.md",
+      "role": "CMS complete independent review",
+      "bytes": 27308,
+      "LF": 370,
+      "CR": 0,
+      "sha256": "62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7",
+      "git_blob": "86757448b5cd6219ddf1c062a62f7247c12813b3"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/old-sources/gaussian-detection-repair.md",
+      "source": "oct11-source-response-route/cms-review/received/old-sources/gaussian-detection-repair.md",
+      "role": "CMS complete independent review",
+      "bytes": 12247,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d",
+      "git_blob": "c8033128742b87b2667aa6690c7bfe916492bdbe"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/old-sources/original-input-retention-on-sq-corridors.md",
+      "source": "oct11-source-response-route/cms-review/received/old-sources/original-input-retention-on-sq-corridors.md",
+      "role": "CMS complete independent review",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/old-sources/review-gaussian-detection-repair.md",
+      "source": "oct11-source-response-route/cms-review/received/old-sources/review-gaussian-detection-repair.md",
+      "role": "CMS complete independent review",
+      "bytes": 13269,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "d8d5cae7615f01f3a8cbde5439f68a73464de476b97ac1881d5498857505b6ad",
+      "git_blob": "a7e079101125c811a99444452979824f955c9ec1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/received/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "source": "oct11-source-response-route/cms-review/received/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "role": "CMS complete independent review",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/candidate/review-freeze.json",
+      "source": "oct11-source-response-route/cms-review/review-freeze.json",
+      "role": "CMS complete independent review: freeze",
+      "bytes": 8454,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b",
+      "git_blob": "6077a8160536fd7c3cd2fc4af2834a85547f0046"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/preparation/contact-history.md",
+      "source": "oct11-source-response-route/cms-review-preparation/contact-history.md",
+      "role": "CMS independent old-source preparation",
+      "bytes": 5450,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "513724da9822ed2a2c03f462783746c79072faecee6c9a5c96bddcf7dbffedce",
+      "git_blob": "90a97bc17d3d14926f0820b0f04e42bb63a8dd2c"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/preparation/freeze_preparation.py",
+      "source": "oct11-source-response-route/cms-review-preparation/freeze_preparation.py",
+      "role": "CMS independent old-source preparation",
+      "bytes": 5549,
+      "LF": 130,
+      "CR": 0,
+      "sha256": "682b671fac4d0ad897cf8499664b00122db1ad91ead9ea8ff8ac21b548888854",
+      "git_blob": "d92e3814230eca3c65acd046e02c7dd92876041a"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/preparation/preparation-freeze.json",
+      "source": "oct11-source-response-route/cms-review-preparation/preparation-freeze.json",
+      "role": "CMS independent old-source preparation: freeze",
+      "bytes": 2307,
+      "LF": 76,
+      "CR": 0,
+      "sha256": "05f5265a8e9f2f1fa958bb9da9c4b5a6da79130abfa3ca9e84349ffe2a9d4349",
+      "git_blob": "44ac96978a68a5c0c2a57913adc15b880014a161"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/preparation/preparation.md",
+      "source": "oct11-source-response-route/cms-review-preparation/preparation.md",
+      "role": "CMS independent old-source preparation",
+      "bytes": 15998,
+      "LF": 120,
+      "CR": 0,
+      "sha256": "56198cefce34e96794604a91b32a824346005983ca03badff2ceee4a527ee4b2",
+      "git_blob": "03ae19484144ae185d05f1df362ac28c5e7859b7"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/preparation/prior-freezes-verified.json",
+      "source": "oct11-source-response-route/cms-review-preparation/prior-freezes-verified.json",
+      "role": "CMS independent old-source preparation",
+      "bytes": 2644,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "9a7f1a7fa192f15879f470c39f3044208c66b5f493b7a92087a1431b2b50a22f",
+      "git_blob": "6539452dc6fc45b5ba103d0e67ee7f22b9937687"
+    },
+    {
+      "path": "input/component-small-ball-response/review/cms/preparation/source-reuse.json",
+      "source": "oct11-source-response-route/cms-review-preparation/source-reuse.json",
+      "role": "CMS independent old-source preparation",
+      "bytes": 21572,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "98af7a1c54c920e877b1fd48f509b19c6eb57b1dd68eb5a6b8fb75ded6563cd2",
+      "git_blob": "4ecca8015bf52b174170786a6f0e465a20b0c1d0"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/acm-complete-independent-review.md",
+      "source": "oct11-main-frontier-audit/antic-review/acm-complete-independent-review.md",
+      "role": "ACM complete independent review",
+      "bytes": 39674,
+      "LF": 305,
+      "CR": 0,
+      "sha256": "92f1d4cdda69e6f1d82395af9c4b96e16c9552e75ff63c736a72295fa3c3982e",
+      "git_blob": "e7f772397ba1b034d3eee005071b1e7c10d39232"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/acm-coverage.json",
+      "source": "oct11-main-frontier-audit/antic-review/acm-coverage.json",
+      "role": "ACM complete independent review",
+      "bytes": 16308,
+      "LF": 516,
+      "CR": 0,
+      "sha256": "e3daca74ba977a42900ebc780989d60925a66e31ddf4ab6f06515fc076246aaa",
+      "git_blob": "ff3878f9fc902d6dc36c25fe14dff041a02ed857"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/acm-execution-and-contact.md",
+      "source": "oct11-main-frontier-audit/antic-review/acm-execution-and-contact.md",
+      "role": "ACM complete independent review",
+      "bytes": 8868,
+      "LF": 52,
+      "CR": 0,
+      "sha256": "3552d55f1c2b72f86d057b3f51380301493057c4d6f5af575fd6486f56e8779c",
+      "git_blob": "06d64e23c612ae34ce80db95505d9fa6270acc51"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/acm-final-integrity.json",
+      "source": "oct11-main-frontier-audit/antic-review/acm-final-integrity.json",
+      "role": "ACM complete independent review",
+      "bytes": 4730,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "7e97daad5895a271e4f2f708210897f8acd8fd10d1ad19b9ad9aeee859339aa5",
+      "git_blob": "248df3628eafc1c19a8c8328d52c1c44d34d3f2f"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/acm-initial-acquisition.json",
+      "source": "oct11-main-frontier-audit/antic-review/acm-initial-acquisition.json",
+      "role": "ACM complete independent review",
+      "bytes": 9912,
+      "LF": 213,
+      "CR": 0,
+      "sha256": "9b7d24bf41bed78de37d4c1f3da9d353334366015c48ae79ddc93c66eef6eb8c",
+      "git_blob": "f28dcfb1ee442651b707663214c37f5ee609a4d1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/acm-own-prior-source-equivalence.json",
+      "source": "oct11-main-frontier-audit/antic-review/acm-own-prior-source-equivalence.json",
+      "role": "ACM complete independent review",
+      "bytes": 9598,
+      "LF": 158,
+      "CR": 0,
+      "sha256": "0c1d3ee83d7a1fd361d43278af2e587d1f1fd66a7e10900cd3bbaa287279d2ab",
+      "git_blob": "c2a2117a4e0eac5145583b5f9e8f9f92ddbeb40c"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/acm-review-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-review/acm-review-freeze.json",
+      "role": "ACM complete independent review: freeze",
+      "bytes": 10463,
+      "LF": 298,
+      "CR": 0,
+      "sha256": "4c86c6159b78503a79c1f78834d215cd110b2c938ffb89689ac10d124a3c337b",
+      "git_blob": "df1fbc6aeba6c03763c2f9866cd2e7f75df66927"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/acm-source-scope.json",
+      "source": "oct11-main-frontier-audit/antic-review/acm-source-scope.json",
+      "role": "ACM complete independent review",
+      "bytes": 8645,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "2a637d1e3c8a5581aee0a7ea3357b10e48a52495a3a564504f8aeda2a8f72a24",
+      "git_blob": "6416dfadd91ef415e54c68004ead7e1d26af05c4"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/initial-acquisition.json",
+      "source": "oct11-main-frontier-audit/antic-review/initial-acquisition.json",
+      "role": "QAC complete independent review",
+      "bytes": 3850,
+      "LF": 84,
+      "CR": 0,
+      "sha256": "1b6c625e8e6d19e229163e771a23e41f4f8aba5b0eb511ea6c6173e07bb6b902",
+      "git_blob": "fc91766bcf2188c43bb90afecb56cbc555ef1814"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/repository-sources/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md",
+      "source": "oct11-main-frontier-audit/antic-review/post-preparation-source-uptake/repository-sources/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md",
+      "role": "QAC complete independent review",
+      "bytes": 12247,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d",
+      "git_blob": "c8033128742b87b2667aa6690c7bfe916492bdbe"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/repository-sources/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-detection-repair.md",
+      "source": "oct11-main-frontier-audit/antic-review/post-preparation-source-uptake/repository-sources/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-detection-repair.md",
+      "role": "QAC complete independent review",
+      "bytes": 13269,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "d8d5cae7615f01f3a8cbde5439f68a73464de476b97ac1881d5498857505b6ad",
+      "git_blob": "a7e079101125c811a99444452979824f955c9ec1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/ssg-and-own-prep-integrity.json",
+      "source": "oct11-main-frontier-audit/antic-review/post-preparation-source-uptake/ssg-and-own-prep-integrity.json",
+      "role": "QAC complete independent review",
+      "bytes": 13175,
+      "LF": 372,
+      "CR": 0,
+      "sha256": "21e2e2418700f9493ccc5daeb83ad4fa0d9f0ba52377c756e5e2febc7c022c0b",
+      "git_blob": "b16e7f48717ee07f64ee3ab6e8a975e7f24070c9"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/ssg-review/complete-independent-review.md",
+      "source": "oct11-main-frontier-audit/antic-review/post-preparation-source-uptake/ssg-review/complete-independent-review.md",
+      "role": "QAC complete independent review",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/post-preparation-source-uptake/ssg-review/review-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-review/post-preparation-source-uptake/ssg-review/review-freeze.json",
+      "role": "QAC complete independent review",
+      "bytes": 14520,
+      "LF": 415,
+      "CR": 0,
+      "sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d",
+      "git_blob": "c35b1c14d0b7f1d01b255a6af18e7bc1d8644f25"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/qac-complete-independent-review.md",
+      "source": "oct11-main-frontier-audit/antic-review/qac-complete-independent-review.md",
+      "role": "QAC complete independent review",
+      "bytes": 26370,
+      "LF": 225,
+      "CR": 0,
+      "sha256": "b2a84cf62bb66f10856a4816f9a96a10c13f1c86a40095ee200ae1242a955c15",
+      "git_blob": "a0f2df8047ddc7531f97b2a0ec8024b9c9d7009a"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/qac-coverage.json",
+      "source": "oct11-main-frontier-audit/antic-review/qac-coverage.json",
+      "role": "QAC complete independent review",
+      "bytes": 7027,
+      "LF": 307,
+      "CR": 0,
+      "sha256": "a6078773132afd3fce2adcdfd0fb2accbdf2ec55c7191e1df7918a774a6625f8",
+      "git_blob": "9b32c96ea2a17e5a835a8c38494cc2e7ef91da4e"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/qac-execution-and-contact.md",
+      "source": "oct11-main-frontier-audit/antic-review/qac-execution-and-contact.md",
+      "role": "QAC complete independent review",
+      "bytes": 5836,
+      "LF": 38,
+      "CR": 0,
+      "sha256": "7773f6fb1d379e928be89b82a1ad83ecfa3186ef3bae7a5daa04f11ec3633f48",
+      "git_blob": "ad023127a82a33a4259ddc6888c7ff2e6c5c2a84"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/qac-final-integrity.json",
+      "source": "oct11-main-frontier-audit/antic-review/qac-final-integrity.json",
+      "role": "QAC complete independent review",
+      "bytes": 12674,
+      "LF": 274,
+      "CR": 0,
+      "sha256": "8e05e6ce4d034a5e1d184077872504c414be6e10668d241f47a61f667c9ed074",
+      "git_blob": "948e7a8eebb07d7e35d5205704bfc98c346b2f74"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/qac-review-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-review/qac-review-freeze.json",
+      "role": "QAC complete independent review: freeze",
+      "bytes": 6350,
+      "LF": 180,
+      "CR": 0,
+      "sha256": "d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e",
+      "git_blob": "13b080929ff79d85658b1db277c3bb6d498dd16f"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/qac-source-scope.json",
+      "source": "oct11-main-frontier-audit/antic-review/qac-source-scope.json",
+      "role": "QAC complete independent review",
+      "bytes": 4719,
+      "LF": 97,
+      "CR": 0,
+      "sha256": "fb867520b6749c0d23b7e7c2238d8c119f38ea736ab789edb099d95c265716b8",
+      "git_blob": "ff0d878a78ca1da0026ada6599f7e58957814f26"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/author-self-check.json",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/author-self-check.json",
+      "role": "ACM complete independent review",
+      "bytes": 755,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "5ebe0c32ebc9cc558cfc95e5f5862c4942c73782a7f2caf78edfd4be4aca93fd",
+      "git_blob": "b9c97db60cd8b4fd3c1e5e7554568636fdbc5775"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/candidate-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/candidate-freeze.json",
+      "role": "ACM complete independent review",
+      "bytes": 8686,
+      "LF": 258,
+      "CR": 0,
+      "sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+      "git_blob": "924492c79d3e62b3341b9913e407d89ce5967198"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/freeze_qac.py",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/companion-qac/freeze_qac.py",
+      "role": "ACM complete independent review",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/old-gap-scope.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/companion-qac/old-gap-scope.md",
+      "role": "ACM complete independent review",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/qac-complete-independent-review-request.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/companion-qac/qac-complete-independent-review-request.md",
+      "role": "ACM complete independent review",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/qac-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/companion-qac/qac-freeze.json",
+      "role": "ACM complete independent review",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/qac-source-reading-and-contributions.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/companion-qac/qac-source-reading-and-contributions.md",
+      "role": "ACM complete independent review",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "role": "ACM complete independent review",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/complete-independent-review-request.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/complete-independent-review-request.md",
+      "role": "ACM complete independent review",
+      "bytes": 8145,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "683760bd0a045bdf8eb7c76afd3c6be90c2b88e2662d5394c3eec01cad43ccff",
+      "git_blob": "72537e47bd64d4d736e9fb7df0ba2141b0a04568"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/freeze_acm.py",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/freeze_acm.py",
+      "role": "ACM complete independent review",
+      "bytes": 7589,
+      "LF": 128,
+      "CR": 0,
+      "sha256": "ff50553a48a78d30143b44a46744795f3945ecc6939c296dcf0132fd70129728",
+      "git_blob": "90b78b1548efd05f2b5183c8d256ed249bfa7bd4"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/selected-moment-anti-concentration-and-gaussian-response.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/selected-moment-anti-concentration-and-gaussian-response.md",
+      "role": "ACM complete independent review",
+      "bytes": 19771,
+      "LF": 244,
+      "CR": 0,
+      "sha256": "0d79591776326344b5ce20e6b9b15d29995c79d84b65c28f0bf1e833895cf974",
+      "git_blob": "55c9dd0d7164e5353f22eaa93e4c08a0bef09ce8"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/source-manifest.json",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/source-manifest.json",
+      "role": "ACM complete independent review",
+      "bytes": 12705,
+      "LF": 251,
+      "CR": 0,
+      "sha256": "64893350edf5d29f8a7423e9409cef3599d28cbbc5ce55bc9b113a5e526d8a9c",
+      "git_blob": "94b1db1f97b1a0ae0b4ae18386fc6779421c7ab3"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/source-reading-and-contributions.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/source-reading-and-contributions.md",
+      "role": "ACM complete independent review",
+      "bytes": 10647,
+      "LF": 55,
+      "CR": 0,
+      "sha256": "166456606b61f806723583a8a9a76a7519c64aa0e4cec225846bbbc0a568d091",
+      "git_blob": "5df13be890c25325d33bcf7c8c8926f60c4deb31"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/cms-context/component-square-and-ordinary-bubble.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/cms-context/component-square-and-ordinary-bubble.md",
+      "role": "ACM complete independent review",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "role": "ACM complete independent review",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "role": "ACM complete independent review",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/msb-author/candidate/contribution-and-execution.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/msb-author/candidate/contribution-and-execution.md",
+      "role": "ACM complete independent review",
+      "bytes": 11517,
+      "LF": 70,
+      "CR": 0,
+      "sha256": "d9ae2552b9c60165d29307da85a849085ba6ec13a484ca09213e13e6556fd1f7",
+      "git_blob": "dccc8bdf5467699503290b249c58360feb3a0a3a"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "role": "ACM complete independent review",
+      "bytes": 31961,
+      "LF": 528,
+      "CR": 0,
+      "sha256": "b3d38e006f9637651b05b303836f60f7b8eb4342e5a189b6063f4fb8c1277589",
+      "git_blob": "bd3f92801947669b23c872dfafa1e0064bfec587"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/msb-review/complete-independent-review.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/msb-review/complete-independent-review.md",
+      "role": "ACM complete independent review",
+      "bytes": 29033,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "4a20fc69f38408c415dc4bd410daf5b72e54100aa1f4f303e0f54b4b97659734",
+      "git_blob": "e05a751590a20f9bccd7258d471fd64d8ade89cc"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/ssg-author/contribution-and-execution-ledger.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/ssg-author/contribution-and-execution-ledger.md",
+      "role": "ACM complete independent review",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/ssg-author/post-preparation-source-disclosure.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/ssg-author/post-preparation-source-disclosure.md",
+      "role": "ACM complete independent review",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "role": "ACM complete independent review",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-acm/sources/ssg-review/complete-independent-review.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-acm/sources/ssg-review/complete-independent-review.md",
+      "role": "ACM complete independent review",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-qac/freeze_qac.py",
+      "source": "oct11-main-frontier-audit/antic-review/received-qac/freeze_qac.py",
+      "role": "QAC complete independent review",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-qac/old-gap-scope.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-qac/old-gap-scope.md",
+      "role": "QAC complete independent review",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-qac/qac-complete-independent-review-request.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-qac/qac-complete-independent-review-request.md",
+      "role": "QAC complete independent review",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-qac/qac-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-review/received-qac/qac-freeze.json",
+      "role": "QAC complete independent review",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-qac/qac-source-reading-and-contributions.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-qac/qac-source-reading-and-contributions.md",
+      "role": "QAC complete independent review",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/candidate/received-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "source": "oct11-main-frontier-audit/antic-review/received-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "role": "QAC complete independent review",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/contacts-and-independence.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/contacts-and-independence.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 8170,
+      "LF": 160,
+      "CR": 0,
+      "sha256": "9641835dcf5319726460062a90bc7d8d32935fb9a62fb74ab5bdf8396dbf3e8d",
+      "git_blob": "3575cf144d08a17ec01a2cc7b1e49961366fe704"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/contract-supplement-manifest.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/contract-supplement-manifest.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 13173,
+      "LF": 217,
+      "CR": 0,
+      "sha256": "f7bfd7f4c58d2533a636889656e829395d0b8c929ca4e19dcd0ee2c8fbbd256e",
+      "git_blob": "46216cb06afd321a55f8b251194e6b98b81a7bc2"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/fixed-source-manifest.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/fixed-source-manifest.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 30860,
+      "LF": 504,
+      "CR": 0,
+      "sha256": "34dd10c3d780a7a647acdc5bca7c3ed15f3699756e590c12c6421fe6420eb3bc",
+      "git_blob": "c7af74b570083910407bc887cbfc765cb7339cd3"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/freeze.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/freeze.json",
+      "role": "QAC ACM independent old-source preparation: freeze",
+      "bytes": 14290,
+      "LF": 362,
+      "CR": 0,
+      "sha256": "86ab2a27fbadb48a9ba6ab219b720dce4447914f5a3d4177d2cc5d76b4ee01d3",
+      "git_blob": "b2bc1a6ca0d779c9a92ff470ca4c52e7e24f2527"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/local-inspection-manifest.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/local-inspection-manifest.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 3817,
+      "LF": 102,
+      "CR": 0,
+      "sha256": "d37e21c08f4ea0b62ddeea0dcfcc961bc926f02a0dfd8cda2c7f2289b1ff522a",
+      "git_blob": "b1b0e876b4409653c66675e1b9f274f4fb87b0ed"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/msb-retained-source/candidate-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/msb-retained-source/candidate-freeze.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 3786,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "ba0d522c7389bee910c657de8f697c1a00e92eb82f25f4cf03bf91f620858238",
+      "git_blob": "0a775b98883f783ada782ec34403719ce8c96f71"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/msb-retained-source/complete-independent-review.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/msb-retained-source/complete-independent-review.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 29033,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "4a20fc69f38408c415dc4bd410daf5b72e54100aa1f4f303e0f54b4b97659734",
+      "git_blob": "e05a751590a20f9bccd7258d471fd64d8ade89cc"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/msb-retained-source/minimum-lift-source-budget-and-response-denominator.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/msb-retained-source/minimum-lift-source-budget-and-response-denominator.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 31961,
+      "LF": 528,
+      "CR": 0,
+      "sha256": "b3d38e006f9637651b05b303836f60f7b8eb4342e5a189b6063f4fb8c1277589",
+      "git_blob": "bd3f92801947669b23c872dfafa1e0064bfec587"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/msb-retained-source/review-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/msb-retained-source/review-freeze.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 8119,
+      "LF": 215,
+      "CR": 0,
+      "sha256": "124ea4dbd710abcceea004c8b64d5659272c05f2d9b574da35b36fb16f652a3f",
+      "git_blob": "34eb5a8673ae65ce9e0e54d850924fead519615e"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/old-source-preparation.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/old-source-preparation.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 37742,
+      "LF": 296,
+      "CR": 0,
+      "sha256": "e0bac883090f5c2e4a8f4ce8058a3c62c028397a5a41c9eec522242c62f5f2ee",
+      "git_blob": "5330048f77799e2e31eb7bb5543fc1466f606234"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/primary/retrieval-boundary.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/primary/retrieval-boundary.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 2979,
+      "LF": 54,
+      "CR": 0,
+      "sha256": "fbc3841074a4311747c6fade576d94bc7fb245d5bd3fcfc59865a446ce32699d",
+      "git_blob": "fac1e4f32b221f08f544283497e827b8bfcad4c1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/publication-boundary.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/publication-boundary.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 1146,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "0f8e64827b3312747e639831f352a478997c509d60ea50ac15ce3d043f726f8c",
+      "git_blob": "2ce04b231011ab707ee56348e3457086eea907dd"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-byte-verification.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-byte-verification.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 14430,
+      "LF": 339,
+      "CR": 0,
+      "sha256": "c533156a1dba1aed05a78c30b656ad048ccfa38b2e4d7285c992558e34a2399d",
+      "git_blob": "676334a8dbce60e8db323a1b3dc3eff6ee1b0fad"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 19570,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-fk-input-and-original-prefix-kernel.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-fk-input-and-original-prefix-kernel.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 24570,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 13131,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 19627,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-terminal-full-pool-contact-and-prediction.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-terminal-full-pool-contact-and-prediction.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 16021,
+      "LF": 67,
+      "CR": 0,
+      "sha256": "756f7c5944f4c235a54f58d426ab51eaea380d30fcbf323edae4eafc2b6d23f1",
+      "git_blob": "5fc9cdcc1061b263021d7a2d7e56924454aefda3"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 33886,
+      "LF": 499,
+      "CR": 0,
+      "sha256": "3136ec2d478b6c505302ba248d2155c1c9e6a17a13fc4ca183043e4bef2511da",
+      "git_blob": "cda7221b3a09f35cf785af12faf4fa9e2b39a30b"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/terminal-full-pool-contact-and-prediction.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/terminal-full-pool-contact-and-prediction.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 15201,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "6bd74cfdea820388ae47e4822346a0d948c1b13e556978dd0e6e6955fa3ff23f",
+      "git_blob": "7e4f05c563318ef147954c1c366c64bcb58b18b4"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 8768,
+      "LF": 117,
+      "CR": 0,
+      "sha256": "3b2042fcc5e34c81da71d91ca5848ff0041eec268aa414f0c17e3d0f3373683f",
+      "git_blob": "bb854aa000696fafc27750f16fdf4bef8399287e"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 16855,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 26198,
+      "LF": 420,
+      "CR": 0,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 19713,
+      "LF": 278,
+      "CR": 0,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/source-copies/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 17010,
+      "LF": 297,
+      "CR": 0,
+      "sha256": "6bda67ca06a11041cd036a573e822ddb3c74447af322a64391b2b98336117eb2",
+      "git_blob": "a0bc902f8d873a57e828254676ca3b4edf3f3c60"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/ssg-new-source/candidate-freeze.json",
+      "source": "oct11-main-frontier-audit/antic-preparation/ssg-new-source/candidate-freeze.json",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 10827,
+      "LF": 309,
+      "CR": 0,
+      "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+      "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/ssg-new-source/contribution-and-execution-ledger.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/ssg-new-source/contribution-and-execution-ledger.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/ssg-new-source/post-preparation-source-disclosure.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/ssg-new-source/post-preparation-source-disclosure.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "path": "input/component-small-ball-response/review/quantitative/preparation/ssg-new-source/selected-physical-spins-and-gaussian-observations.md",
+      "source": "oct11-main-frontier-audit/antic-preparation/ssg-new-source/selected-physical-spins-and-gaussian-observations.md",
+      "role": "QAC ACM independent old-source preparation",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "path": "input/component-small-ball-response/root/acm-selected-author-acceptance.md",
+      "source": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance/acm-review-author-acceptance.md",
+      "role": "Selected coauthor own complete ACM review reading and acceptance",
+      "bytes": 4488,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "f3dfe5d0efc44fec26e951498e47c075f1ad15915d624b70e4ec829eb143eae1",
+      "git_blob": "6074c9e0431ef7c9fe2367b613483149b388a30f"
+    },
+    {
+      "path": "input/component-small-ball-response/root/assemble_batch.py",
+      "source": "oct11-root-continuation/assemble_batch.py",
+      "role": "Root metadata-only exact assembly helper",
+      "bytes": 6141,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "b2ed2308f0950265d84fc29d1be340143e8c711221cd3eb3b2effeef331ca0b2",
+      "git_blob": "fb7490711b56169ccfa5a93f3b271e9633a49186"
+    },
+    {
+      "path": "input/component-small-ball-response/root/cms-selected-author-acceptance.md",
+      "source": "oct11-selected-spin-route/next-native-comparison/cms-review-author-acceptance.md",
+      "role": "Selected coauthor own complete CMS review reading and acceptance",
+      "bytes": 2195,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "3e17e93135bc69f61bdf4833d739d3996c512900c3e5a408bfb84882fc4c86ab",
+      "git_blob": "1bf3a114d68e9e49ad80b874b32c01ee1eee972e"
+    },
+    {
+      "path": "input/component-small-ball-response/root/prepare_additive_batch.py",
+      "source": "oct11-root-continuation/prepare_additive_batch.py",
+      "role": "Root metadata-only source mapping and navigation helper",
+      "bytes": 7009,
+      "LF": 150,
+      "CR": 0,
+      "sha256": "159fac2c7ec0c22acc2e7730831c19f3a2ee596d02d5265e5ac71818276f05f4",
+      "git_blob": "88f8ed11212a57b7c8fa9dfffb80b459edee731d"
+    },
+    {
+      "path": "input/component-small-ball-response/root/publication-seed.json",
+      "source": "oct11-root-continuation/cqa-publication-seed.json",
+      "role": "Root exact declared publication configuration",
+      "bytes": 16121,
+      "LF": 206,
+      "CR": 0,
+      "sha256": "65f1011db64c42820d0f476f3d9e5ec6e65cc1d3473cc4e8197976709cfe4bdb",
+      "git_blob": "bab951a49d48586c9717f693eaf410ba4f148003"
+    },
+    {
+      "path": "input/component-small-ball-response/root/qac-selected-author-acceptance.md",
+      "source": "oct11-selected-spin-route/next-native-comparison/qac-review-author-acceptance.md",
+      "role": "Selected coauthor own complete QAC review reading and acceptance",
+      "bytes": 2374,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "4f826c012b2429711f3dd45898fcf256ae3179d48deb39d87dc468f750dfd117",
+      "git_blob": "aac28e7524a15c74ee2ff3c2d95dadca9752c3f0"
+    },
+    {
+      "path": "input/component-small-ball-response/root/root-author-acceptance.md",
+      "source": "oct11-root-continuation/cqa-root-author-acceptance.md",
+      "role": "Root full-reading coauthor acceptance, no extra vote",
+      "bytes": 2423,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "ea6d19e7f7fc8a9e02ced2fb2d7db89dec2a88149fb3c60f3a3f2763c259547a",
+      "git_blob": "eb290871cfc378fb4be09cc3d4634e4047be0c8e"
+    },
+    {
+      "path": "input/component-small-ball-response/root/root-verification.json",
+      "source": "oct11-root-continuation/cqa-root-verification.json",
+      "role": "Root actual native-byte and full-reading metadata",
+      "bytes": 9750,
+      "LF": 240,
+      "CR": 0,
+      "sha256": "9f8e825f1eeaa8a4a109dabac21bef895ea2f8c5b58ed4cd94b9050ffd9617cf",
+      "git_blob": "730dc0f4734ae3d10992ee2a4b125bc553ef1106"
+    },
+    {
+      "path": "input/component-small-ball-response/root/selected-acm-acceptance/acceptance-freeze.json",
+      "source": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance/acceptance-freeze.json",
+      "role": "Separate post-TPG ACM coauthor complete-reading acceptance: freeze",
+      "bytes": 40887,
+      "LF": 912,
+      "CR": 0,
+      "sha256": "4c0857881878c0ee61a55ee119b201b85a197b27876f2d25d728c28dbda5ed82",
+      "git_blob": "5f5fec1dcd4b8be7e7f9aa0a0ce84f3c9067b97a"
+    },
+    {
+      "path": "input/component-small-ball-response/root/selected-acm-acceptance/acm-review-author-acceptance.md",
+      "source": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance/acm-review-author-acceptance.md",
+      "role": "Separate post-TPG ACM coauthor complete-reading acceptance",
+      "bytes": 4488,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "f3dfe5d0efc44fec26e951498e47c075f1ad15915d624b70e4ec829eb143eae1",
+      "git_blob": "6074c9e0431ef7c9fe2367b613483149b388a30f"
+    },
+    {
+      "path": "input/component-small-ball-response/root/selected-acm-acceptance/freeze_acceptance.py",
+      "source": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance/freeze_acceptance.py",
+      "role": "Separate post-TPG ACM coauthor complete-reading acceptance",
+      "bytes": 3774,
+      "LF": 76,
+      "CR": 0,
+      "sha256": "35d1eaf0dbb373e5822db2afba738409853951c3e6482b879a5d7a0103c88576",
+      "git_blob": "752179f1640f5757256d79d0af0c6969e5d44147"
+    },
+    {
+      "path": "input/component-small-ball-response/root/ssg-receipt-publication-observation.json",
+      "source": "oct11-root-continuation/ssg-receipt-publication-observation.json",
+      "role": "Actual prior SSG receipt publication and own readback",
+      "bytes": 1597,
+      "LF": 23,
+      "CR": 0,
+      "sha256": "73af4c9392f9ce1b72a9c883704d256067ab53cbe8b8ce5187ddee5339a5ba42",
+      "git_blob": "ba5bd344e877840e3569e41d3334be5169dd686e"
+    },
+    {
+      "path": "output/continuation-component-small-ball-response-2026-10-12.md",
+      "source": "oct11-root-continuation/cqa-output-report.md",
+      "role": "Current root adoption report",
+      "bytes": 9180,
+      "LF": 121,
+      "CR": 0,
+      "sha256": "8278d5ca407f9bd3358d10a4f511c73c0fb4988b1459491a259f72921e8fe6aa",
+      "git_blob": "1753f24c3ac070951a7de88d3e780d97606bd8dd"
+    },
+    {
+      "path": "output/status.md",
+      "source": "oct11-root-continuation/cqa-publication-preparation/navigation/output/status.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 560806,
+      "LF": 6047,
+      "CR": 0,
+      "sha256": "38dfba9cd7ea5ae39c27da11d0c8043ea6ff08fcae895b3491a554e54c00d8be",
+      "git_blob": "a4eb4008c6060efaa64910ddadee80d1dda52e52"
+    },
+    {
+      "path": "work/component-square-and-ordinary-bubble.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/component-square-and-ordinary-bubble.md",
+      "role": "CMS exact canonical main",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "path": "work/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "source": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "role": "QAC exact canonical main",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "path": "work/review-component-square-and-ordinary-bubble.md",
+      "source": "oct11-source-response-route/cms-review/complete-independent-review.md",
+      "role": "CMS exact complete independent review",
+      "bytes": 34316,
+      "LF": 207,
+      "CR": 0,
+      "sha256": "56f5cf1684a9a3ab1e0cfc35e7759b2d7086f75e674bac5aae387470b77139ee",
+      "git_blob": "1c36a6318d4cf39d91bd36fb48ebcbc53fd76ef8"
+    },
+    {
+      "path": "work/review-quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "source": "oct11-main-frontier-audit/antic-review/qac-complete-independent-review.md",
+      "role": "QAC exact complete independent review",
+      "bytes": 26370,
+      "LF": 225,
+      "CR": 0,
+      "sha256": "b2a84cf62bb66f10856a4816f9a96a10c13f1c86a40095ee200ae1242a955c15",
+      "git_blob": "a0f2df8047ddc7531f97b2a0ec8024b9c9d7009a"
+    },
+    {
+      "path": "work/review-selected-moment-anti-concentration-and-gaussian-response.md",
+      "source": "oct11-main-frontier-audit/antic-review/acm-complete-independent-review.md",
+      "role": "ACM exact complete independent review",
+      "bytes": 39674,
+      "LF": 305,
+      "CR": 0,
+      "sha256": "92f1d4cdda69e6f1d82395af9c4b96e16c9552e75ff63c736a72295fa3c3982e",
+      "git_blob": "e7f772397ba1b034d3eee005071b1e7c10d39232"
+    },
+    {
+      "path": "work/selected-moment-anti-concentration-and-gaussian-response.md",
+      "source": "oct11-root-continuation/antic/selected-moment-anti-concentration-and-gaussian-response.md",
+      "role": "ACM exact canonical main",
+      "bytes": 19771,
+      "LF": 244,
+      "CR": 0,
+      "sha256": "0d79591776326344b5ce20e6b9b15d29995c79d84b65c28f0bf1e833895cf974",
+      "git_blob": "55c9dd0d7164e5353f22eaa93e4c08a0bef09ce8"
+    }
+  ],
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "bytes": 170039,
+        "LF": 426,
+        "CR": 0,
+        "sha256": "2b5305538ae7bba29c7af77ff96f77eba3ff2058cc8041309caf73bead396bb4",
+        "git_blob": "f91f310f7f0c27e91c19fd3d6e826c1f0f9dffae"
+      },
+      "after": {
+        "bytes": 171222,
+        "LF": 428,
+        "CR": 0,
+        "sha256": "897137158f7de2de3fe90d84bdab6a98d7c2582f97e1e31c19799dca1cdb703d",
+        "git_blob": "3f6bfd177196135934d2befba7ac5ceafe3b2629"
+      },
+      "anchor": "SSG 接续采用",
+      "insertion_bytes": 1183,
+      "exact_single_removal_restores_original_bytes": true
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "bytes": 421596,
+        "LF": 3376,
+        "CR": 0,
+        "sha256": "c79275ff7cf241590b7d61b2044d9ae60f62f9b4d8f50fdc5cf4f275c5bf6a13",
+        "git_blob": "b3c4570ae14d38bb9f54ba634f083644ad24b873"
+      },
+      "after": {
+        "bytes": 424039,
+        "LF": 3391,
+        "CR": 0,
+        "sha256": "c3ba01de180347658dd2496569d367b8a4b3650c723fa0291eca5419e126d590",
+        "git_blob": "8b4bc47a9fe603c62f1ea0453dfdd4fb0bbff8f6"
+      },
+      "anchor": "## SSG 接续：实际选中自旋与原 Gaussian 观测",
+      "insertion_bytes": 2443,
+      "exact_single_removal_restores_original_bytes": true
+    },
+    {
+      "path": "output/status.md",
+      "before": {
+        "bytes": 558346,
+        "LF": 6032,
+        "CR": 0,
+        "sha256": "fef9ea788b32c63a46720277e25b63cade3c9c7fd499217877b706450ab8ff65",
+        "git_blob": "2143064a092fa2df6d457634b6779c62312484b1"
+      },
+      "after": {
+        "bytes": 560806,
+        "LF": 6047,
+        "CR": 0,
+        "sha256": "38dfba9cd7ea5ae39c27da11d0c8043ea6ff08fcae895b3491a554e54c00d8be",
+        "git_blob": "a4eb4008c6060efaa64910ddadee80d1dda52e52"
+      },
+      "anchor": "## SSG 接续：实际选中自旋与原 Gaussian 观测",
+      "insertion_bytes": 2460,
+      "exact_single_removal_restores_original_bytes": true
+    }
+  ],
+  "self_excluded": true,
+  "scope": "Metadata/identity mappings only; no extension of actual source reading or review votes.",
+  "publication": "Pending actual newest root-tree and nonforce expected-parent operations; no success pre-recorded."
+}

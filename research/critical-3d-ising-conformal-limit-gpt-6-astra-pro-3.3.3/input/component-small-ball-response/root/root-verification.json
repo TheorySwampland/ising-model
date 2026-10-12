@@ -1,0 +1,240 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "CMS-QAC-ACM-v1",
+  "original_problem": "OPEN",
+  "actor": "root",
+  "role": "Current coauthor and archive editor; no independent vote",
+  "actual_native_checks": [
+    {
+      "group": {
+        "source_directory": "oct11-selected-spin-route/next-selected-moment",
+        "freeze": "cms-freeze.json",
+        "expected_sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+        "destination": "input/component-small-ball-response/author/cms",
+        "role": "CMS author"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-selected-moment/cms-freeze.json",
+        "freeze": {
+          "bytes": 23247,
+          "LF": 577,
+          "CR": 0,
+          "sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+          "git_blob": "c1856d31da5c5bc2428d598b2b387f301fbf67f1"
+        },
+        "checked_files": 12,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+        "freeze": "qac-freeze.json",
+        "expected_sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+        "destination": "input/component-small-ball-response/author/qac",
+        "role": "QAC author"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/qac-freeze.json",
+        "freeze": {
+          "bytes": 26060,
+          "LF": 637,
+          "CR": 0,
+          "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+          "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+        },
+        "checked_files": 5,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-root-continuation/antic",
+        "freeze": "candidate-freeze.json",
+        "expected_sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+        "destination": "input/component-small-ball-response/author/acm",
+        "role": "ACM author"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-root-continuation/antic/candidate-freeze.json",
+        "freeze": {
+          "bytes": 8686,
+          "LF": 258,
+          "CR": 0,
+          "sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+          "git_blob": "924492c79d3e62b3341b9913e407d89ce5967198"
+        },
+        "checked_files": 22,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-source-response-route/cms-review-preparation",
+        "freeze": "preparation-freeze.json",
+        "expected_sha256": "05f5265a8e9f2f1fa958bb9da9c4b5a6da79130abfa3ca9e84349ffe2a9d4349",
+        "destination": "input/component-small-ball-response/review/cms/preparation",
+        "role": "CMS independent old-source preparation"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/cms-review-preparation/preparation-freeze.json",
+        "freeze": {
+          "bytes": 2307,
+          "LF": 76,
+          "CR": 0,
+          "sha256": "05f5265a8e9f2f1fa958bb9da9c4b5a6da79130abfa3ca9e84349ffe2a9d4349",
+          "git_blob": "44ac96978a68a5c0c2a57913adc15b880014a161"
+        },
+        "checked_files": 5,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-source-response-route/cms-review",
+        "freeze": "review-freeze.json",
+        "expected_sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b",
+        "destination": "input/component-small-ball-response/review/cms/candidate",
+        "role": "CMS complete independent review"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/cms-review/review-freeze.json",
+        "freeze": {
+          "bytes": 8454,
+          "LF": 261,
+          "CR": 0,
+          "sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b",
+          "git_blob": "6077a8160536fd7c3cd2fc4af2834a85547f0046"
+        },
+        "checked_files": 22,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-main-frontier-audit/antic-preparation",
+        "freeze": "freeze.json",
+        "expected_sha256": "86ab2a27fbadb48a9ba6ab219b720dce4447914f5a3d4177d2cc5d76b4ee01d3",
+        "destination": "input/component-small-ball-response/review/quantitative/preparation",
+        "role": "QAC ACM independent old-source preparation"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/antic-preparation/freeze.json",
+        "freeze": {
+          "bytes": 14290,
+          "LF": 362,
+          "CR": 0,
+          "sha256": "86ab2a27fbadb48a9ba6ab219b720dce4447914f5a3d4177d2cc5d76b4ee01d3",
+          "git_blob": "b2bc1a6ca0d779c9a92ff470ca4c52e7e24f2527"
+        },
+        "checked_files": 32,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-main-frontier-audit/antic-review",
+        "freeze": "qac-review-freeze.json",
+        "expected_sha256": "d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e",
+        "destination": "input/component-small-ball-response/review/quantitative/candidate",
+        "role": "QAC complete independent review"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/antic-review/qac-review-freeze.json",
+        "freeze": {
+          "bytes": 6350,
+          "LF": 180,
+          "CR": 0,
+          "sha256": "d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e",
+          "git_blob": "13b080929ff79d85658b1db277c3bb6d498dd16f"
+        },
+        "checked_files": 17,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    },
+    {
+      "group": {
+        "source_directory": "oct11-main-frontier-audit/antic-review",
+        "freeze": "acm-review-freeze.json",
+        "expected_sha256": "4c86c6159b78503a79c1f78834d215cd110b2c938ffb89689ac10d124a3c337b",
+        "destination": "input/component-small-ball-response/review/quantitative/candidate",
+        "role": "ACM complete independent review"
+      },
+      "verification": {
+        "freeze_path": "/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/antic-review/acm-review-freeze.json",
+        "freeze": {
+          "bytes": 10463,
+          "LF": 298,
+          "CR": 0,
+          "sha256": "4c86c6159b78503a79c1f78834d215cd110b2c938ffb89689ac10d124a3c337b",
+          "git_blob": "df1fbc6aeba6c03763c2f9866cd2e7f75df66927"
+        },
+        "checked_files": 30,
+        "mismatches": 0,
+        "scope": "Only declared frozen files; extra files are not asserted frozen."
+      }
+    }
+  ],
+  "complete_root_readings": [
+    {
+      "candidate": "CMS",
+      "main_LF": 233,
+      "review_LF": 207,
+      "coverage_LF": 453,
+      "execution_LF": 61,
+      "review_sha256": "56f5cf1684a9a3ab1e0cfc35e7759b2d7086f75e674bac5aae387470b77139ee"
+    },
+    {
+      "candidate": "QAC",
+      "main_LF": 170,
+      "review_LF": 225,
+      "coverage_LF": 307,
+      "execution_LF": 38,
+      "source_scope_LF": 97,
+      "review_sha256": "b2a84cf62bb66f10856a4816f9a96a10c13f1c86a40095ee200ae1242a955c15"
+    },
+    {
+      "candidate": "ACM",
+      "main_LF": 244,
+      "review_LF": 305,
+      "coverage_LF": 516,
+      "execution_LF": 52,
+      "source_scope_LF": 195,
+      "review_sha256": "92f1d4cdda69e6f1d82395af9c4b96e16c9552e75ff63c736a72295fa3c3982e"
+    }
+  ],
+  "all_complete_requests_and_contribution_records_read": true,
+  "root_acceptance": "PASS within each exact stated scope; no objection; no extra vote",
+  "preparation_remote": {
+    "commit": "b10f7eb58c63387bfd38798ed2ff0c23eda58f5f",
+    "root": "0ffb45af9cd20895f26dff0f9ce89966596cdf64",
+    "research": "de1abebfee24fbdb977c71372f31ef5809eb3f25",
+    "own_unit": "e077b2ddda255f3d44ed0729b75aa67a2764bb30",
+    "old_leaves": 9040,
+    "truncated": false,
+    "own_unit_equal_to_SSG_receipt": true
+  },
+  "old_backend_fully_stopped": "Unknown; no stop claim; isolated current writes",
+  "mathematical_programs": 0,
+  "received_helpers_executed": 0,
+  "primary_raw_assets_archived": 0,
+  "publication": "Pending actual fresh-main tree, nonforce expected-parent update and complete immutable-commit readback",
+  "separate_selected_ACM_acceptance": {
+    "source": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance/acm-review-author-acceptance.md",
+    "root_actual_full_read_LF": 20,
+    "sha256": "f3dfe5d0efc44fec26e951498e47c075f1ad15915d624b70e4ec829eb143eae1",
+    "git_blob": "6074c9e0431ef7c9fe2367b613483149b388a30f",
+    "freeze_sha256": "4c0857881878c0ee61a55ee119b201b85a197b27876f2d25d728c28dbda5ed82",
+    "bound_files_verified": 2,
+    "mismatches": 0,
+    "first_author_full_ACM_read": "After TPG freeze, not backdated",
+    "extra_independent_votes": 0
+  }
+}

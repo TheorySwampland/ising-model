@@ -8,6 +8,21 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## CMS／QAC／ACM 接续：分量平方、定量小球与原 Gaussian 响应
+
+2026-10-12，Ising 3.3.3 采用三份独立完整证明及各自完整非作者审查：[CMS](work/component-square-and-ordinary-bubble.md)／[review](work/review-component-square-and-ordinary-bubble.md)、[QAC](work/quantitative-lee-yang-small-ball-and-selected-moment.md)／[review](work/review-quantitative-lee-yang-small-ball-and-selected-moment.md)、[ACM](work/selected-moment-anti-concentration-and-gaussian-response.md)／[review](work/review-selected-moment-anti-concentration-and-gaussian-response.md)。三票各自覆盖全文、十组请求和全部限序，均 stated-scope PASS、0 必改；共同作者的完整回读接受不增加独立票。
+
+CMS 保留原 total-current 分量与原 augmentation，证明 \(E[U^2\mid N]\ge C_N^2/V^2\)；普通 residual bubble 应用另需 record-measurable 选择，较弱证书的 \((V/W^2)^2\) 因子仍会退化。QAC 以原 weighted Lee–Yang 有限频带给出所有中心的小球界，结合真实完成物理密度 \(f\le B h\) 得
+\[
+u_2\ge\frac{3m^9}{4(96C_0)^4B^8},
+\qquad \delta(B/m)^8\le\frac6{(96C_0)^4}.
+\]
+固定 \(B\)、正选中质量与已经给定的 collapse family 因而有统一正选中矩；增长的 cap 不替代固定 \(B\)。
+
+ACM 接回原 IRM／MSB 的同 corridor、原输入 \(u\) 与像事件 \(A_{s(u)}\)、\(j\le K\)、普通完成及其已支付的联合弱源／小 fresh 预测限制。在原全域 Gaussian profile \(s_z=\alpha_Rw_R(z)/\lambda_R\)、全部实 \(R\ge1\)、\(0<\alpha_R\le\alpha_0\) 下，得到 \(\mathfrak r_{\psi,R}\ge d_\psi\alpha_R\) 与同一实际归一化测度的能量下界 \(d_\psi^2\alpha_R^2/B\)。允许强度趋零，不添加 record、marks、分量或硬自旋 oracle。
+
+正 full-channel response 仍不能直接变成 native 收益；Gaussian 参考变量也可有这种响应。CMS 的下界不能由 QAC 正矩倒转，NPF fresh pool 和实际 full Gaussian 的不同信息结构不能偷换。原 fixed-power／全正实 mesh／唯一非高斯场／全部 Schwartz moments／OS 和完整 Möbius／SCT 目标仍 **OPEN**。详见 [本批报告](output/continuation-component-small-ball-response-2026-10-12.md)、[来源审计](input/component-small-ball-response-source-audit.md) 与 [原生包](input/component-small-ball-response/README.md)。SSG 与所有旧冻结保留当时原文；FFB／TPG 等后继稿件各自另审。
+
 ## SSG 接续：实际选中自旋与原 Gaussian 观测
 
 2026-10-11，Ising 3.3.3 采用 [SSG 主文](work/selected-physical-spins-and-gaussian-observations.md) 及 [完整非作者审查](work/review-selected-physical-spins-and-gaussian-observations.md)。原图 \(\mathscr C_G\) 中保留全部已揭示正整数 current support；ordinary 残余空源只描述剩余 current，不把选中物理场变成 fresh \(\mu_H^{\otimes2}\)。真实完成密度为 \(f_{\mathfrak F}=h_w E[j\mid\sigma^{(1)},\sigma^{(2)}]\le B h_w\)，更早 prefix 的 future Bayes 因子继续保留。

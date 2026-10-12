@@ -1,0 +1,206 @@
+{
+  "workspace": "/workspace/scratch/028fc82c1e64",
+  "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+  "batch": "CMS-QAC-ACM-v1",
+  "generated_directory": "oct11-root-continuation/cqa-publication-preparation",
+  "output_directory": "oct12-cqa-publication-v1",
+  "fixed_research_commit": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+  "current_preparation_note": "MSB and SSG full manuscripts and actual receipts already published; own unit verified stable at b10f7eb58c63387bfd38798ed2ff0c23eda58f5f. Fresh main and true root will be read again before publication.",
+  "roles_and_adoption": {
+    "authors": [
+      "root",
+      "selected_spin_route"
+    ],
+    "CMS_reviewer": "source_response_route",
+    "QAC_ACM_reviewer": "main_frontier_audit",
+    "review": "Each complete PASS within exact stated scope; zero mandatory corrections/blockers",
+    "root": "Coauthor, full reader and publisher; no extra vote",
+    "current_complete_nonauthor_reviews": {
+      "CMS": 1,
+      "QAC": 1,
+      "ACM": 1
+    },
+    "new_ancestor_votes": 0
+  },
+  "frozen_groups": [
+    {
+      "source_directory": "oct11-selected-spin-route/next-selected-moment",
+      "freeze": "cms-freeze.json",
+      "expected_sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+      "destination": "input/component-small-ball-response/author/cms",
+      "role": "CMS author"
+    },
+    {
+      "source_directory": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "freeze": "qac-freeze.json",
+      "expected_sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "destination": "input/component-small-ball-response/author/qac",
+      "role": "QAC author"
+    },
+    {
+      "source_directory": "oct11-root-continuation/antic",
+      "freeze": "candidate-freeze.json",
+      "expected_sha256": "5cf7f93cba57d25cb3ec3124217460a1f0eb64a136c4ccc81a2d32eccaecb45e",
+      "destination": "input/component-small-ball-response/author/acm",
+      "role": "ACM author"
+    },
+    {
+      "source_directory": "oct11-source-response-route/cms-review-preparation",
+      "freeze": "preparation-freeze.json",
+      "expected_sha256": "05f5265a8e9f2f1fa958bb9da9c4b5a6da79130abfa3ca9e84349ffe2a9d4349",
+      "destination": "input/component-small-ball-response/review/cms/preparation",
+      "role": "CMS independent old-source preparation"
+    },
+    {
+      "source_directory": "oct11-source-response-route/cms-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "80a142932b273196f508094ad2bbf6afdc689364954cc400cc6ce552d40b845b",
+      "destination": "input/component-small-ball-response/review/cms/candidate",
+      "role": "CMS complete independent review"
+    },
+    {
+      "source_directory": "oct11-main-frontier-audit/antic-preparation",
+      "freeze": "freeze.json",
+      "expected_sha256": "86ab2a27fbadb48a9ba6ab219b720dce4447914f5a3d4177d2cc5d76b4ee01d3",
+      "destination": "input/component-small-ball-response/review/quantitative/preparation",
+      "role": "QAC ACM independent old-source preparation"
+    },
+    {
+      "source_directory": "oct11-main-frontier-audit/antic-review",
+      "freeze": "qac-review-freeze.json",
+      "expected_sha256": "d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate",
+      "role": "QAC complete independent review"
+    },
+    {
+      "source_directory": "oct11-main-frontier-audit/antic-review",
+      "freeze": "acm-review-freeze.json",
+      "expected_sha256": "4c86c6159b78503a79c1f78834d215cd110b2c938ffb89689ac10d124a3c337b",
+      "destination": "input/component-small-ball-response/review/quantitative/candidate",
+      "role": "ACM complete independent review"
+    },
+    {
+      "source_directory": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance",
+      "freeze": "acceptance-freeze.json",
+      "expected_sha256": "4c0857881878c0ee61a55ee119b201b85a197b27876f2d25d728c28dbda5ed82",
+      "destination": "input/component-small-ball-response/root/selected-acm-acceptance",
+      "role": "Separate post-TPG ACM coauthor complete-reading acceptance"
+    }
+  ],
+  "extra_files": [
+    {
+      "source": "oct11-selected-spin-route/next-selected-moment/component-square-and-ordinary-bubble.md",
+      "destination": "work/component-square-and-ordinary-bubble.md",
+      "role": "CMS exact canonical main"
+    },
+    {
+      "source": "oct11-source-response-route/cms-review/complete-independent-review.md",
+      "destination": "work/review-component-square-and-ordinary-bubble.md",
+      "role": "CMS exact complete independent review"
+    },
+    {
+      "source": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "destination": "work/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "role": "QAC exact canonical main"
+    },
+    {
+      "source": "oct11-main-frontier-audit/antic-review/qac-complete-independent-review.md",
+      "destination": "work/review-quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "role": "QAC exact complete independent review"
+    },
+    {
+      "source": "oct11-root-continuation/antic/selected-moment-anti-concentration-and-gaussian-response.md",
+      "destination": "work/selected-moment-anti-concentration-and-gaussian-response.md",
+      "role": "ACM exact canonical main"
+    },
+    {
+      "source": "oct11-main-frontier-audit/antic-review/acm-complete-independent-review.md",
+      "destination": "work/review-selected-moment-anti-concentration-and-gaussian-response.md",
+      "role": "ACM exact complete independent review"
+    },
+    {
+      "source": "oct11-root-continuation/cqa-output-report.md",
+      "destination": "output/continuation-component-small-ball-response-2026-10-12.md",
+      "role": "Current root adoption report"
+    },
+    {
+      "source": "oct11-root-continuation/cqa-source-audit.md",
+      "destination": "input/component-small-ball-response-source-audit.md",
+      "role": "Actual source and role audit"
+    },
+    {
+      "source": "oct11-root-continuation/cqa-package-readme.md",
+      "destination": "input/component-small-ball-response/README.md",
+      "role": "Native package entry"
+    },
+    {
+      "source": "oct11-root-continuation/cqa-root-author-acceptance.md",
+      "destination": "input/component-small-ball-response/root/root-author-acceptance.md",
+      "role": "Root full-reading coauthor acceptance, no extra vote"
+    },
+    {
+      "source": "oct11-root-continuation/cqa-root-verification.json",
+      "destination": "input/component-small-ball-response/root/root-verification.json",
+      "role": "Root actual native-byte and full-reading metadata"
+    },
+    {
+      "source": "oct11-selected-spin-route/next-native-comparison/cms-review-author-acceptance.md",
+      "destination": "input/component-small-ball-response/root/cms-selected-author-acceptance.md",
+      "role": "Selected coauthor own complete CMS review reading and acceptance"
+    },
+    {
+      "source": "oct11-selected-spin-route/next-native-comparison/qac-review-author-acceptance.md",
+      "destination": "input/component-small-ball-response/root/qac-selected-author-acceptance.md",
+      "role": "Selected coauthor own complete QAC review reading and acceptance"
+    },
+    {
+      "source": "oct11-selected-spin-route/next-native-comparison/post-freeze-acm-acceptance/acm-review-author-acceptance.md",
+      "destination": "input/component-small-ball-response/root/acm-selected-author-acceptance.md",
+      "role": "Selected coauthor own complete ACM review reading and acceptance"
+    },
+    {
+      "source": "oct11-root-continuation/ssg-receipt-publication-observation.json",
+      "destination": "input/component-small-ball-response/root/ssg-receipt-publication-observation.json",
+      "role": "Actual prior SSG receipt publication and own readback"
+    },
+    {
+      "source": "oct11-root-continuation/prepare_additive_batch.py",
+      "destination": "input/component-small-ball-response/root/prepare_additive_batch.py",
+      "role": "Root metadata-only source mapping and navigation helper"
+    },
+    {
+      "source": "oct11-root-continuation/assemble_batch.py",
+      "destination": "input/component-small-ball-response/root/assemble_batch.py",
+      "role": "Root metadata-only exact assembly helper"
+    },
+    {
+      "source": "oct11-root-continuation/cqa-publication-seed.json",
+      "destination": "input/component-small-ball-response/root/publication-seed.json",
+      "role": "Root exact declared publication configuration"
+    }
+  ],
+  "navigation": [
+    {
+      "destination": "ENTRY.md",
+      "anchor": "SSG 接续采用",
+      "insertion": "CMS／QAC／ACM 接续采用 [分量平方](work/component-square-and-ordinary-bubble.md)、[定量小球](work/quantitative-lee-yang-small-ball-and-selected-moment.md) 与 [原 Gaussian 响应](work/selected-moment-anti-concentration-and-gaussian-response.md)，各有单独完整非作者 review：CMS 233／207 LF、QAC 170／225 LF、ACM 244／305 LF，均 stated-scope PASS、0 必改。CMS 证明实际核 \\(E[U^2\\mid N]\\ge C_N^2/V^2\\)，普通残余证书仍退化；QAC 在真实 \\(f\\le B h\\) 下给出 \\(u_2\\ge3m^9/[4(96C_0)^4B^8]\\) 及显式有限条件。固定 \\(B\\)、正质量、原 stipulated collapse family 上，ACM 接回 IRM／MSB 原输入与联合限制，原剂量 \\(0<\\alpha_R\\le\\alpha_0\\) 下响应 \\(\\mathfrak r_\\psi\\ge d_\\psi\\alpha_R\\)，能量 \\(\\ge d_\\psi^2\\alpha_R^2/B\\)。native 比较与原全实 mesh 共形目标仍 OPEN；不同观测集合的正能量不构成 Binder 矛盾。详见 [本批报告](output/continuation-component-small-ball-response-2026-10-12.md)、[来源审计](input/component-small-ball-response-source-audit.md)、[原生包](input/component-small-ball-response/README.md)。后续新稿另审，旧冻结原字节保持。\n\n",
+      "baseline_source": "oct11-ssg-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "expected_baseline_blob": "f91f310f7f0c27e91c19fd3d6e826c1f0f9dffae"
+    },
+    {
+      "destination": "README.md",
+      "anchor": "## SSG 接续：实际选中自旋与原 Gaussian 观测",
+      "insertion": "## CMS／QAC／ACM 接续：分量平方、定量小球与原 Gaussian 响应\n\n2026-10-12，Ising 3.3.3 采用三份独立完整证明及各自完整非作者审查：[CMS](work/component-square-and-ordinary-bubble.md)／[review](work/review-component-square-and-ordinary-bubble.md)、[QAC](work/quantitative-lee-yang-small-ball-and-selected-moment.md)／[review](work/review-quantitative-lee-yang-small-ball-and-selected-moment.md)、[ACM](work/selected-moment-anti-concentration-and-gaussian-response.md)／[review](work/review-selected-moment-anti-concentration-and-gaussian-response.md)。三票各自覆盖全文、十组请求和全部限序，均 stated-scope PASS、0 必改；共同作者的完整回读接受不增加独立票。\n\nCMS 保留原 total-current 分量与原 augmentation，证明 \\(E[U^2\\mid N]\\ge C_N^2/V^2\\)；普通 residual bubble 应用另需 record-measurable 选择，较弱证书的 \\((V/W^2)^2\\) 因子仍会退化。QAC 以原 weighted Lee–Yang 有限频带给出所有中心的小球界，结合真实完成物理密度 \\(f\\le B h\\) 得\n\\[\nu_2\\ge\\frac{3m^9}{4(96C_0)^4B^8},\n\\qquad \\delta(B/m)^8\\le\\frac6{(96C_0)^4}.\n\\]\n固定 \\(B\\)、正选中质量与已经给定的 collapse family 因而有统一正选中矩；增长的 cap 不替代固定 \\(B\\)。\n\nACM 接回原 IRM／MSB 的同 corridor、原输入 \\(u\\) 与像事件 \\(A_{s(u)}\\)、\\(j\\le K\\)、普通完成及其已支付的联合弱源／小 fresh 预测限制。在原全域 Gaussian profile \\(s_z=\\alpha_Rw_R(z)/\\lambda_R\\)、全部实 \\(R\\ge1\\)、\\(0<\\alpha_R\\le\\alpha_0\\) 下，得到 \\(\\mathfrak r_{\\psi,R}\\ge d_\\psi\\alpha_R\\) 与同一实际归一化测度的能量下界 \\(d_\\psi^2\\alpha_R^2/B\\)。允许强度趋零，不添加 record、marks、分量或硬自旋 oracle。\n\n正 full-channel response 仍不能直接变成 native 收益；Gaussian 参考变量也可有这种响应。CMS 的下界不能由 QAC 正矩倒转，NPF fresh pool 和实际 full Gaussian 的不同信息结构不能偷换。原 fixed-power／全正实 mesh／唯一非高斯场／全部 Schwartz moments／OS 和完整 Möbius／SCT 目标仍 **OPEN**。详见 [本批报告](output/continuation-component-small-ball-response-2026-10-12.md)、[来源审计](input/component-small-ball-response-source-audit.md) 与 [原生包](input/component-small-ball-response/README.md)。SSG 与所有旧冻结保留当时原文；FFB／TPG 等后继稿件各自另审。\n\n",
+      "baseline_source": "oct11-ssg-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "expected_baseline_blob": "b3c4570ae14d38bb9f54ba634f083644ad24b873"
+    },
+    {
+      "destination": "output/status.md",
+      "anchor": "## SSG 接续：实际选中自旋与原 Gaussian 观测",
+      "insertion": "## CMS／QAC／ACM 接续：分量平方、定量小球与原 Gaussian 响应\n\n2026-10-12，Ising 3.3.3 采用三份独立完整证明及各自完整非作者审查：[CMS](../work/component-square-and-ordinary-bubble.md)／[review](../work/review-component-square-and-ordinary-bubble.md)、[QAC](../work/quantitative-lee-yang-small-ball-and-selected-moment.md)／[review](../work/review-quantitative-lee-yang-small-ball-and-selected-moment.md)、[ACM](../work/selected-moment-anti-concentration-and-gaussian-response.md)／[review](../work/review-selected-moment-anti-concentration-and-gaussian-response.md)。三票各自覆盖全文、十组请求和全部限序，均 stated-scope PASS、0 必改；共同作者的完整回读接受不增加独立票。\n\nCMS 保留原 total-current 分量与原 augmentation，证明 \\(E[U^2\\mid N]\\ge C_N^2/V^2\\)；普通 residual bubble 应用另需 record-measurable 选择，较弱证书的 \\((V/W^2)^2\\) 因子仍会退化。QAC 以原 weighted Lee–Yang 有限频带给出所有中心的小球界，结合真实完成物理密度 \\(f\\le B h\\) 得\n\\[\nu_2\\ge\\frac{3m^9}{4(96C_0)^4B^8},\n\\qquad \\delta(B/m)^8\\le\\frac6{(96C_0)^4}.\n\\]\n固定 \\(B\\)、正选中质量与已经给定的 collapse family 因而有统一正选中矩；增长的 cap 不替代固定 \\(B\\)。\n\nACM 接回原 IRM／MSB 的同 corridor、原输入 \\(u\\) 与像事件 \\(A_{s(u)}\\)、\\(j\\le K\\)、普通完成及其已支付的联合弱源／小 fresh 预测限制。在原全域 Gaussian profile \\(s_z=\\alpha_Rw_R(z)/\\lambda_R\\)、全部实 \\(R\\ge1\\)、\\(0<\\alpha_R\\le\\alpha_0\\) 下，得到 \\(\\mathfrak r_{\\psi,R}\\ge d_\\psi\\alpha_R\\) 与同一实际归一化测度的能量下界 \\(d_\\psi^2\\alpha_R^2/B\\)。允许强度趋零，不添加 record、marks、分量或硬自旋 oracle。\n\n正 full-channel response 仍不能直接变成 native 收益；Gaussian 参考变量也可有这种响应。CMS 的下界不能由 QAC 正矩倒转，NPF fresh pool 和实际 full Gaussian 的不同信息结构不能偷换。原 fixed-power／全正实 mesh／唯一非高斯场／全部 Schwartz moments／OS 和完整 Möbius／SCT 目标仍 **OPEN**。详见 [本批报告](continuation-component-small-ball-response-2026-10-12.md)、[来源审计](../input/component-small-ball-response-source-audit.md) 与 [原生包](../input/component-small-ball-response/README.md)。SSG 与所有旧冻结保留当时原文；FFB／TPG 等后继稿件各自另审。\n\n",
+      "baseline_source": "oct11-ssg-publication-v1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "expected_baseline_blob": "2143064a092fa2df6d457634b6779c62312484b1"
+    }
+  ],
+  "remote_source_manifest": "input/component-small-ball-response-source-manifest.json"
+}

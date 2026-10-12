@@ -1,0 +1,258 @@
+{
+  "unit": "Ising 3.3.3",
+  "candidate": "ACM-v1",
+  "frozen_at": "2026-10-11T23:35:36.009914+00:00",
+  "authors": [
+    "root",
+    "selected_spin_route"
+  ],
+  "current_independent_verdict": null,
+  "original_problem": "OPEN",
+  "mathematical_execution": false,
+  "native_immutable_group_checks": [
+    {
+      "directory": "oct11-source-response-route",
+      "freeze": "candidate/candidate-freeze.json",
+      "bytes": 3786,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "ba0d522c7389bee910c657de8f697c1a00e92eb82f25f4cf03bf91f620858238",
+      "git_blob": "0a775b98883f783ada782ec34403719ce8c96f71",
+      "verified_bound_files": 8,
+      "mismatches": 0
+    },
+    {
+      "directory": "oct11-main-frontier-audit/msb-review",
+      "freeze": "review-freeze.json",
+      "bytes": 8119,
+      "LF": 215,
+      "CR": 0,
+      "sha256": "124ea4dbd710abcceea004c8b64d5659272c05f2d9b574da35b36fb16f652a3f",
+      "git_blob": "34eb5a8673ae65ce9e0e54d850924fead519615e",
+      "verified_bound_files": 20,
+      "mismatches": 0
+    },
+    {
+      "directory": "oct11-selected-spin-route",
+      "freeze": "candidate-freeze.json",
+      "bytes": 10827,
+      "LF": 309,
+      "CR": 0,
+      "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+      "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e",
+      "verified_bound_files": 14,
+      "mismatches": 0
+    },
+    {
+      "directory": "oct11-source-response-route/ssg-review",
+      "freeze": "review-freeze.json",
+      "bytes": 14520,
+      "LF": 415,
+      "CR": 0,
+      "sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d",
+      "git_blob": "c35b1c14d0b7f1d01b255a6af18e7bc1d8644f25",
+      "verified_bound_files": 45,
+      "mismatches": 0
+    },
+    {
+      "directory": "oct11-selected-spin-route/next-selected-moment",
+      "freeze": "cms-freeze.json",
+      "bytes": 23247,
+      "LF": 577,
+      "CR": 0,
+      "sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
+      "git_blob": "c1856d31da5c5bc2428d598b2b387f301fbf67f1",
+      "verified_bound_files": 12,
+      "mismatches": 0
+    },
+    {
+      "directory": "oct11-selected-spin-route/next-selected-moment/next-quantitative-small-ball",
+      "freeze": "qac-freeze.json",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f",
+      "verified_bound_files": 5,
+      "mismatches": 0
+    }
+  ],
+  "files": [
+    {
+      "path": "author-self-check.json",
+      "bytes": 755,
+      "LF": 20,
+      "CR": 0,
+      "sha256": "5ebe0c32ebc9cc558cfc95e5f5862c4942c73782a7f2caf78edfd4be4aca93fd",
+      "git_blob": "b9c97db60cd8b4fd3c1e5e7554568636fdbc5775"
+    },
+    {
+      "path": "companion-qac/freeze_qac.py",
+      "bytes": 8037,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "f935b00446cce24bb2a0d641319c126bd202a9654d5268edca577336fe20c6a0",
+      "git_blob": "15a88f55e36ca6afc1f97c3d195b0792d52084b1"
+    },
+    {
+      "path": "companion-qac/old-gap-scope.md",
+      "bytes": 3981,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "3fbcd864ec488069242ae258f1c1496f85d0c14e220ee1064aa886841b44e610",
+      "git_blob": "3e8ec88a2efe92e003b86a47ae82cfa10f7588bd"
+    },
+    {
+      "path": "companion-qac/qac-complete-independent-review-request.md",
+      "bytes": 8124,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "5d04a9a1bee6efcd44e2bfe8b94644172f89feba2257736bcf9dad96b52dc47d",
+      "git_blob": "5169a1dc299908372d9aef732cc011ae13dfd3bd"
+    },
+    {
+      "path": "companion-qac/qac-freeze.json",
+      "bytes": 26060,
+      "LF": 637,
+      "CR": 0,
+      "sha256": "a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b",
+      "git_blob": "73deaf8bdafa53eab26d19114145cada546ffb6f"
+    },
+    {
+      "path": "companion-qac/qac-source-reading-and-contributions.md",
+      "bytes": 13401,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "e283a7f4c1acc580d0d4def0727e8d32988b05ab954f2c13234454ed7462e9a3",
+      "git_blob": "e619b8e3b2b81dbb3fb8cf1732177d0650ddae9c"
+    },
+    {
+      "path": "companion-qac/quantitative-lee-yang-small-ball-and-selected-moment.md",
+      "bytes": 16017,
+      "LF": 170,
+      "CR": 0,
+      "sha256": "68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2",
+      "git_blob": "bff35ef7dab03813f9ad13ed05cd2139bf6d837d"
+    },
+    {
+      "path": "complete-independent-review-request.md",
+      "bytes": 8145,
+      "LF": 27,
+      "CR": 0,
+      "sha256": "683760bd0a045bdf8eb7c76afd3c6be90c2b88e2662d5394c3eec01cad43ccff",
+      "git_blob": "72537e47bd64d4d736e9fb7df0ba2141b0a04568"
+    },
+    {
+      "path": "freeze_acm.py",
+      "bytes": 7589,
+      "LF": 128,
+      "CR": 0,
+      "sha256": "ff50553a48a78d30143b44a46744795f3945ecc6939c296dcf0132fd70129728",
+      "git_blob": "90b78b1548efd05f2b5183c8d256ed249bfa7bd4"
+    },
+    {
+      "path": "selected-moment-anti-concentration-and-gaussian-response.md",
+      "bytes": 19771,
+      "LF": 244,
+      "CR": 0,
+      "sha256": "0d79591776326344b5ce20e6b9b15d29995c79d84b65c28f0bf1e833895cf974",
+      "git_blob": "55c9dd0d7164e5353f22eaa93e4c08a0bef09ce8"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 12705,
+      "LF": 251,
+      "CR": 0,
+      "sha256": "64893350edf5d29f8a7423e9409cef3599d28cbbc5ce55bc9b113a5e526d8a9c",
+      "git_blob": "94b1db1f97b1a0ae0b4ae18386fc6779421c7ab3"
+    },
+    {
+      "path": "source-reading-and-contributions.md",
+      "bytes": 10647,
+      "LF": 55,
+      "CR": 0,
+      "sha256": "166456606b61f806723583a8a9a76a7519c64aa0e4cec225846bbbc0a568d091",
+      "git_blob": "5df13be890c25325d33bcf7c8c8926f60c4deb31"
+    },
+    {
+      "path": "sources/cms-context/component-square-and-ordinary-bubble.md",
+      "bytes": 22534,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3",
+      "git_blob": "b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed"
+    },
+    {
+      "path": "sources/cms-context/old-sources/original-input-retention-on-sq-corridors.md",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "path": "sources/cms-context/old-sources/review-original-input-retention-on-sq-corridors.md",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "path": "sources/msb-author/candidate/contribution-and-execution.md",
+      "bytes": 11517,
+      "LF": 70,
+      "CR": 0,
+      "sha256": "d9ae2552b9c60165d29307da85a849085ba6ec13a484ca09213e13e6556fd1f7",
+      "git_blob": "dccc8bdf5467699503290b249c58360feb3a0a3a"
+    },
+    {
+      "path": "sources/msb-author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+      "bytes": 31961,
+      "LF": 528,
+      "CR": 0,
+      "sha256": "b3d38e006f9637651b05b303836f60f7b8eb4342e5a189b6063f4fb8c1277589",
+      "git_blob": "bd3f92801947669b23c872dfafa1e0064bfec587"
+    },
+    {
+      "path": "sources/msb-review/complete-independent-review.md",
+      "bytes": 29033,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "4a20fc69f38408c415dc4bd410daf5b72e54100aa1f4f303e0f54b4b97659734",
+      "git_blob": "e05a751590a20f9bccd7258d471fd64d8ade89cc"
+    },
+    {
+      "path": "sources/ssg-author/contribution-and-execution-ledger.md",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "path": "sources/ssg-author/post-preparation-source-disclosure.md",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "path": "sources/ssg-author/selected-physical-spins-and-gaussian-observations.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "path": "sources/ssg-review/complete-independent-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    }
+  ]
+}
