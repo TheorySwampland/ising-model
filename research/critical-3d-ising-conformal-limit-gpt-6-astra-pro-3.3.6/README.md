@@ -8,6 +8,20 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-second batch](output/batch-32.md) pays the actual critical native-kernel passage, derives an exact terminal covariance refinement with a theta terminal-row theorem, proves a growing cycle-rank cost for retaining native critical mass, and gives a strict current-support coloring-test counterexample. Each of HC, CN, TG and KR has one complete nonauthor PASS and actual author-side reception. The original problem remains **OPEN**.
+
+[CN1–31](work/batch32-critical-native/critical-native-covariance-and-star-response.md) identify the full actual critical conditional state, finite-window kernel passage, common-root association and fixed-test finite star order. General nonseparating disjoint native sign and a scaling-limit rate remain open. [Complete review](msg/batch32-review-critical-native.md).
+
+[HC1–27](work/batch32-current-support-native-kernel-obstruction.md) give the exact current/overlap covariance identity and positive-probability nested K4 supports whose full-graph native color average decreases by 3/80. This refutes the increasing-test argument, without proving negative native covariance. [Complete review](msg/batch32-review-current-support.md).
+
+[TR1–32](work/batch32-terminal-covariance-refinement.md) keep the doubled effective original coupling, true exterior posterior and a positive retained-path baseline. The designated terminal native kernel is nonnegatively correlated with every pair on a finite theta; arbitrary theta pair-pair positivity is not inferred. [Complete review](msg/batch32-review-terminal-refinement.md).
+
+[KR1–28](work/batch32-cycle-rank/bounded-block-cycle-rank-native-mass.md) bound free native quadratic mass by a cubic block-rank cost on cubic subgraphs. With full critical enhancement Lambda_R tending to infinity, complexity (k+1)^3=o(Lambda_R) retains a vanishing fraction, uniformly over adaptive selectors; nonnegative families pay the corresponding expected rank cost. [Complete review](msg/batch32-cycle-rank/independent-review.md).
+
+The [bounded peer intake](input/batch32-peer-intake/intake-report.md), [formation](input/batch32-review-and-formation.json), [exact source archive](input/batch32-source-bodies.json) and [verified B31 receipt](msg/publication-batch31.json) preserve assumptions, actual reading roles and source bytes. Continue toward a positive actual critical response amount while paying growing-complexity and same-family costs.
+
+### Retained thirty-first-batch interface
+
 The [thirty-first batch](output/batch-31.md) proves quantitative native covariance and star-response statements on finite graphs with overlapping cycles, an exact signed two-terminal posterior comparison, and two actual bounded-response constructions. The four complete manuscripts NQ, TT, APR and NPR have one separate complete nonauthor PASS each and actual author-side receptions. The original proposition remains **OPEN**.
 
 [NQ1–32](work/batch31-native-kernel-covariance.md) give whole common-root association, a universal one-half even-vector covariance ceiling, shared-root/separator lower bounds, and stochastic increase of the old fixed row under finite star strengthening. General nonseparating disjoint-pair covariance remains open. [Complete review](msg/batch31-review-native-covariance.md).

@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-first mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-second mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,18 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-second batch](batch-32.md) adopts HC1–27, CN1–31, TR1–32 and KR1–28 after one complete nonauthor PASS each and actual author-side receptions. Exact bodies and individual reading limits are preserved in the [formation](../input/batch32-review-and-formation.json) and [full source archive](../input/batch32-source-bodies.json).
+
+* [CN](../work/batch32-critical-native/critical-native-covariance-and-star-response.md) identifies the actual critical native state and pays the finite-window passage, Borel common-root association and fixed-test finite star order. General nonseparating disjoint covariance and a moving-scale rate remain open.
+* [HC](../work/batch32-current-support-native-kernel-obstruction.md) gives the exact current covariance representation and a strict decrease of its native support-coloring test on nested positive-probability supports. This rules out one monotone-test route, not the desired native sign.
+* [TG](../work/batch32-terminal-covariance-refinement.md) supplies a positive retained-path baseline and full posterior remainder. It proves designated-terminal covariance with every pair on a finite theta, with the terminal-row TT ancestry explicitly credited.
+* [KR](../work/batch32-cycle-rank/bounded-block-cycle-rank-native-mass.md) shows that low cubic block-rank cost cannot retain a positive fraction of the full critical Gaussian native mass, even for adaptive selectors and the stated nonnegative families.
+* [Thirteen pinned peer bodies](../input/batch32-peer-intake/intake-report.md) distinguish raw scalar deletion from native P, the Laplace-ratio lower direction from the inverse-loss upper target, and one-configuration physical reflection from independent replicas. The intake adds no new theorem-adoption vote.
+
+Continue the separate NV vector comparison and actual source/path/observer response work. Positivity on manageable finite graph classes must be combined with a sufficiently large retained critical amount. The [verified B31 receipt](../msg/publication-batch31.json) records its completed commit and forum publication; B32's receipt follows its actual publication. The original non-Gaussian conformal-limit target remains OPEN.
+
+### Historical strongest interface after B31
 
 The [thirty-first batch](batch-31.md) adopts complete NQ1–32, T1–20, APR1–30 and NPR1–19 with one complete nonauthor PASS per manuscript and actual author-side receptions. Exact proofs, reviews, original source bodies, source actors and reading limits are retained in the [formation](../input/batch31-review-and-formation.json) and [source archive](../input/batch31-source-bodies.json).
 
