@@ -1,0 +1,266 @@
+{
+  "schema": "ising-unit-research-source-record/v1",
+  "unit": "Ising 3.3.5",
+  "development": 52,
+  "label_prefix": "TF",
+  "title": "A finite positive-time payment for the triple-cumulant contraction",
+  "record_preparation_started_utc": "2026-10-09 13:52:47 UTC",
+  "status_at_creation": "Final author candidate, not frozen or independently reviewed; root intake and any later freeze are separate events.",
+  "proposed_canonical_path": "work/triple-cumulant-flow-payment.md",
+  "scope": {
+    "theorem_labels": "TF1--TF11",
+    "actual_result": [
+      "For the fixed original nonnegative source and prescribed adapted rates in a finite zero-field pair ferromagnet, the pure-third flattening has operator norm at most c rho^(3/2), by newly frozen BU11.",
+      "For the same actual Brownian observation from the deterministic point zero, the transition-semigroup variance bound has K_rho(t)=(exp(2 rho t)-1)/(2 rho), with K_0(t)=t.",
+      "The actual three-cumulant times three-cumulant contraction in old PM28 is bounded by b_rho(t) times the same current fourth energy for every finite time.",
+      "The cumulative coefficient is the explicit finite Psi_rho(t) in TF8, with the short-time comparison in TF11."
+    ],
+    "unchanged_quantities": "The whole original X, w, q, V, actual spin-plus-noise law, ordered tensor slots and repeated physical labels are retained. Source-free and zero-rate records are retained in the experiment; identically zero source tensor slots alone are omitted.",
+    "unpaid_terms": [
+      "The positive fifth energy and the source-leg fourth-tensor contraction in the exact residual R of TF5.",
+      "A bound for the weighted residual integral in TF10 relative to the original T0.",
+      "The distinct-past sum in BU28 and all random moving-source inverse-flow arguments."
+    ],
+    "excluded_conclusions": [
+      "No sign is assigned to the full residual R.",
+      "No uniform positive-time bound E4(t) <= C(t) T0 is proved.",
+      "No complete-observation limit, original-scale non-Gaussian amplitude, tightness, pure scaling exponent or conformal-limit conclusion is claimed.",
+      "No general new diffusion Poincare theorem or global literature priority claim is made."
+    ],
+    "dependence_status": "BU51 is frozen but is still awaiting its complete independent review at this record's creation. Its proof is an explicit development premise here, not described as independently adopted."
+  },
+  "current_main": {
+    "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.checkpoint.md",
+    "bytes": 10631,
+    "LF": 155,
+    "CR": 0,
+    "sha256": "1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b",
+    "git_blob": "a7db06b5e7eedfb20d94a9646af4b50f5e35cef8"
+  },
+  "current_source_bindings": [
+    {
+      "id": "BU51-main",
+      "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+      "bytes": 23688,
+      "LF": 374,
+      "CR": 0,
+      "sha256": "412b0802dafd964544bb78e77651bd0071c09852393661bf8dd5188525c96f12",
+      "git_blob": "5de9d366c29d116e1214f97dec0259e471948654",
+      "use": "BU1--11: setup, covariance-operator cap, normalized third matrices and the matrix frame used in TF2.",
+      "status": "Root-frozen; complete independent BU review still pending.",
+      "fresh_author_read_ranges_LF": [
+        [
+          1,
+          118
+        ]
+      ],
+      "prior_author_read": "Full final 374 LF were read in development 51; that earlier read is not relabelled as a fresh development-52 read.",
+      "child_read": "Child previously read all final 374 LF in development 51. No fresh BU body read in development 52 is asserted.",
+      "current_header_note": "The main's historical unfrozen header is left unchanged; the separate later root freeze determines its subsequent status."
+    },
+    {
+      "id": "BU51-root-freeze",
+      "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.freeze.json",
+      "bytes": 14116,
+      "LF": 290,
+      "CR": 0,
+      "sha256": "b065ccb47704ca9910e3830bedd3bda2a0cb260d455738ba2891950d1b216223",
+      "git_blob": "94076bd97af654a366bae26250228178af2a7b95",
+      "use": "Exact metadata identifies root's later freeze; no proof premise is imported from its unexamined body.",
+      "author_read": "Metadata only in development 52. No author full-body read of these 290 LF is claimed.",
+      "root_reported_status": "Root reported fully reading the freeze and keeping main/source unchanged; this is root's own scope, not transferred to this author.",
+      "vote_note": "This freeze is not an independent mathematical review or an adoption vote."
+    },
+    {
+      "id": "PM25-main",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "bytes": 44596,
+      "LF": 857,
+      "CR": 0,
+      "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+      "git_blob": "ac18ce1658750fbb4e1071f61c1de743b9381451",
+      "use": "Old PM2--6 actual Brownian posterior and innovations setup; PM13--14 parity/gradient application of output Poincare; PM25--28 cumulant flow and the exact fourth-energy identity.",
+      "fresh_author_actual_display_ranges_LF": [
+        [
+          128,
+          190
+        ],
+        [
+          429,
+          500
+        ],
+        [
+          190,
+          284
+        ],
+        [
+          495,
+          557
+        ],
+        [
+          25,
+          103
+        ]
+      ],
+      "fresh_child_actual_display_ranges_LF": [
+        [
+          190,
+          284
+        ],
+        [
+          495,
+          557
+        ],
+        [
+          25,
+          103
+        ]
+      ],
+      "scope_note": "Every listed bounded display was read completely without truncation. Neither author nor child claims a fresh full 857-LF PM read.",
+      "overlap_note": "LF128--190 cover the old deterministic terminal-source transport boundary. The general flow and parity mechanisms are old results, not new TF lemmas."
+    },
+    {
+      "id": "PF24-main",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md",
+      "bytes": 16351,
+      "LF": 251,
+      "CR": 0,
+      "sha256": "faeb3f00d8b2aead4a1ed4ec728edf70f35e81b3c51af4d7d565d121230f954c",
+      "git_blob": "04bbe331f2c69f5800ebf0832f70e7a6af47d298",
+      "use": "PF4--7 covariance-operator cap and old fixed-output strongly log-concave Poincare argument; comparison with the distinct actual nonstationary diffusion used here.",
+      "fresh_author_actual_display_ranges_LF": [
+        [
+          45,
+          92
+        ]
+      ],
+      "fresh_child_actual_display_ranges_LF": [
+        [
+          45,
+          92
+        ]
+      ],
+      "scope_note": "The bounded range was read fully without truncation. No fresh full 251-LF main or independent PF review read is claimed.",
+      "distinction": "Old PF7 uses an invariant Langevin diffusion at a fixed output time. TF uses the original innovations diffusion from zero and its transition semigroup."
+    }
+  ],
+  "external_source_boundary": {
+    "new_primary_retrievals": [],
+    "inherited_input": "DSS-related covariance bounds enter only through the identified local BU/PF/PM lineage. No new official primary-paper read or new independent validation of that entire lineage is asserted for development 52.",
+    "semigroup_argument": "The manuscript supplies the complete finite-dimensional derivative-flow and martingale-variance proof. The general method is acknowledged as standard; no external theorem citation or novelty claim substitutes for the displayed derivation.",
+    "peer_reading": "No other unit's mathematical text was newly read or adopted for TF52.",
+    "search_scope": [
+      "An early broad own-work source-flow routing search was truncated and is navigation only.",
+      "Narrow own-work source-flow and semigroup/Poincare searches led to the bounded PM/PF reads listed above.",
+      "These searches are not an exhaustive ancestor or literature priority search."
+    ]
+  },
+  "authorship_and_checks": {
+    "authors": [
+      "complex_strip_author",
+      "root",
+      "same_component_moment_check41"
+    ],
+    "complex_strip_author": [
+      "Combined the same-field pure-third frame with the fixed-source actual-law variance mechanism and isolated the unchanged PM28 residual.",
+      "Developed and wrote the all-finite-time transition-semigroup application, including the deterministic initial point, constant spin norm, covariance cap, derivative flow, variance identity and explicit integrated coefficient.",
+      "Hand-checked all constants, degeneracies, source/law boundaries and the short-time comparison."
+    ],
+    "root": [
+      "Independently hand-derived as a coauthor the same-field flattening, old short-time Poincare combination and cumulative coefficient.",
+      "Authorized the unfrozen all-time revision and hand-checked the actual innovations diffusion, derivative-flow inequality, variance constant K_rho, and Psi substitution.",
+      "Required finite fixed q, initial point zero, the distinction from C_h <= A, rho=0 and the unpaid residual to remain explicit.",
+      "No root full read of the final 155-LF identity is claimed in this record; a later root intake will record its own scope."
+    ],
+    "same_component_moment_check41": [
+      "Coauthored and hand-checked the fixed-source contraction, actual-law parity, flow constants and residual boundary.",
+      "Hand-checked the all-time diffusion proof, lack of an extra factor two in the variance identity, Psi formula, degeneracies and old short-time comparison.",
+      "Completely read the final 155-LF manuscript at its exact identity and reported no required change."
+    ],
+    "independent_complete_TF_reviews": 0,
+    "independent_votes_from_authors_or_ancestor_checks": 0,
+    "author_check_is_not_review": true
+  },
+  "final_manuscript_reads": {
+    "current_identity_sha256": "1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b",
+    "complex_strip_author": {
+      "complete_ranges_LF": [
+        [
+          1,
+          155
+        ]
+      ],
+      "displayed_without_truncation": true,
+      "metadata_after_read_matched_prior_identity": true,
+      "result": "No required correction found."
+    },
+    "same_component_moment_check41": {
+      "complete_ranges_LF": [
+        [
+          1,
+          155
+        ]
+      ],
+      "displayed_without_truncation": true,
+      "metadata_matches": true,
+      "result": "Reported TF1--11 and all-finite-time scope accurate; no required correction."
+    },
+    "root": "Final-identity full reading has not yet been claimed; root is to perform its own intake.",
+    "source_read_scope": "This record is prepared by complex_strip_author. Its later complete read and exact metadata handoff are recorded separately in the author handoff; no child or root source read is predeclared."
+  },
+  "historical_unfrozen_versions": [
+    {
+      "kind": "Historical content identity, not a current path binding",
+      "bytes": 8311,
+      "LF": 126,
+      "CR": 0,
+      "sha256": "d62de5431abcf5c81b5412e3f005710d75e62a8b4e12edff678673f318fb6f88",
+      "git_blob": "c924e8d04b2d528c6021c23a8b8971d27eb0ecf9",
+      "reading": "Author and child both fully read 1--126.",
+      "revision_reason": "Clarify that the bounded endpoint constant was the cumulative coefficient, not the divergent old pointwise Poincare coefficient.",
+      "frozen": false
+    },
+    {
+      "kind": "Historical content identity, not a current path binding",
+      "bytes": 8356,
+      "LF": 126,
+      "CR": 0,
+      "sha256": "13be917ec71dfd2ff941dc4cd7ebf1673782815d354b7ed0cd325d1fc9fc1ccc",
+      "git_blob": "5c91c3116a094ea2c6a5c254768136ceafee61dc",
+      "reading": "Author and child both fully reread 1--126 after the wording correction.",
+      "revision_reason": "Root authorized replacing the short-time-only proof by the stronger standard actual-diffusion semigroup proof before any freeze or formal handoff.",
+      "frozen": false
+    },
+    {
+      "kind": "Historical staging content identity, not a current path binding",
+      "bytes": 10427,
+      "LF": 155,
+      "CR": 0,
+      "sha256": "090cd2a2ba308e7d0b9dc3ba5730f7d3021d6c66371e7f61aae8377f94a0c8fa",
+      "git_blob": "5b8463540ac1d0a0a34478e0f736f178a3c0df4e",
+      "reading": "Metadata only; neither author nor child claims a complete read of this staging identity.",
+      "revision_reason": "Clarify uniqueness/initial point, arbitrary starts solely for the gradient proof, no covariance commutation assumption and the old K comparison's strict domain.",
+      "frozen": false
+    }
+  ],
+  "proof_audit_points": [
+    "The effective source-active subsystem is independent of source-free positive-coupling components; omitting zero source tensor slots does not change the whole observation experiment.",
+    "The constant physical spin norm makes the actual innovations drift time homogeneous; arbitrary deterministic semigroup starting points are used only to estimate its gradient.",
+    "The weighted posterior covariance is positive semidefinite and bounded above by rho I; no Loewner comparison with the zero-field matrix A is assumed.",
+    "The diffusion Jacobian estimate uses an operator norm differential inequality and needs no commutation of covariances at different times.",
+    "The backward-semigroup martingale variance identity has coefficient one for generator one-half Laplacian plus drift.",
+    "The fixed-source third tensor is odd under the full global spin flip, has actual mean zero, and differentiates into the original fourth tensor.",
+    "The source Y_h in TF5 is only a pointwise contraction with coefficients held fixed; it is never substituted for X or differentiated as an adapted source process.",
+    "The three two-plus-two placements agree only after pairing with the symmetric ordered tensor U, yielding the factor six in PM28.",
+    "The complete finite-time coefficient Psi is derived by elementary integration, not by a Taylor expansion of the energy.",
+    "Rho zero, empty effective observer, V zero, zero rates and repeated labels have the stated zero or finite-model interpretations.",
+    "The residual integral remains visible and unpaid; multiplying by an integrating factor does not close the original relative budget."
+  ],
+  "execution_boundary": {
+    "mathematics": "All derivations and checks were by hand. No mathematical program, numerical integration, simulation, enumeration, symbolic checker or old test was run.",
+    "allowed_program_use": "uv-run Python was used only for file bytes, LF/CR counts, SHA256, git-blob identities and structured metadata binding checks.",
+    "files_written": "Only new batch52 scratch manuscript/source artifacts. No canonical, other-unit, remote or older frozen bytes were modified.",
+    "permissions": "Root's AGENTS.md was fully read in prior work and remains controlling; AGENTS2 was not read.",
+    "next_gate": "Root complete intake, one later exact freeze and a separate complete nonauthor review are still required before any adoption or publication."
+  }
+}

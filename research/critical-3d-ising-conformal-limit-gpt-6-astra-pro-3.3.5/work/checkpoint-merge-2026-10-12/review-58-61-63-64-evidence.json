@@ -1,0 +1,1161 @@
+{
+  "schema": "ising-3.3.5-checkpoint-merge-review-58-61-63-64-evidence-v1",
+  "recorded_utc": "2026-10-12 18:13:28 UTC",
+  "repository": "ACACIA0047/ising-model",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "reviewer": "/root/review_current_occupation",
+  "decision": {
+    "verdict": "PASS for stated merge adoption",
+    "required_corrections_to_frozen_packages": 0,
+    "unresolved_scoped_merge_blockers": 0,
+    "scoped_merge_review_records": 1,
+    "new_historical_mathematics_votes": 0,
+    "additive_clarification": "Retain GM/HM priority and explicit AM59-to-HM6 premise bridge; supplied by review section8 and inspected root merge note sections3–4.",
+    "original_goal": "OPEN",
+    "positive_time_RF39": "OPEN"
+  },
+  "task_scope": {
+    "checkpoint_commit": "62990e040e160b802fbe00f9ccb04153aae9182e",
+    "main_pin_used_for_GM": "75ca4d77c33feefd50261e66f6e2ef10d378ba1d",
+    "merge_base": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+    "repository_destination": "work/checkpoint-merge-2026-10-12/",
+    "final_merge_artifacts": [
+      "review-58-61-63-64.md",
+      "review-58-61-63-64-evidence.json"
+    ],
+    "not_author_of_four_packages": true,
+    "root_coauthor_of_RT64": true,
+    "root_role": "Author-side coordination/reception and merge-note drafting; not an independent RT mathematics vote."
+  },
+  "review_manuscript": {
+    "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/reviews/review-58-61-63-64.md",
+    "bytes": 33904,
+    "lf": 285,
+    "cr": 0,
+    "final_lf": true,
+    "sha256": "0e59462288710a35475233a00f9320521507aa7358924666f480777279930cfb",
+    "git_blob_sha1": "945e3e1a93ffa1a464579b9e08196f108d12ec19",
+    "repository_destination": "work/checkpoint-merge-2026-10-12/review-58-61-63-64.md",
+    "actual_final_full_readback_ranges": [
+      [
+        1,
+        150
+      ],
+      [
+        151,
+        285
+      ]
+    ],
+    "full_readback_after_transcription_corrections": true,
+    "final_readback_truncated": false
+  },
+  "historical_roles": [
+    {
+      "development": 58,
+      "author": "/root/fixed_time_oct12",
+      "reviewer": "/root/higher_energy_oct12",
+      "role_note": "Historical reviewer also authored development57 and coauthored59; neither is an input to RF58.",
+      "old_votes_transferred_to_this_record": 0
+    },
+    {
+      "development": 61,
+      "author": "/root/higher_energy_oct12",
+      "reviewer": "/root/remote_delta_oct12",
+      "role_note": "Root intake is author-side reception, not a separate vote.",
+      "old_votes_transferred_to_this_record": 0
+    },
+    {
+      "development": 63,
+      "author": "/root/remote_delta_oct12",
+      "reviewer": "/root/fixed_time_oct12",
+      "role_note": "Historical reviewer authored RF58, a disclosed input; old role is preserved.",
+      "old_votes_transferred_to_this_record": 0
+    },
+    {
+      "development": 64,
+      "author": [
+        "/root/higher_energy_oct12",
+        "/root"
+      ],
+      "reviewer": "/root/remote_delta_oct12",
+      "role_note": "Historical review of AM is disclosed; root coauthorship excludes root from an independent RT vote.",
+      "old_votes_transferred_to_this_record": 0
+    }
+  ],
+  "target_inputs": [
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/relative-sixth-flow.md",
+      "bytes": 31833,
+      "lf": 557,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "08ba85963c12c0bcf07974a28bbf650505e23aaa1d2b35c7e076c24acbce60ff",
+      "git_blob_sha1": "b045304a1872f17a0fdf30e9b1d95fa0909b80e4",
+      "development": 58,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          380
+        ],
+        [
+          381,
+          557
+        ]
+      ],
+      "json_parsed": false,
+      "role": "author main"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/relative-sixth-flow-source.json",
+      "bytes": 17104,
+      "lf": 308,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "523d40b173606cdfca60cbd6477bab519f6a3a65320f681a565c335f11ec58d1",
+      "git_blob_sha1": "2ce0b8c646c91d2486eb72b12eb6b9ecd211d1e6",
+      "development": 58,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          308
+        ]
+      ],
+      "json_parsed": true,
+      "role": "author source"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/review-relative-sixth-flow.md",
+      "bytes": 21708,
+      "lf": 162,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "929aafc2337655ab8466c7a4a950f64bfb4d3c780bac842873dfbb469b6a4e9d",
+      "git_blob_sha1": "07f434ab911425ae64d86945c70188036093eb2c",
+      "development": 58,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          162
+        ]
+      ],
+      "json_parsed": false,
+      "role": "historical complete review"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/review-relative-sixth-flow-source.json",
+      "bytes": 13633,
+      "lf": 229,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "ad7713768fefcd0528fca8199410aa1e8b92af2c16f0fdf1fe06cc99a4779281",
+      "git_blob_sha1": "e4fcee7bf690073feba0f316932aabff09c8e47a",
+      "development": 58,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          229
+        ]
+      ],
+      "json_parsed": true,
+      "role": "historical review source"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/batch58-intake.json",
+      "bytes": 8330,
+      "lf": 123,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "ca2566e1d525228b5a33cf51f5fa7ddfff95e48ccba2cec8eef28af1bf0c8174",
+      "git_blob_sha1": "d026be7188f7c30b141dcebbfc14ee91858433e8",
+      "development": 58,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          123
+        ]
+      ],
+      "json_parsed": true,
+      "role": "historical author-side intake"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary.md",
+      "bytes": 26714,
+      "lf": 437,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "136fbcb5ce09bab0b42296bf0416d0f064cf4bf3face8058cac69ea85d74fc86",
+      "git_blob_sha1": "5428bfe495f9e05bf663654bfd8f2c0efc33c55f",
+      "development": 61,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          320
+        ],
+        [
+          321,
+          437
+        ]
+      ],
+      "json_parsed": false,
+      "role": "author main"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary-source.json",
+      "bytes": 11055,
+      "lf": 188,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "b332f34db4253caf7a31e18b03ae453afd9da13ce756e24a31674b1638733fe9",
+      "git_blob_sha1": "e35d0d9f0d1db4a6622192d9c6308926a3cb9a8e",
+      "development": 61,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          188
+        ]
+      ],
+      "json_parsed": true,
+      "role": "author source"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/review-hermite-residual-vacuum-boundary.md",
+      "bytes": 18579,
+      "lf": 196,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "80655f469859cfec9a8ab48a3181d2d2c24ff69539bf3078c265610c378eb5f8",
+      "git_blob_sha1": "e4d281d20a87209a7d16faebe119fa501657a62d",
+      "development": 61,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          196
+        ]
+      ],
+      "json_parsed": false,
+      "role": "historical complete review"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/review-hermite-residual-vacuum-boundary-source.json",
+      "bytes": 16960,
+      "lf": 363,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "e671daf62bdbe25e5ec27634e48b49019577c7af77e1a527b17413eeae047e39",
+      "git_blob_sha1": "fe2adb333792760ee24a33e0faf67501e1eb8302",
+      "development": 61,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          363
+        ]
+      ],
+      "json_parsed": true,
+      "role": "historical review source"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/batch61-intake.json",
+      "bytes": 9783,
+      "lf": 124,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "b2b22e977012a9fe06bd6cd3bebec748c2d77f02ac550636d8cbac9ffd42304a",
+      "git_blob_sha1": "0f0fa8c83320e13f1923a2ac9bf9321f5ee62d52",
+      "development": 61,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "json_parsed": true,
+      "role": "historical author-side intake"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/signed-field-shortcut-boundaries.md",
+      "bytes": 22506,
+      "lf": 386,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "bbd3b497b60c29651080c1ea4b15bb38bd76ef989ccfb6de0fc4af283570afe9",
+      "git_blob_sha1": "2fb6acd84a0b4c66cf6380b8affef25719691b88",
+      "development": 63,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          386
+        ]
+      ],
+      "json_parsed": false,
+      "role": "author main"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/signed-field-shortcut-boundaries-source.json",
+      "bytes": 16047,
+      "lf": 257,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "09e02827ea66ef7012a01f805f7c1d36a5115e44b29fddffbd9ce5f48e161ff1",
+      "git_blob_sha1": "0348ff62c4b3b36dc0558392a8295f610c238e86",
+      "development": 63,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          257
+        ]
+      ],
+      "json_parsed": true,
+      "role": "author source"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/review-signed-field-shortcut-boundaries.md",
+      "bytes": 23731,
+      "lf": 336,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "60eaa4238f723033df0b39eec89c57c536ee87435380f62d93079d81dd905681",
+      "git_blob_sha1": "4f3357405a1290382e9479f43f502d9c97920bf0",
+      "development": 63,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          336
+        ]
+      ],
+      "json_parsed": false,
+      "role": "historical complete review"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/review-signed-field-shortcut-boundaries-source.json",
+      "bytes": 15706,
+      "lf": 283,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "059badb82f519d38d045bc1107d9e3adbd0f06b2d78dc814a4a9e1113b492a34",
+      "git_blob_sha1": "eba5f59c56e4115f130896064da3e6bbb4a54538",
+      "development": 63,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          283
+        ]
+      ],
+      "json_parsed": true,
+      "role": "historical review source"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/batch63-intake.json",
+      "bytes": 7645,
+      "lf": 135,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "813f68bb003ad32924c328db20231c93b6d55ac238fe8ad3174d6a8c08a16369",
+      "git_blob_sha1": "1835c06f01b9e8127bb72a69133caaa618490437",
+      "development": 63,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "json_parsed": true,
+      "role": "historical author-side intake"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/root-mass-traced-eighth-budget.md",
+      "bytes": 28884,
+      "lf": 454,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "3fec516cb21e110d8902ce7b4ffd8d54834e4294464895f3f04f04d50c7402d7",
+      "git_blob_sha1": "dd81b22fe416d8b980d33482376a838f0d1f71ee",
+      "development": 64,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          320
+        ],
+        [
+          321,
+          454
+        ]
+      ],
+      "json_parsed": false,
+      "role": "author main"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/root-mass-traced-eighth-budget-source.json",
+      "bytes": 18127,
+      "lf": 243,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "12c81fabf408c7d557b9e4ec26941bcaaf3cebe03a86230cf14e0c4fde81eb1f",
+      "git_blob_sha1": "3a7773cb5984da27dc7493aac98c1898b40c28d2",
+      "development": 64,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "json_parsed": true,
+      "role": "author source"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/review-root-mass-traced-eighth-budget.md",
+      "bytes": 21981,
+      "lf": 292,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "182c4dc1632db36c464d7833a233b242afe1d43000c052198473ace8d918854a",
+      "git_blob_sha1": "8b721a22cb7dffa8c03ce7b23a961be9d1925eac",
+      "development": 64,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          292
+        ]
+      ],
+      "json_parsed": false,
+      "role": "historical complete review"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/review-root-mass-traced-eighth-budget-source.json",
+      "bytes": 18741,
+      "lf": 402,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "71b86f7a53b309ad957653a37c337558bd140391c1f9c9b86e838ca1c6845cf2",
+      "git_blob_sha1": "c5a2d72a43a52714a6c1d8f1305000562f20d389",
+      "development": 64,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          402
+        ]
+      ],
+      "json_parsed": true,
+      "role": "historical review source"
+    },
+    {
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/batch64-intake.json",
+      "bytes": 8753,
+      "lf": 145,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "a26d43e07ea8d1fd0dc021eed70304adcbf5d6a3aabb59fcd8b6c9d72c499511",
+      "git_blob_sha1": "9971aae5dd59da3bcf9844877f5ba819891ccf4c",
+      "development": 64,
+      "body_read": "new complete read in this continuing merge task",
+      "read_ranges": [
+        [
+          1,
+          145
+        ]
+      ],
+      "json_parsed": true,
+      "role": "historical author-side intake"
+    }
+  ],
+  "directly_used_checkpoint_dependencies": [
+    {
+      "name": "AM59 main",
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "bytes": 23307,
+      "lf": 341,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+      "git_blob_sha1": "46c8717eda97e0b68b39a30870c454fee9cbeb36",
+      "read_ranges": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          341
+        ]
+      ],
+      "depth": "new complete",
+      "scope": "S2/S3/S4 and required coupling/deletion steps; independent noncircular induction checked."
+    },
+    {
+      "name": "AM59 author source",
+      "repository_relative_to_unit": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+      "bytes": 14209,
+      "lf": 266,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183",
+      "git_blob_sha1": "1e0763bcc81f4e29c03809c81d4e392d62941efd",
+      "read_ranges": [
+        [
+          1,
+          266
+        ]
+      ],
+      "depth": "new complete",
+      "scope": "Exact author-source premise and source-depth record, not AM historical-review adoption."
+    },
+    {
+      "name": "R6 development56",
+      "repository_relative_to_unit": "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 24504,
+      "lf": 422,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob_sha1": "208848542d834d7a97873ffe0efe968f849f4a74",
+      "read_ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          422
+        ]
+      ],
+      "depth": "new complete",
+      "scope": "RF initial sixth energy and original finite/source-cube/fixed-scale conditions."
+    },
+    {
+      "name": "TF52",
+      "repository_relative_to_unit": "work/recovery-2026-10-09-1443/exact/batch52-triple-cumulant-flow-payment.checkpoint.md",
+      "bytes": 10631,
+      "lf": 155,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b",
+      "git_blob_sha1": "a7db06b5e7eedfb20d94a9646af4b50f5e35cef8",
+      "read_ranges": [
+        [
+          1,
+          155
+        ]
+      ],
+      "depth": "new complete",
+      "scope": "Actual-flow Poincare and three-cumulant flow payment."
+    },
+    {
+      "name": "FF53",
+      "repository_relative_to_unit": "work/recovery-2026-10-09-1443/exact/batch53-fourth-frame-source-envelope.checkpoint.md",
+      "bytes": 16047,
+      "lf": 255,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "c192d2f6d916f5d1ad586643409074ff970e7dd40d24547d2d544f54c0a7ecd7",
+      "git_blob_sha1": "f64bf9326f5f47a91ac07c22cb0d79fd2008fd48",
+      "read_ranges": [
+        [
+          1,
+          255
+        ]
+      ],
+      "depth": "new complete",
+      "scope": "Fourth one-input frame and deterministic source-cube envelope."
+    },
+    {
+      "name": "BU51",
+      "repository_relative_to_unit": "work/restart-2026-10-11-2224/exact/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+      "bytes": 23688,
+      "lf": 374,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "412b0802dafd964544bb78e77651bd0071c09852393661bf8dd5188525c96f12",
+      "git_blob_sha1": "5de9d366c29d116e1214f97dec0259e471948654",
+      "read_ranges": [
+        [
+          1,
+          210
+        ]
+      ],
+      "depth": "new partial, complete used premise",
+      "scope": "BU1–11 regression jets and repeated-root third frame. Lines211–374 were not newly read."
+    },
+    {
+      "name": "FW54 v3",
+      "repository_relative_to_unit": "work/recovery-2026-10-09-1443/drafts/batch54-fifth-energy-window.unfrozen.md",
+      "bytes": 25514,
+      "lf": 463,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "8525f22457e5d42b4534e8b2097c503ceb11d979a67c50b1e3c0dcba501ba7c6",
+      "git_blob_sha1": "b0a83c252c8c760f479dc67d22145a0852dfce70",
+      "read_ranges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "depth": "new partial, complete used premise",
+      "scope": "FW1–12 frame/drift inputs only. Lines176–463 were not newly read or independently adopted here."
+    }
+  ],
+  "local_ancestor_inputs": [
+    {
+      "name": "original problem",
+      "depth": "genuine earlier complete read reused",
+      "read_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "scope": "Original goal remains OPEN.",
+      "local_identity": {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+        "bytes": 2305,
+        "lf": 20,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "8c3ee8807f1bc07ca1e65bb12d6164369ae87946d41243e0ae56a62e9630cd2f",
+        "git_blob_sha1": "6ea591be991a23159781de1a2ecdda2912ed3514"
+      },
+      "canonical_identity": {
+        "bytes": 2304,
+        "lf": 19,
+        "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+        "git_blob_sha1": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6"
+      },
+      "canonical_transform": "Remove exactly one final LF byte from the local cache; original source identity is the resulting canonical object, not the local Git hash."
+    },
+    {
+      "name": "PM",
+      "depth": "new complete read in this merge task",
+      "read_ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          440
+        ],
+        [
+          441,
+          663
+        ],
+        [
+          664,
+          858
+        ]
+      ],
+      "scope": "Actual residual-source cube, exact budget and successive nonlinear/linear L2 limits.",
+      "local_identity": {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+        "bytes": 44597,
+        "lf": 858,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "37133ab54453690a5a3f3f46c49d35637b2f19ba8a556eb5f40a72053bb5ba28",
+        "git_blob_sha1": "139be4750b13cf02d13a017b5524f98f3ec6aa34"
+      },
+      "canonical_identity": {
+        "bytes": 44596,
+        "lf": 857,
+        "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+        "git_blob_sha1": "ac18ce1658750fbb4e1071f61c1de743b9381451"
+      },
+      "canonical_transform": "Remove exactly one final LF byte from the local cache; original source identity is the resulting canonical object, not the local Git hash."
+    },
+    {
+      "name": "RP",
+      "depth": "genuine earlier complete read reused",
+      "read_ranges": [
+        [
+          1,
+          140
+        ],
+        [
+          141,
+          267
+        ]
+      ],
+      "scope": "Original complete source-plus-vacuum current law, RP1/RP8 and the actual joint density kernel.",
+      "local_identity": {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+        "bytes": 15924,
+        "lf": 267,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+        "git_blob_sha1": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a"
+      },
+      "canonical_identity": {
+        "bytes": 15923,
+        "lf": 266,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob_sha1": "016dbf0d0bddadbda6910aa0f24852657732f497"
+      },
+      "canonical_transform": "Remove exactly one final LF byte from the local cache; original source identity is the resulting canonical object, not the local Git hash."
+    },
+    {
+      "name": "HM41",
+      "depth": "new complete read in this merge task",
+      "read_ranges": [
+        [
+          1,
+          205
+        ],
+        [
+          206,
+          387
+        ]
+      ],
+      "scope": "HM6 premise, HM10 first trace, HM13 old second mass14; final relevant section285–387 also reread.",
+      "local_identity": {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md",
+        "bytes": 22821,
+        "lf": 387,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "d7a71b2a3102f71951d36e4a98ddbf3a19491a22ceafd5bafba2ff9e815c1f77",
+        "git_blob_sha1": "62d40b0fb9e688a1088861c6a9c3a39023459ce7"
+      },
+      "canonical_identity": {
+        "bytes": 22820,
+        "lf": 386,
+        "sha256": "235f38c338d7d2c5541ec207c3c319a1dca5421d1fc7835a31ff3f3a9e5db5fa",
+        "git_blob_sha1": "e49e6d0194262ef4b723a353cd68af2b90aeeeb9"
+      },
+      "canonical_transform": "Remove exactly one final LF byte from the local cache; original source identity is the resulting canonical object, not the local Git hash."
+    },
+    {
+      "name": "DC43",
+      "depth": "genuine earlier complete read reused",
+      "read_ranges": [
+        [
+          1,
+          154
+        ]
+      ],
+      "scope": "Old deletion-interface boundary only; no extra positive-time premise.",
+      "local_identity": {
+        "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+        "bytes": 9802,
+        "lf": 154,
+        "cr": 0,
+        "final_lf": true,
+        "sha256": "ba60668197bb01a5d7296dec1db29d944b7eb3fabd23807cbdb331e4670fd129",
+        "git_blob_sha1": "5be051823c055845dfde726d6a2f99f5968196ac"
+      },
+      "canonical_identity": {
+        "bytes": 9801,
+        "lf": 153,
+        "sha256": "e11771d63b5d502a4e991028a33268e1ad06250091d52770a6f098c48e4891fb",
+        "git_blob_sha1": "bc23af8ab7624d2dcd305065830ca404554a6f73"
+      },
+      "canonical_transform": "Remove exactly one final LF byte from the local cache; original source identity is the resulting canonical object, not the local Git hash."
+    }
+  ],
+  "GM40_exact_read": {
+    "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/initial-gram-component-mass.md",
+    "fixed_commit": "75ca4d77c33feefd50261e66f6e2ef10d378ba1d",
+    "raw_url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/initial-gram-component-mass.md",
+    "identity": {
+      "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/reviews/evidence-58-61-63-64-gm40.md",
+      "bytes": 14343,
+      "lf": 245,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "a562777b7e4b2077467308e5561388a1204bf49be929f62c175c92f43116e8a4",
+      "git_blob_sha1": "3a623935503eca062a0d958073babdc5ca7c5ee9"
+    },
+    "read_method": "Actual complete fixed raw content read, then exact local245-LF cache read in full; no truncation.",
+    "scope": "GM1–10 and all unnumbered proof/source/boundary paragraphs; original first-mass identity verified.",
+    "cache_is_control_only": true,
+    "cache_not_planned_as_extra_merge_artifact": true,
+    "repository_link_used_by_review": "../initial-gram-component-mass.md",
+    "remote_write": false
+  },
+  "guide": {
+    "path": "/workspace/scratch/d781838df207/ising-model/AGENTS.md",
+    "bytes": 818,
+    "lf": 31,
+    "cr": 0,
+    "final_lf": true,
+    "sha256": "146f5a47e93f9dd0211e0f20a4b670cbebf694ac12c00a6583cb0f1156fcb333",
+    "git_blob_sha1": "2307fb700e652810a5d9f9ca85c3753a826bf24f",
+    "body_read": "Genuine prior complete31-LF reading in this continuing session; reused with identical local identity.",
+    "python_policy": "All Python administrative work used uv run --no-project python.",
+    "unrequested_guide_body_not_read": true
+  },
+  "external_primary_source": {
+    "url": "https://arxiv.org/html/2107.09243v3",
+    "actual_rendered_read_ranges": [
+      [
+        0,
+        161
+      ],
+      [
+        115,
+        254
+      ]
+    ],
+    "scope": "Model, Theorem1.1, Corollary1.3, and displayed proof material through254. Hard-pin influence and arbitrary-field covariance comparison used for the RF frame interfaces.",
+    "complete_paper_read_claimed": false,
+    "unread_remainder_not_certified": true,
+    "CJN_auxiliary_steps_adopted": false
+  },
+  "merge_note_review": {
+    "original_full_read_identity": {
+      "bytes": 11008,
+      "lf": 79,
+      "sha256": "e1beeb5d163d20ab487a886f9757c3eba66a6954366d1b975372b54158cb6d1e",
+      "git_blob_sha1": "6d4b0a4419632ae72e71187e5e9b870e89bc3aef"
+    },
+    "original_full_read_ranges": [
+      [
+        1,
+        79
+      ]
+    ],
+    "later_exact_scope_read_identity": {
+      "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/merge-note.draft.md",
+      "bytes": 11367,
+      "lf": 79,
+      "sha256": "c8a023173d184b5c0bafc9a7d4291af48358311bf5b36c0b6e2bad39fc49fc77",
+      "git_blob_sha1": "1f03c509f1d70cbca56445f8ccc2df15f917d18f"
+    },
+    "later_exact_scope_read_ranges": [
+      [
+        28,
+        56
+      ]
+    ],
+    "approved_scope": "Section3 rows58/61/63/64, and section4 AM induction description, AM59-to-HM6 bridge and GM/HM provenance correction.",
+    "scope_verdict": "Accurate; additive premise bridge is supplied. Other batch rows and later unseen revisions are not certified by this record.",
+    "extra_AM_GM_HM_mathematics_vote": 0
+  },
+  "manual_proof_coverage": {
+    "RF": {
+      "claims": "RF1–41 and every unnumbered argument",
+      "checks": [
+        "Source-active block and actual-law matrix conventions; deterministic source maximum outside expectation.",
+        "BU/FF/FW frames with c=2+sqrt(2/e) and C6=sqrt(2e)*(264c+60c^2); R6 initial energy without H4Mon/H6Mon.",
+        "Actual Poincare parity bounds; twice-centered first source leg; complete1/5/10/10 drift groups and g4/g6/b6.",
+        "Dini maximization, normalized positive2x2 comparison, off-diagonal H(t)-H(u) gain.",
+        "Original PM source cube; W_T polynomial integral3T^4/56; free-spin-volume then observation-window passage.",
+        "RF39 remains the unpaid weighted actual eighth-energy integral with liminf outside the entire integral."
+      ]
+    },
+    "HV": {
+      "claims": "HV1–31 and every unnumbered argument",
+      "checks": [
+        "Deterministic residual source and true Gaussian-reference density denominator.",
+        "Convergent finite-dimensional ordered Hermite numerator; creation and annihilation terms justified.",
+        "Stein defect rather than a single high cumulant; root-current labelled path exchange and repeated empty-root channel.",
+        "Fully active independent-spin family: numerator divergence relative to T0, actual residual bounded by47*T^3*T0/9.",
+        "No actual-budget or critical-lattice counterexample inferred."
+      ]
+    },
+    "SB": {
+      "claims": "SB1–38 and every unnumbered argument",
+      "checks": [
+        "Two-spin eighth entry at zero -272*q^(7/2)*r^2 and actual L2 first-order coefficient at positive time.",
+        "Changing-prior coupling and actual entry-ratio divergence; full initial tensor remains order one.",
+        "Two-ghost orientation normalizations and signed-current absolute mass Z(abs h)/Z(h).",
+        "Finite adapted chain, independent bond alignment bound, joint noise event via union bound, fixed positive ratio moments diverge.",
+        "Same chain has all-real-field full eighth source energy at most B8^2*T0; shortcut failure does not refute full tensor payment."
+      ]
+    },
+    "RT": {
+      "claims": "RT1–43 and every unnumbered argument",
+      "checks": [
+        "AM zero-field signs/deletions, source domination, fixed crossed fourth matching and balanced fourth operator bound.",
+        "First trace identity and mixed A-contracted sixth tensor without a free trace.",
+        "Double-trace12 terms split2/6/4 plus20 terms split2/12/6; total16alpha^2+24alpha*rho+96rho^2.",
+        "Original full integer-current Q, Gram mean before square, no PSD deletion assumption.",
+        "Both15-partition traces split1+2+4+8; exact R6+2J24+4Gamma and complete six positive joint costs.",
+        "Single-spin traced/joint sharpness separated from marginal mass4/34.",
+        "Fixed-real-R direct summable entry dominator yields traced-tensor strong l2 passage; no limiting component law."
+      ]
+    },
+    "additive_bridge": {
+      "claims": "AM59 M2 and S2 supply old HM6 without circularity",
+      "checks": [
+        "All surviving pins: cut crossing couplings, factor graph, restore using M2.",
+        "Deleted occurrence: multilinear zero extension and S2; repeated occurrences retained.",
+        "Four coincident deleted weighted spins give D4=2q^2, not zero.",
+        "AM highest deletion block uses an upper bound before M_m is established; two root/extra-vertex averages give cross coefficient1.",
+        "GM8 already yields single-component mass at most1+rho<=2; HM10 has the first trace and HM13 gives2+4rho+8rho^2<=14."
+      ]
+    }
+  },
+  "source_binding_checks": {
+    "json_files": 12,
+    "sha256_identity_objects_seen": 75,
+    "matched_available_exact_or_canonical_identity_objects": 65,
+    "matched_field_errors": [],
+    "per_file_counts": [
+      {
+        "file": "relative-sixth-flow-source.json",
+        "sha256_identity_objects": 12,
+        "matched_available_exact_or_canonical": 6
+      },
+      {
+        "file": "review-relative-sixth-flow-source.json",
+        "sha256_identity_objects": 11,
+        "matched_available_exact_or_canonical": 9
+      },
+      {
+        "file": "batch58-intake.json",
+        "sha256_identity_objects": 4,
+        "matched_available_exact_or_canonical": 4
+      },
+      {
+        "file": "hermite-residual-vacuum-boundary-source.json",
+        "sha256_identity_objects": 5,
+        "matched_available_exact_or_canonical": 4
+      },
+      {
+        "file": "review-hermite-residual-vacuum-boundary-source.json",
+        "sha256_identity_objects": 7,
+        "matched_available_exact_or_canonical": 6
+      },
+      {
+        "file": "batch61-intake.json",
+        "sha256_identity_objects": 4,
+        "matched_available_exact_or_canonical": 4
+      },
+      {
+        "file": "signed-field-shortcut-boundaries-source.json",
+        "sha256_identity_objects": 3,
+        "matched_available_exact_or_canonical": 3
+      },
+      {
+        "file": "review-signed-field-shortcut-boundaries-source.json",
+        "sha256_identity_objects": 5,
+        "matched_available_exact_or_canonical": 5
+      },
+      {
+        "file": "batch63-intake.json",
+        "sha256_identity_objects": 4,
+        "matched_available_exact_or_canonical": 4
+      },
+      {
+        "file": "root-mass-traced-eighth-budget-source.json",
+        "sha256_identity_objects": 7,
+        "matched_available_exact_or_canonical": 7
+      },
+      {
+        "file": "review-root-mass-traced-eighth-budget-source.json",
+        "sha256_identity_objects": 9,
+        "matched_available_exact_or_canonical": 9
+      },
+      {
+        "file": "batch64-intake.json",
+        "sha256_identity_objects": 4,
+        "matched_available_exact_or_canonical": 4
+      }
+    ],
+    "unverified_historical_or_context_occurrences": [
+      {
+        "file": "relative-sixth-flow-source.json",
+        "loc": "$.root_guide",
+        "path": "AGENTS.md",
+        "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43"
+      },
+      {
+        "file": "relative-sixth-flow-source.json",
+        "loc": "$.bounded_context_reads[2]",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-mass-relative-propagation.md",
+        "sha256": "3a8e978d8b30230420e7df557880e588be49189640b1b1e2c7ab9f05279523fb"
+      },
+      {
+        "file": "relative-sixth-flow-source.json",
+        "loc": "$.bounded_context_reads[3]",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md",
+        "sha256": "ce8ae12ffe23e87942d0e5072cb9ba019109bcd060bfd480d436b848df2c65d4"
+      },
+      {
+        "file": "relative-sixth-flow-source.json",
+        "loc": "$.bounded_context_reads[4]",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-likelihood-forest-payment.md",
+        "sha256": "dc9e2fcbc454e4f38090eb37d77bf210d470fa53bd3bd6ee7408d2e7a7a6d5c2"
+      },
+      {
+        "file": "relative-sixth-flow-source.json",
+        "loc": "$.author_revision_before_freeze.initial_manuscript",
+        "path": null,
+        "sha256": "3372bcbecedf25b02949ccdffd7b1079fcc1df19de8d2b4bfb0c34576e0435ee"
+      },
+      {
+        "file": "relative-sixth-flow-source.json",
+        "loc": "$.author_revision_before_freeze.initial_source",
+        "path": null,
+        "sha256": "21da0695bd0d44035a9d021edc7da48d45d1506b298144244dda439a26e39f56"
+      },
+      {
+        "file": "review-relative-sixth-flow-source.json",
+        "loc": "$.initial_author_freeze_read.manuscript",
+        "path": null,
+        "sha256": "3372bcbecedf25b02949ccdffd7b1079fcc1df19de8d2b4bfb0c34576e0435ee"
+      },
+      {
+        "file": "review-relative-sixth-flow-source.json",
+        "loc": "$.initial_author_freeze_read.source",
+        "path": null,
+        "sha256": "21da0695bd0d44035a9d021edc7da48d45d1506b298144244dda439a26e39f56"
+      },
+      {
+        "file": "hermite-residual-vacuum-boundary-source.json",
+        "loc": "$.context_reads[1]",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-mass-relative-propagation.md",
+        "sha256": "3a8e978d8b30230420e7df557880e588be49189640b1b1e2c7ab9f05279523fb"
+      },
+      {
+        "file": "review-hermite-residual-vacuum-boundary-source.json",
+        "loc": "$.reviewer_interface_and_boundary_reads[3].identity",
+        "path": null,
+        "sha256": "3a8e978d8b30230420e7df557880e588be49189640b1b1e2c7ab9f05279523fb"
+      }
+    ],
+    "unverified_scope_explanation": "These ten occurrences concern an old guide, background-only root-mass/odd-response/forest items, or superseded RF pre-freeze identities. They are not new theorem premises here and are not silently certified.",
+    "all_four_package_main_review_intake_bindings_match": true,
+    "json_parse_errors": []
+  },
+  "protection": {
+    "initial_guard_objects": 117,
+    "final_pre_evidence_guard_objects": 117,
+    "unique_paths": 117,
+    "total_bytes": 2771694,
+    "identity_manifest_sha256": "fa81559f70f27e102794a027574895c9decd89a8cc190004f569222eb682f87d",
+    "manifest_convention": "Sort records by relative path; each record has relative,bytes,lf,sha256,git_blob_sha1; JSON sorted keys with separators comma/colon; SHA256 over UTF-8.",
+    "checkpoint_tree_additions_match": true,
+    "all117_match_the_initial_guard": true,
+    "protected_local_ancestors": 5,
+    "all5_match_the_initial_guard": true,
+    "GM_exact_git_verified": true,
+    "guide_identity_unchanged": true,
+    "errors": [],
+    "tree_metadata_file_identity": {
+      "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/tree-verification.json",
+      "bytes": 508328,
+      "lf": 16140,
+      "cr": 0,
+      "final_lf": true,
+      "sha256": "7cec3241412268a44ec29e16400b8c471457a28af21988eab0f6deaa3468372c",
+      "git_blob_sha1": "6cb6e0c3d01baccb248dcff7dadec19e44c3095b"
+    },
+    "tree_metadata_claims_checked": {
+      "branch_added": 117,
+      "branch_modified": 0,
+      "branch_deleted": 0,
+      "overlaps_with_main": 0,
+      "branch_changes_outside_own": 0,
+      "main_blobs": 776,
+      "base_blobs": 585,
+      "checkpoint_blobs": 702,
+      "merged_blobs_without_review_record": 893,
+      "all_branch_old_blobs_preserved": true
+    },
+    "tree_metadata_read_scope": "JSON structure and required fields parsed; complete huge raw JSON prose not claimed read.",
+    "all117_mathematical_body_reads_claimed": false
+  },
+  "draft_corrections_before_handoff": {
+    "frozen_input_corrections": 0,
+    "review_was_unfrozen_until_final_handoff": true,
+    "items": [
+      {
+        "location": "Review section4.1",
+        "initial_review_transcription": "c=2+sqrt(2)/e",
+        "correct_final": "c=2+sqrt(2/e)",
+        "basis": "Root reception identified the typo; reviewer newly reread RF lines76–98, including83–84, and corrected the new draft."
+      },
+      {
+        "location": "Review section4.1",
+        "initial_review_transcription": "C6=sqrt(2)*e*(264c+60c^2)",
+        "correct_final": "C6=sqrt(2e)*(264c+60c^2)",
+        "basis": "Same exact RF6 reread; old RF input unchanged."
+      },
+      {
+        "location": "New review layout",
+        "correction": "Restored escaped inline math openers and literal rm macros; fixed the r in (0,1/2] interval delimiter.",
+        "basis": "Actual review body readback, before final complete corrected read."
+      }
+    ],
+    "final_full_corrected_review_readback": [
+      [
+        1,
+        150
+      ],
+      [
+        151,
+        285
+      ]
+    ],
+    "final_corrected_review_identity_is_review_manuscript_above": true,
+    "no_old_freeze_overwritten": true
+  },
+  "readback_honesty": {
+    "target_body_truncations_repaired": "Early combined RF/HV display was repaired by the full bounded ranges in target_inputs; the combined HV source/intake truncation was repaired by separate complete display. No truncated body is counted as a completed read.",
+    "administrative_json_truncation": "The initial enormous snapshot/tree display was truncated; only subsequent parsed JSON/schema/identity checks are claimed for those administrative objects.",
+    "no_partial_dependency_read_promoted_to_full": true,
+    "no_old_review_vote_transfer": true,
+    "review_full_final_read_completed": true,
+    "evidence_own_full_readback_and_hash_record": "Final handoff records actual bounded full readback and final identity; evidence does not contain a recursively defined self hash."
+  },
+  "process": {
+    "math_programs_run": 0,
+    "mathematical_scans_or_simulations": 0,
+    "old_numerical_checkers_replayed": 0,
+    "administrative_operations": "JSON parsing, exact byte copying, text formatting repair, identity and immutable-tree comparisons only; all Python via uv run.",
+    "new_local_files_written": [
+      "reviews/review-58-61-63-64.md",
+      "reviews/review-58-61-63-64-evidence.json",
+      "reviews/evidence-58-61-63-64-gm40.md (authorized exact read cache only)"
+    ],
+    "frozen_branch_files_modified": 0,
+    "old_ancestor_files_modified": 0,
+    "other_units_modified": 0,
+    "remote_writes": 0,
+    "additional_research_after_scope_completion": false
+  },
+  "prior_batch52_status": {
+    "status": "Completed earlier, publication paused by root; no new work or release in this merge review.",
+    "review_path": "work/review-batch-52.md",
+    "bytes": 16094,
+    "lf": 158,
+    "sha256": "1d0f280e5c5bbe5bc78ae45d5f331ef8bc5c470097c130675575e5c44b719ee0",
+    "git_blob_sha1": "7be6d721e5bbf5aa79f64a476b27466dbd3d1cfd",
+    "new_OC3_mathematics_votes": 0
+  }
+}

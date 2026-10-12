@@ -1,0 +1,854 @@
+{
+  "schema": "ising-unit-research-independent-review-source/v1",
+  "unit": "Ising 3.3.5",
+  "development": 53,
+  "labels": "FF1–FF19",
+  "reviewer": "/root/gram_pair_review40",
+  "record_created_utc_by_v8_Date": "2026-10-09T15:12:18.768Z",
+  "decision": "PASS for the complete frozen package; the one FF vote is issued only at actual final handoff after both final artifacts have been fully personally read.",
+  "original_problem_status": "OPEN",
+  "review_artifact": {
+    "relative_recovery_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/reviews/batch53-independent-review.md",
+    "basename": "batch53-independent-review.md",
+    "bytes": 19498,
+    "lf_count": 212,
+    "cr_count": 0,
+    "sha256": "cfd69edad95c371788ffc7f334d53536814ce9de1c6245b73b459105ee0a00c2",
+    "git_blob_sha1": "7c87cefbc527707c21d040cd470694ab23ca09bd"
+  },
+  "source_artifact_scope": {
+    "relative_recovery_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/reviews/batch53-independent-review-source.json",
+    "basename": "batch53-independent-review-source.json",
+    "first_creation_in_this_review": true,
+    "not_a_recovered_old_source": true,
+    "no_self_identity_embedded": true
+  },
+  "frozen_objects": {
+    "main": {
+      "basename": "batch53-fourth-frame-source-envelope.checkpoint.md",
+      "bytes": 16047,
+      "lf_count": 255,
+      "cr_count": 0,
+      "sha256": "c192d2f6d916f5d1ad586643409074ff970e7dd40d24547d2d544f54c0a7ecd7",
+      "git_blob_sha1": "f64bf9326f5f47a91ac07c22cb0d79fd2008fd48"
+    },
+    "author_source": {
+      "basename": "batch53-fourth-frame-source-envelope.source.json",
+      "bytes": 20328,
+      "lf_count": 324,
+      "cr_count": 0,
+      "sha256": "3dffa096ed7b114900eaaa3f80f9e990b222d53d75b82c8a5c89928e1c6c332c",
+      "git_blob_sha1": "ca934a5e5261994265b82399cf0b7743a7054ff0"
+    },
+    "freeze": {
+      "basename": "batch53-fourth-frame-source-envelope.freeze.json",
+      "bytes": 13033,
+      "lf_count": 259,
+      "cr_count": 0,
+      "sha256": "600c5f51f100c48ae169c4239f2bb74bfd07b9f2b8240b50d2fa155cfeb07ab8",
+      "git_blob_sha1": "bea8e0d6df743ccccb6c285fc5743ea0c26ba3ee"
+    }
+  },
+  "parent_freeze_event": {
+    "frozen_utc": "2026-10-09 14:28:02 UTC",
+    "status": "Final author main/source accepted by root after complete personal reading; frozen for complete nonauthor FF mathematical review. Natural38 excludes this development.",
+    "authors": [
+      "/root/complex_strip_author",
+      "/root",
+      "/root/complex_strip_author/same_component_moment_check41"
+    ],
+    "independent_math_votes_at_freeze": 0,
+    "not_backdated_by_this_review": true
+  },
+  "personal_complete_new_reading": [
+    {
+      "object": "main",
+      "identity_ref": "frozen_objects.main",
+      "ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          255
+        ]
+      ],
+      "all_255_LF_read": true,
+      "untruncated": true,
+      "display_store_keys": [
+        "batch53_main_read_1_130_display",
+        "batch53_main_read_131_255_display"
+      ]
+    },
+    {
+      "object": "author_source",
+      "identity_ref": "frozen_objects.author_source",
+      "ranges": [
+        [
+          1,
+          165
+        ],
+        [
+          166,
+          324
+        ]
+      ],
+      "all_324_LF_read": true,
+      "untruncated": true,
+      "display_store_keys": [
+        "batch53_source_read_1_165_display",
+        "batch53_source_read_166_324_display"
+      ]
+    },
+    {
+      "object": "freeze",
+      "identity_ref": "frozen_objects.freeze",
+      "ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          259
+        ]
+      ],
+      "all_259_LF_read": true,
+      "untruncated": true,
+      "display_store_keys": [
+        "batch53_freeze_read_1_130_display",
+        "batch53_freeze_read_131_259_display"
+      ]
+    }
+  ],
+  "personal_fresh_bounded_premise_reading": [
+    {
+      "label": "PM25",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+      "ranges": [
+        [
+          429,
+          557
+        ]
+      ],
+      "untruncated": true,
+      "used": "Complete occurrence-labelled PM25–28 flow and the zero-field sign/initial-slope discussion; first lines of the subsequent two-spin section were read but not used as an FF premise.",
+      "full_857_LF_new_read": false,
+      "display_store_key": "batch53_PM_read_429_557_display"
+    },
+    {
+      "label": "RV45",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md",
+      "sha256": "c86709dd0f36cdf2198589cb01e2eb3a6c2c6c1ae6ac3f6b7334c69ac6d1be55",
+      "ranges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "untruncated": true,
+      "used": "Original full source, root covariance cap RV8 including zero support, and the nearby precise scope. No new root-law, bubble or marked-matrix theorem adopted.",
+      "full_396_LF_new_read": false,
+      "display_store_key": "batch53_RV_read_1_135_display"
+    },
+    {
+      "label": "ET34",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/euclidean-tube-source-bounds.md",
+      "sha256": "04621feceb2c5276884ff7673070b58ecd3719d3a6c74dcf8769780b5a96d648",
+      "ranges": [
+        [
+          80,
+          110
+        ],
+        [
+          145,
+          199
+        ]
+      ],
+      "untruncated": true,
+      "used": "Complete ET9–10 statements and ET15 generic analytic operator/HS counterexamples; all displayed limitation and source-boundary text read.",
+      "read_boundary": "The 80–110 display ends at the first line of ET11; that fragment is not treated as a complete additional theorem. No prior full ET reading claimed.",
+      "full_199_LF_new_read": false,
+      "display_store_key": "batch53_ET_read_80_110_145_199_display"
+    },
+    {
+      "label": "TF52",
+      "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.checkpoint.md",
+      "sha256": "1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b",
+      "ranges": [
+        [
+          9,
+          125
+        ]
+      ],
+      "untruncated": true,
+      "used": "Original active block and actual law, BU matrix frame, derivative-flow Poincare proof, parity, triple contraction, PM residual and primitive.",
+      "full_155_LF_new_read": false,
+      "body_origin": "Exact original final TF body recovered from this reviewer's earlier completed numbered output, then SHA256/Git/bytes/server verified.",
+      "display_store_key": "batch53_TF_read_9_125_display"
+    }
+  ],
+  "own_previous_complete_reads_reused": [
+    {
+      "package": "SE50",
+      "own_previous_complete_final_read": true,
+      "not_new_complete_reread_in_FF": true,
+      "ordered_roles": [
+        "main",
+        "author_source",
+        "freeze",
+        "review",
+        "review_source"
+      ],
+      "lf_counts": [
+        421,
+        252,
+        226,
+        189,
+        683
+      ],
+      "identities": [
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+          "bytes": 27784,
+          "lf_count": 421,
+          "cr_count": 0,
+          "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+          "git_blob_sha1": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.source.json",
+          "bytes": 15480,
+          "lf_count": 252,
+          "cr_count": 0,
+          "sha256": "dfe08b0d4f55a51482e8a9899239dae4344f94c5f7203da6a28f81fa34892900",
+          "git_blob_sha1": "94111c25506426d9d001ab10d4b33d57047b7345"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.freeze.json",
+          "bytes": 11444,
+          "lf_count": 226,
+          "cr_count": 0,
+          "sha256": "f0f533583137ce497e9541ca0778a25ef9c2461b43457b0093a91a0981d6be43",
+          "git_blob_sha1": "e29e8e502d56f7ee0fe95c8faba9b45fc094ce40"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch50-independent-review.md",
+          "bytes": 16903,
+          "lf_count": 189,
+          "cr_count": 0,
+          "sha256": "f0218b26fdc281ce510419ecf83c23d3782210082ec8eb932bf9aca2c8181c10",
+          "git_blob_sha1": "a3e0730ce1ec578af93de04f7464f434c64448b1"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch50-independent-review-source.json",
+          "bytes": 28643,
+          "lf_count": 683,
+          "cr_count": 0,
+          "sha256": "a563f5103d1170e039a25fac7634d1806aedee0a960f33f06b968923c062bd2f",
+          "git_blob_sha1": "e0c83299e02ebd290df6a160cd57d57c091f49f3"
+        }
+      ],
+      "new_votes_from_reuse": 0
+    },
+    {
+      "package": "BU51",
+      "own_previous_complete_final_read": true,
+      "not_new_complete_reread_in_FF": true,
+      "ordered_roles": [
+        "main",
+        "author_source",
+        "freeze",
+        "review",
+        "review_source"
+      ],
+      "lf_counts": [
+        374,
+        371,
+        290,
+        215,
+        305
+      ],
+      "identities": [
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+          "bytes": 23688,
+          "lf_count": 374,
+          "cr_count": 0,
+          "sha256": "412b0802dafd964544bb78e77651bd0071c09852393661bf8dd5188525c96f12",
+          "git_blob_sha1": "5de9d366c29d116e1214f97dec0259e471948654"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.source.json",
+          "bytes": 17603,
+          "lf_count": 371,
+          "cr_count": 0,
+          "sha256": "7e9f9f651f7615b6bbe16516d1f9c10ec8ed8da5f588ba8877bc1384a6b516ac",
+          "git_blob_sha1": "cdf4881e9ec668095f89e77ccf0a49ecd476964f"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.freeze.json",
+          "bytes": 14116,
+          "lf_count": 290,
+          "cr_count": 0,
+          "sha256": "b065ccb47704ca9910e3830bedd3bda2a0cb260d455738ba2891950d1b216223",
+          "git_blob_sha1": "94076bd97af654a366bae26250228178af2a7b95"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch51-independent-review.md",
+          "bytes": 17484,
+          "lf_count": 215,
+          "cr_count": 0,
+          "sha256": "4ba10d10cd58c68694094e4bef45a65e919e9d53afe72963f5e452c54b432b11",
+          "git_blob_sha1": "16c69443e2fa5c741847017f7ce36576834b1e47"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch51-independent-review-source.json",
+          "bytes": 32229,
+          "lf_count": 305,
+          "cr_count": 0,
+          "sha256": "da591bd16cfe4d9fc818ebbd282fef21b4ed1d37aebeabdd2f5cd80d5d733bc2",
+          "git_blob_sha1": "5783d128f31e133f046fec732ac2d416b9d37f2d"
+        }
+      ],
+      "new_votes_from_reuse": 0
+    },
+    {
+      "package": "TF52",
+      "own_previous_complete_final_read": true,
+      "not_new_complete_reread_in_FF": true,
+      "ordered_roles": [
+        "main",
+        "author_source",
+        "freeze",
+        "review",
+        "review_source"
+      ],
+      "lf_counts": [
+        155,
+        266,
+        202,
+        176,
+        284
+      ],
+      "identities": [
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.checkpoint.md",
+          "bytes": 10631,
+          "lf_count": 155,
+          "cr_count": 0,
+          "sha256": "1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b",
+          "git_blob_sha1": "a7db06b5e7eedfb20d94a9646af4b50f5e35cef8"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.source.json",
+          "bytes": 15323,
+          "lf_count": 266,
+          "cr_count": 0,
+          "sha256": "651b8f72fa734e333e89a39a3ecb550411553b1f9bb085da1fff71aaa1daad80",
+          "git_blob_sha1": "ad4de62ac1cffe4d7a7829dd74683f5a6e53f4ef"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.freeze.json",
+          "bytes": 9486,
+          "lf_count": 202,
+          "cr_count": 0,
+          "sha256": "7599ad22f44a9062d35abd92fbc0fa8ee1deaed7fab077b8e5519d6546b2c936",
+          "git_blob_sha1": "f726dd441e0544cd4e3c0c084671790efaab4dac"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch52-independent-review.md",
+          "bytes": 17376,
+          "lf_count": 176,
+          "cr_count": 0,
+          "sha256": "690cd5835ddc8835a5b9de8c5cab1e15a1a752d1f09d07e251661150525e5f11",
+          "git_blob_sha1": "26924cbd704bf992224a363d5bd2535c794bb5e8"
+        },
+        {
+          "path": "/workspace/scratch/98b049140eaa/batch52-independent-review-source.json",
+          "bytes": 28473,
+          "lf_count": 284,
+          "cr_count": 0,
+          "sha256": "388627a003860d283cb30a00c0dd150d176253f2a8d8d4a6bc6e6d1b91e4dba2",
+          "git_blob_sha1": "9c7b5896672df039a2d1f80365f0354acdd8e5f4"
+        }
+      ],
+      "new_votes_from_reuse": 0
+    }
+  ],
+  "other_prior_personal_reads_reused": [
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+      "lf_count": 857,
+      "scope": "Own earlier complete PM reading reused; only 429–557 freshly read now; no new ancestor vote."
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md",
+      "sha256": "c86709dd0f36cdf2198589cb01e2eb3a6c2c6c1ae6ac3f6b7334c69ac6d1be55",
+      "lf_count": 396,
+      "scope": "Own prior full RV45 original-package independent review reused; only 1–135 freshly read now; no new ancestor vote."
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/AGENTS.md",
+      "bytes": 998,
+      "lf": 31,
+      "cr": 0,
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+      "git_blob_sha1": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "scope": "Own prior complete local repository-root AGENTS 1–31 reading; exact pre-disconnection identity reused. No fresh local-file probe or remote 997-byte guide substitution."
+    }
+  ],
+  "reading_method_and_independence": {
+    "fresh_input_transport": "GitHub fetch_blob by exact observed SHA, with complete UTF8 byte/hash verification; then explicitly bounded numbered pure-text display.",
+    "full_fetch_is_not_full_read": true,
+    "authors_personal_reads_not_inherited": true,
+    "root_personal_reads_not_inherited": true,
+    "coauthor_child_personal_reads_not_inherited": true,
+    "new_external_primary_fetches": [],
+    "inherited_primary_scope": "DSS mixed-field covariance/root-variance bound and the zero-field fourth sign are already identified own-unit inputs. Earlier own official primary readings remain at their original scopes; no fresh external proof reading or new high-order sign theorem claimed.",
+    "self_contained_new_stochastic_step": "FF supplies the finite Ito-product/semigroup proof; no external Bismut or Malliavin theorem is substituted for it."
+  },
+  "frozen_input_binding_verification": {
+    "source_current_occurrences": 7,
+    "source_current_targets": 7,
+    "freeze_current_occurrences": 14,
+    "freeze_current_targets": 13,
+    "source_rows": [
+      {
+        "pointer": "$.current_main",
+        "path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.checkpoint.md",
+        "matched": true,
+        "evidence": "Fresh FF frozen Git blob SHA256/Git/byte check"
+      },
+      {
+        "pointer": "$.current_source_bindings[0]",
+        "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+        "matched": true,
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "pointer": "$.current_source_bindings[1]",
+        "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.checkpoint.md",
+        "matched": true,
+        "evidence": "Personally recovered exact final TF body, all old hashes and Git server blob verified"
+      },
+      {
+        "pointer": "$.current_source_bindings[2]",
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+        "matched": true,
+        "evidence": "Fresh immutable PM25 Git blob complete UTF8 identity check; reading separately scoped"
+      },
+      {
+        "pointer": "$.current_source_bindings[3]",
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md",
+        "matched": true,
+        "evidence": "Fresh immutable RV45 Git blob complete UTF8 identity check; reading separately scoped"
+      },
+      {
+        "pointer": "$.current_source_bindings[4]",
+        "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+        "matched": true,
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "pointer": "$.current_source_bindings[5]",
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/euclidean-tube-source-bounds.md",
+        "matched": true,
+        "evidence": "Fresh immutable ET34 Git blob complete UTF8 identity check; reading separately scoped"
+      }
+    ],
+    "freeze_rows": [
+      {
+        "pointer": "$.main",
+        "path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.checkpoint.md",
+        "matched": true,
+        "evidence": "Fresh FF frozen Git blob SHA256/Git/byte check"
+      },
+      {
+        "pointer": "$.author_source",
+        "path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.source.json",
+        "matched": true,
+        "evidence": "Fresh FF frozen author-source Git blob SHA256/Git/byte check"
+      },
+      {
+        "pointer": "$.source_declared_inputs[0].identity",
+        "path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.checkpoint.md",
+        "matched": true,
+        "evidence": "Fresh FF frozen Git blob SHA256/Git/byte check"
+      },
+      {
+        "pointer": "$.source_declared_inputs[1].identity",
+        "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+        "matched": true,
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "pointer": "$.source_declared_inputs[2].identity",
+        "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.checkpoint.md",
+        "matched": true,
+        "evidence": "Personally recovered exact final TF body, all old hashes and Git server blob verified"
+      },
+      {
+        "pointer": "$.source_declared_inputs[3].identity",
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+        "matched": true,
+        "evidence": "Fresh immutable PM25 Git blob complete UTF8 identity check; reading separately scoped"
+      },
+      {
+        "pointer": "$.source_declared_inputs[4].identity",
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md",
+        "matched": true,
+        "evidence": "Fresh immutable RV45 Git blob complete UTF8 identity check; reading separately scoped"
+      },
+      {
+        "pointer": "$.source_declared_inputs[5].identity",
+        "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+        "matched": true,
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "pointer": "$.source_declared_inputs[6].identity",
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/euclidean-tube-source-bounds.md",
+        "matched": true,
+        "evidence": "Fresh immutable ET34 Git blob complete UTF8 identity check; reading separately scoped"
+      },
+      {
+        "pointer": "$.separately_bound_completed_premise_reviews[0]",
+        "path": "/workspace/scratch/98b049140eaa/batch51-independent-review.md",
+        "matched": true,
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "pointer": "$.separately_bound_completed_premise_reviews[1]",
+        "path": "/workspace/scratch/98b049140eaa/batch51-independent-review-source.json",
+        "matched": true,
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "pointer": "$.separately_bound_completed_premise_reviews[2]",
+        "path": "/workspace/scratch/98b049140eaa/batch52-independent-review.md",
+        "matched": true,
+        "evidence": "Personally recovered exact final TF body, all old hashes and Git server blob verified"
+      },
+      {
+        "pointer": "$.separately_bound_completed_premise_reviews[3]",
+        "path": "/workspace/scratch/98b049140eaa/batch52-independent-review-source.json",
+        "matched": true,
+        "evidence": "Personally recovered exact final TF body, all old hashes and Git server blob verified"
+      },
+      {
+        "pointer": "$.guide",
+        "path": "/workspace/scratch/98b049140eaa/ising-model/AGENTS.md",
+        "matched": true,
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      }
+    ],
+    "all_7_source_pointer_objects_match": [
+      {
+        "source_pointer": "$.current_main",
+        "all_applicable_fields_match": true
+      },
+      {
+        "source_pointer": "$.current_source_bindings[0]",
+        "all_applicable_fields_match": true
+      },
+      {
+        "source_pointer": "$.current_source_bindings[1]",
+        "all_applicable_fields_match": true
+      },
+      {
+        "source_pointer": "$.current_source_bindings[2]",
+        "all_applicable_fields_match": true
+      },
+      {
+        "source_pointer": "$.current_source_bindings[3]",
+        "all_applicable_fields_match": true
+      },
+      {
+        "source_pointer": "$.current_source_bindings[4]",
+        "all_applicable_fields_match": true
+      },
+      {
+        "source_pointer": "$.current_source_bindings[5]",
+        "all_applicable_fields_match": true
+      }
+    ],
+    "identity_table": [
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.checkpoint.md",
+        "bytes": 16047,
+        "lf_count": 255,
+        "cr_count": 0,
+        "sha256": "c192d2f6d916f5d1ad586643409074ff970e7dd40d24547d2d544f54c0a7ecd7",
+        "git_blob_sha1": "f64bf9326f5f47a91ac07c22cb0d79fd2008fd48",
+        "evidence": "Fresh FF frozen Git blob SHA256/Git/byte check"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+        "bytes": 23688,
+        "lf_count": 374,
+        "cr_count": 0,
+        "sha256": "412b0802dafd964544bb78e77651bd0071c09852393661bf8dd5188525c96f12",
+        "git_blob_sha1": "5de9d366c29d116e1214f97dec0259e471948654",
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.checkpoint.md",
+        "bytes": 10631,
+        "lf_count": 155,
+        "cr_count": 0,
+        "sha256": "1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b",
+        "git_blob_sha1": "a7db06b5e7eedfb20d94a9646af4b50f5e35cef8",
+        "evidence": "Personally recovered exact final TF body, all old hashes and Git server blob verified"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+        "bytes": 44596,
+        "lf_count": 857,
+        "cr_count": 0,
+        "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+        "git_blob_sha1": "ac18ce1658750fbb4e1071f61c1de743b9381451",
+        "evidence": "Fresh immutable PM25 Git blob complete UTF8 identity check; reading separately scoped"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md",
+        "bytes": 25321,
+        "lf_count": 396,
+        "cr_count": 0,
+        "sha256": "c86709dd0f36cdf2198589cb01e2eb3a6c2c6c1ae6ac3f6b7334c69ac6d1be55",
+        "git_blob_sha1": "71e229fc807e5a75c6c7804a16b4343e3b298f2a",
+        "evidence": "Fresh immutable RV45 Git blob complete UTF8 identity check; reading separately scoped"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+        "bytes": 27784,
+        "lf_count": 421,
+        "cr_count": 0,
+        "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+        "git_blob_sha1": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/euclidean-tube-source-bounds.md",
+        "bytes": 12869,
+        "lf_count": 199,
+        "cr_count": 0,
+        "sha256": "04621feceb2c5276884ff7673070b58ecd3719d3a6c74dcf8769780b5a96d648",
+        "git_blob_sha1": "d4b62f5ddb37f05ceff284345ccad40131c8105c",
+        "evidence": "Fresh immutable ET34 Git blob complete UTF8 identity check; reading separately scoped"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.source.json",
+        "bytes": 20328,
+        "lf_count": 324,
+        "cr_count": 0,
+        "sha256": "3dffa096ed7b114900eaaa3f80f9e990b222d53d75b82c8a5c89928e1c6c332c",
+        "git_blob_sha1": "ca934a5e5261994265b82399cf0b7743a7054ff0",
+        "evidence": "Fresh FF frozen author-source Git blob SHA256/Git/byte check"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch51-independent-review.md",
+        "bytes": 17484,
+        "lf_count": 215,
+        "cr_count": 0,
+        "sha256": "4ba10d10cd58c68694094e4bef45a65e919e9d53afe72963f5e452c54b432b11",
+        "git_blob_sha1": "16c69443e2fa5c741847017f7ce36576834b1e47",
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch51-independent-review-source.json",
+        "bytes": 32229,
+        "lf_count": 305,
+        "cr_count": 0,
+        "sha256": "da591bd16cfe4d9fc818ebbd282fef21b4ed1d37aebeabdd2f5cd80d5d733bc2",
+        "git_blob_sha1": "5783d128f31e133f046fec732ac2d416b9d37f2d",
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch52-independent-review.md",
+        "bytes": 17376,
+        "lf_count": 176,
+        "cr_count": 0,
+        "sha256": "690cd5835ddc8835a5b9de8c5cab1e15a1a752d1f09d07e251661150525e5f11",
+        "git_blob_sha1": "26924cbd704bf992224a363d5bd2535c794bb5e8",
+        "evidence": "Personally recovered exact final TF body, all old hashes and Git server blob verified"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/batch52-independent-review-source.json",
+        "bytes": 28473,
+        "lf_count": 284,
+        "cr_count": 0,
+        "sha256": "388627a003860d283cb30a00c0dd150d176253f2a8d8d4a6bc6e6d1b91e4dba2",
+        "git_blob_sha1": "9c7b5896672df039a2d1f80365f0354acdd8e5f4",
+        "evidence": "Personally recovered exact final TF body, all old hashes and Git server blob verified"
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/AGENTS.md",
+        "bytes": 998,
+        "lf_count": 31,
+        "cr_count": 0,
+        "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+        "git_blob_sha1": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+        "evidence": "Own pre-disconnection exact metadata check at 2026-10-09T14:30:36.626499+00:00"
+      }
+    ],
+    "mismatches": [],
+    "prior_identity_check_utc": "2026-10-09T14:30:36.626499+00:00",
+    "prior_only_targets": [
+      "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+      "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "/workspace/scratch/98b049140eaa/batch51-independent-review.md",
+      "/workspace/scratch/98b049140eaa/batch51-independent-review-source.json",
+      "/workspace/scratch/98b049140eaa/ising-model/AGENTS.md"
+    ],
+    "prior_boundary": "These five are matched to this reviewer's own pre-disconnection exact metadata, not a successful new local or server read. Their earlier complete personal readings are separately stated.",
+    "historical_unpathed_author_versions": [
+      {
+        "bytes": 15847,
+        "LF": 255,
+        "CR": 0,
+        "sha256": "8b46a770ce381add665004e14ec20e88dfa0c84764adeb122e9423ae0151de08",
+        "git_blob": "49c90b43530eb530708b3e438e16e48b64498902",
+        "revision": "Explicitly introduce the original observation set I and q's zero extension, include i in I in I*, and state d's zero extension outside I*. No formula or original experiment changed.",
+        "frozen": false,
+        "reviewer_new_old_body_read": false
+      },
+      {
+        "bytes": 16011,
+        "LF": 255,
+        "CR": 0,
+        "sha256": "eeaec83ba184a973bc4fdf143db95dcf94bdc12b2acb5c13d6886ecfdf422ab2",
+        "git_blob": "49c99421b0b81ea51ac5bbd9cd84cd3b34f367d4",
+        "revision": "The zero-extension explanation was narrowed to the correct disjunction: outside I*, either q_i=0 or Cov_h(X_b,sigma_i)=0. A zero rate does not by itself make a physical-spin covariance vanish. The zero extension of d and every formula were already correct.",
+        "frozen": false,
+        "reviewer_new_old_body_read": false
+      }
+    ],
+    "uppercase_field_normalization": "LF/CR and lf/cr and git_blob/git_blob_sha1 were normalized only for identity comparison; no author JSON bytes were reserialized as an exact original."
+  },
+  "manual_mathematical_audit": [
+    {
+      "labels": "FF1–FF3",
+      "finding": "Original full w,q,I,F,V and active block preserved. Omitted one-source slots vanish by zero rates or source-free factorization; pure inactive cumulants are not declared zero. Covariance PSD plus entrywise absolute-vector comparison yields C_h <= rho I, not C_h <= A. BU normalized third frame times variance diagonal gives M=c rho^(3/2). Inputs are signed; Q uses one common field."
+    },
+    {
+      "labels": "FF4–FF5",
+      "finding": "Finite bounded smooth drift and additive-noise flow give Jdot=CJ, norm <=exp(rho u), with no commutation. Adapted tau^-1 integral J^T dB is centered; directionwise Ito isometry yields covariance <=K/tau^2. Auxiliary starting points/offset fields are used only for the uniform operator estimate."
+    },
+    {
+      "labels": "FF6–FF7",
+      "finding": "Backward martingale product with integral <Jv,dB> gives integral E[D P_(tau-u) f(Zu) Ju v] du. Semigroup differentiation makes every integrand D P_tau f(z)v. Center each scalar output coordinate, test score covariance in an input unit direction, then sum output coordinates: full HS bound by output variance with no dimension factor."
+    },
+    {
+      "labels": "FF8–FF9",
+      "finding": "Old occurrence-labelled PM26 k=3 gives exactly -C H_v-H_v C-H_(Cv). A separate hand differentiation of Delta log Z=sum q-|m|^2 confirms cancellation of the m-gradient term and the three split terms. Cv is only a pointwise contraction; no moving source differentiated. Generator norm <=3rho M||v||."
+    },
+    {
+      "labels": "FF10 and FF3",
+      "finding": "Duhamel derivative and the Hilbert score bound yield M exp(rho tau)(tau^-1/2+6rho sqrt(tau))||v||. Near-zero integral u^-1/2 is integrable. DH_v is the full ordered pure fourth tensor. tau=1/(6rho) gives 2sqrt6 exp(1/6)c rho^2<6c rho^2; tau is not observation time. rho=0 means empty active block."
+    },
+    {
+      "labels": "Unnumbered ET comparison",
+      "finding": "ET15 refutes generic analytic operator-to-HS conversion. FF uses the extra Ising drift identity and a Hilbert-valued diffusion estimate, so it does not claim that excluded conversion. ET comparisons are not new premises or new priority claims."
+    },
+    {
+      "labels": "FF11–FF13",
+      "finding": "Every deterministic b<=w is evaluated under the original actual law. Gradient r_b=Theta_b and gradient Theta_b=U_b; spin-flip makes mean Theta_b zero, not mean r_b. Two actual Poincare estimates give centered r variance <=K^2 E4,b. Common-field Q and actual Cauchy–Schwarz give exactly12c rho^2 K E4,b, even for correlated signed centered input."
+    },
+    {
+      "labels": "FF14–FF15",
+      "finding": "Finite compact deterministic cube, maxima outside expectation, no b-dependent recalibration. Entrywise zero-field negative-fourth sign and linearity give a_b<=a_w, so the envelope at zero equals T0(w). This does not assert positive-time source order."
+    },
+    {
+      "labels": "FF16",
+      "finding": "d_i=sqrt(q_i)mean r_b,i=q_i E Cov(X_b,sigma_i) lies in [0,alpha w_i] by mixed-field association and the original F_i cap. Outside active set use q=0 OR source covariance=0. d/alpha is one deterministic cube member; linearity and Cauchy–Schwarz give alpha^2 F4 and2alpha F4. Time-dependent d is never differentiated."
+    },
+    {
+      "labels": "FF17–FF18",
+      "finding": "Use fixed-b PM28; discard only genuine covariance-slot nonpositive term, retain positive E5, apply TF factor6 and FF source bounds. Joint continuity and compactness give a locally Lipschitz envelope; neighboring deterministic maximizers yield the upper right Dini derivative without differentiating the maximizer."
+    },
+    {
+      "labels": "FF19",
+      "finding": "Derivative of3c(exp(2rho t)-1-2rho t) is12c rho^2 K. Together with2alpha t and TF Psi, the integrating factor gives the exact finite-time bound retaining the full fifth-envelope integral. No hidden Taylor argument."
+    },
+    {
+      "labels": "All boundaries",
+      "finding": "All ordered repeated physical labels, fixed original normalization and actual expectation order retained. alpha=0, rho=0, empty active block, zero rates/source and V=0 handled without illegal division. Dividing only by positive original6V is valid. No uniform original-scale, complete-observation, all-order, source-order, varying-field-fourth-frame or CFT closure."
+    }
+  ],
+  "roles_and_votes": {
+    "reviewer": "/root/gram_pair_review40",
+    "reviewer_is_nonauthor": true,
+    "authors": [
+      "/root/complex_strip_author",
+      "/root",
+      "/root/complex_strip_author/same_component_moment_check41"
+    ],
+    "authors_independent_FF_votes": 0,
+    "FF_vote_at_root_freeze": 0,
+    "new_FF_vote_when_formal_handoff_completed": 1,
+    "extra_ancestor_math_votes": 0,
+    "natural38_adoption_vote_change": 0,
+    "FF53_excluded_from_natural38": true,
+    "development54_or_later_read": false
+  },
+  "actual_failures_and_history": {
+    "new_FF_readonly_blob_fetch_failures": [
+      {
+        "name": "BU51",
+        "status": "error",
+        "structured_keys": [
+          "error",
+          "error_code",
+          "error_data"
+        ],
+        "error_text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/blobs#get-a-blob\",\"status\":\"404\"}",
+        "tool": "github_fetch_blob",
+        "repository": "ACACIA0047/ising-model",
+        "blob_sha": "5de9d366c29d116e1214f97dec0259e471948654",
+        "blind_retry": false,
+        "write": false,
+        "interpretation": "The immutable body was not newly available through this connector read; no changed local bytes or invalidated earlier personal read inferred."
+      },
+      {
+        "name": "SE50",
+        "status": "error",
+        "structured_keys": [
+          "error",
+          "error_code",
+          "error_data"
+        ],
+        "error_text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/blobs#get-a-blob\",\"status\":\"404\"}",
+        "tool": "github_fetch_blob",
+        "repository": "ACACIA0047/ising-model",
+        "blob_sha": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+        "blind_retry": false,
+        "write": false,
+        "interpretation": "The immutable body was not newly available through this connector read; no changed local bytes or invalidated earlier personal read inferred."
+      }
+    ],
+    "FF_body_display_truncations": [],
+    "FF_mathematical_input_changes": [],
+    "author_pre_freeze_history": "Two 255-LF revisions clarified original I/zero extension and the q=0-or-covariance=0 disjunction. They remain historical; neither old body was newly reviewed. A broad author routing output truncated and was navigation only.",
+    "author_source_pending_wording": "Preserved with its actual preparation time; root freeze supplies later acceptance. No old source bytes rewritten to reflect this review.",
+    "prior_natural38_recovery_history": "Separate incomplete Phase1 draft delivery, one uncertain AddFile waiter393 and readonly waiter394 termination, undefined draft-text store afterward, retained successful190-binding/71-check objects, Warning-prefix parse/truncation and metadata-guard fixes remain in the saved recovery drafts and root audit. No old event is cleared or assigned as an FF mathematical failure.",
+    "root_executor_report": "Parent reported exec-server409 environment_offline before process creation. Later parent reported its pending apply waiter880 ended with a Failed to write file error and exit1; actual partial/local contents were still not observed. These are parent reports, not new successful local observations by this reviewer.",
+    "prior_BU_semantic_recovery_attempt": "After38 recovery-source save, exactly one JSON.stringify(final semantic source_data,null,2)+LF candidate for BU review-source gave38164B956LF/SHA25670f74dd23cf65fa6c4a84a7342ff82d1f5edd6325e825f0fc852d64d4ddd2373/blob a1daf742ee4cfd3ebd5beda7f96c96f9515fd9c3, which did not match frozen32229B305LF/blob5783d128f31e133f046fec732ac2d416b9d37f2d. Rejected as exact; not uploaded, no further guesses. This is not an FF proof premise.",
+    "old_backend_termination": "UNKNOWN",
+    "old_unpublished_work_recovery": "UNKNOWN"
+  },
+  "artifact_delivery_and_final_read_policy": {
+    "execution_context": "Local executor unavailable. No local artifact existence, local filesystem write, or offline probe is claimed.",
+    "parent_authorization": "Parent explicitly approved only recovery-2026-10-09-1443/reviews/batch53-independent-review.md and corresponding source.json in an unreferenced tree; parent alone saves any branch.",
+    "body_storage": "New text bodies prepared in completed V8 stores. Immutable server bytes must match before final handoff.",
+    "review_full_final_personal_read": "Required from the final fetched artifact before vote issuance; actual ranges and identity supplied in final handoff.",
+    "source_full_final_personal_read": "Required from the final fetched artifact before vote issuance; no self-referential completion timestamp or source hash is embedded.",
+    "no_source_self_hash": true,
+    "no_commit_branch_ref_update_by_reviewer": true,
+    "no_frozen_input_canonical_or_other_unit_write": true
+  },
+  "scope_summary": "Full common-field pure fourth frame and deterministic original-source envelope PASS. The positive fifth-energy envelope integral remains unpaid; original 3D conformal scaling problem OPEN."
+}

@@ -1,0 +1,277 @@
+{
+  "unit": "Ising 3.3.5",
+  "development_reviewed": 55,
+  "prepared_utc": "2026-10-11 22:59:56 UTC",
+  "reviewer": "/root/cjn8_independent_review",
+  "verdict": "CONDITIONAL ALGEBRA PASS",
+  "original_problem_status": "OPEN",
+  "vote_scope": {
+    "new_complete_nonauthor_votes": 1,
+    "applies_to": "The exact frozen eighth-cumulant main and author source below, with H4Mon and H6Mon retained.",
+    "unconditional_on_monotonicity": "The finite zero-field fourth operator frames E8-9--11 and the one-spin sharpness obstruction.",
+    "no_unconditional_CJN_chain_clearance": true,
+    "no_new_complete_ancestor_votes": true,
+    "no_vote_on_reviewers_own_CJN_audit": true,
+    "intake_status": "Available for root intake; this record does not claim publication or a Git-reference update."
+  },
+  "independence": {
+    "main_authors": [
+      "/root",
+      "/root/relative_flow_oct11"
+    ],
+    "reviewer_is_main_author": false,
+    "reviewer_pre_freeze_sharp_derivation": false,
+    "separate_audit_role": "This reviewer authored cjn-restricted-partition-audit.md. Root's handcheck there is author-side. That separate source-audit authorship does not make the reviewer a substantive author of the frozen sharp theorem.",
+    "author_main_or_source_modified": false
+  },
+  "review_artifact": {
+    "path": "review-eighth-cumulant-relative-energy.md",
+    "bytes": 19843,
+    "LF": 247,
+    "CR": 0,
+    "sha256": "70940d632e70ef5428d80fc03e6ee7bd3ba0c07fc9da9827d97abee69cda4443",
+    "git_blob": "8ea99a40dbf3a9e32f4f02e7869f1e4f349b23ff",
+    "author_final_read": [
+      "LF1-247 after the final table-notation repair"
+    ],
+    "final_read_output_truncated": false
+  },
+  "reviewed_frozen_package": [
+    {
+      "path": "eighth-cumulant-relative-energy.md",
+      "bytes": 31109,
+      "LF": 480,
+      "CR": 0,
+      "sha256": "86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa",
+      "git_blob": "d0e502a747927894998b090389293c6e9e37f492",
+      "actual_full_reads": [
+        [
+          "LF1-160",
+          "LF161-320",
+          "LF321-480"
+        ],
+        [
+          "LF1-254",
+          "LF255-480"
+        ]
+      ],
+      "all_output_untruncated": true,
+      "parent_handoff_identity_matched": true
+    },
+    {
+      "path": "eighth-cumulant-relative-energy-source.json",
+      "bytes": 12539,
+      "LF": 162,
+      "CR": 0,
+      "sha256": "cbab608d15cbbab81999f48abb24cf7d4ba85e642f98de1d14ee1701576b7942",
+      "git_blob": "c1cbeb92d283e94f1c3c0361a65420896174099f",
+      "actual_full_reads": [
+        "LF1-162",
+        "LF1-162 reread"
+      ],
+      "all_output_untruncated": true,
+      "json_parse": "PASS",
+      "parent_handoff_identity_matched": true
+    }
+  ],
+  "direct_local_inputs": [
+    {
+      "name": "SE50 exact main",
+      "original_read_path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "package_copy": "exact/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "bytes": 27784,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+      "git_blob": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+      "actual_read": [
+        "LF1-210",
+        "LF211-421; initially outer-truncated aggregate output was replayed separately in full"
+      ],
+      "later_bounded_rechecks": [
+        "LF1-80",
+        "LF225-285",
+        "LF285-320"
+      ],
+      "package_copy_identity": "Freshly measured exact match to the original-read identity",
+      "used": "Full source and active support; original root identity and fixed-matching fourth bound; sixth sign and energy conditional on H4Mon; labelled fourth-coupling cut; original fixed-real-R calibration and tensor limit.",
+      "new_complete_vote": false
+    },
+    {
+      "name": "SE50 historical independent review",
+      "original_read_path": "/workspace/scratch/98b049140eaa/batch50-independent-review.md",
+      "package_copy": "exact/batch50-independent-review.md",
+      "bytes": 16903,
+      "LF": 189,
+      "CR": 0,
+      "sha256": "f0218b26fdc281ce510419ecf83c23d3782210082ec8eb932bf9aca2c8181c10",
+      "git_blob": "a3e0730ce1ec578af93de04f7464f434c64448b1",
+      "actual_read": [
+        "LF1-189; separately replayed complete body after an outer-truncated aggregate"
+      ],
+      "package_copy_identity": "Freshly measured exact match",
+      "used": "Historical scope only; does not discharge the newly examined H4Mon source hold.",
+      "new_complete_vote": false
+    },
+    {
+      "name": "RP",
+      "path": "../root-pair-posterior-budget.md",
+      "bytes": 15923,
+      "LF": 266,
+      "CR": 0,
+      "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+      "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "actual_read": [
+        "LF1-200"
+      ],
+      "used": "Bounded interface check of the marked complete-component law, normalized partitions, RP1--3 and initial Gram normalization.",
+      "not_claimed": "A complete new review of RP or a fresh full derivation of every NL/NW ancestor."
+    },
+    {
+      "name": "DE",
+      "path": "../deletion-energy-response.md",
+      "bytes": 28592,
+      "LF": 371,
+      "CR": 0,
+      "sha256": "099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070",
+      "git_blob": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+      "actual_read": [
+        "LF226-255"
+      ],
+      "used": "DE20 Gaussian positive-spectral convolution maximum and original finite-domain rate comparison only.",
+      "new_complete_vote": false
+    },
+    {
+      "name": "FD",
+      "path": "../finite-strength-deletion-energy.md",
+      "bytes": 16779,
+      "LF": 273,
+      "CR": 0,
+      "sha256": "edcbd10879e669e1113897d7c43952dd7c10571640b96983a50cfb8d168b2f6a",
+      "git_blob": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f",
+      "actual_read": [
+        "LF217-248"
+      ],
+      "used": "FD22--23 original all-real Gaussian calibration and true finite free-domain scope only.",
+      "new_complete_vote": false
+    }
+  ],
+  "external_source_hold": {
+    "source": "Camia, Jiang and Newman, Monotonicity of Ursell functions in the Ising model",
+    "version": "arXiv:2207.12247v2, 7 March 2023",
+    "url": "https://arxiv.org/html/2207.12247v2",
+    "proposed_inputs": "Theorem 1 equation (7), k=2 and k=3",
+    "status": "Both H4Mon and H6Mon remain explicit premises; no complete proof-chain PASS.",
+    "actual_prior_read_domain": "Complete returned HTML text L0-768, assembled in the separate source-audit phase. Figures were not visually inspected. No full recursive reading of all cited switching/repetition sources is claimed.",
+    "direct_read_refs": [
+      {
+        "ref": "turn178view0",
+        "lines": "L0-189"
+      },
+      {
+        "ref": "turn181view0",
+        "lines": "L131-291"
+      },
+      {
+        "ref": "turn182view0",
+        "lines": "L260-406; replayed alone after aggregate truncation"
+      },
+      {
+        "ref": "turn183view0",
+        "lines": "L410-411 and L415-594"
+      },
+      {
+        "ref": "turn184view0",
+        "lines": "L575-768"
+      },
+      {
+        "ref": "turn187view0",
+        "lines": "L391-465; fills the earlier L412-414 gap"
+      }
+    ],
+    "separate_audit": {
+      "main": "cjn-restricted-partition-audit.md",
+      "main_bytes": 13858,
+      "main_LF": 169,
+      "main_CR": 0,
+      "main_sha256": "f01d8fe16bc743795a1146d80a3390d5647b70511bae264b6c98cf3e8e79e9ec",
+      "main_git_blob": "0de76adb44b27f7f95ddbe524981ce87eb6f0a0a",
+      "source": "cjn-restricted-partition-audit-source.json",
+      "source_bytes": 14207,
+      "source_LF": 355,
+      "source_CR": 0,
+      "source_sha256": "e2e7ee743bd9bd7b669e73100c1d08e5a49266a17fa1094dc437b922649be9ce",
+      "source_git_blob": "249e916a613dab3a6538f996e4dfacd5c28fb965",
+      "identity_check": "Both frozen identities freshly remeasured during this review and unchanged.",
+      "role": "Authored by this reviewer; no self-issued independent vote.",
+      "scope": "Seven-vertex counterexample to the printed restricted auxiliary Proposition 2 equation (43); unrestricted signed sum in the same example is positive. No counterexample to Theorem 1 is claimed.",
+      "publication_and_failures": "Consulted-version, publisher-preview, PDF-domain and failed-retrieval details are recorded in the frozen audit source. This review does not expand their observed scope."
+    },
+    "repeated_and_zero_boundary": "All-repeated zero-coupling cumulants use the actual isolated-spin values. Deletion compares retained pins through coupling interpolation; deleted complement arguments are zero-extended. Distinct absent edges use finite analytic endpoint continuity; repeated pair cuts use the spin-square identity, not a self-loop derivative."
+  },
+  "manual_checks": [
+    "Complete physical source retained, including unobserved sites; fixed outside q,w,F during every coupling derivative.",
+    "Source-free-component factorization, rate-zero slots, nonempty active support and T0 positivity.",
+    "Af<=alpha f, covariance Schur norm, P(f), Q(f), Q(Af), and iterated P(A^m f) comparisons.",
+    "Different fixed matchings in the two copies give P-one-input Gram entrywise <=4 A^4; absolute vectors give operator bound 2 rho^2.",
+    "Balanced P bound through A tensor A gives 2 rho^2 without a Loewner assertion for P.",
+    "v, p and M bounds contain no covariance trace.",
+    "I6 eight-term split into four internal and four cross networks.",
+    "Sixth deletion sign under the two retained inputs, all surviving/deleted/repeated/zero-coupling cases.",
+    "Six derivatives of the original root identity give the 1+15+15 nonnegative eighth decomposition.",
+    "Distinct-pair cumulant differentiation and repeated-pair equality preserve all labelled occurrences.",
+    "Full eighth 2/10/20 cut; physical-source recut has no q for the physical source site.",
+    "Tf and TA each bounded by 1088 alpha^4 T0; all covariance and fourth-product contractions checked.",
+    "TP covariance group split 6/4; internal A^3 recut gives two P(A^3 f) and six A^4-slot terms.",
+    "TP fourth-product group split 2/12/6; p-square, balanced matrix-product square, and genuine Gram trace all checked.",
+    "TP<=272 alpha^4 T0; unsimplified coefficients and final 18496=136^2 checked by hand.",
+    "One-spin kappa8=-272 and equality in the norm ratio.",
+    "Original deterministic full source cube from physical eighth sign and linearity.",
+    "Original Pi0 normalization, g>=q_k^2, all 31 squared pieces, and joint Gram coefficients 60 and 240.",
+    "Fixed-real-R original Gaussian rates, genuine free boxes, complete source-tail convergence, fourth dominated convergence and eighth Fatou."
+  ],
+  "instruction_reads": [
+    {
+      "source": "https://github.com/ACACIA0047/ising-model/blob/36dd5e1/AGENTS.md",
+      "actual_scope": "Complete current-remote guide was read during this agent's source-audit task.",
+      "identity_note": "No new local byte identity for that fetched remote object is asserted here."
+    },
+    {
+      "source": "/workspace/scratch/98b049140eaa/ising-model/AGENTS.md",
+      "bytes": 998,
+      "LF": 31,
+      "CR": 0,
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+      "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "actual_scope": "Complete local guide read earlier in this assignment; freshly rehashed during sharp55 review and kept distinct from remote guide."
+    }
+  ],
+  "exclusions": [
+    "AGENTS2 body was not read.",
+    "SE historical source/freeze records were not read; exact main and old review byte matches do not confer whole-package clearance.",
+    "No fresh body-reading credit is claimed for EB, FW54, BU51 or their author-source dependencies in this review.",
+    "No new all-unit inventory, remote concurrency clearance or old-session backend termination certificate is supplied by this reviewer.",
+    "No full published CJN proof or exhaustive correction search is claimed beyond the separate audit's recorded observations.",
+    "No mixed-field or positive-time extension, all-order theorem, infinite current-law passage, or conformal-limit completion is certified."
+  ],
+  "failures_and_repairs": [
+    "No retrieval or write command failed during the sharp55 algebra-review phase.",
+    "The initial review readback exposed unescaped vertical bars in two flattening subscripts inside a Markdown table. They were changed to TeX mid before the complete final LF1-247 readback and bound identity above. No author manuscript was changed.",
+    "An earlier aggregate read of SE/CJN during the source-audit phase was outer-truncated; the missing bodies were separately replayed in full. The recorded complete read domains rely on those successful replays.",
+    "Earlier external-source DOI/publisher-URL failures, text-only PDF screenshot returns, limited PDF reads and version-observation limits remain in cjn-restricted-partition-audit-source.json; successful later reads do not erase them."
+  ],
+  "write_scope": {
+    "authorized_directory": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224",
+    "review_created_files": [
+      "review-eighth-cumulant-relative-energy.md",
+      "review-eighth-cumulant-relative-energy-source.json"
+    ],
+    "other_files_modified_in_review": false,
+    "frozen_audit_files_modified_in_review": false,
+    "git_objects_or_refs_written": false,
+    "mathematical_programs_or_tests_run": false,
+    "code_scope": "Text retrieval, UTF8 and line counts, SHA256/Git-blob identities, path-existence checks and JSON source metadata only. Python commands used uv run."
+  },
+  "final_source_identity": "To be supplied externally after complete readback and metadata checks; this source record contains no self-hash or future publication claim."
+}
+

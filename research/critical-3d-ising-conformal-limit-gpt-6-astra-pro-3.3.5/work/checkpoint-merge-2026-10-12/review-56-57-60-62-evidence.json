@@ -1,0 +1,886 @@
+{
+  "schema": "ising-3.3.5-checkpoint-merge-review-evidence-v1",
+  "reviewer": "/root/advance_matrix_marks",
+  "prepared_at_UTC": "2026-10-12 18:07:11 UTC",
+  "verdict": "PASS_WITH_EXPLICIT_SCOPE_AND_ATTRIBUTION",
+  "mathematical_blockers": 0,
+  "required_frozen_manuscript_changes": 0,
+  "new_independent_mathematical_votes": 0,
+  "historical_votes": "One existing complete nonauthor vote for each of 56,57,60,62 is retained; historical author zero-vote records unchanged. AM59 input check and bounded merge-note check add zero votes.",
+  "checkpoint_commit": "62990e040e160b802fbe00f9ccb04153aae9182e",
+  "current_main_metadata_commit": "75ca4d77c33feefd50261e66f6e2ef10d378ba1d",
+  "main_freshness": "The three comparison main bodies match this exact saved main tree. No later remote-main freshness or merge success is certified.",
+  "report": {
+    "path": "checkpoint_merge_20261012/reviews/review-56-57-60-62.md",
+    "bytes": 21972,
+    "LF": 258,
+    "CR": 0,
+    "finalLF": true,
+    "sha256": "3fa2421f5a90fc0d8cf337467d2ae74cb565b3a4afa2719c8d6f9785b2924611",
+    "git_blob": "86f2302f56186e7f726d08f95a6632fbd484500d",
+    "at_UTC": "2026-10-12 18:05:53 UTC",
+    "full_readback": {
+      "path": "checkpoint_merge_20261012/reviews/review-56-57-60-62.md",
+      "sha256": "3fa2421f5a90fc0d8cf337467d2ae74cb565b3a4afa2719c8d6f9785b2924611",
+      "read_lf_ranges": [
+        [
+          1,
+          258
+        ]
+      ],
+      "complete": true,
+      "output_truncated": false
+    }
+  },
+  "full_read_totals": {
+    "assigned_files": 20,
+    "assigned_LF": 5503,
+    "additional_files": 6,
+    "additional_LF": 1930,
+    "all_full_read_LF": 7433,
+    "extra_bounded_merge_note_LF": 24
+  },
+  "full_reads_columns": [
+    "path (branch-relative unless another root is explicit)",
+    "first_LF",
+    "last_LF",
+    "scope"
+  ],
+  "full_reads": [
+    ["work/restart-2026-10-11-2224/batch56-intake.json",1,420,"complete"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json",1,225,"complete"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity.md",1,222,"complete"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json",1,375,"complete"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",1,422,"complete"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json",1,155,"complete"],
+    ["work/restart-2026-10-12-0118/batch60-intake.json",1,128,"complete"],
+    ["work/restart-2026-10-12-0118/batch62-intake.json",1,135,"complete"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json",1,321,"complete"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete.md",1,446,"complete"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json",1,321,"complete"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced.md",1,319,"complete"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json",1,314,"complete"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete.md",1,172,"complete"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json",1,249,"complete"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced.md",1,177,"complete"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json",1,214,"complete"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction.md",1,252,"complete"],
+    ["work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json",1,188,"complete"],
+    ["work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction.md",1,448,"complete"],
+    ["work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",1,341,"complete input read, no new standalone review vote"],
+    ["work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",1,266,"complete input read, no new standalone review vote"],
+    ["ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-sixth-and-energy-curvature.md",1,348,"complete current-main/RP comparison read"],
+    ["ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-eighth-tensor.md",1,486,"complete current-main/RP comparison read"],
+    ["ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-source-eighth-passage.md",1,222,"complete current-main/RP comparison read"],
+    ["ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",1,267,"complete current-main/RP comparison read"]
+  ],
+  "truncation_disclosures": [
+    "Initial aggregate 56 review-source output was truncated and 56 intake output omitted. Each was then separately read in full; only the complete rereads support the ledger.",
+    "Initial-snapshot 1140 LF and tree-verification 16140 LF full cat attempts were truncated. Only parsed metadata and explicitly returned tree rows are adopted; no full body read is claimed.",
+    "An early administrative Python command had a syntax error and yielded no verification; the later successful metadata checks alone are credited.",
+    "Report's first text draft had escaped Markdown backticks; only this newly authored report was corrected before final whole readback. Two later wording clarifications limited AM59 dependency to 60/62 and named the local U exponent. No original file changed."
+  ],
+  "protected_inputs": {
+    "baseline_at_UTC": "2026-10-12 17:49:52 UTC",
+    "final_guard_at_UTC": "2026-10-12 18:07:11 UTC",
+    "branch_count": 117,
+    "branch_changed": [],
+    "original_snapshot_blob_matches": 117,
+    "missing": [],
+    "unexpected": [],
+    "extra_local_input_count": 5,
+    "extra_changed": [],
+    "report_matches_bound_identity": true,
+    "protected_file_columns": [
+      "branch-relative path",
+      "bytes",
+      "LF",
+      "sha256",
+      "git_blob"
+    ]
+  },
+  "protected_branch_files": [
+    ["work/recovery-2026-10-09-1443/README.md",11577,92,"935366e7360bb35f25736acbfaeb580cc61795720069a4d369795c7d1aa8bdf3","689de4028c25a30efa0191b9495335145da9e4da"],
+    ["work/recovery-2026-10-09-1443/continuation-source.json",17508,434,"14455a79acad9c065461000b680dfdfb7471eb1d244b90486d51c3fd81a7f287","37b03ccce1cf67e82af76d0ce4dd790fd8491248"],
+    ["work/recovery-2026-10-09-1443/drafts/batch38-phase1-review.recovery-draft.md",24577,151,"928c128b904dbb42c707925cb9f52664f19c61ebf60e96219ba962306e8e3984","715da58ac2eab577a55691f304e4fa57eeb5a4e8"],
+    ["work/recovery-2026-10-09-1443/drafts/batch38-phase1-review.source.recovery-draft.json",158571,4428,"cd6c98bb133671d781d2bdd4a5ff6c4fb0891035a841038aa23f750036e79738","ff47a4a803b186b67264658f770e406736505200"],
+    ["work/recovery-2026-10-09-1443/drafts/batch54-author-freeze-v3.json",13634,308,"6272b40a3f5e8036708ff41680058e0f73778a637e98765c47a49e6fb9b49522","e2eea5108704f3bb6e016457928f73733c3b5f41"],
+    ["work/recovery-2026-10-09-1443/drafts/batch54-fifth-energy-window.source.unfrozen.json",18284,270,"0815f52bfbd5e9540486ffdd651d87649d11b6d0447b7eaa24d56189ca4e7769","4d1deb946f89dbd7808d3cd30143acff7aa1b04c"],
+    ["work/recovery-2026-10-09-1443/drafts/batch54-fifth-energy-window.unfrozen.md",25514,463,"8525f22457e5d42b4534e8b2097c503ceb11d979a67c50b1e3c0dcba501ba7c6","b0a83c252c8c760f479dc67d22145a0852dfce70"],
+    ["work/recovery-2026-10-09-1443/drafts/history/batch54-v1-main.md",20914,380,"351861a993db6d6cd6d4a0bc04eb5b406179facdcc90d5e92b7c3d00d4c0fc49","b0ffc1c581e01cb000175bb3eb52dbe2270b0447"],
+    ["work/recovery-2026-10-09-1443/drafts/history/batch54-v1-source.json",12203,160,"0e326c5cf4d7c33c1ec90870d5860cf5da3602c03759e448b734bf6b2cd9a5c1","4b59b70f09687eaca2b9b69bc954fdcbeba593ee"],
+    ["work/recovery-2026-10-09-1443/drafts/history/batch54-v2-main.md",21456,384,"3cf243e08f52275abcd0f89621fefe08fe4c55c045efcd92b86d5ca76e62038c","bd9f1fcd84bb279615597dd505da6fc107afd181"],
+    ["work/recovery-2026-10-09-1443/drafts/history/batch54-v2-source.json",14854,229,"940accdc4c8e9aaf7323a105d0a63ec96c418bc9bf861f96f1e57dc57d506a08","f6ccf6904cdecbf852edbea379d62497c14732d4"],
+    ["work/recovery-2026-10-09-1443/exact/batch38-initial-concurrency-projection.json",11913,314,"e41c1b83287de9a6eae7edd7853b4edc3ff6caaa41c9b40963329b7d034aa418","ab5d583d210542be1c01a7f549d4a38fc7be7350"],
+    ["work/recovery-2026-10-09-1443/exact/batch38-initial-concurrency.json",201979,5046,"acfec23e067e5cb5d568728a6e27affe407b4dafea710f01f5f7eba65128d3ee","5d7f35a55e53995354aadf11377b21a96eacb2ca"],
+    ["work/recovery-2026-10-09-1443/exact/batch38-navigation-hunks.json",10303,99,"8562089f824ee6d9c87271b6d6ac73e35483a0c80151d3afa0ec9472ff185efd","844a6730876773616ef3b96a77530e6d7d62f88a"],
+    ["work/recovery-2026-10-09-1443/exact/batch38-report-author-freeze.json",26507,605,"6887514c4cb5db569b6ac921293c8b96b64abb3114c7ae70f8980b10efca0957","4431465fd9a7fb0220a6b0ee6a8c38e600cbcd4f"],
+    ["work/recovery-2026-10-09-1443/exact/batch38-report-draft.md",16757,261,"13a316d64f07bf8411837dc3a5cbb10fd195a24df95d42032ec9727ccaa922a8","f7e86ce6f10b861935c3ed23f1817704787b762f"],
+    ["work/recovery-2026-10-09-1443/exact/batch50-root-review-intake.json",7772,148,"baafe016b7f849e71eed5c4d1e04aaa0bb8ff6703e2f2b97ba63518a6a48258e","da95c9789cd742d99d0ceb4c0b041f20d5440751"],
+    ["work/recovery-2026-10-09-1443/exact/batch51-binary-gaussian-relative-remainder.source.json",17603,371,"7e9f9f651f7615b6bbe16516d1f9c10ec8ed8da5f588ba8877bc1384a6b516ac","cdf4881e9ec668095f89e77ccf0a49ecd476964f"],
+    ["work/recovery-2026-10-09-1443/exact/batch51-root-review-intake.json",9045,186,"11fc3ed3d95ff84f0b7ff30ea9f0512420f8300cbd3448c856388c283251084a","e21934f7779b5c78d718c97c182941e5f1ae9f9c"],
+    ["work/recovery-2026-10-09-1443/exact/batch52-independent-review-source.json",28473,284,"388627a003860d283cb30a00c0dd150d176253f2a8d8d4a6bc6e6d1b91e4dba2","9c7b5896672df039a2d1f80365f0354acdd8e5f4"],
+    ["work/recovery-2026-10-09-1443/exact/batch52-independent-review.md",17376,176,"690cd5835ddc8835a5b9de8c5cab1e15a1a752d1f09d07e251661150525e5f11","26924cbd704bf992224a363d5bd2535c794bb5e8"],
+    ["work/recovery-2026-10-09-1443/exact/batch52-root-review-intake.json",10050,225,"c0f41677b869db65d1f230f382938e6f318b2bda899519676e7f5df5db49251a","466a31e4fdf53f08065e98e97f9b48bbcc80389a"],
+    ["work/recovery-2026-10-09-1443/exact/batch52-triple-cumulant-flow-payment.checkpoint.md",10631,155,"1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b","a7db06b5e7eedfb20d94a9646af4b50f5e35cef8"],
+    ["work/recovery-2026-10-09-1443/exact/batch52-triple-cumulant-flow-payment.freeze.json",9486,202,"7599ad22f44a9062d35abd92fbc0fa8ee1deaed7fab077b8e5519d6546b2c936","f726dd441e0544cd4e3c0c084671790efaab4dac"],
+    ["work/recovery-2026-10-09-1443/exact/batch52-triple-cumulant-flow-payment.source.json",15323,266,"651b8f72fa734e333e89a39a3ecb550411553b1f9bb085da1fff71aaa1daad80","ad4de62ac1cffe4d7a7829dd74683f5a6e53f4ef"],
+    ["work/recovery-2026-10-09-1443/exact/batch53-fourth-frame-source-envelope.checkpoint.md",16047,255,"c192d2f6d916f5d1ad586643409074ff970e7dd40d24547d2d544f54c0a7ecd7","f64bf9326f5f47a91ac07c22cb0d79fd2008fd48"],
+    ["work/recovery-2026-10-09-1443/exact/batch53-fourth-frame-source-envelope.freeze.json",13033,259,"600c5f51f100c48ae169c4239f2bb74bfd07b9f2b8240b50d2fa155cfeb07ab8","bea8e0d6df743ccccb6c285fc5743ea0c26ba3ee"],
+    ["work/recovery-2026-10-09-1443/exact/batch53-fourth-frame-source-envelope.source.json",20328,324,"3dffa096ed7b114900eaaa3f80f9e990b222d53d75b82c8a5c89928e1c6c332c","ca934a5e5261994265b82399cf0b7743a7054ff0"],
+    ["work/recovery-2026-10-09-1443/intakes/batch53-root-review-intake.json",11040,295,"94551990e8aa5f43deb4c943ac3c9ca745923d5299be5898dbbd877b8a2a6e53","32558803322278afc50905d0adc969527561a309"],
+    ["work/recovery-2026-10-09-1443/intakes/batch54-root-review-intake.json",11631,367,"2eed96f7cb3e3a4fdc554250f45607155e864f9a399e31e7217d2a4136641929","c304ae2cfbae9bca939a1522e8591b84bac71ead"],
+    ["work/recovery-2026-10-09-1443/notes/eighth-cumulant-boundary.author-note.md",19950,330,"c98b794c99b9c81ff87f5bd1bb859b9eceb229389d4254dcb6d4c1eb9241b44a","1ae8645db2dbc0787e4649902bcdb1ed2304dfc3"],
+    ["work/recovery-2026-10-09-1443/read-only-remote-snapshot.json",201994,4998,"3854451eb7d00b170c2eda5db5d2d89cac6e15ba47d27c88c7cb8b0829855de8","5c2d880670b1441befa88de4d4174ad4dc1ee771"],
+    ["work/recovery-2026-10-09-1443/receipts/04502b2-primary-checkpoint-readback.json",22222,570,"28fe3b4700d862baf3830d4e6083ca67cd76c4ca69bf923db9f3b8150569770d","99124186e3e71da03f129ecd41750ba4ff915a37"],
+    ["work/recovery-2026-10-09-1443/reconstructed/batch37-publication-manifest.parsed-snapshot.json",114034,4240,"ba18a8871adaa3a41620e5b4e3ebd03d733cef38d7fa8040cdeb38dcf33589d9","079c7c33066f752409ee22ae4511c91eed793443"],
+    ["work/recovery-2026-10-09-1443/recovery-source.json",33017,779,"63a269cf8b21e4465ea5e7515a2081da16b844bade33ce618eed05c56b68f53e","9fb945b209f788f205c1ec2950cd1b1c67f7b8d2"],
+    ["work/recovery-2026-10-09-1443/reviews/batch53-independent-review-source.json",41024,854,"f37e60e64a7539c573bd7d8fd62b80e1ddf6922cc32458c267c18fdb50ee2d33","56f7415f137a8e573021eeed129bf78118eddb19"],
+    ["work/recovery-2026-10-09-1443/reviews/batch53-independent-review.md",19498,212,"cfd69edad95c371788ffc7f334d53536814ce9de1c6245b73b459105ee0a00c2","7c87cefbc527707c21d040cd470694ab23ca09bd"],
+    ["work/recovery-2026-10-09-1443/reviews/batch54-independent-review-source.json",47980,1278,"c743084ab3bac3de5d0e60c989cbab5bea371f454a16e7791c9c8e1a399a336c","d2abbd1c2ab448aeeee811c8545c3c8626b79eb9"],
+    ["work/recovery-2026-10-09-1443/reviews/batch54-independent-review.md",19405,250,"11f3396869e7b60babb736d282fd8bb45a84aa67c8e9dd469ac305854c6f0253","cc9c8843b5df71b2649dc8c05d398bdc4494ae47"],
+    ["work/restart-2026-10-11-2224/README.md",9660,91,"8dfde09a5207e73cce326ff8973b3ba42070d1c19d2f2947a5b2ef224c859aca","3a7d4cdb488db5f44530d68abd551e93f8fdad41"],
+    ["work/restart-2026-10-11-2224/batch55-intake.json",33588,722,"8756c88cb061fb5799a7eb1627eb0ab16e92a08c6c512e9328d92b5601f548dd","17572d5dbdf1fdce1fd80e6b9c1f53bfce0676e9"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json",17968,420,"7988dac222896b689dc435dd044694b4d8ef41c86d76f346e26a3cd7ac516324","5ce9a7afecd27a1907c9e180c5d97be39c58d05d"],
+    ["work/restart-2026-10-11-2224/cjn-contraction-reachability-audit-source.json",8999,153,"6992591d3574f0871718f0202b2fe61c366962c7cbb4731c99811aaa7b6614e8","afaa256509a7b521ed25cd99dc8044e51cfddc33"],
+    ["work/restart-2026-10-11-2224/cjn-contraction-reachability-audit.md",24950,280,"b1e9647f1418fddaa5bef5d92a477d1b45645a41ae5a455b4394f41110d2090d","d39dfe6bd0199309fcd6bbaa21f8806b12ec2297"],
+    ["work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",14207,355,"e2e7ee743bd9bd7b669e73100c1d08e5a49266a17fa1094dc437b922649be9ce","249e916a613dab3a6538f996e4dfacd5c28fb965"],
+    ["work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",13858,169,"f01d8fe16bc743795a1146d80a3390d5647b70511bae264b6c98cf3e8e79e9ec","0de76adb44b27f7f95ddbe524981ce87eb6f0a0a"],
+    ["work/restart-2026-10-11-2224/eighth-cumulant-relative-energy-source.json",12539,162,"cbab608d15cbbab81999f48abb24cf7d4ba85e642f98de1d14ee1701576b7942","c1cbeb92d283e94f1c3c0361a65420896174099f"],
+    ["work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",31109,480,"86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa","d0e502a747927894998b090389293c6e9e37f492"],
+    ["work/restart-2026-10-11-2224/exact/batch50-independent-review-source.json",28643,683,"a563f5103d1170e039a25fac7634d1806aedee0a960f33f06b968923c062bd2f","e0c83299e02ebd290df6a160cd57d57c091f49f3"],
+    ["work/restart-2026-10-11-2224/exact/batch50-independent-review.md",16903,189,"f0218b26fdc281ce510419ecf83c23d3782210082ec8eb932bf9aca2c8181c10","a3e0730ce1ec578af93de04f7464f434c64448b1"],
+    ["work/restart-2026-10-11-2224/exact/batch50-sixth-cumulant-relative-energy.checkpoint.md",27784,421,"12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2","cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a"],
+    ["work/restart-2026-10-11-2224/exact/batch50-sixth-cumulant-relative-energy.freeze.json",11444,226,"f0f533583137ce497e9541ca0778a25ef9c2461b43457b0093a91a0981d6be43","e29e8e502d56f7ee0fe95c8faba9b45fc094ce40"],
+    ["work/restart-2026-10-11-2224/exact/batch50-sixth-cumulant-relative-energy.source.json",15480,252,"dfe08b0d4f55a51482e8a9899239dae4344f94c5f7203da6a28f81fa34892900","94111c25506426d9d001ab10d4b33d57047b7345"],
+    ["work/restart-2026-10-11-2224/exact/batch51-binary-gaussian-relative-remainder.checkpoint.md",23688,374,"412b0802dafd964544bb78e77651bd0071c09852393661bf8dd5188525c96f12","5de9d366c29d116e1214f97dec0259e471948654"],
+    ["work/restart-2026-10-11-2224/exact/batch51-binary-gaussian-relative-remainder.freeze.json",14116,290,"b065ccb47704ca9910e3830bedd3bda2a0cb260d455738ba2891950d1b216223","94076bd97af654a366bae26250228178af2a7b95"],
+    ["work/restart-2026-10-11-2224/publication-through-batch56.json",15587,367,"ddfe062c28d5159dc1ea6b348aede4e63394080784f520cfa7537f02408c6e37","41b382d5b9c43637fa8ee6bb33dc795aa0903fdf"],
+    ["work/restart-2026-10-11-2224/remote-main-unit-review-source.json",38749,931,"f932747b93d2a76fa3aa80adb4a450659dc17ebbec7c7537740663a44a94e524","915d11767fcd1dfc4404c6d35e12b5641874735c"],
+    ["work/restart-2026-10-11-2224/remote-main-unit-review.md",44227,486,"fee48fba520f8657ad65f184f3be168dc8e1e1d5423834d749a43d94cdfb7f7f","72d2c6f29eb5cd1f4dccbe05cf59e8b27b40dc8a"],
+    ["work/restart-2026-10-11-2224/restart-audit.json",12115,248,"3ecbf0db062e1b054099723a650cd2b04e73ab522bea8c0d335e6795b3253886","aba0a5c54c98dcf201d2f06c23a8040cd23dcdfd"],
+    ["work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit-source.json",13971,270,"b08e14530f1ec4feb1dfc408ea3e1aca3906d956736d352ae5f3d733af67897c","43b900382bd7bbc4e4ac90f3e9c615f5deeb2941"],
+    ["work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit.md",15497,128,"8742def658bca3ef3828ae9c394951a61d76bbce2bdca8876faee4b65de5eaec","7eb176071db177c0bbbf4be358abf90983fbc3c5"],
+    ["work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit-source.json",13310,340,"4c3123f6f233e2acbea9360acae53f1e429e70dc9671bd90edd9a8d62052b7a2","81475d7683eaaabe3cc86e0f958c2ac24b577103"],
+    ["work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit.md",11017,92,"159a4cbf3a36342b7fef90c07a30c6a76a2270197d020338b6e3e3d229103891","3f207b4dd801d223f873b5c48fd5fa7d29ded582"],
+    ["work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy-source.json",13951,277,"04f17c26ff5a5ef7f169a6c3b1954687324cede0d5fdbc1d659f2cd2454a39a4","8f80ce455fee1e953447b5498cde3cc6a9b5c763"],
+    ["work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy.md",19843,247,"70940d632e70ef5428d80fc03e6ee7bd3ba0c07fc9da9827d97abee69cda4443","8ea99a40dbf3a9e32f4f02e7869f1e4f349b23ff"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json",14653,225,"70babdccc735fd89487f72ab8312b1934faad4e72e8da350b6e7d59dff29edf6","4abfc991301e203395db4fb30aa67cdd613d3950"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity.md",16158,222,"01b546ebc4a1543c3eb8fddbbb532d53154813e4310354f0080bc6c395c4b3cc","da05aa892f14610796752e6bf82db67fa7c3b9ed"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json",19477,375,"b70e2e7ab24cea9ad5ba136f4f126c243812300235781cfc74fa25b4ac10e683","60bb21bf1ee3155b4199ca194b0c9b242f550975"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",24504,422,"7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3","208848542d834d7a97873ffe0efe968f849f4a74"],
+    ["work/restart-2026-10-12-0118/README.md",16261,223,"8966b203e1995cf0b8a2310e3d8bffe93769f52c54422b85fba282aa39d08017","950b4a33702a4f1141ef69375af9aced644ab6b0"],
+    ["work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",14209,266,"a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183","1e0763bcc81f4e29c03809c81d4e392d62941efd"],
+    ["work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",23307,341,"67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e","46c8717eda97e0b68b39a30870c454fee9cbeb36"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json",9450,155,"538895875d9ff73e9c2a4fcefdd101dc39cb692893f5fc87b65bd0eefc42d4f7","89d2b2ee27326b2fda81bbe6db1b75470c877067"],
+    ["work/restart-2026-10-12-0118/batch58-intake.json",8330,123,"ca2566e1d525228b5a33cf51f5fa7ddfff95e48ccba2cec8eef28af1bf0c8174","d026be7188f7c30b141dcebbfc14ee91858433e8"],
+    ["work/restart-2026-10-12-0118/batch59-intake.json",11953,158,"02ce0457e9f72966e3587c9c3f5c1831a09141c13f17f479d0e0f2370760126c","22fafc07e360dbcef493ad87e4fffbb198c94de9"],
+    ["work/restart-2026-10-12-0118/batch60-intake.json",7970,128,"03d88c01e66d71b3ee4a11e97c6af5e637ffcd59a5f24311c74f0b8c470026db","502d5a49f21600185a2d72e9ac7a5ab6df15b0ef"],
+    ["work/restart-2026-10-12-0118/batch61-intake.json",9783,124,"b2b22e977012a9fe06bd6cd3bebec748c2d77f02ac550636d8cbac9ffd42304a","0f0fa8c83320e13f1923a2ac9bf9321f5ee62d52"],
+    ["work/restart-2026-10-12-0118/batch62-intake.json",7632,135,"d00a893ba69f706b6d86126bcf8bca0cf7bb3788e331de98ffa37fb7723dcbfe","ad7f8c3acabeae6d2b55f1c6fe005792044d7a2e"],
+    ["work/restart-2026-10-12-0118/batch63-intake.json",7645,135,"813f68bb003ad32924c328db20231c93b6d55ac238fe8ad3174d6a8c08a16369","1835c06f01b9e8127bb72a69133caaa618490437"],
+    ["work/restart-2026-10-12-0118/batch64-intake.json",8753,145,"a26d43e07ea8d1fd0dc021eed70304adcbf5d6a3aabb59fcd8b6c9d72c499511","9971aae5dd59da3bcf9844877f5ba819891ccf4c"],
+    ["work/restart-2026-10-12-0118/eighth-energy-premise-adoption.md",9495,154,"b705a8e340f547fdf759cb353aad91052e4256fe08f5acab770777fd76d21d3f","1bcd5b2b5638b63f5296d914db69f34faf9a1b39"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json",18352,321,"f4b0e6192a1a5e90ee781cbaa68b7fbb13611b31f1188bebcd56fce5664ba00e","4b904f8c9b91adc297a793929f8225f061667a5f"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete.md",28007,446,"4a1a91b113bfbdbe98fdad5040c527d85f6f6614219eedd081699719580a2dc6","081d3a4dff08ca2799a9763b1afcd66c5f98223d"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json",16969,321,"e39c1835bdac7b2629774c64f289d8749615217a4ff0ccbbf1e0f32fa5b751e4","461aceccb1f7aaa09c683234315a2af9c20ea6fb"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced.md",24954,319,"c558049cebd425e5fb2627214c4b2fbb1a76be5b362f3f8c35200754fa5ec388","cf86198e305cf4113a65aab5afa7b3bf44a43226"],
+    ["work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary-source.json",11055,188,"b332f34db4253caf7a31e18b03ae453afd9da13ce756e24a31674b1638733fe9","e35d0d9f0d1db4a6622192d9c6308926a3cb9a8e"],
+    ["work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary.md",26714,437,"136fbcb5ce09bab0b42296bf0416d0f064cf4bf3face8058cac69ea85d74fc86","5428bfe495f9e05bf663654bfd8f2c0efc33c55f"],
+    ["work/restart-2026-10-12-0118/publication-readback-batches57-61.json",36393,696,"8962165a9daf398f269ba6c93f75a6518bb3faef7046c6fe982678be70c53d17","f26685939f160375b2ce878d5100d4b1bb071929"],
+    ["work/restart-2026-10-12-0118/read-only-preflight.json",18237,511,"c7c36ad9251e3db589307860e3073e4e5a8d5cbd04ac41c4155772368505bbe2","629ebd2ee9382fd73dd33ee51af410220e020785"],
+    ["work/restart-2026-10-12-0118/relative-sixth-flow-source.json",17104,308,"523d40b173606cdfca60cbd6477bab519f6a3a65320f681a565c335f11ec58d1","2ce0b8c646c91d2486eb72b12eb6b9ecd211d1e6"],
+    ["work/restart-2026-10-12-0118/relative-sixth-flow.md",31833,557,"08ba85963c12c0bcf07974a28bbf650505e23aaa1d2b35c7e076c24acbce60ff","b045304a1872f17a0fdf30e9b1d95fa0909b80e4"],
+    ["work/restart-2026-10-12-0118/remote-main-delta-source.json",32716,812,"8d283307cba3ca16effd6ae282a5dcea1efdb73cacbdf3c51c8cb332e3a94cf6","8d76bf9c90d71e0e59e726448361e22c4b3c2904"],
+    ["work/restart-2026-10-12-0118/remote-main-delta.md",26570,263,"5c1e16b507509f1534b7e60fc2df673a6cee54d8dcc61f34bb50e20a41d918de","3863ad6bd97872bdd4446a499760fe2021c7b176"],
+    ["work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second-source.json",13674,252,"eedd3fa0d27dffa0b02c15aec6ae97b9a508183a52e67fedb9d687030d48964a","db83c1f40d355df4dfbd50fb07165b0cdfacc7cc"],
+    ["work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second.md",21074,200,"62f91ff5a54635dde07ab6442614fd0a01f1d9038dc054b011f2a00fdd5b190f","c3226d697123b448782c429ec612cb25ec91e650"],
+    ["work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-source.json",12168,263,"6c3b0245464466c186ae55fe4db5d2755ecd57d71abd362178fd016a62eef551","23880a9da57969d3ad1910fbab45ac812643df36"],
+    ["work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity.md",16696,158,"a853f711633973792b442e471c4f7169981d2e00aa67e13efdbc6536e463a7fb","59fd8cd1be681e6952b6a29482f25beafc605b04"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json",18489,314,"0a3eb9b163e0c05c4663c31a36512aa17f40a8e96ac028bb8c85836f414c4a48","6539e1fda2398868ba25ef9d589fba5a5ca7b73d"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete.md",17683,172,"32ace58101a8532e9d7406a2b1cf6b505562465ca585c97c80a09ebf1f7b07ca","c061af0a74f6feeedb17aef23f4d32544fe03c0a"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json",14067,249,"6df23715c9f076306affa8da22b23996e71a30622f04a197e5eef3e1e0319b24","83e8ded7c082b687f2a066da994f73d230679bb3"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced.md",20341,177,"9f437f56331c5021d37687e3589c07c94ffd5153179e9969e127a58017847672","4d619bdf62f2d8bed99c2595c8930d412f614c3b"],
+    ["work/restart-2026-10-12-0118/review-hermite-residual-vacuum-boundary-source.json",16960,363,"e671daf62bdbe25e5ec27634e48b49019577c7af77e1a527b17413eeae047e39","fe2adb333792760ee24a33e0faf67501e1eb8302"],
+    ["work/restart-2026-10-12-0118/review-hermite-residual-vacuum-boundary.md",18579,196,"80655f469859cfec9a8ab48a3181d2d2c24ff69539bf3078c265610c378eb5f8","e4d281d20a87209a7d16faebe119fa501657a62d"],
+    ["work/restart-2026-10-12-0118/review-relative-sixth-flow-source.json",13633,229,"ad7713768fefcd0528fca8199410aa1e8b92af2c16f0fdf1fe06cc99a4779281","e4fcee7bf690073feba0f316932aabff09c8e47a"],
+    ["work/restart-2026-10-12-0118/review-relative-sixth-flow.md",21708,162,"929aafc2337655ab8466c7a4a950f64bfb4d3c780bac842873dfbb469b6a4e9d","07f434ab911425ae64d86945c70188036093eb2c"],
+    ["work/restart-2026-10-12-0118/review-root-mass-traced-eighth-budget-source.json",18741,402,"71b86f7a53b309ad957653a37c337558bd140391c1f9c9b86e838ca1c6845cf2","c5a2d72a43a52714a6c1d8f1305000562f20d389"],
+    ["work/restart-2026-10-12-0118/review-root-mass-traced-eighth-budget.md",21981,292,"182c4dc1632db36c464d7833a233b242afe1d43000c052198473ace8d918854a","8b721a22cb7dffa8c03ce7b23a961be9d1925eac"],
+    ["work/restart-2026-10-12-0118/review-signed-field-shortcut-boundaries-source.json",15706,283,"059badb82f519d38d045bc1107d9e3adbd0f06b2d78dc814a4a9e1113b492a34","eba5f59c56e4115f130896064da3e6bbb4a54538"],
+    ["work/restart-2026-10-12-0118/review-signed-field-shortcut-boundaries.md",23731,336,"60eaa4238f723033df0b39eec89c57c536ee87435380f62d93079d81dd905681","4f3357405a1290382e9479f43f502d9c97920bf0"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json",11602,214,"4852ef1802b3fbe7bd1041401afe5234e8a33ae433c414aff9a8e3af985bd595","cb994afc49a2964737a153c37b3c9df553fc390b"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction.md",20360,252,"d60ecb44966f5cd935f9642b34ba623813c61e322b8f5b6c97cb857678540201","edfe06657452e0541eca4ebbc9c8153999c35326"],
+    ["work/restart-2026-10-12-0118/root-mass-traced-eighth-budget-source.json",18127,243,"12c81fabf408c7d557b9e4ec26941bcaaf3cebe03a86230cf14e0c4fde81eb1f","3a7773cb5984da27dc7493aac98c1898b40c28d2"],
+    ["work/restart-2026-10-12-0118/root-mass-traced-eighth-budget.md",28884,454,"3fec516cb21e110d8902ce7b4ffd8d54834e4294464895f3f04f04d50c7402d7","dd81b22fe416d8b980d33482376a838f0d1f71ee"],
+    ["work/restart-2026-10-12-0118/signed-field-shortcut-boundaries-source.json",16047,257,"09e02827ea66ef7012a01f805f7c1d36a5115e44b29fddffbd9ce5f48e161ff1","0348ff62c4b3b36dc0558392a8295f610c238e86"],
+    ["work/restart-2026-10-12-0118/signed-field-shortcut-boundaries.md",22506,386,"bbd3b497b60c29651080c1ea4b15bb38bd76ef989ccfb6de0fc4af283570afe9","2fb6acd84a0b4c66cf6380b8affef25719691b88"],
+    ["work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json",12531,188,"58ce40d9c27e970e177978c737ba86a93e1dfa2e31112e773647993d915a7244","3290850b7031e3b3e7a703c127e286df3a6ed0a8"],
+    ["work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction.md",31206,448,"21bc975d820eb57717717a0c2bb25476cfcdba8f3e9fdfe162744ef5c3e843f8","f55a96ff7ff323d90ab1ebf85ed65bc23d9d83e6"]
+  ],
+  "comparison_inputs": [
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-sixth-and-energy-curvature.md",
+      "bytes": 14434,
+      "LF": 348,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "20c5131eaf411649f2493b7d18cba01866eadbe2361fac8391fa58f6844c7f08",
+      "git_blob": "9723df8ef9c29c3045dd9116aa576f0a7bccaaa0",
+      "snapshot_main_entry": {
+        "path": "work/zero-field-sixth-and-energy-curvature.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9723df8ef9c29c3045dd9116aa576f0a7bccaaa0",
+        "size": 14434
+      },
+      "snapshot_match": true,
+      "canonical_without_one_terminal_LF": null
+    },
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-eighth-tensor.md",
+      "bytes": 21914,
+      "LF": 486,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "4c0c774435c52fea4ba395f43b58e69c9639867e08aeb82aff9c6a5dd547ad79",
+      "git_blob": "dc1eb4acf6a9715b2d8f721e7e39cac27e3e42ab",
+      "snapshot_main_entry": {
+        "path": "work/zero-field-eighth-tensor.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dc1eb4acf6a9715b2d8f721e7e39cac27e3e42ab",
+        "size": 21914
+      },
+      "snapshot_match": true,
+      "canonical_without_one_terminal_LF": null
+    },
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-source-eighth-passage.md",
+      "bytes": 13727,
+      "LF": 222,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "ea04d284ae453370a3e15fd7897e7ee189dece3d5e9e33bb885a336c92830bb2",
+      "git_blob": "e18b212299921eb4aeaa0a5810c2087174039c1c",
+      "snapshot_main_entry": {
+        "path": "work/complete-source-eighth-passage.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e18b212299921eb4aeaa0a5810c2087174039c1c",
+        "size": 13727
+      },
+      "snapshot_match": true,
+      "canonical_without_one_terminal_LF": null
+    },
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "bytes": 15924,
+      "LF": 267,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522",
+      "git_blob": "27a05bdaafafd6ee72c9e401e6d8c465f30edc1a",
+      "snapshot_main_entry": {
+        "path": "work/root-pair-posterior-budget.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "016dbf0d0bddadbda6910aa0f24852657732f497",
+        "size": 15923
+      },
+      "snapshot_match": false,
+      "canonical_without_one_terminal_LF": {
+        "bytes": 15923,
+        "LF": 266,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497"
+      }
+    },
+    {
+      "path": "readonly_unit_sources/native-witness-response.md",
+      "bytes": 21437,
+      "LF": 388,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3",
+      "git_blob": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+      "read_scope": "identity only, no body read in this audit"
+    }
+  ],
+  "identity_manifest_sources": {
+    "initial_snapshot": {
+      "bytes": 58114,
+      "LF": 1140,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "4e03f09b57ef1a92c88cea1c63ce2b69d1709e0d24db9d414535360da9376ba8",
+      "git_blob": "d69c88cfc5f7883ab424cdd752cb05f910c6d6fc"
+    },
+    "tree_verification": {
+      "bytes": 508328,
+      "LF": 16140,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "7cec3241412268a44ec29e16400b8c471457a28af21988eab0f6deaa3468372c",
+      "git_blob": "6cb6e0c3d01baccb248dcff7dadec19e44c3095b"
+    },
+    "scope": "These files were parsed for fixed snapshot and tree identities, not fully read as prose. Every branch file was independently hashed from its actual bytes and checked against initial-snapshot changed_files[].sha."
+  },
+  "binding_audit": {
+    "package_JSON_files": 12,
+    "recognized_identity_records": 108,
+    "classified_counts": {
+      "LOCAL_BYTES_MATCH": 98,
+      "EXPECTED_OLD_NAVIGATION": 1,
+      "CANONICAL_PLUS_ONE_LF_CACHE": 2,
+      "FIXED_TREE_ONLY": 5,
+      "HISTORICAL_GUIDE_UNAVAILABLE": 2
+    },
+    "counts_by_source": {
+      "work/restart-2026-10-11-2224/batch56-intake.json": {
+        "LOCAL_BYTES_MATCH": 22,
+        "EXPECTED_OLD_NAVIGATION": 1
+      },
+      "work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json": {
+        "LOCAL_BYTES_MATCH": 5,
+        "CANONICAL_PLUS_ONE_LF_CACHE": 1,
+        "FIXED_TREE_ONLY": 3
+      },
+      "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json": {
+        "LOCAL_BYTES_MATCH": 9,
+        "CANONICAL_PLUS_ONE_LF_CACHE": 1,
+        "FIXED_TREE_ONLY": 2,
+        "HISTORICAL_GUIDE_UNAVAILABLE": 1
+      },
+      "work/restart-2026-10-12-0118/batch57-intake.json": {
+        "LOCAL_BYTES_MATCH": 9
+      },
+      "work/restart-2026-10-12-0118/batch60-intake.json": {
+        "LOCAL_BYTES_MATCH": 4
+      },
+      "work/restart-2026-10-12-0118/batch62-intake.json": {
+        "LOCAL_BYTES_MATCH": 4
+      },
+      "work/restart-2026-10-12-0118/eighth-frames-complete-source.json": {
+        "LOCAL_BYTES_MATCH": 9
+      },
+      "work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json": {
+        "LOCAL_BYTES_MATCH": 8
+      },
+      "work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json": {
+        "LOCAL_BYTES_MATCH": 12
+      },
+      "work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json": {
+        "LOCAL_BYTES_MATCH": 8
+      },
+      "work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json": {
+        "LOCAL_BYTES_MATCH": 5,
+        "HISTORICAL_GUIDE_UNAVAILABLE": 1
+      },
+      "work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json": {
+        "LOCAL_BYTES_MATCH": 3
+      }
+    },
+    "all_target_package_freezes_match": true,
+    "parsing_scope": "Recursive objects with SHA256 or Git blob, including nested identity objects whose paths are inherited from their containing record. Metadata verification is separate from actual body reading.",
+    "canonical_cache_policy": "RP cache ends in one extra LF. Strip exactly one terminal LF in memory for comparison only; full canonical bytes, LF, SHA256 and Git blob match. No cache mutation.",
+    "historical_ancestor_scope": "NL/DE/FD entries have matching fixed base/checkpoint/main blob and size, but their bodies were not freshly obtained. NW exact readonly cache is available and identity checked only.",
+    "historical_navigation_scope": "One expected batch55 README version is stored as history in batch56 intake; it is not compared as though it were that intake's newly bound current navigation.",
+    "historical_guide_scope": "Two old guide records belong to the previous workspace; guide contents are not proof premises or new body reads."
+  },
+  "binding_records_columns": [
+    "source (branch-relative)",
+    "JSON location",
+    "final classification"
+  ],
+  "binding_records": [
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.frozen_packages[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.frozen_packages[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.frozen_packages[2]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.frozen_packages[3]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.FW13_input_replacement.full_reads[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.FW13_input_replacement.full_reads[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[2]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[3]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[4]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[5]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[6]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[7]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[8]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[9]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[10]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[11]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[12]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[13]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[14]","EXPECTED_OLD_NAVIGATION"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.previous_batch_actual_verification.files[15]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/batch56-intake.json","$.navigation","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.reviewed_pair[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.reviewed_pair[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.review_main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.local_sources[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.local_sources[1]","CANONICAL_PLUS_ONE_LF_CACHE"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.local_sources[2]","FIXED_TREE_ONLY"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.local_sources[3]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.local_sources[4]","FIXED_TREE_ONLY"],
+    ["work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json","$.local_sources[5]","FIXED_TREE_ONLY"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.artifact.identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.local_direct_inputs[0].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.local_direct_inputs[1].identity","CANONICAL_PLUS_ONE_LF_CACHE"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.local_direct_inputs[2].identity","FIXED_TREE_ONLY"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.local_direct_inputs[3].identity","FIXED_TREE_ONLY"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.held_external_chain_context.audit_main_identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.held_external_chain_context.audit_source_identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.unchanged_prior_files[0].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.unchanged_prior_files[1].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.unchanged_prior_files[2].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.unchanged_prior_files[3].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.unchanged_prior_files[4].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json","$.instructions_and_write_scope.local_guide_identity","HISTORICAL_GUIDE_UNAVAILABLE"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.frozen_artifacts[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.frozen_artifacts[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.frozen_artifacts[2]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.frozen_artifacts[3]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.frozen_artifacts[4]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.frozen_artifacts[5]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.frozen_artifacts[6]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.dependency_intake.inputs[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch57-intake.json","$.dependency_intake.inputs[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch60-intake.json","$.frozen_artifacts[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch60-intake.json","$.frozen_artifacts[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch60-intake.json","$.frozen_artifacts[2]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch60-intake.json","$.frozen_artifacts[3]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch62-intake.json","$.frozen_artifacts[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch62-intake.json","$.frozen_artifacts[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch62-intake.json","$.frozen_artifacts[2]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/batch62-intake.json","$.frozen_artifacts[3]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.artifact","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.mathematical_inputs[0].main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.mathematical_inputs[0].author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.mathematical_inputs[1].main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.mathematical_inputs[1].author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.mathematical_inputs[2].main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.mathematical_inputs[2].author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.boundary_only_source.main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-complete-source.json","$.boundary_only_source.author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json","$.manuscript","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json","$.direct_inputs[0].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json","$.direct_inputs[1].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json","$.direct_inputs[2].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json","$.direct_inputs[3].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json","$.direct_inputs[4].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json","$.preceding_review_identity_and_role[0].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json","$.preceding_review_identity_and_role[1].identity","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.review_main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.reviewed_author_pair.main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.reviewed_author_pair.author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.dependency_bindings_and_read_domains[0].main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.dependency_bindings_and_read_domains[0].author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.dependency_bindings_and_read_domains[1].main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.dependency_bindings_and_read_domains[1].author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.dependency_bindings_and_read_domains[2].main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.dependency_bindings_and_read_domains[2].author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.dependency_bindings_and_read_domains[3].main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.dependency_bindings_and_read_domains[3].author_source","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-complete-source.json","$.additional_calibration_read_history.main","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json","$.reviewed_objects[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json","$.reviewed_objects[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json","$.review_manuscript","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json","$.exact_inputs_with_reviewers_actual_reads[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json","$.exact_inputs_with_reviewers_actual_reads[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json","$.exact_inputs_with_reviewers_actual_reads[2]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json","$.exact_inputs_with_reviewers_actual_reads[3]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json","$.boundary_only[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json","$.reviewed_objects[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json","$.reviewed_objects[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json","$.review_manuscript","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json","$.direct_source_reads[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json","$.direct_source_reads[1]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json","$.local_guide","HISTORICAL_GUIDE_UNAVAILABLE"],
+    ["work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json","$.manuscript","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json","$.inputs[0]","LOCAL_BYTES_MATCH"],
+    ["work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json","$.inputs[1]","LOCAL_BYTES_MATCH"]
+  ],
+  "special_binding_records": [
+    {
+      "source": "work/restart-2026-10-11-2224/batch56-intake.json",
+      "location": "$.previous_batch_actual_verification.files[14]",
+      "declared_path": "README.md",
+      "expected": {
+        "bytes": 7193,
+        "LF": 65,
+        "git_blob": "ed02f2631dca689b77d1d884d79929b45dcbe0a3"
+      },
+      "status": "EXPECTED_OLD_NAVIGATION",
+      "note": "Batch55 README at historical commit; batch56 navigation separately binds the later README."
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json",
+      "location": "$.local_sources[1]",
+      "declared_path": "work/root-pair-posterior-budget.md",
+      "expected": {
+        "bytes": 15923,
+        "LF": 266,
+        "CR": 0,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497"
+      },
+      "status": "CANONICAL_PLUS_ONE_LF_CACHE",
+      "note": ""
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json",
+      "location": "$.local_sources[2]",
+      "declared_path": "work/three-pin-native-link.md",
+      "expected": {
+        "bytes": 11954,
+        "LF": 180,
+        "CR": 0,
+        "sha256": "335edab7cf70d6dd43dba1846b8e5da41d0c36dd74acb59371967a9834aebe25",
+        "git_blob": "5c07fe8004b99dbb89351b958242180832f8e191"
+      },
+      "status": "FIXED_TREE_ONLY",
+      "note": "Base/checkpoint/main Git blob and size match; no fresh body/LF/SHA256 claim."
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json",
+      "location": "$.local_sources[4]",
+      "declared_path": "work/deletion-energy-response.md",
+      "expected": {
+        "bytes": 28592,
+        "LF": 371,
+        "CR": 0,
+        "sha256": "099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070",
+        "git_blob": "17865c6a8961b1b8f948e45893af0626473bb3e1"
+      },
+      "status": "FIXED_TREE_ONLY",
+      "note": "Base/checkpoint/main Git blob and size match; no fresh body/LF/SHA256 claim."
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json",
+      "location": "$.local_sources[5]",
+      "declared_path": "work/finite-strength-deletion-energy.md",
+      "expected": {
+        "bytes": 16779,
+        "LF": 273,
+        "CR": 0,
+        "sha256": "edcbd10879e669e1113897d7c43952dd7c10571640b96983a50cfb8d168b2f6a",
+        "git_blob": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f"
+      },
+      "status": "FIXED_TREE_ONLY",
+      "note": "Base/checkpoint/main Git blob and size match; no fresh body/LF/SHA256 claim."
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json",
+      "location": "$.local_direct_inputs[1].identity",
+      "declared_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "expected": {
+        "bytes": 15923,
+        "LF": 266,
+        "CR": 0,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497"
+      },
+      "status": "CANONICAL_PLUS_ONE_LF_CACHE",
+      "note": ""
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json",
+      "location": "$.local_direct_inputs[2].identity",
+      "declared_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md",
+      "expected": {
+        "bytes": 28592,
+        "LF": 371,
+        "CR": 0,
+        "sha256": "099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070",
+        "git_blob": "17865c6a8961b1b8f948e45893af0626473bb3e1"
+      },
+      "status": "FIXED_TREE_ONLY",
+      "note": "Base/checkpoint/main Git blob and size match; no fresh body/LF/SHA256 claim."
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json",
+      "location": "$.local_direct_inputs[3].identity",
+      "declared_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md",
+      "expected": {
+        "bytes": 16779,
+        "LF": 273,
+        "CR": 0,
+        "sha256": "edcbd10879e669e1113897d7c43952dd7c10571640b96983a50cfb8d168b2f6a",
+        "git_blob": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f"
+      },
+      "status": "FIXED_TREE_ONLY",
+      "note": "Base/checkpoint/main Git blob and size match; no fresh body/LF/SHA256 claim."
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json",
+      "location": "$.instructions_and_write_scope.local_guide_identity",
+      "declared_path": "AGENTS.md",
+      "expected": {
+        "bytes": 998,
+        "LF": 31,
+        "CR": 0,
+        "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+        "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6"
+      },
+      "status": "HISTORICAL_GUIDE_UNAVAILABLE",
+      "note": "Earlier workspace guide, no fresh body or mathematical-premise claim."
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json",
+      "location": "$.local_guide",
+      "declared_path": "AGENTS.md",
+      "expected": {
+        "bytes": 998,
+        "LF": 31,
+        "CR": 0,
+        "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+        "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6"
+      },
+      "status": "HISTORICAL_GUIDE_UNAVAILABLE",
+      "note": "Earlier workspace guide, no fresh body or mathematical-premise claim."
+    }
+  ],
+  "ancestor_tree_metadata": [
+    {
+      "path": "work/three-pin-native-link.md",
+      "tree_entries": {
+        "base": {
+          "path": "work/three-pin-native-link.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5c07fe8004b99dbb89351b958242180832f8e191",
+          "size": 11954
+        },
+        "checkpoint": {
+          "path": "work/three-pin-native-link.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5c07fe8004b99dbb89351b958242180832f8e191",
+          "size": 11954
+        },
+        "main": {
+          "path": "work/three-pin-native-link.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5c07fe8004b99dbb89351b958242180832f8e191",
+          "size": 11954
+        }
+      }
+    },
+    {
+      "path": "work/native-witness-response.md",
+      "tree_entries": {
+        "base": {
+          "path": "work/native-witness-response.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+          "size": 21437
+        },
+        "checkpoint": {
+          "path": "work/native-witness-response.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+          "size": 21437
+        },
+        "main": {
+          "path": "work/native-witness-response.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+          "size": 21437
+        }
+      }
+    },
+    {
+      "path": "work/deletion-energy-response.md",
+      "tree_entries": {
+        "base": {
+          "path": "work/deletion-energy-response.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+          "size": 28592
+        },
+        "checkpoint": {
+          "path": "work/deletion-energy-response.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+          "size": 28592
+        },
+        "main": {
+          "path": "work/deletion-energy-response.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+          "size": 28592
+        }
+      }
+    },
+    {
+      "path": "work/finite-strength-deletion-energy.md",
+      "tree_entries": {
+        "base": {
+          "path": "work/finite-strength-deletion-energy.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f",
+          "size": 16779
+        },
+        "checkpoint": {
+          "path": "work/finite-strength-deletion-energy.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f",
+          "size": 16779
+        },
+        "main": {
+          "path": "work/finite-strength-deletion-energy.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f",
+          "size": 16779
+        }
+      }
+    },
+    {
+      "path": "work/root-pair-posterior-budget.md",
+      "tree_entries": {
+        "base": {
+          "path": "work/root-pair-posterior-budget.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "016dbf0d0bddadbda6910aa0f24852657732f497",
+          "size": 15923
+        },
+        "checkpoint": {
+          "path": "work/root-pair-posterior-budget.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "016dbf0d0bddadbda6910aa0f24852657732f497",
+          "size": 15923
+        },
+        "main": {
+          "path": "work/root-pair-posterior-budget.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "016dbf0d0bddadbda6910aa0f24852657732f497",
+          "size": 15923
+        }
+      }
+    }
+  ],
+  "manual_checks": [
+    {
+      "batch": 56,
+      "result": "PASS",
+      "checked": "Three-replica sixth sign; original complete two-current root identity and repeated-root channel; signed D4 used only through D4<=P; recuts TA<=2S+6M and Tf<=2||P(f)||²+6S; final 64 with no detached trace; original source cube and fixed-real-R passage."
+    },
+    {
+      "batch": 57,
+      "result": "PASS",
+      "checked": "Fourth frames by selected matchings; all 16 one-input Gram products via five path templates; arbitrary 2|4 tensor inputs; balanced QS_B<=12beta*r² S_A+4r S_ABA and resolvent cancellation; physical-component positive weights; full source-active mixed fee 16rho³T0; full free-state operators."
+    },
+    {
+      "batch": 60,
+      "result": "PASS",
+      "checked": "AM17 eighth specialization has six AQ and ten PP terms; 2|6 tensor-product allocation; Euler block-incidence lemma; PP/PP and mixed AQ/PP cases; all five legal AQ/AQ classes of multiplicities 1,5,5,5,20 and every 4x4 branch; 272² A8 Gram bound."
+    },
+    {
+      "batch": 62,
+      "result": "PASS",
+      "checked": "Selected-pair sixth expansion retains duplicate branch; balanced 4,4,16,4,6 contractions and 6/6 cancellation; rectangular forward 3/15; reverse 28+6 classification with A3 retained; 1120/240 coefficients and L=(14A+3A3/r²)/17; two Schur constants multiply to 272²r8; all signed/complex inputs."
+    },
+    {
+      "batch": 59,
+      "role": "input check only",
+      "result": "PASS for adopted interface",
+      "checked": "Actual complete root-current derivation; highest deletion difference kept signed during marked-block upper bound; two averages give coefficient 1; exact coupling derivative; noncircular S_m to M_m to S_(m+1); coincident pair identity. This is not an additional independent AM59 review vote."
+    },
+    {
+      "scope": "original q/source and countable passage",
+      "result": "PASS",
+      "checked": "Full physical source includes hidden spins; temporary physical single source used only in exact identity; original q and infinite-state lambda fixed in genuine free boxes; source-tail/moment bounds, fourth-energy convergence, sixth Fatou and finite-input/output operator extension; no positive-time/current-law interchange."
+    }
+  ],
+  "overlap_reconciliation": [
+    "Current main Z3 already has (28alpha²+36rho²)T0 and constant64, and separately actual initial curvature148. Batch56 contributes a monotonicity-free proof, not a new first statement of those numerical energy bounds; it does not replace the curvature work.",
+    "Current main EH has fourth frames, source-specific mixed bound8(alpha³+rho³)T0 and source eighth energy136²T0. FZ already passes original full source at every real R. Preserve those original authors and independent reviews.",
+    "SF57 adds all five pure sixth frames and improves the original mixed fee to16rho³T0 on the source-active block. UF60 contributes four pure eighth cuts; FC62 contributes the other three, with four earlier cases explicitly inherited.",
+    "OM unpublished and not a merge premise; not read or audited in this task. No continuation of CNH/THS/source-completion.",
+    "Actual positive-time RF39/RP5 and the original conformal full-limit conjunction remain OPEN."
+  ],
+  "targeted_merge_note_check": {
+    "path": "checkpoint_merge_20261012/merge-note.draft.md",
+    "at_UTC": "2026-10-12 18:04:56 UTC",
+    "bytes": 11367,
+    "LF": 79,
+    "sha256": "c8a023173d184b5c0bafc9a7d4291af48358311bf5b36c0b6e2bad39fc49fc77",
+    "git_blob": "1f03c509f1d70cbca56445f8ccc2df15f917d18f",
+    "read_scope": [
+      31,
+      54
+    ],
+    "excerpt_sha_policy": "Exact bounded text was read together with the displayed full-file metadata; no full-file substantive read claimed.",
+    "checked_scope": "Section3 rows56/57/60/62 and Section4 final overlap sentence only.",
+    "result": "PASS after root adopted pure-frame q/source scope and attribution clarifications.",
+    "reviewer_modified_draft": false,
+    "extra_mathematical_votes": 0,
+    "does_not_certify": "Unassigned batch proofs, GM/HM package or subsequent draft amendments."
+  },
+  "primary_attribution_reads": [
+    {
+      "author": "Garrett S. Sylvester",
+      "url": "https://link.springer.com/article/10.1007/BF01608973",
+      "ref": "turn89view0",
+      "actual_displayed_lines": [
+        0,
+        197
+      ],
+      "scope": "Official preview metadata/abstract only. Sixth sign and method attribution; proof input is the complete local R6 reconstruction."
+    },
+    {
+      "author": "S. B. Shlosman",
+      "url": "https://link.springer.com/article/10.1007/BF01221652",
+      "ref": "turn89view1",
+      "actual_displayed_lines": [
+        0,
+        198
+      ],
+      "scope": "Official preview metadata/abstract only. All-order sign statement attribution; proof input is the local AM reconstruction."
+    },
+    {
+      "authors": "Camia/Jiang/Newman",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "ref": "turn89view2",
+      "actual_displayed_lines": [
+        0,
+        89
+      ],
+      "scope": "Model, theorem statement, repetitions and bibliographic version only; no whole published combinatorial proof read or adoption as missing premise. Auxiliary-step issues are not called counterexamples to Theorem1."
+    }
+  ],
+  "process": {
+    "mathematics": "Entirely manual. No mathematical program, symbolic/numerical test, enumeration, matrix experiment or legacy checker.",
+    "code": "Text/path/JSON/LF/UTF8/SHA256/Git blob and fixed-tree metadata only. All Python via uv run.",
+    "authorized_created_paths": [
+      "checkpoint_merge_20261012/reviews/review-56-57-60-62.md",
+      "checkpoint_merge_20261012/reviews/review-56-57-60-62-evidence.json"
+    ],
+    "paths_absent_before_create": true,
+    "modified_original_files": false,
+    "branch_original_mutations": false,
+    "old_CNH_THS_OM_mutations": false,
+    "other_unit_mutations": false,
+    "remote_or_Git_ref_mutations": false,
+    "AGENTS2_body_read": false,
+    "current_research_goal": "OPEN",
+    "final_evidence_readback": "This JSON's complete persisted text, parse and final identities are to be checked after write and communicated in the handoff; no recursive self-hash or future readback completion is embedded."
+  }
+}
+

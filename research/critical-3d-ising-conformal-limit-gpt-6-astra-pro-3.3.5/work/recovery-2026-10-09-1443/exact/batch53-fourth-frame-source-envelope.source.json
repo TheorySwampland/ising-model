@@ -1,0 +1,324 @@
+{
+  "schema": "ising-unit-research-source-record/v1",
+  "unit": "Ising 3.3.5",
+  "development": 53,
+  "label_prefix": "FF",
+  "title": "A fourth-cumulant frame and a fixed-source energy envelope",
+  "record_preparation_started_utc": "2026-10-09 14:12:14 UTC",
+  "status_at_preparation": "Final author candidate, not frozen and with zero complete independent FF reviews. Root intake and any later freeze are separate events.",
+  "proposed_canonical_path": "work/fourth-frame-source-envelope.md",
+  "current_main": {
+    "path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.checkpoint.md",
+    "bytes": 16047,
+    "LF": 255,
+    "CR": 0,
+    "sha256": "c192d2f6d916f5d1ad586643409074ff970e7dd40d24547d2d544f54c0a7ecd7",
+    "git_blob": "f64bf9326f5f47a91ac07c22cb0d79fd2008fd48"
+  },
+  "mathematical_scope": {
+    "labels": "FF1--FF19",
+    "paid_results": [
+      "A common-field pure fourth-cumulant operator from the original observer l2 space to the full ordered HS cube has norm at most 2 sqrt(6) exp(1/6) c rho^2, and hence at most 6 c rho^2.",
+      "The proof derives the finite diffusion score formula directly by Ito's product rule and the semigroup derivative identity; its covariance-operator bound gives a Hilbert-valued gradient estimate without a dimension factor.",
+      "The original source-leg fluctuation is bounded by 12 c rho^2 K_rho(t) times the same current source's fourth energy.",
+      "The deterministic mean source lies in alpha times the original coefficient cube. The maximum of actual fourth energies over that one fixed cube starts exactly at the original T0(w).",
+      "A compact-cube upper right Dini argument gives the explicit envelope inequality FF18 and the integrated FF19 with the fifth-energy envelope still present."
+    ],
+    "unchanged_quantities": "The original finite ferromagnetic spin law, complete nonnegative w, original observation set I, q, V and actual shared Gaussian output are unchanged. All auxiliary deterministic sources b lie in 0 <= b <= w and are evaluated in that same experiment. No b-dependent recalibration or adaptation condition is used.",
+    "envelope_order": "The auxiliary quantity is max over deterministic b of E_actual ||U_b||^2. It is not E of a pointwise maximizing source and is not a redefinition of the original w energy; the latter is explicitly bounded above by this envelope.",
+    "boundaries": [
+      "The pure fourth frame uses one common field in all columns. No independently varying-column field frame is asserted.",
+      "Arbitrary deterministic diffusion starting points and offset fields serve only the pointwise operator proof. All later energy expectations use the original zero-field experiment from zero.",
+      "No Loewner comparison C_h <= A is assumed; only 0 <= C_h <= rho I is used.",
+      "No positive-time source-order inequality for fourth tensor squares is claimed.",
+      "The fifth-energy envelope and its weighted integral in FF19 are not bounded by T0(w).",
+      "No closed positive-time relative budget, original complete-observation passage, original-scale non-Gaussian amplitude or conformal limit is proved."
+    ]
+  },
+  "current_source_bindings": [
+    {
+      "id": "BU51-main",
+      "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+      "bytes": 23688,
+      "LF": 374,
+      "CR": 0,
+      "sha256": "412b0802dafd964544bb78e77651bd0071c09852393661bf8dd5188525c96f12",
+      "git_blob": "5de9d366c29d116e1214f97dec0259e471948654",
+      "role": "Development premise: BU1--11 original effective coordinates, full-field covariance cap and normalized third matrix frame.",
+      "status_known_to_author": "Initially root-frozen with independent BU review not yet reported; before this source was written, root reported BU51 completely independently reviewed and intended for natural batch 38. No fresh BU reviewer-body reading or new FF vote is asserted here.",
+      "fresh_author_display_ranges_LF": [
+        [
+          40,
+          125
+        ],
+        [
+          1,
+          40
+        ]
+      ],
+      "prior_reads": "Author and child previously read all final 374 LF in development 51. The child does not claim a fresh BU body read in development 53.",
+      "historical_header_note": "The main's unfrozen header is a preserved historical statement; no older bytes were edited to reflect root's later freeze.",
+      "use_boundary": "The new FF proof uses the common-field consequence of BU11. It does not inherit a different-field fourth frame or the unresolved BU low-block payment."
+    },
+    {
+      "id": "TF52-main",
+      "path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.checkpoint.md",
+      "bytes": 10631,
+      "LF": 155,
+      "CR": 0,
+      "sha256": "1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b",
+      "git_blob": "a7db06b5e7eedfb20d94a9646af4b50f5e35cef8",
+      "role": "Development premise: actual innovations diffusion, all-time output Poincare inequality, odd-source parity and triple-contraction payment.",
+      "status_known_to_author": "The unchanged final 155-LF main and 266-LF source were formally handed off. Before this source was written, root reported TF52 completely independently reviewed and intended for natural batch 38. This author has not newly read its independent review or asserted publication.",
+      "fresh_author_read_in_53": false,
+      "previous_exact_read": "Immediately preceding development 52: author and child each fully read 1--155 at this same SHA256. The final identity was rechecked by metadata in development 53.",
+      "use_boundary": "TF's Poincare proof depends on the fixed original experiment, not on b satisfying adaptation against itself. Its source-leg and fifth residual were explicitly unpaid; FF pays the former through a new envelope."
+    },
+    {
+      "id": "PM25-main",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "bytes": 44596,
+      "LF": 857,
+      "CR": 0,
+      "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+      "git_blob": "ac18ce1658750fbb4e1071f61c1de743b9381451",
+      "role": "Old PM25--28 normalized-likelihood cumulant flow; the k=3 specialization used in FF8 is old algebra.",
+      "fresh_author_display_ranges_LF": [
+        [
+          429,
+          495
+        ]
+      ],
+      "fresh_child_display_ranges_LF": [
+        [
+          427,
+          494
+        ]
+      ],
+      "read_scope": "Each listed bounded display was read in full without truncation. No fresh full 857-LF PM read is asserted.",
+      "exact_use": "The three occurrence-label splits give L H_v = -C H_v - H_v C - H_(Cv) for any fixed signed observer vector v. The full fourth-energy flow is the unchanged old PM28, also completely read in the immediately preceding TF52 ranges.",
+      "prior_TF52_ranges_for_PM28": [
+        [
+          495,
+          557
+        ]
+      ],
+      "attribution": "The trace cancellation, general cumulant SDE and its k=3/k=4 specializations are credited to PM, not counted as new FF results."
+    },
+    {
+      "id": "RV45-main",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md",
+      "bytes": 25321,
+      "LF": 396,
+      "CR": 0,
+      "sha256": "c86709dd0f36cdf2198589cb01e2eb3a6c2c6c1ae6ac3f6b7334c69ac6d1be55",
+      "git_blob": "71e229fc807e5a75c6c7804a16b4343e3b298f2a",
+      "role": "Old root-variance covariance cap, source-free degeneracies and precise original source/current scope.",
+      "fresh_author_display_ranges_LF": [
+        [
+          1,
+          135
+        ]
+      ],
+      "fresh_child_read_in_53": false,
+      "read_scope": "Author completely read the listed bounded range without truncation. No fresh complete 396-LF RV or RV review read is claimed for development 53.",
+      "exact_use": "RV8 supplies mixed-field nonnegative covariance upper bounds by the original zero-field F. RV10--11 are comparison context; no new original bubble-floor result is claimed here.",
+      "inherited_status": "An earlier adopted own-unit result; the canonical text retains historical checkpoint wording."
+    },
+    {
+      "id": "SE50-main",
+      "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "bytes": 27784,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+      "git_blob": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+      "role": "Bounded comparison and old zero-field source-cone sign as restated in SE5--7; no new higher-order premise.",
+      "fresh_author_display_ranges_LF": [
+        [
+          1,
+          100
+        ]
+      ],
+      "fresh_child_read_in_53": false,
+      "read_scope": "Author completely read 1--100 without truncation. No fresh full 421-LF SE or SE review read is claimed in development 53.",
+      "exact_use": "The repeated-label negative fourth kernel is linear and nonnegative after sign reversal for every nonnegative source, yielding FF15. The sharp zero-time sixth-energy/curvature results are mentioned only to preserve their nonuniform-time boundary.",
+      "status_known_to_author": "Root had previously reported formal complete independent SE acceptance. That status supplies no independent FF vote, and this record does not import new SE review reading."
+    },
+    {
+      "id": "ET34-main",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/euclidean-tube-source-bounds.md",
+      "bytes": 12869,
+      "LF": 199,
+      "CR": 0,
+      "sha256": "04621feceb2c5276884ff7673070b58ecd3719d3a6c74dcf8769780b5a96d648",
+      "git_blob": "d4b62f5ddb37f05ceff284345ccad40131c8105c",
+      "role": "Scope comparison: directional analytic cumulant bounds do not in general imply full HS bounds.",
+      "fresh_author_display_ranges_LF": [
+        [
+          80,
+          110
+        ],
+        [
+          145,
+          199
+        ]
+      ],
+      "fresh_child_read_in_53": false,
+      "read_scope": "Both bounded displays were read fully without truncation. An earlier line-numbered keyword output was routing only.",
+      "exact_use": "ET9--10 are injective/multilinear operator estimates; ET15 gives generic analytic operator-to-HS counterexamples. FF3 instead uses the Ising third-drift equation and a Hilbert-valued diffusion estimate, so it does not assume a generic analytic norm conversion.",
+      "not_a_new_premise": "No ET transfer claim or original-model budget is newly adopted."
+    }
+  ],
+  "external_and_search_scope": {
+    "new_external_primary_fetches": [],
+    "self_contained_stochastic_step": "FF5--7 prove the needed finite diffusion integration-by-parts identity by Ito and semigroup differentiation. No external Bismut theorem, Malliavin theorem or unverified differentiability result is substituted for the proof. The general stochastic and Hilbert covariance techniques are acknowledged as standard.",
+    "inherited_external_lineage": "DSS and the zero-field fourth sign remain the identified already used own-unit inputs. No new mixed-field high-order sign theorem or new primary-paper review is asserted.",
+    "peer_units": "No other unit was newly read or modified for FF53.",
+    "routing": [
+      "A narrow own-work search for Bismut, Duhamel, pure-fourth operator/frame and semigroup-gradient wording returned no prior occurrence of the displayed FF interface; this is navigation, not a global priority proof.",
+      "A broader source-envelope/cube search was truncated. It was treated solely as navigation and is not counted as a complete read.",
+      "A subsequent narrow search for Dini, Bismut, Duhamel and literal source-cube/source-envelope wording returned only unrelated source-cube/window uses. No corresponding prior proof was adopted.",
+      "Targeted full bounded reads of PM, BU, RV, SE and ET are specified separately above."
+    ]
+  },
+  "authorship_and_contributions": {
+    "authors": [
+      "complex_strip_author",
+      "root",
+      "same_component_moment_check41"
+    ],
+    "complex_strip_author": [
+      "Found the pure fourth frame by applying a Hilbert-valued diffusion gradient bound to the old third-frame drift through Duhamel, instead of differentiating a numerical frame cap.",
+      "Developed the direct Ito-product derivation of the score formula and the dimension-independent output-Hilbert covariance estimate.",
+      "Derived the source-leg fluctuation payment using two consecutive actual-law Poincare estimates.",
+      "Wrote and hand-checked the full source-cube/Dini integration after root's proposal, including the exact original calibration and remaining fifth-energy boundary."
+    ],
+    "root": [
+      "Proposed returning to the pure-fourth frame/source-leg interface and independently hand-checked the Hilbert-score covariance step and the three-term third drift.",
+      "Proposed the deterministic source cube and showed that the mean source lies in alpha times that original cube, with initial envelope exactly T0(w).",
+      "Hand-checked the envelope differential inequality without positive-time source-order or b-dependent adaptation.",
+      "No root final-identity complete manuscript or source read is predeclared."
+    ],
+    "same_component_moment_check41": [
+      "Independently hand-derived as a coauthor the direct score identity using Ito's product rule and semigroup differentiation, its Hilbert covariance bound, and the Duhamel frame constant.",
+      "Hand-checked the centered source-leg bound, deterministic mean-source payment and compact-source Dini proof.",
+      "Completely read the first 255-LF manuscript, suggested explicitly defining the original observer I, and checked the unchanged mathematical chain.",
+      "Read the revised 255-LF observer-scope version completely and pointed out that zero rate must be distinguished from zero physical-spin covariance; the explanation was corrected before final handoff.",
+      "Completely read the final corrected c192d2... 255-LF identity and reported no remaining required change; this is author-side checking, not independent review."
+    ],
+    "complete_independent_FF_reviews": 0,
+    "independent_votes_from_authors_or_ancestor_work": 0
+  },
+  "manuscript_reading": {
+    "final_identity_sha256": "c192d2f6d916f5d1ad586643409074ff970e7dd40d24547d2d544f54c0a7ecd7",
+    "author": {
+      "complete_ranges_LF": [
+        [
+          1,
+          255
+        ]
+      ],
+      "no_truncation": true,
+      "metadata_after_read_matches": true,
+      "finding": "No required mathematical change after explicitly separating a zero rate from a zero physical-spin covariance."
+    },
+    "child_final_read_status": {
+      "complete_ranges_LF": [
+        [
+          1,
+          255
+        ]
+      ],
+      "sha256": "c192d2f6d916f5d1ad586643409074ff970e7dd40d24547d2d544f54c0a7ecd7",
+      "no_truncation": true,
+      "metadata_matches": true,
+      "finding": "Reported the final zero-rate disjunction and FF1--19 mathematically accurate, with no remaining required change."
+    },
+    "root_final_read": "Not yet asserted; root intake will record its own exact scope.",
+    "source_read_scope": "Only the author's later actual full read will be reported in handoff. No child or root source read is predeclared."
+  },
+  "historical_unfrozen_versions": [
+    {
+      "kind": "Historical content identity only, not a current path binding",
+      "bytes": 15847,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "8b46a770ce381add665004e14ec20e88dfa0c84764adeb122e9423ae0151de08",
+      "git_blob": "49c90b43530eb530708b3e438e16e48b64498902",
+      "author_read_ranges_LF": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          255
+        ]
+      ],
+      "child_read_ranges_LF": [
+        [
+          1,
+          255
+        ]
+      ],
+      "complete_untruncated_reads": true,
+      "revision": "Explicitly introduce the original observation set I and q's zero extension, include i in I in I*, and state d's zero extension outside I*. No formula or original experiment changed.",
+      "frozen": false
+    },
+    {
+      "kind": "Historical content identity only, not a current path binding",
+      "bytes": 16011,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "eeaec83ba184a973bc4fdf143db95dcf94bdc12b2acb5c13d6886ecfdf422ab2",
+      "git_blob": "49c99421b0b81ea51ac5bbd9cd84cd3b34f367d4",
+      "author_read_ranges_LF": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          255
+        ]
+      ],
+      "child_read_ranges_LF": [
+        [
+          1,
+          255
+        ]
+      ],
+      "complete_untruncated_reads": true,
+      "revision": "The zero-extension explanation was narrowed to the correct disjunction: outside I*, either q_i=0 or Cov_h(X_b,sigma_i)=0. A zero rate does not by itself make a physical-spin covariance vanish. The zero extension of d and every formula were already correct.",
+      "frozen": false
+    }
+  ],
+  "proof_audit_points": [
+    "All source-cube maximizations are outside the actual expectation, and all cube members share the same original w-calibrated experiment.",
+    "Every source-free observed component remains in the original record; its one-source tensors vanish for every b <= w.",
+    "The score is adapted and uses J_u, with no inverse Jacobian and no anticipation.",
+    "The covariance bound is tested per scalar output coordinate and summed over the output Hilbert basis, so no input-dimension sup-norm cost appears.",
+    "The analytic smoothing parameter tau in FF10 is distinct from the actual observation time t.",
+    "The fixed signed vector v in FF8 is not changed into a stochastic source; C v is only an algebraic contraction.",
+    "The new pure fourth frame is used at a common actual field, including when its input is the signed centered r_b.",
+    "The two actual-law Poincare applications use gradient r_b = Theta_b, gradient Theta_b = U_b and the odd tensor's zero mean.",
+    "The deterministic mean source coefficient d_i is bounded by alpha w_i using the original F_i, with zero extension to every site outside I*.",
+    "The Dini argument chooses maximizers at neighboring times only in a compact deterministic parameter space; it never differentiates or stochastically reveals a maximizing source.",
+    "Lambda's extra exponential term is exactly the integral of 12 c rho^2 K_rho, with coefficient 3 c.",
+    "Alpha zero, rho zero, empty effective observer, zero source/rates, V zero and repeated physical occurrences have no illegal division.",
+    "The fifth-energy envelope remains in FF19; no Taylor or initial-cumulant bound is used to erase it."
+  ],
+  "execution_boundary": {
+    "mathematics": "All mathematics was done by hand. No mathematical program, symbolic checker, simulation, enumeration, numerical integral or old test was run.",
+    "metadata_only_programs": "uv-run Python only read bytes and JSON for LF/CR, SHA256, git-blob identities and current binding verification.",
+    "writes": "Only new batch53 scratch artifacts. No canonical, remote, other-unit, prior freeze, or formally handed-off development-52 bytes were changed.",
+    "instructions": "Root AGENTS.md was fully read in prior work; AGENTS2 was not read.",
+    "next_gate": "Author complete source read and exact handoff, root complete intake and freeze, then a separate complete nonauthor FF review before adoption."
+  },
+  "parent_status_update_before_source_write": {
+    "report": "Root stated that natural batch 38 will use the completely independently reviewed SE50, BU51 and TF52; FF53 remains for a later batch.",
+    "scope": "This is the parent's status report, received after source preparation began. It does not transfer root's reviewer reading to this author, provide an independent FF vote, or assert that natural batch 38 has already been published.",
+    "exact_review_artifacts": "No new BU/TF independent-review artifact identity was included in that message; none is fabricated or metadata-bound here."
+  }
+}

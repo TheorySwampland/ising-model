@@ -1,0 +1,123 @@
+{
+  "schema": "ising-3.3.5.batch58-intake.v1",
+  "unit": "Ising 3.3.5",
+  "development": 58,
+  "actor": "/root",
+  "recorded_utc": "2026-10-12 02:01:44 UTC",
+  "status": "ADOPTED: relative sixth drift and explicit positive-time reduction; RF39 remains UNPROVED. No future publication claimed.",
+  "original_problem_status": "OPEN",
+  "frozen_artifacts": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/relative-sixth-flow.md",
+      "name": "relative-sixth-flow.md",
+      "bytes": 31833,
+      "LF": 557,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "08ba85963c12c0bcf07974a28bbf650505e23aaa1d2b35c7e076c24acbce60ff",
+      "git_blob": "b045304a1872f17a0fdf30e9b1d95fa0909b80e4"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/relative-sixth-flow-source.json",
+      "name": "relative-sixth-flow-source.json",
+      "bytes": 17104,
+      "LF": 308,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "523d40b173606cdfca60cbd6477bab519f6a3a65320f681a565c335f11ec58d1",
+      "git_blob": "2ce0b8c646c91d2486eb72b12eb6b9ecd211d1e6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-relative-sixth-flow.md",
+      "name": "review-relative-sixth-flow.md",
+      "bytes": 21708,
+      "LF": 162,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "929aafc2337655ab8466c7a4a950f64bfb4d3c780bac842873dfbb469b6a4e9d",
+      "git_blob": "07f434ab911425ae64d86945c70188036093eb2c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-relative-sixth-flow-source.json",
+      "name": "review-relative-sixth-flow-source.json",
+      "bytes": 13633,
+      "LF": 229,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "ad7713768fefcd0528fca8199410aa1e8b92af2c16f0fdf1fe06cc99a4779281",
+      "git_blob": "e4fcee7bf690073feba0f316932aabff09c8e47a"
+    }
+  ],
+  "roles": {
+    "author": "/root/fixed_time_oct12",
+    "root": "Selected/routed the original fixed-strength question and performed complete author-side mathematical intake; not a nonauthor vote.",
+    "nonauthor_reviewer": "/root/higher_energy_oct12",
+    "complete_nonauthor_votes": 1,
+    "independence": "Reviewer's separate57 authorship and59 coauthorship are disclosed; neither manuscript is an input of RF58. The requested t=0 clarification is recorded as a review correction, not a self-review."
+  },
+  "root_readback": {
+    "main": "Original541LF read completely in1-190,191-390,391-541. After the sole Section8 mathematical clarification, final LF441-514 and LF515-557 were read, covering the complete amended Section8 and final scope/source paragraphs; all unchanged earlier numbered RF statements were already read. Final main/source identities verified.",
+    "author_source": "Final amended source all308LF read in one nontruncated output.",
+    "review": "Entire final162LF review and entire229LF review-source read. Final review text exactly equals the complete earlier root tool output.",
+    "direct_old_inputs": "Root newly fully read R6 main422LF this continuation. RF author and independent reviewer retain their own exact PM/BU/TF/FF/FW direct-input scopes in their source records; root does not silently turn those into root's new ancestor-wide review.",
+    "source_binding": "Actual local UTF8 identities and source/review JSON references independently match."
+  },
+  "resolved_review_issue": {
+    "initial_main_blob": "153a491d24963e043c35e49b23101724a0642310",
+    "final_main_blob": "b045304a1872f17a0fdf30e9b1d95fa0909b80e4",
+    "issue": "The unstandardized record z_t=ts+B_t has no Lebesgue density at t=0, so a uniform-to-zero Gaussian-mixture density passage needs its record representation specified.",
+    "repair": "Use xi_t=sqrt(t)s+G and h=sqrt(t)sqrt(q)xi for each fixed-time expectation only. With M=sqrt(T sum_I q), densities lie between phi exp(-M|xi|-M^2/2) and phi exp(M|xi|), uniformly in the spin box and t in[0,T]. At t=0 the posterior is the prior. Dominated convergence of the pointwise supremum over time and the finite source cube, followed by uniform full-source tails, proves the claimed passage.",
+    "effect": "Every numbered RF formula and coefficient unchanged; complete nonauthor reread applies to the amended557LF body."
+  },
+  "adopted_results": [
+    {
+      "labels": "RF11-24",
+      "statement": "For the same original deterministic source cube, the full sixth-energy drift is paid by F6 and sqrt(F6 F4), plus the retained positive F7. Same-source centering and actual Poincare twice eliminate the former additive V drift payment.",
+      "proof_check": "All labelled5/1/5/10/10 split groups retained; covariance-slot terms dissipative; deterministic mean source d/alpha remains in the original cube; complete one-input same-field frames on realized vectors; compact maxima outside expectation and upper Dini derivatives."
+    },
+    {
+      "labels": "RF25-30",
+      "statement": "A positive2x2 fundamental matrix gives the full finite-time Volterra estimate for F4, with initial payment T0 and forcing integral e^(Gamma(t)-Gamma(u))(H(t)-H(u))K(u)F8(u).",
+      "proof_check": "F6 scaled by64alpha^2; delta=b6/(16alpha); nonnegative componentwise slack; correct maximum column-sum damping; transfer factor64alpha^2 cancels the forcing normalization. No time Taylor series or initial F8 substitution."
+    },
+    {
+      "labels": "RF31-38",
+      "statement": "For the original moving PM source and normalization, barQ4(T;I)<=A_*(T)J_I+(6V)^-1 integral W_T F8. The complete fixed-real-R source-cube finite-record free-box passage is proved.",
+      "proof_check": "Actual full source including unobserved coefficients; maximum remains outside expectation; W_T>=0 continuous and endpoints zero; polynomial majorant integral3T^4/56 checked by hand; original lambda_R and rates retained."
+    },
+    {
+      "labels": "RF39-41",
+      "statement": "If the displayed liminf_n integral W_T F8,R,I_n <= C_tau T4,R holds uniformly in R>=1 and0<T<=tau<1, the stated original fixed-strength response bound follows.",
+      "status": "CONDITIONAL IMPLICATION ONLY; RF39 is not proved.",
+      "proof_check": "One deterministic observation exhaustion; lower limit remains outside the integral; J3,I increases toJ3; original PM L2 projection/conditional-expectation limits applied in their retained scope."
+    }
+  ],
+  "boundaries": {
+    "no_H4Mon_H6Mon_input": true,
+    "no_mixed_field_higher_sign_assumption": true,
+    "no_initial_eighth_used_as_positive_time": true,
+    "no_infinite_innovations_equation": true,
+    "no_exhaustion_independence_for_fee": true,
+    "no_uniform_R_freebox_rate": true,
+    "no_new_external_primary_fullproof_adoption": true,
+    "actual_unpaid_fee": "RF39 and the original fixed-positive-Gaussian-strength relative cumulative fourth budget remain OPEN. An absolute C V bound would again leave a T^4/J3(R) cost.",
+    "old_singleton_boundary": "The existing B32.3-5 actual one-observation zero Taylor radius is retained as context; this is not newly proved here.",
+    "original_problem": "Fixed amplitude and exponent, all-real-mesh uniqueness/all moments, non-Gaussianity, full scalar OS/clustering, separated smooth kernels and Mobius/SCT remain an open conjunction."
+  },
+  "publication_scope": {
+    "branch": "research/ising-3.3.5-checkpoint-20261009-1443-98b049",
+    "expected_parent": "161e1b01d5402207da1d633a81a0bd22b7436064",
+    "files": "These four exact author/review files plus this intake only.",
+    "new_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118",
+    "old_and_other_paths_preserved": true,
+    "main_updated": false,
+    "old_author_or_review_status_rewritten": false,
+    "AGENTS2_body_read": false,
+    "old_backend_termination": "UNKNOWN",
+    "old_unpublished_recovery": "UNKNOWN",
+    "mechanism": "Candidate tree preservation checks, immediate ref reread, expected-parent non-force CAS, actual full immutable-commit UTF8 readback; receipt only after success.",
+    "mathematical_programs": false,
+    "permitted_code": "Text, UTF8, JSON, paths, hashes and Git identity only."
+  }
+}
+

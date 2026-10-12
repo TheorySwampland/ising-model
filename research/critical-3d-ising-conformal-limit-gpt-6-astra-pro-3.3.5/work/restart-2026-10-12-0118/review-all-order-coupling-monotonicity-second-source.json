@@ -1,0 +1,252 @@
+{
+  "schema": "ising-3.3.5.development59.second-independent-review-source.v1",
+  "unit": "Ising 3.3.5",
+  "development_reviewed": 59,
+  "reviewer": "/root/fixed_time_oct12",
+  "review_record_utc": "2026-10-12 01:57:39 UTC",
+  "verdict": "PASS",
+  "required_mathematical_amendments": [],
+  "independent_votes_supplied_by_this_package": 1,
+  "assigned_review_sequence": "Parent assigned this as the second complete nonauthor review. Reviewer did not read the first AM review or count it as their own work.",
+  "verdict_scope": {
+    "complete_new_proof": "AM-3 through AM-21, proving AM-2 for all finite zero-field ferromagnetic pair-Ising models, every fixed finite even order, all labelled repeated physical pins, distinct-pair coupling derivatives including zero or missing edges, deletion differences and coincident-pair cut identity.",
+    "AM22": "Exact H4Mon/H6Mon and deletion-input replacement into the old conditional Development 55 proof is verified.",
+    "not_a_new_full_ancestor_audit": "Old Development 55 main only read through 245/480 LF; old author-source and full independent-review body not newly read here. The numerical eighth-energy/Gram contractions and full infinite-volume passage after that interface are not given a second full review vote by this package.",
+    "original_problem": "OPEN"
+  },
+  "independence": {
+    "principal_author": "/root",
+    "contributing_author": "/root/higher_energy_oct12",
+    "reviewer_an_author": false,
+    "reviewer_contributed_to_AM_before_freeze": false,
+    "first_AM_review_read": false,
+    "first_AM_review_used": false,
+    "separate_tasks": "Reviewer authored Development 58 and independently reviewed Development 57; neither task contributed to the frozen AM induction, and neither is counted as a nonauthor review of the reviewer's own work.",
+    "historical_author_status": "Zero completed nonauthor votes at the AM author freeze remains historical and unchanged; this separate review is a later one-vote intake."
+  },
+  "reviewed_objects": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "bytes": 23307,
+      "LF": 341,
+      "CR": 0,
+      "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+      "git_blob_sha": "46c8717eda97e0b68b39a30870c454fee9cbeb36",
+      "read_ranges": [
+        "1-175",
+        "176-341"
+      ],
+      "coverage": "Complete untruncated body. Actual local UTF-8 metadata matches parent freeze and author-source binding."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+      "bytes": 14209,
+      "LF": 266,
+      "CR": 0,
+      "sha256": "a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183",
+      "git_blob_sha": "1e0763bcc81f4e29c03809c81d4e392d62941efd",
+      "read_ranges": [
+        "1-266"
+      ],
+      "coverage": "Complete untruncated source and JSON parse. Authors' reported historical readings are attributed, not relabelled as this reviewer's fresh reads."
+    }
+  ],
+  "review_manuscript": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second.md",
+    "bytes": 21074,
+    "LF": 200,
+    "CR": 0,
+    "sha256": "62f91ff5a54635dde07ab6442614fd0a01f1d9038dc054b011f2a00fdd5b190f",
+    "git_blob_sha": "c3226d697123b448782c429ec612cb25ec91e650",
+    "complete_readback": [
+      "1-100",
+      "101-200"
+    ],
+    "source_self_hash": "Final hash of this JSON is supplied separately to parent intake; no self-referential hash is embedded."
+  },
+  "own_sources_actually_read": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+      "bytes": 31109,
+      "LF": 480,
+      "CR": 0,
+      "sha256": "86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa",
+      "git_blob_sha": "d0e502a747927894998b090389293c6e9e37f492",
+      "read_ranges": [
+        "1-245 earlier in this turn",
+        "1-112 and 170-245 reread for AM input interface"
+      ],
+      "scope": "Bounded main read only. Precise H4Mon/H6Mon declarations, original fixed rates/source, zero-extended deletion comparison and complete coupling-cut product rule.",
+      "used_for_AM2": false,
+      "used_for_AM22_interface": true,
+      "not_certified": "Full old E8-39/E8-42/E8-45/E8-47 algebra, source record, and complete independent review were not newly audited here."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 24504,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob_sha": "208848542d834d7a97873ffe0efe968f849f4a74",
+      "read_ranges": [
+        "1-230",
+        "231-422"
+      ],
+      "scope": "Complete earlier read in this same subagent turn, for the relative-flow and sixth-frame tasks. Context for original root identity; AM reconstructs the identity afresh.",
+      "used_for_AM2": false,
+      "not_certified": "The Sylvester physical sixth sign is not used to start the AM induction."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-observation-endpoint-corollaries.md",
+      "bytes": 4902,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "5424e80d8f3b35acad05247304bd2ba21af691b7c470bbb84084f3f92465b5f5",
+      "git_blob_sha": "c70097eced30d1602107e7ff90aeafe650d4453d",
+      "read_ranges": [
+        "Complete immutable GitHub returned body earlier in this turn",
+        "Complete local 1-83 body for this review"
+      ],
+      "scope": "B32.3-5 zero observation-time Taylor radius under its stated SB spectral input; earlier endpoint result, not a new AM theorem.",
+      "used_for_AM2": false,
+      "not_certified": "The full SB spectral ancestor was not freshly read or reviewed."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "bytes": 2304,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "git_blob_sha": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "read_ranges": [
+        "1-19"
+      ],
+      "scope": "Original fixed amplitude/exponent, all-real-mesh distribution and moments, non-Gaussianity, scalar OS and stated Mobius covariance remain an open conjunction.",
+      "used_for_AM2": false
+    }
+  ],
+  "independent_primary_statement_reads": [
+    {
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "authors": [
+        "Federico Camia",
+        "Jianping Jiang",
+        "Charles M. Newman"
+      ],
+      "version": "v2, 07 March 2023",
+      "tool_ref": "turn236view0",
+      "actual_displayed_lines": "0-188 of 769",
+      "focused_scope": "Finite model/cumulant definitions and Shlosman attribution at lines 41-58; Theorem 1 lines 61-65 includes repeated pins and nonnegative couplings; zero-coupling remark observed but not adopted; introductory current definitions were displayed.",
+      "adopted_as_proof_premise": false,
+      "full_paper_reviewed": false,
+      "use": "Statement and attribution cross-check only. No audited edge-partition or graph-contraction claim is an input."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/BF01221652",
+      "title": "Signs of the Ising model Ursell functions",
+      "author": "S. B. Shlosman",
+      "journal": "Communications in Mathematical Physics 102, 679-686 (1986)",
+      "doi": "10.1007/BF01221652",
+      "initial_tool_ref": "turn236view1",
+      "display_tool_ref": "turn237view0",
+      "actual_displayed_lines": "0-198 of 199",
+      "focused_scope": "Official title/author/year/pages, abstract sign attribution and subscription preview notice. The actual mathematical paper body was not obtained.",
+      "adopted_as_proof_premise": false,
+      "full_paper_reviewed": false,
+      "use": "Historical sign attribution only. No paywall or security-check bypass attempted."
+    }
+  ],
+  "hand_audit": [
+    {
+      "labels": "AM-3 through AM-5",
+      "result": "Normalized 2^-|H| current expansion and absolute convergence; G(x,x)=1 and all zero-edge conventions; S1 from positive current weights."
+    },
+    {
+      "labels": "AM-6 through AM-8",
+      "result": "Ghost partition normalization has no factor two. Fixed-total labelled colorings recover product weights; color-independent path switch is an involution with exact source classes. Right class automatically has r-to-ghost connection. Subtraction and full marked component factorization include u=r and singleton weights."
+    },
+    {
+      "labels": "AM-7 through AM-8",
+      "result": "Unnormalized positive component mass equals G(u,r); no G denominator. Zero-correlation and disconnected cases need no replacement law. Whole boundary counts vanish, giving exactly complement partition squared."
+    },
+    {
+      "labels": "AM-8 through AM-12",
+      "result": "Entire numerator identity via successive one-variable uniqueness; near-zero and real divisions valid. Labelled occurrence derivatives and even-block signs give 2^|partition|, including all collisions."
+    },
+    {
+      "labels": "AM-13 through AM-14",
+      "result": "Hand counts 3 pairings at four labels, 15 two-four and 15 pair partitions at six; unique marked block recurrence and empty remainder exactly accounted for."
+    },
+    {
+      "labels": "AM-15 through AM-16",
+      "result": "Finite nonnegative crossing-coupling path proves lower deletion sign only at already proved orders. Pins in deleted set instead use physical sign; retained isolated spins are not zeroed."
+    },
+    {
+      "labels": "AM-17",
+      "result": "Highest marked D uses only D<=U; every remaining polynomial has order at most 2m-2 and is nonnegative from earlier Mj. Same original marked pair sums remaining polynomial into lower full cumulant; no changed law."
+    },
+    {
+      "labels": "AM-18 through AM-19",
+      "result": "Root average counts 2m-|S| out of 2m labelled roots; swapped-extra/complement average counts |S|. Final coefficient is exactly one, even under physical collisions."
+    },
+    {
+      "labels": "AM-20",
+      "result": "Exact finite coupling product rule has only odd subsets; signed products become positive and next cumulant negative. It is combined with a fixed-J upper bound, not obtained by differentiating that bound. Missing-edge derivatives are analytic boundary values."
+    },
+    {
+      "labels": "AM-2 and induction",
+      "result": "Stage assumptions Sj for j<=m and Mj for j<m suffice for Mm; only then D2m becomes nonnegative and AM12 yields S_(m+1). Base S1 requires no prior monotonicity. No infinite-order analytic limit."
+    },
+    {
+      "labels": "AM-21 and exceptional cases",
+      "result": "Coincident extra sites give equality through sigma_u^2=1 and a formal constant multiplier. Repeated-pin zero-coupling cumulants are retained, and no false all-order J=0 zero initialization appears."
+    },
+    {
+      "labels": "AM-22 interface",
+      "result": "m=2 and m=3 give exactly H4Mon/H6Mon, including all required finite/induced/zero-edge/repeated-pin quantifiers. AM15 gives their deletion versions; fixed source and rate scalings pass by nonnegative multilinearity. No second full old Gram/numerical audit claimed."
+    },
+    {
+      "labels": "Scope",
+      "result": "Zero-field finite model only; no full mixed-field, Griffiths-Simon class, actual positive-time eighth fee or original conformal conjunction claimed."
+    }
+  ],
+  "unread_and_excluded": {
+    "first_AM_review": "Not read or used.",
+    "full_old_E8_source_and_review": "Not freshly read in this review.",
+    "later_old_E8_main": "Lines 246-480 not freshly reviewed by this reviewer.",
+    "external_full_proofs": "Neither full CJN proof nor full Shlosman paper read/adopted.",
+    "current57and58": "Separate work; no premise of AM-2 and no self-review voting.",
+    "AGENTS2_body": "Not read."
+  },
+  "process": {
+    "mathematics": "All proof checks by hand.",
+    "mathematical_programs_run": false,
+    "matching_or_partition_enumeration_program": false,
+    "code_scope": [
+      "Text retrieval and writing",
+      "UTF-8 and JSON parsing/serialization",
+      "Path existence",
+      "Line endings and byte counts",
+      "SHA256 and Git-blob text identity",
+      "Current time"
+    ],
+    "python_runner": "uv run python only.",
+    "authorized_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second-source.json"
+    ],
+    "both_paths_checked_absent_before_write": true,
+    "author_files_modified": false,
+    "first_review_modified": false,
+    "old_frozen_files_modified": false,
+    "other_unit_modified": false,
+    "root_guide_or_human_STATUS_modified": false,
+    "Git_mutations": false,
+    "remote_mutations": false,
+    "parent_write_authorization": "Parent assigned only these unique new review paths in its previously authorized directory.",
+    "old_backend_termination": "UNKNOWN",
+    "old_unpublished_full_recovery": "UNKNOWN"
+  }
+}
+

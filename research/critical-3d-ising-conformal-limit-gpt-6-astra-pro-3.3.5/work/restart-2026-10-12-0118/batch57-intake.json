@@ -1,0 +1,155 @@
+{
+  "schema": "ising-3.3.5.batch57-intake.v1",
+  "unit": "Ising 3.3.5",
+  "development": 57,
+  "recorded_utc": "2026-10-12 01:52:41 UTC",
+  "actor": "/root",
+  "status": "ADOPTED within the stated mathematical scope; local frozen package, Git publication not yet asserted.",
+  "original_problem_status": "OPEN",
+  "frozen_artifacts": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction.md",
+      "name": "sixth-frames-and-mixed-contraction.md",
+      "bytes": 31206,
+      "LF": 448,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "21bc975d820eb57717717a0c2bb25476cfcdba8f3e9fdfe162744ef5c3e843f8",
+      "git_blob": "f55a96ff7ff323d90ab1ebf85ed65bc23d9d83e6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction-source.json",
+      "name": "sixth-frames-and-mixed-contraction-source.json",
+      "bytes": 12531,
+      "LF": 188,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "58ce40d9c27e970e177978c737ba86a93e1dfa2e31112e773647993d915a7244",
+      "git_blob": "3290850b7031e3b3e7a703c127e286df3a6ed0a8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction.md",
+      "name": "review-sixth-frames-and-mixed-contraction.md",
+      "bytes": 20360,
+      "LF": 252,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "d60ecb44966f5cd935f9642b34ba623813c61e322b8f5b6c97cb857678540201",
+      "git_blob": "edfe06657452e0541eca4ebbc9c8153999c35326"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-sixth-frames-and-mixed-contraction-source.json",
+      "name": "review-sixth-frames-and-mixed-contraction-source.json",
+      "bytes": 11602,
+      "LF": 214,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "4852ef1802b3fbe7bd1041401afe5234e8a33ae433c414aff9a8e3af985bd595",
+      "git_blob": "cb994afc49a2964737a153c37b3c9df553fc390b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/remote-main-delta.md",
+      "name": "remote-main-delta.md",
+      "bytes": 26570,
+      "LF": 263,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "5c1e16b507509f1534b7e60fc2df673a6cee54d8dcc61f34bb50e20a41d918de",
+      "git_blob": "3863ad6bd97872bdd4446a499760fe2021c7b176"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/remote-main-delta-source.json",
+      "name": "remote-main-delta-source.json",
+      "bytes": 32716,
+      "LF": 812,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "8d283307cba3ca16effd6ae282a5dcea1efdb73cacbdf3c51c8cb332e3a94cf6",
+      "git_blob": "8d76bf9c90d71e0e59e726448361e22c4b3c2904"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/read-only-preflight.json",
+      "name": "read-only-preflight.json",
+      "bytes": 18237,
+      "LF": 511,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "c7c36ad9251e3db589307860e3073e4e5a8d5cbd04ac41c4155772368505bbe2",
+      "git_blob": "629ebd2ee9382fd73dd33ee51af410220e020785"
+    }
+  ],
+  "roles": {
+    "principal_author": "/root/higher_energy_oct12",
+    "coauthor": "/root",
+    "complete_nonauthor_reviewer": "/root/fixed_time_oct12",
+    "complete_nonauthor_votes": 1,
+    "root_complete_read": "Main LF1-165,166-330,331-448; source LF1-188; entire independent review LF1-252 and its source LF1-214. Every displayed output was nontruncated. Root's derivation and checks are author checks.",
+    "review_binding": "The one PASS binds precisely main f55a96ff7ff323d90ab1ebf85ed65bc23d9d83e6 and source 3290850b7031e3b3e7a703c127e286df3a6ed0a8. Historical author-freeze zero-vote text is unchanged.",
+    "source_and_review_identity_check": "Actual UTF8 hashes and parsed JSON bindings match; this checks text identity, not mathematics."
+  },
+  "adopted_results": [
+    {
+      "labels": "SF1,17,18,28,29",
+      "statement": "For every finite zero-field ferromagnetic pair-Ising model and arbitrary nonnegative observed rates, all five full ordered pure-sixth flattenings have norm at most 16 rho^3. Every signed tensor input, every repeated pin and every zero-coupling case is included. All five constants are attained by a single spin.",
+      "root_hand_check": "The sixteen Gram products fall into the five displayed path templates, with no covariance trace. The 2|4 cut is a sum of four A tensor P_1|3 maps. The balanced cut uses Q S_B <=12 beta r^2 S_A+4r S_ABA, then L=A(I-A^2/(4r^2))^-1 and exact S_A cancellation. Positive Schur weights are required only on nonzero physical-component triple blocks."
+    },
+    {
+      "labels": "SF31-35",
+      "statement": "In the original adapted-source setting, 0<=I6<=16 rho^3 T0<=16 alpha^3 T0. The full two-source cube 0<=eta,zeta<=w and arbitrary signed third-tensor bilinear bound are covered.",
+      "root_hand_check": "Adaptation is invoked only on the source-active block. Full physical source expansion includes unobserved spins. Source-free components are removed only from source cumulants; pure Q there is not falsely set to zero. Null cases need no division."
+    },
+    {
+      "labels": "SF39-40",
+      "statement": "At every fixed real R>=1, all complete original free-state sixth frames have norm <=16 rho_R^3<=16 and I6,R<=16 rho_R^3 T4,R<=96 V_R J3(R).",
+      "root_hand_check": "Genuine free-box cylinder convergence followed by finite input/output Hilbert tests, output exhaustion and density. The full a_R in ell2 and Tonelli identify the actual mixed sum. No infinite current law or uniform-in-R convergence rate."
+    }
+  ],
+  "dependency_intake": {
+    "inputs": [
+      {
+        "path": "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+        "git_blob": "208848542d834d7a97873ffe0efe968f849f4a74",
+        "root_new_read": "Entire422LF",
+        "used": "Explicit self-contained Sylvester sixth sign, exact current-root identity, ordinary covariance deletion, complement fourth sign, original source and fixed-real-R passage."
+      },
+      {
+        "path": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+        "git_blob": "d0e502a747927894998b090389293c6e9e37f492",
+        "root_new_read": "Entire480LF; SF principal and reviewer only1-245, kept as their own narrower scopes.",
+        "used": "Unconditional fourth frames and exact definition of the old mixed fee; no old conditional eighth assertion adopted from SF57 alone."
+      }
+    ],
+    "removed_edge": "Old E8-16's H4Mon-dependent I6 estimate is replaced by the stronger SF31 proof without H4Mon or H6Mon.",
+    "remaining_for_full_eighth": "SF57 alone does not supply every deletion sign, eighth sign or sixth-coupling cut. A separate all-order proof is being reviewed in Development59; no future result or vote is credited here.",
+    "source_credit": "Sylvester1975 n=6 sign through the complete own R6 reconstruction. No new external full-paper read claimed by SF authors or this intake.",
+    "historical_files": "No older author, source, review or freeze file is modified."
+  },
+  "peer_intake": {
+    "report": "remote-main-delta.md",
+    "source": "remote-main-delta-source.json",
+    "preflight": "read-only-preflight.json",
+    "root_full_read": true,
+    "current_primary_scope": "The peer auditor's explicit new full/partial/report reads remain its own. Root adopts the report as a bounded evidence map, not as a blanket independent proof review of all fourteen units.",
+    "substantive_boundary": "The selected-spin small-ball/Gaussian-response result is conditional on its original bounded-density positive-mass family and uses a different source-biased law from the original Pi0. No fixed-positive-time fee transfer is inferred."
+  },
+  "open_obligations": [
+    "Actual mixed-posterior-field full source eighth energy and original fixed-positive-Gaussian-strength cumulative fourth budget.",
+    "The original Pi0 Hessian/Gram propagation and law-specific density comparison.",
+    "Fixed c and Delta, all-real-mesh unique field and all moments, macroscopic non-Gaussianity, full scalar OS/clustering and separated smooth kernels, full finite-admissible Mobius/SCT covariance."
+  ],
+  "publication_scope": {
+    "branch": "research/ising-3.3.5-checkpoint-20261009-1443-98b049",
+    "expected_initial_parent": "cbe6d6ceda460b3513f3ddf9b3b2867a5ef2cd09",
+    "new_paths_only": true,
+    "write_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118",
+    "other_units_modified": false,
+    "main_updated": false,
+    "root_guides_or_human_STATUS_modified": false,
+    "AGENTS2_body_read": false,
+    "old_backend_termination": "UNKNOWN",
+    "complete_unpublished_old_recovery": "UNKNOWN",
+    "verification": "Natural batch57 publishes these seven identified files plus this intake only after candidate tree preservation and fresh expected-parent non-force CAS checks; actual readback will be recorded after it occurs.",
+    "mathematics": "All manual; code only text, JSON, UTF8, paths, cryptographic/Git identity. No mathematical test or enumeration program."
+  }
+}
+

@@ -1,0 +1,1018 @@
+{
+  "schema": "ising-3.3.5.checkpoint.merge-review-55-59.evidence.v1",
+  "status": "PASS_FOR_MERGE_WITH_STATED_SCOPE",
+  "reviewer": "/root/advance_current_occupation",
+  "task": "Fixed checkpoint batch55 two CJN audits and batch59 AM59 plus eighth-energy-premise-adoption; merge review only",
+  "new_mathematical_review_votes": 0,
+  "transferred_historical_votes": 0,
+  "blocking_mathematical_revisions": [],
+  "repository": "ACACIA0047/ising-model",
+  "checkpoint_commit": "62990e040e160b802fbe00f9ccb04153aae9182e",
+  "merge_base": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+  "input_root": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch",
+  "review_artifact": {
+    "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/reviews/review-55-59.md",
+    "bytes": 22391,
+    "lf": 407,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "ee05f9466f0b543ee4e886454c1ab0522b0193a0468443cc02d739389b1c4a7a",
+    "git_blob_sha1": "e72ab35588158b743d012a5153af875a0990e69d",
+    "actual_complete_readback_ranges_lf": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        407
+      ]
+    ],
+    "readback_completed_before_this_evidence_creation": true
+  },
+  "evidence_identity_policy": "This file does not contain its own hash or a premature claim of its own full readback. The final handoff supplies this file's exact identity, actual full readback ranges, and the post-readback 117-file protection check.",
+  "frozen_input_identity_verification": {
+    "performed_by_this_reviewer": true,
+    "method": "uv run python; read each branch file as bytes; compute len, LF, CR, NUL, final LF, SHA256, Git blob SHA1; compare size and Git blob to fixed-commit additions; require exact file-set equality",
+    "artifact_count": 117,
+    "all_size_and_git_blob_exact": true,
+    "branch_manifest_sha256": "94973f7734b8069487456c09d88da3dd1f699f26519b59205f9d0c7b75cb7b25",
+    "manifest_serialization": "sorted relative_path records: relative_path, bytes, lf, cr, nul, final_lf, sha256, git_blob_sha1; JSON sort_keys=True separators=(comma,colon), LF each record, UTF-8",
+    "source_binding_checks": 42,
+    "source_binding_failures": 0,
+    "unlisted_files_get_body_reading_credit": false,
+    "tree_metadata_observed_at_utc": "2026-10-12 17:47:16 UTC",
+    "contemporaneous_main_commit": "75ca4d77c33feefd50261e66f6e2ef10d378ba1d",
+    "contemporaneous_main_own_tree": "ba6ddcdde7a64c06e65169495f828db2f89163cb",
+    "tree_verification_claims_referenced_from_parent_manifest_not_recomputed_as_remote_history": {
+      "branch_added": 117,
+      "branch_modified": 0,
+      "branch_deleted": 0,
+      "overlaps_with_main": 0,
+      "branch_changes_outside_own": 0,
+      "main_blobs": 776,
+      "base_blobs": 585,
+      "checkpoint_blobs": 702,
+      "merged_blobs_without_review_record": 893,
+      "all_branch_old_blobs_preserved": true
+    },
+    "snapshot_role": "The branch commit is fixed. The contemporaneous main commit/tree and parent metadata may later change and are not treated as protected frozen mathematics."
+  },
+  "actual_full_read_artifact_count": 23,
+  "actual_full_read_lf_total": 5781,
+  "actual_full_read_artifacts": [
+    {
+      "path": "work/restart-2026-10-11-2224/README.md",
+      "bytes": 9660,
+      "lf": 91,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "8dfde09a5207e73cce326ff8973b3ba42070d1c19d2f2947a5b2ef224c859aca",
+      "git_blob_sha1": "3a7d4cdb488db5f44530d68abd551e93f8fdad41",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          91
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/README.md",
+      "bytes": 16261,
+      "lf": 223,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "8966b203e1995cf0b8a2310e3d8bffe93769f52c54422b85fba282aa39d08017",
+      "git_blob_sha1": "950b4a33702a4f1141ef69375af9aced644ab6b0",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          223
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+      "bytes": 13858,
+      "lf": 169,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "f01d8fe16bc743795a1146d80a3390d5647b70511bae264b6c98cf3e8e79e9ec",
+      "git_blob_sha1": "0de76adb44b27f7f95ddbe524981ce87eb6f0a0a",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          169
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+      "bytes": 14207,
+      "lf": 355,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "e2e7ee743bd9bd7b669e73100c1d08e5a49266a17fa1094dc437b922649be9ce",
+      "git_blob_sha1": "249e916a613dab3a6538f996e4dfacd5c28fb965",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          355
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit.md",
+      "bytes": 11017,
+      "lf": 92,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "159a4cbf3a36342b7fef90c07a30c6a76a2270197d020338b6e3e3d229103891",
+      "git_blob_sha1": "3f207b4dd801d223f873b5c48fd5fa7d29ded582",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          92
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit-source.json",
+      "bytes": 13310,
+      "lf": 340,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "4c3123f6f233e2acbea9360acae53f1e429e70dc9671bd90edd9a8d62052b7a2",
+      "git_blob_sha1": "81475d7683eaaabe3cc86e0f958c2ac24b577103",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          340
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit.md",
+      "bytes": 24950,
+      "lf": 280,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "b1e9647f1418fddaa5bef5d92a477d1b45645a41ae5a455b4394f41110d2090d",
+      "git_blob_sha1": "d39dfe6bd0199309fcd6bbaa21f8806b12ec2297",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          155
+        ],
+        [
+          156,
+          280
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit-source.json",
+      "bytes": 8999,
+      "lf": 153,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "6992591d3574f0871718f0202b2fe61c366962c7cbb4731c99811aaa7b6614e8",
+      "git_blob_sha1": "afaa256509a7b521ed25cd99dc8044e51cfddc33",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          153
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit.md",
+      "bytes": 15497,
+      "lf": 128,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "8742def658bca3ef3828ae9c394951a61d76bbce2bdca8876faee4b65de5eaec",
+      "git_blob_sha1": "7eb176071db177c0bbbf4be358abf90983fbc3c5",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          128
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit-source.json",
+      "bytes": 13971,
+      "lf": 270,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "b08e14530f1ec4feb1dfc408ea3e1aca3906d956736d352ae5f3d733af67897c",
+      "git_blob_sha1": "43b900382bd7bbc4e4ac90f3e9c615f5deeb2941",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          270
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "bytes": 33588,
+      "lf": 722,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "8756c88cb061fb5799a7eb1627eb0ab16e92a08c6c512e9328d92b5601f548dd",
+      "git_blob_sha1": "17572d5dbdf1fdce1fd80e6b9c1f53bfce0676e9",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          722
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+      "bytes": 31109,
+      "lf": 480,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa",
+      "git_blob_sha1": "d0e502a747927894998b090389293c6e9e37f492",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          340
+        ],
+        [
+          341,
+          480
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy-source.json",
+      "bytes": 12539,
+      "lf": 162,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "cbab608d15cbbab81999f48abb24cf7d4ba85e642f98de1d14ee1701576b7942",
+      "git_blob_sha1": "c1cbeb92d283e94f1c3c0361a65420896174099f",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          162
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy.md",
+      "bytes": 19843,
+      "lf": 247,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "70940d632e70ef5428d80fc03e6ee7bd3ba0c07fc9da9827d97abee69cda4443",
+      "git_blob_sha1": "8ea99a40dbf3a9e32f4f02e7869f1e4f349b23ff",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          247
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy-source.json",
+      "bytes": 13951,
+      "lf": 277,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "04f17c26ff5a5ef7f169a6c3b1954687324cede0d5fdbc1d659f2cd2454a39a4",
+      "git_blob_sha1": "8f80ce455fee1e953447b5498cde3cc6a9b5c763",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          277
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "bytes": 23307,
+      "lf": 341,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+      "git_blob_sha1": "46c8717eda97e0b68b39a30870c454fee9cbeb36",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          175
+        ],
+        [
+          176,
+          341
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+      "bytes": 14209,
+      "lf": 266,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183",
+      "git_blob_sha1": "1e0763bcc81f4e29c03809c81d4e392d62941efd",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          266
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity.md",
+      "bytes": 16696,
+      "lf": 158,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "a853f711633973792b442e471c4f7169981d2e00aa67e13efdbc6536e463a7fb",
+      "git_blob_sha1": "59fd8cd1be681e6952b6a29482f25beafc605b04",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          158
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-source.json",
+      "bytes": 12168,
+      "lf": 263,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "6c3b0245464466c186ae55fe4db5d2755ecd57d71abd362178fd016a62eef551",
+      "git_blob_sha1": "23880a9da57969d3ad1910fbab45ac812643df36",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          263
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second.md",
+      "bytes": 21074,
+      "lf": 200,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "62f91ff5a54635dde07ab6442614fd0a01f1d9038dc054b011f2a00fdd5b190f",
+      "git_blob_sha1": "c3226d697123b448782c429ec612cb25ec91e650",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          200
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second-source.json",
+      "bytes": 13674,
+      "lf": 252,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "eedd3fa0d27dffa0b02c15aec6ae97b9a508183a52e67fedb9d687030d48964a",
+      "git_blob_sha1": "db83c1f40d355df4dfbd50fb07165b0cdfacc7cc",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          252
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/eighth-energy-premise-adoption.md",
+      "bytes": 9495,
+      "lf": 154,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "b705a8e340f547fdf759cb353aad91052e4256fe08f5acab770777fd76d21d3f",
+      "git_blob_sha1": "1bcd5b2b5638b63f5296d914db69f34faf9a1b39",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          154
+        ]
+      ],
+      "coverage": "full actual read"
+    },
+    {
+      "path": "work/restart-2026-10-12-0118/batch59-intake.json",
+      "bytes": 11953,
+      "lf": 158,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "02ce0457e9f72966e3587c9c3f5c1831a09141c13f17f479d0e0f2370760126c",
+      "git_blob_sha1": "22fafc07e360dbcef493ad87e4fffbb198c94de9",
+      "actual_read_ranges_lf": [
+        [
+          1,
+          158
+        ]
+      ],
+      "coverage": "full actual read"
+    }
+  ],
+  "explicit_source_binding_checks": [
+    {
+      "source": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+      "record": "frozen_main",
+      "target": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit-source.json",
+      "record": "frozen_inputs[0]",
+      "target": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit-source.json",
+      "record": "frozen_inputs[1]",
+      "target": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit-source.json",
+      "record": "review_artifact",
+      "target": "work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit-source.json",
+      "record": "frozen_main",
+      "target": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit-source.json",
+      "record": "earlier_audit_new_actual_reads[0]",
+      "target": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit-source.json",
+      "record": "earlier_audit_new_actual_reads[1]",
+      "target": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit-source.json",
+      "record": "frozen_inputs[0]",
+      "target": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit-source.json",
+      "record": "frozen_inputs[1]",
+      "target": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit-source.json",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit-source.json",
+      "record": "review_artifact",
+      "target": "work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy-source.json",
+      "record": "main_artifact",
+      "target": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy-source.json",
+      "record": "review_artifact",
+      "target": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy-source.json",
+      "record": "reviewed_frozen_package[0]",
+      "target": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy-source.json",
+      "record": "reviewed_frozen_package[1]",
+      "target": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[0]",
+      "target": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[1]",
+      "target": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[2]",
+      "target": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[3]",
+      "target": "work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[4]",
+      "target": "work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[5]",
+      "target": "work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[6]",
+      "target": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[7]",
+      "target": "work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[8]",
+      "target": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[9]",
+      "target": "work/restart-2026-10-11-2224/cjn-contraction-reachability-audit-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[10]",
+      "target": "work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[11]",
+      "target": "work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[12]",
+      "target": "work/restart-2026-10-11-2224/remote-main-unit-review.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-11-2224/batch55-intake.json",
+      "record": "frozen_packages[13]",
+      "target": "work/restart-2026-10-11-2224/remote-main-unit-review-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+      "record": "main_artifact",
+      "target": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-source.json",
+      "record": "exact_author_main",
+      "target": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-source.json",
+      "record": "exact_author_source",
+      "target": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-source.json",
+      "record": "exact_review_text",
+      "target": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity.md",
+      "matched_fields": "bytes, lf, cr, sha256, git_blob_sha1",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second-source.json",
+      "record": "reviewed_objects[0]",
+      "target": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second-source.json",
+      "record": "reviewed_objects[1]",
+      "target": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second-source.json",
+      "record": "review_manuscript",
+      "target": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob_sha",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/batch59-intake.json",
+      "record": "frozen_artifacts[0]",
+      "target": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/batch59-intake.json",
+      "record": "frozen_artifacts[1]",
+      "target": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/batch59-intake.json",
+      "record": "frozen_artifacts[2]",
+      "target": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/batch59-intake.json",
+      "record": "frozen_artifacts[3]",
+      "target": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/batch59-intake.json",
+      "record": "frozen_artifacts[4]",
+      "target": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/batch59-intake.json",
+      "record": "frozen_artifacts[5]",
+      "target": "work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity-second-source.json",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    },
+    {
+      "source": "work/restart-2026-10-12-0118/batch59-intake.json",
+      "record": "frozen_artifacts[6]",
+      "target": "work/restart-2026-10-12-0118/eighth-energy-premise-adoption.md",
+      "matched_fields": "bytes, LF, CR, sha256, git_blob",
+      "match": true
+    }
+  ],
+  "primary_source_actual_read": {
+    "url": "https://arxiv.org/html/2207.12247v2",
+    "type": "official arXiv v2 HTML primary paper",
+    "actual_returned_and_read": [
+      {
+        "ref": "turn86view0",
+        "rendered_line_range": [
+          190,
+          360
+        ]
+      },
+      {
+        "ref": "turn87view0",
+        "rendered_line_range": [
+          335,
+          390
+        ]
+      },
+      {
+        "ref": "turn87view1",
+        "rendered_line_range": [
+          549,
+          620
+        ]
+      },
+      {
+        "ref": "turn91view0",
+        "rendered_line_range": [
+          0,
+          96
+        ]
+      },
+      {
+        "ref": "turn91view1",
+        "rendered_line_range": [
+          608,
+          719
+        ]
+      }
+    ],
+    "actual_union_rendered_line_ranges": [
+      [
+        0,
+        96
+      ],
+      [
+        190,
+        390
+      ],
+      [
+        549,
+        719
+      ]
+    ],
+    "verified_scope": [
+      "Finite model, repeated-position formulation, sign/monotonicity theorem statement and qualifications of the zero-coupling baseline.",
+      "Restricted partition definition and its four conditions, ordered tail, Proposition 2, and the stated restriction-domain exclusions.",
+      "Equations (50)-(56): SAME/DIFFERENT branching and claimed exact contraction.",
+      "Fixed-restriction-list symmetry discussion; edge-subdivision parametrization and repeated-spin lemma."
+    ],
+    "full_paper_new_read": false,
+    "publisher_full_text_read": false,
+    "pdf_or_screenshots_read": false,
+    "correction_search_completed": false,
+    "use": "Identify the exact printed claims audited by CA/CR; do not use a purported repair of them as an AM59 premise."
+  },
+  "mathematical_reconstruction": {
+    "method": "Hand reconstruction of proofs and finite labelled counts; no new enumeration program and no numerical test used as proof.",
+    "cjn_restricted_audit": {
+      "status": "Verified within the stated restricted-partition domain",
+      "restricted_counts": {
+        "N1": 1,
+        "N2": 0,
+        "R": 1,
+        "signed_R": -1
+      },
+      "unrestricted_counts": {
+        "N1": 1,
+        "N2": 3,
+        "R": -2,
+        "signed_R": 2
+      },
+      "conditions_checked": [
+        "underlying root edge may exist with zero total current",
+        "neither restricted edge is uv or a self-loop",
+        "unmarked path-vertex parity",
+        "ordinary pin block cannot have empty boundary",
+        "ordered-tail convention does not multiply counts"
+      ],
+      "scope": "Counters the auxiliary arbitrary-restriction positivity assertion, not the final cumulant sign theorem."
+    },
+    "cjn_contraction_audit": {
+      "status": "Verified exact-contraction failure and reachable restricted failure",
+      "star_original_R": 0,
+      "star_contracted_R_by_pin_count": {
+        "2": 1,
+        "4": -2,
+        "6": 16
+      },
+      "reachable_restricted_counts": {
+        "N1": 4,
+        "N2": 0,
+        "R": 4,
+        "signed_R": -4
+      },
+      "reachable_unrestricted_counts": {
+        "N1": 5,
+        "N2": 31,
+        "R": -26,
+        "signed_R": 26
+      },
+      "N2_decomposition": "21+5+5; 21=9+6+6+0",
+      "corrected_identity": "R_same=R_contracted-D; R=R_contracted+R_different-D; D is a signed bad-reachability contribution.",
+      "remains_unproved_here": [
+        "general sign for the correction D",
+        "CR20 coefficientwise four/six-point counting inequalities",
+        "a repair of printed Eq. (43) or Eq. (52)"
+      ]
+    },
+    "AM59": {
+      "status": "Self-contained finite zero-field all-fixed-order proof closes the required premise gap",
+      "model": "finite graph, spins +/-1, finite nonnegative pair couplings including zero; labelled occurrences allow repeated physical sites",
+      "component_identity_checks": [
+        "Unnormalized source({u} symmetric-difference {r}) plus vacuum complete root-component weights; all integer/even currents retained.",
+        "Repeated endpoints cancel source but retain root; no division by G_ur, including zero channels.",
+        "Ghost-path switching is a colour-independent involution after fixing labelled total current.",
+        "Fixing complete component kills crossing and component-to-ghost currents and produces exactly Z_complement(h)^2.",
+        "Multiply by Z_full(h)^2 for the entire-function identity and continue from positive fields before taking zero-field derivatives.",
+        "Even labelled partitions yield P_C(L)=sum_pi 2^|pi| product_B D_C(B) with a common cancelled sign."
+      ],
+      "stage_inputs": "S_j for j<=m and M_j for j<m, simultaneously for all finite graphs",
+      "decisive_step": "The highest D_C(2m) is bounded above by U_full(2m), not assumed nonnegative; its multiplying remainder has degree at most 2m-2 and is nonnegative from older deletion monotonicity.",
+      "first_average": "Average the 2m root occurrences; coefficient becomes (2m-|S|)/m.",
+      "second_average": "Exchange the extra u,v and complement S; arithmetic average with coefficient |S|/m gives exactly 1.",
+      "exact_derivative": "d/dJ_uv U(A)=sum_{S odd subset A} U(u,S)U(v,A\\S)-U(u,v,A). This is a finite partition-function identity, not a derivative of an inequality.",
+      "induction_order": "S1 -> M1 -> S2 -> M2 -> ...; M_m is proved before its highest-order deletion nonnegativity is used for S_(m+1).",
+      "endpoint_checks": [
+        "zero couplings by finite analyticity",
+        "physical repeats by labelled partitions",
+        "extra u=v by constant formal sigma_u^2 coupling",
+        "deleted pins zero-extended while retained isolated spins remain spins"
+      ],
+      "not_claimed": [
+        "uniform growth in order",
+        "mixed/signed posterior-field extension",
+        "positive-time Taylor convergence",
+        "general Griffiths-Simon extension",
+        "infinite-volume all-order uniformity"
+      ]
+    },
+    "eighth_premise_adoption": {
+      "status": "AM59 supplies H4Mon/H6Mon and the needed D4/D6 deletion signs in the original domain",
+      "freshly_reconstructed_scope": "Complete old 480-LF E8 algebra, cut payments, original Pi0 joint budget, and stated fixed-real-R passage, under its explicitly named pre-existing SE50 and spectral/calibration inputs.",
+      "historical_ancestors_not_fully_reread": [
+        "SE50 exact main/source/review/freeze",
+        "FD/SB fixed-scale ancestors",
+        "RP",
+        "GM/HM",
+        "batch56 R6 body"
+      ],
+      "active_support": "I_*={i:q_i>0,F_i>0}; f=sqrt(q)F is positive there; A=sqrt(q)Gsqrt(q), Af<=alpha f implies true rho<=alpha.",
+      "source_preservation": "Full original nonnegative w; no additional q_x at the source endpoint; coupling deletion holds w,q fixed and does not differentiate adaptation.",
+      "payments": {
+        "Tf": 1088,
+        "TA": 1088,
+        "TP": 272,
+        "cut_multiplicities": [
+          2,
+          10,
+          20
+        ],
+        "total": 18496,
+        "form": "136^2 alpha^4 T0"
+      },
+      "PSD_checks": "Use actual Gram structure or entrywise nonnegative-kernel domination with absolute vectors; do not infer Loewner order from entrywise bounds or declare arbitrary flattenings/B PSD.",
+      "single_spin_check": "kappa8=-272 gives equality in the stated energy constant.",
+      "source_cube": "0<=eta<=w with unchanged w,q,T0; no separate adaptation required for eta.",
+      "Pi0": "Original shared-root four-current law 4 f_k^2 g/T0 dQ_k dQ_k, source average before square.",
+      "Pi0_ratio_domain": "T0>0 and active root k in I_*; g>=q_k^2>0 on this support, not at every possible q_k=0 root.",
+      "joint_budget": "E_Pi0[d6/g+60 d4+240 g^2] <= 136^2 alpha^4, from the 1+15+15 nonnegative decomposition.",
+      "fixed_R_limit": "Fix arbitrary real R, retain Gaussian w_R and q_R=w_R/lambda_R; finite free-box fourth energy by dominated convergence, eighth energy by seven-index Fatou. No infinite Pi0 construction or observation-time/R limit interchange.",
+      "remains_open": [
+        "original positive-time RF39 weighted actual energy fee",
+        "full critical 3D non-Gaussian conformal all-scale limit"
+      ]
+    }
+  },
+  "historical_review_accounting": {
+    "AM59_existing_votes": 2,
+    "existing_AM59_reviews_fully_read_and_bound": true,
+    "second_reviewer_independence": "The second source records not reading the first review; this reviewer verifies the record and proof, not the unobserved whole execution history.",
+    "E8_old_review": "Its original conditional H4Mon/H6Mon scope is preserved; batch59 adoption supplies premises additively.",
+    "no_votes_transferred_to_E8_or_GM_HM": true,
+    "no_existing_review_or_frozen_author_file_rewritten": true,
+    "navigation_note": "The old batch55 intake's historical README snapshot is not confused with the later current README; no frozen mathematics identity conflict was found."
+  },
+  "targeted_merge_summary_check": {
+    "path": "/workspace/scratch/d781838df207/checkpoint_merge_20261012/merge-note.draft.md",
+    "actual_read_ranges_lf": [
+      [
+        31,
+        54
+      ]
+    ],
+    "observed_identity": {
+      "bytes": 11008,
+      "lf": 79,
+      "sha256": "e1beeb5d163d20ab487a886f9757c3eba66a6954366d1b975372b54158cb6d1e",
+      "git_blob_sha1": "6d4b0a4419632ae72e71187e5e9b870e89bc3aef"
+    },
+    "mathematical_scope": "Section 3 rows 55/59 and Section 4 AM induction/deletion bridge; other displayed batch rows not mathematically reviewed.",
+    "result": "No mathematical error found; two precision edits and an original-source/active-root/fixed-R reminder sent to root.",
+    "suggested_edits": [
+      "State finite zero-field +/-1 ferromagnetic model explicitly.",
+      "Describe the first root-occurrence average and the second extra-vertex exchange/arithmetic average explicitly.",
+      "Keep original source, active-root Pi0 and fixed-real-R tensor-limit scope."
+    ],
+    "root_followup": "Root later reported adopting the two AM clarifications and completing its own final 79-LF readback; this is a message report, not a claim that this reviewer reread the updated full draft.",
+    "new_mathematical_review_votes": 0
+  },
+  "read_and_administration_recovery": {
+    "CR_review_source_truncated_initial_echo": "Recovered by a separate full 1-270 LF display and actual read.",
+    "checkpoint_commit_object_assertion": "Stopped a read-only administration script; corrected to checkpoint_commit.sha and reran successfully.",
+    "oversized_tree_metadata_echo": "Truncated; no full-body reading credit from the omitted metadata.",
+    "earlier_JSON_output_parse_failure": "No successful stored verification was assumed from the failed parse; the final guarded script completed with exit code 0 and 42 verified bindings.",
+    "all_recorded_full_read_ranges_really_displayed_and_read": true
+  },
+  "write_and_protection_policy": {
+    "only_new_paths": [
+      "/workspace/scratch/d781838df207/checkpoint_merge_20261012/reviews/review-55-59.md",
+      "/workspace/scratch/d781838df207/checkpoint_merge_20261012/reviews/review-55-59-evidence.json"
+    ],
+    "input_files_mutated": 0,
+    "git_or_remote_writes": 0,
+    "other_unit_writes": 0,
+    "AGENTS2_body_reads": 0,
+    "new_mathematical_simulations": 0,
+    "Python_runtime": "uv run python",
+    "final_delivery_gate": "After actual complete evidence readback, recompute all 117 branch identities and exact fixed-commit Git blobs; require the same manifest SHA256 and report identity; provide both final deliverable identities in the handoff."
+  }
+}
+

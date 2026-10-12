@@ -1,0 +1,375 @@
+{
+  "schema": "ising-3.3.5-author-source-record-v1",
+  "unit": "Ising 3.3.5",
+  "development": 56,
+  "title": "The sharp sixth source energy without coupling monotonicity",
+  "date_utc": "2026-10-11",
+  "prepared_utc": "2026-10-11 23:17:19 UTC",
+  "artifact": {
+    "file": "sixth-energy-without-coupling-monotonicity.md",
+    "identity": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 24504,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob_sha1": "208848542d834d7a97873ffe0efe968f849f4a74"
+    },
+    "final_author_read": {
+      "ranges_inclusive": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          422
+        ]
+      ],
+      "complete": true,
+      "state": "Whole saved final main read back; no edits after this read.",
+      "encoding": "UTF-8",
+      "line_endings": "LF, no CR"
+    }
+  },
+  "status": {
+    "original_problem": "OPEN",
+    "result": "Author-frozen new proof of the sharp complete sixth one-source energy, with the full deterministic source cube and original fixed-real-scale passage.",
+    "finite_bound": "h^2 <= 4||P(f)||^2 + 24<a,P(Af)> + 36<a,A_1^2 a> <= (28 alpha^2 + 36 rho^2) T0 <= 64 alpha^2 T0",
+    "coupling_monotonicity_premises": [],
+    "nonauthor_complete_votes_at_author_freeze": 0,
+    "independent_review": "Pending; this record is an author source record, not a review vote.",
+    "unchanged_earlier_status": "Development 55 remains conditionally reviewed under its explicit H4Mon and H6Mon assumptions."
+  },
+  "authorship": {
+    "principal_author": "/root/cjn8_independent_review",
+    "coauthor": "/root",
+    "principal_author_work": [
+      "Reconstructed and hand-checked the needed physical sixth-sign proof from Sylvester's three-replica method, including all local cases.",
+      "Derived the one-sided root-domination bound and the alternate-root complete energy contractions.",
+      "Wrote this new main and source record."
+    ],
+    "root_work": [
+      "Separately hand-checked the three-copy transformation, sixth-root phases, conjugate coordinate and every neutral-monomial sign step.",
+      "Separately hand-checked root domination, both complete contractions, and the coefficients 4,24,36 and sharp final constant 64.",
+      "Requested the full source-cube, repeated-pin, zero-case and original fixed-scale scope in the author manuscript."
+    ],
+    "role_boundary": "Both checks are author checks. The principal author's earlier independent conditional review of Development 55 supplies no independent vote on Development 56."
+  },
+  "proof_domains": {
+    "model": "Finite zero-field pair Ising ferromagnet on a loopless finite graph; finite nonnegative couplings, including zero couplings; nonnegative full physical source and fixed adapted observation rates.",
+    "physical_sixth_sign": "All labelled physical six-tuples, including arbitrary repeated pins and the all-six-at-one-isolated-spin case.",
+    "replica_proof": "Self-contained finite proof in R6-7 through R6-14, with a positive absolutely convergent expansion, local phase neutrality, all four local spin cases modulo simultaneous sign reversal, and even total U exponent.",
+    "original_current_input": "The earlier exact zero-field marked-root two-current covariance identity; differentiated only with respect to finite observation fields, not a coupling.",
+    "deletion_facts_used": [
+      "0 <= B_C <= A",
+      "P_C >= 0",
+      "D_C = P - P_C <= P"
+    ],
+    "new_contraction": "R6-19 root domination; R6-22 covariance contraction; R6-23 alternate-root source contraction; R6-24 complete ordered five-slot squared norm.",
+    "full_source_cube": "Every deterministic 0 <= eta <= w, with the original w, q, F and T0 on the right; no eta-specific normalization or rates.",
+    "infinite_volume": "Each fixed real R >= 1, original critical free state on Z^3, original Gaussian source and lambda_R, genuine free-box source truncations with full unobserved physical source, fixed original observation rates, fourth-square dominated convergence and sixth-square Fatou.",
+    "optimality": "One isolated spin attains constant 64 in the finite adapted class; no saturation claim for the critical lattice.",
+    "withheld": [
+      "No proof of H4Mon or H6Mon.",
+      "No assertion D_C >= 0, no recovery of the old deletion-fourth Gram payment.",
+      "No repair or unconditional clearance of the consulted CJN auxiliary-proposition proof chain.",
+      "No unconditional upgrade of Development 55's eighth-order or joint Gram results.",
+      "No all-order or positive-time result, no relative cumulative budget at fixed positive observation strength.",
+      "No uniform convergence rate as R varies, no time-derivative/infinite-observation-limit interchange.",
+      "No resolution of the macroscopic fourth-amplitude and conformal-limit conjunction."
+    ]
+  },
+  "local_direct_inputs": [
+    {
+      "name": "SE50 exact checkpoint",
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/exact/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+        "bytes": 27784,
+        "LF": 421,
+        "CR": 0,
+        "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+        "git_blob_sha1": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a"
+      },
+      "also_read_at": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "actual_read_ranges_inclusive": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          421
+        ]
+      ],
+      "subsequent_bounded_rechecks": [
+        [
+          1,
+          80
+        ],
+        [
+          225,
+          285
+        ],
+        [
+          285,
+          320
+        ]
+      ],
+      "scope": "Complete prior checkpoint was read in this agent's task. The first combined output containing its latter portion was truncated externally; that portion was replayed alone and read completely.",
+      "adopted": "Finite original root identity SE8-9 and ordinary fourth-current sign; full-source adaptation and original-scale conventions.",
+      "not_adopted": "No H4Mon-dependent comparison or deletion-fourth Gram consequence, and no retrospective independent review vote for the full checkpoint."
+    },
+    {
+      "name": "RP original marked-root law",
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+        "bytes": 15923,
+        "LF": 266,
+        "CR": 0,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob_sha1": "016dbf0d0bddadbda6910aa0f24852657732f497"
+      },
+      "actual_read_ranges_inclusive": [
+        [
+          1,
+          200
+        ]
+      ],
+      "adopted": "Original marked-root normalization, field partition-ratio representation, complete union component and RP1-3.",
+      "boundary": "Later parts and every ancestor's full proof are not claimed newly read here. The current identity is an explicit earlier structural input, not a newly reproduced switching-lemma proof."
+    },
+    {
+      "name": "DE original calibration",
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md",
+        "bytes": 28592,
+        "LF": 371,
+        "CR": 0,
+        "sha256": "099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070",
+        "git_blob_sha1": "17865c6a8961b1b8f948e45893af0626473bb3e1"
+      },
+      "actual_read_ranges_inclusive": [
+        [
+          226,
+          255
+        ]
+      ],
+      "adopted": "DE20: positive spectral measure and Gaussian Fourier transform give the original convolution maximum; free-domain comparison.",
+      "boundary": "Only this bounded domain is used."
+    },
+    {
+      "name": "FD original all-real scale conventions",
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md",
+        "bytes": 16779,
+        "LF": 273,
+        "CR": 0,
+        "sha256": "edcbd10879e669e1113897d7c43952dd7c10571640b96983a50cfb8d168b2f6a",
+        "git_blob_sha1": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f"
+      },
+      "actual_read_ranges_inclusive": [
+        [
+          217,
+          248
+        ]
+      ],
+      "adopted": "FD22-23: original calibration and fixed-real-scale free-box passage conventions.",
+      "boundary": "No other result is imported from this bounded read."
+    }
+  ],
+  "primary_external_sources": [
+    {
+      "author": "Garrett S. Sylvester",
+      "title": "Representations and inequalities for Ising model Ursell functions",
+      "publication": "Communications in Mathematical Physics 42, 209-220 (1975)",
+      "doi": "10.1007/BF01608973",
+      "official_url": "https://link.springer.com/article/10.1007/BF01608973",
+      "official_read": {
+        "tool_reference": "turn218view1",
+        "range": "Whole returned official publisher page, 198 extracted lines.",
+        "supplied": "Official bibliographic identity and abstract: signs for n = 2,4,6 and a stronger unnormalized numerator coefficient claim.",
+        "limitation": "Publisher preview only; no full proof PDF was obtained from this endpoint."
+      },
+      "author_uploaded_text_url": "https://www.researchgate.net/publication/38328356_Representations_and_inequalities_for_Ising_model_Ursell_functions",
+      "author_uploaded_text_read": {
+        "attribution": "The host identifies Garrett Sylvester as the uploader of the primary paper content, uploaded March 26, 2015.",
+        "total_extracted_html_lines": 4528,
+        "actual_displayed_ranges": [
+          {
+            "tool_reference": "turn220view0",
+            "lines_inclusive": [
+              0,
+              915
+            ]
+          },
+          {
+            "tool_reference": "turn222view0",
+            "lines_inclusive": [
+              780,
+              1396
+            ]
+          },
+          {
+            "tool_reference": "turn222view1",
+            "lines_inclusive": [
+              1290,
+              1864
+            ]
+          }
+        ],
+        "contiguous_read_union_inclusive": [
+          0,
+          1864
+        ],
+        "adopted_scope": "Front matter and model, Section 2 replica/cumulant method, and the non-strict n=6 part of Theorem 3.1 through its concluding argument near line 1837.",
+        "boundary": "The next strictness argument begins in the final displayed segment but was not fully read. Additional find results located later portions but do not establish a contiguous later read. No complete later theorem or full stronger derivative proof is claimed.",
+        "ocr_limitations": "The author text is heavily spaced OCR with omitted or damaged formulas, including parts of (2.5), (3.2), (3.3), and (3.5). No clear full PDF was read.",
+        "manual_reconstruction": "The main gives and hand-checks every identity it uses: omega rotation, conjugate t5 coordinate, three-copy quadratic identity, normalized sixth-cumulant identity, absolute expansion, neutrality, all four local cases, local sign and even global U parity.",
+        "attribution_boundary": "The physical sixth-sign theorem and replica method are Sylvester's. The new contribution claimed here is the root-domination route to the sharp complete sixth energy and stated consequences."
+      }
+    },
+    {
+      "author": "S. B. Shlosman",
+      "title": "Signs of the Ising model Ursell functions",
+      "publication": "Communications in Mathematical Physics 102, 679-686 (1986)",
+      "doi": "10.1007/BF01221652",
+      "official_url": "https://link.springer.com/article/10.1007/BF01221652",
+      "read": {
+        "tool_reference": "turn218view0",
+        "range": "Whole returned publisher preview, 199 extracted lines.",
+        "scope": "Official bibliographic identity and abstract announcing all-order zero-field signs."
+      },
+      "use": "Located as historical context only; not a proof input.",
+      "limitation": "No full proof was obtained; no all-order sign theorem is used as coupling monotonicity."
+    }
+  ],
+  "held_external_chain_context": {
+    "source": "Camia-Jiang-Newman, arXiv:2207.12247v2",
+    "url": "https://arxiv.org/html/2207.12247v2",
+    "scope": "The previously frozen source audit records the earlier full reading and its exact auxiliary-proposition counterexample. This new proof does not use the CJN monotonicity conclusion or auxiliary Proposition 2.",
+    "new_task_bounded_reopen": {
+      "tool_reference": "turn216view0",
+      "lines_inclusive": [
+        576,
+        768
+      ]
+    },
+    "original_theorem_status": "No claim that the paper's main theorem is false. A failure of the stronger restricted auxiliary statement does not alone refute the unrestricted theorem.",
+    "audit_main_identity": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+      "bytes": 13858,
+      "LF": 169,
+      "CR": 0,
+      "sha256": "f01d8fe16bc743795a1146d80a3390d5647b70511bae264b6c98cf3e8e79e9ec",
+      "git_blob_sha1": "0de76adb44b27f7f95ddbe524981ce87eb6f0a0a"
+    },
+    "audit_source_identity": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+      "bytes": 14207,
+      "LF": 355,
+      "CR": 0,
+      "sha256": "e2e7ee743bd9bd7b669e73100c1d08e5a49266a17fa1094dc437b922649be9ce",
+      "git_blob_sha1": "249e916a613dab3a6538f996e4dfacd5c28fb965"
+    }
+  },
+  "unchanged_prior_files": [
+    {
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/exact/batch50-independent-review.md",
+        "bytes": 16903,
+        "LF": 189,
+        "CR": 0,
+        "sha256": "f0218b26fdc281ce510419ecf83c23d3782210082ec8eb932bf9aca2c8181c10",
+        "git_blob_sha1": "a3e0730ce1ec578af93de04f7464f434c64448b1"
+      },
+      "reading": "Whole 1-189 lines previously read after replaying an initially truncated combined output.",
+      "role": "Historical review only; no fresh source clearance or new vote."
+    },
+    {
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+        "bytes": 31109,
+        "LF": 480,
+        "CR": 0,
+        "sha256": "86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa",
+        "git_blob_sha1": "d0e502a747927894998b090389293c6e9e37f492"
+      },
+      "reading": "Whole 1-480 lines previously read for the separately frozen nonauthor review.",
+      "role": "Earlier authors root and relative_flow; the conditional theorem is unchanged."
+    },
+    {
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/eighth-cumulant-relative-energy-source.json",
+        "bytes": 12539,
+        "LF": 162,
+        "CR": 0,
+        "sha256": "cbab608d15cbbab81999f48abb24cf7d4ba85e642f98de1d14ee1701576b7942",
+        "git_blob_sha1": "c1cbeb92d283e94f1c3c0361a65420896174099f"
+      },
+      "reading": "Whole 1-162 lines previously read for the separate review.",
+      "role": "Frozen prior source record; not an input validating the new proof."
+    },
+    {
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy.md",
+        "bytes": 19843,
+        "LF": 247,
+        "CR": 0,
+        "sha256": "70940d632e70ef5428d80fc03e6ee7bd3ba0c07fc9da9827d97abee69cda4443",
+        "git_blob_sha1": "8ea99a40dbf3a9e32f4f02e7869f1e4f349b23ff"
+      },
+      "role": "The present principal author's earlier nonauthor CONDITIONAL ALGEBRA PASS, unchanged."
+    },
+    {
+      "identity": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy-source.json",
+        "bytes": 13951,
+        "LF": 277,
+        "CR": 0,
+        "sha256": "04f17c26ff5a5ef7f169a6c3b1954687324cede0d5fdbc1d659f2cd2454a39a4",
+        "git_blob_sha1": "8f80ce455fee1e953447b5498cde3cc6a9b5c763"
+      },
+      "role": "Frozen prior review source record, unchanged."
+    }
+  ],
+  "instructions_and_write_scope": {
+    "remote_guide": "Remote main 36dd5e1 AGENTS.md was completely read earlier in the delegated task.",
+    "local_guide_identity": {
+      "path": "AGENTS.md",
+      "bytes": 998,
+      "LF": 31,
+      "CR": 0,
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+      "git_blob_sha1": "7420ad91d0284bae8b03d6ade14b414c04de92a6"
+    },
+    "local_guide_read": "Whole 1-31 lines read earlier; its distinct local identity was rechecked.",
+    "AGENTS2_body_read": false,
+    "current_authorization": "Parent explicitly authorized only the two new Development 56 author files in work/restart-2026-10-11-2224/.",
+    "targets_confirmed_absent_before_writing": true,
+    "current_task_written_files": [
+      "sixth-energy-without-coupling-monotonicity.md",
+      "sixth-energy-without-coupling-monotonicity-source.json"
+    ],
+    "other_units_written": false,
+    "instructions_written": false,
+    "git_objects_or_refs_written": false,
+    "earlier_frozen_files_mutated": false,
+    "prior_identity_recheck_utc": "2026-10-11 23:17:19 UTC"
+  },
+  "retrieval_failures_and_limits": [
+    "An initial combined search/open response was externally truncated; it is not credited as a new complete source read.",
+    "A guessed Project Euclid article endpoint returned InternalError and no body.",
+    "The Project Euclid volume page led to a WebsiteUnavailable/Incapsula iframe; no bypass was attempted and no paper text was read there.",
+    "The direct Springer PDF endpoints for Sylvester and Shlosman redirected to subscription previews; no PDF body was obtained.",
+    "The author-uploaded Sylvester PDF download link returned InternalError; the successfully returned primary OCR text supplied the bounded proof reading instead.",
+    "Formula gaps in the OCR were resolved by the explicit author-side mathematical reconstruction in the main, not by asserting an unseen formula or a full PDF read.",
+    "Further broad source searches stopped once the finite self-contained sixth-sign proof and new energy argument were available."
+  ],
+  "process": {
+    "mathematics": "Hand derivations only, including all four local spin cases; no mathematical program, symbolic algebra, enumeration program, simulation, numerical experiment or legacy mathematical test.",
+    "code_use": "Text retrieval and artifact writing, UTF-8/line-ending inspection, JSON metadata and cryptographic byte identities only.",
+    "git_blob_identity": "Computed as SHA-1 of the standard blob header and bytes without writing a Git object.",
+    "artifact_checks": "Whole final main read back. Source record must be wholly read, parsed and binding-checked after this write; resulting source identity is reported in the handoff rather than self-embedded."
+  }
+}

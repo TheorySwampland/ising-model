@@ -1,0 +1,128 @@
+{
+  "schema": "ising-3.3.5.batch60-intake.v1",
+  "unit": "Ising 3.3.5",
+  "development": 60,
+  "actor": "/root",
+  "recorded_utc": "2026-10-12 02:24:21 UTC",
+  "status": "ADOPTED: four sharp unbalanced eighth frames, after one complete independent review. Remaining three eighth cuts and positive-time RF39 are not proved.",
+  "original_problem_status": "OPEN",
+  "frozen_artifacts": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-unbalanced.md",
+      "name": "eighth-frames-unbalanced.md",
+      "bytes": 24954,
+      "LF": 319,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "c558049cebd425e5fb2627214c4b2fbb1a76be5b362f3f8c35200754fa5ec388",
+      "git_blob": "cf86198e305cf4113a65aab5afa7b3bf44a43226"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/eighth-frames-unbalanced-source.json",
+      "name": "eighth-frames-unbalanced-source.json",
+      "bytes": 16969,
+      "LF": 321,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "e39c1835bdac7b2629774c64f289d8749615217a4ff0ccbbf1e0f32fa5b751e4",
+      "git_blob": "461aceccb1f7aaa09c683234315a2af9c20ea6fb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-eighth-frames-unbalanced.md",
+      "name": "review-eighth-frames-unbalanced.md",
+      "bytes": 20341,
+      "LF": 177,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "9f437f56331c5021d37687e3589c07c94ffd5153179e9969e127a58017847672",
+      "git_blob": "4d619bdf62f2d8bed99c2595c8930d412f614c3b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-eighth-frames-unbalanced-source.json",
+      "name": "review-eighth-frames-unbalanced-source.json",
+      "bytes": 14067,
+      "LF": 249,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "6df23715c9f076306affa8da22b23996e71a30622f04a197e5eef3e1e0319b24",
+      "git_blob": "83e8ded7c082b687f2a066da994f73d230679bb3"
+    }
+  ],
+  "roles": {
+    "principal_author": "/root/remote_delta_oct12",
+    "root": "Route selection, complete author-side intake and manual verification; no nonauthor vote.",
+    "nonauthor_reviewer": "/root/fixed_time_oct12",
+    "complete_nonauthor_votes": 1,
+    "independence": "Reviewer waited for the final author freeze and did not read an unfrozen manuscript or contribute its derivation. Earlier57/59 review votes are not transferred. Reviewer's58 authorship is disclosed and RF39 is a boundary, not a UF proof input.",
+    "historical_freeze": "The frozen author pair still records zero votes at its earlier author freeze; the separate later complete review and this intake record the completed one vote."
+  },
+  "root_readback": {
+    "main": "All319LF in untruncated1-170 and171-319. Concatenation of the actual full root outputs equals the final24954B main exactly.",
+    "author_source": "Complete321LF, JSON parsed; exact displayed text equals final16969B source.",
+    "review": "Complete177LF report and249LF source read, with exact subsequent UTF8 equality to those complete root outputs.",
+    "bindings": "All author main/input bindings and review main/source/self/direct-input identities matched the actual frozen local UTF8 and previously read57/58/59 texts.",
+    "manual_check": "All legal marked triples, five top-product classes, every secondary branch condition, coefficient mass, signed-input estimates and fixed-real-R passage checked by hand. No mathematical program."
+  },
+  "adopted_results": [
+    {
+      "labels": "UF1-7",
+      "statement": "For arbitrary finite zero-field ferromagnetic pair models and fixed nonnegative rates, the complete pure eighth2|6 and6|2 operator norms are at most272rho^4.",
+      "proof_check": "AM17 gives six2AQ and ten2PP terms. Choosing inputs x,b makes each a permuted A1|1 tensor Q1|5 or P1|3 tensor P1|3. Nonnegative kernels act on absolute signed inputs; 192+80=272."
+    },
+    {
+      "labels": "Section4; UF8-14",
+      "statement": "The one-input Gram matrix satisfies Gamma_ij<=272^2(A^8)_ij entrywise. Thus the complete1|7 and7|1 norms are at most272rho^4.",
+      "proof_check": "A connected incidence graph of two/four occurrence blocks has an Euler trail. Its passages select only the permitted fourth matchings. PP/PP and both mixed classes connect; AQ/AQ five classes of multiplicity1,5,5,5,20 use the displayed legal sixth decompositions. Each quartet retains at least two of e,f,g; no fixed alternating cycle or fixed i-to-j path occurs. All product-specific choices are legal with coefficient mass272 per copy. No trace or summed free endpoint."
+    },
+    {
+      "labels": "Finite sharpness",
+      "statement": "One zero-field spin gives -kappa8=272, hence equality272q^4 at every stated cut.",
+      "proof_check": "Repeated-pin identity12*1*16+20*2^2=272 checked by hand; only the finite-class constant is asserted sharp."
+    },
+    {
+      "labels": "UF15-16",
+      "statement": "For each fixed realR>=1 and the original critical-free-state q_R, the same four actual full tensor operators have norm<=272rho_R^4<=272.",
+      "proof_check": "Original infinite-state calibration retained in genuine free boxes; entrywise covariance comparison tested on absolute vectors. Finite input/output tensor coefficients pass by cylinder moments, full output norms by increasing squared sums, and general inputs by density. No infinite current law or positive-time interchange."
+    }
+  ],
+  "source_scope": {
+    "direct_proof_inputs": "Exact57 fixed-matching fourth and structured sixth estimates plus AM59 finite signs and marked cut, with their disclosed proven hypotheses. No older55 Gram proof is an input to UF.",
+    "root_ancestor_reads": "Root already completely read the new57 and59 main/source in this continuation; no additional external full-paper or unseen ancestor read is inferred here.",
+    "external_primary_reads_new_for60": [],
+    "other_unit_authority": "No unit rank is used. All conclusions follow from stated hypotheses and proof; other units remain read-only."
+  },
+  "boundaries": {
+    "proved_cuts": [
+      "1|7",
+      "2|6",
+      "6|2",
+      "7|1"
+    ],
+    "unproved_cuts": [
+      "3|5",
+      "4|4",
+      "5|3"
+    ],
+    "no_general_tensor_network_claim": true,
+    "no_source_adaptation_needed": true,
+    "no_full_one_source_tenth_energy": true,
+    "no_posterior_field_eighth_frame": true,
+    "RF39": "OPEN: the actual positive-time full original-source-cube eighth fee is not paid by these initial pure frames.",
+    "original_problem": "The original fixed amplitude/exponent, all-real-mesh unique field and all Schwartz moments, non-Gaussianity, full scalar OS/clustering, smooth separated kernels and full Mobius/SCT remain an open conjunction."
+  },
+  "publication_scope": {
+    "branch": "research/ising-3.3.5-checkpoint-20261009-1443-98b049",
+    "expected_parent": "8e810c47389f111dc9643280a3ccd0f8e9b88527",
+    "new_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118",
+    "files": "These four exact author/review files plus this intake only.",
+    "required_preservation": "All prior own-unit blobs and every non-own root/research entry must remain unchanged; only new declared paths and their ancestor tree identities may be added/changed.",
+    "main_updated": false,
+    "other_units_modified": false,
+    "AGENTS2_body_read": false,
+    "old_backend_termination": "UNKNOWN",
+    "old_unpublished_recovery": "UNKNOWN",
+    "mechanism": "Candidate preservation verification, immediate ref read, non-force expected-parent CAS, then actual immutable-commit full UTF8 readback. No future publication observation is recorded here.",
+    "mathematical_programs": false,
+    "permitted_code": "Text, UTF8, JSON, paths, hashes and Git identity only."
+  }
+}

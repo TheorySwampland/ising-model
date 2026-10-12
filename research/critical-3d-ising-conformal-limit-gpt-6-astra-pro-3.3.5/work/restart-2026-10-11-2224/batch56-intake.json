@@ -1,0 +1,420 @@
+{
+  "schema": "ising-3.3.5/restart-batch56-intake/v1",
+  "unit": "Ising 3.3.5",
+  "development": 56,
+  "writer": "/root",
+  "prepared_utc": "2026-10-11 23:33:03 UTC",
+  "original_target_status": "OPEN",
+  "result": {
+    "model": "Finite zero-field loopless pair ferromagnet with finite nonnegative couplings, original full physical source w>=0 and fixed q>=0 adapted by q_i F_i<=alpha w_i.",
+    "complete_bound": "sup_(0<=eta<=w) ||kappa6(X_eta,s^5)||_HS^2 <= (28 alpha^2+36 rho^2) T0 <=64 alpha^2 T0, rho=||A||<=alpha.",
+    "constant": "64 is optimal in the stated finite adapted class, attained by one spin; separate optimality of 28 and 36 is not asserted.",
+    "proof": [
+      "Self-contained Sylvester three-replica specialization gives the physical sixth sign for arbitrary repeated pins and zero couplings.",
+      "Exact original marked-root/current identity, 0<=B_C<=A and P_C>=0 give the one-sided D_C=P-P_C<=P; no D_C>=0.",
+      "Root domination H<=2f_a P_bcde+2(A_bc a_ade+A_bd a_ace+A_be a_acd).",
+      "Alternate-root contractions give ||H||^2<=4||P(f)||^2+24<a,P(Af)>+36<a,A_1^2a>.",
+      "Original source adaptation pays the first two terms and the covariance operator bound pays the last; no additive variance term or observation count."
+    ],
+    "full_source": "All unobserved physical source sites remain. Complete ordered five-observation tuples include every physical collision. The entire deterministic source cube uses the same w,q,F,T0.",
+    "zero_cases": "Rate-zero coordinates and source-free components contribute zero; no division by a zero rate, T0,V or rho.",
+    "real_scales": "For every fixed real R>=1, retain the original Gaussian w_R, q_R=w_R/lambda_R and full critical free state. Genuine free boxes, full source dominated convergence, fourth-square summability and sixth-square Fatou give T6,R<=64 T4,R=384 V_R J3(R). No uniform-in-R convergence rate, countable current law or posterior-time interchange is asserted.",
+    "no_coupling_monotonicity_premise": true
+  },
+  "review": {
+    "decision": "PASS",
+    "completed_nonauthor_votes": 1,
+    "reviewer": "/root/relative_flow_oct11",
+    "authors": [
+      "/root/cjn8_independent_review",
+      "/root"
+    ],
+    "author_freeze": "2026-10-11 23:18:54 UTC",
+    "reviewer_freeze": "2026-10-11 23:31:00 UTC",
+    "revisions_required": false,
+    "role_boundary": "Reviewer authored the separate Development 55 and contraction audit, but did not contribute to this sixth-proof derivation. The author who reviewed Development 55 cannot reuse that vote on this new proof. Root's derivation checks are author checks.",
+    "scope": "Complete new proof, source/repeated/zero cases, optimal universal constant and every fixed-real-R passage; not a fresh complete review of all current-theory ancestors.",
+    "withheld": [
+      "No H4Mon or H6Mon.",
+      "No nonnegativity of every D_C or deleted-fourth Gram payment.",
+      "No unconditional upgrade of Development 55's eighth/joint Pi0 theorem.",
+      "No all-order or positive-time relative tensor theorem.",
+      "No fixed positive observation strength original-T0 budget.",
+      "No original conformal-limit solution."
+    ]
+  },
+  "frozen_packages": [
+    {
+      "file": "sixth-energy-without-coupling-monotonicity.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 24504,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob_sha1": "208848542d834d7a97873ffe0efe968f849f4a74"
+    },
+    {
+      "file": "sixth-energy-without-coupling-monotonicity-source.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity-source.json",
+      "bytes": 19477,
+      "LF": 375,
+      "CR": 0,
+      "sha256": "b70e2e7ab24cea9ad5ba136f4f126c243812300235781cfc74fa25b4ac10e683",
+      "git_blob_sha1": "60bb21bf1ee3155b4199ca194b0c9b242f550975"
+    },
+    {
+      "file": "review-sixth-energy-without-coupling-monotonicity.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 16158,
+      "LF": 222,
+      "CR": 0,
+      "sha256": "01b546ebc4a1543c3eb8fddbbb532d53154813e4310354f0080bc6c395c4b3cc",
+      "git_blob_sha1": "da05aa892f14610796752e6bf82db67fa7c3b9ed"
+    },
+    {
+      "file": "review-sixth-energy-without-coupling-monotonicity-source.json",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-sixth-energy-without-coupling-monotonicity-source.json",
+      "bytes": 14653,
+      "LF": 225,
+      "CR": 0,
+      "sha256": "70babdccc735fd89487f72ab8312b1934faad4e72e8da350b6e7d59dff29edf6",
+      "git_blob_sha1": "4abfc991301e203395db4fb30aa67cdd613d3950"
+    }
+  ],
+  "root_reading": {
+    "main_complete_ranges": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        422
+      ]
+    ],
+    "author_source_complete_range": [
+      1,
+      375
+    ],
+    "review_complete_range": [
+      1,
+      222
+    ],
+    "review_source_complete_range": [
+      1,
+      225
+    ],
+    "scope": "All four current frozen bodies directly and completely read; root also hand-checked the replica construction and energy contractions as a coauthor.",
+    "primary": {
+      "official_url": "https://link.springer.com/article/10.1007/BF01608973",
+      "root_official_ref": "turn224view0",
+      "root_author_copy_url": "https://www.researchgate.net/publication/38328356_Representations_and_inequalities_for_Ising_model_Ursell_functions",
+      "root_refs": [
+        "turn224view1",
+        "turn225view0",
+        "turn225view1"
+      ],
+      "scope": "Official bibliographic/abstract preview, author attribution/front matter and the needed non-strict sixth-sign replica proof region; not a clear full publisher PDF or whole later derivative theorem.",
+      "formula_policy": "Every needed identity is given in the new manuscript and independently checked by hand; damaged OCR is not treated as proof of an unseen formula."
+    },
+    "ancestor_limits": "Exact old root identity and ordinary fourth sign remain specified structural inputs. The independent review traces RP1-3, SE8-9, NL1-3 and NW3 within explicit bounded domains; no all-history proof vote is inferred."
+  },
+  "FW13_input_replacement": {
+    "reader": "/root/cjn8_independent_review",
+    "role": "New sixth-proof principal author; this is a bounded input-substitution audit, not an independent review of that proof or a new complete FW vote.",
+    "remote_commit": "b1411f1b3689626026c1694aba1e6204f1cbfeda",
+    "full_reads": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/drafts/batch54-fifth-energy-window.unfrozen.md",
+        "bytes": 25514,
+        "LF": 463,
+        "CR": 0,
+        "git_blob_sha1": "b0a83c252c8c760f479dc67d22145a0852dfce70",
+        "sha256": "8525f22457e5d42b4534e8b2097c503ceb11d979a67c50b1e3c0dcba501ba7c6",
+        "ranges": [
+          [
+            1,
+            160
+          ],
+          [
+            161,
+            320
+          ],
+          [
+            321,
+            463
+          ]
+        ]
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/reviews/batch54-independent-review.md",
+        "bytes": 19405,
+        "LF": 250,
+        "CR": 0,
+        "git_blob_sha1": "cc9c8843b5df71b2649dc8c05d398bdc4494ae47",
+        "sha256": "11f3396869e7b60babb736d282fd8bb45a84aa67c8e9dd469ac305854c6f0253",
+        "ranges": [
+          [
+            1,
+            125
+          ],
+          [
+            126,
+            250
+          ]
+        ]
+      }
+    ],
+    "root_bounded_recheck": {
+      "main_ranges": [
+        [
+          1,
+          45
+        ],
+        [
+          155,
+          215
+        ],
+        [
+          272,
+          332
+        ],
+        [
+          447,
+          463
+        ]
+      ],
+      "root_full_FW_new_read": false,
+      "root_earlier_FW_author": true,
+      "scope": "Actual model/source definitions, FW13 and following martingale use, FW23-25 propagation and final source map/remaining cost."
+    },
+    "exact_edge": {
+      "main_location": "FW13, actual lines 169-179; source map line 463.",
+      "old_review_location": "Actual lines 94-95.",
+      "inputs": [
+        "Physical zero-field sixth sign for all labelled physical source/observation occurrences.",
+        "Original deterministic source-cube initial E6,b(0)<=E6,w(0)<=64 alpha^2 T0.",
+        "Odd U4,b(0)=0, independently from spin-flip symmetry."
+      ],
+      "replacement": "Use R6-14 and R6-25 of Development 56. No b-specific adaptation; the original w,q,V and T0 remain.",
+      "no_other_direct_SE_requirement_in_read_FW": true,
+      "no_direct_D4_Gram_or_Mon_step_in_FW": true,
+      "old_148_mention": "Actual line 459 only withholds a positive-time conclusion; it is not used in the proof."
+    },
+    "downstream": "FW15-17, FW23-25 and original terminal/window transfer retain exactly the old constants, including 128, 256, 128 t^2, 384/5 and 1/56. The direct SE dependency can be replaced within the unchanged remaining FW premises.",
+    "unchanged_other_inputs": [
+      "BU11 frame",
+      "TF actual semigroup Poincare",
+      "FF Hilbert score/Duhamel and FW18 source-cube envelope",
+      "PM17-21 original terminal source and cumulant split",
+      "CV21/CV25-27 actual cubic statistic and limit passage",
+      "RV15/RV19/RV22-23 bubble calibration"
+    ],
+    "limits": [
+      "No full new proof of these ancestors or all their possible indirect dependencies.",
+      "FW author-source and external root-freeze bodies were not read in this bounded audit.",
+      "No old files or old review identities were modified.",
+      "Fixed positive T additive D exp(2T) T^4/56 still produces T^4/J3(R).",
+      "No fixed positive-time relative budget, macroscopic fourth lower bound or original conformal-limit proof."
+    ]
+  },
+  "previous_batch_actual_verification": {
+    "head": "64a77a9596de1718ea6533a18cb99b70c4376713",
+    "parent": "b1411f1b3689626026c1694aba1e6204f1cbfeda",
+    "clock": {
+      "current_time": "2026-10-11 23:27:32 UTC"
+    },
+    "candidate": {
+      "root": "fef58aa06bf774783582f96b4f1a388b41d50ae5",
+      "research": "46add8f8e6615785cd215ecb52c73fa0c058013c",
+      "own": "fadf0643f8be496244acb54c6079e7d94eeed432",
+      "entries": 665,
+      "blobs": 648,
+      "dirs": 17,
+      "old_blobs": 633,
+      "new_blobs": 15,
+      "changed_existing": [
+        "work/restart-2026-10-11-2224/README.md"
+      ],
+      "other_unit_and_root_paths_unchanged": true
+    },
+    "files": [
+      {
+        "file": "eighth-cumulant-relative-energy.md",
+        "bytes": 31109,
+        "LF": 480,
+        "git_blob_sha1": "d0e502a747927894998b090389293c6e9e37f492",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "eighth-cumulant-relative-energy-source.json",
+        "bytes": 12539,
+        "LF": 162,
+        "git_blob_sha1": "c1cbeb92d283e94f1c3c0361a65420896174099f",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "cjn-restricted-partition-audit.md",
+        "bytes": 13858,
+        "LF": 169,
+        "git_blob_sha1": "0de76adb44b27f7f95ddbe524981ce87eb6f0a0a",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "cjn-restricted-partition-audit-source.json",
+        "bytes": 14207,
+        "LF": 355,
+        "git_blob_sha1": "249e916a613dab3a6538f996e4dfacd5c28fb965",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "review-cjn-restricted-partition-audit.md",
+        "bytes": 11017,
+        "LF": 92,
+        "git_blob_sha1": "3f207b4dd801d223f873b5c48fd5fa7d29ded582",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "review-cjn-restricted-partition-audit-source.json",
+        "bytes": 13310,
+        "LF": 340,
+        "git_blob_sha1": "81475d7683eaaabe3cc86e0f958c2ac24b577103",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "review-eighth-cumulant-relative-energy.md",
+        "bytes": 19843,
+        "LF": 247,
+        "git_blob_sha1": "8ea99a40dbf3a9e32f4f02e7869f1e4f349b23ff",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "review-eighth-cumulant-relative-energy-source.json",
+        "bytes": 13951,
+        "LF": 277,
+        "git_blob_sha1": "8f80ce455fee1e953447b5498cde3cc6a9b5c763",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "cjn-contraction-reachability-audit.md",
+        "bytes": 24950,
+        "LF": 280,
+        "git_blob_sha1": "d39dfe6bd0199309fcd6bbaa21f8806b12ec2297",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "cjn-contraction-reachability-audit-source.json",
+        "bytes": 8999,
+        "LF": 153,
+        "git_blob_sha1": "afaa256509a7b521ed25cd99dc8044e51cfddc33",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "review-cjn-contraction-reachability-audit.md",
+        "bytes": 15497,
+        "LF": 128,
+        "git_blob_sha1": "7eb176071db177c0bbbf4be358abf90983fbc3c5",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "review-cjn-contraction-reachability-audit-source.json",
+        "bytes": 13971,
+        "LF": 270,
+        "git_blob_sha1": "43b900382bd7bbc4e4ac90f3e9c615f5deeb2941",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "remote-main-unit-review.md",
+        "bytes": 44227,
+        "LF": 486,
+        "git_blob_sha1": "72d2c6f29eb5cd1f4dccbe05cf59e8b27b40dc8a",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "remote-main-unit-review-source.json",
+        "bytes": 38749,
+        "LF": 931,
+        "git_blob_sha1": "915d11767fcd1dfc4404c6d35e12b5641874735c",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "README.md",
+        "bytes": 7193,
+        "LF": 65,
+        "git_blob_sha1": "ed02f2631dca689b77d1d884d79929b45dcbe0a3",
+        "whole_utf8_equal": true
+      },
+      {
+        "file": "batch55-intake.json",
+        "bytes": 33588,
+        "LF": 722,
+        "git_blob_sha1": "17572d5dbdf1fdce1fd80e6b9c1f53bfce0676e9",
+        "whole_utf8_equal": true
+      }
+    ],
+    "all_changed_remote_utf8_equal": true,
+    "ref_and_commit_verified": true,
+    "main_safety_observation": {
+      "head": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+      "root": "b979c6dc5bb3f5b9808848994663fe0e830577f8",
+      "research": "6f7d5819969916e76982b1aa6fed39e568c44f23",
+      "own": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+      "own_unchanged": true,
+      "guide_sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "scope": "Read-only commit/root/research metadata, not a full proof audit of this newest delta."
+    }
+  },
+  "latest_preparation_main_metadata": {
+    "head": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+    "root": "b979c6dc5bb3f5b9808848994663fe0e830577f8",
+    "research": "6f7d5819969916e76982b1aa6fed39e568c44f23",
+    "own": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+    "own_unchanged": true,
+    "guide_sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "scope": "Read-only commit/root/research metadata, not a full proof audit of this newest delta."
+  },
+  "metadata_freshness_boundary": "The complete fourteen-unit intake is fixed at 36dd5e1, its first bounded delta at 8cf4368, and a later four-report intake at 6b6ea3a, all preserved in batch55 files. The 4629abec commit/root/research read is a newer concurrency observation, not a new complete proof audit. Its own tree remains unchanged.",
+  "publication_plan": {
+    "branch": "research/ising-3.3.5-checkpoint-20261009-1443-98b049",
+    "expected_parent": "64a77a9596de1718ea6533a18cb99b70c4376713",
+    "base_root_tree": "fef58aa06bf774783582f96b4f1a388b41d50ae5",
+    "base_own_tree": "fadf0643f8be496244acb54c6079e7d94eeed432",
+    "base_own_blobs": 648,
+    "base_own_directories": 17,
+    "new_files": 5,
+    "replace_only": "work/restart-2026-10-11-2224/README.md",
+    "new_directory": false,
+    "other_old_files_unchanged": true,
+    "other_unit_or_root_file_changes": false,
+    "main_update": false,
+    "force": false,
+    "expected_parent_CAS": true,
+    "new_commit_and_readback": "To be measured after candidate construction and publication; no future success or self-hash is embedded."
+  },
+  "concurrency": {
+    "old_session_id": "6ac5f2af-2108-83ea-b33f-58982f276baf",
+    "old_backend_stopped": "UNKNOWN",
+    "all_old_unpublished_recovered": "UNKNOWN",
+    "safe_scope": "Only current-session exclusive new paths and the current restart README, plus expected-parent guarded append. Preserve all historical bodies and exact-recovery files.",
+    "canonical_old_batch38": "Not completed or silently changed; its four missing exact originals and handoff remain separate.",
+    "current_agents_finished_writing_reviewed_paths": true
+  },
+  "navigation": {
+    "file": "README.md",
+    "bytes": 9660,
+    "LF": 91,
+    "CR": 0,
+    "sha256": "8dfde09a5207e73cce326ff8973b3ba42070d1c19d2f2947a5b2ef224c859aca",
+    "git_blob_sha1": "3a7d4cdb488db5f44530d68abd551e93f8fdad41",
+    "history": "Supersedes only the restart README. Earlier intake metadata binds the prior README at its own fixed batch55 commit."
+  },
+  "process": {
+    "all_mathematics_by_hand": true,
+    "mathematical_programs_run": 0,
+    "allowed_code": "Text/UTF8/JSON, identity bindings, path and Git tree/commit/ref integrity.",
+    "AGENTS2_body_read": false,
+    "other_units_written": false,
+    "prior_frozen_authors_or_reviews_changed": false,
+    "record_self_identity": "Computed after this file is saved; actual remote readback recorded only after it occurs."
+  }
+}

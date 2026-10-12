@@ -1,0 +1,243 @@
+{
+  "record_type": "author_source_and_scope_record",
+  "unit": "Ising 3.3.5",
+  "development": 64,
+  "date_utc": "2026-10-12",
+  "title": "Root component mass under the original fourth Gram law",
+  "authors": [
+    "/root/higher_energy_oct12",
+    "/root"
+  ],
+  "author_contributions": {
+    "/root/higher_energy_oct12": "Derived the first and second complete traces, paid the repeated-index contractions in the original fourth tensor energy, and polarized the original complete-component root identities under the original Pi0.",
+    "/root": "Supplied the general repeated-pair identity, requested the second trace, and checked the author-side coefficients and original-law / source-active-block scope. This is an author contribution, not an independent review."
+  },
+  "author_freeze": {
+    "status": "author_frozen_pending_complete_nonauthor_review",
+    "complete_nonauthor_review_votes": 0,
+    "main_readback": "All 454 LF read in order after the final source-free-component clarification; author manual check complete.",
+    "source_readback": "This entire JSON record must be read back, parsed and checked against the bound files before its identity is delivered as frozen.",
+    "historical_votes_policy": "The zero-vote author freeze is a historical fact. Any later review is separately bound and does not rewrite this record."
+  },
+  "manuscript": {
+    "path_from_unit": "work/restart-2026-10-12-0118/root-mass-traced-eighth-budget.md",
+    "bytes": 28884,
+    "LF": 454,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "3fec516cb21e110d8902ce7b4ffd8d54834e4294464895f3f04f04d50c7402d7",
+    "git_blob_sha1": "dd81b22fe416d8b980d33482376a838f0d1f71ee"
+  },
+  "experiment_and_domain": {
+    "model": "A finite graph with zero field, finite nonnegative pair couplings and spins in {-1,+1}. Repeated locations are retained as distinct occurrence labels in every cumulant and partition.",
+    "source": "The original whole nonnegative physical source X_w=sum_x w_x sigma_x, including unobserved source sites.",
+    "rates": "The original q_i>=0 satisfy q_i F_i<=alpha w_i, where F_i=E[X_w sigma_i] and alpha>=0.",
+    "source_active_operator_block": "I_*={i:q_i>0 and F_i>0}. A_ij=sqrt(q_i q_j)G_ij and rho=||A||op are restricted to this block. Schur with f_i=sqrt(q_i)F_i>0 gives rho<=alpha there.",
+    "source_free_blocks": "A positive-coupling component with F_i=0 carries no positive source weight and is independent of X_w. All one-source tensor entries with a pin there vanish. A root component in the original Q_k stays in a source-bearing physical component. Full and deleted models agree on source-free components, so the B_C, D_C^(4), D_C^(6) entries involving those blocks vanish by equality or independence. Removing those operator zero blocks preserves g, T0 and Pi0; observations and the actual experiment are not removed. Arbitrary q in source-free components need not obey a full-space rho<=alpha.",
+    "signed_vectors": "The operator contractions and Hilbert-space norms are on the ordinary full real ordered tensor spaces; pointwise nonnegativity is used only for physical tensors and appropriate domination arguments.",
+    "zero_case": "If I_* is empty, all displayed one-source and traced tensors are zero and only unnormalized inequalities are used. No Pi0, T0 ratio or g ratio is formed. This includes zero source and alpha=0. If I_* is nonempty then a_kkk=2 q_k^(3/2)F_k>0 for an active k, hence T0>0, and g(C,D)>=q_k^2>0 in every active-root channel."
+  },
+  "notation": {
+    "a": "-kappa4(X_w,s_i,s_j,s_k), entrywise nonnegative, T0=||a||HS^2",
+    "P": "-kappa4(s_i,s_j,s_k,s_l)",
+    "H": "kappa6(X_w,s_i,s_j,s_k,s_l,s_m)",
+    "Q": "kappa6(s_i,s_j,s_k,s_l,s_m,s_n)",
+    "K": "-kappa8(X_w,s_i,s_j,s_k,s_l,s_m,s_n,s_p)",
+    "L1": "L^(1)_ijk=sum_x H_ijkxx",
+    "L2": "L^(2)_ijk=sum_xy K_ijkxxyy",
+    "b1": "2 alpha+6 rho",
+    "b2": "16 alpha^2+24 alpha rho+96 rho^2"
+  },
+  "proved_claims": [
+    {
+      "id": "RT-5--6",
+      "claim": "Complete three-free-index bounds ||L1||<=b1 sqrt(T0), ||L2||<=b2 sqrt(T0), and 0<=<a,Lr><=br T0 for r=1,2.",
+      "uniform_simplification": "b1<=8 alpha and b2<=136 alpha^2 on the specified source-active block.",
+      "optimality": "The simplified traced constants 8 and 136 are both attained by the one-spin adapted experiment w>0, q>0, alpha=rho=q."
+    },
+    {
+      "id": "RT-24--28",
+      "claim": "The original complete-root law Q_k and the original four-current Gram law Pi0 are retained exactly. C and D are independent under Q_k tensor Q_k before weighting by 4 f_k^2 <B_C,B_D>/T0.",
+      "normalization": "a_k,ij=2 f_k E_Qk B_C,ij is squared only after the component average. The physical sum defining Q_k uses the full original source."
+    },
+    {
+      "id": "RT-31",
+      "claim": "<a,L1>/T0 = E_Pi0[<B_D,R_C^[4]>/g + 2 M_C + 4 <B_D,B_C^2>/g] <= b1.",
+      "separate_consequence": "E_Pi0 M_C<=alpha+3 rho<=4 alpha."
+    },
+    {
+      "id": "RT-36--37",
+      "claim": "<a,L2>/T0 = E_Pi0 <B_D,R_C^[6]+2 J_C^[24]+4 Gamma_C>/g <= b2, with all six expanded fees entrywise nonnegative.",
+      "six_fees": [
+        "<B_D,R_C^[6]>/g",
+        "2 <B_D,J_C^[24]>/g",
+        "4 M_C^2",
+        "8 ||B_C||HS^2",
+        "16 M_C <B_D,B_C^2>/g",
+        "32 <B_D,B_C^3>/g"
+      ],
+      "separate_consequence": "E_Pi0 M_C^2<=4 alpha^2+6 alpha rho+24 rho^2<=34 alpha^2.",
+      "symmetry": "The corresponding bounds also hold for D by C,D exchange.",
+      "optimality_boundary": "The joint upper constants 8 and 136 are sharp in the one-spin example. No optimality claim is made for the separate mass constants 4 and 34."
+    },
+    {
+      "id": "RT-39",
+      "claim": "For every deterministic physical source 0<=eta<=w, both traced tensors are entrywise dominated by those of X_w, so the same trace norm bounds hold with the original upper-source T0.",
+      "measure_boundary": "The Pi0 in the joint identities remains the original law of w. No separately biased law is substituted for each source-cube element."
+    },
+    {
+      "id": "RT-40--43",
+      "claim": "For every fixed real R>=1, unchanged original w_R, lambda_R, q_R and V_R in genuine free boxes give strong l2 convergence of the two complete traces and the fourth tensor. The resulting original full-lattice trace norms obey ||L1_R||^2<=64 T4,R and ||L2_R||^2<=136^2 T4,R, with the sharper rho_R expressions retained in the manuscript.",
+      "finite_law_boundary": "The original finite Pi0^(n) laws satisfy the uniform first and second mass bounds. No convergence of these laws and no infinite Pi0 are asserted."
+    }
+  ],
+  "manual_proof_ledger": [
+    {
+      "step": "RT-8--11",
+      "check": "Source adaptation gives A f<=alpha f, P(f)<=alpha a, P(Af)<=alpha^2 a and Q(f)<=alpha H. The physical complete-root fourth bound gives every labelled matching P_ijkl<=2 A_ij A_kl. Crossmatching and absolute inputs yield ||P_(2|2)||op<=2 rho^2 without assuming P is PSD. Repeated spin identity gives a_ixx=2 f_x A_ix and P_ijxx=2 A_ix A_jx."
+    },
+    {
+      "step": "RT-12--13",
+      "check": "The repeated coupling pair x,x produces exactly 2 f_x P_xijk and twice each of the three A_xi a_xjk permutations. Summing gives L1=2P(f)+2(A_1+A_2+A_3)a, preserving all three free ordered indices."
+    },
+    {
+      "step": "RT-14--15",
+      "check": "The physical fourth coupling cut is expanded with the original source before rate scaling. Contracting its sixth upper bound against A_xy gives C^H<=2P(Af)+2[(A^2)_1+(A^2)_2+(A^2)_3]a, hence ||C^H||<=(2 alpha^2+6 rho^2)sqrt(T0). No trace(A^2) is introduced."
+    },
+    {
+      "step": "RT-16--18",
+      "check": "The eighth repeated-pair identity has 12 terms of type 1+5. Two choose the physical source covariance and cost 2 alpha b1. Of ten ordinary covariance terms, six choose one of i,j,k and cost 6 rho b1, while four choose the two distinct y occurrences and cost 4(2 alpha^2+6 rho^2)."
+    },
+    {
+      "step": "RT-19--22",
+      "check": "The 20 terms of type 3+3 are grouped by how many of i,j,k are chosen with the source among the two remaining source-block labels. Counts are 2,12,6. The first representative is 2P(Af), the middle is the balanced fourth contraction of a, and the last is 2 A^2 acting on one free slot of a. Their total costs are 4 alpha^2, 24 rho^2 and 12 rho^2. Counts and contractions were derived by hand with both y occurrences retained."
+    },
+    {
+      "step": "RT-23",
+      "check": "Adding the fully paid traces gives (2 alpha+6 rho)^2+4(2 alpha^2+6 rho^2)+4 alpha^2+36 rho^2=16 alpha^2+24 alpha rho+96 rho^2. The full eighth Hilbert-Schmidt bound alone is not used to pay diagonal summation."
+    },
+    {
+      "step": "RT-24--28",
+      "check": "The unnormalized complete-root current component measure omega_xk has total mass G_xk. Summing it against the original w_x and dividing only by positive F_k gives Q_k. B_C is symmetric and entrywise nonnegative, with diagonal q_x 1_{x in C}. Source-free blocks vanish as stated, and the original independent pair of component means yields precisely Pi0. No PSD order for B_C is assumed."
+    },
+    {
+      "step": "RT-30--31",
+      "check": "The four root derivatives have one fourth block and three pairings, with coefficients 2 and 4. Tracing the two repeated labels gives 2 f_k E[R^[4]+2M B+4B^2]. Polarizing against the unchanged fourth root mean gives the exact first joint identity."
+    },
+    {
+      "step": "RT-32--34",
+      "check": "For the 15 triple-pair partitions, the hand count is 1+2+4+8, giving Gamma=B(M^2+2||B||HS^2)+4MB^2+8B^3. For the 15 pair-plus-fourth partitions, the chosen pair is ij (1), xx or yy (2), a cross xy pair (4), or a free label with a summed label (8), giving J=d B+2M R^[4]+4 E+4(BR^[4]+R^[4]B)."
+    },
+    {
+      "step": "RT-35--37",
+      "check": "The six root derivatives have coefficients 2,4,8 for block families 6,2+4,2+2+2. This gives 2 f_k E[R^[6]+2J+4Gamma]. Every displayed joint fee is nonnegative because the deletion tensors and B entries are nonnegative. Symmetry gives Tr(B^2)=||B||HS^2; entrywise positivity, not PSD, gives nonnegativity of B^2 and B^3."
+    },
+    {
+      "step": "RT-38",
+      "check": "For a single spin, the sixth value is 16 and the eighth magnitude follows by the repeated-pair count 12*16+20*4=272, all by hand. Therefore L1=8q a and L2=136q^2 a. In the original singleton law B=q, R^[4]=2q^2, R^[6]=16q^3, J=30q^3, Gamma=15q^3, so the joint fees sum to 8q and 136q^2."
+    },
+    {
+      "step": "RT-39--43",
+      "check": "Physical even-order signs and source linearity give deterministic source-cube domination. Fixed-R passage keeps the original covariance convolution normalization and uses summability of w_R and q_R. A finite-order partition absolute bound controls each traced component by C_(2r+4) W_R (Q_R^rate)^r sqrt(q_i q_j q_k), then gives strong l2 convergence by dominated convergence in the three free indices. This is a tensor limit, not a current-law limit."
+    }
+  ],
+  "sources": [
+    {
+      "id": "AM",
+      "path_from_unit": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md",
+      "bytes": 23307,
+      "LF": 341,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "67ee0dfe71695629221c9cadc630db5b735a9b0b2cc8bb8dcbbdd1548c09a25e",
+      "git_blob_sha1": "46c8717eda97e0b68b39a30870c454fee9cbeb36",
+      "reading_scope": "All 341 LF reread for this development, in addition to the earlier complete author check. This author is also an AM coauthor and does not count that work as a nonauthor review.",
+      "used_for": "AM-3--8 self-contained normalized augmented-current component identity, AM-12 labelled root partition, AM-15 physical signs / deletion monotonicity / coupling cut. Only orders through eight and the fourth coupling cut are needed here.",
+      "not_used": "No CJN restriction-combination auxiliary proposition or unverified invocation of its Theorem 1 is used."
+    },
+    {
+      "id": "AM-source-record",
+      "path_from_unit": "work/restart-2026-10-12-0118/all-order-coupling-monotonicity-source.json",
+      "bytes": 14209,
+      "LF": 266,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "a48c3b3c3262600277971d576d1e45f46815f964c860a1b566723d7966a04183",
+      "git_blob_sha1": "1e0763bcc81f4e29c03809c81d4e392d62941efd",
+      "reading_scope": "Metadata binding only in this development. The full AM proof body, rather than a source-record assertion, is the mathematical input."
+    },
+    {
+      "id": "RP",
+      "path_from_unit": "work/root-pair-posterior-budget.md",
+      "bytes": 15923,
+      "LF": 266,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+      "git_blob_sha1": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "reading_scope": "All 266 LF read in the preceding Development 61 work. Lines 1--165 reread for this development, including the actual complete-root and original Gram law definitions.",
+      "used_for": "RP1--3 original Q_k, B_C and Pi0, reproduced with the same mean-before-square normalization.",
+      "frontier_only": "RP5 remains an unpaid positive-time same-Pi0 fee. No RP5 conclusion is inferred from the finite initial mass moments."
+    },
+    {
+      "id": "E8-historical-architecture",
+      "path_from_unit": "work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+      "bytes": 31109,
+      "LF": 480,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa",
+      "git_blob_sha1": "d0e502a747927894998b090389293c6e9e37f492",
+      "reading_scope": "All 480 LF read during this development's exploratory stage.",
+      "used_for": "Earlier zero-field tensor / original Gram architecture and the labelled 2/12/6 fourth-product grouping. The traced contractions are proved afresh in RT-19--23.",
+      "historical_scope": "Its historical H4/H6 input hold is unchanged. The present proof uses AM as a separately proved input and does not silently alter that earlier conditional theorem. Its full eighth HS bound is not invoked as a trace bound."
+    },
+    {
+      "id": "R6",
+      "path_from_unit": "work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 24504,
+      "LF": 422,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob_sha1": "208848542d834d7a97873ffe0efe968f849f4a74",
+      "reading_scope": "All 422 LF read in the earlier Development 57/58 work. Lines 286--422 reread for this development, including the complete fixed-real-scale calibration argument R6-26--27 and genuine free-box passage.",
+      "used_for": "For every fixed real R>=1, the unchanged Gaussian w_R and lambda_R give q_R=w_R/lambda_R, q_R F_R<=w_R, covariance norm at most one, and summable source / rates. Finite free-volume correlation comparison preserves adaptation with these same rates.",
+      "not_used": "The R6 sixth HS theorem is not substituted for the traced sixth identity, whose repeated diagonal summation is separately paid here."
+    },
+    {
+      "id": "RF-frontier",
+      "path_from_unit": "work/restart-2026-10-12-0118/relative-sixth-flow.md",
+      "bytes": 31833,
+      "LF": 557,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "08ba85963c12c0bcf07974a28bbf650505e23aaa1d2b35c7e076c24acbce60ff",
+      "git_blob_sha1": "b045304a1872f17a0fdf30e9b1d95fa0909b80e4",
+      "reading_scope": "All 557 LF and its full 308-LF source record were independently reviewed by this author earlier in the same restart. No new full-body reading is claimed for this development; this entry binds the retained frontier, not a proof step.",
+      "used_for": "RF39 names the remaining original positive-time actual-density full-source-cube eighth fee, with its stated outer liminf and integral order. It remains OPEN."
+    }
+  ],
+  "remaining_gaps": [
+    "No general even-order relative Hilbert-Schmidt energy recurrence is proved, and no growth control of c_m is obtained.",
+    "The original Pi0 mass estimates stop at the first and second moments. They do not prove an exponential moment or all-order root-mass control.",
+    "No higher general pure-tensor internal contraction is silently paid by a dimension-dependent trace estimate.",
+    "The original actual-density positive-time fee RF39 and the original same-Pi0 posterior root fee RP5 remain OPEN.",
+    "No initial or finite-order tensor estimate is promoted to fixed positive observation time.",
+    "No limiting infinite Pi0, tightness theorem for the Gram-biased component law, or convergence theorem for its deletion tensors is supplied.",
+    "The original non-Gaussian conformal scaling limit of the three-dimensional critical Ising model is not proved."
+  ],
+  "process_and_write_scope": {
+    "mathematics": "All identities, partition counts, contractions, inequalities and limiting arguments were derived and checked by hand.",
+    "permitted_code_use": "Text retrieval / reading / writing, UTF-8, JSON, path checks, byte and line counts, SHA256 and Git blob metadata only. Python invocations use uv run python.",
+    "prohibited_math_computation_not_run": "No symbolic, numerical, mathematical enumeration, theorem test, proof-search, simulation or mathematical verification program was used.",
+    "authorized_new_files": [
+      "work/restart-2026-10-12-0118/root-mass-traced-eighth-budget.md",
+      "work/restart-2026-10-12-0118/root-mass-traced-eighth-budget-source.json"
+    ],
+    "development_62_separation": "The Development 62 candidate was not read or used during this authorship. Its independent review begins only after this author pair is frozen.",
+    "read_exclusions": "AGENTS2 body was not read.",
+    "unchanged": "Earlier frozen files, other units, root guides, human STATUS and Git references were not modified by this author. No remote or Git mutation was performed.",
+    "old_session_state": "This batch does not assert that every old backend has stopped or that unpublished old-session content has been recovered."
+  }
+}

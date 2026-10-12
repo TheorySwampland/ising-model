@@ -1,0 +1,270 @@
+{
+  "schema": "ising-3.3.5/cjn-contraction-reachability-independent-review-source/v1",
+  "prepared_at_utc": "2026-10-11 23:15 UTC",
+  "unit": "Ising 3.3.5",
+  "reviewer": "/root/local_recovery_oct11",
+  "audit_author": "/root/relative_flow_oct11",
+  "other_author_side_contributor": "/root",
+  "review_role": {
+    "independent_of_both_audit_authors": true,
+    "decision": "PASS",
+    "new_completed_nonauthor_votes_for_this_supplement": 1,
+    "separate_from_previous_audit_vote": true,
+    "previous_audit_vote_expanded": false,
+    "no_input_revision_required": true,
+    "scope": "CR1-CR3, the empty-list two-DIFFERENT history, full unrestricted 5-31 count, 4/2/2/1/1 migration, qualified CR19 exact identity, and CR20's unresolved status.",
+    "no_vote_for": [
+      "Theorem 1 or the complete CJN proof chain",
+      "H4Mon or H6Mon",
+      "The separate sharp eighth-energy development",
+      "SE50 or other ancestors",
+      "Original conformal scaling-limit problem"
+    ]
+  },
+  "frozen_inputs": [
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-contraction-reachability-audit.md",
+      "bytes": 24950,
+      "lf": 280,
+      "cr": 0,
+      "sha256": "b1e9647f1418fddaa5bef5d92a477d1b45645a41ae5a455b4394f41110d2090d",
+      "git_blob_sha1": "d39dfe6bd0199309fcd6bbaa21f8806b12ec2297",
+      "all_expected_equal": true,
+      "actual_complete_read_ranges": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          280
+        ]
+      ],
+      "truncated": false
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-contraction-reachability-audit-source.json",
+      "bytes": 8999,
+      "lf": 153,
+      "cr": 0,
+      "sha256": "6992591d3574f0871718f0202b2fe61c366962c7cbb4731c99811aaa7b6614e8",
+      "git_blob_sha1": "afaa256509a7b521ed25cd99dc8044e51cfddc33",
+      "all_expected_equal": true,
+      "actual_complete_read_ranges": [
+        [
+          1,
+          153
+        ]
+      ],
+      "truncated": false
+    }
+  ],
+  "author_source_validation": {
+    "observed_utc": "2026-10-11T23:11:53.438498+00:00",
+    "valid_json": true,
+    "three_supplied_path_bindings": [
+      {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-contraction-reachability-audit.md",
+        "all_supplied_fields_equal": true
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+        "all_supplied_fields_equal": true
+      },
+      {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+        "all_supplied_fields_equal": true
+      }
+    ],
+    "identity_checks_are_not_mathematical_reading": true
+  },
+  "review_artifact": {
+    "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-cjn-contraction-reachability-audit.md",
+    "bytes": 15497,
+    "lf": 128,
+    "cr": 0,
+    "sha256": "8742def658bca3ef3828ae9c394951a61d76bbce2bdca8876faee4b65de5eaec",
+    "git_blob_sha1": "7eb176071db177c0bbbf4be358abf90983fbc3c5",
+    "observed_utc": "2026-10-11T23:14:31.396624+00:00",
+    "actual_complete_after_write_read_ranges": [
+      [
+        1,
+        100
+      ],
+      [
+        101,
+        128
+      ]
+    ],
+    "display_command_ranges": [
+      [
+        1,
+        100
+      ],
+      [
+        101,
+        250
+      ]
+    ],
+    "whole_actual_utf8_equals_written_candidate": true,
+    "truncated": false
+  },
+  "manual_review_findings": {
+    "all_mathematics_by_hand": true,
+    "no_programmatic_enumeration_symbolic_calculation_or_numerical_experiment": true,
+    "star": [
+      "Neither root is a pin; each has one incident edge and belongs only to the marked boundary. The two root spokes therefore form a prohibited marked path.",
+      "There is no original admissible partition, so both SAME and DIFFERENT sums vanish.",
+      "The complete underlying graph contains the newly substituted edge; zero current multiplicity is not a statement that its coupling vanishes.",
+      "After substituting ua1, the two root-containing components are disjoint. Even pin partitions with the block containing a1 marked give a bijection.",
+      "Ordinary block permutations are identified by their boundary labels, and all tail slots are empty; there is no extra count before the factorial weight.",
+      "The counts by block number are (1), (1,3), and (1,15,15). The weights give 1, -2, 16.",
+      "Every contracted admissible partition is a bad lift; original and contracted unrestricted coefficients both have the desired alternating signs."
+    ],
+    "reachable_restrictions": [
+      "The current has nine labelled edges and boundary {a,b,c,v}; pins are u,a,b,c and roots u,v.",
+      "DIFFERENT {za,zv} at z followed by DIFFERENT {tb,tv} at t is a permitted history from an empty list. Both centers are nonroots.",
+      "At each four-valent center, different leaf/root-edge colors force the parallel copies into those two colors in two labelled orders.",
+      "There are four n=1 partitions: marked leaf branches and the cycle in slot 3.",
+      "For n=2 the ordinary graph would be only the cycle and have empty boundary. There are no such partitions.",
+      "The restricted R is 4 and signed R is -4; no universal claim about all reduction choices follows."
+    ],
+    "unrestricted_count": [
+      "The exhaustive local rule is one common arbitrary color when alpha=r, and two labelled split assignments when alpha differs from r.",
+      "Root connection is tested in the union of the marked and next colors, allowing the two path edges to have different colors.",
+      "For n=1, v parity gives r=s. The three color cases contribute 1, 0, and 4, hence N1=5.",
+      "For n=2, v parity permits chi=2 with r=s, or chi=1 with {r,s}={1,2}.",
+      "The chi=2,r=s=1 subcases contribute 9, 6, 6, 0, with the displayed pin blocks and correct u parity.",
+      "The chi=2 cases r=s=2 and r=s=3 contribute zero by disconnection or an empty ordinary block.",
+      "The chi=1,r=1,s=2 cases contribute 3 and 2; the actual empty-list reflection contributes another 5.",
+      "These cases exhaust all boundary-compatible assignments. N2=31, R=-26, and signed R=26. Tail ordering and current-copy labels were retained."
+    ],
+    "migration": [
+      "SAME [p1,A] fixes one of the two z label choices, transfers the restriction to {ua,zv}, and leaves count 2.",
+      "The remaining z has degree two. Its forced SAME contraction creates a restricted direct uv edge and preserves count 2.",
+      "SAME [q1,B] fixes the remaining t choice, leaving 1; the next forced degree-two contraction preserves 1.",
+      "The full sequence is 4,2,2,1,1; the second contraction is the first exit from the equation (43) restriction domain.",
+      "No new n=2 partition appears on the contracted graphs; their ordinary boundary is still empty.",
+      "Connectivity preservation for these selected contractions follows from the explicit local matching and leaf branches, not from the general equation (52)."
+    ],
+    "defect_identity": [
+      "For the stated loopless, distinct-endpoint case, boundary-admissible SAME assignments and contracted boundary assignments correspond bijectively, preserving n and weights.",
+      "The substitution of every selected-edge occurrence by the new label preserves all transferred restriction predicates; duplicates are redundant.",
+      "Excluding the selected pair from the old DIFFERENT list prevents a transferred self-inequality.",
+      "Every contracted root connection lifts to an original root walk, but expansion can create additional connections through the old center.",
+      "The contracted admissible set splits into good and bad lifts, giving Rsame=Rcontracted-D and then the second line of CR19.",
+      "D is a signed weighted sum with no general useful-sign claim.",
+      "The star makes signed (Rdifferent-D) negative at each displayed order."
+    ],
+    "remaining_targets": [
+      "For k=2 the unrestricted coefficient is N1-N2; for k=3 it is N1-N2+2N3.",
+      "CR20 records the corresponding coefficient-sign inequalities but does not prove them for all currents.",
+      "A direct finite-model derivative proof could avoid coefficientwise positivity.",
+      "No H4Mon, H6Mon, repeated-pin extension, or full deletion comparison is established by the supplement."
+    ]
+  },
+  "personal_primary_reading": {
+    "source_url": "https://arxiv.org/html/2207.12247v2",
+    "version": "v2, 2023-03-07",
+    "new_ref": "turn223view0",
+    "new_returned_span": [
+      255,
+      405
+    ],
+    "exact_new_locations": [
+      "Equation (51) at returned line 340",
+      "Equation (52) at returned line 343",
+      "Equations (50), (55), and (56) and the permitted nonroot reduction order"
+    ],
+    "prior_personal_definition_reads": [
+      {
+        "ref": "turn202view0",
+        "range": [
+          233,
+          274
+        ],
+        "scope": "All four graph-partition conditions, distinctness conventions and equations (39)-(40)."
+      },
+      {
+        "ref": "turn202view1",
+        "range": [
+          254,
+          298
+        ],
+        "scope": "Proposition 2, equation (43) and first Remark 3 example."
+      }
+    ],
+    "prior_read_record": "The preceding separately frozen review-cjn-restricted-partition-audit-source.json records my own fuller targeted HTML and PDF reading.",
+    "new_complete_paper_read": false,
+    "authors_reported_full_read_relabelled_as_reviewer_read": false,
+    "new_complete_publisher_proof_read": false,
+    "new_pdf_or_figure_read": false,
+    "no_correction_exists_claim": false,
+    "author_limited_search_reproduced": false,
+    "secondary_search_results_used_as_technical_premises": false
+  },
+  "preserved_prior_four_metadata": [
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+      "bytes": 13858,
+      "lf": 169,
+      "cr": 0,
+      "sha256": "f01d8fe16bc743795a1146d80a3390d5647b70511bae264b6c98cf3e8e79e9ec",
+      "git_blob_sha1": "0de76adb44b27f7f95ddbe524981ce87eb6f0a0a"
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+      "bytes": 14207,
+      "lf": 355,
+      "cr": 0,
+      "sha256": "e2e7ee743bd9bd7b669e73100c1d08e5a49266a17fa1094dc437b922649be9ce",
+      "git_blob_sha1": "249e916a613dab3a6538f996e4dfacd5c28fb965"
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit.md",
+      "bytes": 11017,
+      "lf": 92,
+      "cr": 0,
+      "sha256": "159a4cbf3a36342b7fef90c07a30c6a76a2270197d020338b6e3e3d229103891",
+      "git_blob_sha1": "3f207b4dd801d223f873b5c48fd5fa7d29ded582"
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit-source.json",
+      "bytes": 13310,
+      "lf": 340,
+      "cr": 0,
+      "sha256": "4c3123f6f233e2acbea9360acae53f1e429e70dc9671bd90edd9a8d62052b7a2",
+      "git_blob_sha1": "81475d7683eaaabe3cc86e0f958c2ac24b577103"
+    }
+  ],
+  "prior_four_scope": "Their displayed identities match the preceding completed handoff. This supplement does not reread them in full or change their votes; metadata will be rechecked at final delivery.",
+  "source_history_scope": [
+    "The supplement author's full final-file reading, earlier Development 55 reading and limited correction search remain author-attributed records.",
+    "Root's construction checks and bad-lift correction contribution remain author-side, with zero independent votes.",
+    "The earlier audit's own source history and its completed separate review remain unchanged.",
+    "There were no failed calls or truncated frozen-input displays in this supplement review before this companion was written.",
+    "All code used here was for UTF-8 text, JSON, hashes, line counts and scope-preserving file creation."
+  ],
+  "filesystem_scope": {
+    "directory": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/",
+    "only_new_files": [
+      "review-cjn-contraction-reachability-audit.md",
+      "review-cjn-contraction-reachability-audit-source.json"
+    ],
+    "prewrite_filename_search": "rg found neither requested name, exit 1 with no output.",
+    "frozen_supplement_changed": false,
+    "earlier_audit_or_review_changed": false,
+    "energy_manuscript_changed": false,
+    "guide_or_other_unit_changed": false,
+    "AGENTS2_body_read": false,
+    "old_helper_executed": false,
+    "git_object_or_ref_written": false,
+    "local_guide": "The local 998-byte, 31-LF AGENTS.md was personally read earlier in this same subagent session; no new remote guide reading is claimed."
+  },
+  "original_problem_status": "OPEN",
+  "final_pair_identity_policy": "The external final handoff supplies this companion's own SHA256, Git blob, byte/LF/CR identity and completed after-write full-read range; no self-hash is embedded."
+}

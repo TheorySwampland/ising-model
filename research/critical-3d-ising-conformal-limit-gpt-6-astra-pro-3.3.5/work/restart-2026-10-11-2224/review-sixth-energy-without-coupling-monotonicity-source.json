@@ -1,0 +1,225 @@
+{
+  "schema": "ising-3.3.5-independent-review-source-v1",
+  "unit": "Ising 3.3.5",
+  "development": 56,
+  "record_prepared_utc": "2026-10-11 23:28:57 UTC",
+  "decision": "PASS",
+  "reviewer": "/root/relative_flow_oct11",
+  "role_boundary": {
+    "reviewed_work": "sixth-energy-without-coupling-monotonicity",
+    "nonauthor_for_this_work": true,
+    "earlier_author_roles": [
+      "Development 55 eighth-cumulant-relative-energy",
+      "cjn-contraction-reachability-audit"
+    ],
+    "new_vote_scope": "One nonauthor review of the exact Development 56 pair bound below. No independent vote on this reviewer's earlier author work, no new vote on the old SE50 proof, and no transfer of author or reviewer roles between developments.",
+    "author_side_checks_are_not_this_vote": true
+  },
+  "reviewed_pair": [
+    {
+      "path": "sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 24504,
+      "lf": 422,
+      "cr": 0,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob_sha1": "208848542d834d7a97873ffe0efe968f849f4a74",
+      "actual_full_read_lf_ranges": [[1, 155], [156, 295], [296, 422]],
+      "author_freeze_utc": "2026-10-11 23:18:54 UTC",
+      "same_bytes_rechecked_after_author_freeze": true
+    },
+    {
+      "path": "sixth-energy-without-coupling-monotonicity-source.json",
+      "bytes": 19477,
+      "lf": 375,
+      "cr": 0,
+      "sha256": "b70e2e7ab24cea9ad5ba136f4f126c243812300235781cfc74fa25b4ac10e683",
+      "git_blob_sha1": "60bb21bf1ee3155b4199ca194b0c9b242f550975",
+      "actual_full_read_lf_ranges": [[1, 190], [191, 375]],
+      "author_freeze_utc": "2026-10-11 23:18:54 UTC",
+      "same_bytes_rechecked_after_author_freeze": true,
+      "json_parsed": true
+    }
+  ],
+  "review_main": {
+    "path": "review-sixth-energy-without-coupling-monotonicity.md",
+    "bytes": 16158,
+    "lf": 222,
+    "cr": 0,
+    "sha256": "01b546ebc4a1543c3eb8fddbbb532d53154813e4310354f0080bc6c395c4b3cc",
+    "git_blob_sha1": "da05aa892f14610796752e6bf82db67fa7c3b9ed",
+    "final_bytes_full_read_lf_ranges": [[1, 150], [151, 222]],
+    "pre_freeze_editorial_correction": "Changed the review's imprecise phrase triple-current law to law of triples (x, n1, n2). The model still uses two currents and a source mark. No author file or mathematical argument was changed."
+  },
+  "local_source_base": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "review_base_relative_to_local_source_base": "work/restart-2026-10-11-2224",
+  "local_sources": [
+    {
+      "id": "SE50",
+      "path": "work/restart-2026-10-11-2224/exact/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "bytes": 27784,
+      "lf": 421,
+      "cr": 0,
+      "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+      "git_blob_sha1": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+      "fresh_read_lf_ranges": [[1, 190]],
+      "adopted_scope": "Finite setting and SE8-SE9 exact zero-field root identities, ordinary fourth-cumulant sign, and coefficient conventions. The former coupling-monotonicity step is not adopted.",
+      "read_boundary": "Earlier full reading in this reviewer's Development 55 author task is not counted as a fresh full review of SE50. The initially truncated aggregate output was replayed separately for this bounded fresh read."
+    },
+    {
+      "id": "RP",
+      "path": "work/root-pair-posterior-budget.md",
+      "bytes": 15923,
+      "lf": 266,
+      "cr": 0,
+      "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+      "git_blob_sha1": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "fresh_read_lf_ranges": [[1, 175], [176, 200]],
+      "adopted_scope": "RP1-RP3 original marked-source, source-plus-vacuum, full-union-component probability law and its normalization; the finite field-ratio identity.",
+      "read_boundary": "No fresh full-file review or adoption of all later posterior-budget results."
+    },
+    {
+      "id": "NL",
+      "path": "work/three-pin-native-link.md",
+      "bytes": 11954,
+      "lf": 180,
+      "cr": 0,
+      "sha256": "335edab7cf70d6dd43dba1846b8e5da41d0c36dd74acb59371967a9834aebe25",
+      "git_blob_sha1": "5c07fe8004b99dbb89351b958242180832f8e191",
+      "fresh_read_lf_ranges": [[1, 150]],
+      "adopted_scope": "NL1-NL3 complete union-component normalization, the original Q law, and the exact finite response identity as obtained by polarization of NW.",
+      "read_boundary": "The following text in the bounded read is not an additional theorem premise."
+    },
+    {
+      "id": "NW",
+      "path": "work/native-witness-response.md",
+      "bytes": 21437,
+      "lf": 388,
+      "cr": 0,
+      "sha256": "70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3",
+      "git_blob_sha1": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+      "fresh_read_lf_ranges": [[1, 135]],
+      "adopted_scope": "NW1-NW3 exact finite signed-field switching/root-component variance identity and its polarization; finite-volume absolute expansion justifies signed local fields.",
+      "read_boundary": "The exact finite switching/root identity remains a named earlier structural input. This review checks its normalization and the new derivative use; it does not claim a new full audit of all prior random-current theory or import later monotonicity claims."
+    },
+    {
+      "id": "DE",
+      "path": "work/deletion-energy-response.md",
+      "bytes": 28592,
+      "lf": 371,
+      "cr": 0,
+      "sha256": "099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070",
+      "git_blob_sha1": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+      "fresh_read_lf_ranges": [[226, 255]],
+      "adopted_scope": "DE20 original Gaussian normalization, Fourier maximum of F at zero, and free-box domination.",
+      "read_boundary": "No fresh full-file review or adoption of the rest of the deletion-energy program."
+    },
+    {
+      "id": "FD",
+      "path": "work/finite-strength-deletion-energy.md",
+      "bytes": 16779,
+      "lf": 273,
+      "cr": 0,
+      "sha256": "edcbd10879e669e1113897d7c43952dd7c10571640b96983a50cfb8d168b2f6a",
+      "git_blob_sha1": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f",
+      "fresh_read_lf_ranges": [[217, 248]],
+      "adopted_scope": "FD22-FD23 original full Gaussian source, original rates, and all-real-R conventions.",
+      "read_boundary": "No adoption of later posterior bounds or finite-time conclusions."
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "Sylvester-publisher",
+      "author": "Garrett S. Sylvester",
+      "title": "Representations and inequalities for Ising model Ursell functions",
+      "publication": "Communications in Mathematical Physics 42, 209-220 (1975)",
+      "doi": "10.1007/BF01608973",
+      "url": "https://link.springer.com/article/10.1007/BF01608973",
+      "retrieval_ref": "turn226view0",
+      "actual_read_web_line_ranges": [[0, 197]],
+      "scope": "Official bibliographic metadata and abstract: physical n=2,4,6 sign and the stronger unnormalized-coefficient statement.",
+      "boundary": "Publisher preview only; no claim to have obtained a full publisher PDF."
+    },
+    {
+      "id": "Sylvester-author-copy",
+      "url": "https://www.researchgate.net/publication/38328356_Representations_and_inequalities_for_Ising_model_Ursell_functions",
+      "primary_status": "Displayed as author content uploaded by Garrett Sylvester on 26 March 2015; used as an author-provided copy of the primary paper.",
+      "retrievals": [
+        {
+          "ref": "turn226view1",
+          "actual_read_web_line_ranges": [[0, 544]],
+          "scope": "Front matter, model, introduction, and beginning of the replica method."
+        },
+        {
+          "ref": "turn228view0",
+          "actual_read_web_line_ranges": [[1122, 1159], [1181, 2324]],
+          "adopted_proof_read_web_line_ranges": [[1427, 1837]],
+          "scope": "Theorem 3.1 and its nonstrict sixth-sign replica proof, with surrounding displayed context."
+        }
+      ],
+      "boundary": "The OCR has spacing and formula omissions. All identities required by R6-7 through R6-14 were independently hand-checked in this review. No claim to a contiguous whole-paper read, no reliance on an omitted formula, and no strictness theorem or coupling-monotonicity theorem is adopted."
+    }
+  ],
+  "author_source_binding_verification": {
+    "method": "Parsed the exact author source JSON and recursively checked all 13 embedded local file-identity records against actual bytes, LF, CR, SHA256, and Git blob SHA1 using metadata-only code.",
+    "records_checked": 13,
+    "records_matched": 13,
+    "record_kinds": [
+      "Development 56 main",
+      "exact SE50 main",
+      "RP",
+      "DE",
+      "FD",
+      "earlier restricted-partition audit main",
+      "earlier restricted-partition audit source",
+      "exact historical SE50 independent review",
+      "Development 55 main",
+      "Development 55 source",
+      "Development 55 independent review main",
+      "Development 55 independent review source",
+      "local AGENTS.md"
+    ],
+    "boundary": "Byte-identity checks of historical context or policy files are not fresh body reviews, theorem premises, or new review votes. AGENTS2 was not read. Current-main and local guide reading were handled earlier with their distinct identities."
+  },
+  "manual_mathematical_checks": [
+    "The three-replica change of variables kills all proper block moments of a six-fold T product. Replica independence gives E product(T)=3 kappa_6, including repeated pins.",
+    "The quadratic edge identity was checked by its diagonal and off-diagonal coefficients. Each local neutral monomial has sign (-1)^b; the four representatives and their global flips verify T^6 and T^3 U signs. Every U contribution has two endpoints, so the total U exponent is even. Finite-volume absolute convergence justifies the nonnegative expansion.",
+    "Physical H>=0 is supplied by this standalone sixth-sign argument. Positive unnormalized coefficients are not used to claim any sign for the derivative of a normalized correlation or cumulant.",
+    "The original Q law uses a marked source x and two currents, with the complete union component of the root and the full complement partition-function factor. The x=root term retains its root mark.",
+    "Only 0<=B_C<=A, P_C>=0, and D_C=P-P_C<=P are used. No lower bound on D_C, no PSD assertion about B_C, and no squared D_C Gram bound is assumed.",
+    "Differentiating the finite field ratio retains all three labeled pairings, including diagonal and repeated-pin occurrences. The exact second derivative converts one posterior B factor to a/2f.",
+    "The root recuts give T_A<=2S+6M and T_f<=2||P(f)||^2+6S. Their combination is h^2<=4||P(f)||^2+24S+36M.",
+    "Schur adaptation and entrywise source comparison yield ||P(f)||<=alpha||a||, S<=alpha^2 T0, M<=rho^2 T0, and rho<=alpha. Hence h^2<=(28alpha^2+36rho^2)T0<=64alpha^2 T0.",
+    "The one-spin case saturates the combined constant 64. No separate optimality claim for coefficients 28 and 36 is made.",
+    "The full source includes unobserved sites. The complete coefficient cube is handled with the same upper source, rates, field, and energy normalization. Zero rates, zero-source components, alpha=0, and repeated pins cause no divisions by zero or missing terms.",
+    "At every fixed real R, the original Gaussian Fourier maximum gives F_i<=F_0=lambda_R; genuine finite free boxes retain q_R=w_R/lambda_R and alpha=1. No box-dependent rate normalization or periodization is substituted.",
+    "Uniform finite-order spin-cumulant bounds and summability of the full Gaussian source justify fixed-coordinate source passage. A summable bound for the squared fourth-source array gives convergence of T0; Fatou on the sixth-square array then yields T6(R)<=64 T4(R)=384 V_R J3(R). The order of these limits is explicit."
+  ],
+  "accepted_conclusion": {
+    "finite_relative_energy": "h^2 <= (28 alpha^2 + 36 rho^2) T0 <= 64 alpha^2 T0",
+    "universal_final_constant": "64, with one-spin equality",
+    "fixed_real_R_original_source": "T6(R) <= 64 T4(R) = 384 V_R J3(R)",
+    "full_coefficient_cube": true,
+    "coupling_monotonicity_assumed": false,
+    "D4_nonnegativity_assumed": false
+  },
+  "not_established_or_upgraded": [
+    "H4Mon or H6Mon",
+    "A D4 or deleted-fourth-tensor Gram-square bound",
+    "Unconditional Development 55 eighth-cumulant or joint-Gram conclusions",
+    "A general all-order cumulant result",
+    "A positive-time or mixed-field relative-energy estimate",
+    "A fixed positive observation time comparison with the initial J scale",
+    "The original non-Gaussian conformal scaling-limit problem, which remains OPEN"
+  ],
+  "read_and_process_disclosures": {
+    "aggregate_truncation": "One combined read output was externally truncated during SE50 display. The saved SE50 result was replayed alone; only the complete replay is credited. The RP portion of the combined output was complete.",
+    "search_boundary": "Scattered find results turn227view0 and turn227view1 are not credited as a complete primary proof read. The adopted proof read is the successful turn228view0 region.",
+    "historical_context_boundary": "No new independent vote on this reviewer's Development 55 or contraction/reachability audit. CJN's auxiliary-proof issues are not interpreted as counterexamples to its main theorem. They are unnecessary premises for Development 56.",
+    "other_primary_context": "Shlosman's preview and earlier CJN materials are historical context, not newly adopted premises in this review.",
+    "mathematics": "All mathematical identities, signs, contractions, constants, and limiting arguments were checked by hand. No mathematical program, automated combinatorial enumeration, or numerical experiment was run.",
+    "code_use": "Read text, parse JSON, count bytes/LF/CR, compute cryptographic and Git blob identities in memory, and write the two authorized reviewer artifacts. Python, where used, was invoked through uv run.",
+    "write_boundary": "Only the two newly authorized reviewer paths were created. Both names were absent in the pre-write path inventory. No author file, older frozen file, other unit, AGENTS file, or Git object/ref was modified.",
+    "concurrency_boundary": "Parent-selected isolated review paths were used. This review makes no claim that an old backend or unpublished work has stopped.",
+    "source_self_identity": "This source file does not contain its own hash. Its final identity and final readback are reported in the reviewer handoff."
+  }
+}

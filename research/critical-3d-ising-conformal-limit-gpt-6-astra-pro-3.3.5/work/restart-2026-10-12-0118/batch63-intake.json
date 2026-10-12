@@ -1,0 +1,135 @@
+{
+  "schema": "ising-3.3.5.batch63-intake.v1",
+  "unit": "Ising 3.3.5",
+  "development": 63,
+  "actor": "/root",
+  "recorded_utc": "2026-10-12 03:27:53 UTC",
+  "status": "ADOPTED after one complete independent nonauthor review: two precise signed-field shortcut obstructions and a positive full-energy bound in the same chain family.",
+  "original_problem_status": "OPEN",
+  "frozen_artifacts": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/signed-field-shortcut-boundaries.md",
+      "name": "signed-field-shortcut-boundaries.md",
+      "bytes": 22506,
+      "LF": 386,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "bbd3b497b60c29651080c1ea4b15bb38bd76ef989ccfb6de0fc4af283570afe9",
+      "git_blob": "2fb6acd84a0b4c66cf6380b8affef25719691b88"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/signed-field-shortcut-boundaries-source.json",
+      "name": "signed-field-shortcut-boundaries-source.json",
+      "bytes": 16047,
+      "LF": 257,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "09e02827ea66ef7012a01f805f7c1d36a5115e44b29fddffbd9ce5f48e161ff1",
+      "git_blob": "0348ff62c4b3b36dc0558392a8295f610c238e86"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-signed-field-shortcut-boundaries.md",
+      "name": "review-signed-field-shortcut-boundaries.md",
+      "bytes": 23731,
+      "LF": 336,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "60eaa4238f723033df0b39eec89c57c536ee87435380f62d93079d81dd905681",
+      "git_blob": "4f3357405a1290382e9479f43f502d9c97920bf0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-signed-field-shortcut-boundaries-source.json",
+      "name": "review-signed-field-shortcut-boundaries-source.json",
+      "bytes": 15706,
+      "LF": 283,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "059badb82f519d38d045bc1107d9e3adbd0f06b2d78dc814a4a9e1113b492a34",
+      "git_blob": "eba5f59c56e4115f130896064da3e6bbb4a54538"
+    }
+  ],
+  "roles": {
+    "principal_author": "/root/remote_delta_oct12",
+    "root": "Selected the two exact shortcut questions, requested the same-family positive comparison and completed author-side intake; not an independent vote.",
+    "nonauthor_reviewer": "/root/fixed_time_oct12",
+    "complete_nonauthor_votes": 1,
+    "author_freeze_utc": "2026-10-12 03:06:17 UTC",
+    "review_freeze_utc": "2026-10-12 03:24:37 UTC",
+    "independence": "Reviewer did not participate in Development63 derivation or read/edit an unfrozen author candidate. Prior authorship of RF58 is disclosed and confers no new vote on RF or PM. Historical author zero-vote record remains frozen."
+  },
+  "root_readback": {
+    "main": {
+      "ranges": [
+        "1-175",
+        "176-386"
+      ],
+      "complete": true,
+      "role": "author-side intake; not an independent vote",
+      "untruncated": true
+    },
+    "author_source": {
+      "ranges": [
+        "1-257"
+      ],
+      "complete": true,
+      "untruncated": true
+    },
+    "review_pair": {
+      "review_ranges": [
+        "1-180",
+        "181-336"
+      ],
+      "source_ranges": [
+        "1-145",
+        "146-283"
+      ],
+      "complete": true,
+      "untruncated": true
+    },
+    "manual_check": "All final 386-LF main and 257-LF source read without truncation; exact two-spin derivatives and T0, global Taylor remainder, actual-law coupling, ghost orientation/parity normalization, chain event constants and full same-chain HS/Gram comparison checked by hand.",
+    "bindings": "All three author-source and five reviewer-source actual UTF8 identities MATCH. Existing RF/PM identities match the complete parent own-unit tree. Source metadata checks do not imply additional body reads."
+  },
+  "adopted_results": [
+    {
+      "labels": "SB6--18",
+      "statement": "The original adapted two-spin experiment w=(1,1), q=(1+r)^(-1), b=(1,0), rho=1 has K_r(0)=-272 q^(7/2) r^2 but E_actual|K_r(h(t))|^2=r^2 D_t+o(r^2), D_t>0 at every fixed t>0. Uniform real-field differentiated remainder and an explicit changing-prior coupling justify the actual L2 limit. Original full T0=8(1+3r^2)/(1+r) tends to eight."
+    },
+    {
+      "labels": "SB19--22",
+      "statement": "Two nonnegative ghost couplings recover the oriented signed-field posterior at probability 1/[2(1+Z(|h|)/Z(h))]. Opposite-only ghosts yield the equal h/-h mixture at probability 1/(1+R). The signed one-ghost vacuum expansion has normalized absolute total mass exactly R=Z(|h|)/Z(h), by even parity and finite absolute convergence."
+    },
+    {
+      "labels": "SB23--32",
+      "statement": "The finite free N-chain with J_N=N^2, w_i=1 and q_i=1/N obeys adaptation and rho<=1. For every fixed 0<t<=1, a noise-only event of actual probability at least one half has R_N(h(t))>=c_t exp(a_t sqrt(N)). All fixed positive actual moments of this normalization factor therefore diverge across N. Signal spins need not align on the event."
+    },
+    {
+      "labels": "SB33--38",
+      "statement": "In that same chain, every prior physical fourth cumulant including repeats is at most minus one, so original T0>=N^2. The bounded-variable eighth moment-partition inequality gives the full source-cube HS energy <=B8^2 N^2 in every real field. Hence actual F8(t)<=B8^2 T0 for every t>=0 in the same family."
+    }
+  ],
+  "source_scope": {
+    "author": "Author RF reading is only 1-180 and378-557 of557; PM reading is only553-663 of857. The contextual DSS paper was partially read by author and supplies no new theorem premise here. No prior review becomes a vote on this new proof.",
+    "reviewer": "Complete SB main386/source257, own review336/source283. Fresh RF reads1-180 and378-557; PM553-663 only. No new full RF/PM drift proof or source-record review is claimed. Contextual covariance paper was not read by reviewer and supplies no theorem premise."
+  },
+  "boundaries": [
+    "The same-entry failure is not failure of a complete eighth-to-fourth-Gram comparison.",
+    "Divergent ghost normalization moments are not an actual F8/T0 counterexample; the same family satisfies the latter bound.",
+    "The finite adapted families are not the original critical three-dimensional Gaussian-source lattice.",
+    "The deterministic cube maximum stays outside actual expectation, with original rates fixed.",
+    "General finite-class SB5, original RF39 and RP5 remain OPEN."
+  ],
+  "publication_scope": {
+    "branch": "research/ising-3.3.5-checkpoint-20261009-1443-98b049",
+    "expected_parent": "57d5c25dea41ba9ea84e11361310a42115d6d6e6",
+    "new_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118",
+    "files": "Only the four exact frozen author/review files and this new intake.",
+    "required_preservation": "Every prior own-unit blob and every non-own root/research entry remains byte-identical. Only declared new paths and their ancestor tree SHA values may change.",
+    "main_updated": false,
+    "other_units_modified": false,
+    "AGENTS2_body_read": false,
+    "old_backend_termination": "UNKNOWN",
+    "old_unpublished_recovery": "UNKNOWN",
+    "mechanism": "Candidate tree preservation audit, immediate ref read, non-force expected-parent CAS, then actual full immutable-commit UTF8 readback. This intake does not pre-certify a future observation.",
+    "mathematics": "All manual; code only text, UTF8, JSON, path and cryptographic/Git integrity."
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "schema": "ising-3.3.5.development57.author-source.v1",
+  "unit": "Ising 3.3.5",
+  "development": 57,
+  "date_utc": "2026-10-12",
+  "state": "AUTHOR_FROZEN_AWAITING_COMPLETE_NONAUTHOR_REVIEW",
+  "principal_author": "/root/higher_energy_oct12",
+  "coauthor": "/root",
+  "authorship": {
+    "root": "Proposed the physical-single-source sixth root upper bound as the initial candidate and directed this continuation; any subsequent root check is an author check.",
+    "principal": "Independently verified the starting upper bound from the original finite root identity; hand-derived all five sharp sixth flattenings, the five-template Gram argument, the balanced resolvent Schur weight, stronger mixed fee, source cube, and fixed-real-scale extension.",
+    "complete_nonauthor_votes_at_author_freeze": 0,
+    "later_review_policy": "Record any later independent review in separate files and intake; do not rewrite this historical author-freeze vote count."
+  },
+  "manuscript": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction.md",
+    "absolute_local_path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction.md",
+    "bytes": 31206,
+    "lf": 448,
+    "cr": 0,
+    "sha256": "21bc975d820eb57717717a0c2bb25476cfcdba8f3e9fdfe162744ef5c3e843f8",
+    "git_blob_sha": "f55a96ff7ff323d90ab1ebf85ed65bc23d9d83e6",
+    "principal_readback": [
+      "Entire pre-final-correction text read through lines 1-240 and 241-end.",
+      "Final text edits separately checked: restore inline LaTeX delimiters after JavaScript string escaping; add P(f) definition and full physical-source expansion; define V_R; repair one display quad; leave bibliographic year as prose; clarify coauthorship.",
+      "All mathematical derivations and the single-spin constants checked by hand; metadata code does not validate mathematical claims."
+    ]
+  },
+  "inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/sixth-energy-without-coupling-monotonicity.md",
+      "bytes": 24504,
+      "lf": 422,
+      "cr": 0,
+      "sha256": "7023c7575506f5866a487271a9300dd988d797955ec2f3ff33dd09aa6a41f9e3",
+      "git_blob_sha": "208848542d834d7a97873ffe0efe968f849f4a74",
+      "principal_new_read_scope": "Full text: 1-240 and 240-422. Metadata recomputed from actual local UTF8 bytes.",
+      "adopted": [
+        "R6-7 through R6-14: complete self-contained three-replica physical sixth-sign proof, repeated pins and zero couplings included.",
+        "R6-15 through R6-18: original finite marked-root covariance identity and its first two even derivative identities.",
+        "R6-16: ordinary entrywise covariance deletion comparison, complement fourth sign, and only the upper inequality D_C <= P.",
+        "R6-2 through R6-6: full-source adaptation, source-active coordinates, Af <= alpha f and rho <= alpha for the mixed-source application only.",
+        "R6-26 through R6-28: original all-real fixed-R Gaussian calibration, finite free cylinders, summable physical-source tails, complete fourth energy and T4,R = 6 V_R J3(R)."
+      ],
+      "not_inferred": [
+        "No adaptation condition on the temporary physical single source used solely in the exact root identity.",
+        "No lower bound on the deletion-fourth tensor difference.",
+        "No coupling-monotonicity, eighth-sign, or all-order theorem.",
+        "No actual mixed-field or fixed-positive-time cumulative estimate."
+      ]
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md",
+      "bytes": 31109,
+      "lf": 480,
+      "cr": 0,
+      "sha256": "86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa",
+      "git_blob_sha": "d0e502a747927894998b090389293c6e9e37f492",
+      "principal_new_read_scope": "Lines 1-245 only. Metadata recomputed from full actual UTF8 bytes; a full byte hash is not a full substantive read.",
+      "adopted": [
+        "E8-6 and E8-9 through E8-11: already unconditional fixed-matching fourth estimate and the two sharp fourth frames; reproduced from the original root identity and hand-checked in the new manuscript.",
+        "E8-12 through E8-16: definitions of v, p and the exact old mixed fee I6; old coupling-cut proof read as a conditional comparison target.",
+        "Explicit H4Mon and H6Mon premise declarations and the input-adoption hold."
+      ],
+      "replaced_dependency_edge": "The E8-16 mixed-fee upper bound I6 <= 16 alpha^3 T0 is now supplied by SF-31 with the stronger factor 16 rho^3, without H4Mon.",
+      "not_adopted": [
+        "The conditional eighth sign and full sixth-coupling cut.",
+        "The conditional complete eighth energy or deletion-Gram payments.",
+        "Any assertion that clearing I6 alone upgrades the full old eighth package.",
+        "The un-read later sections as fresh complete source proof."
+      ]
+    }
+  ],
+  "credited_external_source": {
+    "author": "Garrett S. Sylvester",
+    "title": "Representations and inequalities for Ising model Ursell functions",
+    "journal": "Communications in Mathematical Physics 42, 209-220 (1975)",
+    "doi": "10.1007/BF01608973",
+    "official_url": "https://link.springer.com/article/10.1007/BF01608973",
+    "exact_input": "The n=6 physical sign and three-replica method, used through the full reconstructed proof in Development 56.",
+    "new_external_fulltext_read_by_principal": false,
+    "scope_limit": "No claim to have newly read the external full paper, its stronger derivative theorem, or an all-order sign proof."
+  },
+  "new_results": [
+    {
+      "label": "SF-12",
+      "result": "For all labelled physical/scaled occurrences, 0 <= Q_xabcde <= 2 A_xa P_bcde + 2(A_bc P_xade + A_bd P_xace + A_be P_xacd).",
+      "proof": "Physical single source in unchanged marked-root law; D4 <= P, 0 <= B <= A, remaining B mean paid exactly; independent physical sixth sign supplies the left inequality.",
+      "hidden_adaptation": false
+    },
+    {
+      "label": "SF-16 and SF-17",
+      "result": "Q_1|5 Gram is entrywise <= 256 A^6; operator norm <= 16 rho^3.",
+      "proof": "Sixteen products from two four-term root estimates. Fixed covariance edge sets {ia,bc,bd,be} and {jb,ac,ad,ae}; five hand-given templates with multiplicities 1,3,3,3,6 complete each to one alternating six-edge path.",
+      "ordered_collisions": "All five summed occurrence labels remain free; equality of their physical values does not change the matrix-power contraction.",
+      "no_unpaid_trace": true
+    },
+    {
+      "label": "SF-18",
+      "result": "Q_2|4 operator norm <= 16 rho^3.",
+      "proof": "Each of four entrywise dominating kernels is a permutation of 2 A tensor P_1|3, with norm <= 4 rho^3; absolute-value and triangle estimates hold for arbitrary signed two-index inputs."
+    },
+    {
+      "label": "SF-23 through SF-28",
+      "result": "Q_3|3 operator norm <= 16 rho^3.",
+      "proof": "For r > rho, u=(rI-A)^(-1)1, Bu <= beta u and S_B(abc)=u_a B_bc + u_b B_ac + u_c B_ab: Q S_B <= 12 beta r^2 S_A + 4r S_ABA. Set L=A(I-A^2/(4r^2))^(-1), so Lu <= (4/3)r u and ALA=4r^2(L-A). The S_A terms cancel to Q S_L <=16r^3 S_L. Positive weighted Schur on each physical component, then r down to rho.",
+      "not_asserted": [
+        "No entrywise A^3 <= rho^2 A.",
+        "No positive-semidefinite order for Q_3|3.",
+        "Auxiliary u and L are not a new source, rate, normalization, or probability law."
+      ]
+    },
+    {
+      "label": "SF-1 and SF-29",
+      "result": "All five nontrivial flattenings have sharp constant 16 rho^3, including complementary cuts by transposition.",
+      "sharpness": "One zero-field spin with s=sqrt(q) sigma gives A=q, P=2q^2, Q=16q^3; every flattening is a one-by-one equality.",
+      "unproved_sixth_cuts": []
+    },
+    {
+      "label": "SF-31 through SF-35",
+      "result": "Original I6 <=16 rho^3 T0 <=16 alpha^3 T0, full mixed two-source cube below original w, and general signed third-tensor bilinear norm estimate.",
+      "separate_check": "SF-33 through SF-34 derive the weaker but independent source-root bound (4 alpha^3 +12 rho^3) T0: one internal v,p contraction and three cross covariance matchings.",
+      "original_source_kept": true,
+      "source_free_component_handling": "Only source-active coordinates are needed for I6. Their complement contributes zero one-source cumulants by independence; pure Q itself is not falsely declared zero on an isolated source-free observation component."
+    },
+    {
+      "label": "SF-39 through SF-40",
+      "result": "At every fixed real R >=1 in the original critical free state, all complete sixth flattenings have norm <=16 rho_R^3 <=16, and I6,R <=16 rho_R^3 T4,R <=96 V_R J3(R).",
+      "proof": "Original q_R and finite free boxes; A_R,n <= A_R entrywise gives norm domination. Pointwise pure-cumulant cylinder convergence plus finite-support input/output tests gives the full Hilbert operator. The established a_R in ell2 and Tonelli give the original mixed sum.",
+      "limitations": [
+        "No selected scales or pure-power assumption.",
+        "No box-dependent normalization.",
+        "No infinite current-law construction.",
+        "No uniform-in-R convergence rate.",
+        "No time-derivative/infinite-volume interchange."
+      ]
+    }
+  ],
+  "zero_and_collision_scope": [
+    "Rate-zero coordinates vanish by scaling.",
+    "Nonempty positive-rate observations imply rho > 0 via A_ii=q_i; empty set is trivial.",
+    "Covariance zero root channel uses physical-component independence, with no division by G_xa=0.",
+    "Source endpoint equal to the root preserves the marked double-vacuum component including singleton channels.",
+    "All pair partitions and all tensor sums retain labelled occurrence multiplicity at physical collisions.",
+    "Mixed physical-component cumulants vanish; arbitrary positive Schur weights can be assigned only to zero rows.",
+    "T0=0 and empty source-active set are handled without normalization or division."
+  ],
+  "original_problem": {
+    "status": "OPEN",
+    "not_claimed": [
+      "An unconditional eighth-order or all-order theorem from this manuscript alone.",
+      "A positive deletion-fourth or deletion-sixth Gram representation.",
+      "A mixed-posterior-field tensor norm bound.",
+      "The original relative cumulative budget at one fixed positive observation strength.",
+      "Existence of fixed c and Delta in (1/2,1) for the full all-real-mesh limit.",
+      "Non-Gaussianity, full Osterwalder-Schrader properties, all moments, and full special-conformal covariance as a proved conjunction."
+    ]
+  },
+  "write_and_concurrency_scope": {
+    "authorized_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118",
+    "authored_files": [
+      "sixth-frames-and-mixed-contraction.md",
+      "sixth-frames-and-mixed-contraction-source.json"
+    ],
+    "directory_absence_before_author_write": "Parent authorized after its remote own-tree/recovery-head check; principal also checked the directory and both author paths absent locally before writing.",
+    "remote_writes_by_principal": false,
+    "other_unit_or_root_guide_mutations": false,
+    "old_frozen_manuscript_mutations": false,
+    "agents2_body_read": false,
+    "old_backend_termination": "UNKNOWN; no inference from stable tree or this new isolated write.",
+    "unpublished_old_work_complete_recovery": "UNKNOWN; this package does not claim recovery of earlier missing source files."
+  },
+  "tools_and_verification": {
+    "mathematics": "All mathematical work by hand.",
+    "executable_scope": [
+      "Text retrieval with sed.",
+      "Text creation and targeted text correction.",
+      "UTF8, byte count, newline count, SHA256 and Git blob SHA integrity.",
+      "JSON serialization and parsing.",
+      "Paths and current-time metadata."
+    ],
+    "python_runner": "uv run python",
+    "mathematical_program_or_symbolic_or_numerical_test": false,
+    "exhaustive_programmed_matching_enumeration": false,
+    "matching_templates": "The five cases and their multiplicities were derived by hand; no program chose or checked mathematical matchings.",
+    "note": "Metadata checks verify text identity, not proof correctness."
+  }
+}
