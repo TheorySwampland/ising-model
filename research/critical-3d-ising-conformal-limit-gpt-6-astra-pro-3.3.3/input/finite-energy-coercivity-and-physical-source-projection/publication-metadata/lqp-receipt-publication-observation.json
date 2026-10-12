@@ -1,0 +1,105 @@
+{
+  "kind": "Actual separate LQP receipt publication observation",
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "original_problem": "OPEN",
+  "research_commit": "bd0b466440af57f00ad6522fef07530cd3b9a30d",
+  "receipt_commit": "ec5fbe1dff6a21604f1692ddc777d31847ff8c7b",
+  "actual_parent": "3bf0f1a3756c30bd602b300e25baa31db30cb8a7",
+  "receipt_root": "43caad8794ccd63194e87e2e76b598b3d6a2c7d4",
+  "own_subtree": "ec0a5af6c649135ca08309111357eac94fda750c",
+  "receipt_identity": {
+    "bytes": 237656,
+    "LF": 3953,
+    "CR": 0,
+    "sha256": "d85903819de7fd7ae64b079f4e29cc1ce5d287853b6d7cd8531dc47e0d01e3b5",
+    "git_blob": "1ea11647320cb5547b00137e844e8e80a14b05f4"
+  },
+  "tree_scope": {
+    "frames": [
+      {
+        "frame": "root",
+        "old_sha": "1d9770bca18efd96cfa533b0c043189b16d1c733",
+        "new_sha": "43caad8794ccd63194e87e2e76b598b3d6a2c7d4",
+        "entries": 7,
+        "only_permitted_changed_entries": [
+          "research"
+        ],
+        "all_other_entries_exact": true
+      },
+      {
+        "frame": "research",
+        "old_sha": "1142164c1d326a3b2ddbba77ed3dd03b03723ce6",
+        "new_sha": "040af4ab174dd33a5d0e14698c2c38889376b83a",
+        "entries": 15,
+        "only_permitted_changed_entries": [
+          "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3"
+        ],
+        "all_other_entries_exact": true
+      },
+      {
+        "frame": "own",
+        "old_sha": "57027f81d6f58258508b38be20d73ea7d01238f1",
+        "new_sha": "ec0a5af6c649135ca08309111357eac94fda750c",
+        "entries": 7,
+        "only_permitted_changed_entries": [
+          "input"
+        ],
+        "all_other_entries_exact": true
+      },
+      {
+        "frame": "input",
+        "old_sha": "96054449d4bacd604db23c433891ff293f3bd16f",
+        "new_sha": "7fd96324dc317a7d2803610673a38752fdfd714f",
+        "entries": 654,
+        "only_permitted_changed_entries": [
+          "original-lq-selection-and-whole-pool-prediction"
+        ],
+        "all_other_entries_exact": true
+      }
+    ],
+    "package_old_files": 115,
+    "package_new_files": 116,
+    "sole_new_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/root/publication-receipt.json",
+    "receipt_blob": "1ea11647320cb5547b00137e844e8e80a14b05f4",
+    "all_previous_package_entries_preserved": true,
+    "all_13_peers_and_shared_root_preserved": true,
+    "all_other_own_paths_preserved": true,
+    "differences": 0
+  },
+  "actual_update": {
+    "expected_sha": "3bf0f1a3756c30bd602b300e25baa31db30cb8a7",
+    "sha": "ec5fbe1dff6a21604f1692ddc777d31847ff8c7b",
+    "force": false,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "success": true
+      },
+      "isError": false
+    }
+  },
+  "final_readback": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/root/publication-receipt.json",
+    "ref": "ec5fbe1dff6a21604f1692ddc777d31847ff8c7b",
+    "returned_git_blob": "1ea11647320cb5547b00137e844e8e80a14b05f4",
+    "expected_git_blob": "1ea11647320cb5547b00137e844e8e80a14b05f4",
+    "bytes": 237656,
+    "sha256": "d85903819de7fd7ae64b079f4e29cc1ce5d287853b6d7cd8531dc47e0d01e3b5",
+    "complete_utf8_equal": true,
+    "commit_parent": "3bf0f1a3756c30bd602b300e25baa31db30cb8a7",
+    "root": "43caad8794ccd63194e87e2e76b598b3d6a2c7d4",
+    "observed_main": "ec5fbe1dff6a21604f1692ddc777d31847ff8c7b",
+    "readback_complete_utc": "2026-10-12 14:44:59 UTC"
+  },
+  "receipt_publication_failures": 0,
+  "receipt_publication_retries": 0,
+  "old_backend_fully_stopped": "UNKNOWN",
+  "unconfirmed_oct8_continuation_credited": false,
+  "self_scope": "Outside the old frozen packet and receipt; records actual later publication without editing their historical pending fields."
+}

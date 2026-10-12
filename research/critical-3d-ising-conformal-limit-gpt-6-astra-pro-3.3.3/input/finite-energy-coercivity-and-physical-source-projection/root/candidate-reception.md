@@ -1,0 +1,43 @@
+# Root FEP-v1 complete candidate reception
+
+Actor /root, Ising 3.3.3. This is complete reception and source-scope interpretation, not an independent FEP review, new proof, repair or PASS. The sole new-proof author is /root/source_response_route. The independent preparer /root/selected_spin_route has so far received only the pure old-source locator and separate scheduling/status messages; its preparation and the later complete review have not been substituted by this reception. Original problem OPEN.
+
+## Actual complete object and reading
+
+The unchanged author candidate is finite-energy-projection-candidate/candidate-freeze.json: 29,099 B / 759 LF, SHA256 5a265fbc88ceeb5200ae3d7eff412c4a8dc1ea898d0d7f1e73bffd6ab298ff81, Git blob 6470b8ee09bc603bff82d7f3d85ec9961cba2794, frozen 2026-10-12T14:38:26.802849 UTC. It has 57 bindings, comprising 12 resident and 45 external objects, and 13 resident files including the freeze.
+
+Root personally read the entire final finite-energy-coercivity-and-original-physical-source-projection.md, all 337 LF, FEP1–28 and all unnumbered arguments: LF1–180 in e31aad and LF181–337 in 6b0204. Main identity is 24,830 B, SHA256 add5266a5bb951cd8170ee34be85e5504f5098fd18763463101ec9d6e9fb0795, Git blob 091271fe0df3724a8003c6cf988aef3301cebdbd. The second requested interval extended past EOF; only the actual returned 157 lines are claimed.
+
+Complete additional reads were request23 in23b86c, source/contribution64 inebd108, execution45 in2f2327, author checklist40 inbe7e70, author readback19 ina810e4, post-closure formation25 ina49152 and opening13 in8c6171. The earlier source-completion main63, readback17, pre-peer338 formation49 and resumption13 were fully read in7fe283/d89f88/7219ff/24f5e1. Root's own opening was read ind22fd8. No clipped mathematical text was used for this reception.
+
+## Mathematical scope actually received
+
+FEP1–5 retain the original independent physical replicas η, the base colored-FK extension B with p=1−exp(−4J), and the distinct sourced-current augmentation. Both ordered source priors, integer residuals including the true S₂, proper stop and ordinary completion remain in P. The three densities concern only the named output marginals. In particular hη is not asserted to be a full integer-current density, and the coloring function m is not a scalar retained mass. The factorial moments follow from the two-replica nonnegative-source Wick sum and conditional Jensen.
+
+FEP6–10 partition actual nearest-neighbor edges into 81 induced matchings. Conditional on the exterior, different selected pairs are independent even when they share fixed exterior neighbors. Arbitrary off-class signed score terms are linear in the pair spins; the uniform four-atom variance calculation retains c_e². This gives the explicit original-law lower coercivity exp(−22β)Σc_e²/81 and hence the fixed critical Q_c≤C_*τ_c. It is an unselected deterministic-coefficient statement. The local fixed-c free-box passage neither constructs a thermal derivative nor proves Q_c/τ_c→0.
+
+FEP11–15 use the original nonnested fields G and S, with common subfield Q and S-measurable H. The two centered covariance identities give the exact squared-variance numerators and their two denominators. Both vanishing-denominator cases, both same-family vanishing equivalences, the two H mean differences and TV constants16/24 are explicitly proved. These are physical-distribution comparisons; the old maximal projection calculation remains credited to GCV.
+
+FEP16–20 combine the unchanged LTS score/noise witnesses with the two new interfaces. The extra vanishing-noise condition is removed for the stated physical-density variance and H-response sufficient theorem. A positive d_c remains an actual hypothesis; coercivity supplies no lower bound for that ratio. The positive-part conditional-q gap and the external variance denominators remain present.
+
+FEP21–24 are restricted to a weighting γ measurable in the common Q field on the already constructed joint. The base mass b_γ and actual source mass n_γ are different, θ=n_γ/b_γ is retained, and normalized density variance retains θ². This is not identified with an arbitrary pre-color integer/mark/completed attachment selector or with reweighted replica independence. It does not give uniform weighted moments or positive retained mass.
+
+FEP25–28 restore fixed-source complete components and then the full summable Gaussian source with both priors and the exterior square (V_D/V_R)². Pointwise fixed-real-R inequalities pass to the same separately specified family. Positive d_* and any a_R→0 must hold on that family. The particular local-energy response still has only the stated error bound and need not asymptotically match. H uses the full physical spins and has different replica-sign parity from the terminal-pool target U; no original Gaussian-observer floor is inferred.
+
+## Sources, actual formation and exact metadata
+
+Root read all 30 nonduplicate current source records with every field, the full pure-locator nonidentity requirements, six closure-evidence identities and nine history-object identities. Candidate freeze headers, all57 bound path/identity records and the exact13 resident set were read structurally. The 45-entry external plan repeats the same30+6+9 identities; it is not new mathematical content. The root does not claim a raw full display of every JSON serialization.
+
+The source closure78f2df55 predates the candidate and contains48 canonical records. Its role map, bounded primary access, navigation-only later B26–29 contact and actual two-pause chronology were received. Root additionally checked only the explicitly needed old source/record relations. All twelve personal reading relations belong to this author; the source author's or any historical reviewer's cognition, primary-paper access and independent votes are not inherited by root. B23/B25 are bounded ordinary-FK comparisons, not new premises for FEP. Their mathematical bodies are not claimed as fresh root full reads in this reception.
+
+The author formed the original finite-energy/projection arguments before its B23/B25 body reading, then formed the moment-TV and common-q extension after the completed source closure. Both old response pauses and the first pause's lost original tool return remain historical facts. Root supplied no proof step and did not alter the author manuscript. LTS/GCV/SSG/BFV/EIV/WPV and historical peer3.3.6 source roles remain distinct. Root's old WPV coauthorship is not FEP authorship.
+
+The fresh root verify_candidate_metadata.py was completely read in34cc32 before its sole UV run b965f9. At 2026-10-12T14:51:07.316726 UTC it produced431 metadata checks, all equal, including57 direct candidate bindings,67 direct closure bindings, exact13/10 resident sets,30 current/old/locator identities and canonical record digests,12 personal role pointers,11 exact full prior-record projections, explicit older source-member relations, the exact45 external set,28 text tags and10 request labels. It did not test a mathematical inequality or execute/import/source/adapt a received helper. The three older LQP/QPF/EIV freeze schemas were inspected before that first run.
+
+The actual candidate-verification.json is380,538 B /10,798 LF, SHA25691e25a2d96b010c0a75ae41f23c9210bbbce8841052428cc6b263e0b10bf6f97, blobde38f290aa376a1a1b88fa04896359f39ca250e8. Its complete scalar/group/identity fields and specified role/pointer inventories were read back; repeated actual/expected arrays were checked as metadata, not called new proof reading. No deeper recursive ancestor audit is claimed. Root FEP-stage UV failures, display clips, mathematical programs, received-helper executions and source/peer changes are all0 through this reception.
+
+## Disposition
+
+Complete independent preparation/review and the author's response remain pending. This received candidate may be handed to the independently prepared reviewer only after that preparation actually freezes; no verdict is prefilled. A positive critical thermal ratio, genuine completed-selection retention/cost, legal terminal Gaussian response and the original unique non-Gaussian conformal scaling field remain open.
+
+The preceding LQP research bd0b466440af57f00ad6522fef07530cd3b9a30d and separate receipt ec5fbe1dff6a21604f1692ddc777d31847ff8c7b completed their actual full readbacks before this FEP opening. Their recorded large-body Git-blob recovery and diagnostic display recovery belong to that earlier publication, not a fictitious clean whole-session count. Other13 units remain read-only; old backend full termination remains UNKNOWN.

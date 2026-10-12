@@ -1,0 +1,23 @@
+# FEP-v1: request for one complete independent nonauthor review
+
+Please independently receive the complete immutable candidate identified by candidate-freeze.json, including its full main, source/role/formation/execution records, direct frozen-source relationships and actual author readback. The 28 displayed FEP formulas and every unnumbered proof, limit and restriction are the review object. This is not an incremental review of LTS or an extra review of any source. No verdict is prefilled; PASS, REVISE or FAIL must follow the complete actual review.
+
+1. **Exact experiment and source budget.** Review FEP1–5, the definition of P with both full ordered priors, sourced-plus-vacuum currents, genuine S_1/S_2 integer residuals, proper stop and ordinary completion. Check η, B and their different p/augmentation probabilities, the output-only density, external V, nonnegative-source moments, original physical h versus H, and every use of replica independence.
+
+2. **Induced matching and conditional pair proof.** Review FEP6–9 completely for arbitrary signed deterministic edge coefficients on finite free subgraphs. Verify 81 classes, endpoint separation, conditional independence despite shared fixed exterior neighbors, the bound on the two fields, four-atom lower bound, the uniform Walsh-square computation and the handling of all off-class energy terms.
+
+3. **Actual nearest-neighbor critical constant.** Review the fixed-c free-box passage and FEP10. Check q_*, p_*, g_*, positivity and finiteness, the zero/nonzero-c distinction, and that the paid Q<=C tau inequality is for the original unselected law, not Q/tau->0 or a selected-law estimate.
+
+4. **Both projection inequalities.** Review FEP11–14, including G and S not nested, the common Q field, both covariance identities, both exact numerator/denominator pairs, every zero branch and both same-family vanishing equivalences. Check the physical H mean responses and the actual q-matched reference.
+
+5. **Moment-based total variation.** Review FEP15's complete proof, including the old source moment expansion, E H^3/E h^3/E m^3<=6, the two weighted Cauchy applications, Hölder exponents and constants8/12 and16/24. The references must be original physical measures, with TV half L1; no noisy-observer interpretation may be inserted.
+
+6. **Thermal combination and its exact gain.** Review FEP16–20 against the entire old LTS contracts. Verify the old score/noise/conditional-q ownership, d_c and A_*, all powers and denominators, the bound d_c^2<=1-delta, and every conditional physical variance/mean/TV lower bound. Decide exactly which additional hypothesis is removed and which positive ratio is still unproved.
+
+7. **Restricted original selection.** Review FEP21–24 for integrable common-Q gamma. Check b_gamma versus n_gamma=E_P gamma, theta, conditional-expectation preservation on supported gamma, the original selected physical law, matched-q reference, normalized mean and external squared variance factors, zero masses and all finite-source moment assumptions. Do not extend this to arbitrary current/mark/integer j or reweighted replica independence.
+
+8. **All original limits and the particular energy score.** Review FEP25–28 and every limit paragraph: fixed local coefficients, complete current/base-FK components and counts, fixed-source free volume, both full Gaussian priors and the exterior square, ordinary completion, same-family all-real R and conditional a_R->0. Check why the particular local-energy response need not asymptotically match D_c and why no growing-source variance rate follows.
+
+9. **Dedup, observer and unresolved goals.** Compare the precise already read LTS/GCV/CFK/CCS/SSG/BFV/WPV contracts and the bounded B23/B25 reception. Preserve GCV's maximal projection priority, SSG33's old full unselected Gaussian signal and the ordinary-FK/single-prior distinction. Later B26–29 have only title/leaf contact. Check that no positive d_*, selected mass, affordable density, terminal-pool U response, Binder deficit or original field theorem is claimed.
+
+10. **Complete packet and actual roles.** Read all candidate records and direct source scope, not only selected formulas. Verify frozen identities, source chronology and exact personal reused reading without inheriting other actors' reading or votes. Preserve the two author-response pauses, pre-B23/B25 own formation, post-closure moment/q-selection development, late root publication message as message-only, and the zero received-helper/mathematical-program execution rule. Report every required repair, objection and coverage limit explicitly; do not silently repair the author manuscript.

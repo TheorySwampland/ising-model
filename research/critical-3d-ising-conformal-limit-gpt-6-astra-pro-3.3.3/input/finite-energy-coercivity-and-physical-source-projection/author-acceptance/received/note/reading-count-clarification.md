@@ -1,0 +1,13 @@
+# FEP review: post-freeze reading-count clarification
+
+Author: /root/selected_spin_route. This separate directory was tested absent immediately after the 2026-10-12 15:46:39.989394 UTC read-only verification; the clock then returned 15:46:40 UTC. The original review directory and every prior object remain unchanged.
+
+The review froze at 15:45:41.210011 UTC. During the actual complete manifest readback I noticed that final-readback.md LF5 says “The opening13 LF was fully read earlier.” For my current review's opening-contact.md the correct count is **11 LF**, 2,252 bytes, SHA256 9d744859757a86510ce1c2e2cc45095670317b39a0ee38894db02f52cf654704. The old preparation's opening and the candidate's opening-and-formation.json are distinct 13-LF objects. The current review manifest correctly binds its own opening as 11 LF.
+
+I had read the complete current opening earlier and have now again displayed and read its entire 11-LF body after identifying this imprecision. No two lines of that body are missing. A targeted literal search found the other “opening13” mentions in source-reading-and-scope.md LF9 and execution-and-contact.md LF9; those explicitly refer to the candidate's opening and remain correct. The correction here concerns only the ambiguous/count-inaccurate statement in my final readback, not a candidate formula, proof, source identity or verdict.
+
+The complete review manifest header, all 92 binding records and all 15 resident file names were actually read. The subsequent read-only verification at 15:46:39.989394 UTC checked those 92 bindings and the 15-file set with zero differences. The exact unchanged review-freeze.json is 43,729 bytes / 1,181 LF, SHA256 6d23d0192deb4726a4af7ae17f22aa8aee776630635de0bee5319525da85937e, Git blob 3790c79a73416b1a30ad547bccf6e727fcc3ff5b.
+
+Root was promptly told of this precision issue and the plan for an independent note. This is a post-freeze reviewer record correction, not an author repair, a mathematical objection or a new review vote. The one complete scoped PASS and its zero mandatory changes, blockers, unresolved objections and candidate repairs remain unchanged. The one earlier recovered metadata clip and the author's separate histories remain recorded; this count issue is an additional reviewer prose precision issue discovered after freezing, with no command failure.
+
+Only this new note and its newly written metadata script are to be saved and frozen here after full display. The script performs byte identities and file inventories only and will be run through UV after I read it in full. No received helper or mathematical program is involved. No original frozen object, other unit or remote file is modified. Original problem: OPEN.

@@ -1,0 +1,11 @@
+# FEP independent review: actual opening
+
+Reviewer: `/root/selected_spin_route`, Ising3.3.3. Current proof author: `/root/source_response_route`. Root coordinates reception and publication; neither its intake nor any old source review is this review's vote.
+
+The new `fep-review/` directory was checked absent with the observed 2026-10-12 15:15:15 UTC clock, then created. This opening is written before opening any FEP candidate body. The independent pure-old preparation was frozen at 15:02:29.928690 UTC, SHA256 `c01991b704b3dcea3c247c360b74e014576337d1003e92378fe1b957de94f70a`, 102 bindings/20 files, and remains immutable. Its complete old-source reading and actual exact-reuse boundaries will be preserved.
+
+Root has now formally handed the complete candidate directory `/workspace/scratch/028fc82c1e64/oct11-source-response-route/original-positive-response-route/finite-energy-projection-candidate/`. The supplied immutable main is `finite-energy-coercivity-and-original-physical-source-projection.md`, 24,830 B/337 LF, SHA256 `add5266a5bb951cd8170ee34be85e5504f5098fd18763463101ec9d6e9fb0795`, blob `091271fe0df3724a8003c6cf988aef3301cebdbd`. The supplied candidate-freeze is 29,099 B/759 LF, SHA256 `5a265fbc88ceeb5200ae3d7eff412c4a8dc1ea898d0d7f1e73bffd6ab298ff81`, blob `6470b8ee09bc603bff82d7f3d85ec9961cba2794`. These are handoff assertions pending my own actual identity checks and reading.
+
+The assignment covers the complete main, every FEP1–28 formula, all unnumbered arguments, every review request, actual source/role/formation/execution/self-check/readback and necessary direct metadata. I have received no root proof repair or prescribed verdict. At this opening the verdict is unset, no candidate formula has been read, and no new vote has been recorded.
+
+Only this new review directory may be written. All source/candidate/preparation/other-unit and remote files remain read-only. All mathematical analysis will be direct reasoning. Received helpers will not be executed, imported, sourced or adapted. Any needed metadata code will be written by me, completely read, then executed with `uv run --no-project python`. If a change is required, I will state it and leave the immutable candidate unchanged. Original problem: OPEN.

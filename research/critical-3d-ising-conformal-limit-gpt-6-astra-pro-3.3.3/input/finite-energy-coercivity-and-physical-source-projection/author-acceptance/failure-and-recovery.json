@@ -1,0 +1,36 @@
+{
+  "actor": "/root/source_response_route",
+  "stage": "FEP-v1 complete author reception and response",
+  "current_display_clipping_count": 1,
+  "incidents": [
+    {
+      "tool_chunk": "27da9c",
+      "kind": "metadata navigation display clipping",
+      "command_exit_code": 0,
+      "original_tokens": 16722,
+      "requested_output_budget": 2500,
+      "navigation_hits": 298,
+      "cause": "Overly broad rg patterns across closure and reviewer metadata, with repeated long path fields.",
+      "mathematical_body_or_request_clipped": false,
+      "recovery": [
+        "All nonarray header fields and array counts displayed separately: a35be5, ce6307, 0f0b20",
+        "Exact key navigation: 5b54e7",
+        "Complete source relation, prefix and chronology fields: f690bd LF1-329 and 98577c LF330-564",
+        "Complete final text coverage fields: c1aee9 LF944-1179",
+        "All 78 object records and all 30 reviewer personal records read in separate complete chunks"
+      ],
+      "required_fields_recovered": true,
+      "unused_full_broad_hitlist_claimed_read": false,
+      "candidate_change_or_proof_repair": false
+    }
+  ],
+  "failed_shell_or_uv_commands_through_record": 0,
+  "schema_errors_through_record": 0,
+  "mathematical_programs": 0,
+  "received_helper_execution_import_source_adaptation": 0,
+  "reviewer_count_precision": "Separately received immutable note: review opening actual11 LF versus frozen readback LF5's13. Candidate/preparation openings are distinct13 LF. No mathematical repair or new vote.",
+  "other_actor_histories": "Reviewer's own recovered display clip and root's intake incidents are read as their histories and are not counted as current author executions.",
+  "old_author_history": "Earlier PCR/LQP pauses and recovered lost first-pause return remain as originally recorded. No old freeze is rewritten.",
+  "later_check_rule": "Final readback must report any subsequent incident before freezing this response.",
+  "original_problem": "OPEN"
+}
