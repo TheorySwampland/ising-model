@@ -4,7 +4,63 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第十三批将原候选场精确转到密度 \(1/7\) 的实际线性保留自旋场：全部实 Schwartz、全部实网格上的耦合差具有体积阶 subGaussian 参数，并在同一候选纯幂下于固定负阶 Hilbert 范数趋零，直接保留真实 Lee–Yang 接口。周期场 \(7h\mathbf1_S\) 与均匀场 \(h\) 的每格点压力差介于零与 \(3h^2/(7\beta)\) 之间，临界小场的实际主导磁响应相同。真实单奇源组件另获独立增长逃逸尺度与正确 Palm 律比较；原临界易感率窗口给亚临界热质量的定量上界。多奇源接触、共同奇异响应的有效上界和正四阶幅度仍缺，完整题面各项仍待证明。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第十四批得到实际物理 current 的正偶边微观尺度、给定完整正支持的准确半耦合有源条件律，以及固定可和场下单 current 的全组件有限性。多个分离奇性块一旦在实际响应根律中有正频率，已核准的 Gaussian 源聚集证书就能转换为原四阶正幅度；该频率仍未支付。真实迹场的全部条件噪声只有源平方和阶，剩余幅度被定位到实际集体响应。近临界完整易感率端点在原场窗口至少逃逸到 \(N^{5/4}\)，同时两温度实际磁化和压力之比趋一，但共同上幅度仍缺。固定纯幂、全部实网格与实 Schwartz 混合矩极限、非高斯见证、完整 OS/聚类及 Möbius 协变继续保持 OPEN。
+
+## 第十四批：完整支持奇偶、集体响应与易感率端点
+
+完整量词、证明和来源边界见 [第十四批报告](output/batch-14.md)、[汇编范围](msg/assembly-scope-14.md)、[来源索引](input/source-14.json) 和 [批次范围审查](msg/review-batch-14.md)。四条新分支各有唯一指定非作者完整数学审查，全部 PASS；作者已完整读取审票并接受。
+
+1. **原 current 的偶边局部性与完整组件有限性。** 给定奇边 \(O\)，正偶边精确为 \(E_{\rm ev}=\xi\setminus O\)，其中独立 \(\xi_e\) 参数 \(1-\operatorname{sech}J_e<1/30\)。因此
+   \[
+   P(\text{从固定点有长 }r\text{ 的偶边简单路径})
+   \le(6/5)6^{-r},\qquad E|K_{\rm ev}|\le31/25.
+   \]
+   在确定的 \(O(N)\) 窗口，\(r_N=\lceil5\log N/\log6\rceil\) 给 \(O(N^{-2})\) 误差，适用于所有 \(t>0\) 及正确的奇偶根偏置。在有限图或实际有限组件上，给定完整正支持 \(F\) 后，条件奇偶权则为半耦合 \(J/2\)、原场 \(b\)、真实源 \(\Theta=\partial F\triangle B\) 的高温展开，分母 \(W_\Theta\) 保留。三个分离奇基数 \(\Theta\) 组强制三个实际 ghost 奇点，误差有上述无条件界及正 patch、固定 \(\alpha\ge0\)、\(t\ge N^{-\alpha}\) 的条件版本。相反，若根调整源 \(|(\partial F\cap C_x)\triangle\{x\}|=1\)，额外奇点概率至多 \(2\sum_{C_x}b_z^2\)，原 \(T_N^2=o(\chi_{\lceil N\rceil}^c)\) 窗口上的总贡献趋零。经典 FK 耦合、可积有限源翻转和全部 ghost 记录混合另证明：规定临界态下，每个固定非负 \(\ell^1\) 场及可容许有限源的单 current 所有完整组件几乎必然有限。没有推广到 double-current 并集或无限恒场。
+   [CC 证明](work/component-contact.md)、[交接](msg/component-contact.md)、[指定审查](work/component-contact-review.md)。
+
+2. **实际迹场的宏观缺陷归结为集体磁响应。** 原 \(S\mid Q\) 条件独立给
+   \[
+   \log E(e^{tX_N}\mid Q)=tY_0+R_t,\qquad
+   0\le R_t\le\epsilon_Nt^2/2,\quad
+   \epsilon_N\asymp_f(\chi_{\lceil N\rceil}^c)^{-1}.
+   \]
+   实际 \(Q\) 边缘与冻结 \(e^{tY_0}\) 倾斜的双向熵至多 \(\epsilon_N^2t^4/32\)，TV 至多 \(\epsilon_Nt^2/8\)。实际边缘下的曲率比较允许 \(T_N=o(\chi)\)，冻结边缘比较需要 \(T_N^2=o(\chi)\)。对每个 \(t>0\)，\(\mathcal K_N(t)=\operatorname{Var}Y_0-E_{\pi_t}Y_0/t\) 与真实高斯响应缺陷只差 \(O(\epsilon_N)\)，实际线性 Lee–Yang 给
+   \[
+   -\kappa_4(X_N)\ge
+   \frac6{t^2}[\mathcal K_N(t)-(1-\kappa)\epsilon_N]_+.
+   \]
+   全部条件第四累积量和混合项只有 \(O_f(\chi^{-1})\)，原模型允许的局部条件第四项还具有两种符号。条件中心化给固定复域及固定有号混合源的同阶误差；原场到 linear trace 的旧 \(O(\chi^{-1/2})\) 界不变。正集体 \(\mathcal K_N\) 或方差积分下界仍缺，未给 nonlinear \(Y_0\) 赋予 Lee–Yang 性质。
+   [TA 证明](work/trace-amplitude.md)、[交接](msg/trace-amplitude.md)、[指定审查](work/trace-amplitude-review.md)。
+
+3. **真实正场温度转移与线性替代阻断。** 按原无向键一次计数和固定无量纲 \(h>0\)，令 \(\varepsilon=\beta_c-\beta\)、\(\eta=6\varepsilon M_\beta(h)/h<1\)，则
+   \[
+   1\le M_c(h)/M_\beta(h),\ P_c(h)/P_\beta(h)
+   \le(1-\eta)^{-1}.
+   \]
+   压力差至多 \(3\varepsilon M_\beta(h)^2/(1-\eta)\)，逆磁场另有明确非线性充分条件。原非负 \(C_c^\infty\) 源、固定 \(u>0\) 下，\(h_N=\|f\|_\infty u/\sqrt{V_N}\)，成功的上比较必须产生真实压低
+   \[
+   M_{\beta_N}(h_N)/(h_N\chi_{\beta_N})
+   =O(\varepsilon_N\chi_{\lceil N\rceil}^c).
+   \]
+   零场替代 \(h\chi_\beta\) 不能验证严格门槛，因为 \(6\varepsilon\chi_\beta\ge1\)；不主张固定 \(N\) 时一直到 \(u=0\) 的有界比较。对固定 \(K\)，实际磁化、压力比在 \(0\le\varepsilon\le Kh\)、\(h\downarrow0\) 上一致趋一，未给共同上幅度。AF 等磁化线原则按原文归属；Panis 高维磁化输入要求 \(d\ge4\)，不作三维前提。
+   [MUI 证明](work/magnetic-upper-input.md)、[交接](msg/magnetic-upper-input.md)、[指定审查](work/magnetic-upper-input-review.md)。
+
+4. **完整易感率概率的空间逃逸。** 对原零场模型、\(\beta_c/2\le\beta<\beta_c\)、全部实 \(N\ge1\)，令 \(a_{\beta,N}=6C_*(\beta_c-\beta)\chi_N^c\)、\(\lambda_N=2(1-\cos(1/N))\)，则每个 \(c>0\) 下实际谱概率满足 \(\pi_\beta([c\lambda_N,\infty])\le(1+c^{-1})a_{\beta,N}\)。实际端点律 \(P(X_\beta=x)=G_\beta(x)/\chi_\beta\) 的坐标是归一化双边几何分布的混合；当 \(a_{\beta,N}\le1/256\)，
+   \[
+   P\!\left(\min_j|(X_\beta)_j|>
+   N/(16\sqrt{a_{\beta,N}})\right)\ge5/8.
+   \]
+   所有固定正阶矩长度和固定正分位长度有同阶下界，不需要谱底原子或统一留数。与上一固定紧支撑源窗口 \(0<\varepsilon_N\le Kh_N\) 合用，\(\varepsilon_N\chi_{\lceil N\rceil}^c=O(N^{-1/2})\)，端点以至少 \(5/8\) 概率三个坐标都超过 \(cN^{5/4}\)，同时真实磁化／压力比趋一。完整零场易感率相对 cutoff 易感率仍发散，故这不是正场上幅度。更强的热指数或严格 square-root 改进保留明确额外临界假设。
+   [TE 证明](work/thermal-endpoint.md)、[交接](msg/thermal-endpoint.md)、[指定审查](work/thermal-endpoint-review.md)。
+
+**已核准的非高斯转换及剩余输入。** [OIA 采用记录](msg/aggregation-adoption-14.md) 完整核读同行正文与审票，并重建原分母和 \(D_N=2\delta_{\rm peer}\) 系数。本次仅采用完整正 Gaussian Schwartz 源。CC 的单 current 有限性使接触阈值二与三等同；若固定 \(u_0>0\) 的真实三分离奇性组频率下极限为 \(q_0>0\)，则
+\[
+\liminf_ND_N\ge
+3(\sqrt{1+2q_0}-1)/u_0^2>0.
+\]
+该正频率、TA 的正集体损失与 MUI 的正场上裕度目前均未证明。OIA 的 Gaussian 源与 MUI/TE 的紧支撑源尚未做跨源扩展；长组件和局部成对缺陷不是正接触概率。
+
+本批数学程序及旧 checker 执行为零。实际原文、指定复核、来源范围、失败访问与有限图到原无限律的步骤均保留；旧非 README 文件和第十三批及此前 README 历史尾部保持原字节。
 
 ## 第十三批：线性迹场、周期磁压与真实奇源尺度
 
