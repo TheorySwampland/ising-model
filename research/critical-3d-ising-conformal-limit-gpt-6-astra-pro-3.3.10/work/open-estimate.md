@@ -5658,3 +5658,9 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 [新证明](isolated-ri-trajectory-leading-witness.md)以cap_g(J_floorR)≤56R控制Poisson hitting-box轨迹均值，再由Campbell截断从第51批并集事件提取成功轨迹型。恰好一条hit-box轨迹且它成功的条件概率≥e^(−56θ)/(8Bθ)，其预增量标记≥ca⁴V_R/(344064γCwBθ)。
 
 实际full-loss在此事件上支配该轨迹有限box trace的损失J_R，并给精确e^(−λ_R)u∫成功型J_R dν接口。盒外云没有被条件化掉，只用完整方差单调性忽略。未证明J_R与leading标记的下比较；不能宣称单轨迹内thermal或图更新问题解决。见[报告](../output/batch-54.md)、[独审](../msg/isolated-ri-trajectory-leading-witness-independent-review.md)、[来源](../input/batch54-source.json)、[scope](../msg/review-batch54-scope.md)。原目标 OPEN。
+
+## 61. 第五十五批：有限热补偿与重复费用
+
+[系数一补偿](thermal-response-loss-compensation.md)对H、K=H−A及保留v，同步变化两图现存star耦合，正current分子按{零、正偶、奇}分类，得到 −mL≤L'≤m coth(s/2)L。原耦合处τ_K≥τ_H−m coth(β/2)·真实此前full-loss，反向τ_K≤τ_H+m·该loss，m≤12。包括被删Gaussian源系数，未把当前域替换为原始响应。
+
+但加权累积费用仍含(Σa_i) L_final；限制Σa_i≤1只得原单点o(V_R)响应的平均，不能生成宏观正下界。下一关键仍是无需反复收费的真实轨迹损失或FK切断几何估计。见[报告](../output/batch-55.md)、[独审](../msg/thermal-response-loss-compensation-independent-review.md)、[来源](../input/batch55-source.json)、[scope](../msg/review-batch55-scope.md)。原目标 OPEN。

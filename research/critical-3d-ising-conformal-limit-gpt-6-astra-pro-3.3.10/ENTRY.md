@@ -969,3 +969,9 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 [完整证明](work/isolated-ri-trajectory-leading-witness.md)把第51批并集事件提取为：独立新增量中恰有一条完整轨迹进入原尺度盒，且其预增量leading标记≥κθV_R，条件概率≥e^(−56θ)/(8Bθ)>0。显式box容量界与Campbell截断给常数；不改变原轨迹律。
 
 真实有限trace full-loss另有精确单轨迹积分，但该积分的宏观下界仍未证。见[报告](output/batch-54.md)、[独审](msg/isolated-ri-trajectory-leading-witness-independent-review.md)、[来源](input/batch54-source.json)、[scope](msg/review-batch54-scope.md)。原目标 OPEN。
+
+## 62. 第五十五批：真实热响应的系数一损失补偿
+
+[有限比较](work/thermal-response-loss-compensation.md)对同步star耦合的两图完整损失L给 −mL≤L'≤m coth(s/2)L，因此实际更新图thermal响应≥原图响应−m coth(β/2)·此前full-loss，响应系数为一，m≤12。正restricted-current分子处理全部Gaussian删源项。
+
+跨查询仍会重复收费过去损失；归一化平均则受单点弥散限制，未付宏观预算。[报告](output/batch-55.md)、[独审](msg/thermal-response-loss-compensation-independent-review.md)、[来源](input/batch55-source.json)、[scope](msg/review-batch55-scope.md)。原目标 OPEN。

@@ -4,7 +4,13 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第五十四批
+## 当前接续：第五十五批
+
+[系数一热补偿](work/thermal-response-loss-compensation.md)直接微分正restricted-current损失分子，给实际更新图与原图热响应的双向带费用比较。费用由真实过去完整方差损失支付，含原Gaussian删除源项；不假设响应背景单调。
+
+[报告](output/batch-55.md)、[独审](msg/thermal-response-loss-compensation-independent-review.md)、[来源](input/batch55-source.json)、[scope](msg/review-batch55-scope.md)。重复收费仍阻碍宏观累积。前一批已付单轨迹leading事件，整cut FK接口亦已建立，但真实轨迹损失的V_R级下界尚未证明；原共形极限 OPEN。
+
+## 第五十四批（历史接续）
 
 [单轨迹证明](work/isolated-ri-trajectory-leading-witness.md)已付出统一正概率事件：恰有一条新RI完整轨迹进入原尺度盒，并承载V_R量级的实际预增量leading质量。保持完整轨迹、盒外云、wholepast条件与原Gaussian；附真实有限trace损失积分。
 
