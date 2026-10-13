@@ -4,7 +4,27 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十三批
+## 当前接续：第四十四批
+
+[CFR 完整切口恢复与真实响应](work/critical-full-cut-restoration.md)保持原三维临界 NN Ising、完整 Gaussian 与原方差。任意有限孔洞的全部原切口边可以按任意次序恢复；每个增量在真正的当前图上计算，并支付精确的正常化分母。排列平均、连续辅助 Bernoulli 平均及最后一条边的 \(1/m\) 界均逐项证明。MP130 的有限共同正常化/交替环结果保持 3.3.2 的来源归属，本批只作其固定有限孔洞的临界延伸。
+
+核心是每对端点的正响应测度。若 \(A_{xy}(u)\) 是带真实空域指标的退火相关，\(c_{xy}\) 是原普通 RI 的两点容量，便有
+\[
+ I_{xy}=G_{xy}-A_{xy}-c_{xy}\int_0^u A_{xy}(s)\,ds,\qquad
+ d_{xy}(u)=\int_{(0,u]}e^{-c_{xy}(u-s)}\,dI_{xy}(s).
+\]
+两点源的完整 ORM 恒等式保证 \(dI_{xy}\ge0\)，重复端点的响应严格为零。完整非负可和源的测度求和及真正的有限孔洞窗口极限给出
+\[
+ e^{-2u/\gamma}\frac{\mathcal I_w(u)}{V_w}
+ \le \bar d_w(u)\le\frac{\mathcal I_w(u)}{V_w}.
+\]
+因而原 \(u_R=\alpha/R\)、全部实数 R 下，真正完整删点损失与累计保留响应的正宏观下界等价。这项正下界仍未证明。此处允许奇异连续响应，不借用无限响应密度。
+
+\(\sup_N E d_{S_N}/V_w\) 的上确界保留在期望外，只有单独的加法误差结论。严格局部下界的期望至多 \(O(u)\)，没有把完整损失上界为这一数量。另用真实根点 singleton 事件分开按磁化率归一化的严格亚临界随机流分布、native 标记流与普通 RI，保留临界磁化率不可正常化及容量比较方向。
+
+唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1。root 与可用恢复作者均已实际全文接收并接受审票及交接，root 已全文接收恢复作者回执。原写作会话不可用，不假定其完成最终版本或审票接收；形成、接收和文档不增加独审票。 入口：[报告](output/batch-44.md)、[完整独审](msg/batch44-critical-full-cut-restoration-review.md)、[第 50 节](work/open-estimate.md)、[来源账](input/batch44-source.json)、[范围](msg/review-batch44-scope.md)、[第 43 批发布回执](output/publication-batch-43.json)。宏观正响应、native 幅度、非高斯场及原 OS/clustering/Möbius 联合命题继续 OPEN。
+
+## 第四十三批（历史接续）
 
 [SPR 逐次路径响应证书](work/sequential-path-response-certificate.md)保持原三维临界 NN Ising、原 Gaussian 与原方差。先证明完整有限随机流计数和四标记质量分解，再精确积分原 NN 路径内部自旋，得到每一步实际图上的协方差与正常化分母。对原保留源 \(z=w1_D\)，绝对行列式双和具有精确表达
 

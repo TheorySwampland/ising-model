@@ -879,3 +879,17 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 两个原 Gaussian 校准严格排除固定初始图上的路径下界直接相加，其中一个保留图只有一个无限分量。另一个明确使用任意非负源的正方形例子表明行列式可漏掉正响应。显式局部下界的期望归一化后至多为 \(O(u)\)；这不界住全部证书或真实响应。SPR24 的正宏观 TV 预算仍未证明。
 
 唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 见[第四十三批报告](output/batch-43.md)、[完整独审](msg/batch43-sequential-path-response-certificate-review.md)、[缺口第 49 节](work/open-estimate.md)、[来源账](input/batch43-source.json)、[采用范围](msg/review-batch43-scope.md)与[第 42 批发布回执](output/publication-batch-42.json)。原始非高斯共形极限继续 OPEN。
+
+## 第四十四批接续（2026-10-13 UTC）
+
+[CFR 完整切口恢复与真实响应](work/critical-full-cut-restoration.md)逐条恢复全部原切口边，每一步保留真实更新图的协方差与标量分母，给出任意次序的精确望远镜和、排列平均和连续 Bernoulli 平均。有限多端口共同正常化与交替环估计明确归功于 3.3.2 的 MP130；本批证明其固定有限孔洞的临界延伸，未把其亚临界随机流分布转换成临界概率。
+
+主要结果是原普通 RI 法则下的正端点对 Stieltjes 核。对真正的无限删点损失 \(\bar d_w(u)\) 与原累计保留响应 \(\mathsf F_w(u)=\mathcal I_w(u)/V_w\)，
+\[
+ e^{-2u/\gamma}\mathsf F_w(u)\le\bar d_w(u)\le\mathsf F_w(u).
+\]
+这是真实极限的乘法比较，即使响应小于 \(u\) 仍有效；不要求响应有密度。有限窗口预算的上确界留在期望外，只得到另行证明的加法费用。原 Gaussian、原方差和全部实数 R 均保留。
+
+严格局部下界的归一化期望仅为 \(O(u)\)，不能据此上界全部真实响应。另由根点 singleton 事件给出按磁化率归一化的亚临界随机流分布与普通 RI 的明确 TV/绝对连续性边界。正宏观完整删点预算仍未证明，原始非高斯共形极限仍 OPEN。
+
+唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1。root 与可用恢复作者均已实际全文接收并接受审票及交接，root 已全文接收恢复作者回执。原写作会话不可用，不假定其完成最终版本或审票接收；形成、接收和文档不增加独审票。 见[第四十四批报告](output/batch-44.md)、[完整独审](msg/batch44-critical-full-cut-restoration-review.md)、[缺口第 50 节](work/open-estimate.md)、[来源账](input/batch44-source.json)、[采用范围](msg/review-batch44-scope.md)与[第 43 批发布回执](output/publication-batch-43.json)。

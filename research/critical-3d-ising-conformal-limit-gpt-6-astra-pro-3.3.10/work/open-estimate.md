@@ -5306,3 +5306,117 @@ E L_w/V_w\le
 主稿的十三点原 NN 高斯例子及其单个无限射线分量延伸，分别算出两个单路径响应之和严格大于它们实际联合部分恢复的响应。另一正方形例子明确采用不同的非负源，行列式为零而协方差为正。三例均按其确定性几何和源范围使用，不被解释为 RI 典型事件或完整全空间损失的反例。
 
 唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 见[第四十三批报告](../output/batch-43.md)、[完整独审](../msg/batch43-sequential-path-response-certificate-review.md)、[来源账](../input/batch43-source.json)、[范围](../msg/review-batch43-scope.md)与[第 42 批发布回执](../output/publication-batch-42.json)。正宏观响应、原始非高斯场及共形极限仍 OPEN。
+
+## 50. 第四十四批：完整切口与正端点对响应测度
+
+### 50.1 在实际图上恢复所有原边
+
+[CFR 主稿](critical-full-cut-restoration.md)固定真实有限孔洞 S，完整保留 S 与 D 内部的所有原边。对于待恢复的原边 e 和相同保留源 \(X_D\)，增量精确等于
+\[
+ \delta_e(A)=
+ \frac{t_e\,\operatorname{Cov}_{H_A}(X_D^2,\sigma_{p_e}\sigma_{a_e})}
+ {1+t_eG_{H_A}(p_e,a_e)}
+ =
+ \frac{t_e\,\operatorname{Cov}_{H_{A\cup\{e\}}}
+ (X_D^2,\sigma_{p_e}\sigma_{a_e})}
+ {1-t_eG_{H_{A\cup\{e\}}}(p_e,a_e)} .
+ \tag{50.1}
+\]
+前后图与各自分母不能混用。按任意完整次序求和就是实际 surviving-pair 损失。对所有次序平均得到权重
+\(1/[m\binom{m-1}{|A|}]\)；独立辅助 Bernoulli 切口平均的导数及积分给同一恒等式。这一辅助参数不改变实际障碍法则。
+
+把某条边放在最后，得到 \(d_S\ge m^{-1}\sum_e\delta_e(E\setminus e)\)。偶数长度交替 S/D 路径的精确计算表明，单靠这套一般有限代数不能删掉 \(1/m\)；该例没有宣称反驳原全空间 Gaussian 的平均估计。
+
+### 50.2 严格局部下界与共同正常化
+
+在真实度数至多六图中，保留边的三点 minor 有统一严格正下界。先恢复每个删除点的一条 anchor 边，再恢复余边，得到合法的完整增量下界及其 anchor 平均 \(L_S\)。常数
+\[
+ c_\star=\frac{2t^2(1-\tanh^2(6\beta_c))^2}{(1+t)^3},
+ \qquad t=\tanh\beta_c .
+ \tag{50.2}
+\]
+原普通 RI 的单点占据概率和 \(V_w\ge\sum_x w_x^2\) 却只给
+\[
+ E L_S/V_w\le6c_\star(1-e^{-u/\gamma}).
+ \tag{50.3}
+\]
+这只是指定局部下界的上界，未界住实际完整响应。
+
+MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从有限 switching 重构重复标签也适用的 raw Wick 界，并证明固定有限 S、完整可和源的临界极限。两个 index 矩阵无需 PSD；显式降低切口传输，使谱半径严格小于一，才可支付共同分母及完整环级数。未证明 growing-hole 一致界或该分数的正概率，也未把四阶 cumulant 的产品上界反用成响应下界。
+
+### 50.3 真正的无限删点损失与不同的上确界
+
+对原普通 RI 障碍 \(\mathcal O^u\)、\(S_N=\mathcal O^u\cap J_N\)，完整恢复和 \(d_{S_N}\) 的窗口极限由 ORM 的实际临界一致域逼近支付。先固定原完整可和源 w 和 u；加源尾及定性临界零磁化输入之后才取极限。完整损失和 touching 部分各自单调，但它们的差不被宣称单调。
+
+定义
+\[
+ \bar d_w(u)=\lim_N E d_{S_N}/V_w,\quad
+ \mathcal C_w(u)=\sup_N E d_{S_N}/V_w,\quad
+ L_w(u)=1-EV_w(D^u)/V_w .
+\]
+令
+\[
+ \tau_w(u)=V_w^{-1}\sum_{x,y}w_xw_yG_{xy}
+              (1-e^{-u c_{xy}}),\qquad
+ c_{xy}=\frac{2}{\gamma+g(x-y)}\in[1/\gamma,2/\gamma].
+ \tag{50.4}
+\]
+重复端点为 \(c_{xx}=1/\gamma\)。这里 g 是每条有向 NN 边速率为一的普通探针 Green 核，\(\gamma=g(0)\)；不与 Ising 相关核混用。实际窗口极限满足
+\[
+ L_w=\tau_w+\bar d_w,\qquad
+ \bar d_w\le\mathcal C_w\le L_w,\qquad
+ 0\le\tau_w\le1-e^{-2u/\gamma}.
+ \tag{50.5}
+\]
+上确界保持在期望外，既不替换为 \(E\sup\)，也不默认有限窗口响应单调。
+
+### 50.4 从两点源得到正 Stieltjes 核
+
+写 \(A_{xy}(u)=E[1_{\{x,y\notin\mathcal O^u\}}G_{D^u}(x,y)]\)。
+对 x 不等于 y，完整 ORM 作用于 \(\delta_x+\delta_y\) 时，两个对角费用精确相消，从而
+\[
+ I_{xy}(u)=G_{xy}-A_{xy}(u)
+            -c_{xy}\int_0^u A_{xy}(s)\,ds
+          =\tfrac12\mathcal I_{\delta_x+\delta_y}(u)
+ \tag{50.6}
+\]
+是连续非降函数；\(dI_{xy}\) 是正无原子 Stieltjes 测度，而 \(I_{xx}=0\)。
+真正 surviving-pair 损失 \(d_{xy}=G_{xy}e^{-uc_{xy}}-A_{xy}\) 满足
+\[
+ I_{xy}=d_{xy}+c_{xy}\int_0^u d_{xy}(s)\,ds,\qquad
+ d_{xy}(u)=\int_{(0,u]}e^{-c_{xy}(u-s)}\,dI_{xy}(s).
+ \tag{50.7}
+\]
+证明用连续 BV 乘积法则，允许响应测度有奇异连续部分。\(e^{c_{xy}u}d_{xy}\) 是原障碍条件于端点仍空时的相关损失，因此非降；并非声称未补偿的 \(d_{xy}\) 非降。
+
+完整非负源的正测度求和给 \(\mathcal I_w=\sum_{x,y}w_xw_yI_{xy}\) 及对应测度恒等式。记 \(\mathsf F_w=\mathcal I_w/V_w\)，真实极限满足
+\[
+ \int_{(0,u]}e^{-2(u-s)/\gamma}\,d\mathsf F_w(s)
+ \le\bar d_w(u)
+ \le\int_{(0,u]}e^{-(u-s)/\gamma}\,d\mathsf F_w(s),
+ \qquad
+ e^{-2u/\gamma}\mathsf F_w(u)\le\bar d_w(u)\le\mathsf F_w(u).
+ \tag{50.8}
+\]
+故零点一致；即使 \(\mathsf F_w=o(u)\)，相对比较仍有效。也有补偿非降的 \(e^{2u/\gamma}\bar d_w\) 和一个取值于 \([1/\gamma,2/\gamma]\) 的可测标量速率表示，无需商函数在零点连续。
+
+### 50.5 实际原尺度的剩余条件及法则边界
+
+上确界只有另证的加法界
+\[
+ |\mathcal C_w-\mathsf F_w|\le\tau_w.
+ \tag{50.9}
+\]
+并未把真实极限的乘法上界赋予 \(\mathcal C_w\) 或一个 MP 下界分数。对原 \(w_R,V_R\)、任意规定的 \(u_R\to0\)、全部实数 R，
+\(\bar d,\mathsf F,\mathcal C,L\) 的 liminf/limsup 一致。当前真正未支付的是例如
+\[
+ \exists\alpha>0:\quad
+ \liminf_{\substack{R\to\infty\\R\ {\rm real}}}
+ \bar d_{w_R}(\alpha/R)>0.
+ \tag{50.10}
+\]
+本批给此预算与正累计保留响应的等价，未证明正性。
+
+主稿同时检查严格亚临界磁化率流混合 \(\mathbb Q_\beta^\chi\)：双 vacuum 的根点 singleton 原子至少 \(e^{-12\beta}/\chi_\beta\)。普通 RI 的 root-star 窗口不会只有一个孤立根点，故得到明确 TV 下界及指定方向的绝对连续性失败；未声称互相奇异或排除所有带误差的近似。临界 \(\chi=\infty\) 不能通过令亚临界参数为零得到归一化概率。固定非负电荷下的 Ising-kernel 容量随 \(\beta\) 的比较方向也不能把亚临界正下界直接转移到临界。
+
+唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1。root 与可用恢复作者均已实际全文接收并接受审票及交接，root 已全文接收恢复作者回执。原写作会话不可用，不假定其完成最终版本或审票接收；形成、接收和文档不增加独审票。 见[报告](../output/batch-44.md)、[完整独审](../msg/batch44-critical-full-cut-restoration-review.md)、[来源账](../input/batch44-source.json)、[范围](../msg/review-batch44-scope.md)与[第 43 批发布回执](../output/publication-batch-43.json)。正宏观预算、native 幅度、非高斯场、全部 Schwinger/OS/clustering 与 Möbius 联合命题仍 OPEN。
