@@ -1,0 +1,371 @@
+{
+  "schema": "ising335-RSC2-repeated-slot-two-observation-source-v1",
+  "unit": "Ising 3.3.5",
+  "natural_batch_candidate": 62,
+  "short_name": "RSC2",
+  "recorded_at_utc": "2026-10-13T01:24:21.153267+00:00",
+  "status": "Author candidate with zero new independent review votes; source formed after formal CDF seven-object handoff. New source readback and freeze are subsequent actual actions.",
+  "workspace_root": "/workspace/scratch/d781838df207",
+  "main": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/repeated-slot-deletion-covariance-cubic-six.md",
+    "bytes": 18096,
+    "lf": 437,
+    "sha256": "08949e820ba918d1ba33f95d67c60a4d727368d71c03102e8b7d94981c84981f",
+    "git_blob": "d2193d701b8dc80aea70331f9ecd2b6e81a20b37",
+    "cr": 0,
+    "nul": 0,
+    "ends_lf": true
+  },
+  "finite_scope": {
+    "physical_model": "Finite loopless physical graph, finite pair couplings J_e>=0, zero external field, free boundary conditions. All spin configurations have strictly positive Gibbs weight.",
+    "law": "The same original source-plus-vacuum two integer currents as CDF; positive even current counts, repeated physical endpoint marks, whole branches and original full source w>=0 are retained.",
+    "rates": "Finite q>=0. The exact repeated-slot and matrix formulas precede qF<=w. Only the final normalized upper bound assumes the unchanged original adaptation q_v F_v<=w_v, F=G w.",
+    "general_graph": "Arbitrary number, topology and couplings of zero-rate latent vertices. No forest reduction, extra current, extra spectral cap, source truncation or removal of zero-source components.",
+    "root": "Every original root k with F_k>0, including q_k=0; raw zero channels remain zero measures, and normalized Q_k is not formed for F_k=0.",
+    "observation_restriction": "The cubic-six conclusion is proved for at most two positive q sites. The repeated-slot covariance identity itself has no rate or source restriction."
+  },
+  "claims": [
+    {"id":"RS4 / RS11-RS12","status":"New author proof","statement":"For distinct i,j, r=G_ij<1, mu_k=E_Qii T_kj=G_kj-rG_ki>=0, L_ij(k,x)=rawE_kx[(beta_ij)^2 1_{i,j notin C}]>=0: (1-r^2) Cov_Qii(T_kj,T_xj)=r^2 mu_k mu_x+L_ij(k,x).","proof":"Keep the complement square in beta_ij^2=r^2(chi_i+chi_j-chi_i chi_j)+beta_ij^2 1_miss; eliminate the joint hit with CDF CF14, and identify the covariance through CF18.","edge_cases":"No division by G_kx. All repeated k,x labels are physical. If i=j the deleted column is identically zero; no singular formula is formed. If r=0, beta_ij and L_ij vanish. Finite full support gives r<1 without a uniform denominator bound."},
+    {"id":"RS5 / RS13-RS15","status":"New author consequence","statement":"For E={j notin D}, D~Q_ii, p=1-r^2, L_ij=p^2 Cov((T_kj)_k | E). L_ij is symmetric in i,j, PSD and entrywise nonnegative.","proof":"The displayed random vector vanishes on E complement and has mean mu; p Cov(Y)-r^2 mu mu^T=p E[YY^T]-mu mu^T=p^2 Cov(Y|E). Apply RS4 entrywise.","quantifier_boundary":"Only the specified same-column pairwise covariances, under the stated law and conditioning, are proved nonnegative. No full-support FKG, arbitrary deletion-mark association, arbitrary increasing-function association or signed-field extension is claimed."},
+    {"id":"RS17-RS18","status":"New author consequence","statement":"For positive rate support contained in distinct i,j, K(q)=q_i q_j/(1-r^2) {r^2[q_i mu mu^T+q_j nu nu^T]+(q_i+q_j)L_ij}, nu_k=G_ki-rG_kj>=0. Every entry and the matrix are nonnegative in their respective senses.","proof":"Keep every ordered slot. All-equal triples vanish. Among i,i,j permutations only (a,b,c)=(i,i,j) survives; in the other two the column endpoint c is a marked source point of D. The j,j,i case is identical. There is no factor three. K=0 if at most one rate is positive.","full_source":"Sum against every original w_x, including endpoints outside the observed pair. The exact miss-square term becomes F_k E_Qk[(beta_ij)^2 1_miss]; mu_X=F_j-rF_i and nu_X=F_i-rF_j stay nonnegative."},
+    {"id":"RS6 / RS19-RS20","status":"New author finite-graph conclusion","statement":"For at most two positive observation rates and every F_k>0, E_Qk[M^3+3M tau+2J]<=6[(G D_q)^3 F]_k/F_k<=6 under qF<=w.","proof":"Use the older exact original-root identity F_k E[M^3+3M tau+2J]=6[(G D_q)^3 F]_k-4(Kw)_k; the new K entry signs pay the defect, and nonnegative matrix iteration of G D_q F<=F pays the last inequality.","limitations":"The trace fees remain the original ones; B is only used entrywise, not in PSD order. Bare E[M^3]<=6 follows by scalar nonnegative fees. No optimal bare constant or bare-six sharpness is claimed for this observation class."}
+  ],
+  "predecessor_routes": [
+    {"cdf_labels":"CF8-CF11","use":"Original integer-current component and full-source laws; one-point hit identity; repeated fourth-cumulant deletion response.","priority":"Older RP/OC3 authorship retained through the precise CDF inputs. No claim of a new direct FULL reading or independent re-proof of every older source body."},
+    {"cdf_labels":"CF14 and CF18","use":"Repeated labelled derivative identity and disjoint original-component deletion covariance defect; both specialized to a=b=i,c=j.","priority":"CDF local identities are prior results. This note newly keeps the avoidance square and eliminates the joint hit to prove the repeated-slot sign."},
+    {"cdf_labels":"CF19-CF21 and CF4-CF5","use":"General covariance matrix K and the exact original-root retained cubic identity before adaptation.","priority":"CDF matrix organization retains earlier DE5 / OC3 mixed-source retained identity priority; DE7/DE19 and NW2 keep their established fees and source-law priority."},
+    {"cdf_labels":"CF6 and CF7/CF32, plus WPT discussion","use":"Scope comparison only: CDF general-graph original full-source averaged bound, and forest fixed-root retained cubic-six.","priority":"Old forest upper bound is not claimed anew. Ising 3.3.9 WPT lower family and third-power uniform integrability retain their authorship. Its growing observation support gives no bare-six sharpness for RSC2."},
+    {"cdf_labels":"K2,3 summand example and original-budget boundary","use":"Preserve the distinction between one negative covariance summand and the aggregate K or Kw. Preserve Pi_0 and common-output unpaid terms.","priority":"No general-root counterexample or solution is inferred from a single summand, and no original 3D conclusion is transferred from a finite observation class."}
+  ],
+  "direct_inputs": [
+    {"member":"cdf_main","identity":{"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest.md","bytes":38793,"lf":934,"sha256":"851470723941e71b8ab0b7a4799fba31eb1f6dc955b82caf39c5a99a1ba88d8f","git_blob":"daa397e9af57b2cf2cd9290fde491ee1c718bb7c","cr":0,"nul":0,"ends_lf":true},"role":"Mathematical predecessor: original-current law CF8-CF11, local CF14/CF18, exact cubic matrix and retained identities CF19-CF21; full proof read."},
+    {"member":"cdf_source","identity":{"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-source.json","bytes":51538,"lf":1324,"sha256":"c4fb8ce9063f84aafd6d170b73305a3a84d548c682ddb7300c1bb762eb5b3623","git_blob":"586c2f36ae48dd60c3196eb13aa09ecdbf35ef32","cr":0,"nul":0,"ends_lf":true},"role":"Predecessor identities, old priorities, original 53-object protection and actual reading boundaries."},
+    {"member":"cdf_author_freeze","identity":{"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-freeze.json","bytes":10405,"lf":243,"sha256":"b02146f1808f282543d39e9ec491884e605a635eba939272d23d2a3f889e71f8","git_blob":"65e4a6fc111998fb729d501fb83312e6a68093d2","cr":0,"nul":0,"ends_lf":true},"role":"Exact predecessor author-side frozen scope and historical zero-new-vote status."},
+    {"member":"cdf_independent_review","identity":{"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/review-original-current-cubic-deletion-and-forest.md","bytes":21061,"lf":392,"sha256":"cada18e49a8a7cd2f61fa53d49505db785f7a11d302b2c49306c4ef5eb0f4c8f","git_blob":"19d8f8d6b8f2e80245d59b983ef46184bcc1fc9a","cr":0,"nul":0,"ends_lf":true},"role":"Complete existing nonauthor mathematical review by /root/advance_matrix_marks; PASS within CDF finite scope, not an RSC2 review."},
+    {"member":"cdf_review_evidence","identity":{"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/review-original-current-cubic-deletion-and-forest-evidence.json","bytes":69475,"lf":1640,"sha256":"a89f5d8bc25b24b8a7b9b9cfb3f230606afc23b80d263b7b39b730b89451f96c","git_blob":"552fc722a27124cf32c7c272234b1c87d75b0370","cr":0,"nul":0,"ends_lf":true},"role":"Exact CDF review inputs, proof checks, old independent vote and finalization boundary."},
+    {"member":"cdf_actual_author_acceptance","identity":{"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-acceptance.md","bytes":5125,"lf":59,"sha256":"cad070bf8f032d9657366dc1a9d58932dee707157ca0b6068c5ec46c084830b1","git_blob":"4710603ae5e14bf71e306f365e424401bf601254","cr":0,"nul":0,"ends_lf":true},"role":"Actual current reception by the disclosed coauthor /root; neither former CO nor former MM is impersonated."},
+    {"member":"cdf_actual_author_acceptance_evidence","identity":{"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-acceptance-evidence.json","bytes":36744,"lf":549,"sha256":"597dfc1353b9d35b8e424d8fe52785b6851a0d76a0dbce06e22d164284255114","git_blob":"20813bea45c75f4b55fe8acaf832e6f9ab21d252","cr":0,"nul":0,"ends_lf":true},"role":"Exact new root reception and the external-finalization boundary; fully read here after formal handoff."}
+  ],
+  "administrative_inputs": {
+    "cdf_formal_final_gate": {
+      "path": "/workspace/scratch/d781838df207/batch61/author-acceptance-final-gate.json",
+      "bytes": 4618,
+      "lf": 131,
+      "sha256": "d52e301de8a1963d6ed53cb98a955149b23d05d3909736fd585449404e7338fd",
+      "git_blob": "6019278d982a9f12dfc5726717f15c04c4d0ba61",
+      "cr": 0,
+      "nul": 0,
+      "ends_lf": true
+    },
+    "cdf_root_reception_control": {
+      "path": "/workspace/scratch/d781838df207/batch61/root-reception-check.json",
+      "bytes": 75797,
+      "lf": 1942,
+      "sha256": "c41f0dceb79c00978e2d685ce3f80574baa71dc781b243e5130f5cc0d4cb477c",
+      "git_blob": "524d4d3b947cef427382413e0724a83a3b19df1f",
+      "cr": 0,
+      "nul": 0,
+      "ends_lf": true
+    },
+    "historical_preparation_documents": [
+      {"path":"/workspace/scratch/d781838df207/batch61_preparation/reception-confirmation.json","bytes":46522,"lf":295,"sha256":"ad9f21dc9e9d5d5d783cbe22d8333480304e1aefb605a0813fe179ee909a8fbf","git_blob":"5d35af901a74569fe7064487d7f0dadd0723e866","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/batch61_preparation/draft-author-acceptance.md","bytes":6032,"lf":99,"sha256":"dc931730ceda12f3bc24561a19d909b277818505fbe3887c5be9a6a3fab64434","git_blob":"3eb946de00068ab93f71204c06d83e20eedf5b90","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/batch61_preparation/draft-author-acceptance-evidence.json","bytes":11291,"lf":133,"sha256":"7b7bfd2c94c8b4023f46a5baf6aa5965629fbb8321e948f1318e15ec5441764e","git_blob":"36ab91c726188ccc075fd1946064998fe0a002c7","cr":0,"nul":0,"ends_lf":true}
+    ],
+    "AGENTS": {
+      "path": "/workspace/scratch/d781838df207/ising-model/AGENTS.md",
+      "bytes": 818,
+      "lf": 31,
+      "sha256": "146f5a47e93f9dd0211e0f20a4b670cbebf694ac12c00a6583cb0f1156fcb333",
+      "git_blob": "2307fb700e652810a5d9f9ca85c3753a826bf24f",
+      "cr": 0,
+      "nul": 0,
+      "ends_lf": true
+    },
+    "interpretation": "The three preparation records retain their historical DRAFT states and are not substituted for actual root acceptance. The root reception control is parsed for identities and declared nodes only; it is not counted as a new full semantic mathematical read."
+  },
+  "actual_reading": {
+    "reader": "/root/resume_cdf_reception",
+    "role": "New reception collaborator and RSC2 mathematical author; not the former CO or MM agent; zero independent votes.",
+    "CDF_original_five": {
+      "began_after_utc": "2026-10-13 00:54:25 UTC",
+      "all_five_confirmed_complete_at_utc": "2026-10-13 00:57:16 UTC",
+      "records": [
+        {"reader":"/root/resume_cdf_reception","member":"main","path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest.md","ranges_lf":[[1,240],[241,480],[481,720],[721,934]],"successful_output_chunks":["02cce7","be5cf3","858296","a8a361"],"complete":true,"all_final_displays_untruncated":true,"distinct_LF":934,"new_independent_votes":0},
+        {"reader":"/root/resume_cdf_reception","member":"source","path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-source.json","ranges_lf":[[1,260],[261,540],[541,820],[821,1080],[1081,1324]],"successful_output_chunks":["5327b1","20c0b4","47a820","2bcc7c","7ba9c7"],"complete":true,"all_final_displays_untruncated":true,"distinct_LF":1324,"new_independent_votes":0},
+        {"reader":"/root/resume_cdf_reception","member":"freeze","path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-freeze.json","ranges_lf":[[1,243]],"successful_output_chunks":["77ffe8"],"complete":true,"all_final_displays_untruncated":true,"distinct_LF":243,"new_independent_votes":0},
+        {"reader":"/root/resume_cdf_reception","member":"review","path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/review-original-current-cubic-deletion-and-forest.md","ranges_lf":[[1,205],[206,392]],"successful_output_chunks":["5fc049","ce6c06"],"complete":true,"all_final_displays_untruncated":true,"distinct_LF":392,"new_independent_votes":0},
+        {"reader":"/root/resume_cdf_reception","member":"evidence","path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/review-original-current-cubic-deletion-and-forest-evidence.json","ranges_lf":[[1,260],[261,540],[541,820],[821,1100],[1101,1380],[1381,1640]],"successful_output_chunks":["56410f","da72f1","5e480d","2c1eff","21da3c","3431de"],"complete":true,"all_final_displays_untruncated":true,"distinct_LF":1640,"new_independent_votes":0}
+      ],
+      "five_distinct_body_LF": 4533,
+      "other_readers_not_transferred": true,
+      "hashing_not_counted_as_body_reading": true
+    },
+    "CDF_actual_acceptance_body": {
+      "identity": {
+        "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-acceptance.md",
+        "bytes": 5125,
+        "lf": 59,
+        "sha256": "cad070bf8f032d9657366dc1a9d58932dee707157ca0b6068c5ec46c084830b1",
+        "git_blob": "4710603ae5e14bf71e306f365e424401bf601254",
+        "cr": 0,
+        "nul": 0,
+        "ends_lf": true
+      },
+      "ranges_lf": [
+        [
+          1,
+          59
+        ]
+      ],
+      "successful_output_chunks": [
+        "ef2cae"
+      ],
+      "all_outputs_untruncated": true,
+      "confirmed_at_utc": "2026-10-13T01:20:43.336026+00:00",
+      "formal_handoff_then_rechecked_unchanged": true
+    },
+    "CDF_actual_acceptance_evidence": {
+      "identity": {
+        "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-acceptance-evidence.json",
+        "bytes": 36744,
+        "lf": 549,
+        "sha256": "597dfc1353b9d35b8e424d8fe52785b6851a0d76a0dbce06e22d164284255114",
+        "git_blob": "20813bea45c75f4b55fe8acaf832e6f9ab21d252",
+        "cr": 0,
+        "nul": 0,
+        "ends_lf": true
+      },
+      "ranges_lf": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          400
+        ],
+        [
+          401,
+          549
+        ]
+      ],
+      "successful_output_chunks": [
+        "1b5742",
+        "1b3c53",
+        "20043a"
+      ],
+      "all_outputs_untruncated": true,
+      "confirmed_complete_by_utc": "2026-10-13T01:24:21.153267+00:00",
+      "read_only_after_formal_handoff": true
+    },
+    "CDF_formal_final_gate": {
+      "identity": {
+        "path": "/workspace/scratch/d781838df207/batch61/author-acceptance-final-gate.json",
+        "bytes": 4618,
+        "lf": 131,
+        "sha256": "d52e301de8a1963d6ed53cb98a955149b23d05d3909736fd585449404e7338fd",
+        "git_blob": "6019278d982a9f12dfc5726717f15c04c4d0ba61",
+        "cr": 0,
+        "nul": 0,
+        "ends_lf": true
+      },
+      "ranges_lf": [
+        [
+          1,
+          131
+        ]
+      ],
+      "successful_output_chunks": [
+        "3b1755"
+      ],
+      "all_outputs_untruncated": true,
+      "confirmed_complete_by_utc": "2026-10-13T01:24:21.153267+00:00"
+    },
+    "RSC2_main": {
+      "identity": {
+        "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/repeated-slot-deletion-covariance-cubic-six.md",
+        "bytes": 18096,
+        "lf": 437,
+        "sha256": "08949e820ba918d1ba33f95d67c60a4d727368d71c03102e8b7d94981c84981f",
+        "git_blob": "d2193d701b8dc80aea70331f9ecd2b6e81a20b37",
+        "cr": 0,
+        "nul": 0,
+        "ends_lf": true
+      },
+      "ranges_lf": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          437
+        ]
+      ],
+      "successful_output_chunks": [
+        "3884c9",
+        "09d46a"
+      ],
+      "all_outputs_untruncated": true,
+      "confirmed_at_utc": "2026-10-13T01:19:53.667146+00:00",
+      "after_last_edit": true
+    },
+    "AGENTS": {
+      "path": "/workspace/scratch/d781838df207/ising-model/AGENTS.md",
+      "actual_full_reading_output_chunk": "78f506",
+      "AGENTS2_not_read": true
+    },
+    "body_read_boundary": "The older RP/HM/DC/DE/NW/WPT and other protected ancestors were not newly read in full by this collaborator. Saved identities and JSON metadata are not mathematical body reads. The CDF seven objects above are actual complete reads and carry the used explicit predecessor proof.",
+    "new_source_readback": "This source is being formed after the recorded main and predecessor reads. Its own full readback must occur after saving and be recorded in a subsequent author-freeze object, not preclaimed here."
+  },
+  "formation": {
+    "mathematical_authors": [
+      {"agent":"/root/resume_cdf_reception","contribution":"Derived repeated-slot complement-square elimination, conditional covariance kernel, full ordered two-observation matrix, full-source contraction and fixed-root retained consequence.","new_independent_votes":0},
+      {"agent":"/root","contribution":"Proposed examining the aggregate original CDF defect; hand-checked the repeated-slot elimination and conditional covariance identities; selected saving this proved finite result before unpaid fully distinct triples, and required unchanged full-source/rate/root and priority boundaries.","new_independent_votes":0}
+    ],
+    "parent_feedback": "Actual in-session author-side feedback, not a nonauthor review. A later complete root reading of the new RSC2 main is not asserted by this source unless separately received and recorded.",
+    "CDF_current_reception": "The disclosed coauthor /root actually accepted the completed CDF review in the two new saved acceptance objects; the external gate records actual subsequent complete acceptance/evidence readback.",
+    "CDF_old_reviewer_self_read_boundary": "No unavailable historical MM evidence-self-readback handoff is invented. This collaborator's actual FULL frozen-five read and root's actual current reception are separate current records. The already complete historical CDF mathematical review contributes one CDF vote only.",
+    "CDF_received_complete_independent_votes": 1,
+    "RSC2_received_complete_independent_votes": 0,
+    "historical_votes_transferred_to_RSC2": 0,
+    "new_RSC2_review_required": "A fresh complete nonauthor review of the exact new main/source/freeze, followed by actual author reception."
+  },
+  "open_boundary": [
+    "General-graph fixed-root retained cubic-six for arbitrary observation support: fully distinct triples remain unpaid; neither entrywise K sign nor an adapted aggregate Kw sign is asserted.",
+    "The original full Gaussian-source observation has its original full rates; no truncation to two observed sites is permitted by this finite theorem.",
+    "No new payment for the original Pi_0 second component and full Gram weight, inverse Gram, common-output p_C^2 p_D^2/p^3, or moving Hessian/score.",
+    "The original actual positive-time relative fourth-tensor budget remains OPEN.",
+    "The original three-dimensional critical non-Gaussian conformal full scaling-limit problem remains OPEN."
+  ],
+  "source_binding_check": {
+    "checked_at_utc": "2026-10-13T01:24:21.153267+00:00",
+    "direct_CDF_seven_match_formal_gate": true,
+    "CDF_original_53_carrier": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-source.json",
+    "CDF_original_53_node": "$.protected_input_baseline.records",
+    "CDF_original_53_count": 53,
+    "CDF_original_53_all_fields_unchanged": true,
+    "CDF_original_53_aggregate_sha256": "f2eb4c03c35a7b47a9c2b36e09ce613a700d3c4f15162f44a7ec482a09280a1e",
+    "CDF_original_53_serialization": "Original list order and original descriptor field names: json.dumps(records,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8'), no extra LF.",
+    "CDF_acceptance_60_all_actual_records_rechecked": true,
+    "CDF_acceptance_60_aggregate_sha256": "fea000674b16aac996d9e6d4bb704ffcf1bb0bfbbfbdf1d53feb500d466e7510",
+    "CDF_acceptance_60_serialization": "The acceptance evidence's original absolute-path descriptors sorted by path; each compact sorted-key JSON record followed by one LF.",
+    "original_descriptor_routes_carrier": {
+      "path": "/workspace/scratch/d781838df207/batch61_preparation/reception-confirmation.json",
+      "bytes": 46522,
+      "lf": 295,
+      "sha256": "ad9f21dc9e9d5d5d783cbe22d8333480304e1aefb605a0813fe179ee909a8fbf",
+      "git_blob": "5d35af901a74569fe7064487d7f0dadd0723e866",
+      "cr": 0,
+      "nul": 0,
+      "ends_lf": true
+    },
+    "original_descriptor_routes_node": "$.source_bindings.actual_original_node_to_bytes_records",
+    "original_descriptor_count_replayed": 35,
+    "original_descriptor_replay": "Resolved each of the 35 declared nodes anew in its original JSON carrier, checked its actual target path and every asserted identity field against actual bytes. The preparation summary alone was not used as a PASS oracle.",
+    "canonical_plus_one_LF_replayed": 3,
+    "canonical_boundary": "Original OC3 predecessor canonical nodes have no path field; their targets are the explicitly paired local descriptors. Every original canonical byte/hash/LF/CR/NUL field, plus the saved actual canonical end-LF assertion, was checked against cache bytes with exactly one terminal LF removed.",
+    "CDF_acceptance_body_and_five_links_rechecked": true,
+    "CDF_root_reception_control_identity_and_58_protected_records_rechecked": true,
+    "administrative_retry": "An initial read-only verification call stopped at a canonical descriptor without a path field, before any output file write. The actual original descriptor was inspected; the retry used its explicitly paired target path and checked all asserted fields. No predecessor byte or mathematical premise changed."
+  },
+  "protected_input_baseline": {
+    "recorded_at_utc": "2026-10-13T01:24:21.153267+00:00",
+    "count": 66,
+    "composition": "The original CDF 53 protected objects, exact CDF final seven, three unchanged reception-preparation files, AGENTS, and the CDF formal final gate plus root reception control; 66 distinct paths.",
+    "meaning": "These objects are read-only inputs. Protection and identity checks do not assert new full mathematical reading of every protected body.",
+    "serialization": "Absolute-path eight-field records sorted by path; SHA256 of json.dumps(records,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8'), no extra LF.",
+    "aggregate_sha256": "8a88521491365ab9a8ce973a7640c579517b75469b9ed3e0b497c2364493a4ea",
+    "records": [
+      {"path":"/workspace/scratch/d781838df207/batch57/baseline.json","bytes":333857,"lf":8132,"sha256":"2200ca01573a607989e9d2900d241ddd92e1b2ad3dbcfced9e60d6c2d8941688","git_blob":"c7976b36675567c2cdfe81961a6cdd508b35fbc4","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/batch61/author-acceptance-final-gate.json","bytes":4618,"lf":131,"sha256":"d52e301de8a1963d6ed53cb98a955149b23d05d3909736fd585449404e7338fd","git_blob":"6019278d982a9f12dfc5726717f15c04c4d0ba61","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/batch61/root-reception-check.json","bytes":75797,"lf":1942,"sha256":"c41f0dceb79c00978e2d685ce3f80574baa71dc781b243e5130f5cc0d4cb477c","git_blob":"524d4d3b947cef427382413e0724a83a3b19df1f","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/batch61_preparation/draft-author-acceptance-evidence.json","bytes":11291,"lf":133,"sha256":"7b7bfd2c94c8b4023f46a5baf6aa5965629fbb8321e948f1318e15ec5441764e","git_blob":"36ab91c726188ccc075fd1946064998fe0a002c7","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/batch61_preparation/draft-author-acceptance.md","bytes":6032,"lf":99,"sha256":"dc931730ceda12f3bc24561a19d909b277818505fbe3887c5be9a6a3fab64434","git_blob":"3eb946de00068ab93f71204c06d83e20eedf5b90","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/batch61_preparation/reception-confirmation.json","bytes":46522,"lf":295,"sha256":"ad9f21dc9e9d5d5d783cbe22d8333480304e1aefb605a0813fe179ee909a8fbf","git_blob":"5d35af901a74569fe7064487d7f0dadd0723e866","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/ising-model/AGENTS.md","bytes":818,"lf":31,"sha256":"146f5a47e93f9dd0211e0f20a4b670cbebf694ac12c00a6583cb0f1156fcb333","git_blob":"2307fb700e652810a5d9f9ca85c3753a826bf24f","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md","bytes":22821,"lf":387,"sha256":"d7a71b2a3102f71951d36e4a98ddbf3a19491a22ceafd5bafba2ff9e815c1f77","git_blob":"62d40b0fb9e688a1088861c6a9c3a39023459ce7","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md","bytes":9802,"lf":154,"sha256":"ba60668197bb01a5d7296dec1db29d944b7eb3fabd23807cbdb331e4670fd129","git_blob":"5be051823c055845dfde726d6a2f99f5968196ac","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-57.md","bytes":14621,"lf":199,"sha256":"4a52ad20c13cf967f7ab39ecf03abd5c61368ab54247c4a38419c89b828ccd55","git_blob":"9fbf2a355aae108a0efa6c4891c9467c8946d6fe","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md","bytes":15924,"lf":267,"sha256":"1db743cfe0728db9cf90b8f0cd2cf3f209285f8293bb4f354144a8b7dfab4522","git_blob":"27a05bdaafafd6ee72c9e401e6d8c465f30edc1a","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/administrative-identities.json","bytes":3987,"lf":121,"sha256":"62b0988d2596e4cb13865199824ba401d58b30d8e6a664dbc3b2f045807b538d","git_blob":"02c4d9f90d7609848cbe695aeffb3055ba493755","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-acceptance-evidence.json","bytes":36744,"lf":549,"sha256":"597dfc1353b9d35b8e424d8fe52785b6851a0d76a0dbce06e22d164284255114","git_blob":"20813bea45c75f4b55fe8acaf832e6f9ab21d252","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-acceptance.md","bytes":5125,"lf":59,"sha256":"cad070bf8f032d9657366dc1a9d58932dee707157ca0b6068c5ec46c084830b1","git_blob":"4710603ae5e14bf71e306f365e424401bf601254","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-freeze.json","bytes":10405,"lf":243,"sha256":"b02146f1808f282543d39e9ec491884e605a635eba939272d23d2a3f889e71f8","git_blob":"65e4a6fc111998fb729d501fb83312e6a68093d2","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-source.json","bytes":51538,"lf":1324,"sha256":"c4fb8ce9063f84aafd6d170b73305a3a84d548c682ddb7300c1bb762eb5b3623","git_blob":"586c2f36ae48dd60c3196eb13aa09ecdbf35ef32","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest.md","bytes":38793,"lf":934,"sha256":"851470723941e71b8ab0b7a4799fba31eb1f6dc955b82caf39c5a99a1ba88d8f","git_blob":"daa397e9af57b2cf2cd9290fde491ee1c718bb7c","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/review-original-current-cubic-deletion-and-forest-evidence.json","bytes":69475,"lf":1640,"sha256":"a89f5d8bc25b24b8a7b9b9cfb3f230606afc23b80d263b7b39b730b89451f96c","git_blob":"552fc722a27124cf32c7c272234b1c87d75b0370","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/review-original-current-cubic-deletion-and-forest.md","bytes":21061,"lf":392,"sha256":"cada18e49a8a7cd2f61fa53d49505db785f7a11d302b2c49306c4ef5eb0f4c8f","git_blob":"19d8f8d6b8f2e80245d59b983ef46184bcc1fc9a","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments-author-acceptance-evidence.json","bytes":39554,"lf":1031,"sha256":"853df498ffaa1fa8e79bb32bdb8f76371e245527748ceb752d4642dfeffdefa5","git_blob":"e7afaa28f6720c3ea2fb1a33b0d2c35b2bf6ef76","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments-author-acceptance.md","bytes":9674,"lf":156,"sha256":"d6589cd506b933bdee2f6d9c21411a5852b96b011a7bc40001c6b3a37a1dcfbf","git_blob":"f1378b74cc9ac5a3f8aeada80063a906e81f48eb","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments-author-freeze.json","bytes":7666,"lf":146,"sha256":"f8e3a0a90cd51b53dc2d64d34a45545522937b65a0bdeccf68ffb952a250fceb","git_blob":"141a959ba3b20ef5af4da3b89edb26833e1da42f","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments-source.json","bytes":45813,"lf":1080,"sha256":"bf46a00938b081075f80691d3f633d02f332ce51530e544648e373d6a9d3c5bb","git_blob":"7bf325ef28dc2779cc848f0fe4deba1915fcc6e4","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/fifth_followup/original-current-all-occupation-moments.md","bytes":31822,"lf":732,"sha256":"91ce30f819ebbb4f062dd23ef23bea56ee4e92ab8d5ebe53a3433d867f7cd777","git_blob":"453bb1a9849a4697717470f5b80b214584a3deb8","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/fifth_followup/protected-input-baseline.json","bytes":3734,"lf":105,"sha256":"9772e8cd1930ed935b304bba37cc8093c678e50a7606d601481e3fd2be3e9ab6","git_blob":"433c9e01c02ae28e904af745fbfc03c6ff7ff486","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/fifth_followup/review-original-current-all-occupation-moments-evidence.json","bytes":55669,"lf":1435,"sha256":"e8a8c95c9ecae335f611c2991ea74ae6bab2a4820b7bd169011097b29c43056b","git_blob":"814df91467076403b857d006d2c4a9185a68669a","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/fifth_followup/review-original-current-all-occupation-moments.md","bytes":24328,"lf":377,"sha256":"bc2e631a5c7bfa4dc8de353cb1b7417788546a565a64db64db4ac2953fff3ff3","git_blob":"f5421a282fc618dfeedcb1967af6c61d3d0ad188","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/om_am59_adoption/om-am59-premise-adoption-author-freeze.json","bytes":4906,"lf":132,"sha256":"f75a805edc950ac10b14adff1bbc387319181f2023856935cadff41131d5d388","git_blob":"8a9dfbc0a73738989cc6f773e97c231797694da2","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/om_am59_adoption/om-am59-premise-adoption-source.json","bytes":14087,"lf":415,"sha256":"ae6c5f44c1d1977e6c686081160ef1ac927d436f85078a6e6fa09af2475e87ac","git_blob":"cadae2aa4cea0bb907c1d313cab7f71f4cc14c1b","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/om_am59_adoption/om-am59-premise-adoption.md","bytes":7325,"lf":146,"sha256":"c95b804acda854472f339e1d6d4f072c519dea06855a86069d50725a18b0540c","git_blob":"8d0cb20cb517c0cd73184615addf13ec83e37b85","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth-author-acceptance-evidence.json","bytes":19919,"lf":543,"sha256":"9be41255d9b2f55fbb28001abf7b9c0744fd0791ced99ef9a7314bd80bd62dfe","git_blob":"f2949c35ec1754dcfd274c87fc9ab339a90e1dcb","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth-author-acceptance.md","bytes":7446,"lf":118,"sha256":"9f38c60cc2e97178b8073a18a1d9b1005c18f84a593dfd2dafc482f0af8b50c7","git_blob":"433344d4b4753e2489c916ce141902b1dd83ad7f","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth-author-freeze.json","bytes":3859,"lf":97,"sha256":"6173310821dad7afa32bdca9460f92ba75194932cb8c47ae1ca5cc0ee0aab104","git_blob":"a9babab0bcf5a6017b4c8f48fef8cdf22c798a1c","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth-source.json","bytes":23421,"lf":598,"sha256":"7075318c3121db07f456319464ed95daecf7b3d8f43ced84f85cd8da9f081a01","git_blob":"b7a9f92205bcc0811698726de97ade78ca50d665","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-fourth.md","bytes":22041,"lf":498,"sha256":"c284b01d21884a43b6a2935b1e57f5b5a6a76ac0634825639b7541c0c7e5b67d","git_blob":"f6dceea8925b61c2eddc155dbca7f2530fda40bf","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-moments.md","bytes":22743,"lf":669,"sha256":"e9a40b84446369d1af19a070be9ce2e303b36ab64f800f19e89eba6135c1b631","git_blob":"a4c1a0bc2397e4e17fefe03db6ea4a2217fd7cf5","cr":0,"nul":1,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-acceptance-evidence.json","bytes":14263,"lf":436,"sha256":"4c2e8600d18e05ec3e53158f149c1ca1d0b1c96d6b78e674b9cb768ffd45c729","git_blob":"259f4e62ff9e01b300fee5cec4163951714609a2","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-acceptance.md","bytes":10417,"lf":107,"sha256":"a6ceab6569d85790e31f8dfaf1475be9fac64c2332f1160d162e216a68e60c8f","git_blob":"9b860f4f268f2f059c3e5fef63f3cf5fa5e671ae","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-author-freeze.json","bytes":2340,"lf":62,"sha256":"489c28c8fc21b4c362d990faa15a6e06441852a7a5869bc1d4241bd9aa37752f","git_blob":"2f9e6443b05a30476d6269b435a420518aa8d128","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third-source.json","bytes":13391,"lf":307,"sha256":"338518f27713952c2b7622fcee67c353a68e27fa65333931b7b488318cc2d198","git_blob":"f7110909cc2d29122bb314dc301235075d653ae7","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/original-current-occupation-third.md","bytes":19087,"lf":460,"sha256":"409433df1d2de0710927286dc5b8c28466b5394079f18c0b272c8b274ccc56e5","git_blob":"7ec8c671b0f17e7db7ef75e7a545709ae01dec80","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-acceptance.md","bytes":9378,"lf":78,"sha256":"250bbeaa3357514aac66728e06a18f0d28efe0f85ceb354ab6fe0a2124cd65cd","git_blob":"0459279a3f6d0b7cbe42a0325540608ba86d5f3e","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold-review.md","bytes":13622,"lf":132,"sha256":"e7b8a8758c9f6883a841988b95474d49a385efbc783d6f02838f30293f6bf700","git_blob":"97467949f68098a05b26b06f9c111551e3747f9a","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/peer_inputs/weighted-current-path-threshold.md","bytes":24731,"lf":440,"sha256":"276aa5e2bf9af95fc2a3dff41fbd3ab5e776e18880a4b1e0c1e757c31d6d75b4","git_blob":"7a86ec21b99b3ad9908685f18a752106fcceb916","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_all_moments/original-gram-all-component-moments-author-acceptance-evidence.json","bytes":43141,"lf":1058,"sha256":"e716d68f9f2dd41032dbf40ccb063ff77beda365d254fa44040d967b40e915da","git_blob":"8eeedf4ca7836b0b2835c0008c129216828632c2","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_all_moments/original-gram-all-component-moments-author-acceptance.md","bytes":10585,"lf":211,"sha256":"564a27b63649ff71cc62bef79500450fa043f7f23932308768a74786e8203b87","git_blob":"f487b93958992f99e248ca6638bc1cf5ed139ab6","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_all_moments/original-gram-all-component-moments-author-freeze.json","bytes":7935,"lf":150,"sha256":"22042b5852b8e87e1607103f0c26744d68c7e0e473260a2c451cb8099c07f254","git_blob":"8a4ae6cea7086ac4d3d6fc02b0c8c38997167a02","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_all_moments/original-gram-all-component-moments-source.json","bytes":42667,"lf":852,"sha256":"cc0a3111b3100ff278a2d101f9e383a973baf0047f080df8a8d4adc1dd9ab654","git_blob":"74a61bee2b7835776301ca2423d725fe675dbd9b","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_all_moments/original-gram-all-component-moments.md","bytes":32270,"lf":689,"sha256":"19593ad1b9d5d69dddea798bda62cf42426a232cb06281ea9216ac50d61b69f8","git_blob":"63293e3867731fa0c277c012db9b7b39914f711c","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_all_moments/review-original-gram-all-component-moments-evidence.json","bytes":40305,"lf":629,"sha256":"df7452d85192a650016647e66d26b3c8dff8e3a5d7da8ace3c2001c370421849","git_blob":"f917858d68e1d433290b98de5bace393139519f6","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_all_moments/review-original-gram-all-component-moments.md","bytes":23312,"lf":239,"sha256":"4b6e9f96fddad7c003a3cc480fcc51ad2680c4d89127ba39221fa38a08657be5","git_blob":"591905c188939ebdbbbf8973edc045d9fa9d67b2","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/original-gram-mass-trace-moments-author-acceptance-evidence.json","bytes":43283,"lf":550,"sha256":"3acd0468037cdf9865127f8e10a07a3330781811adaabbf3a86ba26ec050a3b8","git_blob":"d199cd882fd721f2fb8c119853589d2a6ecd376a","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/original-gram-mass-trace-moments-author-acceptance.md","bytes":11632,"lf":135,"sha256":"c1fd39e6897cb7cf8d8007281392adf05f27f9bf94b5051a77f85412fa18370d","git_blob":"0efccef444dd502452bacbba0db5e1096db7162f","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/original-gram-mass-trace-moments-author-freeze.json","bytes":8802,"lf":137,"sha256":"ed96e00a511858af78d90a94789aa9aee5e530d8df7c0649560c4ffc10e21a9d","git_blob":"dd26bbd06af2ee0c91876428078c0a55f26f6135","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/original-gram-mass-trace-moments-source.json","bytes":46737,"lf":694,"sha256":"67903032f6dfe5f8300836e44dc9dbf9f57ec97373cac5603ec41c26063b3a24","git_blob":"5d483985107d3fe3bbb4f6fbbf9f00b6d23b6478","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/original-gram-mass-trace-moments.md","bytes":24494,"lf":587,"sha256":"ff21b5758297efe3f7f1d985d7d0da95ebffc4d39735fbc300f69ea2550156b7","git_blob":"6b9f4486d0e2a17ffb6bf0d67561368698dff9c0","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/review-original-gram-mass-trace-moments-evidence.json","bytes":51146,"lf":744,"sha256":"33abd5d8b5b0cb0e4981cb393b4960152065ed8aa6d57fe84da42260dff88a91","git_blob":"9bb7d3518ed8c5bf1d30a7c465e1f50770552a40","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/pi_trace_moments/review-original-gram-mass-trace-moments.md","bytes":23387,"lf":484,"sha256":"fe9b6c0f84944cf34164a26d8851b9a55bc4698e6458b8034fa6df5860afb21c","git_blob":"b4ab8e5331863d41695563619c9d7b2862334f5d","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-fourth-evidence.json","bytes":30369,"lf":786,"sha256":"517a441f4cbc887a7ae25d65a07448d36bc62c157faca3f4c1c200927b4f2752","git_blob":"faa31af21f5919b787d9079fb7aa4b7cd6cedf22","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-fourth.md","bytes":28849,"lf":341,"sha256":"d64c90e120be2ffbb5b3e0f05bd91663a89ce4b6e7cf3e3e545b0a68e43cce4a","git_blob":"bdc9dda07bc61419d9d5f816f916faa0cec17301","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-third-evidence.json","bytes":21205,"lf":589,"sha256":"a10cf3ee3a4324c8c2e1a3f96626a3a7220cd73258c22c8f5a77d8cc91c82b96","git_blob":"e342ce20cc60bf0044e09f5bc1ddb179ada9b350","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/occupation_research/review-original-current-occupation-third.md","bytes":26046,"lf":356,"sha256":"b7f9d4c187c8aa8ac85da7151ad31018d01b8509eedd9439fb88359da0f4e76e","git_blob":"b39d74728bb0c9daa2991d2e6d104fedd8db243a","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/postmerge_research_controls/old-DE-main.md","bytes":28592,"lf":371,"sha256":"099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070","git_blob":"17865c6a8961b1b8f948e45893af0626473bb3e1","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/postmerge_research_controls/old-NW-main.md","bytes":21437,"lf":388,"sha256":"70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3","git_blob":"97a40fe3eafd90e7bdf95ca4692b9f19eacfc132","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/postmerge_research_controls/root-cdf-author-reading.json","bytes":1688,"lf":45,"sha256":"53efb5674b5084a1acb29e27952e60f7a7750881b046a1f18446bcbcbf59a773","git_blob":"4fb9372255c382914870b9f2cbff9d17d06e1448","cr":0,"nul":0,"ends_lf":true},
+      {"path":"/workspace/scratch/d781838df207/postmerge_research_controls/root-priority-recheck-DE-NW.json","bytes":2097,"lf":52,"sha256":"3275b047b8c05a2779f6eaea739b2a37d2d37db91969808479cab59c58d81a8c","git_blob":"a7ff9585ca9714d614f60f08edb7d8432321fbad","cr":0,"nul":0,"ends_lf":true}
+    ]
+  },
+  "methods": {
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "CAS": 0,
+    "floating_checks": 0,
+    "old_mathematical_tests": 0,
+    "python": "uv run python only for administrative bytes, hashes, JSON descriptors, LF counts, text and path checks.",
+    "AGENTS2_reads": 0,
+    "other_unit_writes": 0,
+    "CDF_frozen_seven_edits": 0,
+    "bounded_external_search": "Abstract/search-result exploration concerning possible current association was not adopted as a proof premise. No full external paper read or exhaustive literature novelty claim is asserted; all mathematical predecessor steps used here are explicitly present in CDF.",
+    "write_scope": "Only repeated-slot-deletion-covariance-cubic-six.md, its source JSON and its later author-freeze JSON in occupation_research/repeated_slot_followup/."
+  },
+  "finalization_boundary": {
+    "source_self_hash_not_recorded": true,
+    "source_self_full_read_not_preclaimed": true,
+    "new_review_status": "Pending complete new nonauthor review after the three-object author freeze.",
+    "new_actual_author_reception_status": "Pending receipt and actual reading of that new review.",
+    "publication": "No future commit, remote raw readback or publication success is asserted.",
+    "original_goal": "OPEN"
+  }
+}

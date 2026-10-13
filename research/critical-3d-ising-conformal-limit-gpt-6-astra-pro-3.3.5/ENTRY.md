@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十一批，2026-10-13
+## 当前接续记录：第六十二批，2026-10-13
+
+[报告](output/batch-62.md) · [采用核对](work/review-batch-62.md) · [来源](input/batch62-source.json) · [第61批实际回执](input/batch61-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
+
+[RSC2](work/repeated-slot-deletion-covariance-cubic-six.md)：保留避开两个标记点的原 raw 平方项，得到重复槽协方差的非负分解与精确条件协方差表示；在任意有限物理图上，对至多两个正观测率和原 qF≤w，支付每个 F_k>0 固定根的保留费用三阶上界6。
+
+完整物理图、源与零率潜变量均保留，允许 q_k=0；一般三个互异槽、原高秩观测、Pi0 的实际 p⁻³/moving H、受限类常数6尖锐性及原三维全题仍 OPEN。
+
+完整新数学独审1票，真实共同作者resume_cdf_reception接收；root与发布采用0新数学票。冻结旧路径的发布映射见本批报告，原稿未改。
+
+## 历史接续记录：第六十一批，2026-10-13
 
 [报告](output/batch-61.md) · [采用核对](work/review-batch-61.md) · [来源](input/batch61-source.json) · [第60批实际回执](input/batch60-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
 

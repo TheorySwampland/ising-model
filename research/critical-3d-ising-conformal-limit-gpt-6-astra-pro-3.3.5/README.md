@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第六十二批：重复槽删除协方差与两个正观测率的根三阶界（2026-10-13）
+
+[报告](output/batch-62.md) · [采用核对](work/review-batch-62.md) · [来源](input/batch62-source.json)。原完整3D目标OPEN。
+
+- [RSC2七件](work/repeated-slot-deletion-covariance-cubic-six.md)获新完整非作者数学独审1票，resume_cdf_reception真实作者接收；本批发布采用0新数学票。
+- 保留避开两个标记点的原 raw 平方项，得到重复槽协方差的非负分解与精确条件协方差表示；在任意有限物理图上，对至多两个正观测率和原 qF≤w，支付每个 F_k>0 固定根的保留费用三阶上界6。
+- 完整物理图、源与零率潜变量均保留，允许 q_k=0；一般三个互异槽、原高秩观测、Pi0 的实际 p⁻³/moving H、受限类常数6尖锐性及原三维全题仍 OPEN。
+- [前批实际回执](input/batch61-publication-receipt.json)记录8b3393b0及14件519792 B固定raw相等；本批报告提供冻结历史链接的精确发布映射。
+
 ### 第六十一批：双 current 的三阶删除恒等式、双源平均与森林常数6（2026-10-13）
 
 [报告](output/batch-61.md) · [采用核对](work/review-batch-61.md) · [来源](input/batch61-source.json)。原完整3D目标OPEN。
