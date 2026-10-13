@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十二批，2026-10-13
+## 当前接续记录：第六十三批，2026-10-13
+
+[报告](output/batch-63.md) · [采用核对](work/review-batch-63.md) · [来源](input/batch63-source.json) · [第62批实际回执](input/batch62-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
+
+[MCS](work/original-gram-mass-compensated-stopping.md)：保留原似然幂次漂移的负质量；对每个固定实p≥1，原Pi0合法配对的首次正时零预算回返σ⁺p在每个固定有限模型中严格正且有限，且E[K(t∧σ⁺p)^p|U]≤1。
+
+随机窗口没有统一确定正下界；原K_t加权退出、实际p⁻³/moving H/g、完整正时间四阶预算及原三维非高斯共形全题仍OPEN。全Gaussian原w/q与原共同观察不变。
+
+完整新非作者数学独审1票，root真实共同作者接收；本批共同作者发布采用0新数学票。普通零预算立即停止与首次正时回返分开；固定p>1的UI仅属于停止似然族。
+
+## 历史接续记录：第六十二批，2026-10-13
 
 [报告](output/batch-62.md) · [采用核对](work/review-batch-62.md) · [来源](input/batch62-source.json) · [第61批实际回执](input/batch61-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
 

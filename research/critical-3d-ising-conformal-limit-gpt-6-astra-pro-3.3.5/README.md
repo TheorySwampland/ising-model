@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第六十三批：负质量补偿、正有限随机窗口与一般p矩（2026-10-13）
+
+[报告](output/batch-63.md) · [采用核对](work/review-batch-63.md) · [来源](input/batch63-source.json)。原完整3D目标OPEN。
+
+- [MCS七件](work/original-gram-mass-compensated-stopping.md)已有完整非作者独审1票与root真实共同作者接收；发布采用0新数学票。
+- 保留原似然幂次漂移的负质量；对每个固定实p≥1，原Pi0合法配对的首次正时零预算回返σ⁺p在每个固定有限模型中严格正且有限，且E[K(t∧σ⁺p)^p|U]≤1。
+- 随机窗口没有统一确定正下界；原K_t加权退出、实际p⁻³/moving H/g、完整正时间四阶预算及原三维非高斯共形全题仍OPEN。全Gaussian原w/q与原共同观察不变。
+- [前批实际回执](input/batch62-publication-receipt.json)记录65c6f4b4及14件545672 B固定raw相等；PT预算保留全部非负参数与严格端点。
+
 ### 第六十二批：重复槽删除协方差与两个正观测率的根三阶界（2026-10-13）
 
 [报告](output/batch-62.md) · [采用核对](work/review-batch-62.md) · [来源](input/batch62-source.json)。原完整3D目标OPEN。

@@ -1,0 +1,143 @@
+{
+  "schema": "ising335-MCS-mass-compensated-stopping-author-freeze-v1",
+  "unit": "Ising 3.3.5",
+  "candidate": "MCS-author-v1",
+  "frozen_at_utc": "2026-10-13T01:28:21.146809+00:00",
+  "status": "Complete finite author main/source frozen for a new full nonauthor review. This author freeze is not an independent mathematical acceptance.",
+  "mathematical_authors": [
+    "/root",
+    "/root/resume_slp_reception"
+  ],
+  "freezing_author": "/root/resume_slp_reception",
+  "new_independent_MCS_votes": 0,
+  "prior_SLP_votes_transferred": 0,
+  "frozen_main": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/drift_stopping_followup/original-gram-mass-compensated-stopping.md",
+    "bytes": 21739,
+    "lf": 462,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "afe742919d29c5e2c59c829b6e8326845f2ba50e9949a43aa40a03fa1af09be2",
+    "git_blob_sha1": "0d61fe54b429895fb0f0bd531f6c6c6a679c5aaa"
+  },
+  "frozen_source": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/drift_stopping_followup/original-gram-mass-compensated-stopping-source.json",
+    "bytes": 73949,
+    "lf": 805,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "d84e944fadfbf7522a343648ea0d6ced176fb74663bb79a726a1fdd3e3bb7393",
+    "git_blob_sha1": "5071c12537a7bc65c10f436f5fc9c119603e1917"
+  },
+  "actual_after_last_edit_full_readback": {
+    "main": {
+      "reader": "/root/resume_slp_reception",
+      "ranges_lf": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          350
+        ],
+        [
+          351,
+          462
+        ]
+      ],
+      "completed_at_utc": "2026-10-13 01:23:02 UTC",
+      "all_outputs_untruncated": true,
+      "all_MCS1_26_and_unnumbered_arguments": true
+    },
+    "source": {
+      "reader": "/root/resume_slp_reception",
+      "ranges_lf": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          425
+        ],
+        [
+          426,
+          535
+        ],
+        [
+          536,
+          575
+        ],
+        [
+          576,
+          615
+        ],
+        [
+          616,
+          670
+        ],
+        [
+          671,
+          805
+        ]
+      ],
+      "completed_at_utc": "2026-10-13 01:27:16 UTC",
+      "all_outputs_untruncated": true,
+      "scope": "Entire source including claims, actual reading boundaries, all 111 protected records, all 17 carrier summaries and normalization/digest reconstruction, actual root SLP acceptance, prior priority, methods and retained OPEN."
+    },
+    "root_current_new_main_FULL": "Not claimed by this freeze; root contribution is disclosed mathematical coauthorship and author-side direction/checks, not an independent vote."
+  },
+  "finite_mathematical_scope": {
+    "law": "Original complete Q_k, initial Pi0, full source and rates qF<=w, all observations I={q>0}, same actual O and innovation for both components; no PSD deletion order or unrelated source-free spectral cap.",
+    "p_domain": "Deterministic real p>=1, cp=p(4p-1), active supported mass m=M_C+M_D>=2qk>0.",
+    "positive_budget": "First hit of J-m*t/(4p-1) at finite initial b>=0 pays conditional E K(theta)^p<=exp(cp*b), no earlier than the old energy hit; strict for positive b and a finite old hit.",
+    "zero_budget": "Naive b=0 first hit is zero. Separately defined first positive return has 0<sigma^+<infinity a.s. for each fixed finite model, and conditional E K(t wedge sigma^+)^p<=1.",
+    "proof_requirements": "Continuous scores give J(t)=o(t) a.s.; decreasing deterministic-delay stopping times require the usual right-continuous filtration; finite conditional Novikov and bounded stopping justify the expectation; finite full-support equal-norm signal alphabets give the a.s. finite return.",
+    "application_priority": "MCS23/24 are exact applications of prior PT25/27 with the full nonnegative and strict upper parameter domain. UI and stopped-Hoelder consequences concern stopped variables only."
+  },
+  "actual_post_readback_binding_gate": {
+    "checked_at_utc": "2026-10-13T01:28:21.146809+00:00",
+    "protected_input_count": 111,
+    "protected_input_manifest_sha256": "abac61055b4a763027dac65dce977e03b7b6124dbec22c0348c6e6103284d56f",
+    "protected_including_main_and_source_count": 113,
+    "protected_including_main_and_source_manifest_sha256": "24fd7ffa2e8bf4088a0b6128e876ef8327e56dfaa0250053d5a2c23b572ae879",
+    "protected_input_manifest_location": "frozen_source $.protected_inputs.records",
+    "input_carrier_count": 17,
+    "input_descriptors_actually_replayed": 1464,
+    "input_descriptor_manifest_sha256": "81d6665cdb746330050f80a0aed3c56cc03b51b277314665cdd871bd4c5e3572",
+    "saved_old_original_nodes_actually_replayed": 484,
+    "new_source_descriptor_count": 150,
+    "new_source_distinct_targets": 112,
+    "new_source_descriptor_manifest_sha256": "6f610e0db34d89c8341c0a21f31a1f7db7783dead264d59d4e1c4ca7aeaab971",
+    "new_source_descriptor_method": "Actual depth-first source dictionaries, same descriptor normalization as frozen source; each row has source_location,target,declared_fields, compact sort_keys UTF-8 one-LF serialization in traversal order.",
+    "canonical_plus_one_LF_actual_relations_rechecked": 4,
+    "all_declared_fields_and_protected_records_match": true,
+    "administrative_checks_are_not_FULL_reading_or_mathematical_review": true
+  },
+  "retained_OPEN": [
+    "Original unstopped E_Pi0,actual K(t) on the general class.",
+    "Original weighted exit E[K(t)1_{sigma<=t}] for the compensated or first-positive-return stopping rule.",
+    "Any model-uniform deterministic positive window or exit-probability bound, despite a.s. positive finite individual windows.",
+    "Positive-time moving deletion HS estimates and uniform short-time remainder.",
+    "Signed moving Hessian pair divided by original g, MC9 general sign and AC23 relative residual.",
+    "Infinite-volume/full-observation passages and original non-Gaussian 3D conformal full scaling-limit theorem."
+  ],
+  "original_goal": "OPEN",
+  "methods": {
+    "mathematical_programs": 0,
+    "Python": "uv run administrative bytes/hash/JSON/path only",
+    "AGENTS2_reads": 0,
+    "frozen_predecessor_edits": 0,
+    "other_unit_writes": 0,
+    "remote_writes": 0
+  },
+  "finalization": {
+    "freeze_actual_FULL_readback": "After this freeze is saved, its actual FULL readback and final identity/protection recheck will be reported in the external handoff; no future read or self-hash is preclaimed here.",
+    "fresh_complete_nonauthor_review_required": true,
+    "do_not_edit_frozen_trio_during_review": true,
+    "publication": "No commit, branch or raw receipt is asserted."
+  }
+}
