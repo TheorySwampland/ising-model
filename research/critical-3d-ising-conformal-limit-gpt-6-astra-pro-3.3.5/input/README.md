@@ -1,5 +1,13 @@
 # Input
 
+## 第六十五批来源：CEA（2026-10-13）
+
+[batch65-source.json](batch65-source.json)绑定实际七件、审者121 LF外门及真实root作者205 LF外门的精确解析内容，记录实际读深和直接发布映射；[发布采用](../work/review-batch-65.md)新增数学票0。
+
+对每个固定t>0与有限L，存在全正观测率/耦合的有限连通树及原一次Gram支持的记录和正有序标签，使原K_t及K_t乘真实两端损失的条件退出费用同时>L；原停止二阶矩与停止损失界仍成立。 这是逐记录统一退出上界的障碍；不证明原Π0平均发散，不构成固定Gaussian率或三维临界格点反例。原平均退出、signed moving remainder、正时间闭合与完整3D非Gaussian共形目标仍OPEN。
+
+[第64批回执](batch64-publication-receipt.json)确认b0dfa8af及14件469923 B固定raw。第65批11新+3导航=14，1060 blobs/19目录/1079项变为1071/19/1090；1057旧非导航及其他unit/根共享项原样继承。
+
 ## 第六十四批来源：STPL（2026-10-13）
 
 [batch64-source.json](batch64-source.json)绑定原七件、真实共同作者门及独立审者外门的完整实际内容、读深和直接接收节点，并明确peer固定commit映射；[采用核对](../work/review-batch-64.md)由真实共同作者完成，0新数学票。

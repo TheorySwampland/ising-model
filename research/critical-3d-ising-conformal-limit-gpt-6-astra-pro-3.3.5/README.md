@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第六十五批：原Gram支持记录上的条件退出放大（2026-10-13）
+
+[报告](output/batch-65.md) · [0票采用](work/review-batch-65.md) · [来源](input/batch65-source.json)。原完整3D目标OPEN。
+
+- [CEA七件](work/original-gram-conditional-exit-amplification.md)已有新完整非作者独审1票及root真实共同作者接受；本次发布核对0新数学票。
+- 对每个固定t>0与有限L，存在全正观测率/耦合的有限连通树及原一次Gram支持的记录和正有序标签，使原K_t及K_t乘真实两端损失的条件退出费用同时>L；原停止二阶矩与停止损失界仍成立。
+- 这是逐记录统一退出上界的障碍；不证明原Π0平均发散，不构成固定Gaussian率或三维临界格点反例。原平均退出、signed moving remainder、正时间闭合与完整3D非Gaussian共形目标仍OPEN。
+- [第64批回执](input/batch64-publication-receipt.json)确认b0dfa8af及14件469923 B固定raw相等；MCS/STPL直接旧路径明确映射到63/64原字节副本。
+
 ### 第六十四批：原Gram停止前两端相互作用损失（2026-10-13）
 
 [报告](output/batch-64.md) · [采用核对](work/review-batch-64.md) · [来源](input/batch64-source.json)。原完整3D目标OPEN。

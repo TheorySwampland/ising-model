@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十四批，2026-10-13
+## 当前接续记录：第六十五批，2026-10-13
+
+[报告](output/batch-65.md) · [0票采用核对](work/review-batch-65.md) · [来源](input/batch65-source.json) · [第64批实际回执](input/batch64-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[CEA](work/original-gram-conditional-exit-amplification.md)：对每个固定t>0与有限L，存在全正观测率/耦合的有限连通树及原一次Gram支持的记录和正有序标签，使原K_t及K_t乘真实两端损失的条件退出费用同时>L；原停止二阶矩与停止损失界仍成立。
+
+这是逐记录统一退出上界的障碍；不证明原Π0平均发散，不构成固定Gaussian率或三维临界格点反例。原平均退出、signed moving remainder、正时间闭合与完整3D非Gaussian共形目标仍OPEN。
+
+完整非作者独审1票，root真实共同作者接收；作者及本批发布采用均0新独立票。冻结七件原样，历史STPL pending由后来真实64发布映射补足。
+
+## 历史接续记录：第六十四批，2026-10-13
 
 [报告](output/batch-64.md) · [采用核对](work/review-batch-64.md) · [来源](input/batch64-source.json) · [第63批实际回执](input/batch63-publication-receipt.json)。Unit仍为Ising 3.3.5。
 
