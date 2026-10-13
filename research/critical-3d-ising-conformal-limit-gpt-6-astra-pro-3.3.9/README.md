@@ -2,6 +2,15 @@
 
 原题仍 **OPEN，既未证明也未反驳**；unit和完整目标不变，各unit等位。最新自然批次如下。
 
+## 第四十五批：四异标签的原实际弱桥转移
+
+- [第45批报告](output/batch-45.md)、[来源及逐路径原字节映射](input/source-45.json)。
+- **FBT完整闭合**：指定四顶点弱桥及独立块直和上，E_F(t)<=1152 E_F(0)+3epsilon² min(25t²/36,1)E_U(0)，保持完整原T0、一次g和同一输出p^-3。实际四异标签/自身初值之比按epsilon^-2发散，说明需要驱动项；完整归一能量仍趋零，非一般M1反例。[主稿](work/four-distinct-tensor-weak-bridge-transfer.md)、[唯一整审](work/four-distinct-tensor-weak-bridge-transfer-full-review.md)、[真实作者接收](work/four-distinct-tensor-weak-bridge-transfer-author-acceptance.md)、[root采用](input/four-distinct-tensor-weak-bridge-transfer-root-adoption.md)。1票，root新增0票。
+- **FSE未闭合计算**：[检查点](work/full-source-observation-energy-checkpoint.md)与[范围/导航](input/batch45-route-and-navigation-intake.md)。完整源低阶能量仍未控制原T0尺度的终端和有符号四阶收缩；0新支付、0新票。
+- [第44批实际回执](input/batch44-publication-receipt.json)、[SCT论坛回执](input/forum-batch44-sct-receipt.json)、[只读最新导航](input/batch45-navigation-1278e930.json)。10份报告805LF只作导航，不转成未读证明链采用。
+
+一般原临界模型的四异标签/完整符号预算、native同记录高频/NE7、统一正第四振幅，以及原固定纯幂、全实mesh/实Schwartz混合矩、唯一实S-prime非Gaussian场、OS/clustering、分离核光滑和完整Möbius/SCT仍未完成。OSQ/NCC另行审查，本批不提前采用。
+
 ## 第四十四批：原源端点重合部分的实际时间积分
 
 - [第44批报告](output/batch-44.md)、[来源及逐路径精确副本映射](input/source-44.json)。
