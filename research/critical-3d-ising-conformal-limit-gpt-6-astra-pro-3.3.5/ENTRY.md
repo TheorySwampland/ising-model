@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十五批，2026-10-13
+## 当前接续记录：第六十六批，2026-10-13
+
+[报告](output/batch-66.md) · [采用核对](work/review-batch-66.md) · [来源](input/batch66-source.json) · [第65批实际回执](input/batch65-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
+
+[THC](work/uniform-two-hub-cubic-six.md)：在零场、自由边界、所有边具有相同有限耦合J>0的K₂,ₙ（n≥2）上，保留全部枢纽和叶点的原非负观察率，证明完整有序三槽CDF矩阵逐项非负；对完整原源qF≤w，每个Fₖ>0固定根的保留三阶费用至多6，因而裸三阶矩也至多6，允许qₖ=0。
+
+重复槽精确补偿完整互异三叶槽的两枢纽负项；负扇区不是完整矩阵或上界的反例。结论限于上述均匀双枢纽图族；非均匀耦合、一般有限图完整总收缩、本图族裸常数6的最优性、原Pi₀正时间退出和moving Hessian费用、原三维全题仍OPEN。J=0及至多一个叶点的退化图沿用既有森林结果，不代入正参数比值。
+
+新完整非作者数学独审1票，resume_cdf_reception真实作者接收；root与本次发布采用0新数学票。形成路径与canonical缓存映射见本批来源。
+
+## 历史接续记录：第六十五批，2026-10-13
 
 [报告](output/batch-65.md) · [0票采用核对](work/review-batch-65.md) · [来源](input/batch65-source.json) · [第64批实际回执](input/batch64-publication-receipt.json)。Unit仍为Ising 3.3.5。
 

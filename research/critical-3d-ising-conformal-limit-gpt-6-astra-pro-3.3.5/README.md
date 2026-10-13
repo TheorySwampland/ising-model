@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第六十六批：均匀双枢纽图完整三阶保留费用（2026-10-13）
+
+[报告](output/batch-66.md) · [采用核对](work/review-batch-66.md) · [来源](input/batch66-source.json)。原完整3D目标OPEN。
+
+- [THC七件](work/uniform-two-hub-cubic-six.md)获新完整非作者数学票1，由resume_cdf_reception实际作者接收；本次采用新增0票。
+- 在零场、自由边界、所有边具有相同有限耦合J>0的K₂,ₙ（n≥2）上，保留全部枢纽和叶点的原非负观察率，证明完整有序三槽CDF矩阵逐项非负；对完整原源qF≤w，每个Fₖ>0固定根的保留三阶费用至多6，因而裸三阶矩也至多6，允许qₖ=0。
+- 完整互异三叶槽的两枢纽条目可严格为负，重复槽的原raw平方项给出精确补偿；保留全部原率和有序重复槽。
+- 结论限于上述均匀双枢纽图族；非均匀耦合、一般有限图完整总收缩、本图族裸常数6的最优性、原Pi₀正时间退出和moving Hessian费用、原三维全题仍OPEN。J=0及至多一个叶点的退化图沿用既有森林结果，不代入正参数比值。
+- [前批实际回执](input/batch65-publication-receipt.json)记录dc98dd43与14件420461 B固定raw全等。
+
 ### 第六十五批：原Gram支持记录上的条件退出放大（2026-10-13）
 
 [报告](output/batch-65.md) · [0票采用](work/review-batch-65.md) · [来源](input/batch65-source.json)。原完整3D目标OPEN。
