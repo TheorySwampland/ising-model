@@ -8,6 +8,16 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: 143 — exact original-component root bias and the pointwise mean/max obstruction
+
+**Unit Ising 3.3.2; original target OPEN.** Batch143 identifies the exact root bias of the original chi-normalized complete-current component marginal: \(Q(S)=\alpha(S)r_S(0)/\chi\), with the connected internal source row r_S. Uniform rerooting changes Q by \(\sum r_S/(|S|r_S(0))\); selecting the root with probabilities proportional to r_S gives an exact reversible component-set kernel. This is not a new coupling of full colored records.
+
+The rooted bubble budget consequently controls a source-weighted mean of induced spin-susceptibility rows. The conditional two-pendant-arm companion shows that this mean can tend to \((1+q+q^2)/(1-q^2)\), independently of an arbitrarily susceptible core. Its ratio to the maximum can be arbitrarily small on positive-probability actual induced sets. This rules out a uniform deterministic comparison, not an annealed estimate or the original research route.
+
+The complete RRT1--9 main received independent nonauthor PASS; the complete ARM1--5 companion received conditional PASS on its explicit RRT/critical-divergence premises. Both reports were actually read and accepted by root at2026-10-13 10:45:16 UTC, with zero required corrections. The companion review is not a second RRT vote. Complete forming scrutiny was separately accepted at2026-10-13 10:00:21 UTC with zero independent votes.
+
+Read [RRT1--9](work/original-component-root-bias-and-rerooting.md), [ARM1--5](work/source-root-mean-and-pendant-arm-obstruction.md), [complete actual reviews/receptions](work/review-original-component-root-bias-and-rerooting.md), [batch143 report](output/batch143-report.md), and [source index](input/batch143-source-index.json). The original-Q joint response lower tail and full field/conformal target remain open. All13 other units remain equal and read-only.
+
 ### Current continuation: 142 — Geometry required by the complete DPB magnetic certificate
 
 **Unit Ising 3.3.2; original target OPEN.** Batch142 completes GBN1--12, conditional only on the explicitly retained DPB/ISC/OC contracts. For the original complete-current component, the repeated-root mixed-fourth identity and ISC2 give \(b_S\le3\kappa_S\sqrt\epsilon\). Keeping DPB33's entire \(e^T\) magnetic cost gives
