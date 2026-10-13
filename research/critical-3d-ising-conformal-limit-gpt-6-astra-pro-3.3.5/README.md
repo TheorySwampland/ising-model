@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第七十五批：低度根归约、有限环与完整原三槽六界（2026-10-13）
+
+[报告](output/batch-75.md) · [0票采用](work/review-batch-75.md) · [来源](input/batch75-source.json)。原完整3D目标OPEN。
+
+- [LDR七件](work/low-degree-root-reduction-cubic-six.md)有本次完整非作者独审1票和root真实共同作者接受；作者0、发表采用0新票。
+- 固定原有限图的完整K全率逐项非负，等价于同一原图高度数根块全率非负；每正耦合分量至多一个高度数点时自动成立，覆盖任意不均匀有限环及明确共枢纽环族。
+- 单个度0/1/2根对任意另一不同根的原协方差转移、准确原qr raw差、严格次随机最大值原理和两阶段率归纳；完整原w及qF≤w给每个Fk>0的retained三阶六界，允许qk0。 未支付一般高度数块、一般series-parallel图或统一参数间隙；原正时间Gram退出、未阻尼恢复、非线性预算与完整3D目标OPEN。
+- [第74批实际回执](input/batch74-publication-receipt.json)确认aa54666e及14件430333 B固定raw全等；直接UTH/CDF、root控制与canonical指令均有准确映射。
+
 ### 第七十四批：单顶点拼接的原三槽分解与闭包（2026-10-13）
 
 [报告](output/batch-74.md) · [0票采用](work/review-batch-74.md) · [来源](input/batch74-source.json)。原完整3D目标OPEN。

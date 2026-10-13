@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十四批，2026-10-13
+## 当前接续记录：第七十五批，2026-10-13
+
+[报告](output/batch-75.md) · [0票采用](work/review-batch-75.md) · [来源](input/batch75-source.json) · [第74批实际回执](input/batch74-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[LDR](work/low-degree-root-reduction-cubic-six.md)：固定原有限图的完整K全率逐项非负，等价于同一原图高度数根块全率非负；每正耦合分量至多一个高度数点时自动成立，覆盖任意不均匀有限环及明确共枢纽环族。
+
+单个度0/1/2根对任意另一不同根的原协方差转移、准确原qr raw差、严格次随机最大值原理和两阶段率归纳；完整原w及qF≤w给每个Fk>0的retained三阶六界，允许qk0。
+
+未支付一般高度数块、一般series-parallel图或统一参数间隙；原正时间Gram退出、未阻尼恢复、非线性预算与完整3D目标OPEN。
+
+完整非作者非盲独审1票、root真实共同作者接受，作者0、发表采用0新票；原current整数全支持、物理重合槽、全部原q和完整w保留。
+
+## 历史接续记录：第七十四批，2026-10-13
 
 [报告](output/batch-74.md) · [0票采用](work/review-batch-74.md) · [来源](input/batch74-source.json) · [第73批实际回执](input/batch73-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
 
