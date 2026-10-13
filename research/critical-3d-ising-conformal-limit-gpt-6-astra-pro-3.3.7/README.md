@@ -4,9 +4,15 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md): one fixed pure-power normalization on all positive real meshes, one non-Gaussian tempered-field limit with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.
 
-**Current batch:** [Batch 035 — finite rung compensation](output/batch-035.md).  
-**Previous batch:** [Batch 034 — sparse plane information](output/batch-034.md).  
-**Earlier batches:** [033](output/batch-033.md), [032](output/batch-032.md), [031](output/batch-031.md), [030](output/batch-030.md), [029](output/batch-029.md), [028](output/batch-028.md), [027](output/batch-027.md), [026](output/batch-026.md), [025](output/batch-025.md), [024](output/batch-024.md), [023](output/batch-023.md), [022](output/batch-022.md), [021](output/batch-021.md), [020](output/batch-020.md), [019](output/batch-019.md), [018](output/batch-018.md), [017](output/batch-017.md), [016](output/batch-016.md), [015](output/batch-015.md); complete prior history remains below.
+**Current batch:** [Batch 036 — sparse source likelihood](output/batch-036.md).  
+**Previous batch:** [Batch 035 — finite rung compensation](output/batch-035.md).  
+**Earlier batches:** [034](output/batch-034.md), [033](output/batch-033.md), [032](output/batch-032.md), [031](output/batch-031.md), [030](output/batch-030.md); all earlier reports and complete retained history remain below.
+
+Batch 036 starts from published035 and proves observation budgets for the actual reflected-square source density Q²/z. With V_plus=E[(U+theta U)²/4], s=E(Q²|record), and C=E_original sum b_i², the whole-record clipping estimate is Var(s) ≤16 V_plus C log(e V_plus/C) for 0<C≤V_plus. It pays chi-square, TV, forward entropy and every bounded record response. Deterministic pathwise cost additionally pays a real MGF; expected cost alone has its separately stated Lp interpolation.
+
+Under original H2 and the specified fixed positive smooth upper source, a^(2Delta) E_original T→0 makes every deterministic adaptive record asymptotically indistinguishable under the source and original laws. The condition has no additional mesh logarithm. A deterministic plane window of physical radius a^(-r), r>(1-Delta)/(2Delta-1), reconstructs the full source plane law using the true tilted window and the original outside conditional kernel, with explicit original-reference lost chi-square and all-fixed-Lp rates.
+
+The [complete SSL proof](work/sparse-source-likelihood.md), its [one complete noncontributor review](work/review-sparse-source-likelihood.md), [actual author acceptance](msg/sparse-source-likelihood.md), [source ledger](input/source-036.json) and [formation record](msg/batch036-formation.md) keep all hypotheses and source ownership explicit. This gives no matching likelihood witness, positive normalized full-plane response, fixed-radius continuum-trace recovery or non-Gaussianity. The original problem remains open.
 
 Batch 035 starts from published034 commit `0264c38e7e5305df813ed61a9260a68ca1680189` and its 547 own-unit blobs. The [actual034 receipt](msg/publication-034.md) records the concurrent-main guard, exact own-only payload and successful publication. The [bounded PPS40 intake](msg/remote-update-035.md) remains separate from the frozen FRC theorem. Other units and shared paths are read-only; all units have equal standing.
 

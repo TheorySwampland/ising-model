@@ -1,0 +1,256 @@
+{
+  "batch": "036",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete frozen SSL v1, sole whole noncontributor PASS, actual author/root acceptance and complete report reception. Publication has not occurred in this source record.",
+  "baseline": {
+    "published_own_commit": "2ba73e4f084de4273967a9e45db7adf8d84415b0",
+    "own_tree": "b0b0447ee103b36770d633e27defd27660ab7200",
+    "own_blobs": 556,
+    "readme": {
+      "path": "README.md",
+      "bytes": 131705,
+      "lf": 610,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "aae371510c4ef0d2790b6c2062c719ada39ec3b6",
+      "sha256": "5aa2aabe087b8068e5e28135d9c8f03508b1c94d4d0191a7dc599abb5ddab0f8"
+    }
+  },
+  "science": {
+    "object": "Complete ten-section SSL1-56 and all unnumbered proofs.",
+    "original_model": "Canonical free zero-field unit-nearest-neighbor Ising on Z^3 at beta_c; no changed physical coupling or independently resampled plane.",
+    "source": "Fixed deterministic nonzero w>=0 in l1 of the upper half-space; U=sum w sigma, Q=(U-theta U)/2, S=(U+theta U)/2, z=mu Q^2, V_plus=mu S^2; V_plus is not mu U^2.",
+    "likelihood": "Actual full-spin density Q^2/z, plane density R_P=E(Q^2|P)/z=v_w/(2z) by inherited original IF. Finite/stopped record RN is E(Q^2|record)/z.",
+    "conditional_subGaussian": "Every fixed finite plane pin pattern is reflection invariant, so conditional Q mean is zero. Full finite DSS entrywise covariance plus nonnegative covariance bounds Var_tQ Q by the original V_plus. Integrate log MGF, pass fixed-pattern positive ratios through symmetric free boxes, then paired l1 truncations.",
+    "pin_jump": "Finite ordered heat-bath coupling and full DSS pin influence give E|Q_plus-Q_minus|<=2 b_i, b_i=sum w G(x,i). Clipping min(Q^2,L^2) gives jump <=4L b_i+8V_plus exp(-L^2/(2V_plus)); optimize to omega_i=10 sqrt(V_plus tau_i), tau_i=b_i^2 log(e sqrt(V_plus)/b_i).",
+    "per_site_budget": "Binary martingale variance <=25 V_plus E_original sum tau_i. Deterministic pathwise cost additionally pays real MGF, tails and every-fixed-p square-root bounds.",
+    "exact_records": "Deterministic adaptive history is exactly its finite plane assignment; almost surely finite original stopping yields a countable terminal-leaf RN. Original expected cost and pathwise cost are not exchanged.",
+    "common_clipping": "For C=E_original sum b_i^2 and 0<C<=V_plus, Var E(Q^2|record)<=16 V_plus C log(e V_plus/C). The clipped variance is4L^2 C and the residual conditional expectation lies in[0,epsilon_L], so its centered L2 norm is<=epsilon_L/2. Zero cost is handled by L->infinity; large costs retain the unoptimized estimate.",
+    "common_MGF": "A deterministic pathwise bound cbar<=V_plus pays proxy16 V_plus cbar log(e V_plus/cbar), using Cauchy-Schwarz at2t for dependent clipped and residual parts. Expected cost alone gives no such MGF.",
+    "divergences": "With J=V_plus C log(e V_plus/C), chi2<=16J/z^2, TV<=2 sqrt(J)/z, forward KL<=chi2, sup record-measurable0<=W<=1 |B_W|<=4sqrt(J). Expected-cost Lp interpolation is separate for p<=2 and p>2; centered squares are not assumed symmetric.",
+    "complement": "For fixed finite A and finite c_out=sum_{i outside A}b_i^2, reveal the whole countable complement conditional on each positive A-pattern. Bounded martingales and the residual interval pay conditional L2 and MGF with the same optimized proxy. No finite stopping is assumed for this different passage.",
+    "reconstruction": "The full-plane reconstruction is R_A times the original plane law, retaining the true tilted A marginal and original conditional outside kernel. TV is half E_original |R_P-R_A|.",
+    "chi2_loss": "chi2(tilted full plane||original plane)-chi2(tilted A||original A)=E_original(R_P-R_A)^2 by orthogonal projection. This is not chi2 with R_A times the original law as denominator.",
+    "H2": "Only section9 assumes original H2, fixed c, 1/2<Delta<1 and all positive real meshes. The scaling source is one nonzero nonnegative compact smooth upper f separated from the plane.",
+    "H2_cost": "Inherited BS/WC give b_i,a<=C_f a^Delta(1+|ai|)^(-2Delta), with z_a and V_plus,a tending to positive finite limits. eta=a^(2Delta)E_original T_a ->0 suffices for the stated divergences, bounded record responses and every fixed likelihood Lp. No extra log(1/a) condition is required.",
+    "H2_pathwise": "Finite depth N_a gives eta=N_a a^(2Delta) and the true all-real-t MGF plus all-fixed-p square-root rate through Psi(eta)=eta log(e/eta). Only expected count gives the weaker p>2 interpolation.",
+    "H2_window": "For A_a,R={i in P:|ai|<=R}, c_out<=C_f a^(2Delta-2)R^(2-4Delta) by a2D dyadic annulus count. R_a=a^(-r), r>(1-Delta)/(2Delta-1), gives gamma=2Delta-2+r(4Delta-2)>0; original-reference lost chi2 is O(a^gamma log(e/a)), reconstruction TV and each fixed Lp are O(a^(gamma/2) sqrt(log(e/a))).",
+    "scope": "No H2 proof, fixed macroscopic-radius recovery, continuum-trace reconstruction, matching likelihood discrimination construction, full-plane positive response floor, Gaussian contradiction, original non-Gaussianity or full conformal-limit target."
+  },
+  "objects": {
+    "main": {
+      "path": "work/sparse-source-likelihood.md",
+      "bytes": 39472,
+      "lf": 592,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "5111c6907f29b4ed382ce1c7edad75bf958676b4",
+      "sha256": "26a13ec9e50b5b02c15e5716cb6a4f751091c5f6eac189f6c4bd2d82b67e1604"
+    },
+    "review": {
+      "path": "work/review-sparse-source-likelihood.md",
+      "bytes": 30530,
+      "lf": 121,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "f01559aa26da7628bd14f098439db3b4f5154f59",
+      "sha256": "2a22e8bf102c70dcb586e01efb7066ed97c3c0a4328b99cabccf4fbb1dbb858a"
+    },
+    "accepted_handoff": {
+      "path": "msg/sparse-source-likelihood.md",
+      "bytes": 19727,
+      "lf": 107,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "b48693415ae478947b08eab2e8eb06d7a8a20f38",
+      "sha256": "3de7db1e93c64f5e05b951ac62ae7ca5e721cb99652451f408cfeaea4b807eab"
+    },
+    "pre_review_handoff": {
+      "path": "msg/sparse-source-likelihood.md",
+      "bytes": 17534,
+      "lf": 95,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "4c7924df2be4ceb3d2a9bf05859fa7367bf61ed4",
+      "sha256": "eecc69b9be425da00f687f4d1be3524a88f4dee0e289da98b7d30fe69eb2d0e0"
+    },
+    "publication035_receipt": {
+      "path": "msg/publication-035.md",
+      "bytes": 6160,
+      "lf": 53,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "6dff7d01405135d7b95b9e3412d34143d1e01b58",
+      "sha256": "c2dfba5a5e5df924578eec8c9b048b5977d94b8b72918263d24d747d8398dfe8"
+    },
+    "report": {
+      "path": "output/batch-036.md",
+      "bytes": 22865,
+      "lf": 293,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "90fcce6bc6f776c7c7a7e32d33efc975ae6587c5",
+      "sha256": "aaa2f8489b8cd5634c6ae468946b7b0cbe2d5cd368e84fc1305d3914ad78c4c9"
+    }
+  },
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "audit_response"
+    ],
+    "reviewer": "audit033",
+    "nonblind": true,
+    "new_complete_noncontributor_votes": 1,
+    "verdict": "PASS entire frozen v1 with all hypotheses and limits; no mathematical amendment required or unresolved mathematical objection.",
+    "mathematical_revision_rounds": 0,
+    "author_main_whole_meta_clock": "2026-10-12 23:43:43 UTC",
+    "author_pre_whole_freeze_clock": "2026-10-12 23:47:06 UTC",
+    "reviewer_main_pre_whole_meta_clock": "2026-10-12 23:48:27 UTC",
+    "reviewer_adopted_WC_BS_reread_meta_clock": "2026-10-12 23:52:43 UTC",
+    "reviewer_saved_review_whole_meta_clock": "2026-10-12 23:56:43 UTC",
+    "author_review_whole_meta_clock": "2026-10-12 23:58:01 UTC",
+    "author_acceptance_append_meta_clock": "2026-10-12 23:58:48 UTC",
+    "reviewer_append_prefix_confirmation_clock": "2026-10-12 23:59:46 UTC",
+    "append": "Only LF96-107; original pre95 exactly preserved; main/review unchanged.",
+    "root_main_pre_whole_meta_clock": "2026-10-12 23:53:08 UTC",
+    "root_review_whole_meta_actual_acceptance_clock": "2026-10-12 23:58:30 UTC",
+    "root_append_prefix_meta_clock": "2026-10-13 00:00:30 UTC",
+    "root_decision": "ACCEPT the entire scoped PASS as contributor; zero added independent votes."
+  },
+  "sources": {
+    "primary_DSS": {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "revision": "2022-03-28",
+      "adopted": "Finite Theorem1.1 and Corollary1.3 with compatible signed/infinite fields; no high-temperature rate at criticality.",
+      "writing_author": "Current actual HTML24-82 and206-302, including both complete Corollary1.3 proofs263-286. No current whole-Theorem1.1 proof claim.",
+      "reviewer": "Reused actual complete mathematical HTML24-308 from earlier independent preparation, with gaps repaired; selected PDF0-277 only. No primary pixels/raw PDF hash.",
+      "root": "Actual complete mathematical official HTML24-308, cumulatively read with clipped intervals repaired, completed in SPI034 preparation before23:05:07 UTC. This continuing-session reading is reused."
+    },
+    "PSB": {
+      "path": "work/plane-source-bayes-score.md",
+      "blob": "84eea3e0c63918bf4d0e652444211a74d2337c6c",
+      "writing_author": "Actual1-151/152-275. Contributor to old PSB, no new ancestor vote.",
+      "reviewer": "Actual1-140/141-275; later276-486 not newly read here.",
+      "adopted": "Actual reflected-square plane and finite-window RN, conditional projections and fixed-source convergence; prior ownership retained."
+    },
+    "WC": {
+      "path": "work/weak-channel.md",
+      "blob": "d180a5478cda0df5ca1f3f59d9f7151a3be67430",
+      "writing_author": "Current163-254/296-325; earlier034 actual1-161. Bounded intervals, not whole593.",
+      "reviewer": "Continuous actual1-325 across preparation including explicitly repaired162; fresh255-305 after frozen SSL whole reading. Not326-593.",
+      "adopted": "Finite signed-field/DSS MGF template and complete H2 attachment bounds."
+    },
+    "DR": {
+      "path": "work/disagreement-reveal.md",
+      "blob": "01372e4e49b8c54ce205ad510bd96064ff9000af",
+      "writing_author": "Current80-148; prior original whole review remains separate.",
+      "reviewer": "Actual1-148, first80-148 then needed1-79.",
+      "adopted": "Prior adaptive bookkeeping only. Its physical-fold q_x^2 membership record and negative-correlation conclusion are not plane-spin SSL inputs."
+    },
+    "SPI": {
+      "path": "work/sparse-plane-information.md",
+      "blob": "9434edadeeabb56c7d8e378f505c80ddf2611f01",
+      "writing_author": "Complete355 main, complete140 review, actual acceptance of SPI034; source contributor, not an extra vote.",
+      "reviewer": "Complete355 main andpre90 in soleSPI review, then actual10-line acceptance with preserved prefix.",
+      "root": "Complete355 main, complete140 review and actual accepted handoff in completed034 work.",
+      "adopted": "Hard-pin influence, exact binary reveal and bounded-range proof. GP sampling/attainability is not an SSL premise."
+    },
+    "IF": {
+      "path": "work/information-flow.md",
+      "pin": "9db468e0d56076985074c8eab732cbdee21574b1",
+      "blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "writing_author": "Actual complete159 through plugin in SPI034 preparation; no new local IF read or full ADS/peer-IHR audit.",
+      "reviewer": "Actual complete159 plugin text in SPI034 preparation; source actors kept separate.",
+      "root": "Established complete original IF source reading in the continuing session.",
+      "adopted": "Original full-plane conditional-iid law, not source-tilted independence."
+    },
+    "BS": {
+      "path": "work/boundary-screening.md",
+      "blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "writing_author": "Actual1-170 in LES033 and171-295 inSPI034; not a new entire source review.",
+      "reviewer": "Continuous actual1-295 across those preparations; fresh53-170 in SSL review. Later material not a premise.",
+      "root": "Prior actual whole359 cumulatively read in completed032 work; reused original H2 envelope.",
+      "adopted": "Fixed-pure-power all-real-mesh pointwise envelope and attachment estimates; no assumed plane-source extension of bulk H2."
+    },
+    "inherited_classical_scope": {
+      "MMS": "Reviewer actual ADC1912.07973v4 HTML624-679 for the relevant nearest-neighbor reflection classes and section5.1 statement. No full historical MMS proof or wholeADC audit.",
+      "ADS": "Reviewer actual official1311.1937v3 HTML153-247 and author PDF0-464 cumulatively, statement/applicability only. Established original critical continuity/uniqueness; no quantitative rate or image pixels.",
+      "existing_BS_review": "Writing author and reviewer actually read the old107-LF plugin review atfb22c4ebe822a3ba4c148fbdf56de3b2516a333e, blobab372cbba364da1d1064ab5fc91ca874175e9196. No extra SSL vote."
+    },
+    "root_navigation_only": {
+      "peer_unit": "Ising3.3.9",
+      "pin": "0ebc499310b95e17fc3bb117d8ce2483e6ba3da4",
+      "README_blob": "4c48f011b281e5d488fe537930e820699010e9f5",
+      "actual_range": "1-80",
+      "scope": "Read-only navigation, not an adopted theorem, whole peer proof or absence/priority certificate."
+    },
+    "scope_rule": "All actor-specific source reads remain separate. Source metadata, existing reviews, root reception and author checks add zero new SSL votes. All units have equal standing."
+  },
+  "execution": {
+    "mathematics": "Hand proofs only; no mathematical program, simulation, CAS, numerical enumeration, stochastic sampling or mathematical tests.",
+    "python": "uv run only, for text, JSON, bytes and custody.",
+    "github_network": "GitHub plugin only.",
+    "other_units_and_shared_paths": "Read-only, preserve actual-parent entries at publication."
+  },
+  "publication035_receipt": {
+    "path": "msg/publication-035.md",
+    "bytes": 6160,
+    "lf": 53,
+    "cr": 0,
+    "final_lf": true,
+    "git_blob": "6dff7d01405135d7b95b9e3412d34143d1e01b58",
+    "sha256": "c2dfba5a5e5df924578eec8c9b048b5977d94b8b72918263d24d747d8398dfe8",
+    "root_actual_whole53_and_meta_clock": "2026-10-12 23:58:30 UTC"
+  },
+  "remaining_target": [
+    "Original H2 and one fixed pure-power normalization",
+    "One all-real-mesh tempered-field law and all real Schwartz mixed moments",
+    "Original non-Gaussianity and positive normalized response",
+    "Full scalar OS including clustering and smooth separated kernels",
+    "Full finite-image Mobius and special-conformal covariance"
+  ],
+  "report_reception": {
+    "author_actual_whole293_and_frozen_object_meta_clock": "2026-10-13 00:04:20 UTC",
+    "root_actual_whole293_and_five_meta_clock": "2026-10-13 00:10:51 UTC",
+    "root_actual_ranges": [
+      "1-155",
+      "156-293"
+    ],
+    "scope": "Complete scientific report accepted; the already accepted main and sole review remain unchanged. Zero added independent votes."
+  },
+  "read_only_observation": {
+    "pin": "6069f7595c7159faa5e6ecb01a9dc85e15da49ba",
+    "commit_time": "2026-10-13T00:03:52Z",
+    "root_tree": "ad3779250405e76e70a0c44c77dd3b26566bb29f",
+    "research_tree": "635b144df40b9076e051693d40733d12e16bf91f",
+    "own_tree": "b0b0447ee103b36770d633e27defd27660ab7200",
+    "own_baseline_unchanged": true,
+    "observation_clock": "2026-10-13 00:11:27 UTC",
+    "rules_actual_whole_clock": "2026-10-13 00:11:27 UTC",
+    "AGENTS_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "ENTRY_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "scope": "Plugin-read current head/root/research metadata and complete AGENTS.md/own ENTRY.md only. No fresh whole-peer-body audit. AGENTS2.md content not read."
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/sparse-source-likelihood.md",
+      "work/review-sparse-source-likelihood.md",
+      "msg/sparse-source-likelihood.md",
+      "msg/publication-035.md",
+      "output/batch-036.md",
+      "input/source-036.json",
+      "msg/batch036-formation.md",
+      "output/manifest-036.json"
+    ],
+    "path_count": 9,
+    "new_paths": 8,
+    "preserved_old_non_readme": 555,
+    "own_blobs_after": 564,
+    "force": false,
+    "expected_actual_parent_required": true,
+    "preserve": "Exact actual-parent path/type/mode/SHA for all outside own root/research entries; exact own old non-README objects. Final manifest excludes itself."
+  },
+  "assembly_boundary": "The source records completed scientific and reading events only. Its own final read, formation/prefix read, manifest read and publication will be recorded after occurrence in later custody objects; no self-reading or future publication is asserted."
+}
