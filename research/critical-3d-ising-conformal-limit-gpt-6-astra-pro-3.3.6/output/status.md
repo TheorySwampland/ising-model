@@ -8,6 +8,8 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| PB1–11 | Exact all-port boundary saturation; opposite-sector covariance identity; deterministic critical restoration score is a vanishing original deletion budget; true-block lower consequence. | [Proof and whole review](batch-38.md) |
+| OWC1–13 | Collective exterior contact-mass spread implies an actual jX-weighted response lower bound; explicit pool/spread mass costs remain unpaid. | [Proof and whole review](batch-38.md) |
 | PMS1–20 | Entrywise nonnegative true selected matrix; scalar and entire squared-energy vanishing/liminf equivalence under paid p>2 moments and mass bounds. | [Proof and whole review](batch-37.md) |
 | BSC1–17 | Sharp Gaussian absolute constants; first-moment scalar comparison; actual visible-pool sign/tanh response and weighted-tail error, with exact density/mass scope. | [Proof and whole review](batch-37.md) |
 | OSF1–11 | Distinct-exterior coalescence decomposition; two root remainder terms vanish under stipulated collapse; a positive finite-scale witness leaves the uniform weighted floor unpaid. | [Proof and whole review](batch-37.md) |

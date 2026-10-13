@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-seventh mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-13 UTC, after review and actual author reception of the thirty-eighth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,15 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-eighth batch](batch-38.md) adopts PB1–11 and OWC1–13 with one complete nonauthor review and actual writing-author reception each. Complete exact bodies and their histories are in the [source map](../input/batch38-source-map.md), [paged archive](../input/batch38-source-bodies.json) and [formation](../input/batch38-review-and-formation.json).
+
+* [PB](../work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) pays the actual simultaneous boundary-coin factor, distinguishes the same and opposite overlap sectors, and bounds a directly transplanted deterministic restoration score by the vanishing original deletion deficit.
+* [OWC](../work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md) gives a collective mass-spread sufficient criterion, the exact original jX-weighted scalar comparison, and two explicit unproved costs needed to turn retained mass into a positive floor.
+
+Continue with the actual weighted contact geometry or the unchanged original-heavy branch score. All thresholds, selectors and current normalizers must keep their proved scope. Later full-pool/source-comparison and boundary-load candidates are not B38 premises. The [B37 publication receipt](../msg/publication-batch37.json) records its actual remote history. The original full conformal-limit target remains **OPEN**.
+
+### Historical strongest interface after B37
 
 The [thirty-seventh batch](batch-37.md) adopts PMS1–20, BSC1–17, OSF1–11 and WE1–24 after one complete nonauthor review and actual writing-author reception each. Exact current proofs and histories remain in the [source map](../input/batch37-source-map.md), [paged complete archive](../input/batch37-source-bodies.json) and [formation record](../input/batch37-review-and-formation.json).
 

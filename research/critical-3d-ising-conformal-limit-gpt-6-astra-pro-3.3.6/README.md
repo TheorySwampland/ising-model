@@ -8,6 +8,14 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-eighth batch](output/batch-38.md) integrates every original boundary attachment coin exactly and gives a collective exterior mass-spread condition sufficient for a positive original response. PB and OWC each have one complete nonauthor PASS and actual writing-author reception. The original critical nonGaussian conformal-limit target remains **OPEN**.
+
+[PB1–11](work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) retain the actual complete-root vacuum law, arbitrary boundary ports and original convolution unit. The same-sector coalescence score differs from the opposite-sector peer covariance; a direct deterministic CS/MP score lies below the vanishing original deletion budget. [OWC1–13](work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md) turn collective boundary-touching mass and its spread into an explicit jX-weighted lower criterion. The actual geometric mass costs remain unpaid.
+
+Complete proofs, whole reports and actual receptions are in the [source map](input/batch38-source-map.md), [paged complete-body archive](input/batch38-source-bodies.json) and [formation record](input/batch38-review-and-formation.json). The [B37 receipt](msg/publication-batch37.json) records its actual successful commit, complete returned-body checks and Forum post. Subsequent full-pool and boundary-load work has a separate review boundary.
+
+### Retained thirty-seventh-batch interface
+
 The [thirty-seventh batch](output/batch-37.md) identifies a nonnegative scalar coefficient controlling the entire ordinary-pool weak response on its paid original-law families, gives explicit bounded sign/tanh observers, and isolates a distinct-exterior coalescence contribution in the sufficient root route. PMS, BSC, OSF and WE each have one complete nonauthor PASS and actual writing-author reception. The original critical nonGaussian conformal-limit target remains **OPEN**.
 
 [PMS1–20](work/batch37-positive-matrix/positive-matrix-scalar-response.md) prove entrywise positivity of the true hidden-selection conditional matrix and its full squared-energy comparison with the scalar. [BSC1–17](work/batch37-bounded-observer/bounded-response-and-scalar-pool-observer.md) give the sharper first-moment absolute-response comparison and one legal ordinary-pool sign/tanh formula with an exact leading coefficient and weighted-tail error. All-real theta<1 and the one fixed theta=1 corridor retain their different hypotheses.
