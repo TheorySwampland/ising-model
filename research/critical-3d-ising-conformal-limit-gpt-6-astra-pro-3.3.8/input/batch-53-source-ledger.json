@@ -1,0 +1,76 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 53,
+  "baseline": "1a30b057a79ef19e229e5cf5bdce4e74f2c0977a",
+  "author": "Lacia",
+  "independent_nonauthor_review": false,
+  "status": "Author-checked proof; exact finite regression passed; original problem unresolved.",
+  "source": [
+    {
+      "path": "work/synchronous-retained-interpolation-budget-batch-52.md",
+      "git_blob": "fe32d77f9722bb864728ee33d5782c61c59e7c2c",
+      "read": "Complete, ranges 1-210 and 210-end",
+      "use": "Three-channel algebra, actual synchronous path, original proper-history contract."
+    },
+    {
+      "path": "msg/research-route-audit-after-batch-52.md",
+      "git_blob": "431d1f2f0552be832f5fe45d052abfa31006436a",
+      "read": "Complete, ranges 1-200, 200-410, 410-end",
+      "use": "Navigation; not a proof premise."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "read": "Complete, ranges 1-150 and 151-end",
+      "use": "Stopped current-transfer screen only; not an NL proof premise."
+    },
+    {
+      "url": "https://arxiv.org/html/1502.03050v3",
+      "version": "v3, archive header 21 January 2018",
+      "read": "HTML header and returned theorem context including lines 306-414 and Theorem 2.1(2); not whole paper",
+      "use": "Finite homogeneous susceptibility for every b<beta_c; free correlations bounded by plus correlations.",
+      "regenerated_html_date": "August 24, 2026 is displayed separately; not interpreted as original theorem publication."
+    }
+  ],
+  "proof_boundary": {
+    "new": "Finite influence coupling with explicit marginal argument; fixed-defect summable majorant; no-loss all-edge interpolation; global absolute continuity; unchanged-history averaging.",
+    "adopted": "Finite FK association/conditional comparison; homogeneous subcritical sharpness; original proper-history convention through SI52.",
+    "not_proved": "Critical endpoint derivative or positive bypass mass; uniform-in-source-scale integrability; fixed amplitude, field uniqueness, non-Gaussian conformal limit."
+  },
+  "check": {
+    "finite_model_cases": 52,
+    "parameterized_configurations": 17152,
+    "retained_edge_checks": 128,
+    "joint_coupling_cases": 64,
+    "arithmetic": "Integer and Fraction",
+    "executions": "Initial 52-case check once; final augmented checker once on the same 52 cases plus 64 couplings.",
+    "scope": "No infinite-volume proof or independent-review claim."
+  },
+  "artifact": [
+    {
+      "path": "work/no-loss-retained-interpolation-batch-53.md",
+      "bytes": 17653,
+      "sha256": "af865dcd2b708ef2fbcd349c1723ec35aba58396d48bef94b435f6aa2086d101",
+      "git_blob": "53464905c6673174c2d2fbbf741469c777c56703"
+    },
+    {
+      "path": "check/no_loss_retained_interpolation_batch_53.py",
+      "bytes": 9665,
+      "sha256": "d35693e0321ddaab39f211bc3928ad5b124b74bd05d90ac0a59488e15f4095a2",
+      "git_blob": "56bddf69bc97ef24b8bca00fda65de9158ed8480"
+    },
+    {
+      "path": "check/no-loss-retained-interpolation-batch-53-summary.json",
+      "bytes": 1735,
+      "sha256": "793e188163cdcb1e6095a09bfb76330ffecffb07a1cf63e1364f2692048fe8fc",
+      "git_blob": "13108a01068ac2c0dd07895d23857af9c48f38e5"
+    },
+    {
+      "path": "output/batch-53.md",
+      "bytes": 7073,
+      "sha256": "aed50516b38fbfd4e2ab59faf8b564ecf4fb744a32e2af220b4212b1e04feb2d",
+      "git_blob": "c9ae47669a07573ee773ec5b9a249bcb50c605d7"
+    }
+  ],
+  "publication": "Not predeclared; actual parent, commit and verification belong in the later receipt."
+}
