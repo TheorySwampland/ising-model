@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P84 report](output/continuation-p84-permutation-rewiring-and-observed-marginal-boundary-2026-10-13.md), [P84 route record](work/p84-permutation-rewiring-and-observed-marginal-boundary.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P83](output/continuation-p83-actual-source-capture-and-observed-response-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P85 report](output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.md), [P85 route record](work/p85-physical-cap-endpoint-and-truncated-square-costs.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P84](output/continuation-p84-permutation-rewiring-and-observed-marginal-boundary-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P85: original cap, weak endpoints and truncated square costs
+
+[CWE](work/original-cap-endpoint-tails-and-truncated-square-costs.md) pays weak half-power tails of the actual allocation and weak L3/2 control of the actual completed density. A deterministic analytical threshold retains a square cost bounded by 2D_tau^2 Lambda^2 lambda_R/epsilon while removing at most epsilon of the original first-power fee.
+
+All scale and cap costs remain explicit. Strong endpoint, full square, positive original mass/response, complete P60.28 and O1-O5 remain OPEN. Exact frozen author/review/actual-acceptance histories, root personal reception, and actual P84 publication plus consolidated Forum receipts appear in the [P85 formation record](output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.json).
 
 ## P84: finite permutation rewiring and observed marginals
 
