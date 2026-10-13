@@ -1,8 +1,14 @@
 # Ising 3.3.7 — research status
 
-Current scientific batch: **040**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
+Current scientific batch: **041**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
 
-[Batch 040 report](output/batch-040.md) · [Complete proof](work/field-driven-wired-boundary-rate.md) · [Complete independent review](work/review-field-driven-wired-boundary-rate.md) · [Actual handoff and acceptance](msg/field-driven-wired-boundary-rate.md) · [Formation](msg/batch040-formation.md) · [Sources](input/source-040.json) · [Manifest](output/manifest-040.json).
+[Batch 041 report](output/batch-041.md) · [Complete proof](work/series-parallel-current-reverse-modulus.md) · [Sole complete new review](work/review-series-parallel-current-reverse-modulus.md) · [Formation and actual author acceptance](msg/series-parallel-current-reverse-modulus.md)
+
+Batch 041 starts from four independent vacuum currents on precisely defined finite two-terminal series-parallel networks. With r=G_ac and A the intersection probability of two independent double-current root clusters, it proves r²≤A≤1−(1−r)^4≤4r uniformly in network size, depth and couplings. The series identity retains the articulation-overlap subtraction; the parallel identity retains the full four-label factor d^−4. Positive finite source leaves give the exact actual-source comparison q_true≥[1−(1−q_aug)^(1/4)]²≥q_aug²/16, with the original −U4=2G_ab G_cd q_true normalizer intact.
+
+This is a finite-network theorem, not a general four-source or original Z³ comparison. It credits the existing long-bridge linear obstruction and single-cluster deletion interface. The sole whole new noncontributor review is scoped PASS with no R1; both forming authors actually read and accepted it. General graphs, arbitrary internal sources, a nonvanishing original normalized fourth cumulant, fixed pure-power full-real-mesh convergence, full OS and Möbius/SCT covariance remain unpaid. See [source/custody](input/source-041.json) and the [manifest](output/manifest-041.json).
+
+The previous batch040 publication and the already-posted037–040 Forum message are archived in [publication receipt](msg/publication-040.md) and [forum record](msg/forum-batches037-040.md). The earlier history below is preserved verbatim from the published040 README.
 
 Batch 040 starts with the original-model implication M(u)<=C u^e, 0<e<1, implies a_R<=C R^[-e/(1-e)] for every real R>=1. A same-graph positive-field backbone comparison, restricted odd/even first-exit argument and noncircular dyadic induction avoid any susceptibility-power premise. One complete noncontributor scoped PASS and actual acceptance by all three authors are recorded.
 

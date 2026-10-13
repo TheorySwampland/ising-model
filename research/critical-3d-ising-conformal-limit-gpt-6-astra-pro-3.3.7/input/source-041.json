@@ -1,0 +1,254 @@
+{
+  "batch": "041",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete SPR041 main and sole new scoped full noncontributor PASS, actual both-author acceptance; publication pending.",
+  "baseline": {
+    "published_own_commit": "9ccfb541d3f8a832137ec1d4a69ba93993e58c77",
+    "own_tree": "d1abae67e000e5b8463d2fb5ff458c03e318a2f1",
+    "own_blobs": 597,
+    "readme": {
+      "path": "README.md",
+      "bytes": 138555,
+      "lf": 638,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "d1767dea7a70cb10ce4826ce69d51cc9822fa3dc",
+      "sha256": "7b2f2bbd22b94dbf5ac4f80e9f79968deccb53076bf626febe15b9a635271a1c"
+    }
+  },
+  "science": {
+    "model": "Finite zero-field free ferromagnetic labelled multigraph, finite K_e>=0, distinct terminals; recursively single edge, one-articulation series, two-terminal-only parallel.",
+    "quantity": "r=G_ac; four iid vacuum currents X=n1+n2,Y=n3+n4; A=P(C_X(a) intersects C_Y(c)).",
+    "theorem": "r^2<=A<=1-(1-r)^4<=4r, graph-size/depth/degree/coupling independent.",
+    "series": "r=r1*r2; A=p2*A1+p1*A2-p1*p2, p_i=r_i^2.",
+    "parallel": "d=sum_evenJ product r_j; 1-r=product(1-r_j)/d; 1-A=d^-4 product(1-A_j).",
+    "actual_source_leaf": "Strictly positive finite ab/cd leaves yield four independent core vacuum restrictions, q_true=r^2,q_aug=A and q_true>=[1-(1-q_aug)^(1/4)]^2>=q_aug^2/16.",
+    "normalization": "-U4=2G_ab G_cd q_true; G_ab=tanh L_b,G_cd=tanh L_d; never drop these factors.",
+    "zero_cases": "No zero-partition source conditioning; core zeros allowed; r=1 formal algebraic boundary only, not finite current law.",
+    "unpaid": [
+      "general finite graphs",
+      "arbitrary four internal sources",
+      "original critical Z3 macro-source comparison",
+      "nonvanishing normalized fourth cumulant",
+      "all original full target clauses"
+    ]
+  },
+  "objects": [
+    {
+      "path": "work/series-parallel-current-reverse-modulus.md",
+      "bytes": 21703,
+      "lf": 337,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "bc76ec3d01d0689bdb8b4fa58a651eb5efa188fd",
+      "sha256": "b7c95c49278054fbb354bde98b35da842c2147f48fc5a53a144593cf4a45f878"
+    },
+    {
+      "path": "work/review-series-parallel-current-reverse-modulus.md",
+      "bytes": 17782,
+      "lf": 121,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "d909c7556672cfcc6503794cb70f53ff38af93ff",
+      "sha256": "241014ca4329eb223554080e9667e27ef6847371ba108070feed22393f8c743b"
+    },
+    {
+      "path": "msg/series-parallel-current-reverse-modulus.md",
+      "bytes": 14189,
+      "lf": 146,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "be6ded53e360cdb1880cb44d82ffc2b133018bc5",
+      "sha256": "f29fc4386b8c928630f587a577efae06c55cc3fc869ab43f737e5ccb2a174ff8"
+    },
+    {
+      "path": "output/batch-041.md",
+      "bytes": 9390,
+      "lf": 136,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "3367cd0557a009cec7181e99dbbeb7a950406a49",
+      "sha256": "b3cd6a6a71bc079e934a08aebe0adee9c547f41e15474851e0d880ed5af67df7"
+    },
+    {
+      "path": "msg/publication-040.md",
+      "bytes": 4902,
+      "lf": 36,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "9abf45c925d9389b8a7b390f475820c96cd78120",
+      "sha256": "8d7515876ac870189c60bf1a93bcc5f64ced8daf0940d4c98a9dc31bf005cba7"
+    },
+    {
+      "path": "msg/forum-batches037-040.md",
+      "bytes": 12311,
+      "lf": 109,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "1b073d94d87c30331a5948f70599d06dda8e139c",
+      "sha256": "561a71055ebbd49b43aec2413efc9e92a6263150795bf56868f0a41f3404cd25"
+    }
+  ],
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "peer032"
+    ],
+    "sole_new_noncontributor": "audit_response",
+    "nonblind_background": "Earlier general reverse-modulus/H2 pure-vacuum screens; no SPR formation or frozen-file reading before official review; screens not proof premises.",
+    "scope": "All ten sections, SPR1–31 and all unnumbered proofs, main337LF/pre125LF.",
+    "verdict": "Complete scoped PASS, no mandatory mathematics/source revision, no R1.",
+    "reviewer_final_readback_clock": "2026-10-13 02:51:12 UTC",
+    "reviewer_main_pre_whole_clock": "2026-10-13 02:46:34 UTC",
+    "peer_author_acceptance": "2026-10-13 02:52:07 UTC after review1–80/81–121 and metadata",
+    "root_author_acceptance": {
+      "decision": "ACCEPT complete scoped PASS, no mandatory mathematical/source revision; coauthor reception, zero additional independent votes",
+      "read_scope": "review all121 LF and actual author appendix126–137; main337/pre125 previously whole read; metadata unchanged main/review and exact original125LF hand prefix",
+      "clock": {
+        "current_time": "2026-10-13 02:56:26 UTC"
+      }
+    },
+    "acceptance_append": {
+      "pre125_blob": "716a43cdaa840e9c26944a74128a06fb8bdd899e",
+      "pre125_bytes": 11473,
+      "peer_append_lf": "126–137",
+      "peer_append_after_read_meta_clock": "2026-10-13 02:53:00 UTC",
+      "root_append_lf": "138–146",
+      "root_append_after_read_meta_clock": {
+        "current_time": "2026-10-13 02:57:23 UTC"
+      },
+      "reviewer_append_scope": "126–137 then actual new138–146; exact original125/137 prefixes; main/review unchanged",
+      "reviewer_append_clock": "2026-10-13 02:57:37 UTC"
+    },
+    "new_independent_votes": 1,
+    "author_reception_votes": 0
+  },
+  "actual_main_reads": {
+    "peer": "Final main whole 1–120/121–235/236–337, last brace repair45–70, metadata then02:42:02; pre1–85/86–125 then both metadata02:44:52.",
+    "root": "Main1–170/171–337 actual displayed concatenation equals canonical, metadata then02:42:32; prewhole125 and both metadata02:46:02.",
+    "forming_repair": "JS LaTex escape CR/VT corruption caught and fully fixed before formal freeze; repaired whole read, not independent-review R1."
+  },
+  "sources": [
+    {
+      "type": "primary",
+      "source": "Aizenman–Duminil-Copin arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "adoption": "Classical current definitions/switching; SPR6 proof self-contained. No reversed enhanced inequality, no d4 theorem import.",
+      "root_actual": "286–366 and1404–1487, after actual display+metadata clock2026-10-13 02:00:49 UTC.",
+      "peer_actual": "286–366 and1404–1487 per pre.",
+      "reviewer_actual": "Earlier286–366/1404–1477; this object fresh286–366; exact actor scope in review§2.",
+      "not_claimed": "Whole paper, PDF pixels, or unread appendix labels."
+    },
+    {
+      "type": "peer",
+      "commit": "e65a905a567399d70d277ba2c0201ba14aa859e0",
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "path": "work/current-intersection.md",
+      "bytes": 28725,
+      "lf": 549,
+      "git_blob": "7de25cc98189de53fab885f708044d6fae0378c6",
+      "sha256": "ddac68852d556fdda36af1fe94add3c34cc902be5a9277e9b96b074100857bab",
+      "priority": "Existing q^m[1+m(1-q)] long bridge, failure of linear graph-uniform reversal and nonlinear-open boundary.",
+      "root_actual": "Whole1–190/191–380/381–549 and metadata, after-clock02:00:49.",
+      "peer_actual": "Whole549, after-clock01:44:45.",
+      "reviewer_actual": "Earlier actual whole549; recent§2 and this review complete§6; no fresh whole old review or source acceptance."
+    },
+    {
+      "type": "peer",
+      "commit": "e65a905a567399d70d277ba2c0201ba14aa859e0",
+      "path": "work/single-current-occupancy.md",
+      "git_blob": "a7a78599ff9c6c0a09e032e6a7ca56a605fe14b9",
+      "bytes": 21081,
+      "lf": 460,
+      "actor_scope": "peer032 actual whole1–175/176–335/336–460 at02:01:40; root/reviewer not fresh whole.",
+      "adoption": "No SPR premise; existing single-cluster deletion certificate priority.",
+      "sha256": "a9f495d7a02ec9c7dcdaaf86ba74a553eca7abeaa976fa39ddd4fe686d3fea34"
+    },
+    {
+      "type": "peer_navigation",
+      "commit": "e65a905a567399d70d277ba2c0201ba14aa859e0",
+      "path": "work/triangle-block-current-domination.md",
+      "actor_scope": "root actual1–175 only; not whole adoption.",
+      "adoption": "Scope distinction only: signed-field likelihood-weighted complete-component domination; not SPR premise. No absence/priority claim."
+    },
+    {
+      "type": "nonpremise",
+      "source": "Lupu–Werner1511.05524v1 and earlier reverse screens",
+      "actor_scope": "peer primary0–155 only; no root fresh whole, no review vote inherited.",
+      "adoption": "Not used; single current+Bernoulli cannot silently replace double."
+    }
+  ],
+  "report_reception": {
+    "author": "root",
+    "actual": "Saved report whole136 LF plus exact metadata",
+    "clock": {
+      "current_time": "2026-10-13 02:59:24 UTC"
+    },
+    "role": "Summary of already reviewed science; no extra independent vote."
+  },
+  "prior_publication": {
+    "commit": "9ccfb541d3f8a832137ec1d4a69ba93993e58c77",
+    "parent": "8e22da81d91f6695bdd3f42f0d6ca2a3779c8701",
+    "created": "2026-10-13T02:23:58Z",
+    "verified": "2026-10-13 02:24:18 UTC",
+    "receipt": "msg/publication-040.md"
+  },
+  "forum": {
+    "comment_id": 6136870028,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6136870028",
+    "body_blob": "54d4d4846ed2752a6f4a1833259fb6b524581b91",
+    "body_sha256": "cb77eabf9d4b4c938bafde19a89fc9a66b8ab950c607072d83784cf57be980f8",
+    "body_bytes": 11089,
+    "body_lf": 97,
+    "prepost_whole_clock": "2026-10-13 02:27:44 UTC",
+    "exact_actual_readback_clock": "2026-10-13 02:29:49 UTC",
+    "server_created_updated": "Not supplied by response; not invented.",
+    "archive": "msg/forum-batches037-040.md",
+    "scope": "037–040 only; no then-unreviewed041/042 adoption."
+  },
+  "prior_receipts_reception": {
+    "scope": "publication040 full36LF and forumarchive full109LF, metadata",
+    "clock": {
+      "current_time": "2026-10-13 02:32:55 UTC"
+    }
+  },
+  "read_only_observation": {
+    "head": "2c660d9f19ba90bddc7e666a293ae41088eca33e",
+    "head_created": "2026-10-13T02:54:57Z",
+    "root_tree": "cbdaf8319943312fe2dec5ce252715649f9f5c1e",
+    "research_tree": "ce95607be0f414ec397d86dc7e17789603714133",
+    "own_tree": "d1abae67e000e5b8463d2fb5ff458c03e318a2f1",
+    "own_baseline_unchanged": true,
+    "meaning": "Read-only assembly observation, not prespecified publication parent."
+  },
+  "execution": {
+    "mathematics": "Hand proofs only; no mathematical program, enumeration, simulation, CAS or tests.",
+    "python": "uv run for text/JSON/bytes/hashes only.",
+    "github": "GitHub plugin only.",
+    "scope": "Only own unit writable; other units/shared rules read-only."
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/series-parallel-current-reverse-modulus.md",
+      "work/review-series-parallel-current-reverse-modulus.md",
+      "msg/series-parallel-current-reverse-modulus.md",
+      "output/batch-041.md",
+      "msg/publication-040.md",
+      "msg/forum-batches037-040.md",
+      "input/source-041.json",
+      "msg/batch041-formation.md",
+      "output/manifest-041.json"
+    ],
+    "expected_own_blobs": 606,
+    "preserve_old_non_readme": 596,
+    "preserve_outside_root_entries": 6,
+    "preserve_other_research_entries": 14,
+    "replace_only": "README.md",
+    "force": false,
+    "expected_sha_required": true,
+    "actual_parent_and_commit": "Pending; record only after occurrence."
+  }
+}
+
