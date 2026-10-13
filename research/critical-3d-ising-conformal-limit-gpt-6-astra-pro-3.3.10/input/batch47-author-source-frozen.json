@@ -1,0 +1,217 @@
+{
+  "document": "B47 boundary-BFS critical thermal source and formation record, final v2",
+  "author": "/root/critical_profile_quantitative",
+  "created_utc": "2026-10-13 02:38:18 UTC",
+  "scope": "Original beta_c(Z3), complete Gaussian, rate-one-per-directed-neighbor ordinary random interlacements, all real R; scratch candidate formation only.",
+  "main": {
+    "path": "post46-boundary-bfs-critical-thermal-candidate-v2.md",
+    "bytes": 24600,
+    "lf": 470,
+    "git_blob": "64bab32332888b7395332d18c03a7eac872ca520",
+    "sha256": "0eee1b7e82e1d158641aa467a211b12edc0874e248bd982131786bb0fcc0fec6",
+    "personal_final_full_read": "all 470 LF, contiguous single untruncated returned output",
+    "personal_final_full_read_completed_utc": "2026-10-13 02:37:49 UTC"
+  },
+  "formation_attribution": {
+    "principal_writer": "/root/critical_profile_quantitative",
+    "coformer": "/root",
+    "new_child_contributors": [],
+    "independent_votes": 0,
+    "details": "Writer constructed finite path obstruction, exponential-tail and spectral/martingale estimates; root supplied boundary exploration/seed repair and independently reconstructed these arguments on the author side. No author-side reconstruction is an independent review."
+  },
+  "root_boundary_note": {
+    "path": "post46-root-boundary-exploration-formation.md",
+    "bytes": 10259,
+    "lf": 108,
+    "git_blob": "13edc985123973ef44514683ae125768a7e0ac5d",
+    "sha256": "ae52aeb2c95e7d9e83dffc76ee1a2f4eddf3071bcd3d37ecbbd2a412ac65fe1e",
+    "personal_actual_full_read_completed_utc": "2026-10-13 02:18:51 UTC",
+    "scope": "Entire 108 LF; mathematical reconstruction, not independent review",
+    "raw_text": "# Root formation: boundary exploration removes the deterministic-order frontier blind spot\n\nStatus: prospective post-46 work, Ising 3.3.10. This is mathematical coformation with /root/critical_profile_quantitative, not an independent review or an adopted result. The current frozen B46 material is unchanged. B46 thermal and RI insertion statements are provisional inputs here pending its independent review; their finite proofs have been reconstructed by root. ORM14–15 is the previously published, personally read internal domain-error interface.\n\n## 1. Why a change of exploration is necessary\n\nThe main author supplied the finite induced path x–a–b–y with S={a,b}. Deleting the first of a,b disconnects the two final source endpoints, so the retained-source response is positive. The second vertex then has degree one and zero star thermal response. Thus the first effective deletion has no occupied predecessor neighbor and the only occupied-frontier deletion has zero weight. Randomizing the deterministic order does not repair this example. This is a finite-graph counterexample to a universal weighted-frontier comparison; it is not a counterexample to the original infinite-lattice RI assertion.\n\nRoot proposed starting with the entire boundary of a finite box and then querying neighbors of occupied vertices. The main author independently reached this repair after the example. All arguments below are shared formation. The seed cost, conditional measurability and terminal completeness must all be paid; merely declaring an exploration adaptive is insufficient.\n\n## 2. Finite-box algorithm and completeness under the actual RI law\n\nLet Lambda=J_N be a finite cubic box and let Bdry be its inner vertex boundary. Use the actual ordinary nearest-neighbor interlacement occupied set O^u on Z^3. First query every vertex of Bdry in a fixed deterministic order, deleting it from the Ising graph exactly when it is occupied. These are the seed queries. Queue any unqueried interior neighbors of occupied seed vertices, with deterministic order and duplicate suppression.\n\nAfter all boundary queries, repeatedly remove the first queued unqueried vertex v. Query its occupation. If occupied, delete it and queue its still-unqueried interior neighbors. If vacant, make no graph change and add no neighbors. Stop when the queue is empty. At most |Lambda| vertices are queried.\n\nEvery nonseed queued vertex has an already queried occupied nearest neighbor. Every occupied component of O^u intersect Lambda meets Bdry: choose a point in that component and an active double-infinite transient trajectory visiting it; following the trajectory until its first exit from Lambda gives an occupied path to the inner boundary. This uses actual RI support, not a generic correlated Bernoulli field.\n\nInduction along any such finite occupied path proves that the algorithm queries every occupied vertex in Lambda. When the queue empties, every unqueried interior vertex is therefore vacant, almost surely under the actual RI law. There is no unseen interior seed. The initial boundary may contain no occupied point, in which case the whole box is vacant and the queue is empty.\n\n## 3. Predictability at random queried sites\n\nBefore each query, the next vertex, the already removed set A, the current finite graph H=Lambda minus A, and the source z=w restricted to H minus {v} are determined by the observed occupation history. Define the local star derivative tau(H,v;z) at the original beta_c. It is nonnegative and depends only on that history and the candidate v.\n\nFor a fixed possible next vertex v, the event that the algorithm has a specified history and selects v uses only previously queried occupation indicators, none of which is v. Its known occupied predecessor is also outside v. Thus the event is measurable with respect to outside-v occupation. Apply the fixed-v conditional lower bound 1/36 on this event, then sum over the finitely many possible v. This validates the conditional estimate at the random selected vertex. No additional trajectory information, clocks, counts, or local times is queried.\n\nWrite Theta_int for the sum of tau over occupied nonseed queries, and F_N for the sum of tau over all nonseed queries, including vacant ones. Then\n\n    E F_N /36 <= E Theta_int <= E F_N.                   (BE1)\n\nThe second inequality is pathwise; the first follows one query at a time and then by a finite sum. There are no weights assigned to unqueried vertices. A history with zero RI probability is handled through its zero unconditioned probability, without defining a conditional ratio.\n\n## 4. Thermal comparison and the seed fee\n\nLet L_beta,U_beta>0 be the provisional B46 finite-star constants satisfying\n\n    L_beta delta_i <= tau_i <= U_beta delta_i\n\nfor the actual graph immediately before each deletion and its adapted source with coefficient at the candidate removed. All couplings retained in H equal the original beta_c.\n\nFor every occupied query, the exact finite-graph full-variance decrement is delta_i plus the nonnegative source-removal cost\n2 w_v sum_{y in H minus {v}} w_y G_H(v,y)+w_v^2.\nConsequently, if L_N denotes the full finite-box variance loss and Q_N the sum of these source-removal costs, then\n\n    L_N = B_seed + B_int + Q_N.\n\nHere B_seed and B_int are sums of delta_i over the corresponding occupied queries. Their thermal sums satisfy the same L_beta,U_beta comparisons. GKS and the exact singleton marginal p_u give\n\n    E Q_N <= 2 p_u V_w,                                (BE2)\n\nwhere V_w is always the original complete-lattice variance of w.\n\nAfter the seed phase, the graph contains J_{N-1}. Therefore the full variance loss during the seed phase is at most\n\n    V_Lambda(w) - V_{J_{N-1}}(w)\n      <= V_w - V_{J_{N-1}}(w) <= E_{N-1}(w).           (BE3)\n\nThe last inequality is ORM14–15. In particular B_seed <= E_{N-1}(w) and Theta_seed <= U_beta E_{N-1}(w). This is already a full-variance bound, so it needs no extra source-removal fee. It is valid whether every boundary point is occupied or only some are.\n\nCombining the finite telescope with (BE2)–(BE3) gives\n\n    E Theta_int/U_beta <= E L_N\n      <= E Theta_int/L_beta + E_{N-1}(w)+2p_u V_w.      (BE4)\n\nUsing a full seed loss instead of B_seed in the upper bound only enlarges it; there is no subtraction of a possibly negative term.\n\n## 5. Transfer to the original infinite-domain static response\n\nLet d_E(O^u;w) be the original static response with the final retained source w1_{E minus O^u}. ORM gives both original and obstacle-domain variance truncation errors in [0,E_N(w)]. Hence the difference between the full infinite loss and L_N lies in [-E_N(w),E_N(w)].\n\nThe full infinite loss exceeds d_E by an endpoint-removal term with expectation at most 2p_u V_w. Together with (BE1)–(BE4), this proves the proposed two-sided certificate\n\n    E F_N/(36 U_beta) - E_N(w) - 2p_u V_w\n        <= E d_E(O^u;w)\n        <= E F_N/L_beta + E_{N-1}(w)+E_N(w)+2p_u V_w. (BE5)\n\nThe upper bound uses d_E no greater than full infinite loss, so no additional endpoint fee is needed there. This derivation does not assert a response monotonicity with respect to the background graph. Each response and each thermal weight lives on its actual currently retained graph.\n\nFor each fixed R, choose a deterministic N(R)>=ceil(R^2)+2 such that\n\n    E_{N(R)-1}(w_R)+E_{N(R)}(w_R)\n        <= ||w_R||_2^2/R.                              (BE6)\n\nSuch integers exist by the fixed-source ORM convergence. Since V_R>=||w_R||_2^2 and p_{alpha/R}<=alpha/(gamma R), all normalized errors in (BE5) then vanish. It follows that positive all-real liminf of the original normalized static response is equivalent to positive all-real liminf of E F_{N(R)}/V_R. No rate or polynomial upper bound for N(R) follows. There is no reason for F_N to be monotone in N, and no such claim is needed.\n\nOne may take the least eligible integer N subject to (BE6). For each fixed N, the Gaussian weighted expressions in E_N and ||w_R||_2^2 are continuous in R on compact intervals by uniform summable domination; hence this choice can be made Borel. No mesh subsequence is introduced.\n\n## 6. Exact finite decision-tree probabilities\n\nEach possible nonseed query node has a set A of previously observed occupied vertices, a disjoint set B of previously observed vacant vertices, and a deterministic next vertex v not in A union B. Reaching the node is exactly this compatible finite partial-occupation event: the algorithm depends only on the recorded answers. Its probability is\n\n    rho(A,B)=sum_{T subset A} (-1)^|T| exp[-u cap_g(B union T)].\n\nThe joint probability that the node is reached and v is occupied is\n\n    pi(A,B;v)=sum_{T subset A} (-1)^|T|\n       {exp[-u cap_g(B union T)]\n        -exp[-u cap_g(B union T union {v})]}.\n\nFor every nonseed node, A contains a neighbor of v, so pi>=rho/36. Both probabilities are nonnegative as whole probabilities; no individual signed summand can be dropped to obtain a lower bound.\n\nThe exact quantities E F_N and E Theta_int are the finite sums over the compatible nonseed decision-tree nodes of rho*tau and pi*tau respectively. Each tau is a finite Ising covariance on Lambda minus A with the actual adapted source. Thus this version is completely finite at fixed N,R,beta_c and fixed Green/capacity inputs. An optional alternative on the full original graph with finite removed sets is possible but not needed for this finite certificate.\n\n## 7. What has and has not improved\n\nThis boundary exploration repairs the finite path blind spot and charges every nonseed deletion to a valid occupied-frontier history. The only omitted seed thermal mass has the explicit ORM fee. The fixed-local probability factor has been paid; the criterion is also necessary up to fixed constants and vanishing errors when (BE6) holds.\n\nIt still does not prove E F_{N(R)}/V_R has a positive liminf. The Ising thermal weights on the evolving graph remain the central unpaid quantity. Neither the enumeration repair nor the finite decision-tree formula supplies that lower bound. The original non-Gaussian conformal scaling-limit problem remains open. No B46 frozen file, B45 file, another unit, shared file, or remote object is modified by this formation note.\n"
+  },
+  "root_supplementary_messages": [
+    {
+      "id": "root-supermartingale-check",
+      "raw": "Root核过该supermartingale，成立且有实质价值。写c=1/36,q=1−e^-λ：E[e^{cqa−λXa}|H]=e^{cqa}(1−p(1−e^-λa))≤exp(cqa−c(1−e^-λa))≤1，a≤1来自hypotheticalδ_i≤V_current≤VΛ，Y≤1来自真正occupied telescope。有限query padding0解决stopping无需可选无限停。取λlog2得mgf≤2；对f=F_N/V_R且VΛ≤V_R，P(f≥s)≤2e^{-s/(72U)}，E f²≤4(72U)²。因此若m=Ef>0，P(f≥m/2)≥m²/[16(72U)²]；positive allreal liminf期望⇔有固定ε,p>0满足eventprob≥p eventually。请把这个解析新结果与BFS/finitepathcounter一起整理完整下一批candidate/sourcefreeze，明确它消除rare-spike而未支付固定正eventprob。我完成45publish/46review接收后立刻为此安排独审。",
+      "sender": "/root",
+      "recipient": "/root/critical_profile_quantitative",
+      "classification": "author-side coformation; zero independent vote",
+      "timing": "Personally received and read during this B47 formation; no exact arrival clock is reconstructed. The content is reproduced once here."
+    },
+    {
+      "id": "root-spectral-and-martingale-check",
+      "raw": "请并入此自然批次，root核查思路成立：critical G(x)→0可直接用域Markov与任意固定J_L内plus-bound |E(σ0|outside)|≤m_L^+(0)，再L↑∞，无需额外clustering theorem；μ({0})=lim盒平均G=0由归一化Dirichlet核|·|≤1 dominated convergence。Gaussian正Fourier及外δ exponentiallysmall，使sup_v|F(v)|/√V≤√μ(Bδ)+CδR³e^-cδR²/√V，V≥||w||²~R³；全real成立。请将Bochner/Herglotz命名为标准谱表示接口并给够推导，不冒称已读外部全文。δ≤F_H²的GHS条件方差接口须完整有限证明/准确来源继承，传ℓ1再GKS；不要只援未读标签。Martingale以padding0有限项，a_i=τ/V≤U h_R，EM²≤maxa EΣp_i a_i≤Uh_R·U=U²h_R，正确。B46完整review已写34k274LF独审PASS0R1但handoff尚待交付；完成后请暂读票+handoff并单独作者接受回执，保护当前B47草稿checkpoint。",
+      "sender": "/root",
+      "recipient": "/root/critical_profile_quantitative",
+      "classification": "author-side coformation; zero independent vote",
+      "timing": "Personally received and read during this B47 formation; no exact arrival clock is reconstructed. The content is reproduced once here."
+    },
+    {
+      "id": "root-one-sided-exponential-check",
+      "raw": "Do not delay B46 author review acceptance for further B47 work: root needs it to adopt two status LF and release docs so commits stay moving. Root receipt batch46-root-review-reception.json 4424B59 LF SHA dadb8482093a1f9e3572ddebf57f26520006a3231b2b18952e53e566cc2b374d personally fullread02:28:35. B47 one-sided exp bound checks: normalize increments by U h_R V, use λ=log2,c=1/36; exponent F/(72Uh_RV)−log2 Θ/(Uh_RV), event gives Markov exp(−log2 ε/(Uh_R)). All valid finitequery padding, h_R>0. This is shared formation not vote.",
+      "sender": "/root",
+      "recipient": "/root/critical_profile_quantitative",
+      "classification": "author-side coformation; zero independent vote",
+      "timing": "Personally received and read during this B47 formation; no exact arrival clock is reconstructed. The content is reproduced once here."
+    },
+    {
+      "id": "root-DSS-primary-suggestion",
+      "raw": "Root primary actual read now: Ding–Song–Sun arXiv2107.09243v3 https://arxiv.org/pdf/2107.09243 tool turn286view0 full displayed L0–406 @02:29–30, especially finite setup38–64, Theorem1.1 112–114, Cor1.3 123–124 (arbitrary-field truncated pair covariance≤zero-field), Remark1.4 129–136 explicitly GHS nonnegative-field monotonicity. Scope bounded interfaces, not whole paper/proof. For BE single-vertex variance you can keep named GHS derivation accurately and add this directly read primary support; root coformation0review. It also supplies Var_h(U)≤Var_0(U) via termwise nonnegative z weighted Cor1.3, no need stronger arbitrary-field use in BFS. Please personally retrieve bounded operative primary if adopted, not inherit my read.",
+      "sender": "/root",
+      "recipient": "/root/critical_profile_quantitative",
+      "classification": "author-side coformation; zero independent vote",
+      "timing": "Personally received and read during this B47 formation; no exact arrival clock is reconstructed. The content is reproduced once here."
+    }
+  ],
+  "named_external_primary_interfaces": [
+    {
+      "authors": "Jian Ding, Jian Song, Rongfeng Sun",
+      "title": "A new correlation inequality for Ising models with external fields",
+      "version": "arXiv:2107.09243v3, 28 March 2022",
+      "url": "https://arxiv.org/pdf/2107.09243",
+      "retrieval_ref": "turn297view0",
+      "total_pdf_pages": 13,
+      "total_extracted_lines": 1215,
+      "personal_actual_returned_and_read_range": "continuous L0-406",
+      "personal_read_completed_confirmation_utc": "2026-10-13 02:32:30 UTC",
+      "operative_ranges": [
+        "L38-64 finite ferromagnetic model",
+        "L112-114 Theorem 1.1",
+        "L123-124 Corollary 1.3",
+        "L129-136 Remark 1.4"
+      ],
+      "use": "Termwise nonnegative-source summation of truncated pair covariance bound gives Var_h(U) <= Var_0(U). GHS nonnegative-field direction also stated in Remark 1.4. Main gives complete total-variance reduction.",
+      "not_claimed": "No full-paper read, no full proof read, no new reconstruction of their theorem. Root primary reading is not inherited."
+    },
+    {
+      "author": "Alain-Sol Sznitman",
+      "title": "Vacant set of random interlacements and percolation",
+      "journal": "Annals of Mathematics 171 (2010), 2039-2087",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n3-p13-p.pdf",
+      "personal_read_batch": "Previous B46 formation, same author identity; scope recorded in the unchanged B46 source",
+      "personal_actual_returned_ranges": [
+        "L0-432 (turn272view0)",
+        "L446-612 (turn274view0)",
+        "L645-865 (turn274view1)",
+        "L1165-1291 (turn274view2)"
+      ],
+      "operative_interfaces": [
+        "Green/capacity (1.5)-(1.8)",
+        "First-entrance section (1.14)-(1.15)",
+        "Q_K law (1.23)-(1.25)",
+        "Poisson representation (1.42)",
+        "Proposition 1.3 (1.45)-(1.49)"
+      ],
+      "use": "Ordinary RI hit-a canonical path/Poisson decomposition and jump-chain normalization; main Appendix B reconstructs fixed-prefix argument and BFS uses actual transient trajectory support.",
+      "not_claimed": "Not the whole theorem proof or whole paper. No new primary Sznitman retrieval in this B47 phase, and no inherited root/child/reviewer reading."
+    }
+  ],
+  "internal_prior_interfaces": [
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md",
+      "bytes": 22312,
+      "lf": 255,
+      "git_blob": "70a39d1e8d71c65b0d6f69ce7b51ae5dd2b0264c",
+      "sha256": "a8404386f5d1f804ff9109b7127d15e8171f5320bf6a4f4ee0e3e59228bd5137",
+      "use": "Adopted ORM14-15 uniform induced-domain truncation, plus-magnetization critical zero limit; actual complete reading in prior formation and operative formula checked in B46. No new whole read is claimed here."
+    },
+    {
+      "path": "post45-star-thermal-ri-positive-budget-candidate.md",
+      "bytes": 23082,
+      "lf": 446,
+      "git_blob": "4d6f1623094dbc7d6746e35e09b8671b8929ab4c",
+      "sha256": "9440e87b53e36f6f889709daa421c5930c5d6203b99686100b7148d110da8314",
+      "use": "Original B46 finite star, two-copy/current lifting and fixed-prefix proof; personally fully read 446 LF at 02:10:10 UTC. Author received complete final independent review at 02:28:39 UTC and handoff at 02:29:06 UTC; accepted in separate receipt. Main Appendix A/B reconstruct finite interfaces; prior full proof remains available."
+    },
+    {
+      "path": "post45-star-thermal-ri-source-record.json",
+      "bytes": 53688,
+      "lf": 190,
+      "git_blob": "3a840ec3f38c546e6b5aff632edd0118c92783b6",
+      "sha256": "0f79efd27afed5c16aaf62a1531869c0d9404c8ef840cad34078a282e0af8955",
+      "use": "Original B46 source serialized contents personally fully read at 02:11:37 UTC (0-14000,14000-28000,28000-41179 Unicode characters). Its three raw formation bodies are NOT duplicated in this B47 source; their unchanged complete original record remains authoritative."
+    },
+    {
+      "path": "batch46-author-review-acceptance.json",
+      "bytes": 4084,
+      "lf": 72,
+      "git_blob": "836e15e06a44bc99c26017ce9c719d996e83a6f0",
+      "sha256": "119a2f5836891d5a6f540e2facb3e2ea3f71d51ebc00b7daa5f5b9a397745eea",
+      "use": "Author reception of scoped PASS with 0 mathematical R1; full self-read completed 02:31:50 UTC. B46 vote is not a B47 vote."
+    }
+  ],
+  "standard_named_math_interfaces": [
+    "Finite GKS ferromagnetic correlation inequalities and plus/minus boundary monotonicity",
+    "Finite nonnegative-field GHS third truncated correlation inequality",
+    "Lattice DLR/domain Markov property",
+    "Herglotz/Bochner representation for positive-definite translation-invariant lattice covariance",
+    "Gaussian Poisson summation and dominated convergence",
+    "Finite martingale orthogonality and exponential supermartingale iteration",
+    "Paley-Zygmund inequality"
+  ],
+  "standard_interface_honesty": "These standard interfaces are named with their uses and intermediate derivations; this author does not invent full-paper reads for them. Original critical zero magnetization is the adopted named theorem input already used by ORM, not reproved here.",
+  "claim_map": {
+    "BE1": "Finite path counterexample applies to universal finite-graph weighted-order claims, not a counterexample to actual full-lattice RI positivity.",
+    "BE3-10": "Actual RI boundary exploration, finite histories, true updated graphs, seed/source/domain costs, all-real Borel box choice.",
+    "BE11": "Uniform exponential tails, bounded second moments, positive-mean/fixed-probability equivalence; positive event is not paid.",
+    "BE12-15": "Conditional variance upper; original critical spectral atom-free argument; complete Gaussian single-query diffusion; vanishing actual sampling martingale and one-sided concentration.",
+    "BE16-17": "Exact finite capacity history sums and valid local compensation, without background-response monotonicity.",
+    "Appendix A/B": "Reconstructed finite prior interfaces; no infinite current nonconnection law or 2 beta_c uniqueness is assumed."
+  },
+  "open_targets": [
+    "Fixed positive probability that F_N(R) >= epsilon V_R",
+    "Original V_R-scale positive response",
+    "Intrinsic non-Gaussian critical conformal limit",
+    "Unique powers/amplitudes",
+    "Full OS and SCT"
+  ],
+  "review_status": "No B47 independent review has been supplied at source assembly. Root and writer are formation contributors, zero votes.",
+  "raw_integrity_policy": "Exactly one raw root boundary body and each supplementary root message once. Prior B46 raw bodies are referenced in their unchanged original source, not copied again. Source full self-read will be reported after serialization.",
+  "write_boundary": "New scratch main/mirror/source/freeze only. No B45/B46 immutable artifact, repo main/NAV, other unit, AGENTS2 or remote modified.",
+  "v2_author_wording_amendment": {
+    "reason": "Root author-side wording request arrived immediately after v1 freeze. Frozen v1 retained unchanged; only three goal-scope phrases revised in new v2 main. This is coformation wording clarification, not independent mathematical R1.",
+    "supersedes_for_review": [
+      {
+        "path": "post46-boundary-bfs-critical-thermal-candidate.md",
+        "bytes": 24541,
+        "lf": 470,
+        "git_blob": "0d1d533aac704c48ba28b947b4295661dd146645",
+        "sha256": "6274b3ddc4c15671f4909e832ebf3f09b0b42a9afb6d0f0550665b2c4292debe"
+      },
+      {
+        "path": "post46-boundary-bfs-critical-thermal-source-record.json",
+        "bytes": 23511,
+        "lf": 171,
+        "git_blob": "4b797e2355603e42e4fe3e5828fa148eea888ac9",
+        "sha256": "6681b9e00c1af7dd6f407a7c8283ebd254a5a71d0151301d872e7f0bd978eee3"
+      },
+      {
+        "path": "post46-boundary-bfs-critical-thermal-author-freeze.json",
+        "bytes": 4779,
+        "lf": 71,
+        "git_blob": "d6ebfd6c228225d671ec09e220faf58621660f5b",
+        "sha256": "2bf3e0db0bf2fba19f706d28a2ac734d6c728cde1777fc56c3be06ae64cbce58"
+      }
+    ],
+    "exact_replacements": [
+      {
+        "line": 9,
+        "old": "原目标仍是",
+        "new": "本路线当前的 RI 宏观响应目标是"
+      },
+      {
+        "line": 270,
+        "old": "结合 BE14，原目标等价于",
+        "new": "结合 BE14，该响应目标等价于"
+      },
+      {
+        "line": 437,
+        "old": "原目标现在等价于",
+        "new": "本路线的 RI 宏观响应目标现在等价于"
+      }
+    ],
+    "mathematics_changed": false,
+    "root_peer_report_excluded": "Parent separately mentioned a peer report after this formation. No such report or proof was read by this writer, imported into v2, or used as a premise.",
+    "raw_bodies": "All root raw formation content unchanged from v1, once within this final source; v1 is a retained superseded archive."
+  }
+}

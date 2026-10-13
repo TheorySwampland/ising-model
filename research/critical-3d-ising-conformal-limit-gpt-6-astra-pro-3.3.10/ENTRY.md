@@ -917,3 +917,11 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 本地执行器随后返回 `409 environment_offline`；GitHub 插件正常。通过故障前实际完整输出恢复了第48批[冻结候选正文](work/stopped-bfs-geometric-transfer-candidate-frozen.md)、[原来源](input/batch48-author-source-frozen.json)和[作者冻结](input/batch48-author-freeze.json)，三件 Git blob 均与故障前身份完全相同。它们保持原来的 provisional/pending 文本；这次保存是恢复检查点，**不表示第48批正式采用**。[新的 root 接收记录](input/batch48-root-recovery-reception.json)与[当前状态](output/recovery-2026-10-13.json)分别说明新实际阅读、旧文件不可访问及待完成事项，不伪造旧原件。
 
 第47批作者接收仍待完成，其冻结原件正在精确恢复；第48批独立审查已开始。统一正概率的宏观热预算仍未证明，原三维非高斯共形全标度极限仍 **OPEN**。本次只保存本 unit 可验证的原件和状态，不改其他 unit。
+
+## 54. 第四十七批：边界 BFS、统一指数尾与临界单点扩散性
+
+[完整 BE 主稿](work/boundary-bfs-critical-thermal.md)利用真实 RI 分量通向盒边界的性质，使内部 BFS 查询均有合法 occupied anchor；每个热导数属于实际更新图。统一域误差与种子/源费用给原响应和 proposal 均值的双边界，统一指数尾再把正均值等价为固定正概率事件。原临界零磁化和正 Gaussian Fourier 表达式还给 \(h_R=\sup_v(G_Ew_R)(v)^2/V_R\to0\)，从而适应占据抽样误差在 \(L^2\) 中一致消失，无需 \(\eta,\nu\) 或域收敛速率。
+
+本批保留完整冻结正文及来源；当前采用在[报告](output/batch-47.md)、[新独审](msg/batch47-boundary-bfs-critical-thermal-recovery-review.md)、[作者接受](input/batch47-author-review-acceptance.json)、[非嵌套来源索引](input/batch47-source.json)和[范围记录](msg/review-batch47-scope.md)中单独列明。旧不可访问票不由摘要重造，也不与新票叠计。恢复检查点见[真实回执](output/publication-recovery-2026-10-13.json)。
+
+**尚未证明**存在固定 \(\varepsilon,p>0\)，使全部充分大实数 \(R\) 有 \(P(F_{N(R)}\ge\varepsilon V_R)\ge p\)。原三维非高斯共形全标度极限继续 **OPEN**。

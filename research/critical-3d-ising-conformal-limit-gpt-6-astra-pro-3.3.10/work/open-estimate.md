@@ -5547,3 +5547,39 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
     +(1+\varepsilon+2p_u)E_N(w).
 \]
 此前提若成立就支付 \(E d/V_w\ge\varepsilon\)。本批没有证明其在每个充分大实数 \(R\) 上以同一 \(\varepsilon>0\) 成立，也没有宣称原始非高斯共形目标已解决。采用范围为一张全稿独立 PASS、0 数学 R1；形成与纯文档不计独审票。
+
+## 53. 第四十七批：真实 RI 边界探索与单点热权重趋零
+
+### 53.1 无遗漏的探索与双边预算
+
+[BE 主稿](boundary-bfs-critical-thermal.md)先查询盒 \(J_N\) 的内边界，再从已占据点按确定 FIFO 规则查询未查邻点。每个 RI 占据点都有沿其双无限轨迹通向边界的盒内占据路径，故队列结束后没有隐藏占据点。每个非种子查询前已有 occupied anchor，历史只观察目标点外的 occupation，条件占据概率至少 \(1/36\)。
+
+记 \(F_N=\sum_{\rm nonseed}\tau_i\)、\(\Theta_N=\sum_{\rm nonseed}X_i\tau_i\)，权重与源均使用真实查询前图。有限条件期望给 \(EF_N/36\le E\Theta_N\le EF_N\)。全方差删除望远镜、种子 full-loss 控制及 ORM 域误差给
+\[
+ \frac{EF_N}{36U_\beta}-E_N(w)-2p_uV_w
+ \le E d_E(O^u;w)
+ \le\frac{EF_N}{L_\beta}+E_{N-1}(w)+E_N(w)+2p_uV_w.
+\]
+种子边界账单控制的是 full loss，不再重复添加源费用。取最小有限 \(N(R)\ge\lceil R^2\rceil+2\)，使 \(E_{N-1}(w_R)+E_N(w_R)\le\|w_R\|_2^2/R\)，得到全实数 Borel 选择；不要求其增长率或预算随盒子单调。
+
+### 53.2 一致可积、谱扩散性与仍未付事件
+
+对所有有限盒、满足 \(V_{J_N}(w)>0\) 的非负源和 RI 水平，有限指数超鞅给
+\[
+ E\exp\!\left[\frac{F_N}{72U_\beta V_{J_N}(w)}\right]\le2.
+\]
+因此归一化预算不能靠罕见任意大峰支撑正均值。设 \(f_R=F_{N(R)}/V_R\)，原响应的正全实数 liminf 等价于存在固定 \(\varepsilon,p>0\) 使 \(P(f_R\ge\varepsilon)\ge p\) 对所有充分大实数成立。
+
+单点条件方差和有限非负场 GHS（亦可用 DSS 协方差上界）给
+\(\delta_{H,v}(z)\le(\sum_xz_xG_H(x,v))^2\)。临界零磁化经 DLR 给 \(G_E(0,x)\to0\)，从而协方差谱测度在原点无原子。完整 Gaussian 的 Fourier 和非负；谱局部化及 \(V_R\ge\|w_R\|_2^2\asymp R^3\) 因而证明
+\[
+ h_R=\frac{\sup_v(G_Ew_R)(v)^2}{V_R}\longrightarrow0
+\]
+对全部实数 \(R\) 成立，无需谱密度或幂指数。所有实际历史下 \(\tau_i/V_R\le U_\beta h_R\)。若 \(M_N=\sum_i(X_i-p_i)\tau_i/V_R\)，有限鞅差正交性给 \(EM_N^2\le U_\beta^2h_R\to0\)，且
+\[
+ P\!\left(\frac{\Theta_N}{V_R}<\frac{F_N}{72\log2\,V_R}-a\right)
+ \le e^{-(\log2)a/(U_\beta h_R)},\qquad a>0.
+\]
+这些估计消除抽样误差，**没有产生固定正概率的宏观预算**。精确有限 cylinder 公式仍须完整保留 signed inclusion-exclusion；诱导路径反例仍禁止用无权 frontier 频率或 pristine 图响应替代实际热预算。
+
+冻结正文、原来源与冻结记录保持不变。当前有界采用及完整新票/真实作者接收见[报告](../output/batch-47.md)、[独审](../msg/batch47-boundary-bfs-critical-thermal-recovery-review.md)、[来源](../input/batch47-source.json)和[范围](../msg/review-batch47-scope.md)。原场的非高斯性、唯一纯幂标度、全 Schwartz 联合矩、OS/clustering 和完整 Möbius/SCT 仍 OPEN。

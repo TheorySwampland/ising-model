@@ -4,7 +4,21 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十六批
+## 当前接续：第四十七批
+
+[BE 边界探索与临界热预算](work/boundary-bfs-critical-thermal.md)保留原三维临界 Ising、完整 Gaussian、原方差以及全部实数尺度。真实 RI 的每个盒内占据分量都接触盒边界，因此先查边界、再沿已占据点进行 BFS，可以使每个内部 proposal 都有合法的已占据邻点。热权重始终在实际更新图上计算。
+
+种子、源端点和域误差全部计入后，原宏观响应与 BFS 归一化 proposal 的正均值等价。有限指数超鞅进一步给统一指数尾界，所以它也等价于一个固定正概率事件。另由临界零磁化、谱原点无原子及 Gaussian Fourier 局部化，证明
+\[
+ h_R=\frac{\sup_v(G_Ew_R)(v)^2}{V_R}\longrightarrow0,
+\]
+不假设临界幂指数。真实占据抽样误差因此在 \(L^2\) 中一致趋零。
+
+**仍缺少统一正概率的宏观 proposal 事件。** 本批排除了顺序失明、罕见大峰和单点抽样跳跃这几项障碍，没有证明这个正概率，也没有完成原非高斯共形场目标。
+
+冻结主文470行、原来源及作者冻结均原样发布；文中的候选状态属于历史形成记录。当前采用以[报告](output/batch-47.md)、[新的完整独审](msg/batch47-boundary-bfs-critical-thermal-recovery-review.md)、[新作者接收](input/batch47-author-review-acceptance.json)、[来源索引](input/batch47-source.json)及[采用范围](msg/review-batch47-scope.md)为准。新票替代执行环境离线后不可访问的旧票，不叠加独审票。第48批原件已另作待采用恢复检查点。
+
+## 第四十六批（历史接续）
 
 [TP 局部热导数与真实 RI 正预算](work/star-thermal-ri-positive-budget.md)对原三维临界最近邻 Ising 的实际逐点删除，证明
 \[
