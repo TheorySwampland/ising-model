@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P88 report](output/continuation-p88-native-row-energy-and-capacity-2026-10-13.md), [P88 adoption note](work/p88-native-row-energy-adoption.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P89 report](output/continuation-p89-positive-current-thermal-transport-2026-10-13.md), [P89 adoption note](work/p89-positive-current-thermal-adoption.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P89: complete positive-current thermal transport
+
+[PCT-v1](work/positive-current-component-thermal-window.md) controls the full marked sourced-plus-vacuum positive component and all its internal integer counts. Local signed perturbations have the source-uniform window delta chi_r ->0; homogeneous cooling has a compact-source C(h chi_N)^(1/3) comparison and the stated all-real full-Gaussian limit. Exact source variance and squared exterior vacuum partition remain present.
+
+One complete independent PCT review and actual author/root reception are preserved. The [external B41 MC review](work/review-p89-peer336-mixed-cavity-response.md) is complete, but original-author reception is PENDING and it is not adopted. A failed O2 checkpoint adds no theorem. Absolute TV, relative rare mass and physical cut response remain separate. All O1-O5 remain OPEN; see the [formation record](output/continuation-p89-positive-current-thermal-transport-2026-10-13.json).
 
 ## P88: native row energy and capacity quantiles
 
