@@ -1,8 +1,16 @@
 # Ising 3.3.7 — research status
 
-Current scientific batch: **044**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
+Current scientific batch: **045**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
 
-[Batch 044 report](output/batch-044.md) · [Complete proof](work/double-current-fk-partition-small-classes.md) · [Sole complete new review](work/review-double-current-fk-partition-small-classes.md) · [Formation and actual author acceptance](msg/double-current-fk-partition-small-classes.md)
+[Batch 045 report](output/batch-045.md) · [Complete proof](work/vacuum-cost-retained-response-cycle-calibration.md) · [Sole complete new review](work/review-vacuum-cost-retained-response-cycle-calibration.md) · [Formation and actual author acceptance](msg/vacuum-cost-retained-response-cycle-calibration.md)
+
+Batch 045 starts with a fixed-coupling degree-two cycle calibration. On a length-m path plus an endpoint chord, r=tanhJ, g=r^m and t=tanhh, the true vacuum-label mass tg/(1+tg) is followed by a fresh lower FK sample. Repair mean and retained response equal tg(1-g)/(2(1+tg)), while full compensation is t(1-g²)/(2(1+tg)). The full variance is (1+g)(1+t)/(2(1+tg)). Exact optimization covers both allowed coefficient families and every bounded selector: normalized repair and all joint witnesses vanish as m grows, while full compensation and optimized budgets retain the positive limit t/(1+t).
+
+For the original physical deletion law, the complete q-component prior, every vacuum label, isolated parity vertices and the original plane variance are preserved. VC50's true-law modulus, RE49's rooted exponential theorem and FRC's ordered deletion coupling give B_{T²}/(2z_wz_l)>=max{0,Omega^-1(W)-Epi U_C/z_l}, with Omega(a)=4a log(2sqrt2/a). The zero case, inverse domain and sign only after full averaging are paid. A witness exceeding the compensation budget remains unproved.
+
+A sole complete new noncontributor review passed all VCC1–29 and unnumbered proofs, followed by actual both-author acceptance without revision. The cycle is not an original-lattice/FCS counterexample, and the conditional comparison is not a positive original fourth-defect floor. Pure-power input, full-real-mesh field and Schwartz-moment convergence, non-Gaussianity, full OS/clustering and finite-image Möbius/SCT covariance remain open. Peer VC/RE and own FRC/CTS/FCS methods retain their source credit.
+
+See [source/custody](input/source-045.json), [manifest](output/manifest-045.json), and [actual batch044 publication receipt](msg/publication-044.md). The published044 history below is preserved verbatim.
 
 Batch 044 starts with exact finite-graph comparisons for two independent vacuum-current supports and the same-coupling free FK law. Every deterministic partition has P_D(Pi refines pi)=R_pi² >= exp(-s_pi)R_pi=P_F(Pi refines pi), with all spin/current normalizers retained. Principal downsets alone do not prove full partition order. The explicit three-vertex upper-set check is a special case of the stronger cactus result.
 

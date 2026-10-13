@@ -1,0 +1,252 @@
+{
+  "batch": "045",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete cycle calibration and conditional original-deletion interface; sole new full scoped PASS and actual both-author acceptance; publication pending.",
+  "science": {
+    "cycle": "Path of m>=2 edges with fixed finite J>0 and one endpoint chord fixed h>0, zero/free; r=tanhJ,g=r^m,t=tanhh; same J=h allowed, degree two. Endpoint source weights1/2, total diagonal1/2 and offdiagonal mass1/2.",
+    "true_law": "Vacuum chord-label probability tg/(1+tg), empty1/(1+tg), followed by a fresh independent baseline FK sample. Physical spin partition ratio cosh(h)(1+tg), retained FK density (1+tI)/(1+tg).",
+    "exact": "P=R_ret=tg(1-g)/(2(1+tg)); V=(1+g)(1+t)/(2(1+tg)); c_full=t(1-g²)/(2(1+tg)); c_full-R_ret=t(1-g)/(2(1+tg))>0.",
+    "budgets": "The only two allowed label families yield A_empty=c_full,B_empty=t/2 and A_full=B_full=U=(1-g)/2. Thus A*=c_full,B*=min(t/2,U). An all-open endpoint repair is the same full-path event and creates no better family.",
+    "selectors": "For every selector0<=chi<=1 the normalized joint witness is at most2tg(1-g)(1+tg)/((1+g)²(1+t)²), attained atchi=1. Total square includes diagonal.",
+    "limit": "As m grows with fixed couplings, P/V=R_ret/V and every bounded-selector witness vanish; c_full/V=A*/V=B*/V->t/(1+t)>0 and U/V=Q/V->1/(1+t)>0.",
+    "excluded_inference": "Uniformly on this finite class a positive full compensation budget does not force a positive true vacuum-cost witness. No vanishing modulus can bound full compensation by true cost alone. This does not refute the VC50 retained/joint-witness modulus.",
+    "original_interface": "Actual FCS prior pi_w(C)=W_C² B(E_C)/z_w, complete original-edge deletion list, removed vertices retained as isolated parity vertices, true vacuum labels then fresh deleted-graph FK, original fixed plane variance V=z_l. Full label mixture supplies ordered enlargement0<=G<=S_up-S_low.",
+    "rooted_budget": "RE49 gives E[(S_full/V)exp(sS_full/V)]<=(1-2s)^(-3/2),0<s<1/2. Full mean exactly1 pays second moment<=3 before restriction.",
+    "modulus": "For gamma=E[(G/V)chi], W=E[chi((G/V)²+(S_low/V)(G/V))], W<=Omega(gamma)<=Omega(Epi Pdel/V), Omega(a)=4a log(2sqrt2/a),Omega(0)=0,0<=a<=1. W<=3<Omega(1) pays inverse.",
+    "signed_bound": "B_T²/(2z_wz_l)>=max{0,Omega^-1(W)-Epi U_C/z_l}; max only after full original signed average. Positive consequence still needs inverse witness greater than compensation budget.",
+    "unpaid": [
+      "A positive original signed fourth-defect floor",
+      "Physical FCS cycle-family counterexample",
+      "Pure-power two-point input and fixed full-real-mesh field uniqueness",
+      "Non-Gaussian full OS and finite-image Möbius/SCT target"
+    ]
+  },
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "peer032"
+    ],
+    "sole_new_noncontributor": "audit033",
+    "nonblind": "Earlier own FRC review role disclosed; no VCC formation contribution; earlier source votes not extended.",
+    "scope": "All eight sections,VCC1–29,every unnumbered proof and submitted103LF.",
+    "verdict": "Full scoped PASS, zero mandatory mathematics/source/scope corrections, no revision round.",
+    "reviewer_final_whole_read_meta_clock": "2026-10-13 04:01:50 UTC",
+    "peer_acceptance": "Actually whole review1–75/76–146 and main/pre/review identities; separateclock04:06:16UTC; unreserved ACCEPT, zero new votes.",
+    "root_acceptance": {
+      "decision": "ACCEPT complete scoped PASS, zero required correction, zero additional independent votes",
+      "main": "1b9945a1d863c84eed3f474af254271eff4b7caa",
+      "pre": "6f0e7ae857c7b333bd16f124884bf3e561a578a2",
+      "review": "0292e32f116a07c96f22459a55ec48b5813c6d63",
+      "actual_review_ranges": [
+        "1-75",
+        "76-146"
+      ],
+      "clock": {
+        "current_time": "2026-10-13 04:09:20 UTC"
+      }
+    },
+    "pre103": {
+      "bytes": 13771,
+      "lf": 103,
+      "git_blob": "6f0e7ae857c7b333bd16f124884bf3e561a578a2",
+      "sha256": "9e63f784eec8c08f2a2e394ed476bfeea2186ff43820cc6ca02109ef8272b65e"
+    },
+    "append": "Only104–115 after both real decisions; original103 exact; main/review frozen.",
+    "author_append_clock": "2026-10-13 04:10:18 UTC",
+    "reviewer_append_clock": "2026-10-13 04:11:01 UTC",
+    "root_append_clock": {
+      "current_time": "2026-10-13 04:11:15 UTC"
+    },
+    "independent_vote_count": 1
+  },
+  "formation_reads": {
+    "peer_main": "Whole1–170/171–318 and metadata then03:49:37UTC.",
+    "peer_pre": "Whole1–75/76–103 and dual metadata then03:52:06UTC.",
+    "root_main_pre": "Wholemain1–170/171–318 andpre103, dual metadata then03:53:13UTC; no author amendment requested, zero independent votes."
+  },
+  "peer_sources": {
+    "pin": "24b1dfb849f18061dc42b27f3585a0a11f5701a4",
+    "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+    "VC50_main": {
+      "path": "work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md",
+      "bytes": 28983,
+      "lf": 692,
+      "git_blob": "f53f3ffae451ff5fdffe167eea6653e17c5e902a",
+      "sha256": "515745923182257dfda08e7d439b6762d90b631ee8ef6b51db39ca9e902f1d5a"
+    },
+    "VC50_review": {
+      "path": "msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md",
+      "bytes": 27841,
+      "lf": 506,
+      "git_blob": "597aabdd593228ba599c5b431c83f7cb193fae92",
+      "sha256": "fdc91ba4709a58347e6a73ffe1b7ef3e5508289b7be92ed3ca825c0ee154e603"
+    },
+    "VC50_formation": {
+      "path": "msg/formation-true-vacuum-cost-transfer-and-response-calibration-batch-50.md",
+      "bytes": 18937,
+      "lf": 337,
+      "git_blob": "857fe783383c84c4a25824cc97f65a028d69b158",
+      "sha256": "a2ac5b88871e9ae910aafeacde30032b74da4358b7bec7ed351b61bf7018f6f1",
+      "original257": {
+        "bytes": 14846,
+        "git_blob": "38fad42966a65e01d6aa5d816a499313c1dcb693",
+        "sha256": "3ca46b50907ee4ce7337344a133f4eb8c951cffaca935ca9c9575082bbf3f9dd"
+      }
+    },
+    "RE49": {
+      "path": "work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md",
+      "bytes": 22342,
+      "lf": 550,
+      "git_blob": "5b429814b9b1b3a734d6567e16b2d5bff04f4275",
+      "sha256": "32a40ef1acf1fcba4058fba8c70e733d6c500037a6a3fabeea60d469ea70a64c"
+    },
+    "roles": "VC50 supplies actual vacuum-law transfer and cost-tilted Jensen; RE1–9 supplies rooted exponential moment. Cycle calibration and same-law FCS application do not reassign those methods' priority.",
+    "peer_actual": "WholeVCmain692/review506/formation337; REonly1–190 including completeRE1–9 and fixed-source passage; identities including formation257 then separateclock03:39:29UTC.",
+    "root_actual": "WholeVCmain1–350/351–692; VCreviewonly1–265/266–323; formationonly259–337 actual reception appendix; REonly1–190. Allfour full identities and formation257 byte identity, then separateclock03:48:56UTC. No wholeVCreview/formationprefix/RErest claim.",
+    "reviewer_actual": "WholeVCmain1–240/241–480/481–692, review1–255/256–506,formation1–337; REonly1–190. Reported main/source/own identity read checkpoint03:57:25UTC. Did not recompute remoteformation257 prefix.",
+    "nonpremise": "BJR primary giant-component theorem and VC50 separate inhomogeneous/strong-ghost calibration are not VCC premises; no new full BJR/GR42/VB44 source read or historical actor-read certification."
+  },
+  "own_sources": [
+    {
+      "path": "work/finite-rung-compensation.md",
+      "bytes": 32707,
+      "lf": 396,
+      "git_blob": "70c63617a5fac6b1a2dfa1668bb048a7a940129c",
+      "sha256": "7940e493e17215b7c05cbd0cf272adc0ab91c96ccf4e60b2a409e3de733468c7",
+      "role": "Actual original physical graph, parity-repair coupling, complete deletion mixture and signed comparison.",
+      "peer_fresh": "1–90/239–365; prior contributor whole-read source record reused.",
+      "reviewer_fresh": "1–90/239–396; reuses own earlier complete independent FRC assessment, not a new whole396 read."
+    },
+    {
+      "path": "work/coefficient-tail-saturation-obstruction.md",
+      "bytes": 36014,
+      "lf": 430,
+      "git_blob": "c91d469a26a8625f1fa8b7d0d9b39873388abb5f",
+      "sha256": "1abe65afc01fd9b29e1f89083072607c67837573d7b5b2f05de0f81674b94b86",
+      "role": "Exact sharp/coarse coefficient-family budget definitions and association before conditioning.",
+      "peer_fresh": "18–116/170–223/291–430; old reviewer role disclosed.",
+      "reviewer_fresh": "18–116/170–223."
+    },
+    {
+      "path": "work/folded-cluster-source-law.md",
+      "bytes": 37217,
+      "lf": 422,
+      "git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+      "sha256": "1f9809d26e2a380bf40b3a95272726d56a9a2747ee71f256e12ca0b8cf33b1be",
+      "role": "Whole q-component prior retaining squared source mass and original z_w.",
+      "peer_fresh": "1–74.",
+      "reviewer_fresh": "1–74."
+    }
+  ],
+  "execution": {
+    "mathematics": "Hand only; no mathematical program/test/enumeration/CAS/simulation.",
+    "python": "uv run text/JSON/bytes/hash custody only.",
+    "GitHub": "Plugin only.",
+    "permission": "Only own unit writable; other units/shared rules readonly; no AGENTS2 contents read."
+  },
+  "baseline": {
+    "commit": "a6b34de7274cefda66cb7f0be70e3a6e2e1b9294",
+    "own_tree": "076c7efa4fe3a7f30da8f0ebc21a118712cecc36",
+    "own_blobs": 632,
+    "readme": {
+      "path": "README.md",
+      "bytes": 144504,
+      "lf": 664,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "3779b9895f980de014e971644f44166cf5d40929",
+      "sha256": "8705fe716abc858732eb316dc72516a8290d0645d9fc21ce1fe9123306ad0f1b"
+    }
+  },
+  "objects": [
+    {
+      "path": "work/vacuum-cost-retained-response-cycle-calibration.md",
+      "bytes": 22056,
+      "lf": 318,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "1b9945a1d863c84eed3f474af254271eff4b7caa",
+      "sha256": "cde296063ba753c36112c7fb8fc5b2d222ea9bf6b07448f1f486fe8a4bf0811f"
+    },
+    {
+      "path": "work/review-vacuum-cost-retained-response-cycle-calibration.md",
+      "bytes": 24088,
+      "lf": 146,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "0292e32f116a07c96f22459a55ec48b5813c6d63",
+      "sha256": "e1694a5e12fe0023f4762d727eb9c0ef760e936893e5726fc4bff8a73bbb64b6"
+    },
+    {
+      "path": "msg/vacuum-cost-retained-response-cycle-calibration.md",
+      "bytes": 16461,
+      "lf": 115,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "6ceb467d2bd8c34c5b5bd6997b0f56f4ed743b58",
+      "sha256": "f28893955897e8d24629ef5471b56e5d8c5a7e0c5cf4745bffbbf7d0d43cdb76"
+    },
+    {
+      "path": "output/batch-045.md",
+      "bytes": 15610,
+      "lf": 183,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "346205bbd70cad8c0b076dff8e87db4835f36a3f",
+      "sha256": "dc3b427ba1316cf4a2d40f2cfa6fa82ede3f5426d13a3c586311e12d83a661cc"
+    },
+    {
+      "path": "msg/publication-044.md",
+      "bytes": 4362,
+      "lf": 34,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "99014af62f4ffc1c60888f8d223adaafe7fc6f98",
+      "sha256": "c9d2f34a3f1c91b51ff531610c543dc1da69bf8854003f3fa839dd68dc742da0"
+    }
+  ],
+  "report": {
+    "author_whole_read_meta_clock": "2026-10-13 04:17:22 UTC",
+    "root": {
+      "decision": "ACCEPT accurate complete scientific report, zero new independent vote",
+      "scope": "Actual whole report1–105/106–183 and four scientific object identities",
+      "clock": {
+        "current_time": "2026-10-13 04:20:30 UTC"
+      }
+    }
+  },
+  "prior_publication": {
+    "commit": "a6b34de7274cefda66cb7f0be70e3a6e2e1b9294",
+    "parent": "2357f8fbbbb5468d89aedec30daad9b3ff01d0c1",
+    "created": "2026-10-13T04:19:38Z",
+    "verified": {
+      "current_time": "2026-10-13 04:20:03 UTC"
+    },
+    "receipt": "msg/publication-044.md",
+    "root_receipt_actual_whole_meta_clock": {
+      "current_time": "2026-10-13 04:21:58 UTC"
+    }
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/vacuum-cost-retained-response-cycle-calibration.md",
+      "work/review-vacuum-cost-retained-response-cycle-calibration.md",
+      "msg/vacuum-cost-retained-response-cycle-calibration.md",
+      "output/batch-045.md",
+      "msg/publication-044.md",
+      "input/source-045.json",
+      "msg/batch045-formation.md",
+      "output/manifest-045.json"
+    ],
+    "expected_own_blobs": 640,
+    "preserve_old_non_readme": 631,
+    "preserve_outside_root": 6,
+    "preserve_other_research": 14,
+    "replace_only": "README.md",
+    "expected_parent": true,
+    "force": false,
+    "actual_parent_candidate_commit_readback": "Pending, recorded only after occurrence."
+  }
+}
