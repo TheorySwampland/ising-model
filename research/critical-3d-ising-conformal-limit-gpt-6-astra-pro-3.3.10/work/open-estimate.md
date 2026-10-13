@@ -5638,3 +5638,9 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 原 level α/R 可合法分为两个独立 level α/(2R)：第一阶段大损失已给期望响应下界；小损失时上述几何概率已付。未付的是 (i) 二点主项到真实四点 thermal covariance 的转换，(ii) 同一新增量内随后删点引起的图和适应源变化。不得把预增量势当作后续热响应，亦不得把同增量的条件查询当作新独立 RI。
 
 [报告](../output/batch-51.md)、[两对象完整独审之一](../msg/actual-domain-fresh-ri-sampling-independent-review.md)、[补充独审](../msg/linear-critical-susceptibility-fresh-ri-review-addendum.md)、[来源](../input/batch51-source.json)、[scope](../msg/review-batch51-scope.md)。不采用未知指数、原响应或非高斯共形极限；原目标 OPEN。
+
+## 58. 第五十二批：不能用任意图统一上比较丢掉 FK 余项
+
+第50批精确 D=2M+Q 中 Q≥0，但[固定耦合诱导梯子](fk-source-mass-upper-comparison-obstruction.md)给 D/(2M)≥ρ^(-⌊N/2⌋)→∞，ρ∈(0,1)。两个目标始终邻近，原图最大度三；κ固定可取βc。严格正源的扩展依赖随N退化的最小系数，没有得到原完整Gaussian源的反例。
+
+故 M 的源分离条件仍只是充分条件，不能由普遍 Q≤CM 升为必要或等价预算。研究应直接保留非负余项或使用原源/实际域信息；原RI历史上的宏观概率仍未付。[报告](../output/batch-52.md)、[独审](../msg/fk-source-mass-upper-comparison-independent-review.md)、[来源](../input/batch52-source.json)、[scope](../msg/review-batch52-scope.md)。原问题 OPEN。

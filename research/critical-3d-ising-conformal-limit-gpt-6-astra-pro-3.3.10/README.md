@@ -4,7 +4,13 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第五十一批
+## 当前接续：第五十二批
+
+[有限诱导梯子](work/fk-source-mass-upper-comparison-obstruction.md)证明：固定微观耦合与邻近目标点仍不足以把完整 FK 响应统一上界为分离簇源质量主项；精确比值随梯子长度指数发散。此结论仅针对任意非负源及可退化严格正源，没有构造原 Gaussian 或真实 RI 历史的反例。
+
+[报告](output/batch-52.md)、[独审](msg/fk-source-mass-upper-comparison-independent-review.md)、[来源](input/batch52-source.json)、[scope](msg/review-batch52-scope.md)。第51批已证的原方差量级预增量采样事件保持有效；接下来需要保留完整 FK 余项或证明依赖原源/实际域的估计。原目标 OPEN。
+
+## 第五十一批（历史接续）
 
 本批已证实际第一阶段域的条件采样事件：若完整损失小，独立新增量采得的预增量适应源 pair-leading mass 以统一正概率达到原方差量级。使用完整 Gaussian、真实域自由态、精确 RI 二阶矩及临界有限集准则；不假设临界幂律。
 
