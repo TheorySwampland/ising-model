@@ -1,6 +1,24 @@
 # 研究智能体团队
 
-## 2026-10-13 所有实尺度的原似然成本与可见响应当前入口
+## 2026-10-13 原附件 Gaussian 查询前缀当前入口
+
+**Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** [本批报告](output/continuation-gaussian-prefix-clock-2026-10-13.md) 与 [GPC1–17 完整稿](work/gaussian-prefix-clock-2026-10-13/actual-attachment-gaussian-prefix-clock.md) 在原实际附件费用下控制答案揭晓前的 Gaussian 查询权重累计量。APT 的前缀投影、SPL 的原全实 pool 尾界及 RA 的正质量集中保持原先归属。
+
+- 原目标盲普通 NS 规则中，每条物理边只查询一次。令 \(Q_k^w=\sum_{i\le k}w_R(z_i)\)，包含当前拟查询起点，则 \(Q_k^w\le6W_E\)。先丢未来掩码并作合法前缀投影，再在恢复的原轨迹用此上界，得到实际费用的递增函数比较 \(\mathfrak C_H(\varphi(Q_k^w/(6\lambda_R)))\le E[\xi_R\varphi(X_R)]\)。没有完整载体 \(j_H\le\xi_R\) 的假设或结论。
+- 记 \(u_R=4\log(K\mathfrak L_R)\le Cs_R\)、\(s_R=1+\log_+(\lambda_R^{3/2}/R^2)\)、\(p=\tanh^2\beta_c\)。对每个实 \(R\ge1\) 和 \(t\ge0\)，
+  \[
+  \mathfrak C_H\{Q_k^w>6\lambda_Rp^{-1}(u_R+t)^2\}
+  \le\min\{M_H,3e^{-t/8}\},\qquad
+  \mathfrak C_H((Q_k^w/\lambda_R)^q)\le C_qs_R^{2q}
+  \]
+  （每个固定 \(q>0\)）。不需要 H 家族或缺损趋零；原 P60.28 余项去掉这一高 clock 部分的实际误差同样受控。没有支付保留下来的整项。
+- 另加 RA 的同一 H 家族与实际 \(m_F\ge m_0>0\)，至少 \(m_F/4\) 的费用同时满足 \(\xi_R\le S_0\)、\(\gamma_k>\epsilon_0/\beta_R\) 与 \(Q_k^w\le C_{m_0}\lambda_Rs_R^2\)。同一区域真实平方成本 \(\kappa_f\ge\epsilon_0m_0/(4\beta_R)\)。这是在同一 pointed measure 上减去高 clock 尾；不再投影这个联合未来事件，也不构造正质量。
+
+[形成与来源](work/gaussian-prefix-clock-2026-10-13/formation-source-and-failure.md)、[完整独审](input/gaussian-prefix-clock-2026-10-13/complete-independent-review.md)、[作者接收](work/gaussian-prefix-clock-2026-10-13/author-reception.md)及[root 贡献方接收](input/gaussian-prefix-clock-2026-10-13/root-reception.md)分别保留实际角色与阅读。root 参与本批条件组合，不能算其独审者。普通政策必须是 SPL/FPM 的目标盲版本；目标相关的停止不意味着可以改用任意目标相关边排序。
+
+前批 [8318e439 发布回执](output/publication-all-real-logarithmic-likelihood-and-response-2026-10-13.json)记录23件全文固定提交核验。当前仍缺低 clock 内高 allocation 与小清除量/正恢复项的联合控制，或原同色且增广后仍分离的加权几何、同一实际宏观响应的正下界。固定异常纯幂、全实 mesh 同一非 Gaussian 场及全部 Schwartz 矩、完整 OS/clustering/Möbius/SCT 均未闭合。
+
+## 2026-10-13 所有实尺度的原似然成本与可见响应历史入口
 
 **Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** [本批报告](output/continuation-all-real-logarithmic-likelihood-and-response-2026-10-13.md) 与 [OLM1–21 完整稿](work/original-response-2026-10-13/all-real-logarithmic-original-likelihood-costs.md) 对每个实 \(R\ge1\) 支付原初始似然下的 pool/field 混合成本，保留明确对数损失；不假设 H/corridor、缺损趋零、异常指数存在或 source cap。
 
