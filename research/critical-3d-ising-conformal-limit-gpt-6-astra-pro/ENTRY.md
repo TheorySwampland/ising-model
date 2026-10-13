@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P86 report](output/continuation-p86-observed-remeshing-and-quadratic-response-2026-10-13.md), [P86 route record](work/p86-observed-remeshing-and-quadratic-response.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P85](output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P87 failed-route report](output/continuation-p87-bounded-failed-routes-2026-10-13.md), [P87 route map](work/p87-bounded-failed-routes.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). The accepted [P86 result](work/observed-remeshing-response-v1.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P87: bounded failed-route research history
+
+Seven [failed or duplicate investigations](work/p87-bounded-failed-routes.md) are preserved with exact source-reading histories. They concern original attachment mass, amplitude memory, finite-energy fourth defect, the high-allocation square, dense observed response, spectral selection and native capacity. This batch adds no accepted theorem, established input or independent review vote.
+
+Root read all seven reports and their freeze/receipt records. Unreviewed diagnostic calculations remain exploratory; all O1-O5 remain OPEN. The [formation record](output/continuation-p87-bounded-failed-routes-2026-10-13.json) retains exact frozen texts, actual P86 publication and the later P85/P86 Forum receipt. New original-model investigations continue.
 
 ## P86: finite-probe remeshing and quadratic response
 
