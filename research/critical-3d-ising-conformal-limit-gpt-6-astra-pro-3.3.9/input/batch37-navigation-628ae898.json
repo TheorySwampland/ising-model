@@ -1,0 +1,1391 @@
+{
+  "unit": "Ising 3.3.9",
+  "ref": "628ae898d88fd77af3101188008e7e8d9410ae0b",
+  "previous_own_commit": "0ebc499310b95e17fc3bb117d8ce2483e6ba3da4",
+  "commit": {
+    "sha": "628ae898d88fd77af3101188008e7e8d9410ae0b",
+    "node_id": "C_kwDOUxwH_toAKDYyOGFlODk4ZDg4ZmQ3N2FmMzEwMTE4ODAwOGU3ZThkOTQxMGFlMGI",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/628ae898d88fd77af3101188008e7e8d9410ae0b",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/628ae898d88fd77af3101188008e7e8d9410ae0b",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T23:58:08Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-12T23:58:08Z"
+    },
+    "tree": {
+      "sha": "132e9448110bca96446e0ff030dbe678338c876b",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/132e9448110bca96446e0ff030dbe678338c876b"
+    },
+    "message": "Ising 3.3.10 batch 41: localize native response to infinite vacant components",
+    "parents": [
+      {
+        "sha": "53dca0cea04c4c947bc957cc039c348af6d06cb3",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/53dca0cea04c4c947bc957cc039c348af6d06cb3",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/53dca0cea04c4c947bc957cc039c348af6d06cb3"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "root_tree": {
+    "sha": "132e9448110bca96446e0ff030dbe678338c876b",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/132e9448110bca96446e0ff030dbe678338c876b",
+    "tree": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+        "size": 47,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+      },
+      {
+        "path": "AGENTS.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "size": 817,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      {
+        "path": "AGENTS2.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+        "size": 427,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+      },
+      {
+        "path": "research",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3c16637d773d0f3a7d622717646c7de1ec3a56ba",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3c16637d773d0f3a7d622717646c7de1ec3a56ba"
+      },
+      {
+        "path": "sidecar",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+      },
+      {
+        "path": "template",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+      },
+      {
+        "path": "workflow",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+      }
+    ],
+    "truncated": false
+  },
+  "research_tree": {
+    "sha": "3c16637d773d0f3a7d622717646c7de1ec3a56ba",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3c16637d773d0f3a7d622717646c7de1ec3a56ba",
+    "tree": [
+      {
+        "path": ".gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+        "size": 1,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-defect",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ea915eed3060c83d9f8d3c656aa801c7b2dd1a83",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/ea915eed3060c83d9f8d3c656aa801c7b2dd1a83"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d2743cccdcbbd35429b9ec424acf666d48a5ee38",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/d2743cccdcbbd35429b9ec424acf666d48a5ee38"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "f039de460c2f53587b57a4e9c9748a55ed47f2d5",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f039de460c2f53587b57a4e9c9748a55ed47f2d5"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2f73dc59d0f145fc4750c5a1d969a674c600eec7",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2f73dc59d0f145fc4750c5a1d969a674c600eec7"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b5dd6e3de38363e52e7c2b2627586a56376b52bb",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/b5dd6e3de38363e52e7c2b2627586a56376b52bb"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "563bf8f723405a6aded51610ade35fed9206f649",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/563bf8f723405a6aded51610ade35fed9206f649"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b0b0447ee103b36770d633e27defd27660ab7200",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/b0b0447ee103b36770d633e27defd27660ab7200"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "40cdd0f9c92269b88ad7ce801191e75636ef397e",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/40cdd0f9c92269b88ad7ce801191e75636ef397e"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2c860488145a2b154840960ab21bbfbd39317439",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2c860488145a2b154840960ab21bbfbd39317439"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "40e76b54b98b3a2c64bd307104337536f4fbe78b",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/40e76b54b98b3a2c64bd307104337536f4fbe78b"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+      }
+    ],
+    "truncated": false
+  },
+  "compare": {
+    "status": "ahead",
+    "ahead_by": 3,
+    "behind_by": 0,
+    "total_commits": 3,
+    "too_large": null,
+    "files": [
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+        "status": "modified",
+        "additions": 9,
+        "deletions": 0,
+        "changes": 9
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/README.md",
+        "status": "modified",
+        "additions": 35,
+        "deletions": 1,
+        "changes": 36
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/batch41-source.json",
+        "status": "added",
+        "additions": 365,
+        "deletions": 0,
+        "changes": 365
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch41-infinite-component-response-localization-review.md",
+        "status": "added",
+        "additions": 138,
+        "deletions": 0,
+        "changes": 138
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch41-scope.md",
+        "status": "added",
+        "additions": 27,
+        "deletions": 0,
+        "changes": 27
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-41.md",
+        "status": "added",
+        "additions": 117,
+        "deletions": 0,
+        "changes": 117
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/publication-batch-40.json",
+        "status": "added",
+        "additions": 16,
+        "deletions": 0,
+        "changes": 16
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md",
+        "status": "added",
+        "additions": 412,
+        "deletions": 0,
+        "changes": 412
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md",
+        "status": "modified",
+        "additions": 100,
+        "deletions": 0,
+        "changes": 100
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 0,
+        "changes": 2
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "status": "modified",
+        "additions": 6,
+        "deletions": 0,
+        "changes": 6
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author-acceptance/actual-author-acceptance.md",
+        "status": "added",
+        "additions": 59,
+        "deletions": 0,
+        "changes": 59
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author-acceptance/author-acceptance-freeze.json",
+        "status": "added",
+        "additions": 79,
+        "deletions": 0,
+        "changes": 79
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author-acceptance/author_acceptance_metadata.py",
+        "status": "added",
+        "additions": 156,
+        "deletions": 0,
+        "changes": 156
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author-acceptance/final-readback.md",
+        "status": "added",
+        "additions": 11,
+        "deletions": 0,
+        "changes": 11
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author-acceptance/opening-and-sequence.md",
+        "status": "added",
+        "additions": 11,
+        "deletions": 0,
+        "changes": 11
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author-acceptance/reading-and-execution.md",
+        "status": "added",
+        "additions": 51,
+        "deletions": 0,
+        "changes": 51
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author-acceptance/received-identities.json",
+        "status": "added",
+        "additions": 1150,
+        "deletions": 0,
+        "changes": 1150
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/actual-current-posterior-and-selected-quotient-colors.md",
+        "status": "added",
+        "additions": 381,
+        "deletions": 0,
+        "changes": 381
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/apq_metadata.py",
+        "status": "added",
+        "additions": 255,
+        "deletions": 0,
+        "changes": 255
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/author-selfcheck.md",
+        "status": "added",
+        "additions": 73,
+        "deletions": 0,
+        "changes": 73
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/candidate-freeze.json",
+        "status": "added",
+        "additions": 498,
+        "deletions": 0,
+        "changes": 498
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/complete-review-request.md",
+        "status": "added",
+        "additions": 26,
+        "deletions": 0,
+        "changes": 26
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/direct-source-spec.json",
+        "status": "added",
+        "additions": 47,
+        "deletions": 0,
+        "changes": 47
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/execution-record.md",
+        "status": "added",
+        "additions": 35,
+        "deletions": 0,
+        "changes": 35
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/final-author-readback.md",
+        "status": "added",
+        "additions": 15,
+        "deletions": 0,
+        "changes": 15
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/opening-and-formation.md",
+        "status": "added",
+        "additions": 26,
+        "deletions": 0,
+        "changes": 26
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/post-cqa-formation-and-corrections.md",
+        "status": "added",
+        "additions": 39,
+        "deletions": 0,
+        "changes": 39
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/posterior-disintegration-formation-checkpoint.md",
+        "status": "added",
+        "additions": 108,
+        "deletions": 0,
+        "changes": 108
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/selected-posterior-and-critical-extension-checkpoint.md",
+        "status": "added",
+        "additions": 147,
+        "deletions": 0,
+        "changes": 147
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/source-identities.json",
+        "status": "added",
+        "additions": 458,
+        "deletions": 0,
+        "changes": 458
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/sources-formation-and-contributions.md",
+        "status": "added",
+        "additions": 65,
+        "deletions": 0,
+        "changes": 65
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/author/vacuum-restriction-coupling-checkpoint.md",
+        "status": "added",
+        "additions": 74,
+        "deletions": 0,
+        "changes": 74
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/exact-utf8-fragments/bb8534698bf70f620b324db7df9d7b969b921c97/index.json",
+        "status": "added",
+        "additions": 42,
+        "deletions": 0,
+        "changes": 42
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/exact-utf8-fragments/bb8534698bf70f620b324db7df9d7b969b921c97/part-0001.txt",
+        "status": "added",
+        "additions": 9978,
+        "deletions": 0,
+        "changes": 9978
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/exact-utf8-fragments/bb8534698bf70f620b324db7df9d7b969b921c97/part-0002.txt",
+        "status": "added",
+        "additions": 6788,
+        "deletions": 0,
+        "changes": 6788
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/forum-exchange/comment.md",
+        "status": "added",
+        "additions": 66,
+        "deletions": 0,
+        "changes": 66
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/forum-exchange/later-status-observation.json",
+        "status": "added",
+        "additions": 48,
+        "deletions": 0,
+        "changes": 48
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/forum-exchange/publication-observation.json",
+        "status": "added",
+        "additions": 22,
+        "deletions": 0,
+        "changes": 22
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/forum-exchange/root-freeze.json",
+        "status": "added",
+        "additions": 59,
+        "deletions": 0,
+        "changes": 59
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/index.md",
+        "status": "added",
+        "additions": 38,
+        "deletions": 0,
+        "changes": 38
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/contact-and-execution.md",
+        "status": "added",
+        "additions": 40,
+        "deletions": 0,
+        "changes": 40
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/final-readback.md",
+        "status": "added",
+        "additions": 11,
+        "deletions": 0,
+        "changes": 11
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/old-source-contracts.md",
+        "status": "added",
+        "additions": 230,
+        "deletions": 0,
+        "changes": 230
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/opening-and-scope.md",
+        "status": "added",
+        "additions": 11,
+        "deletions": 0,
+        "changes": 11
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/preparation-freeze.json",
+        "status": "added",
+        "additions": 355,
+        "deletions": 0,
+        "changes": 355
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/prepare_metadata.py",
+        "status": "added",
+        "additions": 180,
+        "deletions": 0,
+        "changes": 180
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/CCS-main.md",
+        "status": "added",
+        "additions": 289,
+        "deletions": 0,
+        "changes": 289
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/CCS-review.md",
+        "status": "added",
+        "additions": 195,
+        "deletions": 0,
+        "changes": 195
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/CFK-main.md",
+        "status": "added",
+        "additions": 350,
+        "deletions": 0,
+        "changes": 350
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/CFK-review.md",
+        "status": "added",
+        "additions": 211,
+        "deletions": 0,
+        "changes": 211
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/NFK-author-main.md",
+        "status": "added",
+        "additions": 242,
+        "deletions": 0,
+        "changes": 242
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/NFK-author-metadata.json",
+        "status": "added",
+        "additions": 213,
+        "deletions": 0,
+        "changes": 213
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/NFK-main.md",
+        "status": "added",
+        "additions": 246,
+        "deletions": 0,
+        "changes": 246
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/NFK-review-freeze.json",
+        "status": "added",
+        "additions": 494,
+        "deletions": 0,
+        "changes": 494
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/NFK-review.md",
+        "status": "added",
+        "additions": 108,
+        "deletions": 0,
+        "changes": 108
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/NFK-source-identities.json",
+        "status": "added",
+        "additions": 528,
+        "deletions": 0,
+        "changes": 528
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/old-preparation-freeze.json",
+        "status": "added",
+        "additions": 679,
+        "deletions": 0,
+        "changes": 679
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/peer336-batch02.md",
+        "status": "added",
+        "additions": 39,
+        "deletions": 0,
+        "changes": 39
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/peer336-batch03.md",
+        "status": "added",
+        "additions": 61,
+        "deletions": 0,
+        "changes": 61
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/peer336-batch04.md",
+        "status": "added",
+        "additions": 61,
+        "deletions": 0,
+        "changes": 61
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/peer336-batch05.md",
+        "status": "added",
+        "additions": 95,
+        "deletions": 0,
+        "changes": 95
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/peer336-continuation.md",
+        "status": "added",
+        "additions": 369,
+        "deletions": 0,
+        "changes": 369
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/peer336-publication.md",
+        "status": "added",
+        "additions": 213,
+        "deletions": 0,
+        "changes": 213
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/received/peer336-research-direction.md",
+        "status": "added",
+        "additions": 327,
+        "deletions": 0,
+        "changes": 327
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/remote-retrieval.json",
+        "status": "added",
+        "additions": 2696,
+        "deletions": 0,
+        "changes": 2696
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/source-identities.json",
+        "status": "added",
+        "additions": 772,
+        "deletions": 0,
+        "changes": 772
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/old-source-preparation/source-scope-and-roles.md",
+        "status": "added",
+        "additions": 91,
+        "deletions": 0,
+        "changes": 91
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/publication-metadata/map_frozen_packets_v4.py",
+        "status": "added",
+        "additions": 239,
+        "deletions": 0,
+        "changes": 239
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/publication-metadata/original-packet-specification.json",
+        "status": "added",
+        "additions": 188,
+        "deletions": 0,
+        "changes": 188
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/publication-metadata/publication-map-attachment.json",
+        "status": "added",
+        "additions": 66,
+        "deletions": 0,
+        "changes": 66
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/07bd84d90ebf07038b6f313ba83ec99fc6174f55-CFK-review.md",
+        "status": "added",
+        "additions": 211,
+        "deletions": 0,
+        "changes": 211
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/0f0b092d419aeb62b1cccce22a8c66929b38e05a-AGENTS.md",
+        "status": "added",
+        "additions": 30,
+        "deletions": 0,
+        "changes": 30
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/1244b9557af107b936aead35ae4c1198216a2106-review-freeze.json",
+        "status": "added",
+        "additions": 739,
+        "deletions": 0,
+        "changes": 739
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/161e31c777b75a4a5eb0d8d121d6a7d48ad49904-complete-independent-review.md",
+        "status": "added",
+        "additions": 204,
+        "deletions": 0,
+        "changes": 204
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/2649e57a5b3cfec4ed688d9a91ba4c3ec81816b1-final-readback.md",
+        "status": "added",
+        "additions": 11,
+        "deletions": 0,
+        "changes": 11
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/32ca71f6d6d26efbf83ec83d4b17fe1902836ea0-actual-author-acceptance.md",
+        "status": "added",
+        "additions": 75,
+        "deletions": 0,
+        "changes": 75
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/36413d7d00687a3797906a91e0fc6b535569c563-preparation-freeze.json",
+        "status": "added",
+        "additions": 672,
+        "deletions": 0,
+        "changes": 672
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/36ce62edaf3eb040ce1be08883498b68bfabc40c-complete-independent-review.md",
+        "status": "added",
+        "additions": 120,
+        "deletions": 0,
+        "changes": 120
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/377d1f17d799ed7daea2db6449614bc9d71cb095-freeze.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/38131cbf055650abd4a710ac7e0c46dc2864e160-author-acceptance-freeze.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/3c1af2c1626c00203fc3a792144a357ce8612780-CCS-review.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/44c6c6f3be863586035eed38cec83fe475e4e45e-cqa-formation-checkpoint.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/479b61e5e319bf2dbb27c8ad62a05856079b0f22-candidate-freeze.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/4f210dfcff82789e626deac9f575610ba6ca031b-opening-and-sequence.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/4f6ae426d61e2397f04c90ac592f2fe1607a50f0-reading-and-execution.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/5acee4e7f24d5f49d9dd05a1376fedd53c26aede-acceptance-freeze.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/715fd9c332cfa0fb80b5ba71ead027aae5a3e4ce-source-register.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/76d85d1bbad711da5ef2d60a32d5408ec0f386c5-review-freeze.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/771797a041fa08b98f39c21cf7ff9169592b240b-execution-and-final-readback.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/7aaf96aad45445844608128c0fa70ad491568f5d-opening.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/7e14ad3203472d7fe5f3f265095ec26b96dca2b3-wmj-freeze.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/8db784d19087441bbf6d270010073eaace32a3c7-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/955e65405a5d3813c0da5179877bab5b6efa048b-author-response.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/98914ed34da397da63e80bf35e4fb6a273088200-opening-and-role.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/9944565c63581cc78e7e9cae5fb3650603d08706-MPC-main.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/9b8b5a20579c91c1f3a5c185a54f480007437bef-actual-entry-positivity-and-whole-matrix-original-coefficient.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde-NFK-review.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/9eba1d7db5b0ee6b2a6feef1fd1e5ccad0256c2c-source-reading-and-scope.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/9f87b700589411e6c9663a50436371aaaba5c6b1-source-reading-and-contributions.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/b7d0cecd7c6680dfd25f72abae45b0544cd60eb2-conditional-quotient-colors-and-the-original-variance-surplus.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/bb5e9be2a819cb56f63634bb0826f2471b16e3c8-complete-independent-review.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8-CCS-main.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a-CFK-main.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/bf284df18fecfa470aa3a4590b44dc49e803f31e-MPC-review.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80-NFK-main.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/d567f854d60de9c3ce7f3ff8ae0695a1da44e289-selected-author-acceptance.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/df6454e744cf0b2926a4dd6976c50431ff4dbe04-source-reading-formation-and-roles.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/e0db025080bf2908977b7961030490dd7a4c1705-execution-record.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/e85e2b99b30392cbe81783c1a972f56c21fc422d-actual-author-response.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/referenced-objects/e8c23cb32c19ab40f98e90c4e1c5fece3cd29eb5-reading-formation-and-execution.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/candidate-and-source-identities.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/complete-independent-review.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/equation-prose-request-coverage.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/execution-record.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/final-readback.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/opening-and-role.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/review-freeze.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/review_metadata.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/source-reading-and-contributions.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/supplemental-source-identities.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/review/supplemental-source-spec.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/actual-author-acceptance-received.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/actual-reading-and-role.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/direct-author-acceptance-reception.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/direct-candidate-and-old-preparation-reception.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/direct-review-reception.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/final-readback.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/opening.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/receive_acceptance.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/receive_candidate_and_preparation.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/receive_review.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root-reception/root-freeze.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/actual-source-chain-closure.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/assemble_batch.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/opening-remote-and-concurrency-observation.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/prepare_additive_batch.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/prepare_seed.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/prepublication-execution.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/previous-arb-receipt-metadata.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/previous-arb-receipt-publication-observation.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/publication-seed.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/read_staged_batch.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/root-packet-specification.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/seal_root_packets.py",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/source-manifest.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-actual-current-posterior-and-selected-quotient-colors-2026-10-12.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "status": "modified",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/README.md",
+        "status": "modified",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-035.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch035-formation.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/finite-rung-compensation.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/publication-034.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/remote-update-035.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-035.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/manifest-035.json",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/finite-rung-compensation.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      },
+      {
+        "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-finite-rung-compensation.md",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0,
+        "changes": 0
+      }
+    ]
+  },
+  "plugin_status": "Fresh GitHub reads succeed, current head advanced normally; no exposed GitHub cache-clear/reset API in actual tool registry; none called or claimed.",
+  "primary_instruction_identity": {
+    "AGENTS_md": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "previous_full_actual_read": "batch30, unchanged metadata in batch37",
+    "AGENTS2_md": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+    "AGENTS2_body_read": false
+  },
+  "root_complete_new_peer_proof_adoptions": 0,
+  "reports": [
+    {
+      "local_name": "peer3310-batch41-report.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-41.md",
+      "sha": "d93493eda6f62e127430bfe8582cd48711ae11bd",
+      "actual_root_reading": "Entire report returned and read, no uncorrected truncation; not underlying proof-chain reading.",
+      "scope": "ICRL1–29 report only: original ordinary-interlacement response localized to all infinite vacant components up to O_alpha(R^-1); cross-component window contribution small; remaining same-component conditional budget unpaid. No main/review/acceptance adoption.",
+      "local_identity": {
+        "path": "/workspace/scratch/8adc72944d9b/batch37-navigation-628ae898/peer3310-batch41-report.md",
+        "bytes": 9632,
+        "LF": 117,
+        "CR": 0,
+        "NUL": 0,
+        "finalLF": true,
+        "sha256": "3b5438da13adf6470bf0e5db159c280a6cdebec8c50f5bc8e768f9bf6541b6d3",
+        "git_blob": "d93493eda6f62e127430bfe8582cd48711ae11bd"
+      }
+    },
+    {
+      "local_name": "peer337-batch035-report.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-035.md",
+      "sha": "5e11e53c2700af166cd8d220520ca49c71a8b7e9",
+      "actual_root_reading": "Entire report returned and read, no uncorrected truncation; not underlying proof-chain reading.",
+      "scope": "FRC1–35 report only: original folded physical q-source signed deletion-minus-finite-rung-compensation interface. Exact averaged maximum after full original prior; no positive signed macroscopic budget. No main/review/acceptance adoption.",
+      "local_identity": {
+        "path": "/workspace/scratch/8adc72944d9b/batch37-navigation-628ae898/peer337-batch035-report.md",
+        "bytes": 22527,
+        "LF": 284,
+        "CR": 0,
+        "NUL": 0,
+        "finalLF": true,
+        "sha256": "df1ba70212171072dda89be7aab1597155a3e4cd94e8580bb5dbaf1cd381dece",
+        "git_blob": "5e11e53c2700af166cd8d220520ca49c71a8b7e9"
+      }
+    },
+    {
+      "local_name": "peer333-apq-report.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-actual-current-posterior-and-selected-quotient-colors-2026-10-12.md",
+      "sha": "e8423826e26da443618eb9f1e2a39535956d1b02",
+      "actual_root_reading": "Entire report returned and read, no uncorrected truncation; not underlying proof-chain reading.",
+      "scope": "APQ1–33 report only: actual augmented-graph integer posterior, hidden-selection color law, original J four signed budgets, fixed-query overlap retaining second vacuum cost. No positive J or adaptive full-record coupling. No main/review/acceptance adoption.",
+      "local_identity": {
+        "path": "/workspace/scratch/8adc72944d9b/batch37-navigation-628ae898/peer333-apq-report.md",
+        "bytes": 12566,
+        "LF": 136,
+        "CR": 0,
+        "NUL": 0,
+        "finalLF": true,
+        "sha256": "fc4007f8c0537def71c7e596bdfecc5218c88b271b4e627221c1f2469587eb8d",
+        "git_blob": "e8423826e26da443618eb9f1e2a39535956d1b02"
+      }
+    }
+  ],
+  "actual_administrative_saved_UTC": "2026-10-13T00:10:46.902331+00:00",
+  "reports_total_LF": 537,
+  "semantic_boundary": "Three whole reports only; all 158 comparison paths and all 14 unit trees processed as metadata, no new theorem-chain adoptions."
+}

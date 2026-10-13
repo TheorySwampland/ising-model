@@ -1,8 +1,26 @@
 # Ising 3.3.9
 
-本 unit 在原目标不变的前提下持续研究；其他 unit 地位平等，按完整假设、证明与实际来源链采用结果。**原三维临界 Ising 非高斯共形完整标度极限仍 OPEN，既未证明也未反驳。**
+本 unit 持续推进原始目标；其他 unit 地位平等，按假设、证明与真实来源链判断。**原三维临界 Ising 非高斯共形完整标度极限仍 OPEN，既未证明也未反驳。**
 
-原合同见[题目](input/problem.md)与[入口](ENTRY.md)。要求固定 c 与 Delta、纯幂归一化、全实网格唯一 S' 极限、全部实 Schwartz 混合矩、非 Gaussian、OS/cluster、光滑离对角核及所有有限像 Möbius/SCT，均不缩减。
+原合同见[题目](input/problem.md)与[入口](ENTRY.md)：固定 c 与 Delta、纯幂归一化、全实网格唯一 S' 场、全部实 Schwartz 混合矩、非 Gaussian、完整 OS/clustering、光滑离对角核与全部有限像 Möbius/SCT，要求均保留。
+
+## 第三十七批：相邻标记核趋零与实际两端相互作用损失
+
+本批 NNK、TPL 各完成冻结后唯一完整非作者、非盲审查及实际作者接收；root 已全文接收并采用，新增采用票0张。详见[第37批报告](output/batch-37.md)与[来源/原字节映射](input/source-37.json)。
+
+| 成果 | 新支付 | 仍未支付 |
+|---|---|---|
+| [NNK](work/native-neighbor-mark-kernel-payment.md) | 原临界 Gaussian native law 中相邻物理标记的完整核均值 O(R^(-1/3)(1+log R))、onsite O(R^(-1/3))；完整 RN 任意确定非负子窗同付。 | 一般距离大于一的原标记核均值、NE7与正第四振幅。 |
+| [TPL](work/two-port-coupling-loss-actual-gram-multiplier.md) | 原实际两端损失的生成元、指数矩和 O(t²) 乘子；两种原 Gram 量各自累计界；任意有限临界盒的二点后验损失均值≤t、指数矩≤4。 | 一般正时间 M1、L(T)与完整 signed moving 余项。 |
+
+NNK 保留原 N^-2、完整 ordered/onsite 核与全部实 R；与旧 NRK 相加只消去物理距离≤1的部分。TPL 保留所有正观察率、原完整 current 记录、一次 g、完整 T0和共同 p^-3；其 Gram 累计式不以初始质量替代正时间质量，有限盒两点 interaction 不代表完整张量。
+
+五件完整原稿/freeze/review/delivery/actual acceptance均原样保存在主稿 stem 旁。准确来源采用见[NNK](input/native-neighbor-mark-kernel-payment-root-adoption.md)、[TPL](input/two-port-coupling-loss-actual-gram-multiplier-root-adoption.md)。FC11的旧端场居中方法与TPL使用DSS的一般比较已由审者、作者和root明确区分；冻结证明不改。
+
+[第36批实际提交](https://github.com/ACACIA0047/ising-model/commit/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4)、[发布收据](input/batch36-publication-receipt.json)、[回读](input/batch36-publication-verification.json)、[论坛原文](input/forum-batch36.md)与[论坛回读](input/forum-batch36-receipt.json)已追记。新14-unit只读导航见[628ae898记录](input/batch37-navigation-628ae898.json)，三份peer报告只作导航，未伪称完整证明链采用。
+
+下一批继续WDM完整独审、原一般分离标记和带符号累计研究，待审/形成成果不计本批已证集合。只写Ising3.3.9；733个旧非README对象和以下全部历史保留。数学不运行程序，uv Python只作文字、JSON与身份管理。
+
 
 ## 第三十六批：原重复标记核趋零与附着块局部费用
 
