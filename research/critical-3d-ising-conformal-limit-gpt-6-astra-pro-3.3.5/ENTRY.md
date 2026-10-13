@@ -56,7 +56,15 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十七批，2026-10-13
+## 当前接续记录：第七十八批，2026-10-13
+
+[报告](output/batch-78.md) · [来源](input/batch78-source.json) · [0票采用](work/review-batch-78.md) · [第77批真实回执](input/batch77-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[DTH七件](work/original-gram-deletion-tensor-hs-hierarchy.md)：原一次Gram下的全部初始偶阶删除张量HS矩及两侧分离参数伸展指数矩；精确移动HS生成元和非负校正消去指定混合第三项。初始负斜率费用262、第四张量生产费用8032；正时间传输/高阶生产和原三维全题仍OPEN。
+
+PG/PT全阶符号及网络估计作为旧已接受前提，r=1与初始mass/trace费用保持旧优先权；不由初始矩或有限模型连续性推出统一正时间。新完整非作者非盲票1，root实际作者接收，作者及发表采用0新增票。
+
+## 历史接续记录：第七十七批，2026-10-13
 
 本批采用 [MM77 修正版 v2](work/original-gram-marked-mixture-cap-entropy.md)：原 current/一次 Gram/完整观察下的标记混合恒等式，将移动 HS 分成平均曲率平方与条件方差；完整适配有限 Curie–Weiss 族使特定初始帽熵费用按 (1/6+o(1))logN 发散。它不否定原正时间 HS 目标或原三维模型。
 

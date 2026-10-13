@@ -1,5 +1,13 @@
 # Input
 
+## 第七十八批来源：DTH（2026-10-13）
+
+[batch78-source.json](batch78-source.json)绑定七件85847 B/1790 LF、三真实外门必要原字段、17直接对象和7原JSON节点；[采用核对](../work/review-batch-78.md)新增0数学票。
+
+[原稿](../work/original-gram-deletion-tensor-hs-hierarchy.md)：原一次Gram下的全部初始偶阶删除张量HS矩及两侧分离参数伸展指数矩；精确移动HS生成元和非负校正消去指定混合第三项。初始负斜率费用262、第四张量生产费用8032；正时间传输/高阶生产和原三维全题仍OPEN。
+
+[前批真实回执](batch77-publication-receipt.json)确认777802f9与14件439893 B固定raw；本批11新+3导航=14，1203/19/1222变为1214 blobs/19目录/1233项，1200旧非导航继承。原scratch身份、真实接收与canonical多一LF关系明确记录。
+
 ## 第七十七批来源：MM77 修正版（2026-10-13）
 
 [batch77-source.json](batch77-source.json)绑定最终 v2 七件、真实独审及 root 实际作者接受，并嵌入 v1 审查观察全文和16行精确更正；v1 不 PASS，全过程仅1张新完整非作者数学票，发表采用新增0票。

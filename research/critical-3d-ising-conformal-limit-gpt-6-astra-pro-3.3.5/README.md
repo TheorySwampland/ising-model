@@ -4,6 +4,14 @@
 
 ## Result
 
+### 第七十八批：原Gram删除张量全阶HS初始费用（2026-10-13）
+
+[报告](output/batch-78.md) · [来源](input/batch78-source.json) · [0票采用](work/review-batch-78.md)。
+
+- [DTH七件](work/original-gram-deletion-tensor-hs-hierarchy.md)：原一次Gram下的全部初始偶阶删除张量HS矩及两侧分离参数伸展指数矩；精确移动HS生成元和非负校正消去指定混合第三项。初始负斜率费用262、第四张量生产费用8032；正时间传输/高阶生产和原三维全题仍OPEN。
+- 完整原source/current/物理重复标签/一次Gram/同输出不变；旧PG/PT前提与r1优先权保留，新的独审1票和root真实作者接收不支付尚未证明的正时间界。
+- [前批实际回执](input/batch77-publication-receipt.json)确认777802f9及14件439893 B固定raw全等；本批采用新增数学票0。
+
 ### 第七十七批：原 Gram 标记混合与帽熵费用障碍（2026-10-13）
 
 [完整报告](output/batch-77.md)采用已完整独审、实际作者接收的 [MM77 v2](work/original-gram-marked-mixture-cap-entropy.md)。原端点标签平方权下，移动 HS 精确分成平均曲率平方与条件曲率方差；适配的有限 Curie–Weiss 族证明特定初始帽熵费用为 (1/6+o(1))logN。后者只排除该辅助费用的统一有界性。
