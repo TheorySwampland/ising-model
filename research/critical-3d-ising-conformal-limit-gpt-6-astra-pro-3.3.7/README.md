@@ -1,8 +1,16 @@
 # Ising 3.3.7 — research status
 
-Current scientific batch: **043**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
+Current scientific batch: **044**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
 
-[Batch 043 report](output/batch-043.md) · [Complete proof](work/double-current-fk-support-obstruction.md) · [Sole complete new review](work/review-double-current-fk-support-obstruction.md) · [Formation and actual author acceptance](msg/double-current-fk-support-obstruction.md)
+[Batch 044 report](output/batch-044.md) · [Complete proof](work/double-current-fk-partition-small-classes.md) · [Sole complete new review](work/review-double-current-fk-partition-small-classes.md) · [Formation and actual author acceptance](msg/double-current-fk-partition-small-classes.md)
+
+Batch 044 starts with exact finite-graph comparisons for two independent vacuum-current supports and the same-coupling free FK law. Every deterministic partition has P_D(Pi refines pi)=R_pi² >= exp(-s_pi)R_pi=P_F(Pi refines pi), with all spin/current normalizers retained. Principal downsets alone do not prove full partition order. The explicit three-vertex upper-set check is a special case of the stronger cactus result.
+
+For every finite simple cactus and every finite nonnegative nonuniform coupling assignment, an exact first-nonempty-cut construction on each cycle and independent block assembly couple the entire supports with D subset F. Conversely every noncactus contains a theta whose specified-path increasing event has D(H)-F(H)=2uvw(1-u)(1-v)(1-w)/(1+uv+uw+vw)²>0 at zero outside coefficients; finite continuity preserves the strict gap for a strictly positive assignment on the whole graph. Thus universal support domination over all finite positive assignments characterizes cactus graphs. This is an existence-of-bad-assignment necessity statement, not failure at every or every homogeneous assignment.
+
+The sole complete new noncontributor review passed all DPS1–26 and all unnumbered proofs, followed by both authors' actual acceptance without revision. General partition order, source-conditioned and infinite-volume comparisons, the original fourth-cumulant floor, pure-power full-real-mesh convergence and the full OS/conformal target remain open. Classical representation and theta context retain Klausen's credit.
+
+See [source/custody](input/source-044.json), [manifest](output/manifest-044.json), [actual batch043 publication receipt](msg/publication-043.md), [posted Forum041–043 archive](msg/forum-batches041-043.md), and [bounded literature intake](msg/current-literature-source-screen-044.md). The intake is not an independently adopted original-model theorem. The published043 history below is preserved verbatim.
 
 Batch 043 starts with a precise finite-graph obstruction to same-coupling double-current/FK full support domination. On a simple theta graph with three internally disjoint paths, x=tanh J, u=x^n,v=x^l,w=x^m and Z=1+uv+uw+vw, the increasing cycle event H satisfies D_J(H)−FK_J(H)=2uvw(1−u)(1−v)(1−w)/Z²>0 for every finite J>0. The proof retains actual current parity laws, both independent loop normalizers, and FK p=1−e^−2J. Classical support representations and the prior theta cyclic-law comparison are credited to Klausen.
 

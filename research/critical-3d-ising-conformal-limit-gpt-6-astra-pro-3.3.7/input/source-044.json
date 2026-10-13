@@ -1,0 +1,258 @@
+{
+  "batch": "044",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete finite-graph DPS theorems, sole whole new scoped PASS and actual both-author acceptance; publication pending.",
+  "baseline": {
+    "commit": "ae445b8b5a16143ca35c00a03df1865a065cac1d",
+    "own_tree": "b240ac3f0026d6a0f8243b4c52e5fad86206cd87",
+    "own_blobs": 622,
+    "readme": {
+      "bytes": 142540,
+      "lf": 656,
+      "git_blob": "b89dcc2ffc2ddfe02832eeb583a59ad01c083331",
+      "sha256": "ac59dd128a57b17856ea1df03e279b251d0e05131b80c684ca18150d9408e549"
+    }
+  },
+  "science": {
+    "model": "Finite simple graph; finite nonnegative edge coefficients J; zero field/free boundary; D is union support of two independent vacuum currents and F is same-J FK, q=2.",
+    "general": "For every deterministic vertex partition pi, with R=product Z0(S_i)/Z0(G) and s=sum crossing J, P_D(Pi<=pi)=R² >= exp(-s)R=P_F(Pi<=pi). Z0 is the normalized spin average/current vacuum partition.",
+    "limitation": "Principal downsets alone do not characterize stochastic partition order. An abstract three-point partition-law example establishes that logical limitation, not an Ising counterexample.",
+    "three_points": "All upper sets and an explicit partition coupling are proved on at most three vertices. These graphs are contained in the cactus class.",
+    "cycle": "Nonempty cut probability is (1-X)/(1+X) for both laws. On that branch take the union of two Bernoulli(1-x) cuts and their first nonempty member, giving exact D and F cut marginals and reverse cut inclusion.",
+    "cactus": "Independent even-cycle labels and independent Bernoulli factors assemble full support inclusion D subset F on every finite cactus for all finite nonnegative nonuniform assignments.",
+    "converse": "Every finite simple noncactus contains a theta with possibly one length-one path. For specified-path increasing event H, D(H)-F(H)=2uvw(1-u)(1-v)(1-w)/(1+uv+uw+vw)^2>0 at zero outside coefficients. Finite continuity supplies a strictly positive assignment on the whole ambient graph.",
+    "quantifier": "Full support domination for every finite positive assignment holds iff the graph is cactus; equivalently for every finite nonnegative assignment. Necessity is existence of a bad assignment, not failure for every assignment or homogeneous coefficients on every noncactus.",
+    "unpaid": [
+      "General cluster-partition stochastic order",
+      "General vacuum root-cluster quartic bound",
+      "Source-conditioned or infinite-volume domination",
+      "Original critical Z3 non-Gaussian conformal scaling limit"
+    ]
+  },
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "audit_response"
+    ],
+    "sole_new_noncontributor": "peer032",
+    "nonblind": "Reviewer is a DFO043 coauthor and a separate VCC045 author; no DPS forming contribution. Antecedent roles disclosed; one new complete DPS vote, no extension of old votes.",
+    "scope": "All eight main sections, DPS1–26, every unnumbered proof and the entire pre69LF.",
+    "verdict": "Full scoped PASS, zero required mathematics/source corrections, zero revision rounds.",
+    "reviewer_final_whole_read_meta_clock": "2026-10-13 04:05:28 UTC",
+    "response_acceptance": "Actual review1–80/81–148 and three exact identities; separateclock04:06:39UTC; unreserved ACCEPT, zero new votes.",
+    "root_acceptance": {
+      "decision": "ACCEPT all DPS1-26, unnumbered proofs and scoped PASS; no revisions; zero new independent votes",
+      "review_ranges": [
+        "1-80",
+        "81-148"
+      ],
+      "main": "50101c1def2e854c969f840544d00a5bbdedcaba",
+      "review": "746f83ea3ab599cad321ec6c0945cb9576b9cb52",
+      "handoff": "19e35ce0de6f65b2e806403e47ea2c824f455ae8",
+      "append_read": "70-79",
+      "pre69_exact": true,
+      "clock": {
+        "current_time": "2026-10-13 04:09:54 UTC"
+      }
+    },
+    "pre69": {
+      "bytes": 10258,
+      "lf": 69,
+      "git_blob": "febc77657f27394d38dd4a4ceed5147ce5344252",
+      "sha256": "3b702ce9e5b05822d92595cb583377fb373d68b97f139fec2af4ad5de225d8a3"
+    },
+    "append": "Author acceptance70–79 then actual root acceptance80–83; exact original69 and intermediate79 preserved; main/review unchanged.",
+    "response_append70_79_clock": "2026-10-13 04:07:17 UTC",
+    "reviewer_append70_79_clock": "2026-10-13 04:07:56 UTC",
+    "response_append80_83_clock": "2026-10-13 04:10:45 UTC",
+    "root_final_append_clock": {
+      "current_time": "2026-10-13 04:11:15 UTC"
+    },
+    "independent_vote_count": 1,
+    "reviewer_final_append_clock": "2026-10-13 04:16:41 UTC"
+  },
+  "formation_reads": {
+    "response": "Actual whole saved main1–170/171–310 and metadata then separateclock03:53:24; whole pre69 and dual metadata then separateclock03:55:00UTC.",
+    "root": "Actual whole main1–170/171–310 and pre69, dual metadata then separateclock03:56:08UTC; forming-author reception, no amendment requested, zero votes.",
+    "rules": "Root actually reread full root AGENTS.md and own ENTRY.md, verified their identities, then separateclock03:44:50UTC; AGENTS2 content not read."
+  },
+  "sources": {
+    "classical": {
+      "author": "Frederik Ravn Klausen",
+      "title": "On monotonicity and couplings of random currents and the loop-O(1)-model",
+      "url": "https://arxiv.org/pdf/2006.15897v2",
+      "credit": "Classical support representations and theta cyclic comparison context; needed nonuniform finite representation proofs reproduced in DPS. No exhaustive novelty claim.",
+      "root_personal": "Reuses actual DFO official necessary text0–110/224–348/378–442 read before03:17:31; no new wholepaper or pixels.",
+      "response_personal": "Reuses actual DFO officialtext0–451 read before03:16:08; now forming DPS author, old review not a new vote.",
+      "reviewer_personal": "Reuses actual DFO officialtext0–110/224–348/378–442; no new wholepaper or pixels."
+    },
+    "own_DFO": {
+      "main": {
+        "bytes": 8709,
+        "lf": 116,
+        "git_blob": "5d91c7ea7391ae48fb69445b58cf8659984307c7"
+      },
+      "review": {
+        "bytes": 12395,
+        "lf": 98,
+        "git_blob": "8dc47cce17dbe77c94579af92e67ed78615475b6"
+      },
+      "accepted_handoff": {
+        "bytes": 6640,
+        "lf": 52,
+        "git_blob": "e636bb9ec37c0a05b9626a202008735a1afef640"
+      },
+      "reviewer_fresh": "Mainwhole1–116 and acceptance41–52; full identities main/review/finalhand; afterread separateclock03:58:08. Reuses own actual full review98 acceptance03:20:59, not another freshwhole98 read."
+    },
+    "HJK": {
+      "url": "https://arxiv.org/pdf/2506.10765v2",
+      "response_actual": "Section2 text136–178 and AppendixB.2 text612–625.",
+      "status": "Agreement-domain representation at 2J context only, not a DPS premise; root/reviewer do not inherit author's read or claim fresh whole source."
+    }
+  },
+  "literature_intake": {
+    "file": "msg/current-literature-source-screen-044.md",
+    "status": "Unreviewed read-only intake record; no source theorem adopted as a new original-model result and zero new independent votes.",
+    "author_scope": "Audit033 actual declared partial source ranges, finalwhole77LF+metadata then03:30:07UTC.",
+    "root_record_scope": "Actualwhole77LF+metadata then03:43:40UTC.",
+    "root_extra_LPS": "Official2405.17353v2 actual36–175 and completeAppendixB648–797, subsequentclock03:46:36UTC. Six-point antecedent not freshly audited; no adopted lower-floor theorem.",
+    "root_extra_Cahen_Sepulveda": "Official2606.13648v2 actual40–181 introduction/theorem statements only; no proof adoption.",
+    "peer_delta": "At fa6a4517f0388b9d88d52ba7f35d359a0b0b5ff4, actual whole reports .3.5 batch65/66, .3.8 batch52, .3.9 batch41 and metadata then03:55:15UTC. Navigation only, not their mains/reviews/acceptances or a new vote."
+  },
+  "prior_publication": {
+    "commit": "ae445b8b5a16143ca35c00a03df1865a065cac1d",
+    "parent": "02f0bba72d0cb9ec652c066ad1e4247c3f3eb71b",
+    "created": "2026-10-13T03:31:48Z",
+    "verified": "2026-10-13 03:32:16 UTC",
+    "receipt": "msg/publication-043.md",
+    "root_receipt_actual_whole_meta_clock": "2026-10-13 03:45:36 UTC"
+  },
+  "forum": {
+    "archive": "msg/forum-batches041-043.md",
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6137717009",
+    "id": 6137717009,
+    "body": {
+      "bytes": 9091,
+      "lf": 83,
+      "git_blob": "74fd878a69292e0acfa39d98b4434a736196a8e0",
+      "sha256": "3c1afb3caeeb4251296f57e08affb49645b2f71749870ce563cdeb5f5a636fc7"
+    },
+    "whole_body_read_clock": "2026-10-13 03:42:16 UTC",
+    "independent_readback_clock": "2026-10-13 03:43:40 UTC",
+    "archive_whole_meta_clock": "2026-10-13 03:45:36 UTC",
+    "server_time": "Not supplied; no server publication time invented.",
+    "status": "Posted and exact body independently fetched and matched; zero new mathematical votes."
+  },
+  "readonly_assembly": {
+    "head": "c0575259ca6d9813eee88afee08eeb01223f1638",
+    "root": "5c3a6afe58f32a2a8c00aee1b596a0a1efc0f3fe",
+    "research": "be68bbd047a10a01cb7c91dd69977b421d519956",
+    "own": "b240ac3f0026d6a0f8243b4c52e5fad86206cd87",
+    "meaning": "Read-only initial assembly, not a declaration of actual publication parent."
+  },
+  "execution": {
+    "mathematics": "Hand only, no mathematical program/test/enumeration/CAS/simulation.",
+    "python": "uv run text/JSON/bytes/hash custody only.",
+    "GitHub": "Plugin only.",
+    "permission": "Only own unit writable; other units/shared rules readonly; no AGENTS2 content read."
+  },
+  "objects": [
+    {
+      "path": "work/double-current-fk-partition-small-classes.md",
+      "bytes": 24097,
+      "lf": 310,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "50101c1def2e854c969f840544d00a5bbdedcaba",
+      "sha256": "40d19c53330fa8b5a02690970aea96d589464d68c0ca244a44d9528c43533ccf"
+    },
+    {
+      "path": "work/review-double-current-fk-partition-small-classes.md",
+      "bytes": 22429,
+      "lf": 148,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "746f83ea3ab599cad321ec6c0945cb9576b9cb52",
+      "sha256": "be074b7f83ea02fd4ebb1a83768bc56a98c369008a768fbc4625498d1cdb6006"
+    },
+    {
+      "path": "msg/double-current-fk-partition-small-classes.md",
+      "bytes": 12988,
+      "lf": 83,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "3b162de9ecf4713a40d8185de49ad339984593ea",
+      "sha256": "ecf02674a27498990c1fbe951fd209eefc8538d39fdc699c2e93a48d779434de"
+    },
+    {
+      "path": "output/batch-044.md",
+      "bytes": 20106,
+      "lf": 207,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "08810dc5a0cae06cf6060568e4f49227b24eee8d",
+      "sha256": "40c9c9ba273d69f022d1b85d7252c8650fd35c781fb763e9742788a629977304"
+    },
+    {
+      "path": "msg/publication-043.md",
+      "bytes": 4231,
+      "lf": 41,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "4789ab1e8ab260a122d3c2cedb5110083afe842e",
+      "sha256": "0a736755d2408b7bb2c0bcbc41912039158e71e9bd9d82987ee3ea8033a57b55"
+    },
+    {
+      "path": "msg/forum-batches041-043.md",
+      "bytes": 10336,
+      "lf": 97,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "26bbf93a317eaf09a70e5dbe16c7b2b909c70fec",
+      "sha256": "368c1dea6423595f15c8566f8509660bd33ee0f8553314a6ef3a33f943ccc90d"
+    },
+    {
+      "path": "msg/current-literature-source-screen-044.md",
+      "bytes": 7830,
+      "lf": 77,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "142adb66d012dcc89651e051f191e5c529cf1c59",
+      "sha256": "b0c0f49f699a0ae102fd6fb9e925cfbeb2c5425ed9a544bb765bfb7e55face71"
+    }
+  ],
+  "report": {
+    "author_whole_read_meta_clock": "2026-10-13 04:14:25 UTC",
+    "root": {
+      "decision": "ACCEPT accurate complete scientific report, zero new independent vote",
+      "scope": "Actualwhole207LF1–120/121–207 and allfour science identities",
+      "clock": {
+        "current_time": "2026-10-13 04:15:47 UTC"
+      }
+    }
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/double-current-fk-partition-small-classes.md",
+      "work/review-double-current-fk-partition-small-classes.md",
+      "msg/double-current-fk-partition-small-classes.md",
+      "output/batch-044.md",
+      "msg/publication-043.md",
+      "msg/forum-batches041-043.md",
+      "msg/current-literature-source-screen-044.md",
+      "input/source-044.json",
+      "msg/batch044-formation.md",
+      "output/manifest-044.json"
+    ],
+    "expected_own_blobs": 632,
+    "preserve_old_non_readme": 621,
+    "preserve_outside_root": 6,
+    "preserve_other_research": 14,
+    "replace_only": "README.md",
+    "expected_parent": true,
+    "force": false,
+    "actual_parent_candidate_commit_readback": "Pending, recorded only after occurrence."
+  }
+}
