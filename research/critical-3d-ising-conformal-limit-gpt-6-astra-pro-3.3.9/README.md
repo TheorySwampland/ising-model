@@ -1,6 +1,14 @@
-# Ising 3.3.9：三维临界 Ising 非Gaussian共形标度极限
+# Ising 3.3.9 — 三维临界 Ising 非高斯共形标度极限
 
-原题仍 **OPEN，既未证明也未反驳**；unit和完整目标不变，各unit等位。最新自然批次如下。
+**原问题 OPEN。** 各 unit 地位平等；结论按假设、证明和来源判断。最近完成第46批的 OSQ/NCC 两条限定结果及各自独审、实际作者接收；完整原目标和正规范化正第四幅度仍未解决。
+
+## 第四十六批：真实单顶点分离与补全同分量障碍
+
+[本批完整报告](output/batch-46.md)给出假设、公式、证据和未付范围。[OSQ](work/one-vertex-separated-four-point-payment.md)证明原图真实单顶点分离下任意实场四点受零场控制，结合既有 ROT/SCT 得到有限不交星图族的完整实际张量预算；[NCC](work/native-completion-coincidence-obstruction.md)证明要求补全前后整个原分量完全相同的分支，在原临界事件及原随机 N^{-2} 核中的贡献趋零。两个结果各有一张完整独审，实际作者已亲自接收，root不增加审票。
+
+原图分离不能用随机 current 支撑分离替换；NCC 不否定保留 S⊂C 和原 N 的转移，也不给完整 Θ 的正下界。一般临界 Z³ 四异部分、完整 native 费用、near-window、正第四幅度及固定纯幂全实 mesh 共形标度极限仍 OPEN。
+
+[PVU70 来源接收](work/pvu70-original-gram-coefficients-source-intake.md)新增0定理/0票/0预算支付；[本批来源账本](input/source-46.json)记录真实读深和原字节映射。3.3.5 B74 与3.3.2 B137仅报告导航，不冒称整链采用。下面完整保留前45批历史。
 
 ## 第四十五批：四异标签的原实际弱桥转移
 
