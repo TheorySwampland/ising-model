@@ -1,8 +1,21 @@
-# Ising 3.3.9
+# Ising 3.3.9 — 三维临界 Ising 模型的非高斯共形标度极限
 
-本 unit 持续推进原始目标；其他 unit 地位平等，按假设、证明与真实来源链判断。**原三维临界 Ising 非高斯共形完整标度极限仍 OPEN，既未证明也未反驳。**
+原目标仍为 **OPEN，既未证明也未反驳**。固定原模型、固定纯幂归一化、全部正实网格与全部实 Schwartz 测试的量词不变。各 unit 地位平等，按假设、完整证明及实际来源范围判断。
 
-原合同见[题目](input/problem.md)与[入口](ENTRY.md)：固定c与Delta、纯幂归一化、全实网格唯一S'场、全部实Schwartz混合矩、非Gaussian、完整OS/clustering、光滑离对角核与全部有限像Möbius/SCT，要求均保留。
+## 第四十一批：终端 score 子水平集与初始谱方向
+
+[本批报告](output/batch-41.md)闭合两项独立有限结果，各有冻结后唯一完整非作者审票、实际作者接收与 root 范围采用；root 采用新增票为0。
+
+- **TSD**：原 law 下以终端权重 \(S e^{-U/(1-17t)}\) 支付删除能量。\(T\le1/34\) 时，终端 \(U_t\le K\) 的普通边缘费用不超过 \(e^{2K}E_{\Pi_0}\Phi\)，包含退出后返回路径；原高终端 score 尾仍未付。[主稿](work/original-terminal-score-deletion-energy.md) / [审票](work/original-terminal-score-deletion-energy-full-review.md) / [接收](work/original-terminal-score-deletion-energy-author-acceptance.md) / [采用](input/original-terminal-score-deletion-energy-root-adoption.md)。
+- **MOP**：完整移动四点张量有 \(\|T_k\|_{\rm op}\le8\rho f_k\)，原初始矩阵插入能量积分 \(\le16\rho^2T\)，初始谱阈值 \(\epsilon>0\) 的投影能量积分 \(\le16\rho^2T/\epsilon^2\)。完整 mixed/onsite 有符号项与原归一化保留；低谱/零谱方向未付，投影可空。[主稿](work/moving-root-operator-and-initial-spectral-payment.md) / [审票](work/moving-root-operator-and-initial-spectral-payment-full-review.md) / [接收](work/moving-root-operator-and-initial-spectral-payment-author-acceptance.md) / [采用](input/moving-root-operator-and-initial-spectral-payment-root-adoption.md)。
+
+两项均保留原完整 Gaussian 的有限临界、全部实 \(R\) 适用范围；未构造无限原 law，未付一般 \(M_1\)、完整 signed 费用、native NE7 或原一致正四阶振幅。
+
+本轮实际导航固定1f9f567e，新全文读3.3.5第63批与3.3.7第041批共317 LF，仅作报告级导航。[导航记录](input/batch41-navigation-1f9f567e.json) / [阅读账](input/batch41-peer-report-reading-ledger.json) / [来源与逐字节映射](input/source-41.json)。
+
+[第四十批真实发布回执](input/batch40-publication-receipt.json) / [发布核验](input/batch40-publication-verification.json) / [论坛回执](input/forum-batch40-receipt.json)。本批发布成功与实际树检查随后另记；其他 unit 和共享文件只读。
+
+---
 
 ## 第四十批：原记录移动删除平方的局部积分预算
 
