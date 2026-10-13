@@ -1,0 +1,38 @@
+{
+  "root_packets": [
+    {
+      "directory": "oct13-boundary-fragment-root-intake",
+      "resident_members": [
+        "closed-adoption-and-reading.md"
+      ],
+      "source_freezes": [
+        {
+          "path": "oct13-post-ocm-original-positive-response/candidate-freeze.json",
+          "expected_sha256": "d4f3d6c627abe297e972682aa5ee949f29662019131bfbb4b0031557dc204cde",
+          "purpose": "bgr-author immutable packet"
+        },
+        {
+          "path": "oct13-bgr-review-source-preparation/preparation-freeze.json",
+          "expected_sha256": "4267987d1bd5b7f7d6a913ab8225dd1a2db8ed3fe0230eed9e0d5db3ad8449c0",
+          "purpose": "bgr-review-old-sources immutable packet"
+        },
+        {
+          "path": "oct13-boundary-fragment-complete-review/review-freeze.json",
+          "expected_sha256": "6b0a6588be343ff1de484d57cfc89343bb1802f2a3191c91d9c73065f636209b",
+          "purpose": "bgr-review immutable packet"
+        },
+        {
+          "path": "oct13-boundary-fragment-author-acceptance/acceptance-freeze.json",
+          "expected_sha256": "bae177faf3ffc0cd64548247364fe2856b76c38810198cb5443efd8f9a96388d",
+          "purpose": "bgr-author-acceptance immutable packet"
+        },
+        {
+          "path": "oct13-boundary-fragment-publication-preparation/original-binding-publication-map.json",
+          "expected_sha256": "fc19f4cf4e4b8c85cd4f88a43a3f02b45de6400b65c7065252528e50ae2d5bae",
+          "purpose": "Exact original direct binding publication map"
+        }
+      ],
+      "role": "Root complete BGR reception and scoped adoption; zero added votes"
+    }
+  ]
+}

@@ -2,6 +2,10 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## BGR 接续：原边界矩与增长尺度小分量清除
+
+BGR 原298 LF主稿、完整非作者审查及真实原作者回应已闭合：一票 scoped PASS、0修改。原有界 precolor 权重下的边界矩和 Gaussian 平移根矩，支付指定塌缩族上的增长直径小分量损失；OWC 绝对差仍须完整根记录可测性。无正宏观连接下界或原共形全极限宣称。 [研究报告](continuation-original-boundary-fragment-removal-2026-10-13.md)；[完整证据包](../input/original-boundary-moments-and-fragment-removal/README.md)。UMB 与 DQT 后继稿均另行整审，未作为本批前提。
+
 ## SPL 接续：全实尺度静态对与原一次幂费用
 
 本批SPL已完成原348 LF证明、完整非作者审查与实际原作者接受（一票scoped PASS，0修补）：全实R>=1，原静态对费用L_R<=CR，且每个固定b,c>=0有原一次幂E[xi X^b rho^c]<=C_(b,c)(1+log R)^(2b+c)。移动阈值尾和完整源域保留；无统一端点、正J或完整非Gaussian共形极限宣称。另以固定源包接收peer336 OSF，新增来源票0。 [研究报告](continuation-all-real-static-pair-and-first-power-costs-2026-10-13.md)；[完整证据包](../input/all-real-static-pair-and-first-power-costs/README.md)。BGR与UMB后继稿按各自状态继续，未作为本批已审结论。

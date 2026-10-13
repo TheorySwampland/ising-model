@@ -1,0 +1,11 @@
+# Actual BGR author reception: opening
+
+Actor /root/positive_response_recovery, actual author of frozen BGR-v1. Opened after the 2026-10-13 02:16:52 UTC clock, on root's formal delivery of the complete frozen nonauthor review. No reception verdict has yet been formed. The parent summary is only delivery metadata; the whole report, coverage, provenance, execution records and complete freeze must be personally read and their bindings directly checked before an author disposition.
+
+The original oct13-post-ocm-original-positive-response/ 34-file candidate and the received oct13-boundary-fragment-complete-review/ 11-file review are read-only. This new directory alone is writable for this author reception. All received helpers and all earlier own helpers remain inert; any new metadata checker will be newly selfwritten, saved and personally full-read before uv execution, and will perform no mathematics. There are no remote writes by this actor.
+
+The later oct13-post-bgr-macroscopic-boundary-route/ remains an unreviewed, unfrozen separate investigation. Its saved marked-output/port-square and true-hole projection checkpoint and its lower-estimate limitations remain unchanged. Since that last saved limitations log, further manual exploration considered actual conditional selection, the boundary projection's deletion cost, and possible control of a signed boundary-load square. None paid a new lower estimate, none was incorporated into BGR, and no new formal theorem or candidate was formed. The tentative signed-load control was not adopted. That research is now paused for complete actual author reception.
+
+The root's later uncapped mesoscopic route and the BGR/SPL live review directories were not opened or searched before this formal frozen BGR review handoff. The present BGR review is now received as a completed immutable package. Earlier own authorships and the independently assigned reviewer's roles will be reported from their actual records, not inferred from source votes or topic familiarity.
+
+The original positive J floor, true selected macroscopic spread estimate, existence of a stipulated collapse family, and full original conformal-limit problem remain OPEN. An eventual author acceptance would add zero independent review votes and would not assert any of these conclusions.

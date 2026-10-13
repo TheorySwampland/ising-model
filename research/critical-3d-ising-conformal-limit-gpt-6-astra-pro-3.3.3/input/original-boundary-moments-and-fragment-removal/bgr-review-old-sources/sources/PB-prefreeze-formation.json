@@ -1,0 +1,96 @@
+{
+  "formed_UTC": "2026-10-12T23:35:59.424066+00:00",
+  "status": "Author prefreeze documentation clarification; zero independent reviews; no frozen source or old packet changed.",
+  "records": [
+    {
+      "file": "checkpoint-02-native-saturated-ports-and-restoration-budget.md",
+      "old_identity": {
+        "bytes": 13960,
+        "LF": 168,
+        "CR": 0,
+        "sha256": "25586c2707cc1d949cd8e4c1b2a713dc2dd5b136514f31144c68d2f0d802ee64",
+        "git_blob": "79a9ab2676b8c090706bb71b1327a89c01085243"
+      },
+      "new_identity": {
+        "bytes": 14221,
+        "LF": 168,
+        "CR": 0,
+        "sha256": "fa78ae45a01352e031e8ae0a908e66312135789de44b482839f388eae206677a",
+        "git_blob": "a610fb35bf74008b5be132dd4ae74deb993b8980"
+      },
+      "steps": [
+        {
+          "before": " V=V_R,\\quad \\lambda=\\lambda_R,\\quad",
+          "after": " V=V_R,\\quad \\lambda=\\lambda_R=\\sum_z w_R(z)G_c(0,z),\\quad",
+          "reason": "Explicit original RPF1 normalization; previously retained through source reference."
+        },
+        {
+          "before": "This statement does not extend MP15's subcritical susceptibility-weighted row or its probability \\(Q\\). That row has different sources, mass and temperature from OSF.",
+          "after": "This statement does not extend MP15's subcritical susceptibility-weighted row or its probability \\(Q\\). That row has different sources, mass and temperature from OSF. Moreover its unit is \\(\\lambda^{\\rm MP}=V/W\\), whereas PB1 retains the original convolution unit \\(\\lambda=\\sum_z w_zG_c(0,z)\\). The deterministic critical score in PB9 needs neither unit, so PB10 uses only the original PB1 normalization.",
+          "reason": "Explicitly distinguish peer and native definitions of the same lambda symbol."
+        }
+      ],
+      "forward_inverse_exact": true
+    },
+    {
+      "file": "peer2-b129-b130-scope-intake.md",
+      "old_identity": {
+        "bytes": 8108,
+        "LF": 55,
+        "CR": 0,
+        "sha256": "c5c4274acd9c202c945a78755693b39b9b790466a81eec295de5697af8708135",
+        "git_blob": "96203d61feeb6986ef95d8d82865d1b0f0f2ca82"
+      },
+      "new_identity": {
+        "bytes": 8260,
+        "LF": 55,
+        "CR": 0,
+        "sha256": "abaecb1d95f0a610a85f41eac7f54b10d2d4ad1fbce46d1275ea0abb0ba5b51b",
+        "git_blob": "d7f0d32317498bba974af4971a4548ba74c63c56"
+      },
+      "steps": [
+        {
+          "before": "This is newer than the navigational cf09d8c9 pin supplied in the assignment.",
+          "after": "This is the definitive pin for this intake; the cf09d8c9 value supplied in the assignment was navigation only.",
+          "reason": "Remove an unnecessary ancestry/chronology assertion; no compare-commits call was made."
+        },
+        {
+          "before": "Its target is the nonnegative same-root exterior coalescence term weighted by \\(jX/V\\).",
+          "after": "Its target is the nonnegative same-root exterior coalescence term weighted by \\(jX/V\\), where \\(X=W_E/\\lambda^{\\rm OSF}\\) and \\(\\lambda^{\\rm OSF}=\\sum_z w_R(z)G_c(0,z)\\).",
+          "reason": "Expose original convolution normalization explicitly."
+        },
+        {
+          "before": "MP15 instead fixes beta=beta_c-s/(6lambda),",
+          "after": "MP14–15 instead uses lambda_MP=V_R/W_R and fixes beta=beta_c-s/(6lambda_MP),",
+          "reason": "Distinguish the peer unit from the original OSF convolution unit."
+        }
+      ],
+      "forward_inverse_exact": true
+    },
+    {
+      "file": "source-reading-ledger.md",
+      "old_identity": {
+        "bytes": 9119,
+        "LF": 62,
+        "CR": 0,
+        "sha256": "e77bdbd125427ece386d5a65175ee31606578fadbd6df417667f6ad316ac6deb",
+        "git_blob": "a4fde7b2aae6ba24805419f907f21a348dcbc686"
+      },
+      "new_identity": {
+        "bytes": 9168,
+        "LF": 62,
+        "CR": 0,
+        "sha256": "ead9d902fc0aab4e6437ccef8a3ca3436f27d24adabbfb6032514c9bf976888c",
+        "git_blob": "71f5b52e81c54bd96e3194da070fd4fa2887e62a"
+      },
+      "steps": [
+        {
+          "before": "Current fresh RPF work comprised the complete returned text-search matches and a complete LF140–270 read",
+          "after": "Current fresh RPF work comprised the complete returned text-search matches, LF15–30 including the exact convolution unit, and a complete LF140–270 read",
+          "reason": "Record the additional actual new normalization read."
+        }
+      ],
+      "forward_inverse_exact": true
+    }
+  ]
+}

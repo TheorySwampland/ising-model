@@ -1,0 +1,79 @@
+{
+  "map_identity": {
+    "bytes": 1001482,
+    "LF": 23726,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "fc19f4cf4e4b8c85cd4f88a43a3f02b45de6400b65c7065252528e50ae2d5bae",
+    "git_blob": "bf7ab6883bf4b297494b888a0fd8b314d4a5b16c"
+  },
+  "map_target": {
+    "kind": "exact_ordered_utf8_fragments",
+    "original_logical_destination_not_created": "input/original-boundary-moments-and-fragment-removal/publication-metadata/original-binding-publication-map.json",
+    "reconstruction_index": "input/original-boundary-moments-and-fragment-removal/exact-utf8-fragments/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/index.json",
+    "identity": {
+      "bytes": 1001482,
+      "LF": 23726,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "fc19f4cf4e4b8c85cd4f88a43a3f02b45de6400b65c7065252528e50ae2d5bae",
+      "git_blob": "bf7ab6883bf4b297494b888a0fd8b314d4a5b16c"
+    },
+    "fragment_count": 3
+  },
+  "files": [
+    {
+      "source": "oct13-boundary-fragment-publication-preparation/fragmented-objects/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/index.json",
+      "destination": "input/original-boundary-moments-and-fragment-removal/exact-utf8-fragments/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/index.json",
+      "expected": {
+        "bytes": 1970,
+        "LF": 56,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "e640a0242f650d952f9df46bc927c9c1117ddebc9027caa1637f5740a6982fa1",
+        "git_blob": "b119fd09bba077d182d1a52b9ee15d82364f88a7"
+      },
+      "role": "Whole identity and exact fragment reconstruction"
+    },
+    {
+      "source": "oct13-boundary-fragment-publication-preparation/fragmented-objects/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/part-0001.txt",
+      "destination": "input/original-boundary-moments-and-fragment-removal/exact-utf8-fragments/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/part-0001.txt",
+      "expected": {
+        "bytes": 400000,
+        "LF": 9866,
+        "CR": 0,
+        "final_LF": false,
+        "sha256": "177c57059e09017e4dd49d11852bcf476055dd1bd9abf25dc9e4822cd4c1e1d4",
+        "git_blob": "3dfa2c8c41fe8c57f6e1662a9702a9721fa21834"
+      },
+      "role": "Ordered exact UTF-8 bytes; concatenate without separators"
+    },
+    {
+      "source": "oct13-boundary-fragment-publication-preparation/fragmented-objects/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/part-0002.txt",
+      "destination": "input/original-boundary-moments-and-fragment-removal/exact-utf8-fragments/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/part-0002.txt",
+      "expected": {
+        "bytes": 400000,
+        "LF": 9697,
+        "CR": 0,
+        "final_LF": false,
+        "sha256": "6328d262fcc192820d18cefa3aa734a14242bfa0bd8b97259e176bd8b1e28356",
+        "git_blob": "ff593574c55bcbd5544c8a52a7184c6ff33752f8"
+      },
+      "role": "Ordered exact UTF-8 bytes; concatenate without separators"
+    },
+    {
+      "source": "oct13-boundary-fragment-publication-preparation/fragmented-objects/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/part-0003.txt",
+      "destination": "input/original-boundary-moments-and-fragment-removal/exact-utf8-fragments/bf7ab6883bf4b297494b888a0fd8b314d4a5b16c/part-0003.txt",
+      "expected": {
+        "bytes": 201482,
+        "LF": 4163,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "f6989e70e8ef63c2eb93687dc5b6d6c1f21d76ef388ed69dcbdc525745ec339c",
+        "git_blob": "06ecc9a20d7fddd2bf34b88c8b8f9296e8d70ff8"
+      },
+      "role": "Ordered exact UTF-8 bytes; concatenate without separators"
+    }
+  ],
+  "self_excluded": true
+}

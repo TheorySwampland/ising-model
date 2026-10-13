@@ -1,0 +1,148 @@
+{
+  "unit": "Ising 3.3.3",
+  "package": "input/original-boundary-moments-and-fragment-removal",
+  "fixed_main": "1049c7d0f4e9177eb7998c5dcdaa3dac9216c6e3",
+  "own_tree": "631dce24c354a3c45aae127c05de22eefa7e0917",
+  "maximum_object_fragment_bytes": 400000,
+  "original_packets": [
+    {
+      "label": "bgr-author",
+      "source_directory": "oct13-post-ocm-original-positive-response",
+      "freeze": "candidate-freeze.json",
+      "expected_sha256": "d4f3d6c627abe297e972682aa5ee949f29662019131bfbb4b0031557dc204cde",
+      "resident_files": 34,
+      "bound_count": 66,
+      "binding_sources": [
+        {
+          "document": "candidate-freeze.json",
+          "array_pointer": "/members_excluding_this_freeze",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        },
+        {
+          "document": "direct-source-identities.json",
+          "array_pointer": "/source_objects",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        }
+      ]
+    },
+    {
+      "label": "bgr-review-old-sources",
+      "source_directory": "oct13-bgr-review-source-preparation",
+      "freeze": "preparation-freeze.json",
+      "expected_sha256": "4267987d1bd5b7f7d6a913ab8225dd1a2db8ed3fe0230eed9e0d5db3ad8449c0",
+      "resident_files": 41,
+      "bound_count": 68,
+      "binding_sources": [
+        {
+          "document": "preparation-freeze.json",
+          "array_pointer": "/bound_objects",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        },
+        {
+          "document": "source-bindings.json",
+          "array_pointer": "/OSF_exact_copies",
+          "path_pointer": "/origin",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        },
+        {
+          "document": "source-bindings.json",
+          "array_pointer": "/own_retained_complete_sources",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        },
+        {
+          "document": "source-bindings.json",
+          "array_pointer": "/own_reading_evidence",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        }
+      ]
+    },
+    {
+      "label": "bgr-review",
+      "source_directory": "oct13-boundary-fragment-complete-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "6b0a6588be343ff1de484d57cfc89343bb1802f2a3191c91d9c73065f636209b",
+      "resident_files": 11,
+      "bound_count": 112,
+      "binding_sources": [
+        {
+          "document": "review-freeze.json",
+          "array_pointer": "/bound_objects",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        },
+        {
+          "document": "candidate-reception.json",
+          "array_pointer": "/bound_objects",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        },
+        {
+          "document": "supplemental-reading-evidence.json",
+          "array_pointer": "/bound_objects",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        }
+      ]
+    },
+    {
+      "label": "bgr-author-acceptance",
+      "source_directory": "oct13-boundary-fragment-author-acceptance",
+      "freeze": "acceptance-freeze.json",
+      "expected_sha256": "bae177faf3ffc0cd64548247364fe2856b76c38810198cb5443efd8f9a96388d",
+      "resident_files": 7,
+      "bound_count": 119,
+      "binding_sources": [
+        {
+          "document": "acceptance-freeze.json",
+          "array_pointer": "/members",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        },
+        {
+          "document": "actual-reception-identities.json",
+          "array_pointer": "/bound_objects",
+          "path_pointer": "/path",
+          "identity_pointer": "/identity",
+          "row_pointer": "",
+          "path_base": "workspace",
+          "mode": "array"
+        }
+      ]
+    }
+  ]
+}
