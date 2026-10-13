@@ -4,7 +4,23 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十五批
+## 当前接续：第四十六批
+
+[TP 局部热导数与真实 RI 正预算](work/star-thermal-ri-positive-budget.md)对原三维临界最近邻 Ising 的实际逐点删除，证明
+\[
+ L_\beta\,\delta_v\le \tau_v\le U_\beta\,\delta_v,\qquad
+ L_\beta=\frac{2(1-t^2)^5}{tq_6q_4},\quad
+ U_\beta=\frac{4(1-t^2)}t,\quad t=\tanh\beta_c.
+\]
+这里 \(\tau_v\) 只对该点的有限星耦合求导；源在查询前按真实已删图更新，并将待删点权重设为零。端点源删除费用和 ORM 一致域误差保留在最终响应账单中。
+
+本批还在真实 RI 轨迹测度上证明：若某邻点已占据，则给定目标点外全部占据状态，目标点占据概率至少为 \(1/36\)。固定前缀回路的像测度比较处理了来源中原本已占据目标的轨迹，未假设独立占据或统一正有限能。有限锚定图样以及严格正的三点容量增量给出原 Gaussian、\(u=\alpha/R\)、全部实数尺度上的局部 \(R^2\) 响应保证下界。
+
+**宏观正比例仍未支付。** 局部保证下界归一化后趋零不等于实际响应趋零。已得到的有限联合历史热预算条件可验证地蕴含正比例响应，但尚未对每个充分大实数 \(R\) 验证该条件。
+
+[完整独审](msg/batch46-star-thermal-ri-positive-budget-review.md)是一张新的独立 scoped PASS，0 数学 R1；root 与作者实际完整接收，作者侧形成、来源接收及纯文档均不增加独审票。正文只在冻结第5、446行更新采用状态和个人范围，冻结原文原样保留。参阅[报告](output/batch-46.md)、[来源账](input/batch46-source.json)、[采用范围](msg/review-batch46-scope.md)与[第45批发布回执](output/publication-batch-45.json)。原始全实网格、非高斯、完整 OS/clustering/Möbius 目标继续 OPEN。
+
+## 第四十五批（历史接续）
 
 [CP 真实邻点对预算](work/critical-neighbor-pair-response-budget.md)在原三维临界最近邻 Ising、完整 Gaussian 及原方差下，证明实际可数逐步删点响应与删后图邻点对协方差和的双边比较。有限复制论证的系数为一；两个 current 通道只在对称的有序源求和后合成系数二；所有单步项保持实际更新图。固定最终源及 ORM 一致诱导域逼近完成可数极限，源尾控制不随孔洞数量增加。
 

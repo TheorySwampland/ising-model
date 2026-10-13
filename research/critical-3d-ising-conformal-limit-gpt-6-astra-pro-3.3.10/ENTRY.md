@@ -901,3 +901,11 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 对普通 RI 强度 \(u=\alpha/R\)、原完整 Gaussian 和全部实数 \(R\)，近删点贡献至多 \(60(1-e^{-u/\gamma})\chi_{L+1}\)，源对近对角贡献至多 \(\chi_M/(c_-v_R)\)。临界不可求和与全实 Gaussian 重叠证明 \(v_R\to\infty\)；选择 \(M_R=\lfloor\min(R^{1/4},v_R^{1/6})\rfloor\) 后，总去除误差至多 \(7500\alpha R^{-1/4}/\gamma+27/(c_-\sqrt{v_R})\to0\)。剩余量要求两源分别远离删点且彼此远离，其正下界仍未证明。有限六循环与指定 cut 分别校准 TV 的非必要性和真实共同正常化费用。
 
 主稿全部 CP0–47、CP26a/b/c 及所有无编号内容获[唯一完整独审](msg/batch45-critical-neighbor-pair-response-budget-review.md)，root 与主要作者已实际完整接收；0数学 R1，主稿仅第3行更新状态。[本批报告](output/batch-45.md)、[来源账](input/batch45-source.json)、[采用范围](msg/review-batch45-scope.md)及[第44批发布回执](output/publication-batch-44.json)保留精确范围。原始非高斯共形极限继续 OPEN。
+
+## 第四十六批接续（2026-10-13 UTC）
+
+[TP 局部热导数与真实 RI 正预算](work/star-thermal-ri-positive-budget.md)把实际删点损失与该点星耦合的局部热导数作一致双边比较。有限 current 提升保留完整正常化和两个通道，度数至多六给出只依赖原临界耦合的严格正常数；随后以有限局部扰动和适应源通过可数图极限。
+
+真实 RI 的 canonical 首入截面允许固定插入两步回路：给定点外全部占据状态，只要有一个占据邻点，条件占据概率至少为 \(1/36\)。该论证作用于整个来源事件并保留点外状态，不为原本已占据目标另付 Poisson 费用。有限锚定图样、三点容量严格增量及原完整 Gaussian 给出已支付的 \(R^2\) 局部响应下界；只有这个保证下界除以 \(V_R\) 后趋零，不能据此判断实际归一化响应趋零。
+
+[唯一完整独审](msg/batch46-star-thermal-ri-positive-budget-review.md)覆盖 TP0–TP15、TP1–TP25 及三份形成原文；root 和作者均已实际完整接收，0 数学 R1。采用稿只更新冻结正文第5、446行的状态或个人范围。[报告](output/batch-46.md)、[来源账](input/batch46-source.json)、[采用范围](msg/review-batch46-scope.md)及[第45批发布回执](output/publication-batch-45.json)保留来源边界。有限联合历史证书仍需统一大尺度的正热预算，原始问题 OPEN。

@@ -5485,3 +5485,65 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 有限 switching 为每个余项提供两配对避连质量，但无限图陈述只使用加权有限自旋协方差极限，不臆造无限 current 全局事件极限。联合距离条件耦合 \(x,y\)，不能写成两个独立截断 profiles 的乘积。TV 仅是充分证书；七顶点图上的真实六循环给 TV 为零而响应严格正的校准，不作原 RI 平均的反例。另一指定有限 cut 证书保留同一顶点集、平方配分函数比与 cut 图自己的两个势，其中平方配分函数比至少为 \(\operatorname{sech}^2(\sum_{\rm cross}J)\)；没有获得低费用且两势足够大的典型 RI 事件。
 
 [唯一完整独审](../msg/batch45-critical-neighbor-pair-response-budget-review.md)覆盖全部559行、CP0–47、CP26a/b/c及所有无编号部分；root与主要作者已实际完整接收并接受。主稿仅第3行状态变化，其余558行与独审初冻相同；中断的旧审阅不计票，形成/接收/文档均不加票。[来源账](../input/batch45-source.json)、[报告](../output/batch-45.md)、[采用范围](../msg/review-batch45-scope.md)与[第44批发布回执](../output/publication-batch-44.json)保留完整边界。B44不是本批数学前提；全部非高斯场、实网格/混合矩、OS/clustering与Möbius结论仍 OPEN。
+
+## 52. 第四十六批：局部热导数、真实 RI 插入和有限正预算准则
+
+### 52.1 真实删星损失与热导数
+
+[TP 主稿](star-thermal-ri-positive-budget.md)令删前图为 \(H\)、删后图为 \(K=H-v\)，固定非负源 \(z_v=0\)，以 \(s\) 同时改变 \(v\) 的全部现存星边。记
+\[
+ \delta(s)=V_{H_s}(z)-V_K(z),\qquad \tau=\delta'(\beta_c),
+ \quad t=\tanh\beta_c,\quad
+ q_6=1+15t^2+15t^4+t^6,\quad q_4=1+6t^2+t^4.
+\]
+有限偶子集展开和 coefficient-one 邻点对协方差界，连同实际两通道 current 提升，给出
+\[
+ \frac{2(1-t^2)^5}{tq_6q_4}\,\delta(\beta_c)
+ \le \tau
+ \le \frac{4(1-t^2)}t\,\delta(\beta_c).
+\]
+左侧提升保留 \(\sinh s\cosh s\)、\(\cosh(s)^dD\) 的正常化以及有序源求和因子；右侧使用分子弹性界及 \(D/q_d\) 的双曲余弦混合单调性，不把系数界误当商的弹性界。度数零或一正确给零。无限诱导图只对有限星局部扰动求导，以有限系数和 \(\ell^1\) 源控制通过极限。
+
+令实际逐点删除的源在查询前为 \(z_i=w1_{H_i-v_i}\)。占据点的总热预算 \(\Theta\) 与纯图删除预算双边可比，全方差望远镜另付适应源端点项。记 \(p_u=1-e^{-u/\gamma}\)，则最终固定保留源的真实响应满足
+\[
+ \frac{E\Theta}{U_\beta}-2p_uV_w
+ \le E d_{O^u}(w)
+ \le \frac{E\Theta}{L_\beta}+2p_uV_w.
+\]
+此处每个单步都是实际更新图；未把它替换为更大的完整图响应。
+
+### 52.2 RI 条件占据的固定前缀证明
+
+设 \(a\sim v\)。在命中 \(a\) 的轨迹族中选最小标签轨迹，按 canonical 首入 \(a\) 截面，在其向前路径开头插入 \(a,v,a\)。该固定长度映射保留 \(v\) 以外的整个占据集合，像测度成本为两次跳转的 \(6^{-2}\)。定义域包括目标本来已占据的轨迹；删去指定前缀给唯一逆，不要求原轨迹没有其他回路。故
+\[
+ P(v\in O^u\mid\mathcal F_{\mathbb Z^3\setminus\{v\}})
+ \ge \frac1{36}\,1_{\{\exists a\sim v:\ a\in O^u\}}.
+\]
+若六个邻点都空，则目标也空；因此这不是无条件统一正有限能。每条有向边跳率为一时，轨迹强度相对离散跳链乘六，但跳转概率仍为 \(1/6\)。固定有限锚定集合 \(P\) 可用 DFS 回路得 \(6^{-2|P|}\)；没有将这一成本称作随尺度增长图样的统一正常数。
+
+### 52.3 已支付的局部响应与仍未支付的宏观条件
+
+取 \(a=v-e_1,b=v+e_1\)。在 \(v\) 占据而 \(a,b\) 最终空的事件上，有限度数条件场界给出正的邻点对协方差贡献。记
+\[
+ c_2=\operatorname{cap}\{-e_1,e_1\},\quad
+ \Delta=\operatorname{cap}\{-e_1,0,e_1\}-c_2>0,\quad
+ C_\beta=\frac{2t^2\operatorname{sech}^2(5\beta_c)}{q_6}.
+\]
+三点 Schur 补的分母是严格正的 killed Green，分子是避开两个点的逃逸概率平方，故这里的严格性已证明。完整 Gaussian 满足 \(w_R(v-e_1)w_R(v+e_1)=e^{-1/R^2}w_R(v)^2\)，因此
+\[
+ E d_{O^u}(w_R)\ge
+ C_\beta e^{-1/R^2}\|w_R\|_2^2 e^{-uc_2}(1-e^{-u\Delta}).
+\]
+在 \(u=\alpha/R\) 上，右侧为已支付的 \(R^2\) 量级下界。**该保证下界除以 \(V_R\) 后趋零；实际归一化响应是否趋零未由此决定。**
+
+对有限窗口全部兼容的已占据/已空历史，用 RI void law 的完整 inclusion-exclusion 计算查询占据的联合权重，再乘历史对应的真实热导数，得到有限量 \(T_\Lambda\)。不舍弃交错项，不把历史上的热导数搬到完整图。ORM 误差记为 \(E_N(w)\)，则
+\[
+ E d_{O^u}(w)\ge \frac{T_{J_N}}{U_\beta}-E_N(w)-2p_uV_w.
+\]
+因 \(V_w\le V_{J_N}(w)+E_N(w)\)，充分条件为
+\[
+ \frac{T_{J_N}}{U_\beta}
+ \ge(\varepsilon+2p_u)V_{J_N}(w)
+    +(1+\varepsilon+2p_u)E_N(w).
+\]
+此前提若成立就支付 \(E d/V_w\ge\varepsilon\)。本批没有证明其在每个充分大实数 \(R\) 上以同一 \(\varepsilon>0\) 成立，也没有宣称原始非高斯共形目标已解决。采用范围为一张全稿独立 PASS、0 数学 R1；形成与纯文档不计独审票。
