@@ -1,0 +1,93 @@
+{
+  "root_packets": [
+    {
+      "directory": "oct13-root-source-intake",
+      "role": "Actual root OCM/FPM whole-review and actual-author reception, bounded peer-source intake, no new proof or independent votes",
+      "resident_members": [
+        "late-source-and-fpm-review-reception.md",
+        "fpm-author-reception-spec.json",
+        "receive_late_packets.py",
+        "receive_frozen_sources.py",
+        "final-readback.md",
+        "direct-fpm-author-reception.json",
+        "ocm-review-reception-spec.json",
+        "reception-spec.json",
+        "direct-source-reception.json",
+        "receive_frozen_candidates.py",
+        "post-reception-reading-and-state.md",
+        "primary-statement-scope.json",
+        "pointwise-lower-bound-primary-scope.md",
+        "direct-ocm-author-reception.json",
+        "receive_ocm_review.py",
+        "forum-source-locator-observation.json",
+        "receive_fpm_author.py",
+        "receive_ocm_author.py",
+        "candidate-reception-spec.json",
+        "ocm-author-reception-spec.json",
+        "ocm-whole-review-and-author-reception.md",
+        "opening-and-scope.md",
+        "direct-candidate-reception.json",
+        "direct-late-reception.json",
+        "direct-ocm-review-reception.json",
+        "late-reception-spec.json"
+      ],
+      "source_freezes": [
+        {
+          "path": "oct12-post-apq-adaptive-response-route/candidate-freeze.json",
+          "expected_sha256": "94d4daad32e51d90e89466684e55cabea8727df6c179003ee985127d35d01615",
+          "purpose": "ocm-author"
+        },
+        {
+          "path": "oct13-ordinary-completion-complete-review/review-freeze.json",
+          "expected_sha256": "5039e12f682e62c63a8df1670de5076ec4ca70a389fffa019b83c415f183bd63",
+          "purpose": "ocm-review"
+        },
+        {
+          "path": "oct13-ordinary-completion-author-acceptance/author-acceptance-freeze.json",
+          "expected_sha256": "146d164835c54103adb0953831821386e87d007a8f48b1fd568673701f24c38b",
+          "purpose": "ocm-author-acceptance"
+        },
+        {
+          "path": "oct12-original-first-power-mixed-cost-route/candidate-freeze.json",
+          "expected_sha256": "07bdafb1fa0ea0e6d829010683a9cdc210fd4570fe192a3f6fa7bbcad2b5efd1",
+          "purpose": "fpm-author"
+        },
+        {
+          "path": "oct13-first-power-complete-review/review-freeze.json",
+          "expected_sha256": "095b80f9f5c1ac4be350e316f4f3aa79ecf0bb34bdd94471b4ed6799acc65821",
+          "purpose": "fpm-review"
+        },
+        {
+          "path": "oct13-first-power-author-acceptance/author-acceptance-freeze.json",
+          "expected_sha256": "009c1031a6dcbac37503a962733700c0b190549aba5e70aff0713cb086d2910e",
+          "purpose": "fpm-author-acceptance"
+        },
+        {
+          "path": "oct12-adaptive-comparison-old-source-preparation/preparation-freeze.json",
+          "expected_sha256": "6570540e9e8aca0167f1ab06babf94e52e02ea9a3d772ca600a9f0ced5fc6c5d",
+          "purpose": "adaptive-old-sources"
+        },
+        {
+          "path": "oct12-peer336-all-real-source-intake/intake-freeze.json",
+          "expected_sha256": "c92632cb4a6c03560d11fdd42838217cae0b0d27a83bae951eea3fee3d7daa89",
+          "purpose": "peer336-b36"
+        },
+        {
+          "path": "oct13-peer336-all-real-old-source-preparation/preparation-freeze.json",
+          "expected_sha256": "d34f9de9754984698e1edd224632d5aef41e4a32aed3330db0cc49863d2a14b7",
+          "purpose": "all-real-old-sources"
+        },
+        {
+          "path": "oct13-peer3310-infinite-component-source-intake/intake-freeze.json",
+          "expected_sha256": "d3426d86f8ee74852cd714833a9caf3871c64f7628191328a18bbf009c4777bf",
+          "purpose": "peer3310-b41"
+        },
+        {
+          "path": "oct13-peer336-bsc-root-source-intake/intake-freeze.json",
+          "expected_sha256": "20acf2f91610ac2aed39283767e36d21491f956607a72eed2b0a0a4d6d7fb96f",
+          "purpose": "peer336-bsc"
+        }
+      ]
+    }
+  ]
+}

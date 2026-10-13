@@ -1,0 +1,235 @@
+{
+  "actor": "/root",
+  "unit": "Ising 3.3.3",
+  "recorded_after_utc": "2026-10-13T00:49:45.859619+00:00",
+  "ocm_actual_author_acceptance_received": true,
+  "fpm_actual_author_acceptance_received": true,
+  "whole_reviews": {
+    "OCM": 1,
+    "FPM": 1
+  },
+  "root_independent_votes": 0,
+  "root_new_proofs": 0,
+  "roles_and_adoption": {
+    "OCM": {
+      "author": "/root/positive_response_recovery",
+      "whole_reviewer": "/root/p70_source_recovery",
+      "whole_independent_votes": 1,
+      "actual_author_acceptance": true,
+      "required_changes": 0,
+      "proof_repairs": 0
+    },
+    "FPM": {
+      "author": "/root/blc_adoption_recovery",
+      "whole_reviewer": "/root/positive_response_recovery",
+      "whole_independent_votes": 1,
+      "actual_author_acceptance": true,
+      "required_changes": 0,
+      "proof_repairs": 0
+    },
+    "root_independent_votes": 0,
+    "ancestor_votes_added": 0,
+    "original_problem": "OPEN"
+  },
+  "original_problem": "OPEN",
+  "root_whole_mathematical_bodies": {
+    "OCM_main": [
+      "1e6f82",
+      "d1f223"
+    ],
+    "OCM_review": [
+      "efa819"
+    ],
+    "OCM_coverage": [
+      "26ceec"
+    ],
+    "OCM_actual_author_acceptance": [
+      "9c3155"
+    ],
+    "FPM_main": [
+      "8c38ae"
+    ],
+    "FPM_review": [
+      "150bfa"
+    ],
+    "FPM_coverage_and_scope": [
+      "15a088"
+    ],
+    "FPM_actual_author_acceptance": [
+      "37ea0e"
+    ],
+    "peer336_BSC_scope": "Whole fixed-commit main/review/actual acceptance, both ledgers, request and B37 report; separately frozen bounded depth, no inherited 51-LF early formation or all ancestors."
+  },
+  "root_direct_receptions": [
+    {
+      "path": "oct13-root-source-intake/direct-source-reception.json",
+      "created_utc": "2026-10-13T00:09:44.461227+00:00",
+      "identity_checks": 138,
+      "identity_differences": 0,
+      "file_set_checks": 2,
+      "file_set_differences": 0,
+      "all_rows_parsed": true,
+      "each_row_difference_empty": true
+    },
+    {
+      "path": "oct13-root-source-intake/direct-candidate-reception.json",
+      "created_utc": "2026-10-13T00:17:24.587245+00:00",
+      "identity_checks": 77,
+      "identity_differences": 0,
+      "file_set_checks": 2,
+      "file_set_differences": 0,
+      "all_rows_parsed": true,
+      "each_row_difference_empty": true
+    },
+    {
+      "path": "oct13-root-source-intake/direct-late-reception.json",
+      "created_utc": "2026-10-13T00:35:36.082347+00:00",
+      "identity_checks": 169,
+      "identity_differences": 0,
+      "file_set_checks": 4,
+      "file_set_differences": 0,
+      "all_rows_parsed": true,
+      "each_row_difference_empty": true
+    },
+    {
+      "path": "oct13-root-source-intake/direct-fpm-author-reception.json",
+      "created_utc": "2026-10-13T00:37:10.799152+00:00",
+      "identity_checks": 50,
+      "identity_differences": 0,
+      "file_set_checks": 3,
+      "file_set_differences": 0,
+      "all_rows_parsed": true,
+      "each_row_difference_empty": true
+    },
+    {
+      "path": "oct13-root-source-intake/direct-ocm-review-reception.json",
+      "created_utc": "2026-10-13T00:40:29.562090+00:00",
+      "identity_checks": 76,
+      "identity_differences": 0,
+      "file_set_checks": 2,
+      "file_set_differences": 0,
+      "all_rows_parsed": true,
+      "each_row_difference_empty": true
+    },
+    {
+      "path": "oct13-root-source-intake/direct-ocm-author-reception.json",
+      "created_utc": "2026-10-13T00:49:45.859619+00:00",
+      "identity_checks": 84,
+      "identity_differences": 0,
+      "file_set_checks": 3,
+      "file_set_differences": 0,
+      "all_rows_parsed": true,
+      "each_row_difference_empty": true
+    }
+  ],
+  "frozen_packets": [
+    {
+      "label": "ocm-author",
+      "directory": "oct12-post-apq-adaptive-response-route",
+      "freeze": "candidate-freeze.json",
+      "sha256": "94d4daad32e51d90e89466684e55cabea8727df6c179003ee985127d35d01615",
+      "resident_files": 13,
+      "explicit_binding_statements_to_map": 42
+    },
+    {
+      "label": "ocm-review",
+      "directory": "oct13-ordinary-completion-complete-review",
+      "freeze": "review-freeze.json",
+      "sha256": "5039e12f682e62c63a8df1670de5076ec4ca70a389fffa019b83c415f183bd63",
+      "resident_files": 12,
+      "explicit_binding_statements_to_map": 75
+    },
+    {
+      "label": "ocm-author-acceptance",
+      "directory": "oct13-ordinary-completion-author-acceptance",
+      "freeze": "author-acceptance-freeze.json",
+      "sha256": "146d164835c54103adb0953831821386e87d007a8f48b1fd568673701f24c38b",
+      "resident_files": 7,
+      "explicit_binding_statements_to_map": 83
+    },
+    {
+      "label": "fpm-author",
+      "directory": "oct12-original-first-power-mixed-cost-route",
+      "freeze": "candidate-freeze.json",
+      "sha256": "07bdafb1fa0ea0e6d829010683a9cdc210fd4570fe192a3f6fa7bbcad2b5efd1",
+      "resident_files": 12,
+      "explicit_binding_statements_to_map": 33
+    },
+    {
+      "label": "fpm-review",
+      "directory": "oct13-first-power-complete-review",
+      "freeze": "review-freeze.json",
+      "sha256": "095b80f9f5c1ac4be350e316f4f3aa79ecf0bb34bdd94471b4ed6799acc65821",
+      "resident_files": 9,
+      "explicit_binding_statements_to_map": 42
+    },
+    {
+      "label": "fpm-author-acceptance",
+      "directory": "oct13-first-power-author-acceptance",
+      "freeze": "author-acceptance-freeze.json",
+      "sha256": "009c1031a6dcbac37503a962733700c0b190549aba5e70aff0713cb086d2910e",
+      "resident_files": 7,
+      "explicit_binding_statements_to_map": 49
+    },
+    {
+      "label": "adaptive-old-sources",
+      "directory": "oct12-adaptive-comparison-old-source-preparation",
+      "freeze": "preparation-freeze.json",
+      "sha256": "6570540e9e8aca0167f1ab06babf94e52e02ea9a3d772ca600a9f0ced5fc6c5d",
+      "resident_files": 29,
+      "explicit_binding_statements_to_map": 65
+    },
+    {
+      "label": "peer336-b36",
+      "directory": "oct12-peer336-all-real-source-intake",
+      "freeze": "intake-freeze.json",
+      "sha256": "c92632cb4a6c03560d11fdd42838217cae0b0d27a83bae951eea3fee3d7daa89",
+      "resident_files": 72,
+      "explicit_binding_statements_to_map": 71
+    },
+    {
+      "label": "all-real-old-sources",
+      "directory": "oct13-peer336-all-real-old-source-preparation",
+      "freeze": "preparation-freeze.json",
+      "sha256": "d34f9de9754984698e1edd224632d5aef41e4a32aed3330db0cc49863d2a14b7",
+      "resident_files": 13,
+      "explicit_binding_statements_to_map": 50
+    },
+    {
+      "label": "peer3310-b41",
+      "directory": "oct13-peer3310-infinite-component-source-intake",
+      "freeze": "intake-freeze.json",
+      "sha256": "d3426d86f8ee74852cd714833a9caf3871c64f7628191328a18bbf009c4777bf",
+      "resident_files": 55,
+      "explicit_binding_statements_to_map": 54
+    },
+    {
+      "label": "peer336-bsc",
+      "directory": "oct13-peer336-bsc-root-source-intake",
+      "freeze": "intake-freeze.json",
+      "sha256": "20acf2f91610ac2aed39283767e36d21491f956607a72eed2b0a0a4d6d7fb96f",
+      "resident_files": 20,
+      "explicit_binding_statements_to_map": 19
+    }
+  ],
+  "source_depth": {
+    "root_semantic_json_scope": "Complete JSON parsing and explicit selected fields; not a row-by-row whole semantic read unless separately recorded.",
+    "peer336_B36": "Source actor's full GRM/ATR/AW receipts retained; root main/review/acceptance reading for GRM only, plus full intake assessments and roles.",
+    "peer3310_B41": "Root complete intake assessment/role/execution reading, not root whole ICRL main/review or all ancestors.",
+    "SP": "Actual contributor integration does not claim full 239-LF mathematical-review author reading.",
+    "NFK_CFK": "Missing native acceptance or unavailable earlier mathematical bodies remain missing at bounded actual scope.",
+    "forum": "Two exact newly arrived source-locator comments read; no new post; original fixed proofs determine adoption.",
+    "AGENTS2": "Body unread, unhashed, uncopied; entire old peer337 packet excluded."
+  },
+  "scope_limits": [
+    "OCM ordinary completion only; noncompletion mass tends to two on supplied deficit-collapse families.",
+    "Record-measurable actual RPF/CMU rows only; original K_G and observer retained.",
+    "FPM exact first power and fixed-family conditional static cost; all-real uniform cost unpaid.",
+    "Gaussian common mass and coefficient upper comparisons do not pay signed original positive J.",
+    "Fixed pure-power unique all-real mesh nonGaussian conformal-limit goal remains OPEN."
+  ],
+  "metadata_policy": "Only root-authored and actually fully read finite metadata/text sources executed through uv; all received helpers inert.",
+  "old_backend_complete_shutdown": "UNKNOWN",
+  "next_routes": "Separate actual original static-pair-sum and positive-response directories; no future result adopted or used as this batch premise.",
+  "remote_publication": "Not yet performed. Fresh same-unit guard, whole immutable raw UTF-8 readbacks and protected complements will be recorded afterward."
+}

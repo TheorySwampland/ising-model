@@ -1,0 +1,24 @@
+{
+  "schema": "ising-3.3.6/aw-prefreeze-author-notation-scope-clarifications/v1",
+  "formed_at_utc": "2026-10-12T21:11:42.154158+00:00",
+  "actor": "/root/noncollision_response_review",
+  "stage": "Before any AW whole independent review and before author freeze",
+  "initial_main": {"path":"asymmetric-wheel-compensation-development/formation/initial-main-draft.md","bytes":29175,"LF":443,"cr_count":0,"sha256":"c51dfe61eebf7edd4bfa5f0e3a5f0a3e0fcb38d0da754193f20834cc287f6f1c","git_blob":"559ca0d0b3cd193752a7f7dd13d22525425d4a1c"},
+  "initial_main_saved_readback": {"ranges":[[1,210],[211,443]],"completed_at_utc":"2026-10-12 21:10:37 UTC","untruncated":true},
+  "clarified_main": {"path":"asymmetric-wheel-compensation-development/arbitrary-strength-wheel-native-compensation.md","bytes":29264,"LF":443,"cr_count":0,"sha256":"3a3b518b361b2a113ac3586d111d74f696ae526929271b9ae9c550693518ecc9","git_blob":"4e0b852b31420f9253564a402d92de84e8e9e626"},
+  "ordered_text_changes": [
+    {"old_utf8":" H=Z_{\\rm rim}(b),","new_utf8":" H=Z_{\\rm rim}(b_1,b_2,b_3,b_4),","byte_start_0_based_at_step":3899,"LF_1_based":34,"old_bytes":18,"new_bytes":32,"reason":"Name the four native rim strengths explicitly; unindexed b denotes the cone pair moment.","pre_step_sha256":"c51dfe61eebf7edd4bfa5f0e3a5f0a3e0fcb38d0da754193f20834cc287f6f1c","post_step_sha256":"9e89399037858d33e139cb9ebb54cbbc984959bc2cc6261cdb3442a297133916"},
+    {"old_utf8":" B={}&(P-M)(N^2-1)","new_utf8":" \\mathcal B={}&(P-M)(N^2-1)","byte_start_0_based_at_step":12388,"LF_1_based":239,"old_bytes":18,"new_bytes":27,"reason":"Distinguish the nonnegative scalar corner coefficient from the marked pair B.","pre_step_sha256":"9e89399037858d33e139cb9ebb54cbbc984959bc2cc6261cdb3442a297133916","post_step_sha256":"0b24baa9cccc8c0e8b8aed7b512d183211b6a3d9a1e75ea9c0129bfef3ee1bdc"},
+    {"old_utf8":" B=(PQ+1)(M+N)-(P+Q)(MN+1):","new_utf8":" \\mathcal B=(PQ+1)(M+N)-(P+Q)(MN+1):","byte_start_0_based_at_step":12549,"LF_1_based":246,"old_bytes":27,"new_bytes":36,"reason":"Carry the scalar notation consistently into its expansion identity.","pre_step_sha256":"0b24baa9cccc8c0e8b8aed7b512d183211b6a3d9a1e75ea9c0129bfef3ee1bdc","post_step_sha256":"7d1f4d51b32987b67db8b6d77f3122eafc60bd86865343763a5fbcb365245e04"},
+    {"old_utf8":" C_{11}=(H-1)B","new_utf8":" C_{11}=(H-1)\\mathcal B","byte_start_0_based_at_step":12806,"LF_1_based":255,"old_bytes":14,"new_bytes":23,"reason":"Carry the scalar notation consistently into the corner formula.","pre_step_sha256":"7d1f4d51b32987b67db8b6d77f3122eafc60bd86865343763a5fbcb365245e04","post_step_sha256":"60ee31be1310925ce6c8de1f1fe35dfa8681cffa6e87dc46a9ab4f0237c45b5c"},
+    {"old_utf8":"The wheel itself has triangles and is not generally a nearest-neighbor cubic-lattice subgraph.","new_utf8":"With all eight strengths positive, the wheel has triangles and is not a nearest-neighbor cubic-lattice subgraph.","byte_start_0_based_at_step":17452,"LF_1_based":330,"old_bytes":94,"new_bytes":112,"reason":"Make the active-triangle statement explicit at positive strengths without extending it to zero-edge patterns.","pre_step_sha256":"60ee31be1310925ce6c8de1f1fe35dfa8681cffa6e87dc46a9ab4f0237c45b5c","post_step_sha256":"fe862a5913f18e488592e510ffce04b3240fa43f265cd3d4da4c2f056b69befb"},
+    {"old_utf8":"arbitrary five-vertex graphs, arbitrary changes in original couplings, unconditional association","new_utf8":"arbitrary five-vertex graphs, covariance monotonicity under arbitrary changes in original couplings, unconditional association","byte_start_0_based_at_step":27681,"LF_1_based":438,"old_bytes":96,"new_bytes":126,"reason":"Exclude an unproved monotonicity theorem, not the already included arbitrary choices of wheel strengths.","pre_step_sha256":"fe862a5913f18e488592e510ffce04b3240fa43f265cd3d4da4c2f056b69befb","post_step_sha256":"3a3b518b361b2a113ac3586d111d74f696ae526929271b9ae9c550693518ecc9"}
+  ],
+  "exact_reverse_restores_initial_bytes": true,
+  "same_LF": 443,
+  "mathematical_formula_or_proof_repairs": 0,
+  "external_review_required_items_at_this_stage": 0,
+  "author_AW_votes": 0,
+  "scope": "Author notation and scope wording only; no theorem hypothesis, formula value, covariance direction or proof premise changes. Old AW and every NW/source/review object remain unchanged.",
+  "final_saved_readback_protocol": "The clarified complete main will be actually read again before freeze; this record does not preclaim that later read."
+}

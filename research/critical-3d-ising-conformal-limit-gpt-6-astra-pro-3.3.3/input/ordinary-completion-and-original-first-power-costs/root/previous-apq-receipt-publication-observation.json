@@ -1,0 +1,110 @@
+{
+  "schema": "ising-3.3.3-outside-receipt-publication-observation-v1",
+  "unit": "Ising 3.3.3",
+  "batch": "APQ",
+  "observed_utc": "2026-10-13 00:02:05 UTC",
+  "original_problem": "OPEN",
+  "research_commit": "53dca0cea04c4c947bc957cc039c348af6d06cb3",
+  "receipt_commit": "6fc6ef40c15f7d42727a702147d951b6cc83b8a4",
+  "receipt_parent": "628ae898d88fd77af3101188008e7e8d9410ae0b",
+  "receipt_commit_created_utc": "2026-10-13T00:00:10Z",
+  "receipt_root_tree": "fdd5866cf1f3c4a5992be5ae54f878bcd0db2991",
+  "receipt_own_tree": "fa61ea95ed2e0dac16449b4b0b50485c2a721aeb",
+  "receipt_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-current-posterior-and-selected-quotient-colors/root/publication-receipt.json",
+  "receipt_identity": {
+    "path": "/workspace/scratch/028fc82c1e64/oct12-apq-publication-preparation/publication-receipt.json",
+    "bytes": 73717,
+    "LF": 1614,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "2332c69357baeba1a951b80ed18b1fa3104733289a554c283dec983e26af32ae",
+    "git_blob": "61d41eb48febe340434c13c357adc34cf58dc070"
+  },
+  "receipt_raw_readback": {
+    "complete_returned_utf8_body_equal": true,
+    "comparison": "Full returned UTF-8 string against the exact staged receipt body; not metadata-only.",
+    "differences": 0
+  },
+  "ref_update": {
+    "expected_sha": "628ae898d88fd77af3101188008e7e8d9410ae0b",
+    "force": false,
+    "actual_result": {
+      "success": true
+    },
+    "observed_utc": "2026-10-13 00:00:15 UTC"
+  },
+  "protected_complements": [
+    {
+      "scope": "root",
+      "excluded_paths": [
+        "research"
+      ],
+      "before_tree": "132e9448110bca96446e0ff030dbe678338c876b",
+      "after_tree": "fdd5866cf1f3c4a5992be5ae54f878bcd0db2991",
+      "protected_entries": 6,
+      "identical": true
+    },
+    {
+      "scope": "research",
+      "excluded_paths": [
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3"
+      ],
+      "before_tree": "3c16637d773d0f3a7d622717646c7de1ec3a56ba",
+      "after_tree": "3240875df0e7404a20905bb764a979753c63fe1a",
+      "protected_entries": 14,
+      "identical": true
+    },
+    {
+      "scope": "own",
+      "excluded_paths": [
+        "input"
+      ],
+      "before_tree": "f039de460c2f53587b57a4e9c9748a55ed47f2d5",
+      "after_tree": "fa61ea95ed2e0dac16449b4b0b50485c2a721aeb",
+      "protected_entries": 6,
+      "identical": true
+    },
+    {
+      "scope": "input",
+      "excluded_paths": [
+        "actual-current-posterior-and-selected-quotient-colors"
+      ],
+      "before_tree": "61effcc3d44e1db6c8ed9153a1d3ad56206a25d7",
+      "after_tree": "7ca4f7670baf7ea1f35de63b07e8a1c5ffb1ee98",
+      "protected_entries": 660,
+      "identical": true
+    },
+    {
+      "scope": "package",
+      "excluded_paths": [
+        "root"
+      ],
+      "before_tree": "7940e9a65fe90d44f1c862f7b6e5c25938813ccb",
+      "after_tree": "da50c2ba91e244561d21f2dac8266e6b905386dd",
+      "protected_entries": 10,
+      "identical": true
+    },
+    {
+      "scope": "package_root",
+      "excluded_paths": [
+        "publication-receipt.json"
+      ],
+      "before_tree": "a5ebda4a83a0b1f6509e32a3903df38a4ff9b0e1",
+      "after_tree": "5d8ad9bc725fb42589e96b3887f7cc39b21be34d",
+      "protected_entries": 13,
+      "identical": true
+    }
+  ],
+  "receipt_metadata_execution": {
+    "root_own_file": "oct12-apq-publication-preparation/receipt_metadata.py",
+    "actual_full_read_before_execution_chunk": "c7cfdc",
+    "actual_execution_chunk": "fcad5e",
+    "runs": 1,
+    "failures": 0,
+    "mathematical_program": false,
+    "received_helper_execution": false
+  },
+  "later_storage": "This outside observation and the actual receipt metadata program are to be preserved in a subsequent natural research batch. The earlier frozen candidate/review/acceptance/receipt have not been rewritten to self-certify later publication.",
+  "old_backend_fully_stopped": "UNKNOWN",
+  "github_cache_cleared": false
+}

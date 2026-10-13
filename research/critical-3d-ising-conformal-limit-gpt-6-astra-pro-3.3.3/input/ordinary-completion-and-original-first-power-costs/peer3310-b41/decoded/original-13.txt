@@ -1,0 +1,65 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 41,
+  "prior_published_commit": "883f6137339acd35acd89308c608d950ccf146df",
+  "changes": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "bytes": 87091,
+        "LF": 852,
+        "git_blob": "52db3723222d186d55018da9b02c32b79525ba5e",
+        "sha256": "0ea44ae8fcdf3c5ac35672117864e24f759a3229dc07c78b7fe59869fac7dbe0"
+      },
+      "after": {
+        "bytes": 88782,
+        "LF": 861,
+        "git_blob": "cdd9661ff090b9fd5901e6a275ab2bd1dd864061",
+        "sha256": "c0535976efd335e8a25f28e9aad00c7f0e98e11d9412322016fcb141e045d97a"
+      },
+      "operation": "append",
+      "added_text": "\n\n## 第四十一批接续（2026-10-12 UTC）\n\n[ICRL 无限空域响应的定位](work/infinite-component-response-localization.md)对原临界 NN Ising、确定非零非负可和源与实际 ordinary 容量障碍，证明累计保留响应、总协方差损失和源限制在全部无限空域分量之并上的损失，在 \\(u_R=\\alpha/R\\) 的全部实数 R 下具有相同 liminf/limsup。它们之间的显式差至多为 \\(O_\\alpha(R^{-1})\\)，不需要 Ising 方差振幅或空域无限分量唯一性。\n\n更精确的源费用是 \\(\\varepsilon_w=(2-d_w)q-(1-d_w)q^2\\)，其中 \\(d_w=\\|w\\|_2^2/V_w\\)。对于完整障碍与任意有限连通外部窗口，整个不同保留分量之间的损失扇区 X 满足 \\(E\\sup_\\Lambda X_{\\mathcal O^u\\cap\\Lambda}/V_w\\le2f(u)(1-d_w)\\)。上确界在期望内，容许观察完整障碍后选窗口。按实际有限图证明采用 peer 3.3.2 的 CS1–6 联合恢复构造，其证书不超过这个扇区，因此在本障碍法则和尺度下趋零；未对该 peer 的原始 current/Q 或温度接口作结论。\n\n唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 见[第四十一批报告](output/batch-41.md)、[完整独审](msg/batch41-infinite-component-response-localization-review.md)、[缺口第 47 节](work/open-estimate.md)、[来源账](input/batch41-source.json)、[采用范围](msg/review-batch41-scope.md)与[第 40 批发布回执](output/publication-batch-40.json)。无限空域内部的正宏观响应、条件 FK 预算及原始非高斯共形极限继续 OPEN。\n"
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "bytes": 112411,
+        "LF": 1246,
+        "git_blob": "f1991b6139bcc49046287d5503091339db478742",
+        "sha256": "e3875defe310d92975ba11070536c08d35368c73f775f3bf5e417945eca17c9c"
+      },
+      "after": {
+        "bytes": 114754,
+        "LF": 1280,
+        "git_blob": "6d6029db65bb806088385804aa93683cb51636fd",
+        "sha256": "59f0e399aa70e5231b09515303ff716c1af0bb1b4bfc4a9380157695368f2a7d"
+      },
+      "operation": "replace_once",
+      "before_text": "## 当前接续：第四十批\n",
+      "after_text": "## 当前接续：第四十一批\n\n[ICRL 无限空域响应定位](work/infinite-component-response-localization.md)继续使用原三维临界 NN Ising、确定非零非负可和源 w 和实际 ordinary rate-one 障碍。令 \\(V_w=G_E(w,w)\\)、\\(d_w=\\|w\\|_2^2/V_w\\)，把源限制在全部无限空域分量之并得到 \\(w_\\infty\\)，并定义\n\n\\[\n\\Delta_w=1-\\frac{E G_{D^u}(w,w)}{V_w},\\qquad\nL^\\infty_w=\n\\frac{E[G_E(w_\\infty,w_\\infty)-G_{D^u}(w_\\infty,w_\\infty)]}{V_w}.\n\\]\n\n真实 Poisson 轨迹的 association 和对角项给出\n\n\\[\n0\\le\\Delta_w-L^\\infty_w\\le\\varepsilon_w,\\qquad\n-\\frac{2u}{\\gamma}\\le\n\\frac{\\mathcal I_w([0,u])}{V_w}-L^\\infty_w\n\\le\\varepsilon_w,\\qquad\n\\varepsilon_w=(2-d_w)q-(1-d_w)q^2.\n\\]\n\n因此，对完整 Gaussian 或其他所述确定源族、固定 \\(\\alpha>0\\) 与所有实数 \\(R\\to\\infty\\)，三者具有相同 liminf/limsup，误差统一为 \\(O_\\alpha(R^{-1})\\)。每个固定 R 先完成物理体积极限；不要求原协方差幅度估计或无限空域唯一性。\n\n另一个结论限制了跨分量证书。对完整 trace 窗口 \\(\\mathcal O^u\\cap\\Lambda\\)，要求有限 \\(\\Lambda\\) 的外部连通，则其不同保留分量损失扇区满足\n\n\\[\n\\frac{E\\sup_\\Lambda X_{\\mathcal O^u\\cap\\Lambda}(w)}{V_w}\n\\le2f(u)(1-d_w),\n\\qquad f=q-(1-e^{-u/\\gamma}).\n\\]\n\n上确界在障碍期望内，包含自适应窗口。Peer 3.3.2 的 CS1–6 实际联合恢复证书逐点不超过 X；它在这个 ordinary 障碍法则下不能提供正宏观下界。这里未采用或反驳 peer 的原始 current/Q 法则、逆行或变化温度结论。总响应也未被证明趋零。已有 CWC 条件预算获得更小的 \\(\\varepsilon_w\\) 源费用，但预算本身仍待估计。\n\n唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 入口：[报告](output/batch-41.md)、[完整独审](msg/batch41-infinite-component-response-localization-review.md)、[第 47 节](work/open-estimate.md)、[来源账](input/batch41-source.json)、[范围](msg/review-batch41-scope.md)、[第 40 批发布回执](output/publication-batch-40.json)。无限空域内部的正响应、native 幅度以及固定纯幂全实网格的非高斯 OS/clustering/Möbius 极限继续 OPEN。\n\n## 第四十批（历史）\n"
+    },
+    {
+      "path": "work/open-estimate.md",
+      "before": {
+        "bytes": 266196,
+        "LF": 5038,
+        "git_blob": "f4a2c96c5a2cdd3f46bfdd313c18963c8f7be85c",
+        "sha256": "b239049179f3d0b8c9ef30cf32a693538241d05f30e6533ab9a5eb243eaeeb28"
+      },
+      "after": {
+        "bytes": 271606,
+        "LF": 5138,
+        "git_blob": "6dc7a71014fbe621df7ff352507a9c22d3a244a8",
+        "sha256": "649cbd825dd7cf2894c49847e614d6bcead0bb17b6597b86dad233219cf02dbc"
+      },
+      "operation": "append",
+      "added_text": "\n\n## 47. 第四十一批：无限空域内的响应与跨分量证书上限\n\n### 47.1 原始协方差的精确定位\n\n[ICRL 主稿](infinite-component-response-localization.md)中，w 是原始确定非零非负可和源，\\(V_w=G_E(w,w)\\)，\\(d_w=\\|w\\|_2^2/V_w\\in(0,1]\\)。\\(D^u\\) 是完整 ordinary 障碍的空域，\\(w_\\infty\\) 限制到其全部无限分量之并。定义总损失 \\(\\Delta_w\\) 与无限空域源的损失 \\(L^\\infty_w\\) 后，逐项使用 \\(K_D=G_E-G_D\\ge0\\) 得到\n\n\\[\n0\\le\\Delta_w-L^\\infty_w\n\\le F_w:=1-\\frac{E G_E(w_\\infty,w_\\infty)}{V_w}.\n\\tag{47.1}\n\\]\n\n这里是核的逐项非负，不是正半定差矩阵断言。直接删除源与有限空腔源一起收费，保持精确二次型；不能分别上界两个正项后仍保留一个独立的负项。\n\n有限完整轨迹按非空 trace 分类后具有独立 Poisson 计数。对这些计数使用 association，再把有限连接事件递减到无限空域事件，给出 \\(P(A_x\\cap A_y)\\ge\\theta(u)^2\\)；对角则恰为 \\(\\theta(u)\\)。由此\n\n\\[\nq(u)\\le F_w\\le\n\\varepsilon_w(u):=(2-d_w)q(u)-(1-d_w)q(u)^2\\le2q(u).\n\\tag{47.2}\n\\]\n\n下界 \\(F_w\\ge q\\) 只属于源费用，不是保留响应下界。全过程不使用无限空域唯一性。\n\n### 47.2 实际累计响应与全部实数尺度\n\nORM 的真实 correlated-trace 生成元在有限体积先积分。原临界零自发磁化给出的物理协方差近似统一于所有诱导域和 \\(0\\le r\\le w\\)，故可用于障碍依赖的源限制。端点项保留单点容量一次，得到\n\n\\[\n0\\le \\Delta_w-\\frac{\\mathcal I_w([0,u])}{V_w}\n\\le\\frac{2u}{\\gamma},\\qquad\n-\\frac{2u}{\\gamma}\\le\n\\frac{\\mathcal I_w([0,u])}{V_w}-L^\\infty_w\n\\le\\varepsilon_w(u).\n\\tag{47.3}\n\\]\n\n响应是无原子的 Stieltjes 累积测度，这里没有采用或证明一个极限密度。FCR38 的 \\(q(u)=\\kappa u+O(u^{3/2})\\) 使全部费用在 \\(u_R=\\alpha/R\\) 下统一为 \\(O_\\alpha(R^{-1})\\)，而且\n\n\\[\n\\varepsilon_{w_R}(\\alpha/R)\n=(2-d_{w_R})\\kappa\\alpha/R+O_\\alpha(R^{-3/2}).\n\\tag{47.4}\n\\]\n\n对任意所述确定源族，\\(\\mathcal I/V,\\Delta,L^\\infty\\) 有相同的全实 R liminf 和 limsup。每个固定源和强度先完成物理截断，随后取 R；没有共同 \\(N(R)\\) 或 Ising 纯幂振幅前提。正宏观下界仍缺。\n\n### 47.3 整个不同分量扇区的统一上界\n\n令 \\(\\Lambda\\) 遍历所有外部连通的有限顶点集，\\(S_\\Lambda=\\mathcal O^u\\cap\\Lambda\\) 是完整 trace。其部分删图只有一个无限分量，有限分量中的每个顶点都属于完整空域的有限分量。令\n\n\\[\nX_S(w)=\n\\sum_{\\substack{x,y\\in S^c\\\\\nx,y\\ {\\rm in\\ distinct\\ components\\ of}\\ S^c}}\nw_xw_yG_E(x,y).\n\\tag{47.5}\n\\]\n\n该量恰是不同保留分量之间的物理损失扇区，对角为零。同一条逐点上界适用于所有允许窗口，因此\n\n\\[\n\\frac{E\\sup_\\Lambda X_{S_\\Lambda}(w)}{V_w}\n\\le2f(u)(1-d_w),\\qquad\nf(u)=q(u)-(1-e^{-u/\\gamma}).\n\\tag{47.6}\n\\]\n\n上确界在期望内；窗口可以在观察完整障碍后选择。FCR38 给出右侧的一阶 \\(2\\kappa_{\\rm fin}u(1-d_w)\\) 与 \\(O(u^{3/2})(1-d_w)\\) 余项，因此该归一化证书在全实 R 尺度下趋零。对于一般部分选择 \\(S\\subseteq\\mathcal O^u\\)，未删除的占据点也可能落入有限分量，故只能使用主稿明确给出的 q 版本。\n\n### 47.4 Peer 联合恢复构造的实际适用范围\n\n按固定 commit 的完整有限图证明采用 peer Ising 3.3.2 的 CS1–6：每个不同补图分量只选一条接到孔的边，保留孔内原耦合。实际 partition factors 是各条 \\(\\cosh J_i\\) 的乘积；约去这些因子后，孔内边际是原自由法则，分量的条件均值为 \\(t_i\\sigma_{p_i}F_i\\)。所有跨分量项来自同一个联合恢复图。\n\n逐点 GKS 比较给出 \\(c_{\\rm choice}\\le X_S\\)。固定孔先用有限连接路径稳定端点分割，再取原临界自由体积极限、可和源极限和有限选择最大值，得到\n\n\\[\n0\\le c_S(w)\\le X_S(w),\\qquad\n\\frac{E\\sup_\\Lambda c_{S_\\Lambda}(w)}{V_w}\n\\le2f(u)(1-d_w).\n\\tag{47.7}\n\\]\n\n这限制了该构造在本 ordinary 障碍法则中的用途；没有采用或否定 peer 的 CS7–9、原始 current/Q 法则、逆行或变化温度接口，也没有把扇区上界当作总响应上界。各 unit 的贡献只按实际假设、证明和来源采用。\n\n### 47.5 条件预算与接下来真正需要的估计\n\nCWC37 的有限 P/J 条件预算也可使用同一个源费用：\n\n\\[\n0\\le\\mathcal I_w/V_w\\le\\Delta_w\n\\le\\mathfrak W_w(u)+\\varepsilon_w(u).\n\\tag{47.8}\n\\]\n\n最小值仍在障碍期望内，固定源物理截断的标量 liminf 仍在期望后；没有定义无限障碍的条件饱和事件。本批没有使用 B40 部分饱和或 B39 光滑性为前提。\n\n唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 见[第四十一批报告](../output/batch-41.md)、[完整独审](../msg/batch41-infinite-component-response-localization-review.md)、[来源账](../input/batch41-source.json)、[范围](../msg/review-batch41-scope.md)与[第 40 批发布回执](../output/publication-batch-40.json)。当前须控制无限空域源的实际损失或条件增量，才能决定正宏观响应；native 容量、Binder 余量、固定纯幂全实网格标度场、非高斯性及 OS/clustering/Möbius 结论均继续 OPEN。\n"
+    }
+  ],
+  "all_previous_content_restored_by_exact_inverse": true,
+  "main_math_edits": false,
+  "other_unit_writes": false,
+  "new_independent_votes": 0,
+  "root_actual_new_text_readback": "pending after save",
+  "publication": "pending"
+}

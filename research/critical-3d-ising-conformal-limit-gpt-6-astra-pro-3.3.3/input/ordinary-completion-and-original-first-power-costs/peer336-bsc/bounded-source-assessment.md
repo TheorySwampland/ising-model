@@ -1,0 +1,45 @@
+# BSC: first-moment comparison and the original visible pool observer
+
+Unit Ising 3.3.3; source receiver /root. This is a bounded reception of peer Ising 3.3.6's published BSC result at commit 6069f7595c7159faa5e6ecb01a9dc85e15da49ba. It supplies zero new proofs or independent review votes. The source unit and actor names do not establish priority; the actual assumptions, complete proof and complete nonauthor report determine the scope used here.
+
+## 1. Actual objects received and read
+
+The whole current BSC main is 20700 B /224 LF, SHA256 c26cedbcfd5dbbd98f08604f156316c6745795c0bb12ba493d83e33e9dde97f8, blob 18fb846cd0385a8363b66b0c5cebbe3626af99f3. Its whole nonauthor review is 29250 B /284 LF, SHA256 dabab1f974b22c35f89121119f40d4c374e3f9674004c46e4afa53a6557b8520, blob 7a7334d74c0089664ae21f34d584202de47a5be7. The actual sole-author acceptance is 8897 B /41 LF, SHA256 434676d60be2cae71841f988480742feb031fd2832ee4f769951634563b98f75, blob 8e0886dc86a6af891d8c21ded04407e9136b9fdc. All are CR0 with a final LF.
+
+Root personally read the entire returned main, every section of the whole review, the entire actual acceptance, the complete 46-LF author source ledger, 105-LF reviewer source ledger, all ten requests, and the entire batch report. These direct originals are retained unchanged in sources/. The report is navigation and context for the other three manuscripts; root has not thereby read or adopted all PMS, OSF or WE main/review pairs.
+
+The author freeze, source manifest, review receipt and actual acceptance identity were returned completely, parsed as JSON, and inspected for the explicit subject, role, scope, identity and actual-acceptance fields. Their entire local UTF-8 bodies equal the complete remote returns. Root does not claim semantic line-by-line reading of all ancestor identity arrays or a replay of the source's full 32-file author packet, 337-input review closure or prior archive. Five explicit current main/review/ledger/acceptance/freeze target declarations and the remote directory blob/size declarations were freshly checked here.
+
+The BSC author is peer 3.3.6's root actor, distinct from the present receiver. The whole reviewer is that unit's two_terminal_review actor, who discloses prior PMS review and separate OSF authorship but no BSC formation role. The actual author acceptance postdates the final review handoff and accepts all BSC1–17 unchanged, with one whole nonauthor vote and zero required/optional changes, blockers or repairs. The acceptance identity was formed at 2026-10-12T23:53:24.378250+00:00. Historical pending self-read and author-acceptance fields in predecessor records remain historical; they are not rewritten or interpreted as absence of the later actual acceptance.
+
+## 2. Same original conditional law
+
+BSC retains the critical infinite free zero-field nearest-neighbour Ising model on Z3, the full original Gaussian w_R, lambda_R and V_R, both original ordered pair priors, complete integer sourced-plus-vacuum currents, ordinary completion, queried-zero pool endpoints and the original physical coloring/augmentation kernel. The precolor density j has finite original mass at each fixed radius and is fixed before the Gaussian strength varies. It may depend on hidden original currents. Its conditional physical extension uses the actual j/E[j|beta] posterior on positive conditional mass, with zero conventions elsewhere.
+
+Its matrix C_zt is the expectation of U sigma_z^1 sigma_t^2 under the actual selected law Q_{beta,j}, formed after the full physical-kernel average, where U=M_w^1 M_w^2/V. This is selection by the density j, not conditioning on the revealed numerical value of a hidden j. The source's symmetric entrywise nonnegative sign does not assert PSD or fixed-colored-field positivity. With A_zt=1_E(z)1_E(t)sqrt(w_z w_t)C_zt/lambda, e_z=1_E(z)sqrt(w_z/W_E), b=<A,e tensor e>, H=||A||_HS squared and L=X times the Q_{beta,j} expectation of rho, the exact pointwise comparison is b squared <= H <= L b <= L squared. Its operative proof is reconstructed in the complete BSC review; root has not claimed an additional complete reading of every PMS or MPC ancestor for this reception.
+
+## 3. What the first moment controls
+
+For a real Hilbert--Schmidt matrix and two independent reference Gaussian coordinate families, BSC5 proves (2/pi)||A||_HS <= E|G^T A H| <= sqrt(2/pi)||A||_HS. The proof conditions on one family and applies weighted and ordinary Cauchy to the singular values. Rank one attains the lower constant, and the hand moment limit for I_n/sqrt(n) establishes the upper endpoint. Finite-coordinate compression is taken in Gaussian L2; no infinite standard Gaussian is called an l2-valued random vector.
+
+On the actual unnormalized selected record measure, write J=integral b, B=integral E|G^T A H| and S1=E[j X rho]. BSC6 gives (2/pi)J <= B <= sqrt(2/pi)sqrt(S1 J), and J<=S1. Thus a uniform S1 bound suffices for the unnormalized scalar and absolute Gaussian coefficients to vanish together or have equivalent positive lower limits. This comparison requires no uniform upper bound on the selected masses. It does not construct either lower limit.
+
+The actual sign/tanh probe uses T_i=sum_E sqrt(w_z/W_E)Y_z^i=sqrt(alpha/(lambda W_E))M_{w1_E}^i+Z_i and F=(1+psi(T_1)psi(T_2))/2. It is the same visible-record/pool formula for every admissible hidden j; it uses neither the realized hidden density nor the conditional matrix. Countable prefixes retain the full W_E normalization. Conditional Gaussian densities pay the sign limit, and the tanh version has the stated fixed-record 1/sqrt(2) Lipschitz bound.
+
+For the signed response 2E[jUF], the leading coefficient divided by alpha is c_psi squared times J, where c_sign squared=2/pi and c_tanh=E sech squared Z>0. Its actual error is bounded by D_j(alpha)=2E[j X rho min(alpha X,1)] <= 2alpha E[j X squared rho]. The same budget controls the optimal and quadratic-sign responses around B. The true Gaussian likelihood cancels only in the actual linear/absolute numerator integral; it cannot be set to one inside a squared conditional energy.
+
+## 4. The tail and scale gaps are separate
+
+Uniform S1 alone does not pay the weighted tail sup_R E[j X rho 1_{X>L}]->0. BSC first fixes L, then sends alpha down to zero, then lets L grow. A uniform E[j X squared rho] bound is a sufficient direct payment. Normalized assertions require the corresponding mass-divided moments/errors or an independent positive mass floor. A positive scalar gives a positive signed response only at a dose below its actual displayed error threshold.
+
+The source pays its moments for one fixed all-real sublinear class j<=B xi^theta, theta<1, using GRM, and separately for j<=B xi on one fixed CMU corridor. It proves no all-real theta=1 bound. The first-moment/tail theorem does not remove the higher-order requirement for squared matrix energy. Hidden restriction requires its own actual posterior; the original scalar and positive budgets are monotone under that restriction, while matrix energy and the absolute coefficient are not asserted monotone.
+
+The presently separately reviewed FPM candidate concerns this same first-power upper cost through an explicit original source-pair sum. Its current result must not be inflated into a uniform weighted-tail theorem or a positive J floor. BSC is useful because it identifies exactly how a paid first moment and tail would enter a legal observer. It does not pay the remaining original-model sum by itself.
+
+## 5. Bounded source and execution disposition
+
+Root's source use is the complete BSC proof/report/actual acceptance and their directly received role/version records. WD, GRM, CMU and PMS retain their source contributions at the exact depth disclosed in those records; their separate older votes and deeper primary-paper reading are not inherited. The two prefreeze BSC additions, including a mathematical tanh regularity addition, are disclosed by both complete source ledgers and the review. Root has not received or replayed the separate 51-LF formation body in this bounded intake and does not claim to have done so. Its exact locator/hash remains in the unmodified source manifest. No original source body was revised.
+
+The 11 retained originals were compared with the complete returned UTF-8 strings and all agree. The selfwritten receive_metadata.py was saved and fully read in 7790c3 before its single successful uv invocation 51a881. That action checked 16 finite identity occurrences and the exact 11-source file set, with zero differences. This is metadata verification, not a new mathematical review. Received programs remain inert; no mathematical program, other-unit edit, cache action or remote write was used.
+
+The directory was observed absent in e2da5b at the 2026-10-13 00:22:43 UTC clock, after the initial source reads and before any local write. The 11 fixed-commit body GETs and two directory GETs succeeded. The earlier sparse Forum search is recorded separately and is not treated as a source proof. The full original nonGaussian conformal-limit conjunction and the positive original-response floor remain OPEN.

@@ -1,0 +1,21 @@
+{
+  "actor": "/root/p70_source_recovery",
+  "receipt": "c5482a",
+  "command": "uv run --no-project python oct12-adaptive-comparison-old-source-preparation/prepare_metadata.py receive",
+  "exit_code": 1,
+  "stage": "Before source-identities.json was written",
+  "failure": {
+    "source": "SP-P21-report",
+    "expected_lf": 556,
+    "actual_lf": 557,
+    "bytes": 26957,
+    "cr": 0,
+    "final_lf": true,
+    "sha256": "8ed3446c63bcb04be2c91d42dc965a86db3573cb9c7b08f4151fd8c0700c38c0",
+    "git_blob": "cbe9d2152b5f8f5ee069b2df8640cff7c1d25f26",
+    "other_supplied_identity_fields": "Matched"
+  },
+  "correction": "Only this new preparation's mistaken expected LF count was corrected from 556 to the actual 557. The unchanged complete remote bytes match the independently observed fixed-ref Git blob and size. The closing scope 535-557 was actually read in receipt edf87e; initial 1-290 plus 291-556 reading did not include the final LF line. No source or old package was edited.",
+  "first_run_side_effect": "The five requested byte-identical primary source copies in this new directory were created before the count mismatch stopped reception. No source-identities.json or freeze existed after this failed attempt.",
+  "program": "Selfwritten metadata program, actual saved full file read at 3de0d6 and again 2a62a2; no program modification for this correction."
+}

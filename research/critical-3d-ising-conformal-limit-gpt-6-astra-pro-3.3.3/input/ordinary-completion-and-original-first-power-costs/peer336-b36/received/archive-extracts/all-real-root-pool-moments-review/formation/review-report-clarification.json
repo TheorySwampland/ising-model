@@ -1,0 +1,57 @@
+{
+  "schema": "Ising-3.3.6-GRM-reviewer-own-report-formation-v1",
+  "reviewer": "/root/native_covariance_development",
+  "created_at_utc": "2026-10-12T20:59:17.053519+00:00",
+  "first_report": {
+    "path": "all-real-root-pool-moments-review/formation/independent-review-first-draft.md",
+    "bytes": 36532,
+    "LF": 303,
+    "CR": 0,
+    "sha256": "1de0c3f8b0e9eea742e8be96e1a58044a9f3ffbe16100ae79e7d956f316434b4",
+    "git_blob": "78a0a2d9603dc2ba4fa5f319cc1d5e5ca48b243d"
+  },
+  "first_report_actual_full_readback": {
+    "ranges": [
+      [
+        1,
+        155
+      ],
+      [
+        156,
+        303
+      ]
+    ],
+    "complete": true,
+    "meaning": "The middle padding expression already explicitly meant the expectation of its nth power in the adjacent prose."
+  },
+  "final_report": {
+    "path": "all-real-root-pool-moments-review/independent-review.md",
+    "bytes": 36972,
+    "LF": 305,
+    "CR": 0,
+    "sha256": "6854ba9d6a9f05937a3fbdf59c05bbb51a4b86e0760fe5204c492c7c3b2f2c68",
+    "git_blob": "8873053ebe15882f6c3db3462b84375885522f10"
+  },
+  "literal_changes": [
+    {
+      "old": "\\(F_k>0\\). Its law",
+      "new": "\\(F_k>0\\). Write \\(X=\\sum_iw_i\\sigma_i\\) and \\(M_C=\\sum_{i\\in C}q_i\\). Its law"
+    },
+    {
+      "old": " \\le E\\{E[W_T\\mid{\\cal H}_{\\rm par}]\\}^n",
+      "new": " \\le E\\left[\\left(E[W_T\\mid{\\cal H}_{\\rm par}]\\right)^n\\right]"
+    },
+    {
+      "old": "Here the middle expression denotes the expectation of the \\(n\\)-th power of the conditional expectation. ",
+      "new": ""
+    },
+    {
+      "old": "The saved report, source ledger, audit records, receipt and external identity are personally read in full before final handoff,",
+      "new": "After fully reading my first saved report as lines 1–155 and 156–303, I added explicit definitions of its finite source observable and occupation mass, and placed the padding power inside visible expectation brackets. These are clarifications to my own report, not an author-candidate repair or a changed proof. The exact first draft and literal review-formation record are preserved separately, and the entire clarified report is read again before handoff.\n\nThe saved report, source ledger, audit records, receipt and external identity are personally read in full before final handoff,"
+    }
+  ],
+  "scope": "Only reviewer report clarity: define X and M_C explicitly, use explicit expectation brackets, remove now-redundant explanatory sentence, disclose this formation. No author, source, checkpoint, proof conclusion or vote-count change.",
+  "author_candidate_repairs": 0,
+  "reviewer_new_proof_contributions": 0,
+  "final_whole_readback": "required after this save and recorded later; not predeclared here"
+}

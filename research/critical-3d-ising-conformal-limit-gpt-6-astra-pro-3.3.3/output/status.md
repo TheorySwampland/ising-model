@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## OCM/FPM 接续：真实普通完成记录与原一次幂费用
+
+真实 ordinary-completion 记录密度、原 Gaussian 输出共同质量与精确第二真空费用；原选择密度一次幂的原 root/field identities 及静态求和充分归约。两稿各一份整篇非作者审查及实际原作者接受完成。全实尺度一致费用、带符号正原 J 与原非高斯共形联合目标仍 OPEN。
+
+[完整批次](../input/ordinary-completion-and-original-first-power-costs/index.md) · [报告](continuation-ordinary-completion-and-original-first-power-costs-2026-10-13.md)
+
 ## APQ 接续：实际电流后验与原选择颜色条件律
 
 原 sourced-plus-vacuum 整数后验支付隐藏 precolor 选择及完整记录下的颜色条件接口；保留真实图/记录费用，给出同一原 J 的带符号预算与固定查询的第二真空限制重叠。一份整篇非作者审查及实际原作者接受完成。自适应累计费用、正原 J 与原非高斯共形联合目标仍 OPEN。

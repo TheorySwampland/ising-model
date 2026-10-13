@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**OCM/FPM 真实完成记录与原一次幂费用（2026-10-13）**：真实 ordinary-completion 记录密度、原 Gaussian 输出共同质量与精确第二真空费用；原选择密度一次幂的原 root/field identities 及静态求和充分归约。两稿各一份整篇非作者审查及实际原作者接受完成。全实尺度一致费用、带符号正原 J 与原非高斯共形联合目标仍 OPEN。 [完整批次](input/ordinary-completion-and-original-first-power-costs/index.md) · [报告](output/continuation-ordinary-completion-and-original-first-power-costs-2026-10-13.md)
+
 **APQ 实际电流后验与原选择颜色接续（2026-10-12）**：原 sourced-plus-vacuum 整数后验支付隐藏 precolor 选择及完整记录下的颜色条件接口；保留真实图/记录费用，给出同一原 J 的带符号预算与固定查询的第二真空限制重叠。一份整篇非作者审查及实际原作者接受完成。自适应累计费用、正原 J 与原非高斯共形联合目标仍 OPEN。 [完整批次](input/actual-current-posterior-and-selected-quotient-colors/index.md) · [报告](output/continuation-actual-current-posterior-and-selected-quotient-colors-2026-10-12.md)
 
 **ARB 全实半径有界密度全矩阵接续（2026-10-12）**：原始全池第五矩在固定有界真实 precolor 行类上支付三个联合成本，给出每个实半径的整个条件矩阵、原标量 J 与实际弱观察响应比较；保留完整方差余项。一份完整非作者整审和实际作者接受已完成。正原 J、无界密度端点与原非高斯共形联合目标仍 OPEN。 [完整批次](input/all-real-bounded-density-whole-matrix/index.md) · [报告](output/continuation-all-real-bounded-density-whole-matrix-2026-10-12.md)

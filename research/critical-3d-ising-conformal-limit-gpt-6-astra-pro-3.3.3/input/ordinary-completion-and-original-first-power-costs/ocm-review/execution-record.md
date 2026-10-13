@@ -1,0 +1,43 @@
+# OCM-v1 整审：真实执行、读回与冻结口径
+
+Actor `/root/p70_source_recovery`；唯一新写目录 `oct13-ordinary-completion-complete-review/`。全部候选、此前本人包、来源及peer单位只读。无远端写；当前root是唯一远端写手。
+
+## 1. 开始、对象与读取
+
+本人的GRM/ATR纯旧source preparation先在2026-10-13T00:14:48.140551 UTC真实冻结，旧13文件保持不可变。随后才按parent正式交付开始OCM整篇非作者review，首次clock00:15:20，newdir不存在79daa1，已冻结candidate的filenameinventory f51ce5。没有把前一个准备倒填为OCM审查。父actor提供精确source/candidate身份，没有给OCM步骤或verdict。
+
+收到OCM全部545LFfreeze亲读24f51c后，第一metadata pass核13候选文件及30直接旧绑定，结果0差异；之后完整主文、所有形成/执行/请求/自检和metadata都已实际读完。每个真实receipt和全部source读域见source-reading-and-contributions.md；currentcandidate-intake全文49c18e，currentextra-bindings全文83a2d6。本轮候选全文件阅读没有未恢复的显示截断，也没有失败的source-path读取。
+
+少量filename-only或metadata结构定位仅在授权旧准备目录和冻结OCM目录进行：3b605e、79e2e4、2f2a87、3795a2、ec194c、ebc6b9、4dc847、5f17a0、6848ff，以及主文tag定位2e0451、本人稿headings定位bf70c5。这些不是完整sourcebody新阅读。另一first-power目录未打开或搜索；AGENTS2未打开。
+
+## 2. 本人新写程序与实际调用
+
+review_metadata.py由本人从零写入新目录，只使用Path/datetime/hashlib/json/sys作有限文件、UTF-8 bytes、LF/CR/finalLF、SHA256/gitblob、JSON和fileset检查。程序在actualsaved完整读取00cd0e后才执行；后bb9f97再次全文读取。它不运行数学、网络、subprocess或receivedcode，写入只限此新目录，原candidatefreeze与sources仅作为数据。
+
+第一次调用为 `uv run --no-project python oct13-ordinary-completion-complete-review/review_metadata.py receive`，receipt6bfec7，exit0，actualcreated00:16:27.043315 UTC。直接13files+30sources、6字段与准确13file-set均0差异。生成candidate-intake；该程序以后只用已经全文读过的freeze/check分支。
+
+supplemental_metadata.py亦由本人另从零写作，仅接收有限旧freeze成员关系、本actor旧全读register、canonical/body逐字映射、reviewliteral target及APQ实际接受包文件集。没有采用、执行、导入或改写收到的OCM/APQ helper。首次actualsaved全读eebd1e，然后才调用。
+
+第二次实际Python调用（supplemental第一次）为ddfdd6，exit1，停在CFK paired-review同时要求literal mainSHA与blob的过强断言。没有extra-bindings输出，也没有任何旧文件写入。完整failure保存于metadata-first-supplement-attempt.md（全文48ce8c）。真实CFK211LFreview经2b236c全文读取，确认它列canonicalSHA但不列canonicalblob；这不是source变更或数学失败。
+
+只修订本新helper以保留九组literalSHA检查，其中八组有literalblob，CFK如实记录false；实际canonicalblob仍已由firstpass与旧freeze核定。修订savedhelper全文8b80d8之后，第三次实际Python调用594752，exit0，actualcreated00:26:48.075704 UTC，21额外对象、42有限关系、0差异。其extra-bindings全文83a2d6。没有在成功输出中删除或掩盖前一次失败。
+
+这42关系包括13条指定旧freeze成员、12条本人whole-matrix旧fullreading身份、2条SP旧fullreading身份、4条NFK/CFK canonical-copy equality、1条NFK four-LF wrapper removal、9条pairedreview literal target、1条APQ真实接受completefileset。实际直接source完整main/review共有十组；MPC不在本次九条新增literal检查内，它的fullsource identity仍在12条旧register与firstpass核回。起草时曾把九条literal检查误写为九组完整source，已在本人的新稿第一次完整读回前改为十组；没有改source或历史freeze。
+
+## 3. 数学与来源边界
+
+全部数学逐式手核：完整currentfactorials、原two-prior平均、Holder、GaussianJensen/commonmeasure/variation、fixedleafcriticalpassage、samecorridormoments、truevacuumrank、plaquette四项多项式均无程序计算。未运行graph枚举、symbolic/numeric/simulation、原tests或checkers。
+
+收到OCM145LFhelper完整读为惰性文字a56acc；收到APQ作者接受helper156LF及其1150LFidentitycatalog只核文件身份，不冒称本次semanticfullread、也不执行或导入。其他来源载体描述过的旧程序/执行均只作历史接收。元数据核验不是数学proof或reader投票。
+
+没有新GitHubGET、Forumpost、remoteedit、cacheoperation、浏览器或登录动作；已有固定source访问没有出现需刷新的plugin权限/状态问题。旧后台全部停止状态仍UNKNOWN。没有向OCM作者发送中途proofstep或repair，也未接触另一个livefirstpower稿。本人的旧CQA作者、WMJ/APQreview等角色都保留，0主题盲审声明。
+
+## 4. 已完成本地整稿读回与待执行freeze
+
+主审查actualsaved全文已读17722e（1–91）、4ffab7（92–末），无截断；coverage全文bbdccc；source/role账全文317d5f。coverage读回后发现本人的文字缩写“kernel=image维度”易误解，改成“限制映射的kernel与image维度”，这是本审稿prefreeze显示精确化，不是候选修订或数学修补；改后会全文再读。主文和source账的实际数学处置不变。
+
+opening实际saved先52b3cc、后717308全文；review_metadata.py先00cd0e、后bb9f97全文；修订supplementalhelper全文8b80d8；failure文件全文48ce8c；candidate-intake全文49c18e；extra-bindings全文83a2d6。程序、源读取、metadata与数学判断分别记账。
+
+接下来只需完整读回本执行账与修订coverage，新增并全文读final-readback，然后调用已读review_metadata.py freeze。该分支会再次逐件核13candidate、30oldbindings及21extras，共64个不同外部路径，冻结本review目录所有实际成员；check分支再核全部成员/外部身份和精确新fileset。尚未执行的freeze/check不在此预称成功，actualtime/hash/count以后写出的review-freeze与最终handoff为准。
+
+freeze后不会改任何成员。该不可变freeze本体必须实际全文读完，再以同一个已读helper的check结果向parent交付完整报告、覆盖、来源、执行和精确身份。一份完整within-scope verdict不等于来源作者接受；OCM实际作者须随后亲自接收。正J、其他未付adaptive转移与原critical非Gaussianconformalfull-limit保持OPEN。

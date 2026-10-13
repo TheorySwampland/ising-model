@@ -1,0 +1,65 @@
+{
+  "schema": "ATR-reviewer-own-report-notation-clarification-v1",
+  "formed_at_utc": "2026-10-12T22:14:42.306397+00:00",
+  "actor": "/root/native_covariance_development",
+  "scope": "Two own unfrozen report notation clarifications only; no candidate/source edits, author repair or change to verdict. Neither is a revision requested of ATR-v1. The preserved stage-01 record describes its actual earlier state.",
+  "before": {
+    "path": "all-real-thinned-response-review/formation/independent-review-first-draft.md",
+    "bytes": 41171,
+    "LF": 276,
+    "CR": 0,
+    "sha256": "59dd7f7419b304f73bc14bf6a7a8531e8bed7835b10e3b8c57cfd9537d3eefa4",
+    "git_blob": "5d58116772fd964506346b021f80e3845c9907bf"
+  },
+  "after": {
+    "path": "all-real-thinned-response-review/independent-review.md",
+    "bytes": 41198,
+    "LF": 276,
+    "CR": 0,
+    "sha256": "c9a510ce2bb2991c24f6567ddd56aa392793c3febf619b028d217bfb29421dda",
+    "git_blob": "96ed8e421bc41587d849c14acd383d9f0f154de6"
+  },
+  "first_draft_actual_saved_full_readback": [
+    "LF1-145",
+    "LF146-276"
+  ],
+  "literal_changes": [
+    {
+      "old": "3[(\\operatorname{tr}AA^*)^2+2\\operatorname{tr}(AA^*)^2]",
+      "new": "3[(\\operatorname{tr}(AA^*))^2+2\\operatorname{tr}((AA^*)^2)]",
+      "occurrences": 1,
+      "reason": "Write the fourth Gaussian moment as trace of the square, with explicit parentheses, avoiding ambiguity with square of the trace."
+    },
+    {
+      "old": "At fixed \\(R,\\alpha\\), the actual pool shifts have squared norm \\(X\\) in each channel and total squared norm \\(2X<\\infty\\).",
+      "new": "At fixed \\(R,\\alpha\\), the actual Gaussian pool shifts have squared norm \\(\\alpha X\\) in each channel and total squared norm \\(2\\alpha X<\\infty\\).",
+      "occurrences": 1,
+      "reason": "State the squared norm of the actual Gaussian displacement as alpha X per channel; X is the squared norm of its unscaled shift direction."
+    }
+  ],
+  "forward_entire_bytes_exact": true,
+  "reverse_entire_bytes_exact": true,
+  "author_required_corrections": 0,
+  "author_proof_repairs": 0,
+  "final_report_and_record_saved_readback": "Pending after save; will be recorded by the later receipt.",
+  "prior_record_snapshot": {
+    "path": "all-real-thinned-response-review/formation/review-report-notation-clarification-stage-01.json",
+    "bytes": 1616,
+    "LF": 39,
+    "CR": 0,
+    "sha256": "659c3b84a1722c71bf3cdb1413a55299525161446810ba94b0e9dc7c7a87932d",
+    "git_blob": "dea31f6814aad918ac505f9abb7448324caf678c"
+  },
+  "intermediate_report_identity": {
+    "path": "all-real-thinned-response-review/independent-review.md",
+    "bytes": 41175,
+    "LF": 276,
+    "CR": 0,
+    "sha256": "c7e3aab84853c92c9360f145396460ea723deefceda38899ffa0bfcd37919d8a",
+    "git_blob": "ee920ac5b9aa8f18b02a770d28c2535d310f4b67"
+  },
+  "intermediate_report_actual_saved_full_readback": [
+    "LF1-145",
+    "LF146-276"
+  ]
+}

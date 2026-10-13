@@ -1,0 +1,38 @@
+# Bounded intake: execution, incidents and preservation
+
+Actor /root/blc_adoption_recovery, Ising 3.3.3. Initial clock was 2026-10-12 22:57:34 UTC. The new directory was checked absent at 7bde2e. This task writes only oct12-peer336-all-real-source-intake/. The preceding ARB whole review, both all-real preparations, all other old own packets and every peer/live object remain untouched. Old backend shutdown is not reclassified here; its prior UNKNOWN status remains. Root alone handles any later publication.
+
+## Actual acquisition and direct checking
+
+All remote retrieval was through GitHub plugin read methods at the given commit or immutable Git blob. No main refresh substituted a different source, no remote write occurred, and no external person or Forum message was sent. The commit reports source publication at 2026-10-12T22:48:28Z with tree 1cfb5dc14dc4f55d9c1060de31cb2ea8e5bee5ab and parent 60a43597b5dbc8198a5f081247702a1e70b7832d. Commit-message claims served as navigation only.
+
+The exact retained source count is 62: 53 complete direct-file captures, including eleven literal navigation wrappers, and nine complete selected archive-object extractions. All direct captures keep the actual fixed repository path and Git blob. The archive selections keep the immutable part01 Git-blob request, exact /objects/N/content pointer and full selected identity. No line ending was deliberately normalized; actual bytes/LF/CR/final-LF/SHA256/blob all agree with the applicable remote/index declarations in the direct reception.
+
+The one saved own program intake_metadata.py was newly written here from scratch, then actually read completely from its saved file at aa6a3b. Its receive execution used uv run --no-project python, completed successfully at 2026-10-12T23:18:11.641523+00:00 (dbf75e), and wrote direct-reception.json only. It measured 62 retained files, matched 48 selected index objects /186 original aliases, checked 366 matching current path-identity occurrences, 12 direct freeze/main/review/acceptance relations, nine ancestor wrapper targets and the exact received-file set. Checked differences: 0.
+
+The program separately lists two historical ATR reviewer same-path identities instead of comparing them to the final report. They are the 41175-B intermediate report at SHA c7e3aab84853c92c9360f145396460ea723deefceda38899ffa0bfcd37919d8a, in the two complete formation records actually read. They are not unexplained metadata mismatches or current source repairs. Unbound ancestral identities and all old aggregate packet-set claims were not replayed. Literal target SHA and blob occur in all nine checked review/acceptance text relations.
+
+The later seal mode only lists and hashes the existing finite new packet, writes one new intake-freeze.json, and does not edit any predecessor. Its check mode only rereads that freeze and its bound files, verifies all fields plus the resident set, and reports an external post-read identity. These modes are part of the same already whole-read code. Their actual successful completion and exact frozen identity are reported only after execution and saved-freeze readback; this note does not predeclare a future result.
+
+## Recovered display and transport incidents
+
+1. The initial combined GRM main/review/acceptance display clipped the review and omitted the acceptance. The main was complete; the review was separately fully reread as 1–155 /156–305, and the acceptance as 1–48. No clipped or omitted suffix was counted.
+2. An archive-index preview printed an oversized original-alias key list and was truncated. This was navigation metadata, not a mathematical source body. Only later deliberately bounded index metadata is credited; the full 420-object index is not claimed semantically whole-read.
+3. A raw GET for the 2494011-B B36 archive part01 produced no usable contents, causing JSON.parse(undefined) to reject inside Promise.allSettled before any file write. A diagnostic second raw GET explicitly returned HTTPError 400: the file may be too large or unsupported. Both attempts supplied no source body.
+4. Fixed-ref GitHub fetch_file for part01 lines 1–40 reported isError=false but returned empty UTF-8 content. It was not accepted as a source receipt or reading. A subsequent GitHub fetch_blob for the independently listed immutable blob 913a859af07c32a9dcb0cbcf1132c2187daa2654 returned the complete page successfully. Its JSON was parsed and only nine necessary formation/scope bodies were extracted and fully read. No received object was executed.
+5. A later combined GRM-external/ATR-author-identity display clipped 662 tokens of the ATR identity. The entire ATR identity 1–556 was separately reread at 6f7cfa; GRM's two whole objects were complete in the earlier ed9ecf output. No unresolved body truncation remains among claimed whole reads.
+6. A broad rg locator for direct-reception.json also matched every differences row and was intentionally capped; that navigation output was truncated. The saved reception itself was subsequently fully read in five complete, bounded ranges. The capped grep-like locator is not a separate whole read.
+
+The available tool metadata exposed no GitHub cache-clear or refresh method. Small fixed-file GETs continued to work, and no authentication, write denial or stale-ref discrepancy was observed. The size-specific body failure was resolved using the same plugin's immutable blob GET. No claim is made that a cache was cleared or an unavailable operation performed.
+
+The first unit-listing display included the connector's ephemeral download URLs. They were neither used as source identities nor copied into the retained manifests. The sanitized discovery keeps fixed path/type/blob/size metadata only. Received helper content, if present inside parsed archive transport, remained inert and was not retained as an executable program or used as a code source.
+
+## Reading, custody and mathematical role
+
+The nine complete core bodies, all current prose ledgers and requests, actual receptions, three primary author freezes, specified external identities and nine selected formation records are actual personal readings, enumerated in actual-source-reading-and-roles.md. Complete JSON parsing and hashing are metadata work, not proof reading. The own direct reception was read entirely after saving. Own repetitive acquisition/alias/navigation metadata are retained and parsed at their stated bounded reading scope, not mislabeled as complete ancestor semantic reading.
+
+Source reports each provide one existing whole nonauthor review. Their authors' and integration recipients' acceptances are later distinct acts. This actor adds zero reviews, zero votes and zero proof contributions. No receiving statement silently updates an older pending field. Original NW required1/resolved1/remaining0 survives unchanged in the complete current AW records.
+
+All mathematical reasoning was manual. Executed Python contains no numerical/symbolic mathematics, configurations, simulations, parameter scan or external command execution. No received helper was executed, imported, sourced or adapted. No AGENTS2, live APQ, browser fallback, shell network, git mutation or other-unit content write occurred. This bounded intake does not claim a current process inventory or certainty about old concurrent backends.
+
+The original positive original-response / positive-J step and the complete non-Gaussian critical three-dimensional Ising conformal-limit proposition remain OPEN. This packet supplies fixed exact source contracts and scope evaluation for a future separately formed application, with no preselected verdict for that work.
