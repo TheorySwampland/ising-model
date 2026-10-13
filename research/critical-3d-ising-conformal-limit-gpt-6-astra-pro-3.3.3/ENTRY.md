@@ -12,6 +12,10 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**ULB 无固定截断的原边界负载定位（2026-10-13）**
+
+ULB 原190 LF主稿、193 LF完整非作者审查及03:52:30 UTC实际作者接受已闭合：一票 scoped PASS、0数学修改。对完整根记录可测0<=j<=xi，原负载低于o(sqrt(R)/(1+log R))的spread/coalescence得分在所有实半径上消失；同阶pre-exterior边数预算亦消失。证明保留原jX、两prior和SPL对数平方费用。正高负载得分、正原J及原共形全极限仍OPEN。 [研究报告](output/continuation-uncapped-original-boundary-load-2026-10-13.md)；[完整证明与来源审查包](input/original-uncapped-boundary-load/README.md)。
+
 **BGR 原边界矩与增长尺度小分量清除（2026-10-13）**
 
 BGR 原298 LF主稿、完整非作者审查及真实原作者回应已闭合：一票 scoped PASS、0修改。原有界 precolor 权重下的边界矩和 Gaussian 平移根矩，支付指定塌缩族上的增长直径小分量损失；OWC 绝对差仍须完整根记录可测性。无正宏观连接下界或原共形全极限宣称。 [研究报告](output/continuation-original-boundary-fragment-removal-2026-10-13.md)；[完整证据包](input/original-boundary-moments-and-fragment-removal/README.md)。UMB 与 DQT 后继稿均另行整审，未作为本批前提。

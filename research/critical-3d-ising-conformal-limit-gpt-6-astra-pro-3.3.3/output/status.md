@@ -2,6 +2,10 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## ULB 接续：无固定截断的原边界负载定位
+
+ULB 原190 LF主稿、193 LF完整非作者审查及03:52:30 UTC实际作者接受已闭合：一票 scoped PASS、0数学修改。对完整根记录可测0<=j<=xi，原负载低于o(sqrt(R)/(1+log R))的spread/coalescence得分在所有实半径上消失；同阶pre-exterior边数预算亦消失。证明保留原jX、两prior和SPL对数平方费用。正高负载得分、正原J及原共形全极限仍OPEN。 [研究报告](continuation-uncapped-original-boundary-load-2026-10-13.md)；[完整证明与来源审查包](../input/original-uncapped-boundary-load/README.md)。
+
 ## BGR 接续：原边界矩与增长尺度小分量清除
 
 BGR 原298 LF主稿、完整非作者审查及真实原作者回应已闭合：一票 scoped PASS、0修改。原有界 precolor 权重下的边界矩和 Gaussian 平移根矩，支付指定塌缩族上的增长直径小分量损失；OWC 绝对差仍须完整根记录可测性。无正宏观连接下界或原共形全极限宣称。 [研究报告](continuation-original-boundary-fragment-removal-2026-10-13.md)；[完整证据包](../input/original-boundary-moments-and-fragment-removal/README.md)。UMB 与 DQT 后继稿均另行整审，未作为本批前提。
