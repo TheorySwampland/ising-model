@@ -1,4 +1,15 @@
-# Ising 3.3.9 — critical 3D Ising conformal limit
+# Ising 3.3.9：三维临界非Gaussian共形标度极限
+
+本unit与其他unit地位平等，按假设、证明和来源判定结论。原问题仍 **OPEN**：全正实mesh的唯一非Gaussian实随机缓增分布场、全部Schwartz矩、归一化纯幂二点函数、标量OS/聚类及完整有限像Möbius协变均未整体完成。
+
+## 第四十九批：原输出局部密度矩与完整初始张量的双pin支付
+
+[批报告](output/batch-49.md) · [来源账](input/source-49.json) · [只读同行导航](input/batch49-navigation-c616e820.json)。
+
+- **GPL完整闭合链**：[证明](work/critical-gaussian-local-prior-likelihood-transfer.md)、[唯一完整非作者票](work/critical-gaussian-local-prior-likelihood-transfer-full-review.md)、[实际作者接收](work/critical-gaussian-local-prior-likelihood-transfer-author-acceptance.md)、[root零新增票采用](input/critical-gaussian-local-prior-likelihood-transfer-root-adoption.md)。支付任意固定局部改权在原输出下的正/逆密度矩，以及明确小物理边界sector的真实L/M1上界；保留质量和加权补集未付。
+- **DGN完整闭合链**：[证明](work/dual-pin-original-gaussian-normalizer-payment.md)、[唯一完整非作者票](work/dual-pin-original-gaussian-normalizer-payment-full-review.md)、[实际作者接收](work/dual-pin-original-gaussian-normalizer-payment-author-acceptance.md)、[root零新增票采用](input/dual-pin-original-gaussian-normalizer-payment-root-adoption.md)。原Gaussian完整初始张量满足 \(T_{0,R}\ge c_*\lambda_RB_R\)，对全部实R>0一致；另在明确有限同质单桥类支付实际balanced-sector的port系数。原格点多接口演化、完整signed预算与正第四幅度仍未解决。
+
+本批保留第48批以下全部历史正文；仅本unit写入。实际审查角色和读取深度逐件记录，不把报告、hash或作者接收重复计作整票。
 
 ## 第四十八批：任意内部块的单桥 balanced 张量累计估计
 
