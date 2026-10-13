@@ -1,0 +1,360 @@
+{
+  "batch": "037",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete frozen RWB v1, sole whole noncontributor PASS, actual author/root acceptance and complete report reception. Publication has not occurred in this source record.",
+  "baseline": {
+    "published_own_commit": "1389b9cada976371cf4f39a73cdb9a94e3bafa50",
+    "own_tree": "f15e4a7a2580497d0f40b171c3f732c25884e399",
+    "own_blobs": 564,
+    "readme": {
+      "path": "README.md",
+      "bytes": 132876,
+      "lf": 616,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "eea670e66b172f80a8efde580ec26ced26b29e37",
+      "sha256": "09c400841fc425accc1726b246b04f49414a6ed6a212f98418dc9ec1f0bad410"
+    }
+  },
+  "science": {
+    "object": "Complete nine-section RWB1-37 and all unnumbered proofs.",
+    "original_model": "Canonical zero-field free critical Ising on Z^3 with each original unordered nearest-neighbor edge counted once at beta_c; wired means use actual physical plus boundary.",
+    "field_convention": "u is the coefficient in the exponent. A physical-field convention at fixed beta has u=beta h; the finite derivative in u has no extra beta.",
+    "general_hypotheses": "Original M(u)<=C_m u^e for small u>0, chi(beta_c-delta)<=C_chi delta^(-s) for small delta>0; 0<e<1 and s>0. Both are explicit assumptions of the general theorem.",
+    "exponents": "r=1/[s(1-e)], p=e/[s(1-e)]=er; r-p=1/s.",
+    "general_result": "a_R<=C R^(-p) for every real R>=1, Omega_R=Omega_floor(R). No high-dimensional upper restriction on p.",
+    "finite_source_comparison": "General finite EGPS Lemma2.10/5.10 at an interior S subset Omega_(m-1). Every first-exit edge and its endpoint lie in the inner homogeneous region with actual coefficient beta. The flux has beta, not the tanh(beta) used by DCT elsewhere.",
+    "physical_boundary": "The plus increment ghost field is b_x=sum_{y outside Lambda}J_xy. It retains actual crossing coefficients, including beta_c on the fixed exterior edge set. The homogeneous shorthand in the source is not used to drop J.",
+    "backbone_scope": "Separate original and increment ghost edges; choose the first exit of S, use weight<=J and the finite free zero-field prefix bound, and bound the deleted suffix by actual plus magnetization. The generic source method is credited to EGPS.",
+    "shell_count": "Sum_{j=0}^{m-1}phi_beta(Omega_j)<=6 beta chi(beta), since a vertex is counted only at its infinity-norm shell and has at most six outgoing incidences. n=2m gives min phi<=12 beta_c chi/n.",
+    "all_base_scales": "Extend the M bound to all u>0 using M<=1. Choose vartheta=2^(-p-2), D sufficiently large, dyadic N0 with D N0^(-1/s)<=delta0<=beta_c/2, K=2^(p+1) Cbar_m. Choose A so K A^e>=N0^p and A^(1-e)>=6 D K 2^p/(2^r-1). Small dyadic bases use M<=1; beta_n is used only for n>=2N0.",
+    "interpolation": "Only inner edges E(Omega_(n/2)) vary from beta_n=beta_c-D n^(-1/s) to beta_c. Crossing and outer couplings and the actual exterior-plus field remain fixed. u varies linearly from u_(n/2) to u_n=A n^(-r).",
+    "GHS_derivative": "Exact derivative sums each varied bond once and all outer-volume site covariances. Nonnegative-field GHS bounds a bond covariance by Gamma_0x m_y+Gamma_0y m_x. Translated plus boxes bound both inner means by M_(n/2)^+(u_(n/2)); degree six and the paid field slope make the derivative nonpositive. Negative field-derivative terms outside the inner box are dropped only with their sign preserved.",
+    "three_term_contraction": "I<=0 by interpolation; II<=vartheta M_m^+(u_m) by the interior comparison; III<=M(u_m) by finite coupling comparison and fixed-positive-field free exhaustion. 2^p(vartheta K+Cbar_m)=3K/4 gives the induction.",
+    "H2_application": "Original all-positive-real-mesh, fixed-c H2 implies the BS lattice envelope. The already paid CWR chain supplies s_Delta=(3-2Delta)/(2Delta), e_Delta=(14Delta-9)/(18Delta-9) only for strict 9/14<Delta<3/4. Neither H2 nor the location of an actual exponent is proved.",
+    "CWR_sources": "CWR uses actual subcritical AF susceptibility inequality, critical susceptibility divergence through DCT, and the field inequality within its stated near-critical scope. No absolute summability of the critical bubble or all-temperature extension is assumed.",
+    "improved_wired_power": "p_Delta=(14Delta-9)/[2(3-2Delta)], r_Delta=(18Delta-9)/[2(3-2Delta)]. p_Delta>e_Delta/2 removes the old logarithm and improves its conditional power, while 0<p_Delta<1/2<Delta.",
+    "observable_cost": "Only if an application has already paid error<=A_a a_R, A_a<=C a^(-Delta), R(a)>=a^(-b), the new bound is O(a^(b p_Delta-Delta)), requiring b>Delta/p_Delta>1. This proves no fixed macroscopic-buffer result. The old odd-linear deterministic-domain free mean example is identically zero, not a new nontrivial application.",
+    "pressure_feedback": "Finite nonnegative-field GHS gives M(u)<=a_R+C u R^(3-2Delta), retaining the finite initial plus mean a_R. Feeding in the new wired power yields e'=p_Delta/(3-2Delta+p_Delta)<e_Delta. No bootstrap improvement of M follows.",
+    "conditional_Gaussian_test": "The additional unproved bound M(u)<=C u^(q_star), q_star=Delta/(3-Delta), would give log mu exp(t X_a)<=C_f t^(3/(3-Delta)) for each fixed t>0 and all sufficiently small real a, for positive compact f. Source cardinality and field amplitude cancel the mesh power exactly.",
+    "pressure_limit": "Portmanteau for nonnegative continuous exp(t x) passes the needed one-sided inequality to an expressly posited nondegenerate Gaussian coordinate. The subquadratic power contradicts its quadratic log MGF for large fixed t. Exponential uniform integrability and convergence of second moments are not inferred from weak convergence.",
+    "unpaid_field_gap": "q_star-e_Delta=(3-4Delta)(9-8Delta)/[(3-Delta)(18Delta-9)]>0. Inserting the actual e_Delta leaves a negative mesh power. This is a limitation of that proposed bound, not divergence of true pressure.",
+    "excluded": "No matching magnetization law, original H2 proof, original Gaussian exclusion, positive normalized response, fixed pure-power all-real field limit, full OS/clustering, regular kernels or full Mobius/SCT covariance."
+  },
+  "objects": {
+    "main": {
+      "path": "work/renormalized-wired-boundary-rate.md",
+      "bytes": 21464,
+      "lf": 390,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "cee45a63fd50c8211a71ca3392b80b00a7e28c7d",
+      "sha256": "87c8e76aba44a28aa91ecf3d00b24a940676959093fa3aab34a856ac77c47c0c"
+    },
+    "review": {
+      "path": "work/review-renormalized-wired-boundary-rate.md",
+      "bytes": 26818,
+      "lf": 180,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "c0abbfe98060433ce331293189eebc8793990baf",
+      "sha256": "41e8b5696312c93b89299b3da0cba769a4e1d32d50e5458b83ea125aa8710352"
+    },
+    "accepted_handoff": {
+      "path": "msg/renormalized-wired-boundary-rate.md",
+      "bytes": 22785,
+      "lf": 183,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "7b80d1511c2caa5f20165fdc8122cb956303af90",
+      "sha256": "f624fcbc8932857ef0043b4365fbbefdb85fd86bd68da6a2a0f613a087f81e91"
+    },
+    "pre_review_handoff": {
+      "path": "msg/renormalized-wired-boundary-rate.md",
+      "bytes": 19142,
+      "lf": 167,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "3875ec3cfaabe1983f5bfc42cb5ca0ac55e5ee20",
+      "sha256": "2c77697503a97c3221a09bf0082de5f288b60a18781af5a08fc76464e21b99e1"
+    },
+    "publication036_receipt": {
+      "path": "msg/publication-036.md",
+      "bytes": 6986,
+      "lf": 45,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "6e2a2964ff53f84f136e66771869185d6acbb5e8",
+      "sha256": "f2b5dd09b815a013b07aff0fb72b80126eb0ce87ed9385e91ba7b84eafd43526"
+    },
+    "forum034036_archive": {
+      "path": "msg/forum-batches034-036.md",
+      "bytes": 12581,
+      "lf": 105,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "bf7aaf3571ff9783a07b83bb1da8a4fbf2f633df",
+      "sha256": "38d3f8242b3cf181757dc487c229edd0e54018b1a5188ba50588da5ba45b1794"
+    },
+    "report": {
+      "path": "output/batch-037.md",
+      "bytes": 19949,
+      "lf": 294,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "1ab8133d662f2fbc9a6169e0823d1667115cfb76",
+      "sha256": "4819921f98d95627c19fd3c22785aa2a0737c31814b2ba4d851aadbad2548ecb"
+    }
+  },
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "peer032"
+    ],
+    "reviewer": "audit033",
+    "nonblind": true,
+    "new_complete_noncontributor_votes": 1,
+    "verdict": "PASS the entire frozen v1 and complete pre-handoff, with all hypotheses and limits; no required mathematical amendment.",
+    "mathematical_revision_rounds": 0,
+    "author_main_whole_meta_clock": "2026-10-13 00:13:55 UTC",
+    "author_pre_whole_freeze_clock": "2026-10-13 00:16:41 UTC",
+    "reviewer_main_pre_whole_meta_clock": "2026-10-13 00:18:43 UTC",
+    "reviewer_final_science_identity_clock": "2026-10-13 00:27:00 UTC",
+    "reviewer_saved_review_whole_meta_clock": "2026-10-13 00:33:50 UTC",
+    "author_review_whole_meta_acceptance_clock": "2026-10-13 00:37:22 UTC",
+    "author_acceptance_append_meta_clock": "2026-10-13 00:38:33 UTC",
+    "reviewer_append_prefix_confirmation_clock": "2026-10-13 00:38:59 UTC",
+    "root_main_pre_whole_meta_clock": "2026-10-13 00:19:11 UTC",
+    "root_review_whole_meta_acceptance_clock": "2026-10-13 00:36:31 UTC",
+    "root_append_prefix_meta_clock": "2026-10-13 00:39:22 UTC",
+    "append": "Only LF168-183; exact original167LF/19142B prefix preserved. Main and sole review unchanged.",
+    "root_decision": "ACCEPT as mathematical contributor; zero added independent votes."
+  },
+  "sources": {
+    "EGPS": {
+      "title": "One-arm exponents of the high-dimensional Ising model",
+      "authors": [
+        "Diederik van Engelenburg",
+        "Christophe Garban",
+        "Romain Panis",
+        "Franco Severo"
+      ],
+      "v1": "https://arxiv.org/html/2510.23423v1",
+      "v1_date": "2025-10-27",
+      "current_version": "v2, 2025-12-16",
+      "adopted": "Finite general-coupling comparison and its source renormalization method only; no high-dimensional magnetic or length exponents.",
+      "root_actual": {
+        "clock": "2026-10-13 00:03:34 UTC",
+        "CWR": {
+          "path": "work/conditional-wired-boundary-rate.md",
+          "whole_lf": 389,
+          "bytes": 31283,
+          "git_blob": "097f9a24c9ec119e6b1ad5bd47ffa8e131c5b3ec",
+          "sha256": "34807c59e37529dc2831ee130329a3df81850c0830c9bc7282a75a71c799a746",
+          "actual_ranges": [
+            "1-195",
+            "196-389"
+          ],
+          "boundary": "Current actual whole source body; no new full AF/DCT/Ott primary-ancestor audit."
+        },
+        "EGPS_v1": {
+          "url": "https://arxiv.org/html/2510.23423v1",
+          "actual_operative_ranges": [
+            "427-537",
+            "722-802",
+            "1411-1520",
+            "1542-1581"
+          ],
+          "other_returned_read_ranges": [
+            "659-837",
+            "395-565",
+            "1359-1518",
+            "1509-1617"
+          ],
+          "adopted": "General finite Lemma2.10/5.10, precise backbone setup and Lemma5.8 proof, and the renormalization method. General source statement is checked separately from high-dimensional quantitative inputs.",
+          "boundary": "No full paper read, no primary image pixels; 5.15-5.18's original AF/Panis proofs not newly fully read. Homogeneous shorthand in 5.10 proof is not substituted for actual edge-specific boundary coefficients."
+        },
+        "EGPS_v2": {
+          "url": "https://arxiv.org/html/2510.23423v2",
+          "actual_ranges": [
+            "463-663"
+          ],
+          "adopted": "Exact general Lemma2.10 statement537-541 matches the needed v1 statement; no high-dimensional magnetization or sharp-length bound imported."
+        },
+        "current_record": {
+          "url": "https://arxiv.org/abs/2510.23423",
+          "actual_range": "0-165",
+          "latest_version": "v2",
+          "last_revision": "2025-12-16T14:15:54Z",
+          "title": "One-arm exponents of the high-dimensional Ising model",
+          "authors": [
+            "Diederik van Engelenburg",
+            "Christophe Garban",
+            "Romain Panis",
+            "Franco Severo"
+          ]
+        },
+        "pressure_boundary": "The conditional optimal critical-isotherm exponent is not paid by these readings; no 3D RSW input imported."
+      },
+      "writing_author": "Actual v1 HTML133-173,174-225,427-537,640-658, entire722-802 and continuous1411-1581, as actually recorded by peer032. Text only, no whole paper or pixel claim.",
+      "reviewer": "Actual v1 HTML133-144,427-537,722-802, continuous1411-1581, and version page8-31. Prior v2 preparation is not counted as v1. No full paper, AF/Panis backbone ancestor proof or pixel audit."
+    },
+    "CWR": {
+      "path": "work/conditional-wired-boundary-rate.md",
+      "bytes": 31283,
+      "lf": 389,
+      "git_blob": "097f9a24c9ec119e6b1ad5bd47ffa8e131c5b3ec",
+      "sha256": "34807c59e37529dc2831ee130329a3df81850c0830c9bc7282a75a71c799a746",
+      "root": "Actual whole1-195/196-389 and metadata before separate00:03:34UTC; reused established original input.",
+      "writing_author": "Fresh entire1-155/156-389. Historical review fresh1-35 only, with real earlier whole1-52/53-104/105-154 author reception at2026-10-12 16:17:09UTC; fresh accepted handoff141-161. No new ancestor vote.",
+      "reviewer": "Actual whole1-160/161-320/321-389 plus complete historical review1-80/81-154 and handoff141-161. Source acceptance is historical, not a new RWB vote.",
+      "historical_review": {
+        "bytes": 24764,
+        "lf": 154,
+        "git_blob": "0f9010fc6d9d45e2f326da155adb50679ff7ef9b",
+        "sha256": "89aadc5043041058d4dbc763446c573afecc7a72e7673f35501e20199930dd6d"
+      },
+      "historical_handoff": {
+        "bytes": 21143,
+        "lf": 161,
+        "git_blob": "d02eee6b7e1fb3112643f0068f9afb3b975977b6",
+        "sha256": "f3b61480f936f6a4213b7e22c2cbd2d099cbc982978807670abf838d7395eb56"
+      }
+    },
+    "CGN": {
+      "url": "https://arxiv.org/pdf/1205.6612",
+      "version": "v4, 2013-06-17",
+      "adopted": "Finite nonnegative nonuniform GHS and complete section2 upper argument as a boundary-scope check. No planar RSW/exponent premise is imported.",
+      "root_actual": {
+        "url": "https://arxiv.org/pdf/1205.6612",
+        "actual_version": "v4, 17 June 2013",
+        "pages": 12,
+        "actual_returned_ranges": [
+          "69-568",
+          "0-221"
+        ],
+        "adopted_ranges": [
+          "193-223: finite nonnegative-field GHS and corollary",
+          "232-389: complete section2 upper proof and remarks"
+        ],
+        "scope": "Actual PDF text only. Complete necessary upper proof and version header; no full article proof, RSW original proof, image pixels or raw PDF-byte identity.",
+        "completed_clock": "2026-10-13 00:20:54 UTC"
+      },
+      "writing_author": "Actual complete required upper text0-389, as recorded in pre-handoff; not a whole article or RSW proof audit.",
+      "reviewer": "Actual PDF0-110 and continuous124-389, with version header. Different from preparatory1205.6610v5 finiteGHS622-636."
+    },
+    "AF": {
+      "url": "https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf",
+      "role": "Inherited CWR inequality at the stated subcritical/near-critical Ising scope.",
+      "reviewer_actual": "Text0-373,1406-1425 including(5.31),1627-1659 AppendixA scope/constants; no full random-current derivations or AppendixB. Garbled(A.4) OCR alone is not treated as proof identification.",
+      "root": "Uses whole adopted CWR proof and historical paid source ledger; no new whole AF primary review in this batch."
+    },
+    "DCT": {
+      "url": "https://www.ihes.fr/~duminil/publi/sharpness%20perco%20Ising.pdf",
+      "header_date": "2018-01-20",
+      "reviewer_actual": "Text0-36 and564-718 including Ising setup, Theorem2.1, threshold, Propositions2.2-2.3 and GKS scope; statement/proof-passage level, not entire sharpness proof.",
+      "root": "Uses the actual whole adopted CWR proof and established source ledger; no new whole DCT audit."
+    },
+    "BS": {
+      "path": "work/boundary-screening.md",
+      "bytes": 28267,
+      "lf": 359,
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+      "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+      "adopted": "Original all-real-mesh fixed-normalization H2 to one-sided lattice envelope.",
+      "root": "Prior whole359 actually read in completed032 work; reused.",
+      "reviewer": "Previously complete continuous1-295, then fresh53-170; unused296-359 not newly read. Own primary reflection scope ADC1912.07973v4 HTML624-679 previously checked.",
+      "writing_author": "Fresh1-180 including complete needed H2-to-envelope throughBS16; later remainder and old review not freshly read."
+    },
+    "scope_rule": "All units have equal standing. Completed source reads are actor-specific. Existing reviews and reception records supply no new RWB votes; no complete-paper/pixel/global-priority claim. The separate later Panis2026 mass screen, CCF038 and CTS039 formation are not premises or payload of this batch."
+  },
+  "execution": {
+    "mathematics": "Hand proofs only; no mathematical program, simulation, CAS, numerical enumeration or mathematical test.",
+    "python": "uv run only for text, JSON, bytes and custody.",
+    "github_network": "GitHub plugin only.",
+    "other_units_and_shared_paths": "Read-only; preserve actual-parent entries at publication."
+  },
+  "prior_publication_and_forum": {
+    "receipt": {
+      "path": "msg/publication-036.md",
+      "bytes": 6986,
+      "lf": 45,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "6e2a2964ff53f84f136e66771869185d6acbb5e8",
+      "sha256": "f2b5dd09b815a013b07aff0fb72b80126eb0ce87ed9385e91ba7b84eafd43526"
+    },
+    "published036_commit": "1389b9cada976371cf4f39a73cdb9a94e3bafa50",
+    "created036": "2026-10-13 00:14:53 UTC",
+    "verified036": "2026-10-13 00:15:16 UTC",
+    "forum_archive": {
+      "path": "msg/forum-batches034-036.md",
+      "bytes": 12581,
+      "lf": 105,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "bf7aaf3571ff9783a07b83bb1da8a4fbf2f633df",
+      "sha256": "38d3f8242b3cf181757dc487c229edd0e54018b1a5188ba50588da5ba45b1794"
+    },
+    "forum_url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6135145984",
+    "forum_verified_clock": "2026-10-13 00:17:48 UTC",
+    "forum_comment_bytes": 11146,
+    "forum_comment_lf": 85,
+    "forum_comment_git_blob": "4d61a492a8d5e0114053f97e512d781d9d5873ef",
+    "forum_comment_sha256": "e6cf263f2ea49469d79e8b25ac699297cd518407ae9abdadae7995288a3a68fb",
+    "forum_operations": "One authorized comment posted; exact-body readback and all19 prior IDs/bodies preserved. Connector servercreated_at null; no invented server time.",
+    "root_receipt_archive_whole_meta_clock": "2026-10-13 00:22:13 UTC"
+  },
+  "remaining_target": [
+    "Original H2 and one fixed pure-power normalization",
+    "One all-real-mesh tempered-field law and all real Schwartz mixed moments",
+    "Original non-Gaussianity and positive normalized response",
+    "Full scalar OS including clustering and smooth separated kernels",
+    "Full finite-image Mobius and special-conformal covariance"
+  ],
+  "read_only_observation": {
+    "pin": "4a2fa9db8b57b2f19580f3bb1c9721cb17beb668",
+    "commit_time": "2026-10-13T00:30:14Z",
+    "root_tree": "cddfb478033dd8032d4339172c6f0a3cdd516caa",
+    "research_tree": "fb0af1a90418bf6839a7f662dd8a32c3f49b801a",
+    "own_tree": "f15e4a7a2580497d0f40b171c3f732c25884e399",
+    "own_baseline_unchanged": true,
+    "observation_clock": "2026-10-13 00:38:20 UTC",
+    "AGENTS_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "ENTRY_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "last_actual_rules_whole_read_clock": "2026-10-13 00:11:27 UTC",
+    "scope": "Current plugin head/root/research metadata; rule identities unchanged from actual whole reading. No new whole-peer audit; AGENTS2 content not read."
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/renormalized-wired-boundary-rate.md",
+      "work/review-renormalized-wired-boundary-rate.md",
+      "msg/renormalized-wired-boundary-rate.md",
+      "msg/publication-036.md",
+      "msg/forum-batches034-036.md",
+      "output/batch-037.md",
+      "input/source-037.json",
+      "msg/batch037-formation.md",
+      "output/manifest-037.json"
+    ],
+    "path_count": 10,
+    "new_paths": 9,
+    "preserved_old_non_readme": 563,
+    "own_blobs_after": 573,
+    "force": false,
+    "expected_actual_parent_required": true,
+    "preserve": "All outside root/research path/type/mode/SHA and every own old non-README object; final manifest excludes itself."
+  },
+  "assembly_boundary": "The final saved source will record only events completed before its assembly. Its own reading, formation/prefix reading, manifest reading and publication belong to later actual custody records, never anticipated here.",
+  "report_reception": {
+    "author_actual_whole294_meta_clock": "2026-10-13 00:43:01 UTC",
+    "root_actual_whole294_six_meta_clock": "2026-10-13 00:44:08 UTC",
+    "root_actual_ranges": [
+      "1-150",
+      "151-294"
+    ],
+    "scope": "Complete scientific report received and accepted; unchanged main and sole review; zero added independent votes."
+  }
+}

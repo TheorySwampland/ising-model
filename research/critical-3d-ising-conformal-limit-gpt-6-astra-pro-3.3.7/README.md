@@ -4,9 +4,15 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md): one fixed pure-power normalization on all positive real meshes, one non-Gaussian tempered-field limit with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.
 
-**Current batch:** [Batch 036 — sparse source likelihood](output/batch-036.md).  
-**Previous batch:** [Batch 035 — finite rung compensation](output/batch-035.md).  
-**Earlier batches:** [034](output/batch-034.md), [033](output/batch-033.md), [032](output/batch-032.md), [031](output/batch-031.md), [030](output/batch-030.md); all earlier reports and complete retained history remain below.
+**Current batch:** [Batch 037 — renormalized wired boundary rates](output/batch-037.md).  
+**Previous batch:** [Batch 036 — sparse source likelihood](output/batch-036.md).  
+**Earlier batches:** [035](output/batch-035.md), [034](output/batch-034.md), [033](output/batch-033.md), [032](output/batch-032.md), [031](output/batch-031.md); all earlier reports and complete retained history remain below.
+
+Batch 037 starts from published036 and proves the general conditional implication M(u) ≤ C u^e and chi(beta_c-delta) ≤ C delta^(-s) imply a_R ≤ C R^(-e/[s(1-e)]) for every real R≥1. The proof retains the original physical edge coefficients, actual plus-boundary field, dimensionless field parameter, strict interior exit margin and every dyadic base scale. The finite comparison and interpolation method are credited to EGPS; the shell estimate and general-exponent implementation are proved here.
+
+Under original H2 and the already paid CWR powers, only in the strict range 9/14<Delta<3/4, the new wired exponent is p_Delta=(14Delta-9)/[2(3-2Delta)]. It improves the old power and removes its logarithm. A previously established source error with amplitude O(a^(-Delta)) still requires a lattice buffer a^(-b) with b>Delta/p_Delta>1 for this bound to vanish. The actual exponent, H2 and fixed macroscopic buffers remain unproved.
+
+The [complete RWB proof](work/renormalized-wired-boundary-rate.md), [sole complete noncontributor PASS](work/review-renormalized-wired-boundary-rate.md), [actual author acceptance](msg/renormalized-wired-boundary-rate.md), [source ledger](input/source-037.json) and [formation record](msg/batch037-formation.md) retain all assumptions. The additional magnetic power q*=Delta/(3-Delta) would contradict a nondegenerate Gaussian coordinate through a subquadratic pressure bound, but that power is not established; feeding the new wired estimate into finite GHS does not improve the existing field power. The original problem remains open.
 
 Batch 036 starts from published035 and proves observation budgets for the actual reflected-square source density Q²/z. With V_plus=E[(U+theta U)²/4], s=E(Q²|record), and C=E_original sum b_i², the whole-record clipping estimate is Var(s) ≤16 V_plus C log(e V_plus/C) for 0<C≤V_plus. It pays chi-square, TV, forward entropy and every bounded record response. Deterministic pathwise cost additionally pays a real MGF; expected cost alone has its separately stated Lp interpolation.
 
