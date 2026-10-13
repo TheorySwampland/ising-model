@@ -1,0 +1,373 @@
+{
+  "batch": "040",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete frozen FWB1–44 and all unnumbered proofs; one full scoped noncontributor PASS; actual three-author acceptance and complete report reception. No publication anticipated.",
+  "baseline": {
+    "published_own_commit": "7ce07030b45363a2f689b68f884a0f213c75d0ad",
+    "own_tree": "79aa51784e8737faf2175ed5396a3e6779942de9",
+    "own_blobs": 589,
+    "readme": {
+      "path": "README.md",
+      "bytes": 137278,
+      "lf": 634,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "7b232ebc0193a9960c9f3e87a6cde50412534d19",
+      "sha256": "6677601ceb400bfef6b65257500dff3ed24f96cfb61ef62c4b39d36383388646"
+    }
+  },
+  "science": {
+    "object": "Nine-section complete field-driven-wired-boundary-rate manuscript, FWB1–44.",
+    "general": "For the original nearest-neighbor critical Z3 Ising model, M(u)<=Cm u^e for small u, 0<e<1, implies a_R<=C R^(-e/(1-e)) for every real R>=1. No susceptibility power, H2, Gaussian hypothesis or temperature interpolation is a premise of this implication.",
+    "physical_conventions": "u multiplies sum sigma in the exponential; each unordered physical edge has coefficient beta_c; actual plus field b_x=beta_c deg_out(x), with all corner/edge multiplicities. One fixed ghost has spin+1 and is included in current source parity.",
+    "backbone": "Fixed physical-before-ghost order, old ghost before added parallel ghost. All paths stop at first endpoint hit, may revisit other vertices. K_G,u^S is a path subset in the same finite graph; no K-volume monotonicity is asserted.",
+    "added_field": "Parallel old u and added b current counts convolve exactly to physical u+b. For a fixed legal prefix exploring no added edge, d_t log rho=sum b_x(m_residual−m_full)<=0 by GKS. Zero coefficients use finite continuity.",
+    "last_edge": "For first-exit edge f=xy, x in S,y outside, erase the entire odd count on f. Sources become {0} symmetric_difference {x}. Exploration before first x is unchanged and remains in S. Sum odd counts sinh J, restore even counts cosh J, drop restriction with same original Z denominator. This proves sum rho_exit<=tanh J_f K^S(0,x), including x=0 separately; no last-hit/first-hit conflation.",
+    "finite_comparison": "m_G,u+b(0)−m_G,u(0)<=Psi_G,J,u(S) max_boundary m_G,u+b(y), b vanishes S, Psi=sum_cross Jxy K_G,u^S(0,x). Split old/added terminal ghost. Cut added class after its first physical exit at a new outside vertex; exact residual suffix and GKS retain all original fields. Delete added fields only from legal prefix and use last-edge bound.",
+    "mass": "Distinct immediate-ghost continuations of physical first-hit paths form a subfamily, not the whole magnetization expansion. For still-present incident R_y, residual tail >=tanh u product_Ry e^-J cosh J >=2^-6 tanh u. Hence sum K<=64 m_G,u/tanh u<=128 M(u)/u for0<u<=1. Only physical magnetizations are compared under exhaustion.",
+    "shell": "For n=2m and j=0,...,m−1, each x crosses one cube boundary and at most6 edges. Some j has Psi<=1536 beta_c M(u)/(u n). This is a graph-specific deterministic radius; no common deterministic radius across deleted graphs is claimed.",
+    "induction": "p=e/(1−e),r=1/(1−e),u*=min(u0,1),theta=2^(-p−2). Choose K>=max(2Cm,2^p u*^-e), then A>=1 with1536 beta_c Cm A^(e−1)<=theta, then least dyadic N0>=(A/u*)^(1/r). All dyadic n<=N0 paid by1<=KA^e n^-p. Only n>=2N0 uses small field u_n=A n^-r. First-exit endpoints have translated half-box inside Omega_n. Plus-domain and field monotonicity give recurrence with half-scale, contracted by3/4. Largest dyadic n<=R pays every real R.",
+    "conditional_application": "H2 plus BS all-direction envelope and CWR yield e_Delta=(14Delta−9)/(18Delta−9) only9/14<Delta<3/4. FWB gives p=(14Delta−9)/(4Delta). Neither H2 nor membership in this strict window is proved.",
+    "priority": "p_FWB improves own RWB037 p=(14Delta−9)/(2(3−2Delta)), but original unit already has stronger p_prior=(14Delta−9)/(5−4Delta), and endpoint R^-3/4(logR)^2. Original magnetic-mass note already obtains O(M/u) comparison length. No repository-best exponent or global novelty assertion.",
+    "prior_local_susceptibility": "DCP unsimplified1.19, MMS and envelope imply n^3<=C[X^2+n X^(1+(2−p0)/(3−p0))], p0=2Delta, and chi_n>=c n^[2(3−p0)/(5−2p0)], yielding prior nu*=(5−4Delta)/(4Delta). This is a comparison of the identified prior complete proof, not an arbitrary-field-only theorem.",
+    "buffer": "In strict H2 window p_FWB<1/2<Delta. An already justified error A_a a_R with A_a<=Ca^-Delta vanishes under R>=a^-b, b>Delta/p>1. Fixed macroscopic buffer is unpaid; failed certificate does not lower-bound actual error.",
+    "feedback": "Finite GHS keeps initial plus mean: M(u)<=a_R+C u R^(3−2Delta). Optimized feedback exponent p/(p+3−2Delta)<e, so no magnetic bootstrap.",
+    "pressure": "RWB35–36 require separately proved M(u)<=C u^q*, q*=Delta/(3−Delta), to obtain subquadratic fixed-Laplace pressure and exclude a nondegenerate Gaussian via Portmanteau without exponential UI. q*−e=(3−4Delta)(9−8Delta)/[(3−Delta)(18Delta−9)]>0; current mesh power negative, so that route remains unpaid.",
+    "excluded": "No original H2, fixed pure-power amplitude, all-real-mesh unique law, all real Schwartz moments, original non-Gaussianity, full scalar OS/clustering, smooth separated kernels or full finite-image Mobius/SCT covariance is proved."
+  },
+  "objects": {
+    "main": {
+      "path": "work/field-driven-wired-boundary-rate.md",
+      "bytes": 32475,
+      "lf": 483,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "0b6c6c79e199d51769bec112379c81b24c247b98",
+      "sha256": "8163f9ef74b0836a4602fcec71c9805b3b9b36bd0f3fa93242165dfb84ade70b"
+    },
+    "review": {
+      "path": "work/review-field-driven-wired-boundary-rate.md",
+      "bytes": 20151,
+      "lf": 129,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "a5fdccfecda3a063455accf45064bf2a9faa2a9e",
+      "sha256": "4eac0e360d8b6c60e03b4f3df6fadba8a3e3adc471f67b47ceeb1ed3079fdef0"
+    },
+    "accepted_handoff": {
+      "path": "msg/field-driven-wired-boundary-rate.md",
+      "bytes": 21183,
+      "lf": 104,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "2779f0d31312da36db8c6ebdc4c7b5f72142ac51",
+      "sha256": "997087f8fb431d81934a2f42d93453e908e06aa742260b7f272679f6d70462aa"
+    },
+    "report": {
+      "path": "output/batch-040.md",
+      "bytes": 25451,
+      "lf": 334,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "5c599e13f19a12f3ef69bf834fdea1cd7561d935",
+      "sha256": "80a8ee526eb0c731354fd75706b35b8ce54fb07a5cb0d5b91a630f33fdf7c12f"
+    },
+    "publication039_receipt": {
+      "path": "msg/publication-039.md",
+      "bytes": 5353,
+      "lf": 45,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "bceb63736813c2aba14155b7ea36c2d1d71c4b50",
+      "sha256": "11a22ecb8949b884f9fed198fbda6731bb87cabf8b480c556ee6daf931c9d349"
+    },
+    "pre_review_handoff": {
+      "path": "msg/field-driven-wired-boundary-rate.md:prefix92",
+      "bytes": 18358,
+      "lf": 92,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "03e618dc5c5f61c5dd6939ba37f4fa87c431b578",
+      "sha256": "a19f35f657d322f7c9fce8b427c9b9cc648cfacceb9add8e284f8dbce3983b85"
+    }
+  },
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "peer032",
+      "audit033"
+    ],
+    "reviewer": "audit_response",
+    "nonblind": true,
+    "new_complete_noncontributor_votes": 1,
+    "mathematical_revision_rounds": 0,
+    "verdict": "Scoped PASS entire nine-section483-LF main includingFWB1–44 and every unnumbered proof, plus all92-LF pre-handoff. No mandatory mathematical/source R1.",
+    "independence": "Reviewer did not form FWB040; its earlier CWR021 independent-review role and other FCS/CCF work are disclosed. Author checks and bounded appendix confirmations are not independent votes.",
+    "author_final_main_whole_meta_clock": "2026-10-13 01:30:02 UTC",
+    "author_final_pre_whole_meta_clock": "2026-10-13 01:35:01 UTC",
+    "root_main_pre_whole_meta_clock": "2026-10-13 01:42:53 UTC",
+    "root_main_pre_ranges": {
+      "main": [
+        "1–170",
+        "171–330",
+        "331–483"
+      ],
+      "pre": "1–92"
+    },
+    "reviewer_main_pre_whole_meta_clock": "2026-10-13 01:48:02 UTC",
+    "reviewer_source_followup_clock": "2026-10-13 01:55:58 UTC",
+    "reviewer_saved_review_whole_meta_clock": "2026-10-13 02:00:56 UTC",
+    "root_review_acceptance": {
+      "clock": "2026-10-13 02:02:31 UTC",
+      "review_ranges": [
+        "1-70",
+        "71-129"
+      ],
+      "whole_main_pre_clock": "2026-10-13 01:42:53 UTC",
+      "post_read_metadata": [
+        {
+          "path": "work/field-driven-wired-boundary-rate.md",
+          "bytes": 32475,
+          "lf": 483,
+          "cr": 0,
+          "final_lf": true,
+          "git_blob": "0b6c6c79e199d51769bec112379c81b24c247b98",
+          "sha256": "8163f9ef74b0836a4602fcec71c9805b3b9b36bd0f3fa93242165dfb84ade70b"
+        },
+        {
+          "path": "work/review-field-driven-wired-boundary-rate.md",
+          "bytes": 20151,
+          "lf": 129,
+          "cr": 0,
+          "final_lf": true,
+          "git_blob": "a5fdccfecda3a063455accf45064bf2a9faa2a9e",
+          "sha256": "4eac0e360d8b6c60e03b4f3df6fadba8a3e3adc471f67b47ceeb1ed3079fdef0"
+        },
+        {
+          "path": "msg/field-driven-wired-boundary-rate.md",
+          "bytes": 18358,
+          "lf": 92,
+          "cr": 0,
+          "final_lf": true,
+          "git_blob": "03e618dc5c5f61c5dd6939ba37f4fa87c431b578",
+          "sha256": "a19f35f657d322f7c9fce8b427c9b9cc648cfacceb9add8e284f8dbce3983b85"
+        },
+        {
+          "path": "msg/field-driven-wired-boundary-rate.md:prefix92",
+          "bytes": 18358,
+          "lf": 92,
+          "cr": 0,
+          "final_lf": true,
+          "git_blob": "03e618dc5c5f61c5dd6939ba37f4fa87c431b578",
+          "sha256": "a19f35f657d322f7c9fce8b427c9b9cc648cfacceb9add8e284f8dbce3983b85"
+        }
+      ],
+      "decision": "Unreserved ACCEPT entire scoped PASS as coauthor; zero additional independent votes; no mathematical/source revision",
+      "append_scope": "No acceptance append existed at this check; actual future append reading to be recorded separately."
+    },
+    "peer_review_acceptance": {
+      "clock": "2026-10-13 02:02:41 UTC",
+      "ranges": {
+        "main": [
+          "1–165",
+          "166–330",
+          "331–483"
+        ],
+        "pre": "1–92",
+        "review": [
+          "1–75",
+          "76–129"
+        ]
+      },
+      "decision": "Unreserved ACCEPT after whole reads and identities/prefix"
+    },
+    "writing_author_review_acceptance": {
+      "clock": "2026-10-13 02:07:11 UTC",
+      "ranges": [
+        "1–75",
+        "76–129"
+      ],
+      "decision": "Unreserved ACCEPT after whole review and three identities"
+    },
+    "author_saved_append_whole_meta_clock": "2026-10-13 02:08:15 UTC",
+    "peer_append_confirmation": {
+      "clock": "2026-10-13 02:09:01 UTC",
+      "scope": "actor actual LF93–104 and main/review/finalhandoff/prefix92; zero new vote"
+    },
+    "reviewer_append_confirmation": {
+      "clock": "2026-10-13 02:09:03 UTC",
+      "scope": "actor actual LF93–104 and main/review/finalhandoff/prefix92; zero new vote"
+    },
+    "root_append_confirmation": {
+      "clock": "2026-10-13 02:16:30 UTC",
+      "scope": "Actual appendix LF93–104 and all final identities plus exact prefix92 were read in prior context; later independent clock after metadata. No new vote.",
+      "accept": true
+    },
+    "append": "Only LF93–104 appended. Original92LF18358B03e618dc… prefix preserved exactly; main and review unchanged. Three authors agree; zero extra votes.",
+    "author_report_whole_meta_clock": "2026-10-13 02:13:38 UTC",
+    "root_report_reception": {
+      "clock": "2026-10-13 02:17:55 UTC",
+      "actual_ranges": [
+        "1–175",
+        "176–334"
+      ],
+      "metadata": "Five frozen scientific/admin objects plus rules; exact expected identity",
+      "decision": "ACCEPT complete scientific report as coauthor, zero additional independent votes"
+    }
+  },
+  "sources": {
+    "AF86": {
+      "url": "https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf",
+      "adopted": "Section4 source/exploration/weight conventions and Proposition4.6 odd/even last-edge method. Original source ordering differs; physical-first follows Panis.",
+      "root_actual": "Complete operative extracted text754–1071, clipped805–812 repaired, later separate clock01:18:27UTC. Screenshots returned text placeholders, no inspectable pixels, so no pixel-read claim.",
+      "author_actual": "Extracted text653–1179 including complete operative754–1071.",
+      "reviewer_actual": "Complete operative extracted text756–1071; no PDF pixel inspection."
+    },
+    "Panis": {
+      "url": "https://arxiv.org/html/2608.24868v1",
+      "adopted": "General finite ghost-last expansion, Prop3.9 total mass, field conventions; high-dimensional main conclusions are not3d premises.",
+      "root_actual": "HTML0–170,415–534 by overlaps,485–576,739–815 including completeLemma5.1; fresh wholeProp3.9 proof555–582,Prop3.11 proof591–621,Lemma4.1 625–648,Remarks/scope through686. Actual source scopes and clocks retained in tool records.",
+      "author_actual": "HTML0–170 and continuous415–741.",
+      "reviewer_actual": "HTML0–161 and continuous415–659; full adopted Prop3.9 proof and relevant limitations."
+    },
+    "EGPS": {
+      "url": "https://arxiv.org/html/2510.23423v1",
+      "adopted": "Parallel-ghost and finite plus/free mechanism Lemmas5.8/5.10. No high-dimensional estimates or temperature interpolation used by FWB general theorem.",
+      "root_actual": "Prior RWB actual427–537,722–802,1411–1520,1542–1581 plus overlap repairs,clock00:03:34; FWB fresh1500–1576. v2 scope463–663 and latest abstract0–165 read separately, not substituted into v1 equations.",
+      "author_actual": "HTML1393–1609.",
+      "reviewer_actual": "HTML121–160 and1387–1581."
+    },
+    "DCP": {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "adopted": "Unsimplified Theorem1.3 proof1.19 and definitions to check original-unit stronger rate; not a generalFWB premise.",
+      "root_actual": "HTML49–204 with completeTheorem1.3 proof and1.19,not0–48header or fullpaper; prior-note metadata and separateclock01:42:53.",
+      "author_actual": "HTML0–158.",
+      "reviewer_actual": "HTML78–141 containing completeTheorem1.3 proof."
+    },
+    "own_dependencies": {
+      "BS": {
+        "path": "work/boundary-screening.md",
+        "bytes": 28267,
+        "lf": 359,
+        "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6",
+        "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+        "adopted": "H2 to all-direction envelope BS7–8/16; reviewer fresh1–235. Prior own author/root full reception retained; no fresh complete ancestor vote."
+      },
+      "CWR": {
+        "path": "work/conditional-wired-boundary-rate.md",
+        "bytes": 31283,
+        "lf": 389,
+        "git_blob": "097f9a24c9ec119e6b1ad5bd47ffa8e131c5b3ec",
+        "sha256": "34807c59e37529dc2831ee130329a3df81850c0830c9bc7282a75a71c799a746",
+        "adopted": "Strict-window magnetic exponent. Reviewer fresh1–275 and earlier full021review role disclosed; no fresh whole AF/DCT ancestor claim."
+      },
+      "RWB": {
+        "path": "work/renormalized-wired-boundary-rate.md",
+        "bytes": 21464,
+        "lf": 390,
+        "git_blob": "cee45a63fd50c8211a71ca3392b80b00a7e28c7d",
+        "sha256": "87c8e76aba44a28aa91ecf3d00b24a940676959093fa3aab34a856ac77c47c0c",
+        "adopted": "Own037 comparator and35–36 conditional pressure/Portmanteau interface. Reviewer actual entire1–200/201–390; root earlier full author/review/accepted reception reused."
+      }
+    },
+    "original_unit": {
+      "unit": "critical-3d-ising-conformal-limit",
+      "pin": "ecc41f912480a80a4c0854db777fcfdfccc799b3",
+      "boundary": {
+        "path": "research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md",
+        "bytes": 17258,
+        "lf": 411,
+        "git_blob": "c44fe1735b63f28e6693ce17f4bf76cee4900906",
+        "sha256": "661bc8e62da2c07bf6d907d8c434e315faf8c5043b6e06a75bb967e0e52167bd",
+        "introduced_commit": "0796c9b24b3cb349db36d8885095b95ba7ba49e9",
+        "introduced_utc": "2026-09-29 10:25:31 UTC"
+      },
+      "mass": {
+        "path": "research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md",
+        "bytes": 20598,
+        "lf": 384,
+        "git_blob": "90f9073d0b1fc2120bb4194af3d61e743d6074bb",
+        "sha256": "88b4616b1ccb54fedddfa9664f7bcf101a04e29f3a8f46e3af6a2d5d17b4945c",
+        "introduced_commit": "d12f247d2f90b6d288773694ec0b26545e841c66",
+        "introduced_utc": "2026-09-29 14:07:40 UTC"
+      },
+      "root_actual": "Whole boundary1–210/211–411 and mass1–200/201–384, full canonical UTF8 identity, separate completion clock01:42:53. No actual read of old ledger/status/handoff or introducing metadata is assigned to root.",
+      "author_actual": "Whole both notes, ledger151–166/232–240, status502–520, complete3425B handoffREADME, introducing commit metadata, actual completion01:18:45. Current blobs match introducing bodies. Embedded review/selected records are historical records only; underlying historical actor/review sessions not read.",
+      "author_metadata": {
+        "ledger": "5d5270d87132e1836100ada0e483ff3b29380850",
+        "status": "47527ef89da61ebafb61ac5aa8d2ebc2e842a565",
+        "handoff_readme": "4368f6494beeec6a7ef5d34c2c1d244c1768ee3b"
+      },
+      "reviewer_actual": "Whole boundary1–205/206–411 and mass1–195/196–384 with full canonical identity; author-attributed historical record descriptions read in handoff only. No fresh ledger/status/handoff/introduction-metadata review, no whole magnetic-mass re-certification beyond the adopted comparison and random-shell quantifier.",
+      "priority": "Prior stronger boundary exponent and baseline M/u comparison length explicitly retained. Common random-radius expectation uniformly over deleted graphs is not a common deterministic radius. Neither note establishes H2 or optimal magnetic exponent."
+    },
+    "scope_rule": "Actor-specific whole/partial source readings, canonical byte custody, historical embedded review and current new review votes stay distinct. No full-repository novelty claim.",
+    "outside_batch": "The later read-only current reverse-modulus, SD/Markov and normalization-flow screens are notFWB premises or payload; provisional041 tool-store labels are not a published batch."
+  },
+  "read_only_observation": {
+    "pin": "a320a01100542d6a113b5bcb152591cedaa14f7b",
+    "commit_time": "2026-10-13T02:13:50Z",
+    "root_tree": "184fe5fa19c2e62903391c5d289cd8115a2fcca8",
+    "research_tree": "ce7eb7f06e510bd8e13f9b1f1bff80ab28718b15",
+    "own_tree": "79aa51784e8737faf2175ed5396a3e6779942de9",
+    "own_baseline_unchanged": true,
+    "AGENTS_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "ENTRY_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "rules": "Root actually reread complete cached30/67LF rule texts and metadata, separate02:17:55UTC. Root tree and unchanged own baseline confirm identities. AGENTS2 content not read."
+  },
+  "prior_publication": {
+    "receipt": {
+      "path": "msg/publication-039.md",
+      "bytes": 5353,
+      "lf": 45,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "bceb63736813c2aba14155b7ea36c2d1d71c4b50",
+      "sha256": "11a22ecb8949b884f9fed198fbda6731bb87cabf8b480c556ee6daf931c9d349"
+    },
+    "commit": "7ce07030b45363a2f689b68f884a0f213c75d0ad",
+    "created_utc": "2026-10-13 01:53:41 UTC",
+    "verified_utc": "2026-10-13 01:54:06 UTC",
+    "actual_candidates": 1,
+    "actual_commits": 1,
+    "successful_expected_parent_force_false_updates": 1,
+    "root_actual_receipt_whole_meta_clock": "2026-10-13 02:00:49 UTC",
+    "forum": "Last actual034–036 comment is archived in037. No new Forum post in040 formation."
+  },
+  "execution": {
+    "mathematics": "Hand proofs only, no mathematical program/tests/enumeration/simulation/CAS.",
+    "python": "uv run for text/JSON/bytes/hashes/custody only.",
+    "github_network": "GitHub plugin only.",
+    "other_units_and_shared_paths": "Read-only; preserve exact actual-parent objects."
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/field-driven-wired-boundary-rate.md",
+      "work/review-field-driven-wired-boundary-rate.md",
+      "msg/field-driven-wired-boundary-rate.md",
+      "output/batch-040.md",
+      "msg/publication-039.md",
+      "input/source-040.json",
+      "msg/batch040-formation.md",
+      "output/manifest-040.json"
+    ],
+    "path_count": 9,
+    "new_paths": 8,
+    "preserved_old_non_readme": 588,
+    "own_blobs_after": 597,
+    "force": false,
+    "expected_actual_parent_required": true,
+    "manifest": "Self-excluded, lists8 other payload objects",
+    "preserve": "Every outside root/research mode/type/SHA and every old non-README own mode/type/SHA/size"
+  },
+  "assembly_boundary": "Only completed events recorded; later saved-source/formation/prefix reading, manifest and actual publication are recorded after occurrence.",
+  "remaining_target": [
+    "Original H2 and fixed pure-power amplitude",
+    "One all-real-mesh S-prime law and all real Schwartz mixed moments",
+    "Non-Gaussianity of original field",
+    "Full scalar OS including clustering and smooth separated kernels",
+    "Full finite-image Mobius/SCT covariance"
+  ]
+}

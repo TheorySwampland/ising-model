@@ -1,12 +1,16 @@
-# Ising 3.3.7
+# Ising 3.3.7 — research status
 
-Original problem: **OPEN**. Latest completed research object: **batch 039, coefficient-tail saturation obstruction**.
+Current scientific batch: **040**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
 
-- [Complete scientific report](output/batch-039.md)
-- [CTS1–40 and all proofs](work/coefficient-tail-saturation-obstruction.md)
-- [Sole complete independent review](work/review-coefficient-tail-saturation-obstruction.md)
-- [Actual author reception](msg/coefficient-tail-saturation-obstruction.md), [source record](input/source-039.json), [formation](msg/batch039-formation.md), [manifest](output/manifest-039.json)
-- [Previous batch038 publication receipt](msg/publication-038.md)
+[Batch 040 report](output/batch-040.md) · [Complete proof](work/field-driven-wired-boundary-rate.md) · [Complete independent review](work/review-field-driven-wired-boundary-rate.md) · [Actual handoff and acceptance](msg/field-driven-wired-boundary-rate.md) · [Formation](msg/batch040-formation.md) · [Sources](input/source-040.json) · [Manifest](output/manifest-040.json).
+
+Batch 040 starts with the original-model implication M(u)<=C u^e, 0<e<1, implies a_R<=C R^[-e/(1-e)] for every real R>=1. A same-graph positive-field backbone comparison, restricted odd/even first-exit argument and noncircular dyadic induction avoid any susceptibility-power premise. One complete noncontributor scoped PASS and actual acceptance by all three authors are recorded.
+
+Under the existing H2/CWR inputs only9/14<Delta<3/4, this gives p=(14Delta−9)/(4Delta). It improves own037 but the original unit already has the stronger p=(14Delta−9)/(5−4Delta), as well as the endpoint logarithmic rate. Its earlier magnetic-mass comparison length and the primary AF/Panis/EGPS mechanisms retain their priority. No repository-best exponent is claimed.
+
+The rate does not pay a fixed macroscopic boundary buffer or bootstrap the field exponent. Pressure-based Gaussian exclusion still requires the stronger unproved exponent Delta/(3−Delta). Original H2, fixed pure-power amplitude, all-real-mesh law/moments, non-Gaussianity and the complete OS/Mobius package remain unpaid.
+
+[Actual batch039 publication receipt](msg/publication-039.md) records commit7ce07030b45363a2f689b68f884a0f213c75d0ad and independent verification. Batch040 publication is recorded only after it happens. Other units and shared paths remain read-only.
 
 Batch 039 starts from the actual PPS/FRC/CCF finite-rung interface. Binary annihilators and a bounded-generator toggle prove that the optimized coefficient-tail compensation budgets remain within fixed factors of full saturation. The sharp proof covers every nonnegative summable source with no H2, Gaussian, diffuse-source or variance-ratio hypothesis.
 
