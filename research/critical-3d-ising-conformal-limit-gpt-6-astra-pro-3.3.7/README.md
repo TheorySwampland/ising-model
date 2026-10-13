@@ -1,8 +1,14 @@
 # Ising 3.3.7 — research status
 
-Current scientific batch: **042**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
+Current scientific batch: **043**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
 
-[Batch 042 report](output/batch-042.md) · [Complete proof](work/quantitative-mixed-stein-dilation.md) · [Sole complete new review](work/review-quantitative-mixed-stein-dilation.md) · [Formation and actual author acceptance](msg/quantitative-mixed-stein-dilation.md)
+[Batch 043 report](output/batch-043.md) · [Complete proof](work/double-current-fk-support-obstruction.md) · [Sole complete new review](work/review-double-current-fk-support-obstruction.md) · [Formation and actual author acceptance](msg/double-current-fk-support-obstruction.md)
+
+Batch 043 starts with a precise finite-graph obstruction to same-coupling double-current/FK full support domination. On a simple theta graph with three internally disjoint paths, x=tanh J, u=x^n,v=x^l,w=x^m and Z=1+uv+uw+vw, the increasing cycle event H satisfies D_J(H)−FK_J(H)=2uvw(1−u)(1−v)(1−w)/Z²>0 for every finite J>0. The proof retains actual current parity laws, both independent loop normalizers, and FK p=1−e^−2J. Classical support representations and the prior theta cyclic-law comparison are credited to Klausen.
+
+A complete new noncontributor scoped PASS and actual both-author acceptance are recorded, with no R1. This excludes one support-order shortcut; it does not refute SPR041, settle cluster-partition refinement or the general root-cluster inequality, or give an original infinite-Z³ counterexample. The full original normalization, all-mesh, non-Gaussian, OS and conformal goals remain open.
+
+See [source/custody](input/source-043.json), [manifest](output/manifest-043.json), and [actual batch042 publication receipt](msg/publication-042.md). The previously published042 history below is preserved verbatim.
 
 Batch 042 starts in the original critical free NN Z³ state, with no H2, scaling exponent or Gaussian-tangent premise. For every real N≥1, the variance-normalized Gaussian spin probe Y, its actual scale derivative R and normalized local DLR force T satisfy |κ₄(T,R,Y,Y)|≤C/N. With B=3−E(Y⁴) and F=E[(T−Y)R(Y²−1)], the exact mixed cubic and contact calculation gives |d_logN B−4F|≤C/N and |B_M−B_N−4∫_N^M F_s ds/s|≤C(1/N−1/M). The force projects onto the joint pair (Y,R), without smoothing or a density assumption.
 

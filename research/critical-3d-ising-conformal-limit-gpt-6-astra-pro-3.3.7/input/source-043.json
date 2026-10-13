@@ -1,0 +1,199 @@
+{
+  "batch": "043",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete finite-graph DFO obstruction, sole whole new scoped PASS and actual both-author acceptance; publication pending.",
+  "baseline": {
+    "commit": "16f33f5754ea49d558d2d1f0b914f2f1b3f8428d",
+    "own_tree": "cf6b1bc9a6592cb267b6ec99d2937ee0a7f9b70f",
+    "own_blobs": 614,
+    "readme": {
+      "path": "README.md",
+      "bytes": 141382,
+      "lf": 650,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "b9ca0708619c8fa56cd62e351de2ec4e31ba55db",
+      "sha256": "d9f453370ff1c18be4eefd51548b3d73aa6fccb35f5a8348423e52bbcc88e457"
+    }
+  },
+  "science": {
+    "model": "Finite simple theta graph, three internally disjoint paths length n,l,m>=2, homogeneous finite J>0, zero field/free boundary; each unoriented edge once.",
+    "parameters": "x=tanhJ; same-J FK p=1-exp(-2J)=2x/(1+x); u=x^n,v=x^l,w=x^m,Z=1+uv+uw+vw.",
+    "representations": "FK=ell_x union independent Ber(x); double current=ell_x^1 union ell_x^2 union independent Ber(x²). Complete parity and cycle-space normalization proofs included; classical source credited.",
+    "event": "H=support contains a cycle, an increasing full edge-support event.",
+    "difference": "D_J(H)-FK_J(H)=2uvw(1-u)(1-v)(1-w)/Z²>0.",
+    "conclusion": "General finite-graph same-J full edge-support stochastic domination D_J<=FK_J fails.",
+    "unpaid": [
+      "Reverse domination",
+      "Cluster partition refinement order",
+      "General-graph root-cluster quartic inequality",
+      "Arbitrary four sources",
+      "Original infinite critical Z3 response or conformal-limit clauses"
+    ],
+    "scope": "No double-current FKG premise; theta counterexample does not contradict SPR041 on the same class."
+  },
+  "objects": [
+    {
+      "path": "work/double-current-fk-support-obstruction.md",
+      "bytes": 8709,
+      "lf": 116,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "5d91c7ea7391ae48fb69445b58cf8659984307c7",
+      "sha256": "56a5345e43474e0153254ed6e2034b197ab95b2412426d9a18e6f6454c67deb5"
+    },
+    {
+      "path": "work/review-double-current-fk-support-obstruction.md",
+      "bytes": 12395,
+      "lf": 98,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "8dc47cce17dbe77c94579af92e67ed78615475b6",
+      "sha256": "5dbbb5f3e72dadf6e4088897f6b16e213070199e3c7ffa97d188354f54d4f33f"
+    },
+    {
+      "path": "msg/double-current-fk-support-obstruction.md",
+      "bytes": 6640,
+      "lf": 52,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "e636bb9ec37c0a05b9626a202008735a1afef640",
+      "sha256": "08e3db7c44cd649c4061bfdfe5687fdc4654f61e5dedf613f0a10e3f63881a01"
+    },
+    {
+      "path": "output/batch-043.md",
+      "bytes": 7853,
+      "lf": 109,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "be52a1264dcf2184d1b15e03712c6f8357024332",
+      "sha256": "a1c4f042ca849d0bede84db40e09b901ad88eca90a8d299c77927b1aa7a69122"
+    },
+    {
+      "path": "msg/publication-042.md",
+      "bytes": 3696,
+      "lf": 42,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "12a8374196d75c87f49938b00d587ec3e6bc3d85",
+      "sha256": "df4f5d9245c93d60d2c5c6aab204873fba32e282fe08de35a9f34a9a3cb37834"
+    }
+  ],
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "peer032"
+    ],
+    "sole_new_noncontributor": "audit_response",
+    "nonblind": "Earlier SPR review and separate general-vacuum exploration disclosed; no DFO forming-proof read or probability-difference contribution before freeze.",
+    "scope": "All five sections, DFO1–15, every unnumbered proof and pre40LF.",
+    "verdict": "Full scoped PASS, no required mathematics/source correction, no R1.",
+    "initial_full_main_pre_primary_clock": "2026-10-13 03:16:08 UTC",
+    "saved_review_readback": "Actual1–90/91–98 and three exact metadata, independentclock03:20:04UTC.",
+    "root_acceptance": {
+      "decision": "ACCEPT full scoped PASS, no required mathematics/source correction, no R1; forming author, zero new independent vote",
+      "scope": "Actually whole review98LF and all three exact metadata; whole main116/pre40 and primary necessary passages already actually read",
+      "clock": {
+        "current_time": "2026-10-13 03:20:42 UTC"
+      }
+    },
+    "peer_acceptance": "Actual allreview98 and three exact metadata, independentclock03:20:59UTC, ACCEPT complete scope; zero new vote.",
+    "append": "Only41–52; originalpre40 exact; main/review unchanged.",
+    "pre40": {
+      "bytes": 4412,
+      "blob": "13afaa7887c8ff8e7b0b52a203a3c110eaf6e574",
+      "sha256": "463838f22704b7505c9a0687a4080364ad85f00e8f0d29d6d854ac48ba041b1b"
+    },
+    "author_append_readback_clock": "2026-10-13 03:22:30 UTC",
+    "reviewer_append_readback_clock": "2026-10-13 03:23:10 UTC",
+    "root_append_readback_clock": {
+      "current_time": "2026-10-13 03:25:27 UTC"
+    },
+    "independent_vote_count": 1
+  },
+  "formation_reads": {
+    "peer": "Actual main116/pre40 whole and metadata then separateclock03:12:50UTC.",
+    "root": {
+      "scope": "Actual whole main116LF/pre40LF, then exact metadata; official Klausen2006.15897v2 PDF extraction actually read necessary0–110,224–348,378–442 (tool displayed wider0–451); no pixels or wholepaper claim",
+      "clock": {
+        "current_time": "2026-10-13 03:17:31 UTC"
+      },
+      "decision": "Complete forming-author reception; no mathematical/source amendment requested; independent review still pending; zero independent votes"
+    }
+  },
+  "source": {
+    "primary": "Frederik Ravn Klausen, On monotonicity and couplings of random currents and the loop-O(1)-model",
+    "url": "https://arxiv.org/pdf/2006.15897v2",
+    "version": "v2, document title date June7,2021; arXiv footer June4,2021.",
+    "priority": "Classical support representations formulas2–4; Theorem4/Corollary5 uniform-even coupling and equal single cyclic-edge marginals; §5 prior theta cyclic-law comparison. Explicit increasing-event difference hand-derived here; no exhaustive novelty claim.",
+    "peer_actual": "Officialtext0–110,224–348,378–442; afterread/handcheck separateclock03:09:26UTC.",
+    "root_actual": "Necessary0–110,224–348,378–442 actually read; displayed wider0–451; aftermain/pre/meta and source separateclock03:17:31UTC, refturn447view0.",
+    "reviewer_actual": "Official returnedtext0–451 actually read, including all necessary definitions, Theorem4/Cor5 and §5, refturn437view0; main/pre/sourcecheckpoint03:16:08UTC.",
+    "not_claimed": "Wholepaper, pixels, local PDF byte identity or inherited old source review/acceptance.",
+    "direct_proof": "Needed representations are fully reproved in main; no OCR-only formula dependency."
+  },
+  "nonpremises": {
+    "SPR041": "Previously accepted direct series/parallel root-cluster theorem; not proved using refuted domination.",
+    "other_primary_screens": "2602.05886v1 and2606.13648v2 are not DFO premises; actual partial screening only in author handoff.",
+    "current_literature_and_peer_delta": "Separate bounded navigation, not DFO hypotheses or adopted original-model breakthroughs.",
+    "general_vacuum": "Earlier root-cluster positive-sum/fixed-total-cycle explorations neither prove nor refute general quartic; no new independent vote."
+  },
+  "report": {
+    "author_whole_read_meta_clock": "2026-10-13 03:25:53 UTC",
+    "root": {
+      "decision": "ACCEPT accurate complete scientific report, zero new independent vote",
+      "scope": "Actually read whole109LF and four scientific objects metadata",
+      "clock": {
+        "current_time": "2026-10-13 03:26:29 UTC"
+      }
+    }
+  },
+  "prior_publication": {
+    "commit": "16f33f5754ea49d558d2d1f0b914f2f1b3f8428d",
+    "parent": "f226688c753f1c938da7ac109d7caf55178ab272",
+    "created": "2026-10-13T03:16:44Z",
+    "verified": "2026-10-13 03:17:06 UTC",
+    "receipt": "msg/publication-042.md",
+    "root_receipt_whole_meta_clock": {
+      "current_time": "2026-10-13 03:19:05 UTC"
+    }
+  },
+  "readonly_assembly": {
+    "head": "24b1dfb849f18061dc42b27f3585a0a11f5701a4",
+    "created": "2026-10-13T03:17:30Z",
+    "root": "b160b5a74f29a46780ac0ae33cc73bdbc76c9b58",
+    "research": "23895a0add8ba62c1ef9319b96cde40aa5bc99f5",
+    "own": "cf6b1bc9a6592cb267b6ec99d2937ee0a7f9b70f",
+    "own_unchanged": true,
+    "meaning": "Not a declaration of future publication parent."
+  },
+  "execution": {
+    "mathematics": "Hand only; no programs/tests/enumeration/CAS/simulation.",
+    "python": "uv run text/JSON/bytes/hashes only.",
+    "GitHub": "Plugin only.",
+    "permission": "Only own unit writable; other units/shared rules readonly; AGENTS2 contents not read this batch."
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/double-current-fk-support-obstruction.md",
+      "work/review-double-current-fk-support-obstruction.md",
+      "msg/double-current-fk-support-obstruction.md",
+      "output/batch-043.md",
+      "msg/publication-042.md",
+      "input/source-043.json",
+      "msg/batch043-formation.md",
+      "output/manifest-043.json"
+    ],
+    "expected_own_blobs": 622,
+    "preserve_old_non_readme": 613,
+    "preserve_outside_root": 6,
+    "preserve_other_research": 14,
+    "replace_only": "README.md",
+    "expected_parent": true,
+    "force": false,
+    "actual_parent_candidate_commit_readback": "Pending, recorded only after occurrence."
+  }
+}
+
