@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P85 report](output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.md), [P85 route record](work/p85-physical-cap-endpoint-and-truncated-square-costs.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P84](output/continuation-p84-permutation-rewiring-and-observed-marginal-boundary-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P86 report](output/continuation-p86-observed-remeshing-and-quadratic-response-2026-10-13.md), [P86 route record](work/p86-observed-remeshing-and-quadratic-response.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P85](output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P86: finite-probe remeshing and quadratic response
+
+[ORR-v1](work/observed-remeshing-response-v1.md) controls the complete original finite Gaussian-observed remeshing law in two-way chi-square and KL. It pays the nonlinear remainder above the actual first Gaussian component even after division by the squared mesh, under the printed block-size condition and candidate fixed-power normalization.
+
+The actual first response A/a^2, local Ward identification, stress normalization, macro rotation/SCT and all original O1-O5 remain OPEN. Frozen author/review/actual-acceptance histories, root personal reception and the actual P85 publication receipt appear in the [P86 formation record](output/continuation-p86-observed-remeshing-and-quadratic-response-2026-10-13.json).
 
 ## P85: original cap, weak endpoints and truncated square costs
 

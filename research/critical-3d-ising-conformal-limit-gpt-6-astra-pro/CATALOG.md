@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 2072 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 2088 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (392)
+## Derivation and working note (394)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/actual-attachment-cost-and-scalar-pool-response.md](work/actual-attachment-cost-and-scalar-pool-response.md)
@@ -253,6 +253,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/ns-two-color-source-extinction.md](work/ns-two-color-source-extinction.md)
 * [work/ns-vacuum-side-query-information.md](work/ns-vacuum-side-query-information.md)
 * [work/observed-core-deletion-transfer-guard.md](work/observed-core-deletion-transfer-guard.md)
+* [work/observed-remeshing-response-v1.md](work/observed-remeshing-response-v1.md)
 * [work/optimal-cut-allocation.md](work/optimal-cut-allocation.md)
 * [work/optimal-gaussian-completion.md](work/optimal-gaussian-completion.md)
 * [work/ordinary-fold-all-pair-transport.md](work/ordinary-fold-all-pair-transport.md)
@@ -308,6 +309,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/p83-actual-source-capture-and-observed-response.md](work/p83-actual-source-capture-and-observed-response.md)
 * [work/p84-permutation-rewiring-and-observed-marginal-boundary.md](work/p84-permutation-rewiring-and-observed-marginal-boundary.md)
 * [work/p85-physical-cap-endpoint-and-truncated-square-costs.md](work/p85-physical-cap-endpoint-and-truncated-square-costs.md)
+* [work/p86-observed-remeshing-and-quadratic-response.md](work/p86-observed-remeshing-and-quadratic-response.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -560,7 +562,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (564)
+## Input and decision registry (572)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -1125,6 +1127,14 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/received/p85/c8ff4be2a42e9a259d7a42fdddc9b048ab0c63ea-GPC-actual-author-acceptance.md.txt](input/received/p85/c8ff4be2a42e9a259d7a42fdddc9b048ab0c63ea-GPC-actual-author-acceptance.md.txt)
 * [input/received/p85/d09b3e1b17b3544301cade520c3d15ace22c71c5-GPC-main.md.txt](input/received/p85/d09b3e1b17b3544301cade520c3d15ace22c71c5-GPC-main.md.txt)
 * [input/received/p85/d9e3d16894411c708ea9fa953c0ea92d5cb2c396-GPC-review.md.txt](input/received/p85/d9e3d16894411c708ea9fa953c0ea92d5cb2c396-GPC-review.md.txt)
+* [input/received/p86/3542689392635e7231c0d4d6b886d83ac01ce4a9-review-dense-remeshing.md.txt](input/received/p86/3542689392635e7231c0d4d6b886d83ac01ce4a9-review-dense-remeshing.md.txt)
+* [input/received/p86/6aa1db2df655660447c0044f13c9bd775b6747b9-review-series-decoration.md.txt](input/received/p86/6aa1db2df655660447c0044f13c9bd775b6747b9-review-series-decoration.md.txt)
+* [input/received/p86/8a9717d8f871b0cf4fa4d418e4217c1f51c89c5d-dense-remeshing.md.txt](input/received/p86/8a9717d8f871b0cf4fa4d418e4217c1f51c89c5d-dense-remeshing.md.txt)
+* [input/received/p86/be3dce2f1442ee4f6cfee069f8ab645d820a5343-series-decoration.md.txt](input/received/p86/be3dce2f1442ee4f6cfee069f8ab645d820a5343-series-decoration.md.txt)
+* [input/received/p86/c9177deb3b535858ea102077a23b7bb092d6484d-finite-conformal-transport.md.txt](input/received/p86/c9177deb3b535858ea102077a23b7bb092d6484d-finite-conformal-transport.md.txt)
+* [input/received/p86/dfff931e2691b18fa675c99df509a4c9386e90e6-review-finite-conformal-transport.md.txt](input/received/p86/dfff931e2691b18fa675c99df509a4c9386e90e6-review-finite-conformal-transport.md.txt)
+* [input/received/p86/e04b2f5ee8aae8b1ed64feb409148bf0cbddc031-u3310-retained-transport-response.md.txt](input/received/p86/e04b2f5ee8aae8b1ed64feb409148bf0cbddc031-u3310-retained-transport-response.md.txt)
+* [input/received/p86/efefa21a601e7f35b6630333609f0f2da977465b-u3310-review-retained-transport-response.md.txt](input/received/p86/efefa21a601e7f35b6630333609f0f2da977465b-u3310-review-retained-transport-response.md.txt)
 * [input/research-plan.json](input/research-plan.json)
 
 ## Pending recovery (20)
@@ -1150,7 +1160,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (212)
+## Proof review (213)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -1324,6 +1334,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p83-actual-attachment-source-capture-and-observed-response.md](work/review-p83-actual-attachment-source-capture-and-observed-response.md)
 * [work/review-p84-permutation-rewiring-cost.md](work/review-p84-permutation-rewiring-cost.md)
 * [work/review-p85-original-cap-endpoint-tails-and-truncated-square-costs.md](work/review-p85-original-cap-endpoint-tails-and-truncated-square-costs.md)
+* [work/review-p86-observed-remeshing-response-v1.md](work/review-p86-observed-remeshing-response-v1.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -1405,7 +1416,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (291)
+## Result and check report (293)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1491,6 +1502,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p84-permutation-rewiring-and-observed-marginal-boundary-2026-10-13.md](output/continuation-p84-permutation-rewiring-and-observed-marginal-boundary-2026-10-13.md)
 * [output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.json](output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.json)
 * [output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.md](output/continuation-p85-physical-cap-endpoint-and-truncated-square-costs-2026-10-13.md)
+* [output/continuation-p86-observed-remeshing-and-quadratic-response-2026-10-13.json](output/continuation-p86-observed-remeshing-and-quadratic-response-2026-10-13.json)
+* [output/continuation-p86-observed-remeshing-and-quadratic-response-2026-10-13.md](output/continuation-p86-observed-remeshing-and-quadratic-response-2026-10-13.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1699,7 +1712,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (403)
+## Source record (406)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/actual-attachment-cost-and-scalar-pool-response-adoption.json](input/sources/actual-attachment-cost-and-scalar-pool-response-adoption.json)
@@ -1923,6 +1936,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/ns-two-color-source-extinction.json](input/sources/ns-two-color-source-extinction.json)
 * [input/sources/ns-vacuum-side-query-information.json](input/sources/ns-vacuum-side-query-information.json)
 * [input/sources/observed-core-deletion-transfer-guard.json](input/sources/observed-core-deletion-transfer-guard.json)
+* [input/sources/observed-remeshing-response-v1-adoption.json](input/sources/observed-remeshing-response-v1-adoption.json)
+* [input/sources/observed-remeshing-response-v1.json](input/sources/observed-remeshing-response-v1.json)
 * [input/sources/ordinary-fold-all-pair-transport.json](input/sources/ordinary-fold-all-pair-transport.json)
 * [input/sources/ordinary-fold-conditional-resampling.json](input/sources/ordinary-fold-conditional-resampling.json)
 * [input/sources/ordinary-fold-connector-defect-interface.json](input/sources/ordinary-fold-connector-defect-interface.json)
@@ -2010,6 +2025,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p83-actual-source-capture-and-observed-response.json](input/sources/p83-actual-source-capture-and-observed-response.json)
 * [input/sources/p84-permutation-rewiring-and-observed-marginal-boundary.json](input/sources/p84-permutation-rewiring-and-observed-marginal-boundary.json)
 * [input/sources/p85-physical-cap-endpoint-and-truncated-square-costs.json](input/sources/p85-physical-cap-endpoint-and-truncated-square-costs.json)
+* [input/sources/p86-observed-remeshing-and-quadratic-response.json](input/sources/p86-observed-remeshing-and-quadratic-response.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)
