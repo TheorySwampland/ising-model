@@ -1,0 +1,30 @@
+{
+  "unit": "Ising 3.3.4",
+  "candidate": "SAD-v1 recovery",
+  "commit": "18226a989f5150322710ad2910ac176ce8408197",
+  "parent": "ae0148cf26a9362701715334589999b34846cbd6",
+  "root_tree": "d3dada3c2e3c80de161f4379c1ee5a57b4dd0655",
+  "research_tree": "e1d6fff04107472622b4a46321fa5cec1fa6410e",
+  "own_tree": "39165d618fb77a0489396d828e48ccfb5eb6afe5",
+  "nonforce_expected_parent_update_success": true,
+  "compare": {"status": "ahead", "ahead_by": 1, "changed_paths": 8, "added_paths": 7, "only_existing_path_changed": "CANDIDATE.md", "existing_path_deletions": 0, "all_paths_in_own_unit": true},
+  "original_recovery_payloads": [
+    {"path": "work/source-average-2026-10-13/README.md", "bytes": 1104, "blob": "5866751e0e551722409b8c3c2a2f50f51ada41b9"},
+    {"path": "work/source-average-2026-10-13/author-check.md", "bytes": 8583, "blob": "b05a310b32adacb08cd0958780ffbf7753eaaf68"},
+    {"path": "work/source-average-2026-10-13/source-average.md", "bytes": 25344, "blob": "fa4bc9791bf273b9773f45408c18377b853fc1da"},
+    {"path": "work/source-average-2026-10-13/source.json", "bytes": 12731, "blob": "a3980fdc5af13c7a88d7e51ab5837592eefb8531"},
+    {"path": "output/continuation-source-average-2026-10-13.md", "bytes": 4597, "blob": "b2e52f2a0fa4d4f35d643a4e6594b6889baa6db5"},
+    {"path": "work/full-space-density-2026-10-13/postfreeze-source-attribution.md", "bytes": 3015, "blob": "ddb739ae23bcaacc66c310209767980bec339942"}
+  ],
+  "additional_recovery_note_blob": "bbc3da452a991d6112325c6a0b76ce877ef43187",
+  "candidate_navigation_blob": "1c3888c9111a4625cd52d5b7e0c68245703947bb",
+  "verification_scope": "Six source payloads match the locally recovered ZIP Git blobs. Four SAD work-file hashes/sizes were checked in the created subtree and again in fixed-commit contents metadata. Report, historical attribution, recovery note and candidate navigation were retrieved as full fixed-commit text. The main/check were read fully from the exact original artifact before publication; this does not claim a separate whole remote-body semantic reread of all work files.",
+  "preservation": "Compare lists no peer/shared/ENTRY/old FSD/old LDC changes. Existing candidate navigation is append-only. Actual fresh parent includes concurrent peer3.3.6 and peer3.3.9 work.",
+  "already_existing_FSD": "f2b43145250e0edc50790ac94cfb906a7ab34a03, not newly created or overwritten by this recovery",
+  "later_head_observed": "f7aa633bc4b193829d5b2b9470270d5e44000c34",
+  "later_head_parent": "18226a989f5150322710ad2910ac176ce8408197",
+  "independent_review_count": 0,
+  "publication_is_not_adoption": true,
+  "tool_status": "Native GitHub write actions rediscovered and used successfully. No exposed cache-clearing action was executed or claimed. Earlier unattached FSD transcription blob was not included in the commit.",
+  "original_problem": "OPEN"
+}
