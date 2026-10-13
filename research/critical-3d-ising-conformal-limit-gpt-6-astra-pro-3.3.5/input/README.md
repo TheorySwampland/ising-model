@@ -1,5 +1,11 @@
 # Input
 
+## 第七十七批来源：MM77 修正版（2026-10-13）
+
+[batch77-source.json](batch77-source.json)绑定最终 v2 七件、真实独审及 root 实际作者接受，并嵌入 v1 审查观察全文和16行精确更正；v1 不 PASS，全过程仅1张新完整非作者数学票，发表采用新增0票。
+
+[主稿](../work/original-gram-marked-mixture-cap-entropy.md)保留完整原标签与权，给移动 HS 的平均曲率/条件方差恒等式，以及特定初始帽熵费用在有限适配 Curie–Weiss 族上的对数发散。没有固定 B 标记全局零场比较反例或三维临界反例。必要 BSR 已发表来源、缓存多一LF关系、历史 scratch 地址与可读发表映射均明示；[前批真实回执](batch76-publication-receipt.json)保持原字节。
+
 ## 第七十六批来源：BSR（2026-10-13）
 
 [batch76-source.json](batch76-source.json)绑定真实七件、三实际外门必要字段、17直接对象/7原节点、两个已发表前提门及只读WDM固定commit；[采用核对](../work/review-batch-76.md)新增0数学票。

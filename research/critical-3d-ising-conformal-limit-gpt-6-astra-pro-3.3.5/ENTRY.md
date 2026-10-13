@@ -56,7 +56,15 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十六批，2026-10-13
+## 当前接续记录：第七十七批，2026-10-13
+
+本批采用 [MM77 修正版 v2](work/original-gram-marked-mixture-cap-entropy.md)：原 current/一次 Gram/完整观察下的标记混合恒等式，将移动 HS 分成平均曲率平方与条件方差；完整适配有限 Curie–Weiss 族使特定初始帽熵费用按 (1/6+o(1))logN 发散。它不否定原正时间 HS 目标或原三维模型。
+
+v1 的一项范围错误经完整独审发现后仅改相应段落：一般 mark 的局部曲率反例不推出固定 B_C^0(i,j) 标记的全局零场比较失败；该比较仍 OPEN。v1 不 PASS，整个修订过程只计1张新非作者票；root 实际作者接受，本次采用0新增票。
+
+见[第77批报告](output/batch-77.md)、[来源与完整更正链](input/batch77-source.json)、[完整独审](work/review-original-gram-marked-mixture-cap-entropy.md)、[实际接受](work/original-gram-marked-mixture-cap-entropy-author-acceptance.md)、[零票采用](work/review-batch-77.md)及[第76批真实发表回执](input/batch76-publication-receipt.json)。七件94424 B/1914 LF原字节保留；固定标记比较、正时间平均曲率与条件方差支付、原非线性预算和三维非高斯共形全标度极限仍OPEN。
+
+## 历史接续记录：第七十六批，2026-10-13
 
 [报告](output/batch-76.md) · [0票采用](work/review-batch-76.md) · [来源](input/batch76-source.json) · [第75批实际回执](input/batch75-publication-receipt.json)。Unit仍为Ising 3.3.5。
 

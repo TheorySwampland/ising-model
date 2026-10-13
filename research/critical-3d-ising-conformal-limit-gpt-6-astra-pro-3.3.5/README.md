@@ -4,6 +4,12 @@
 
 ## Result
 
+### 第七十七批：原 Gram 标记混合与帽熵费用障碍（2026-10-13）
+
+[完整报告](output/batch-77.md)采用已完整独审、实际作者接收的 [MM77 v2](work/original-gram-marked-mixture-cap-entropy.md)。原端点标签平方权下，移动 HS 精确分成平均曲率平方与条件曲率方差；适配的有限 Curie–Weiss 族证明特定初始帽熵费用为 (1/6+o(1))logN。后者只排除该辅助费用的统一有界性。
+
+[来源](input/batch77-source.json)保存 v1 审查观察全文与精确16行修正，可由 v2 重构原 v1 正文；v1不PASS，全过程1张新非作者票，作者0票，[采用核对](work/review-batch-77.md)0新增票。实际固定 B 标记的零场比较仍未解；两个正时间 HS 项及原三维非高斯共形全标度极限仍OPEN。[真实接受](work/original-gram-marked-mixture-cap-entropy-author-acceptance.md)与[前批回执](input/batch76-publication-receipt.json)可查。
+
 ### 第七十六批：原Gram桥表示与两时刻HS归约（2026-10-13）
 
 [报告](output/batch-76.md) · [0票采用](work/review-batch-76.md) · [来源](input/batch76-source.json)。原完整3D目标OPEN。
