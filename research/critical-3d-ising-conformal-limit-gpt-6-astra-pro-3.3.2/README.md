@@ -2,6 +2,20 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
+## Latest research batch: 133 — a common cost for the numerator error and normalizer
+
+The [batch133 report](output/batch133-report.md) adopts [DPB1–33](work/fourth-defect-and-boundary-potential-response.md), with its [complete nonforming review, actual author acceptance and posterior verification](work/review-fourth-defect-and-boundary-potential-response.md). For the actual multiport numerator and completed two-point cost,
+
+\[
+N_2=P-\tfrac12U,\qquad
+0\le U\le\sqrt{2K_D}\,L,\qquad
+d\ge\frac{N_2}{\sqrt2(1+2L)}.
+\]
+
+The mixed fourth estimate is proved from the finite arbitrary-field covariance comparison and three positive-source Cauchy–Schwarz inequalities. Actual FK clusters retain every port multiplicity. Completed Gram matrices are positive semidefinite; their punctured counterparts are used only as entrywise nonnegative matrices. The legal simultaneous cut reduction pays the same true partition denominator.
+
+With critical external variance \(C\), same-beta fourth ratio \(\varepsilon=K_\beta(w)/(2C^2)\), and \(b=P/[C(1+2L)]\), the bridge gives \(d/C\ge[b-\sqrt\varepsilon/2]_+/\sqrt2\). The original cost first moment is bounded by \(72\tanh^2(\beta)\chi D_3\); the full-source and finite original-row passages have their own stated domination. A bounded logarithmic split reduces a possible contradiction to the actual bad mass \(D_\chi Q(b\le\sqrt\varepsilon/2+x)\) and the good contribution of order \(D_\chi/(u\sqrt x)\), under the explicit fourth-error budget. These probability and parameter requirements have not been proved. The original non-Gaussian conformal-limit target remains OPEN, including the Binder floor, fixed pure-power normalization, unique full real-mesh field law and full OS/conformal hierarchy.
+
 ## Latest research batch: 132 — true hole-current numerator and the local-source budget
 
 The [batch132 report](output/batch132-report.md) adopts the fully reviewed [MN manuscript](work/hole-current-response-and-local-source-cost.md). A complete marked-current decomposition gives

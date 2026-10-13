@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 133 — fourth-defect control of the true boundary response
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch133 report](output/batch133-report.md) adopts the fully reviewed [DPB1–33 manuscript](work/fourth-defect-and-boundary-potential-response.md). The true multiport numerator is exactly \(N_2=P-U/2\). A positive-source mixed fourth bound controls \(U\) by the same completed two-point cost that pays the actual loop normalizer, giving \(d\ge N_2/[\sqrt2(1+2L)]\). All port diagonals, repeated physical marks and original current partitions remain present.
+
+The finite bridge passes to the full Gaussian and the unchanged susceptibility row. Its genuine cost obeys \(E_Q L\le72\tanh^2(\beta)\chi D_3\), with an explicit majorant for the actual finite-volume passage. The logarithmic magnetic split keeps the bad-event mass under the original \(Q\) and the full multiplier \(D_\chi=\chi/\lambda\); it has no extra \(\sqrt C\) bad-event factor. Sufficient boundary-amplitude and joint lower tails, positive amplitude-sector mass and a compatible growing magnetic schedule remain unproved. The [complete independent review and actual reception chain](work/review-fourth-defect-and-boundary-potential-response.md) preserve these limits. [Batch132](https://github.com/ACACIA0047/ising-model/commit/225578a181cadb71cdc2db20cbd36c9e7a555488) has eight complete remote body readbacks.
+
 ### Current continuation: batch 132 — exact hole-current response and the cost of local sources
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch132 report](output/batch132-report.md) adopts [MN](work/hole-current-response-and-local-source-cost.md). The genuine two-port covariance is exactly an expectation under a new source-weighted current law inside the true complement, and the entire MP numerator has the form \(N_2=A_2E_\Pi\mathcal R\). The auxiliary law is conditional on the actual outer component and retains its complete partition weights; it does not replace the original susceptibility probability.

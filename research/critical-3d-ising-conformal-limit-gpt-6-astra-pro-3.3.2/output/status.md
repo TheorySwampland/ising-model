@@ -2,6 +2,33 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 133 status — completed-cost fourth-defect response bridge adopted
+
+**Original proposition: OPEN.** The [batch133 report](batch133-report.md) adopts the unchanged mathematics of DPB1–33 and all unnumbered arguments. The true final main has 579 LF; the complete independent report has 329 LF, actual author acceptance 367 LF, and the single posterior verification 74 LF. `/root/dpb133_independent_review` supplies the sole complete nonforming mathematical vote. Root and the original writer remain coforming authors with zero independent votes. Their actual full reception and the exact frozen source identities are retained separately.
+
+The new finite identities and inequalities are
+
+\[
+N_2=P-U/2,\quad U\le\sqrt{2K_D}\,L,\quad
+\frac dC\ge\frac{[b-\sqrt\varepsilon/2]_+}{\sqrt2},\quad
+E_Q L\le72\tanh^2(\beta)\chi D_3,
+\qquad b=\frac{P}{C(1+2L)}.
+\]
+
+The same completed cost controls both the fourth error and the legal multiport partition normalization. Full ordered diagonals and repeated marks remain in the cost. The actual finite first-moment limit uses a summable endpoint and cut-label majorant, not only a uniform expectation bound. Same-beta currents and sources, critical external normalization, the full Gaussian, vacuum-root conventions and the original endpoint measure all retain their meanings.
+
+The bounded logarithmic magnetic row gives, for u>=2, x>0 and the displayed admissible same-beta parameters,
+
+\[
+\frac1{1+s+\delta_Ru^2/3}
+\le q_R(s,u)
+\le D_\chi\left[Q\{b\le\sqrt\varepsilon/2+x\}
++\frac{e^{T_0}\sqrt\pi\,2^{1/4}}{2u\sqrt x}\right],
+\qquad \varepsilon u^4/6\le T_0.
+\]
+
+The amplitude sector's probability, the needed original-law joint boundary-response lower tail and a compatible growing-field schedule remain unpaid. A first moment of the cost and a conditional nested-current survival estimate do not supply these missing facts. No true inverse-row lower bound, full tensor positivity, signed-field ray monotonicity, critical decay rate or solved original limit is inferred. The previously paid conditional field-law-to-Schwartz-mixed-moments transfer remains at its established scope. PBR and other successors are separate research and are not retroactively part of this batch. [Batch132](https://github.com/ACACIA0047/ising-model/commit/225578a181cadb71cdc2db20cbd36c9e7a555488) has complete eight-body remote readback.
+
 ## Batch 132 status — exact nested response and quantified local-source cost adopted
 
 **Original proposition: OPEN.** The [batch132 report](batch132-report.md) adopts unchanged MN main733, the complete nonforming review609, actual author acceptance233 and reviewer verification129. The actual sole reviewer is `/root/inverse_loss_frontier/mn_independent_review`; the formerly planned reviewer has no MN vote. Root and inverse_loss_frontier remain coformers. Root's actual complete reception is separately retained.
