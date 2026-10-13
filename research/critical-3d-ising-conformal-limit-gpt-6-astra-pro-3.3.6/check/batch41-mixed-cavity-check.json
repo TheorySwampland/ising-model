@@ -1,0 +1,64 @@
+{
+  "status": "all finite calibration checks passed",
+  "proof_status": "author calibration only; no independent review",
+  "critical_scaling_claim": false,
+  "arithmetic": {
+    "moments": "exact Fraction",
+    "field_evaluations": "80-digit mpmath, non-interval"
+  },
+  "model_count": 6,
+  "exact_holder_checks": 1536,
+  "exact_slice_principal_minors": 900,
+  "exact_hankel_principal_minors": 84,
+  "full_result_sha256": "e7d405bae8362fff487934b6657f371cf7bc0efafb0a13fdd5190e3567b1a88a",
+  "checker_sha256": "e8d5f149371c86860526667e90801e1bd58d6bfa7244c0716d7927f2165b9af9",
+  "replay_matches_original_result_bytes": true,
+  "model": [
+    {
+      "name": "independent_disjoint_zero_response",
+      "configuration_count": 4,
+      "B": "0",
+      "K13": "0"
+    },
+    {
+      "name": "single_spin",
+      "configuration_count": 2,
+      "B": "6",
+      "K13": "48"
+    },
+    {
+      "name": "unequal_edge_and_zero_field_coordinate",
+      "configuration_count": 4,
+      "B": "22/5",
+      "K13": "176/5"
+    },
+    {
+      "name": "inhomogeneous_four_path",
+      "configuration_count": 16,
+      "B": "453/35",
+      "K13": "125322/1225"
+    },
+    {
+      "name": "four_cycle_boundary_multiplicity",
+      "configuration_count": 16,
+      "B": "3711/257",
+      "K13": "22119066/66049"
+    },
+    {
+      "name": "cubic_eight_vertex_nonconstant_detector",
+      "configuration_count": 256,
+      "B": "10405375/269348",
+      "K13": "7367963226875/9068543138"
+    }
+  ],
+  "hole_true_cut_multiplicity": [
+    2,
+    1,
+    1,
+    0,
+    1
+  ],
+  "hole_original_normalizer_check": true,
+  "signed_source_kappa4": "17/25",
+  "note": "Compact replay summary; execute the unchanged checker to regenerate the full deterministic JSON, including all moments and field diagnostics. No independent nonauthor review."
+}
