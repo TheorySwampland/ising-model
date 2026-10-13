@@ -1,0 +1,9 @@
+# 纯旧准备的最后实际读回
+
+Actor /root/p70_source_recovery。执行说明保存后已在de5470完整读回；其列出的前六个成员也均已实际完整读过。共七个已存成员的读取先于此第八件。FPM三包25份非程序文件完整读取与三份helper仅身份绑定的区别保持；没有未补的指定正文显示缺口。
+
+本包只接收旧FPM完整主文／整审／实际作者接受，保留本人同身份GRM／CMU等旧完整合同，并按所列有限范围直接读官方arXiv v2定理1.3。没有新数学、新票或SPL预审，未打开SPL及其它live新路线。所有旧source和本unit已冻结件只读。
+
+此文件保存并读回后，已经实际全读的新metadata.py将重新核对58个直接对象及三个精确源文件集、绑定这八个成员，排他创建preparation-freeze.json。随后全文读freeze并作只读check，准确时间／identity／结果交parent；这些后续动作不倒填为此记录形成时已经完成。
+
+旧来源准备完成并冻结后，才按parent已经正式交付的不可变SPL候选另开完整审查目录。此前收到的SPL消息仅身份和范围；parent的旧批发布通知既不是本人的远端核验也不预定SPL结论。原目标OPEN，旧backend停止UNKNOWN，received helpers完全惰性，0远端写。

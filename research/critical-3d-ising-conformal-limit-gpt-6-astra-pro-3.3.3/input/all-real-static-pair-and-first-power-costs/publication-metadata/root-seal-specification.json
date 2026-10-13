@@ -1,0 +1,52 @@
+{
+  "root_packets": [
+    {
+      "directory": "oct13-spl-osf-root-intake",
+      "resident_members": [
+        "previous-ocf-forum-observation.json",
+        "direct-reception-identities.json",
+        "current-map-reception.json",
+        "reception-scope-and-reading.md",
+        "direct-reception.py",
+        "current-remote-and-concurrency-observation.json",
+        "execution-and-later-reading.md",
+        "direct-reception-specification.json",
+        "closed-spl-adoption-and-reading.md",
+        "final-prepublication-execution.md"
+      ],
+      "source_freezes": [
+        {
+          "path": "oct13-original-static-pair-sum-route/candidate-freeze.json",
+          "expected_sha256": "4f1369317f77b815e8b29a4eaefdf0b1ae9d43e4420fed583652812658cef536",
+          "purpose": "spl-author original frozen packet"
+        },
+        {
+          "path": "oct13-static-pair-sum-old-source-preparation/preparation-freeze.json",
+          "expected_sha256": "1b0df5659c9f05c7dd374e8ce71b190fd88ae7987b78aa90d5499b66006aacc5",
+          "purpose": "spl-review-old-sources original frozen packet"
+        },
+        {
+          "path": "oct13-static-pair-sum-complete-review/review-freeze.json",
+          "expected_sha256": "725369962ae08072d02172709dae88012013ed0519c8ca185b3e328880db2402",
+          "purpose": "spl-review original frozen packet"
+        },
+        {
+          "path": "oct13-peer336-osf-source-intake/intake-freeze.json",
+          "expected_sha256": "d4db7a5366605b0e3d4e5507735dd85d9c7707ba18d97c7805e99d8c7a024ab9",
+          "purpose": "peer336-osf-source original frozen packet"
+        },
+        {
+          "path": "oct13-static-pair-sum-author-acceptance/author-acceptance-freeze.json",
+          "expected_sha256": "623e93095d07fe3e3d2cfcf3a4188e77c81b33b88474af1a977e41623ba0c84a",
+          "purpose": "spl-author-acceptance original frozen packet"
+        },
+        {
+          "path": "oct13-static-pair-sum-publication-preparation/original-binding-publication-map.json",
+          "expected_sha256": "9a961152e0343ffd0056d572dad5bff46759f16b09850788f52c37410804dced",
+          "purpose": "Exact original declaration-to-publication map; no transitive ancestor reading claim"
+        }
+      ],
+      "role": "Root complete SPL reception and adoption plus bounded OSF source intake; zero added votes"
+    }
+  ]
+}

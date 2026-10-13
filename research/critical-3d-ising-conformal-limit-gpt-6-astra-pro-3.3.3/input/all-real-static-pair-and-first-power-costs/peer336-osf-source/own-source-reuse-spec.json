@@ -1,0 +1,138 @@
+{
+  "schema": "bounded-own-source-reuse-spec-v1",
+  "scope": "Only listed actual old sources/evidence; no live route or recursive ancestor inventory.",
+  "external_bindings": [
+    {
+      "id": "SP-main",
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/SP-main.md",
+      "expected_sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "reading_mode": "own complete SP reading retained"
+    },
+    {
+      "id": "SP-review",
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/SP-review.md",
+      "expected_sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960",
+      "reading_mode": "own complete SP paired review reading retained"
+    },
+    {
+      "id": "SP-integration",
+      "path": "oct12-adaptive-comparison-old-source-preparation/remote/SP-integration-scope-review.md",
+      "expected_sha256": "32c1b8aed526154fac9257d28a2eee2b807c89f185adf69ccc92b91439541b54",
+      "reading_mode": "own complete author integration reading retained; not whole author acceptance"
+    },
+    {
+      "id": "RPF-main",
+      "path": "oct11-selected-spin-route/next-irm-minimum-hit-response/root-fusion-and-parity-measurable-irm-pool-response.md",
+      "expected_sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+      "reading_mode": "own complete OCM-stage reading retained; current LF1-90 reread"
+    },
+    {
+      "id": "RPF-review",
+      "path": "oct11-main-frontier-audit/rpf-review/complete-independent-review.md",
+      "expected_sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+      "reading_mode": "own complete OCM-stage reading retained"
+    },
+    {
+      "id": "RPF-acceptance",
+      "path": "oct11-selected-spin-route/rpf-review-author-acceptance/selected-author-acceptance.md",
+      "expected_sha256": "2c5a1c57c6f2c16e3c90d8cad3409188112939ed3681be94be1970de9a8bfe60",
+      "reading_mode": "own complete actual acceptance reading retained"
+    },
+    {
+      "id": "IRM-main",
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-main.md",
+      "expected_sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "reading_mode": "fresh complete 198 LF reading db44f7"
+    },
+    {
+      "id": "IRM-review",
+      "path": "oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-review.md",
+      "expected_sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "reading_mode": "fresh complete 95 LF reading 165832"
+    },
+    {
+      "id": "GRM-main",
+      "path": "oct13-peer336-all-real-old-source-preparation/sources/GRM-main.md",
+      "expected_sha256": "128c6dd0695a13736bbc87912c2f6645fc737a92e1a09626e7709b2b820fcd51",
+      "reading_mode": "own complete GRM preparation reading retained"
+    },
+    {
+      "id": "GRM-review",
+      "path": "oct13-peer336-all-real-old-source-preparation/sources/GRM-review.md",
+      "expected_sha256": "6854ba9d6a9f05937a3fbdf59c05bbb51a4b86e0760fe5204c492c7c3b2f2c68",
+      "reading_mode": "own complete GRM preparation reading retained"
+    },
+    {
+      "id": "GRM-acceptance",
+      "path": "oct13-peer336-all-real-old-source-preparation/sources/GRM-acceptance.md",
+      "expected_sha256": "3087c7887f403d7e5167de62aa76b8d419d9fb86b5904e346bdaaef2399a490c",
+      "reading_mode": "own complete actual GRM acceptance retained"
+    },
+    {
+      "id": "CMU-main",
+      "path": "oct11-main-frontier-audit/post-qsr-original-pool-response-route/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+      "expected_sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "reading_mode": "own complete prior reading and complete OCM-stage reread retained"
+    },
+    {
+      "id": "CMU-review",
+      "path": "oct11-source-response-route/cmu-review/complete-independent-review.md",
+      "expected_sha256": "ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c",
+      "reading_mode": "own complete prior reading retained"
+    },
+    {
+      "id": "CMU-acceptance",
+      "path": "oct11-main-frontier-audit/cmu-review-author-response/author-response.md",
+      "expected_sha256": "43c25ddc06811c9a1643c0524f7f7c0772f62cafadded87e873541de87c540f2",
+      "reading_mode": "own complete prior actual response reading retained"
+    },
+    {
+      "id": "own-GRM-reading",
+      "path": "oct13-peer336-all-real-old-source-preparation/reading-and-roles.md",
+      "expected_sha256": "404aeeee7e281910b06d98cf4bcf9552321a0798545d5cd96f2d96c62d359d5b",
+      "reading_mode": "whole prior plus fresh fdbd35"
+    },
+    {
+      "id": "own-GRM-identities",
+      "path": "oct13-peer336-all-real-old-source-preparation/source-identities.json",
+      "expected_sha256": "1ad4ef899e3c16c1063481229bfbeb4bfdde65fdcd068ebb07c9a3b205af07d9",
+      "reading_mode": "own prior complete JSON reading; current identity only"
+    },
+    {
+      "id": "own-GRM-freeze",
+      "path": "oct13-peer336-all-real-old-source-preparation/preparation-freeze.json",
+      "expected_sha256": "d34f9de9754984698e1edd224632d5aef41e4a32aed3330db0cc49863d2a14b7",
+      "reading_mode": "own prior complete freeze reading; current identity only"
+    },
+    {
+      "id": "own-OCM-reading",
+      "path": "oct13-ordinary-completion-complete-review/source-reading-and-contributions.md",
+      "expected_sha256": "0de6b80e1332a026a59c3b5b7c20c3405936b100071c91c0a9c1535c20db364b",
+      "reading_mode": "whole prior plus fresh d33529"
+    },
+    {
+      "id": "own-OCM-freeze",
+      "path": "oct13-ordinary-completion-complete-review/review-freeze.json",
+      "expected_sha256": "5039e12f682e62c63a8df1670de5076ec4ca70a389fffa019b83c415f183bd63",
+      "reading_mode": "own prior complete frozen review; current identity only"
+    },
+    {
+      "id": "own-SP-reading",
+      "path": "oct12-adaptive-comparison-old-source-preparation/reading-roles-and-execution.md",
+      "expected_sha256": "0055ec23493bd8b601e4b9815ae6071298353244e6d7c4c9cf9236ca26eefd4f",
+      "reading_mode": "own prior complete reading; current identity only"
+    },
+    {
+      "id": "own-SP-identities",
+      "path": "oct12-adaptive-comparison-old-source-preparation/source-identities.json",
+      "expected_sha256": "0e544c2981da834fc71f60b3ed26ed9592c84df7bd513e71e2ca46c499678647",
+      "reading_mode": "own prior complete identity JSON reading; current identity only"
+    },
+    {
+      "id": "own-SP-freeze",
+      "path": "oct12-adaptive-comparison-old-source-preparation/preparation-freeze.json",
+      "expected_sha256": "6570540e9e8aca0167f1ab06babf94e52e02ea9a3d772ca600a9f0ced5fc6c5d",
+      "reading_mode": "own prior complete freeze reading; current identity only"
+    }
+  ]
+}

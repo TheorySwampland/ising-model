@@ -1,0 +1,26 @@
+# Author self-check of the complete SPL-v1 manuscript
+
+Actor /root/blc_adoption_recovery. This is a manual author check after writing and fully reading the complete main at capture 982be2, with a contemporaneous 2026-10-13 00:53:44 UTC clock. It is not an independent review, not a second source vote and not an instruction to a future reviewer to accept. All 27 numbered statements and the unnumbered reasoning were considered.
+
+| Full claim group | Actual manual check and retained boundary |
+| --- | --- |
+| SPL1–2 | The announced static bound is exactly SPL16 plus the infrared estimate, with the mean-one lower bound. The mixed moment is exactly SPL23 with fixed b,c and the separate zero-order case. No uniform endpoint or divergence is asserted. |
+| SPL3–4 | The original two ordered priors, sourced first current and genuine second vacuum stay in place. Complete counts, all collisions, the whole ordinary pool and queried zeros are retained. X and rho are physical objects at the original real radius. |
+| SPL5–6 | The denominator after actual target summation is \(VG_{ab}\); its comparison density has mean one under pi and squared moment \(\mathfrak L_R\). The generic exact collapse applies only to target-blind observables. Later j bounds use pointwise domination instead. |
+| SPL7 | The used Gaussian comparisons are all-real original homogeneous facts in reviewed FPM/SSG. Fourier dilation applies for s≥R, monotonicity for s≤R. No deleted graph or rounded scale is substituted. |
+| SPL8 | DCP Theorem 1.3 is specialized to the actual critical d=3 state, retaining both denominator terms and the fixed beta factor. Critical sharp length supplies all integer n above a fixed N. No exponent-existence hypothesis is imported. |
+| SPL9 | Grouping three axial indices per infinity shell gives the weighted-square sum bound with correct lower MMS direction. Radius-zero and incomplete groups are included. Splitting at floor sqrt chi works separately when this index is beyond m and when a tail remains. |
+| SPL10–11 | The finite short-distance extension uses the original positive path bound. The diagonal is exact. The infrared shell sum is at most CR² for every real R≥1, with fixed constants. |
+| SPL12–13 | The Gaussian is bounded below on its same-radius box; the factor four and three-dimensional dilation are retained. Lower MMS converts a pair displacement to its l1 distance before inversion. The actual \(1/G_{ab}\) remains until this bound. |
+| SPL14–16 | The polynomial-Gaussian absorption is valid for every fixed nonnegative real s and keeps all tail weights. The two moments used are 3 and 5/2. The four F factors give lambda to the fourth; dividing by V cubed yields the stated lambda powers, with no missing W or source normalizer. |
+| SPL17–19 | The GRM cosh control, not a false convexity assertion for exp sqrt x, supplies the pool exponential. The actual field marginal supplies the rho exponential with coefficient (k+1). Cauchy combines the dependent observables. The chosen h, K and both domain restrictions are explicit. |
+| SPL20–22 | The derived nu is a probability, with original conditionals retained. Its Cauchy tail uses \(Ed^2=\mathfrak L_R\). The shift \(4\log(K\mathfrak L_R)\) exactly cancels the prefactor. Direct tail integration covers every real r>0; r<1 uses subadditivity. |
+| SPL23 | The original likelihood remains to the first power. Exact target collapse is used before the comparison and integration. The cost exponent is 2b+c because X is controlled through sqrt(pX), whereas rho is controlled linearly. |
+| SPL24–26 | The original finite measure is never silently normalized. The unselected term after the shift is \(\mathfrak L_R^{-1}e^{-s/4}\). The weighted-tail integral treats r≥1, 0<r<1 and r=0 separately. A larger deterministic U works without sample dependence. Outside the displayed rectangular cap implies Y exceeds its threshold. |
+| SPL27 | The inherited actual whole-kernel J bound gives the cube-log upper cost; the fixed order (2,2) gives the sixth power. Whole-kernel positivity does not produce a positive lower bound or positivity at fixed colored field. |
+
+The primary paper's relevant Ising proof was read; its deeper spectral/MMS/sharp-length ancestors retain credited standard-input status. The current application is not presented as a proof of every ancestor theorem. Source fixed bytes, actual main/review/acceptance roles and complete-versus-targeted reading are recorded separately. No initial source pending header is rewritten as a retroactive completed review.
+
+All newly used integrals and sums are nonnegative. Tonelli and the displayed finite bounds justify their order at each fixed R. The original complete current/physical law was already constructed in the reviewed source; no new unsupported complete-component limit is taken here. All radii then vary over the original real interval.
+
+The mathematical conclusion of this author check is limited: I have found no unresolved proof defect within the stated loss-bearing scope. Full nonauthor assessment is pending and may disagree or request a repair. I have not proved a uniform endpoint, fixed likelihood tail, positive J/response or the original conformal-limit objective. No numerical, symbolic, enumeration or simulation program was used for any check.

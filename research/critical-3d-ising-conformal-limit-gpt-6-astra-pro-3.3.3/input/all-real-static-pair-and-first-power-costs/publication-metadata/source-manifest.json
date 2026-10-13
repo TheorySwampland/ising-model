@@ -1,0 +1,1737 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "SPL all-real static pair and original first-power costs, with bounded OSF source intake",
+  "original_problem": "OPEN",
+  "fixed_research_commit": "7ce07030b45363a2f689b68f884a0f213c75d0ad",
+  "current_preparation_note": "Own entire tree 9c6b3d396a2b1735c170c6f43eafb3cacc171ac1 unchanged at latest read-only check; fresh lease and full raw readback still required.",
+  "roles_and_adoption": {
+    "SPL": {
+      "author": "/root/blc_adoption_recovery",
+      "whole_reviewer": "/root/p70_source_recovery",
+      "whole_votes": 1,
+      "actual_author_acceptance": true,
+      "required_repairs": 0,
+      "scope": "Only proved logarithmic-loss and moving-threshold statements."
+    },
+    "OSF": {
+      "role": "Bounded source reception, source author/reviewer/actual acceptance kept",
+      "new_votes": 0
+    },
+    "root": {
+      "role": "Complete reception/adoption/publication",
+      "votes": 0
+    },
+    "original_problem": "OPEN"
+  },
+  "native_groups": [],
+  "native_memberships_including_shared_paths": [],
+  "native_unique_destination_count": 0,
+  "native_membership_count": 0,
+  "declared_files_before_manifest_itself": [
+    {
+      "path": "ENTRY.md",
+      "source": "oct13-static-pair-sum-publication-preparation/generated/navigation/ENTRY.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 186784,
+      "LF": 484,
+      "CR": 0,
+      "sha256": "232276e140b05ebfa7807840e9e19c709179c6970a4e5355556964ea1a366b63",
+      "git_blob": "1122b37e9881d8bbf4e7491d73081849b2044732"
+    },
+    {
+      "path": "README.md",
+      "source": "oct13-static-pair-sum-publication-preparation/generated/navigation/README.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 447736,
+      "LF": 3539,
+      "CR": 0,
+      "sha256": "0a0b4719f945e75cd9e14d7ea5f6014d4be73b60adb3f736eed2b7050b7a3f49",
+      "git_blob": "6520add999d4d701c798a9c6a713410519b23384"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/README.md",
+      "source": "oct13-static-pair-sum-publication-preparation/README.md",
+      "role": "New source package index",
+      "bytes": 4334,
+      "LF": 25,
+      "CR": 0,
+      "sha256": "f7c51729b3dbd79aa9d9db1794351780f893f7fa1eb89644f0a15bd4c7bbf722",
+      "git_blob": "055200c4fe0b072549fc7c281bf830d248aa07dc"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/exact-utf8-fragments/a05fb90fc3fde1e5dece92adf708d5f04483c023/index.json",
+      "source": "oct13-static-pair-sum-publication-preparation/fragmented-objects/a05fb90fc3fde1e5dece92adf708d5f04483c023/index.json",
+      "role": "Whole identity and exact fragment reconstruction",
+      "bytes": 1433,
+      "LF": 42,
+      "CR": 0,
+      "sha256": "14db34d5b8cd0f32980c21072439ef7aa5700f69d48381621f0dd348c7cdfecd",
+      "git_blob": "8f64210fa8a232f1cc586adc1de9c2065c581660"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/exact-utf8-fragments/a05fb90fc3fde1e5dece92adf708d5f04483c023/part-0001.txt",
+      "source": "oct13-static-pair-sum-publication-preparation/fragmented-objects/a05fb90fc3fde1e5dece92adf708d5f04483c023/part-0001.txt",
+      "role": "Ordered exact UTF-8 bytes; concatenate without separators",
+      "bytes": 400000,
+      "LF": 9942,
+      "CR": 0,
+      "sha256": "7e9455f2acf576f2d18a5377f3ecb1b91f19cfa7e0de578a173a1a5dbcac92e0",
+      "git_blob": "6081c7e1bc340a4e4af4bed1dd29a2743756a386"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/exact-utf8-fragments/a05fb90fc3fde1e5dece92adf708d5f04483c023/part-0002.txt",
+      "source": "oct13-static-pair-sum-publication-preparation/fragmented-objects/a05fb90fc3fde1e5dece92adf708d5f04483c023/part-0002.txt",
+      "role": "Ordered exact UTF-8 bytes; concatenate without separators",
+      "bytes": 388780,
+      "LF": 8590,
+      "CR": 0,
+      "sha256": "1c4c5ad5765bdab01ec019972b42c53bca877bb144d63245fb331fb80d0d8e3c",
+      "git_blob": "dca19283b6e90da5a61e6998809d14cb59c591b9"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/execution-record.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/f3cac85179630e3e553bd2177cae70a174075114-execution-record.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 4282,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "4f401a5f358789ea078cfa660d06c16343c96e04c8015c3a93ccc678609479f5",
+      "git_blob": "f3cac85179630e3e553bd2177cae70a174075114"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/fc60edf8105cb04303980f07f07737ada1d9d385-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 1520,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "3c01925eee5db65adfb85e3645813989e2722f6b3bf6c199df97825a55a35679",
+      "git_blob": "fc60edf8105cb04303980f07f07737ada1d9d385"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/intake-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/2f25b5869adcc0c64d1ee48c7285c7fc27e975d7-intake-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 16336,
+      "LF": 57,
+      "CR": 0,
+      "sha256": "d4db7a5366605b0e3d4e5507735dd85d9c7707ba18d97c7805e99d8c7a024ab9",
+      "git_blob": "2f25b5869adcc0c64d1ee48c7285c7fc27e975d7"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/intake-report.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/68483d23361863aea672dde9b8102730b126ed08-intake-report.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 20159,
+      "LF": 202,
+      "CR": 0,
+      "sha256": "5a8de8a6fc108126a6543d4ddf6feb78acfe1fb35956deb0c62e03f828c7f826",
+      "git_blob": "68483d23361863aea672dde9b8102730b126ed08"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/intake_metadata.py",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/24e88d4cf25841f14ce11d38c1bde0bbb80c8827-intake_metadata.py",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 12637,
+      "LF": 202,
+      "CR": 0,
+      "sha256": "f467d77d62af8e693a8e54f2b5ee00694e22ea4a05c68bd1bf68e37ed6e7e529",
+      "git_blob": "24e88d4cf25841f14ce11d38c1bde0bbb80c8827"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/opening-and-role.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/d8279992a3fad7554f055e89661f521a521aacda-opening-and-role.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 1612,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "dbdd275e8db09f2cee765a908f150eabd2bbd2d986ea81f16a602a25dc42060e",
+      "git_blob": "d8279992a3fad7554f055e89661f521a521aacda"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/own-source-reuse-spec.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/24a82b3e97a376f1efb439e82da51e633ae2ae38-own-source-reuse-spec.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 6776,
+      "LF": 138,
+      "CR": 0,
+      "sha256": "773572a9aae02c3ca9978aa507e1bed74bb77f006f67cbd9e14dbcac9adc41e5",
+      "git_blob": "24a82b3e97a376f1efb439e82da51e633ae2ae38"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/reading-and-roles.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/f7515812f131669ca35c00f941a92f18870ad1e3-reading-and-roles.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 9152,
+      "LF": 72,
+      "CR": 0,
+      "sha256": "e28b860e3148265db39802d0ae837ecb3b9848cbd8e111767d3ed7ad136d8e47",
+      "git_blob": "f7515812f131669ca35c00f941a92f18870ad1e3"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/remote-source-acquisition.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/e5079b48280b676e53fb0d33dc85fa317447312b-remote-source-acquisition.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7383,
+      "LF": 139,
+      "CR": 0,
+      "sha256": "aeae4e7f9cae9bfdfa068ed2ae5594d07aff976a129594b84b8c85dc94ed159c",
+      "git_blob": "e5079b48280b676e53fb0d33dc85fa317447312b"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/source-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/3ec79ffce4c5c289a97c35e722af1413c25b4107-source-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 38044,
+      "LF": 182,
+      "CR": 0,
+      "sha256": "65abbaf6c54eb0e79cce7d48a805abf810c17a7ec58bfdd5313150dc59f9a77a",
+      "git_blob": "3ec79ffce4c5c289a97c35e722af1413c25b4107"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-acceptance-identity.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/bb0f4dea29e731c2dd2bfa796331103ea6756d57-OSF-acceptance-identity.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 12495,
+      "LF": 295,
+      "CR": 0,
+      "sha256": "b32175a4c2ba4b5490e311aa15e1148f981f91c8d5113f1020ddbf63b61cdf0d",
+      "git_blob": "bb0f4dea29e731c2dd2bfa796331103ea6756d57"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-acceptance.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/cf224db8feaa967e1961678fd50bbb793987b052-OSF-acceptance.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 10679,
+      "LF": 47,
+      "CR": 0,
+      "sha256": "794c9f7b8663c454382a97d3edf21b74d5bab94dda629b9b3549523f1d811463",
+      "git_blob": "cf224db8feaa967e1961678fd50bbb793987b052"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-author-ledger.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/7332f0d3141ecfdc92f14b4ef42bf839cb1b027c-OSF-author-ledger.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 15601,
+      "LF": 79,
+      "CR": 0,
+      "sha256": "d6a4be5266cc475300d81b252c5cc17b2a50403dd05ae0b2eb3f010b0149561b",
+      "git_blob": "7332f0d3141ecfdc92f14b4ef42bf839cb1b027c"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-author-manifest.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/d25cd1cda43504b001bd954f28443fe5c27e5fba-OSF-author-manifest.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 18620,
+      "LF": 406,
+      "CR": 0,
+      "sha256": "57ddff658350b288591c9a587da0505a2d60f7ab8eac63f4661aea27c60844f3",
+      "git_blob": "d25cd1cda43504b001bd954f28443fe5c27e5fba"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-author-receipt.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/8e59069d955e3e6ae6ebf09e7b1e0ccd51d7a58a-OSF-author-receipt.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 10460,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "4ec9c7860ae765c41781dbfb3abec7fecc16e1ac41b41a0dddba46c2d503af3a",
+      "git_blob": "8e59069d955e3e6ae6ebf09e7b1e0ccd51d7a58a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/7a2f53bc94627f28afde4e9acc39aeac80481372-OSF-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 16766,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "a73b53dfadda19a1b9e07c0a4488f72b9552f7bbb1e250e9d1837df317c419f3",
+      "git_blob": "7a2f53bc94627f28afde4e9acc39aeac80481372"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-review-ledger.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/791b7fe99e94debc58327919634aba6cfa65dff2-OSF-review-ledger.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 12963,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "91f654925c0c29ff13a490ab53823014fe7c4f4387540d74ecd63b28307da770",
+      "git_blob": "791b7fe99e94debc58327919634aba6cfa65dff2"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-review-receipt.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/fb7254bdc453952e15da3e4ab067f09e916b8145-OSF-review-receipt.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 17817,
+      "LF": 466,
+      "CR": 0,
+      "sha256": "5f833950cce486cc8791e34de98e2f2f9f6cf78cf1cb66184f75ce2345c1a849",
+      "git_blob": "fb7254bdc453952e15da3e4ab067f09e916b8145"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/08a93a85c32ee8df3704e4ea6962a1fb1dd0d0b1-OSF-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 23296,
+      "LF": 225,
+      "CR": 0,
+      "sha256": "148c0abfd3233fb023c6557dead141823bea904ebb2dee80ea6a18484cd7bbbe",
+      "git_blob": "08a93a85c32ee8df3704e4ea6962a1fb1dd0d0b1"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/peer336-osf-source/sources/OSF-root-reception.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/ffd89c083ed60afd622e9f7ad3ab60c75c9ea96f-OSF-root-reception.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7782,
+      "LF": 33,
+      "CR": 0,
+      "sha256": "209d00c8365b9d69138441a8a11f9d40a4894b490df50e9466923c3b0769880f",
+      "git_blob": "ffd89c083ed60afd622e9f7ad3ab60c75c9ea96f"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/build_publication_seed.py",
+      "source": "oct13-static-pair-sum-publication-preparation/build_publication_seed.py",
+      "role": "Root-owned finite preparation evidence",
+      "bytes": 6217,
+      "LF": 104,
+      "CR": 0,
+      "sha256": "e1755acf28a5a49dd557ff8a748f9f0aa945a7a252e364dcfbd1ec2e7ab784bb",
+      "git_blob": "6ea8085109f2b7c7d0c4bf3213715d61443bab7a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/inspect_publication_map.py",
+      "source": "oct13-static-pair-sum-publication-preparation/inspect_publication_map.py",
+      "role": "Root-owned finite preparation evidence",
+      "bytes": 2919,
+      "LF": 60,
+      "CR": 0,
+      "sha256": "d4f0d35ad7fedc66ad1eabb01b9c8538f3219980e0d819fa8560b26b97c8ebd7",
+      "git_blob": "1ce82becd9c91a2a7bb6e7197530035eb403f5f8"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/opening.json",
+      "source": "oct13-static-pair-sum-publication-preparation/opening.json",
+      "role": "Root-owned finite preparation evidence",
+      "bytes": 820,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "a21ca2903634a50db2b21121ac62b34e94dca7d562110246f0953a9a7f55bb5c",
+      "git_blob": "3a62a71bf863b5294a342044a1a8a103dee006a8"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/original-packet-specification.json",
+      "source": "oct13-static-pair-sum-publication-preparation/original-packet-specification.json",
+      "role": "Root-owned finite preparation evidence",
+      "bytes": 4771,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "1e08ea844abdf85dd207dbb3390021954c6b5f8ecb671b6855bff8e2b59dde88",
+      "git_blob": "8a720205e75707cd6a27c5be0b82091cf7fae73a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/publication-build-input.json",
+      "source": "oct13-static-pair-sum-publication-preparation/publication-build-input.json",
+      "role": "Root-owned finite preparation evidence",
+      "bytes": 4732,
+      "LF": 53,
+      "CR": 0,
+      "sha256": "9a374a85e2d84c992c91ea41fdaee7b55dc8fe53c159f8b44b441627c90d51d2",
+      "git_blob": "6181f636bdc653b62abafd6bc81a47b1b8d76452"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/publication-map-attachment.json",
+      "source": "oct13-static-pair-sum-publication-preparation/publication-map-attachment.json",
+      "role": "Root-owned finite preparation evidence",
+      "bytes": 2843,
+      "LF": 66,
+      "CR": 0,
+      "sha256": "f0e9c3689f5fbd76d1f6b988d8f45455f23b951f848faa277b6a798dd43a6b5b",
+      "git_blob": "168da63ed5c5977788a986478fde2bf23a7901f4"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/root-programs/assemble_batch.py",
+      "source": "oct11-root-continuation/plb-tools/assemble_batch.py",
+      "role": "Personally authored root metadata helper; received helpers remain inert",
+      "bytes": 6598,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "fa4e788ee68e1e0cc39136ec395a177d194d26ad731615b9940633804d5ca34a",
+      "git_blob": "cc68f959c060addea75c2009999f95e63ca115bf"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/root-programs/map_frozen_packets_v4.py",
+      "source": "oct12-cwm-publication-preparation/map_frozen_packets_v4.py",
+      "role": "Personally authored root metadata helper; received helpers remain inert",
+      "bytes": 12833,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "f0cdccc79238d13a79df298a108676e2a0f13fb6178ab25cbc5d7c6ba482a7b0",
+      "git_blob": "2ba8dfc2a6f3364fd747f0c75ce8b02570bd136b"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/root-programs/prepare_additive_batch.py",
+      "source": "oct11-root-continuation/plb-tools/prepare_additive_batch.py",
+      "role": "Personally authored root metadata helper; received helpers remain inert",
+      "bytes": 7202,
+      "LF": 153,
+      "CR": 0,
+      "sha256": "bd602dcb5688faef46b2609d0ef2041f0095bf1387af0da7e229c3a678e8c23e",
+      "git_blob": "8e9fbc221c9bc0deb017716894e27774318dfa5e"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/root-programs/read_staged_batch.py",
+      "source": "oct12-geo-transport-recovery/read_staged_batch.py",
+      "role": "Personally authored root metadata helper; received helpers remain inert",
+      "bytes": 1271,
+      "LF": 33,
+      "CR": 0,
+      "sha256": "a964e8135be9a75bbde473a0cc4e51202ba2d776409ce9e38c4ac91effb16c60",
+      "git_blob": "0627511ba90599ab896a12f4fd6c69923f9e4848"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/root-programs/receipt_metadata.py",
+      "source": "oct13-ordinary-completion-first-power-publication-preparation/receipt_metadata.py",
+      "role": "Personally authored root metadata helper; received helpers remain inert",
+      "bytes": 1005,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "53a26c362c572068a938973a3c938b15c84f4e5058979ea9d84ff0cac9fa0a4a",
+      "git_blob": "2ea4b72bcfa5cf9c9f2732ed9e2eb139de3f14ad"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/root-programs/seal_root_packets.py",
+      "source": "oct12-cwm-publication-preparation/seal_root_packets.py",
+      "role": "Personally authored root metadata helper; received helpers remain inert",
+      "bytes": 2729,
+      "LF": 54,
+      "CR": 0,
+      "sha256": "3a4acd9357f077a74cba97a89b54fd7dd460b6b1b279a01c6ad2add64fbaac0c",
+      "git_blob": "e34092a8eb752ba8aa4a89fe90b58a07eba4d1d2"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/publication-metadata/root-seal-specification.json",
+      "source": "oct13-static-pair-sum-publication-preparation/root-seal-specification.json",
+      "role": "Root-owned finite preparation evidence",
+      "bytes": 2352,
+      "LF": 52,
+      "CR": 0,
+      "sha256": "9b079dcc35f5e1926f378b407e195332d380cbbd17e8e6ce73b5a4191352406a",
+      "git_blob": "45b9cab4c5f9247d32bb7b04de13e6d93447ccb2"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/0395b11cc5088223a9dab069251339717af5ad08-source-reading-and-contracts.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/0395b11cc5088223a9dab069251339717af5ad08-source-reading-and-contracts.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 10431,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "2878200a0ba0cc3417309fe63da60dd86c46cbe1320b85b29bb4f0921504932d",
+      "git_blob": "0395b11cc5088223a9dab069251339717af5ad08"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/05c55c8469a4608f5ebaf21f5ffad8a3bf751e71-source-specification.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/05c55c8469a4608f5ebaf21f5ffad8a3bf751e71-source-specification.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 13354,
+      "LF": 301,
+      "CR": 0,
+      "sha256": "199247af5357d95316f89d5acb32647133c318fe16f4b23ec17621416eba98c0",
+      "git_blob": "05c55c8469a4608f5ebaf21f5ffad8a3bf751e71"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/07bd84d90ebf07038b6f313ba83ec99fc6174f55-CFK-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/07bd84d90ebf07038b6f313ba83ec99fc6174f55-CFK-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/09802ebb1f1571f2fd85261c4a6ae3dc1c4ff245-formation-checkpoint-2346.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/09802ebb1f1571f2fd85261c4a6ae3dc1c4ff245-formation-checkpoint-2346.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 3849,
+      "LF": 14,
+      "CR": 0,
+      "sha256": "e15581ed152156cf8865a2daf93cb6a2de636cfb188677658859095a7583d2f9",
+      "git_blob": "09802ebb1f1571f2fd85261c4a6ae3dc1c4ff245"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/0c09f0796c1e8d9c1d98363c774c4b961ec0b20c-opening-and-role.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/0c09f0796c1e8d9c1d98363c774c4b961ec0b20c-opening-and-role.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 1997,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "4af3cf339ef55429b1f0dd1e7a58666d81201a9b3df5c64f657b9e7cdb0799b0",
+      "git_blob": "0c09f0796c1e8d9c1d98363c774c4b961ec0b20c"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/0d4d16e7fcabab57932625498c85beaf38eef733-complete-independent-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/0d4d16e7fcabab57932625498c85beaf38eef733-complete-independent-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 31709,
+      "LF": 197,
+      "CR": 0,
+      "sha256": "5c52c1cca49f39895d3eb5f5d04ea7d9e24fc878ceda582d95b816cdb4a607ad",
+      "git_blob": "0d4d16e7fcabab57932625498c85beaf38eef733"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/0d56cfc16bd9d88ef965c78c66dba59077a1cd14-ATR-acceptance.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/0d56cfc16bd9d88ef965c78c66dba59077a1cd14-ATR-acceptance.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 11284,
+      "LF": 64,
+      "CR": 0,
+      "sha256": "e031e8e54459cb2826d5f8576337a4b0dc59aecda6cfc6e2b1297cac1c8a0db9",
+      "git_blob": "0d56cfc16bd9d88ef965c78c66dba59077a1cd14"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/0d56cfc16bd9d88ef965c78c66dba59077a1cd14-author-review-acceptance.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/0d56cfc16bd9d88ef965c78c66dba59077a1cd14-author-review-acceptance.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 11284,
+      "LF": 64,
+      "CR": 0,
+      "sha256": "e031e8e54459cb2826d5f8576337a4b0dc59aecda6cfc6e2b1297cac1c8a0db9",
+      "git_blob": "0d56cfc16bd9d88ef965c78c66dba59077a1cd14"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/0eee27c546f34d20fe66818bc534dd237f3349e1-IRM-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/0eee27c546f34d20fe66818bc534dd237f3349e1-IRM-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 18760,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "f75ed428623e8ad3dfb363a091545f98fa3ed5643ead4c985f0031356af2f437",
+      "git_blob": "0eee27c546f34d20fe66818bc534dd237f3349e1"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/12a15f56d689795846ee51b3df05b8a67bcb6855-selected-author-acceptance.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/12a15f56d689795846ee51b3df05b8a67bcb6855-selected-author-acceptance.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 3656,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "2c5a1c57c6f2c16e3c90d8cad3409188112939ed3681be94be1970de9a8bfe60",
+      "git_blob": "12a15f56d689795846ee51b3df05b8a67bcb6855"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/13667c8eb652598066c42ff051d6de7ea7faf26a-review-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/13667c8eb652598066c42ff051d6de7ea7faf26a-review-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 23642,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "5039e12f682e62c63a8df1670de5076ec4ca70a389fffa019b83c415f183bd63",
+      "git_blob": "13667c8eb652598066c42ff051d6de7ea7faf26a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/13ec1f9ed79a2a51aeb2f6a7227d5b487c0616ed-acceptance_metadata.py",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/13ec1f9ed79a2a51aeb2f6a7227d5b487c0616ed-acceptance_metadata.py",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7220,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "4e29b1cd482f274ef439965a8ec9a082206813594b558561a1b1dff65e47e0c3",
+      "git_blob": "13ec1f9ed79a2a51aeb2f6a7227d5b487c0616ed"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/1ff36278c7611fcfe1039ff7a374d9db6e62110f-SP-integration-scope-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/1ff36278c7611fcfe1039ff7a374d9db6e62110f-SP-integration-scope-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 17465,
+      "LF": 165,
+      "CR": 0,
+      "sha256": "32c1b8aed526154fac9257d28a2eee2b807c89f185adf69ccc92b91439541b54",
+      "git_blob": "1ff36278c7611fcfe1039ff7a374d9db6e62110f"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/2261aa4b208b61c34adbe216656c6c223ed581f1-source-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/2261aa4b208b61c34adbe216656c6c223ed581f1-source-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 28207,
+      "LF": 792,
+      "CR": 0,
+      "sha256": "0e544c2981da834fc71f60b3ed26ed9592c84df7bd513e71e2ca46c499678647",
+      "git_blob": "2261aa4b208b61c34adbe216656c6c223ed581f1"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/2b856a86b514d70be93b4c384f814f00761119ef-GRM-acceptance.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/2b856a86b514d70be93b4c384f814f00761119ef-GRM-acceptance.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 11058,
+      "LF": 48,
+      "CR": 0,
+      "sha256": "3087c7887f403d7e5167de62aa76b8d419d9fb86b5904e346bdaaef2399a490c",
+      "git_blob": "2b856a86b514d70be93b4c384f814f00761119ef"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/2b856a86b514d70be93b4c384f814f00761119ef-author-review-acceptance.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/2b856a86b514d70be93b4c384f814f00761119ef-author-review-acceptance.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 11058,
+      "LF": 48,
+      "CR": 0,
+      "sha256": "3087c7887f403d7e5167de62aa76b8d419d9fb86b5904e346bdaaef2399a490c",
+      "git_blob": "2b856a86b514d70be93b4c384f814f00761119ef"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/2cc83d2c36918a8a918f96f16f8394ea08406ada-final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/2cc83d2c36918a8a918f96f16f8394ea08406ada-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 2061,
+      "LF": 21,
+      "CR": 0,
+      "sha256": "ee5a2cba0a08d452d77c28a19ba8f683656301884552928a15e8bb0629798273",
+      "git_blob": "2cc83d2c36918a8a918f96f16f8394ea08406ada"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/3434b785f9639819fc11a632f53c89c082e02a9a-author-self-check.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/3434b785f9639819fc11a632f53c89c082e02a9a-author-self-check.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7149,
+      "LF": 31,
+      "CR": 0,
+      "sha256": "25837ae5eeea8f9605a5cc0c82573a04484f1b4f0bd843dcd02a1cf5ddb85223",
+      "git_blob": "3434b785f9639819fc11a632f53c89c082e02a9a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/345fec90e05b2df73e309a049136bfac1fa10c90-candidate-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/345fec90e05b2df73e309a049136bfac1fa10c90-candidate-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 10871,
+      "LF": 48,
+      "CR": 0,
+      "sha256": "07bdafb1fa0ea0e6d829010683a9cdc210fd4570fe192a3f6fa7bbcad2b5efd1",
+      "git_blob": "345fec90e05b2df73e309a049136bfac1fa10c90"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/36c8b2f33b063d1c41e6cc3a4caa6060fe3162e7-review-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/36c8b2f33b063d1c41e6cc3a4caa6060fe3162e7-review-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 19346,
+      "LF": 537,
+      "CR": 0,
+      "sha256": "095b80f9f5c1ac4be350e316f4f3aa79ecf0bb34bdd94471b4ed6799acc65821",
+      "git_blob": "36c8b2f33b063d1c41e6cc3a4caa6060fe3162e7"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/36ce62edaf3eb040ce1be08883498b68bfabc40c-CMU-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/36ce62edaf3eb040ce1be08883498b68bfabc40c-CMU-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 27398,
+      "LF": 120,
+      "CR": 0,
+      "sha256": "ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c",
+      "git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/36ce62edaf3eb040ce1be08883498b68bfabc40c-complete-independent-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/36ce62edaf3eb040ce1be08883498b68bfabc40c-complete-independent-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 27398,
+      "LF": 120,
+      "CR": 0,
+      "sha256": "ec5962c8f04728bdd62c86def02219c51c521018b4bb303136600b65faff6d2c",
+      "git_blob": "36ce62edaf3eb040ce1be08883498b68bfabc40c"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/386a8493ce2e0528c66ab5dcaa4da1cb1c42f90e-sources-reading-and-contributions.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/386a8493ce2e0528c66ab5dcaa4da1cb1c42f90e-sources-reading-and-contributions.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 15164,
+      "LF": 117,
+      "CR": 0,
+      "sha256": "384b10db4c73e736763fb7a1dae650a86a9ab44e5e3386fb0b0feba12d2bfc9e",
+      "git_blob": "386a8493ce2e0528c66ab5dcaa4da1cb1c42f90e"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/3a4056be8424a2115ff0f2c8eacb0c9b81d9e61e-complete-independent-review-request.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/3a4056be8424a2115ff0f2c8eacb0c9b81d9e61e-complete-independent-review-request.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 4594,
+      "LF": 16,
+      "CR": 0,
+      "sha256": "7d9b3763c584d06973f96c8d83fafae6d88bc742a89a7703c4ea8dda9ffaa882",
+      "git_blob": "3a4056be8424a2115ff0f2c8eacb0c9b81d9e61e"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/3fd6f124327c5aa769cae70a70cc0b0860530d47-source-reading-scope.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/3fd6f124327c5aa769cae70a70cc0b0860530d47-source-reading-scope.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 9627,
+      "LF": 258,
+      "CR": 0,
+      "sha256": "ecf2bf826e3f0ecb74ba74a0781a7d0bbea096197ea57d6254d36dcc09ade453",
+      "git_blob": "3fd6f124327c5aa769cae70a70cc0b0860530d47"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5-SP-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5-SP-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 19713,
+      "LF": 278,
+      "CR": 0,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/54a50b7418bf472d3efdad2e2c4301f8568031ea-GRM-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/54a50b7418bf472d3efdad2e2c4301f8568031ea-GRM-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 15928,
+      "LF": 178,
+      "CR": 0,
+      "sha256": "128c6dd0695a13736bbc87912c2f6645fc737a92e1a09626e7709b2b820fcd51",
+      "git_blob": "54a50b7418bf472d3efdad2e2c4301f8568031ea"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/54a50b7418bf472d3efdad2e2c4301f8568031ea-all-real-original-root-and-pool-moments.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/54a50b7418bf472d3efdad2e2c4301f8568031ea-all-real-original-root-and-pool-moments.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 15928,
+      "LF": 178,
+      "CR": 0,
+      "sha256": "128c6dd0695a13736bbc87912c2f6645fc737a92e1a09626e7709b2b820fcd51",
+      "git_blob": "54a50b7418bf472d3efdad2e2c4301f8568031ea"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/615dc316c3db5ad89d3a04568b5634abcb7c4110-reception-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/615dc316c3db5ad89d3a04568b5634abcb7c4110-reception-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 17804,
+      "LF": 494,
+      "CR": 0,
+      "sha256": "926fe3f62237c8ee9ccd60a385629e8e92f5352b6ebe9544775e94ebfb55badd",
+      "git_blob": "615dc316c3db5ad89d3a04568b5634abcb7c4110"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/675abc7cc536ac9c5fb2bfb96554b1cdc6c4635b-preparation-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/675abc7cc536ac9c5fb2bfb96554b1cdc6c4635b-preparation-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 18651,
+      "LF": 67,
+      "CR": 0,
+      "sha256": "d34f9de9754984698e1edd224632d5aef41e4a32aed3330db0cc49863d2a14b7",
+      "git_blob": "675abc7cc536ac9c5fb2bfb96554b1cdc6c4635b"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/6d5cd8217d40ec67115a7146463fb0e9b25d2b76-execution-and-final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/6d5cd8217d40ec67115a7146463fb0e9b25d2b76-execution-and-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7047,
+      "LF": 45,
+      "CR": 0,
+      "sha256": "cee8ea7a9ca3a769a7d07bc4b7093bb5f443229a26e1957111faed21d56dc577",
+      "git_blob": "6d5cd8217d40ec67115a7146463fb0e9b25d2b76"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/6f15078051f2ec33aea6da8f1c5ada7d7790233f-gm-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/6f15078051f2ec33aea6da8f1c5ada7d7790233f-gm-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 15140,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+      "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/73f402f612cca607eded085a40a31e9600db883c-SSG-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/73f402f612cca607eded085a40a31e9600db883c-SSG-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/7c5733bc9dd2be3b9a261b22cf6d9587c998732d-author-acceptance-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/7c5733bc9dd2be3b9a261b22cf6d9587c998732d-author-acceptance-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 3305,
+      "LF": 94,
+      "CR": 0,
+      "sha256": "009c1031a6dcbac37503a962733700c0b190549aba5e70aff0713cb086d2910e",
+      "git_blob": "7c5733bc9dd2be3b9a261b22cf6d9587c998732d"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/7cdce6fd19070500f19f620e333f0d8efd4dccc0-packet_metadata.py",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/7cdce6fd19070500f19f620e333f0d8efd4dccc0-packet_metadata.py",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 5731,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "7c4811133371a34c6a0cef55e8a5e42760f0ff57e79007cd4e7974c3973cf8e5",
+      "git_blob": "7cdce6fd19070500f19f620e333f0d8efd4dccc0"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/8200e35fd633a0a4ebc9b308975c6bfd0a01e78e-preparation-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/8200e35fd633a0a4ebc9b308975c6bfd0a01e78e-preparation-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 40335,
+      "LF": 1058,
+      "CR": 0,
+      "sha256": "6570540e9e8aca0167f1ab06babf94e52e02ea9a3d772ca600a9f0ced5fc6c5d",
+      "git_blob": "8200e35fd633a0a4ebc9b308975c6bfd0a01e78e"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/8873053ebe15882f6c3db3462b84375885522f10-GRM-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/8873053ebe15882f6c3db3462b84375885522f10-GRM-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 36972,
+      "LF": 305,
+      "CR": 0,
+      "sha256": "6854ba9d6a9f05937a3fbdf59c05bbb51a4b86e0760fe5204c492c7c3b2f2c68",
+      "git_blob": "8873053ebe15882f6c3db3462b84375885522f10"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/8873053ebe15882f6c3db3462b84375885522f10-independent-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/8873053ebe15882f6c3db3462b84375885522f10-independent-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 36972,
+      "LF": 305,
+      "CR": 0,
+      "sha256": "6854ba9d6a9f05937a3fbdf59c05bbb51a4b86e0760fe5204c492c7c3b2f2c68",
+      "git_blob": "8873053ebe15882f6c3db3462b84375885522f10"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/8a35abad160599534f412b67961ba9d708d480d0-complete-independent-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/8a35abad160599534f412b67961ba9d708d480d0-complete-independent-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 25601,
+      "LF": 200,
+      "CR": 0,
+      "sha256": "4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864",
+      "git_blob": "8a35abad160599534f412b67961ba9d708d480d0"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/8db784d19087441bbf6d270010073eaace32a3c7-CMU-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/8db784d19087441bbf6d270010073eaace32a3c7-CMU-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 23980,
+      "LF": 280,
+      "CR": 0,
+      "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "git_blob": "8db784d19087441bbf6d270010073eaace32a3c7"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/8db784d19087441bbf6d270010073eaace32a3c7-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/8db784d19087441bbf6d270010073eaace32a3c7-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 23980,
+      "LF": 280,
+      "CR": 0,
+      "sha256": "20dc507f687c4f4af6f3132ac1b58de68460a3e35dae6be264364dbc12cef2f3",
+      "git_blob": "8db784d19087441bbf6d270010073eaace32a3c7"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/955e65405a5d3813c0da5179877bab5b6efa048b-CMU-author-acceptance.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/955e65405a5d3813c0da5179877bab5b6efa048b-CMU-author-acceptance.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 14760,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "43c25ddc06811c9a1643c0524f7f7c0772f62cafadded87e873541de87c540f2",
+      "git_blob": "955e65405a5d3813c0da5179877bab5b6efa048b"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/955e65405a5d3813c0da5179877bab5b6efa048b-author-response.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/955e65405a5d3813c0da5179877bab5b6efa048b-author-response.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 14760,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "43c25ddc06811c9a1643c0524f7f7c0772f62cafadded87e873541de87c540f2",
+      "git_blob": "955e65405a5d3813c0da5179877bab5b6efa048b"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/96ed8e421bc41587d849c14acd383d9f0f154de6-ATR-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/96ed8e421bc41587d849c14acd383d9f0f154de6-ATR-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 41198,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "c9a510ce2bb2991c24f6567ddd56aa392793c3febf619b028d217bfb29421dda",
+      "git_blob": "96ed8e421bc41587d849c14acd383d9f0f154de6"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/96ed8e421bc41587d849c14acd383d9f0f154de6-independent-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/96ed8e421bc41587d849c14acd383d9f0f154de6-independent-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 41198,
+      "LF": 276,
+      "CR": 0,
+      "sha256": "c9a510ce2bb2991c24f6567ddd56aa392793c3febf619b028d217bfb29421dda",
+      "git_blob": "96ed8e421bc41587d849c14acd383d9f0f154de6"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/9fb6acb4dc20a1d331c080716a76b84195cdf99d-original-first-power-marked-kernels-and-j-cost.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/9fb6acb4dc20a1d331c080716a76b84195cdf99d-original-first-power-marked-kernels-and-j-cost.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 27757,
+      "LF": 335,
+      "CR": 0,
+      "sha256": "1b70a356e6b1f56f57cb439e928b40534f74e12b0446b89a4633a01bee4116f0",
+      "git_blob": "9fb6acb4dc20a1d331c080716a76b84195cdf99d"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/a0640e5ce404b819930fa70047f5549bd8914f11-actual-source-reading-and-roles.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/a0640e5ce404b819930fa70047f5549bd8914f11-actual-source-reading-and-roles.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 11135,
+      "LF": 85,
+      "CR": 0,
+      "sha256": "73758b722ac6d4db3eeb3be630484e76e7843289ca4bfd9819a76f891b622f58",
+      "git_blob": "a0640e5ce404b819930fa70047f5549bd8914f11"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/a36a2ba95939dfe5de5345a7c0390d8c4e49c391-opening-and-contact-record.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/a36a2ba95939dfe5de5345a7c0390d8c4e49c391-opening-and-contact-record.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 2651,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "f41fa9bb18a09453c08640b62f819b4993b2d58424b466607296ccc72e859ab8",
+      "git_blob": "a36a2ba95939dfe5de5345a7c0390d8c4e49c391"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/a5273f539b988283cbcab351d92b7177039ff3ea-reading-roles-and-execution.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/a5273f539b988283cbcab351d92b7177039ff3ea-reading-roles-and-execution.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 13929,
+      "LF": 106,
+      "CR": 0,
+      "sha256": "0055ec23493bd8b601e4b9815ae6071298353244e6d7c4c9cf9236ca26eefd4f",
+      "git_blob": "a5273f539b988283cbcab351d92b7177039ff3ea"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/a8cb1c619011b068e31c9cd4d3d38d5745299717-actual-author-response.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/a8cb1c619011b068e31c9cd4d3d38d5745299717-actual-author-response.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 12686,
+      "LF": 87,
+      "CR": 0,
+      "sha256": "802a794231eed173cc8d5def22153e66180f0ab40d64a7263d1106d476ea9d47",
+      "git_blob": "a8cb1c619011b068e31c9cd4d3d38d5745299717"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/a92c3327b05c09d088b9477bc512fdc681c39e93-opening-and-formation.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/a92c3327b05c09d088b9477bc512fdc681c39e93-opening-and-formation.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 2380,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "26ad326dcd32859614c5b3573cc9ed18ddcbfb7966a7296a89b5ed3dd2bd0bed",
+      "git_blob": "a92c3327b05c09d088b9477bc512fdc681c39e93"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/b2be1b6e26c1d06df062bf8b198a75efac35821f-SSG-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/b2be1b6e26c1d06df062bf8b198a75efac35821f-SSG-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/b2d327cab6e833197c9dffecb19ef241029d7a4a-metadata_audit.py",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/b2d327cab6e833197c9dffecb19ef241029d7a4a-metadata_audit.py",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 9448,
+      "LF": 179,
+      "CR": 0,
+      "sha256": "28425782480780dd09bb8c53baae439e3cb40d89112f01e3d5571f943e8dedbc",
+      "git_blob": "b2d327cab6e833197c9dffecb19ef241029d7a4a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/b5ab3b2c3645bd69e26c826fb9bb0de431dc2af3-formation-followup-2358.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/b5ab3b2c3645bd69e26c826fb9bb0de431dc2af3-formation-followup-2358.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 3339,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "21d5d44a39dcf137b4ba49e59c545fb3ae390dd79d42f74afaa7c35fe7e6fdfa",
+      "git_blob": "b5ab3b2c3645bd69e26c826fb9bb0de431dc2af3"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/b9cc6822c658446521e015e0ce8407006e6a831a-ATR-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/b9cc6822c658446521e015e0ce8407006e6a831a-ATR-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 33114,
+      "LF": 377,
+      "CR": 0,
+      "sha256": "3148c3c6c28951171bf3b858e5a39eaccc7c4c90eac153109c7922213f7a9ab0",
+      "git_blob": "b9cc6822c658446521e015e0ce8407006e6a831a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/b9cc6822c658446521e015e0ce8407006e6a831a-all-real-thinned-original-pool-response.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/b9cc6822c658446521e015e0ce8407006e6a831a-all-real-thinned-original-pool-response.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 33114,
+      "LF": 377,
+      "CR": 0,
+      "sha256": "3148c3c6c28951171bf3b858e5a39eaccc7c4c90eac153109c7922213f7a9ab0",
+      "git_blob": "b9cc6822c658446521e015e0ce8407006e6a831a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/ba0c8d0527157b796c39ffdfc700552d4be5fd77-reading-and-source-scope.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/ba0c8d0527157b796c39ffdfc700552d4be5fd77-reading-and-source-scope.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 6739,
+      "LF": 44,
+      "CR": 0,
+      "sha256": "713f07ccde63d2c5be45907dbff3f5e25522486cd1eca3d9a4b69961f7693d00",
+      "git_blob": "ba0c8d0527157b796c39ffdfc700552d4be5fd77"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/bb0e96e61629ca301543c84adb860661371d5514-received-object-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/bb0e96e61629ca301543c84adb860661371d5514-received-object-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 19036,
+      "LF": 511,
+      "CR": 0,
+      "sha256": "1ca14c8baed94e94a8400be42bbd65b6677b7a616aebc4d1a56b2e88e1d1db3d",
+      "git_blob": "bb0e96e61629ca301543c84adb860661371d5514"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a-CFK-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a-CFK-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/c6a4661ae88380d7b34ed71edbe80fa250a7c707-execution-and-final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/c6a4661ae88380d7b34ed71edbe80fa250a7c707-execution-and-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 5161,
+      "LF": 31,
+      "CR": 0,
+      "sha256": "fad7252dc6a0771917f1d7d5d1b66e896cb458f874859c750e803bea54e44ab6",
+      "git_blob": "c6a4661ae88380d7b34ed71edbe80fa250a7c707"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/c7eaca3eb1212ddb17b53f5696e755c2f67a1c71-formula-and-request-coverage.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/c7eaca3eb1212ddb17b53f5696e755c2f67a1c71-formula-and-request-coverage.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7361,
+      "LF": 71,
+      "CR": 0,
+      "sha256": "c742f34e61d81f45931d878e57762fc729b70c895eb6c5a2959b1d8ef1458a28",
+      "git_blob": "c7eaca3eb1212ddb17b53f5696e755c2f67a1c71"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb-gm-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb-gm-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 18212,
+      "LF": 114,
+      "CR": 0,
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+      "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/e68626e4cc4d31c8b5f96eb38b9627256cddecb6-source-reading-and-contributions.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/e68626e4cc4d31c8b5f96eb38b9627256cddecb6-source-reading-and-contributions.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 13834,
+      "LF": 92,
+      "CR": 0,
+      "sha256": "0de6b80e1332a026a59c3b5b7c20c3405936b100071c91c0a9c1535c20db364b",
+      "git_blob": "e68626e4cc4d31c8b5f96eb38b9627256cddecb6"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/e86988b406fc453ad27b7d0ed054ed9d427b6dad-IRM-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/e86988b406fc453ad27b7d0ed054ed9d427b6dad-IRM-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 18056,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "dfe36f15cfc34808bce1b8a6dd8263d49c4d26030966fdddc10150d24c74ea7d",
+      "git_blob": "e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/ea3a2e9615e167675246822a48e5c04b53080216-reading-and-roles.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/ea3a2e9615e167675246822a48e5c04b53080216-reading-and-roles.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 8955,
+      "LF": 82,
+      "CR": 0,
+      "sha256": "404aeeee7e281910b06d98cf4bcf9552321a0798545d5cd96f2d96c62d359d5b",
+      "git_blob": "ea3a2e9615e167675246822a48e5c04b53080216"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/ea5864a8793b74b85db780ccb282b9cdff04c21a-intake-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/ea5864a8793b74b85db780ccb282b9cdff04c21a-intake-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 25702,
+      "LF": 93,
+      "CR": 0,
+      "sha256": "c92632cb4a6c03560d11fdd42838217cae0b0d27a83bae951eea3fee3d7daa89",
+      "git_blob": "ea5864a8793b74b85db780ccb282b9cdff04c21a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/eb92a21e5673f048879c57727886f4f12b007c33-execution-and-final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/eb92a21e5673f048879c57727886f4f12b007c33-execution-and-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7525,
+      "LF": 45,
+      "CR": 0,
+      "sha256": "557427c4d01e187a53dbefa199ba5122637ed35aa48b96f1ff09eac0bd01c7c0",
+      "git_blob": "eb92a21e5673f048879c57727886f4f12b007c33"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/f0316419a492659cadd730bdf0518db839834e45-source-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/f0316419a492659cadd730bdf0518db839834e45-source-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 12812,
+      "LF": 32,
+      "CR": 0,
+      "sha256": "ecc3066bc88e912c55989bebbe55effff666d9df66772d32198f42182993ab99",
+      "git_blob": "f0316419a492659cadd730bdf0518db839834e45"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/f069e36cfbbaf904231124a866d3ae08c5040d72-PPD-main.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/f069e36cfbbaf904231124a866d3ae08c5040d72-PPD-main.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 28613,
+      "LF": 296,
+      "CR": 0,
+      "sha256": "eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1",
+      "git_blob": "f069e36cfbbaf904231124a866d3ae08c5040d72"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/f3680e0d0b93ed10293fb7de5b46c53077742c45-root-fusion-and-parity-measurable-irm-pool-response.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/f3680e0d0b93ed10293fb7de5b46c53077742c45-root-fusion-and-parity-measurable-irm-pool-response.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 34247,
+      "LF": 294,
+      "CR": 0,
+      "sha256": "f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc",
+      "git_blob": "f3680e0d0b93ed10293fb7de5b46c53077742c45"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/f67b3799d61a47568d01e169a0c24b18e510ef7e-source-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/f67b3799d61a47568d01e169a0c24b18e510ef7e-source-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 54012,
+      "LF": 84,
+      "CR": 0,
+      "sha256": "1ad4ef899e3c16c1063481229bfbeb4bfdde65fdcd068ebb07c9a3b205af07d9",
+      "git_blob": "f67b3799d61a47568d01e169a0c24b18e510ef7e"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/fa328db34954ab72862bb6360838e978e0cd371f-complete-independent-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/fa328db34954ab72862bb6360838e978e0cd371f-complete-independent-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 28360,
+      "LF": 210,
+      "CR": 0,
+      "sha256": "7ef8265881aa2ac5c2a83d08d3abddf826f3b0999b5c170daad0eadbe14a5fce",
+      "git_blob": "fa328db34954ab72862bb6360838e978e0cd371f"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/referenced-objects/fed141c144440dab2c29f080e5b66b1e5bd5b086-SP-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/fed141c144440dab2c29f080e5b66b1e5bd5b086-SP-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 31503,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "3c762ed43d1efee6b93876aec5909fa616685676751ddf94aeb5e0039e157960",
+      "git_blob": "fed141c144440dab2c29f080e5b66b1e5bd5b086"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/closed-spl-adoption-and-reading.md",
+      "source": "oct13-spl-osf-root-intake/closed-spl-adoption-and-reading.md",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 7765,
+      "LF": 59,
+      "CR": 0,
+      "sha256": "ec0fcd027c15c036805d9721b0f75242e71fc780f713e0e23fd648c84f9426f0",
+      "git_blob": "fbd15c1f44acdfb1e5515ffbaea4c167b6e98795"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/current-map-reception.json",
+      "source": "oct13-spl-osf-root-intake/current-map-reception.json",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 105468,
+      "LF": 2670,
+      "CR": 0,
+      "sha256": "68e38eb1d8bac1f5c0491d8a3184d15a0d3c6365766fe810e9e96079eb812d3c",
+      "git_blob": "0fede982fd5e10d57b0cb6f3f783cab8ef24d854"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/current-remote-and-concurrency-observation.json",
+      "source": "oct13-spl-osf-root-intake/current-remote-and-concurrency-observation.json",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 10260,
+      "LF": 243,
+      "CR": 0,
+      "sha256": "eac417526ccda92e03e1494d0624faa6f0846c11980ef61ae46dca308eb023a3",
+      "git_blob": "7114a4d935c14b83e5a82c9eef2551754b05bb5a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/direct-reception-identities.json",
+      "source": "oct13-spl-osf-root-intake/direct-reception-identities.json",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 136459,
+      "LF": 3844,
+      "CR": 0,
+      "sha256": "098647321bac43b75645f259f934ddd343f192f21151883f648001eb1e4f5d53",
+      "git_blob": "49b9c02b365ef9261e3db1b616ae05ddee3a6c14"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/direct-reception-specification.json",
+      "source": "oct13-spl-osf-root-intake/direct-reception-specification.json",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 85747,
+      "LF": 2294,
+      "CR": 0,
+      "sha256": "15937ff87a77216f499b319009ae4dbc50b38021d4085e4b14efa22373ad97c1",
+      "git_blob": "e1716288687824d6e815676c38ddc8585005c9a0"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/direct-reception.py",
+      "source": "oct13-spl-osf-root-intake/direct-reception.py",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 4014,
+      "LF": 97,
+      "CR": 0,
+      "sha256": "d5428f8b643b24bc7553e4d0c756ac9d1909a6bb1a9c7a57fe6b58052396510e",
+      "git_blob": "cde260580eb914b4bcbcf6bc44f41b7d91e7abbf"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/execution-and-later-reading.md",
+      "source": "oct13-spl-osf-root-intake/execution-and-later-reading.md",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 6317,
+      "LF": 42,
+      "CR": 0,
+      "sha256": "138e6512b31c90b06a1a952bd4809958879a881e5d489f978249e80454d1cf97",
+      "git_blob": "e99c8c074f9e3cbbdde7680a932d3b7f9e06b95a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/final-prepublication-execution.md",
+      "source": "oct13-spl-osf-root-intake/final-prepublication-execution.md",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 2795,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "79eb8d39ce6547f9945c3c3275899599bfa676a768c797691f161097b1178ede",
+      "git_blob": "af086b15c1660eba526d0b306d45a08bdf527746"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/previous-ocf-forum-observation.json",
+      "source": "oct13-spl-osf-root-intake/previous-ocf-forum-observation.json",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 19169,
+      "LF": 34,
+      "CR": 0,
+      "sha256": "084c123986aff519505dae731d68a1b160d39812e814f845bf96c6ad098a86c9",
+      "git_blob": "52b805c97465b3d68ea7efd2ff862402e19dad24"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/previous-ocf-receipt-publication-observation.json",
+      "source": "oct13-ocf-receipt-publication-observation.json",
+      "role": "Actual later observation of previous OCM/FPM receipt publication",
+      "bytes": 3858,
+      "LF": 106,
+      "CR": 0,
+      "sha256": "868c081499d0834f1994e06e1a5c0c25b17a90b26a8e8767efeddc6edb380e0e",
+      "git_blob": "303ee35d96f3c83be302997907d2336bc05c1056"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/reception-scope-and-reading.md",
+      "source": "oct13-spl-osf-root-intake/reception-scope-and-reading.md",
+      "role": "Exact root reception member; no independent vote",
+      "bytes": 5414,
+      "LF": 39,
+      "CR": 0,
+      "sha256": "1b54ccd21ea977804fd67cb37b79a3cb5273715a36e2c340291dfc4836e099cb",
+      "git_blob": "e385ffce06bc7b40d53b3d368e0b5877ca7336bd"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/root/root-freeze.json",
+      "source": "oct13-spl-osf-root-intake/root-freeze.json",
+      "role": "Exact root reception freeze",
+      "bytes": 6923,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "a1e1798c57168ae4cac6b816bd51ab657fc6c7e9ebc2dc91cd5be583572f6821",
+      "git_blob": "38cb8c09ed8ffde666b0fce72bbd3209e175d1fa"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author-acceptance/acceptance_metadata.py",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/037df882ea63b0e0dd4e210266dee6d5457a3388-acceptance_metadata.py",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7401,
+      "LF": 124,
+      "CR": 0,
+      "sha256": "f76143eb335172631a491db4bb96cdb48177657ee710a2bf519ca2258a96be27",
+      "git_blob": "037df882ea63b0e0dd4e210266dee6d5457a3388"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author-acceptance/actual-author-response.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/9f0b7de75851e87fea6f8ccdbb16cde31b1f77db-actual-author-response.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 10582,
+      "LF": 62,
+      "CR": 0,
+      "sha256": "6d955dc91e7ccb3cf6bfb3565cabb6d006a48dfec3463e0da89e3d0fd102c715",
+      "git_blob": "9f0b7de75851e87fea6f8ccdbb16cde31b1f77db"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author-acceptance/author-acceptance-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/9db866c9bc8d3371c370bb44cac6fbca79fb0c9a-author-acceptance-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 2830,
+      "LF": 80,
+      "CR": 0,
+      "sha256": "623e93095d07fe3e3d2cfcf3a4188e77c81b33b88474af1a977e41623ba0c84a",
+      "git_blob": "9db866c9bc8d3371c370bb44cac6fbca79fb0c9a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author-acceptance/execution-and-final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/ee0acc2fe759a33094b06f1b552483c6b6cfb9e9-execution-and-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 4706,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "3adde9eb926ec32a7fbcae6858b02a36f468b45ed3fe522f93b1058a6db7a474",
+      "git_blob": "ee0acc2fe759a33094b06f1b552483c6b6cfb9e9"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author-acceptance/opening-and-role.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/dfef85306bf871f8517529d9bd3825101e1db853-opening-and-role.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 1770,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "55dd9a86b50c7e9a6aa52aa20aa66f060a6c14be4fdb0fce61b9a29c0b118564",
+      "git_blob": "dfef85306bf871f8517529d9bd3825101e1db853"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author-acceptance/reading-and-source-scope.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/833a214499de987f22d6c237a0adf622afdfd3fa-reading-and-source-scope.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 5719,
+      "LF": 53,
+      "CR": 0,
+      "sha256": "8d642ee1499ae4c3830bb034814942ea8cac3c9f3af776d3e0f793126fcd8d32",
+      "git_blob": "833a214499de987f22d6c237a0adf622afdfd3fa"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author-acceptance/reception-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/24c814c620a71311a59d0f92cd85274f5b3324ea-reception-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 15281,
+      "LF": 424,
+      "CR": 0,
+      "sha256": "7879e8a5ccf6cfb442ae3719ba9b9db72a9aa1e17919adfc2deb8ff70f141fc7",
+      "git_blob": "24c814c620a71311a59d0f92cd85274f5b3324ea"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/75f82c49e6631a16ab084631f202283ceb12099d-all-real-static-pair-bounds-and-logarithmic-first-power-costs.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 22848,
+      "LF": 348,
+      "CR": 0,
+      "sha256": "58ccec5efb35ef2a1be5f03d179263b670ea8b76fc9d9d8100e9000e9f7b8668",
+      "git_blob": "75f82c49e6631a16ab084631f202283ceb12099d"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/author-self-check.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/9efbb809ad9330a51d43d7425150aca7b3452be0-author-self-check.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 5330,
+      "LF": 26,
+      "CR": 0,
+      "sha256": "115fe46aa84c4907391863fd4ce1566e90e1a90afcf22dabcf27caa5abeb4358",
+      "git_blob": "9efbb809ad9330a51d43d7425150aca7b3452be0"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/candidate-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/b8fef85b2bb3b33e87773c3578d18248c47c5a06-candidate-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 4548,
+      "LF": 151,
+      "CR": 0,
+      "sha256": "4f1369317f77b815e8b29a4eaefdf0b1ae9d43e4420fed583652812658cef536",
+      "git_blob": "b8fef85b2bb3b33e87773c3578d18248c47c5a06"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/complete-independent-review-request.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/0f1ddb379dd86a7463032de5d06d364c2e7b0f28-complete-independent-review-request.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 3546,
+      "LF": 16,
+      "CR": 0,
+      "sha256": "dbdfcdf72172408c92754b1e8a04241063eaa8afdbaff8b813be1dea829137ff",
+      "git_blob": "0f1ddb379dd86a7463032de5d06d364c2e7b0f28"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/execution-and-final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/96e0369c5eea2f5485453c1261d4aebe5afd7dfd-execution-and-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 5593,
+      "LF": 33,
+      "CR": 0,
+      "sha256": "051b699f5b05edb5c57941ea84b3a86113210d3e345256d97ee96b4413056a13",
+      "git_blob": "96e0369c5eea2f5485453c1261d4aebe5afd7dfd"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/formation-checkpoint-0040.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/b348a19ab3798c4e87f645cccc5ed9f4c823e83c-formation-checkpoint-0040.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 4153,
+      "LF": 35,
+      "CR": 0,
+      "sha256": "befb1714de05b02ca7c19238faf2c4a3ede8d536584b7d6a96f7be528bddd416",
+      "git_blob": "b348a19ab3798c4e87f645cccc5ed9f4c823e83c"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/formation-checkpoint-0050.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/52688380cee09753ad3bb708060522adb0cf453a-formation-checkpoint-0050.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 4329,
+      "LF": 54,
+      "CR": 0,
+      "sha256": "729abc8c9f39ca55f551d11a59d4e2c6e97a803c8488da91d08fe2559a72ea46",
+      "git_blob": "52688380cee09753ad3bb708060522adb0cf453a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/navigation/b37-report.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/932d6e2da793a3aaa7a73346d6a082839d55b4eb-b37-report.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 21048,
+      "LF": 190,
+      "CR": 0,
+      "sha256": "d77196bec2e2f1d96c272e844f3ad56910c9add3249ccdd23bae712882de4eb9",
+      "git_blob": "932d6e2da793a3aaa7a73346d6a082839d55b4eb"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/opening-and-formation.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/af3c96a684d425c40b63a159ee6f952e67775950-opening-and-formation.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 3847,
+      "LF": 22,
+      "CR": 0,
+      "sha256": "12180a5915df3d4ac17f7469b78908d7a19d517cd7a309681f68485d08a13662",
+      "git_blob": "af3c96a684d425c40b63a159ee6f952e67775950"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/packet_metadata.py",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/41a76af3f2aa9f43b7b1570f86a744f1229fc205-packet_metadata.py",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 8047,
+      "LF": 176,
+      "CR": 0,
+      "sha256": "3dad1d13a85748abf945e85a699ce7d97c8f4e53e3cec30968d3ab86e86d6df0",
+      "git_blob": "41a76af3f2aa9f43b7b1570f86a744f1229fc205"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/source-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/88e4d9d7dfd0caf64cf161ef7339ec68ea36b082-source-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7620,
+      "LF": 230,
+      "CR": 0,
+      "sha256": "c26a7bdd070893ed1a05bf92569ccdc6628581d04c9c9c65269a5f515a1249c6",
+      "git_blob": "88e4d9d7dfd0caf64cf161ef7339ec68ea36b082"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/source-reading-and-contracts.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/2fd1e630db458ff89db5403dbaa6825909e570dc-source-reading-and-contracts.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 9905,
+      "LF": 53,
+      "CR": 0,
+      "sha256": "539f6a0e201071ce337b38e021f982c2cc5da812c60ebb1b612eccc794066efc",
+      "git_blob": "2fd1e630db458ff89db5403dbaa6825909e570dc"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-author/source-specification.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/031777e4d0b5e705342a2ffab05b1b3ac6917315-source-specification.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7021,
+      "LF": 206,
+      "CR": 0,
+      "sha256": "ff92a468a2fa8936ecd71554ac951926682316409d2c5c27dfb121c78647fca2",
+      "git_blob": "031777e4d0b5e705342a2ffab05b1b3ac6917315"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/execution-and-final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/9b0805e328c9783ed2ded8391deef19c902baedf-execution-and-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 4598,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "8602ce0572d4387d9d01561ef27b19b5c6e31e5d00cfc6ffecd7c4ff19f36817",
+      "git_blob": "9b0805e328c9783ed2ded8391deef19c902baedf"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/5d363326554554689f31e52bd2d43e22e9d2b316-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 1326,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "70c20b5d18069f06fc47e4bb06c0bb4a20cd8e5a28cd876ad04ad3cbb3deca90",
+      "git_blob": "5d363326554554689f31e52bd2d43e22e9d2b316"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/metadata.py",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/1a8adb8391116b418bed5ead3222d1b71e5c8485-metadata.py",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 8206,
+      "LF": 146,
+      "CR": 0,
+      "sha256": "4b64dd0622ba6cc1b927d3f51d14bbe7268a535ca5fa41f66bb1db2ee0c3563b",
+      "git_blob": "1a8adb8391116b418bed5ead3222d1b71e5c8485"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/old-source-contracts.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/eaef7adb6dd4f89471e8ec0e594214aa83a62ea4-old-source-contracts.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 9984,
+      "LF": 116,
+      "CR": 0,
+      "sha256": "c4accc0b6db5df1919fe4110a24abb8ca0f46919361ce0ed80dbf19b01954778",
+      "git_blob": "eaef7adb6dd4f89471e8ec0e594214aa83a62ea4"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/opening-before-source-reading.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/b44207f6dac0382c40bc612e650925b419ec8916-opening-before-source-reading.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 2525,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "aeb601fec2fd8823702f3f1fbe2a17a66a4a449c0245bfa3b7ad7d6cbbb12414",
+      "git_blob": "b44207f6dac0382c40bc612e650925b419ec8916"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/preparation-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/4c69806ea55955ce55f0464a8ee1ad790e62c6bf-preparation-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 21019,
+      "LF": 90,
+      "CR": 0,
+      "sha256": "1b0df5659c9f05c7dd374e8ce71b190fd88ae7987b78aa90d5499b66006aacc5",
+      "git_blob": "4c69806ea55955ce55f0464a8ee1ad790e62c6bf"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/primary-dcp-theorem13-reception.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/bf922ebb5564561c7315979e922fc4cf345b8f8e-primary-dcp-theorem13-reception.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 2469,
+      "LF": 22,
+      "CR": 0,
+      "sha256": "41797f2bad1a662a79a878d56704a5a548d59944f92592b5996eea8499b48f36",
+      "git_blob": "bf922ebb5564561c7315979e922fc4cf345b8f8e"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/reading-and-roles.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/02711b97d0f05653b531a1cb2c4d01d39f38dac8-reading-and-roles.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7540,
+      "LF": 90,
+      "CR": 0,
+      "sha256": "66b0225ed35b1353a259fc50657c01a4da81f6d71c43e27c7ca151d739d5415e",
+      "git_blob": "02711b97d0f05653b531a1cb2c4d01d39f38dac8"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review-old-sources/source-identities.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/97e6128b6f03482ffcf628183edf49744c3cfcc8-source-identities.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 19538,
+      "LF": 77,
+      "CR": 0,
+      "sha256": "04f67cab3d366c3cf6270b8fac0f84047a6fe0f1f7eff6450edd8bf5fdf806e1",
+      "git_blob": "97e6128b6f03482ffcf628183edf49744c3cfcc8"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/candidate-reception.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/bab9b160f9687f61d3dd6c888ee00e3265aaa795-candidate-reception.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 25869,
+      "LF": 119,
+      "CR": 0,
+      "sha256": "4914c9039eccbcac691b27ba232f593e88e4a921d21c923b00c593524185e248",
+      "git_blob": "bab9b160f9687f61d3dd6c888ee00e3265aaa795"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/complete-independent-review.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/0e39ae905d8d9ae85ccf3af530a5c46745797fb8-complete-independent-review.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 19911,
+      "LF": 141,
+      "CR": 0,
+      "sha256": "131e842cc63b5f115bb5cc52a1276da81f282f01e26abe61fbbe181d040b89e5",
+      "git_blob": "0e39ae905d8d9ae85ccf3af530a5c46745797fb8"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/execution-and-final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/ca2839b4b7abc2a70998e36a3ec40c65a576582b-execution-and-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 6077,
+      "LF": 42,
+      "CR": 0,
+      "sha256": "40baf44cc97009513adf40e6f098f0f5410ce926a1f2c2360dd1a14439e55636",
+      "git_blob": "ca2839b4b7abc2a70998e36a3ec40c65a576582b"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/final-readback.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/6b46c7bf1b8f75792c7f80fe55c654632121aad2-final-readback.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 1854,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "19f32eefb32c9cab8fc6bbacd33b1eaf26b4e4a30b2f8531b3b20154c2a38fa0",
+      "git_blob": "6b46c7bf1b8f75792c7f80fe55c654632121aad2"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/formula-and-request-coverage.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/514d4dcbf5a2a609083099685430e6da0176551a-formula-and-request-coverage.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 8355,
+      "LF": 82,
+      "CR": 0,
+      "sha256": "dc0837776ab6afea46f9babf8a606f4fda0488327149ee204234ca61e78cd92a",
+      "git_blob": "514d4dcbf5a2a609083099685430e6da0176551a"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/opening-and-contact-record.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/3aa0c4f68cbe14039d1ef739650d247e7088170b-opening-and-contact-record.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 2461,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "5d056305b846142a3cb79e20def912bfa2a548698459aacb07b74446460b5e80",
+      "git_blob": "3aa0c4f68cbe14039d1ef739650d247e7088170b"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/review-freeze.json",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/da50cba1db590bda55928cdf24b10e2703b3b9a8-review-freeze.json",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 27618,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "725369962ae08072d02172709dae88012013ed0519c8ca185b3e328880db2402",
+      "git_blob": "da50cba1db590bda55928cdf24b10e2703b3b9a8"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/review_metadata.py",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/445cd9e0ab91a20b9ec2cfeba22327cf44577065-review_metadata.py",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 7138,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "ebdf9da6b08b02bd05ac36a682716934e2e4492fe2276dbae49ba5696a73e9f7",
+      "git_blob": "445cd9e0ab91a20b9ec2cfeba22327cf44577065"
+    },
+    {
+      "path": "input/all-real-static-pair-and-first-power-costs/spl-review/sources-reading-and-contributions.md",
+      "source": "oct13-static-pair-sum-publication-preparation/exact-objects/8a37e5d4f6cc6822f2e016166b72dd813e5f5b69-sources-reading-and-contributions.md",
+      "role": "Complete exact original bytes; no role, reading or status rewrite",
+      "bytes": 17010,
+      "LF": 112,
+      "CR": 0,
+      "sha256": "e473c6b1011d9431181b7edaf06e71742724cff77062dc9bfdc9657808fa1172",
+      "git_blob": "8a37e5d4f6cc6822f2e016166b72dd813e5f5b69"
+    },
+    {
+      "path": "output/continuation-all-real-static-pair-and-first-power-costs-2026-10-13.md",
+      "source": "oct13-static-pair-sum-publication-preparation/continuation-report.md",
+      "role": "Research report with explicit proved scope and remaining original obligations",
+      "bytes": 6603,
+      "LF": 63,
+      "CR": 0,
+      "sha256": "004c7bd2debf4f4755730349606a3b3d9fffe348fab6738f5c8ce73924dfe996",
+      "git_blob": "340978e360cc454e18e78a4b7bc04fd0f24789e5"
+    },
+    {
+      "path": "output/status.md",
+      "source": "oct13-static-pair-sum-publication-preparation/generated/navigation/output/status.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 584464,
+      "LF": 6195,
+      "CR": 0,
+      "sha256": "2346b1baf7b58726304079d7031c45f8b484024b0cccc60963756a0a71a689f8",
+      "git_blob": "64f5a8fef9f88ecd3336eaaddc6c003913f58a43"
+    }
+  ],
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "bytes": 186070,
+        "LF": 480,
+        "CR": 0,
+        "sha256": "b54a2e07f1dd4d1fe2b703c1bf99882e55be43dd64459d814f038490b27e870e",
+        "git_blob": "7c95064b085ab3e9e368677b1b605ef0faebcd63"
+      },
+      "after": {
+        "bytes": 186784,
+        "LF": 484,
+        "CR": 0,
+        "sha256": "232276e140b05ebfa7807840e9e19c709179c6970a4e5355556964ea1a366b63",
+        "git_blob": "1122b37e9881d8bbf4e7491d73081849b2044732"
+      },
+      "anchor": "**OCM/FPM 真实完成记录与原一次幂费用（2026-10-13）**",
+      "insertion_bytes": 714,
+      "exact_single_removal_restores_original_bytes": true
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "bytes": 447030,
+        "LF": 3535,
+        "CR": 0,
+        "sha256": "4a5466db6944a90495b1b9db6fd5f7bc096b2765aae991a58db1a8c22b7909c1",
+        "git_blob": "277057500d17ed760d0c7ad9068ee9b9bb448455"
+      },
+      "after": {
+        "bytes": 447736,
+        "LF": 3539,
+        "CR": 0,
+        "sha256": "0a0b4719f945e75cd9e14d7ea5f6014d4be73b60adb3f736eed2b7050b7a3f49",
+        "git_blob": "6520add999d4d701c798a9c6a713410519b23384"
+      },
+      "anchor": "## OCM/FPM 接续：真实普通完成记录与原一次幂费用\n",
+      "insertion_bytes": 706,
+      "exact_single_removal_restores_original_bytes": true
+    },
+    {
+      "path": "output/status.md",
+      "before": {
+        "bytes": 583762,
+        "LF": 6191,
+        "CR": 0,
+        "sha256": "17a36247ef37e2e68c21778f9e67219a9520e74868acd7888c29a70a9a3b085e",
+        "git_blob": "3dabe867983ff9de83eecaadaaa8604bf561dd8e"
+      },
+      "after": {
+        "bytes": 584464,
+        "LF": 6195,
+        "CR": 0,
+        "sha256": "2346b1baf7b58726304079d7031c45f8b484024b0cccc60963756a0a71a689f8",
+        "git_blob": "64f5a8fef9f88ecd3336eaaddc6c003913f58a43"
+      },
+      "anchor": "## OCM/FPM 接续：真实普通完成记录与原一次幂费用\n",
+      "insertion_bytes": 702,
+      "exact_single_removal_restores_original_bytes": true
+    }
+  ],
+  "self_excluded": true,
+  "scope": "Metadata/identity mappings only; no extension of actual source reading or review votes.",
+  "publication": "Pending actual newest root-tree and nonforce expected-parent operations; no success pre-recorded."
+}

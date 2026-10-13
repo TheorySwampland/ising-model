@@ -12,6 +12,10 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**SPL 全实尺度静态对与原一次幂费用（2026-10-13）**
+
+本批SPL已完成原348 LF证明、完整非作者审查与实际原作者接受（一票scoped PASS，0修补）：全实R>=1，原静态对费用L_R<=CR，且每个固定b,c>=0有原一次幂E[xi X^b rho^c]<=C_(b,c)(1+log R)^(2b+c)。移动阈值尾和完整源域保留；无统一端点、正J或完整非Gaussian共形极限宣称。另以固定源包接收peer336 OSF，新增来源票0。 [研究报告](output/continuation-all-real-static-pair-and-first-power-costs-2026-10-13.md)；[完整证据包](input/all-real-static-pair-and-first-power-costs/README.md)。BGR与UMB后继稿按各自状态继续，未作为本批已审结论。
+
 **OCM/FPM 真实完成记录与原一次幂费用（2026-10-13）**：真实 ordinary-completion 记录密度、原 Gaussian 输出共同质量与精确第二真空费用；原选择密度一次幂的原 root/field identities 及静态求和充分归约。两稿各一份整篇非作者审查及实际原作者接受完成。全实尺度一致费用、带符号正原 J 与原非高斯共形联合目标仍 OPEN。 [完整批次](input/ordinary-completion-and-original-first-power-costs/index.md) · [报告](output/continuation-ordinary-completion-and-original-first-power-costs-2026-10-13.md)
 
 **APQ 实际电流后验与原选择颜色接续（2026-10-12）**：原 sourced-plus-vacuum 整数后验支付隐藏 precolor 选择及完整记录下的颜色条件接口；保留真实图/记录费用，给出同一原 J 的带符号预算与固定查询的第二真空限制重叠。一份整篇非作者审查及实际原作者接受完成。自适应累计费用、正原 J 与原非高斯共形联合目标仍 OPEN。 [完整批次](input/actual-current-posterior-and-selected-quotient-colors/index.md) · [报告](output/continuation-actual-current-posterior-and-selected-quotient-colors-2026-10-12.md)
