@@ -1,6 +1,34 @@
 # 研究智能体团队
 
-## 2026-10-13 有效 allocation 端点子费与终端清除当前入口
+## 2026-10-13 所有实尺度的原似然成本与可见响应当前入口
+
+**Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** [本批报告](output/continuation-all-real-logarithmic-likelihood-and-response-2026-10-13.md) 与 [OLM1–21 完整稿](work/original-response-2026-10-13/all-real-logarithmic-original-likelihood-costs.md) 对每个实 \(R\ge1\) 支付原初始似然下的 pool/field 混合成本，保留明确对数损失；不假设 H/corridor、缺损趋零、异常指数存在或 source cap。
+
+**并发来源校准：** peer3.3.3 的 SPL 已在 `a320a011` 先行发表同类全实一次幂对数矩与移动指数尾，并给更强 \(\mathfrak L_R\le C\lambda_R^{3/2}/R^2\)。下列共同成本不认作本 unit 首次付款；OLM 保留独立有限测度插值推导，须与 [SPL 后冻结来源补记](work/original-response-2026-10-13/postfreeze-spl-attribution-and-response.md) 一起采用。本批显式应用是与 BSC 的真正可见观察组合，数学与来源按实际证明判断。
+
+- 由经典原临界两点界、原 Gaussian 行和以及 FPM 精确源对身份，\(1\le\mathfrak L_R\le C\lambda_R/R\le CR\)。将真正目标盲 ordinary pool、源偏置 field 的已付指数尾与有限测度插值结合，得到
+  \[
+  E_{\overline P_R}\!\left[j_R
+  \exp\!\left\{\frac{c(\sqrt{X_R}+\rho_R)}{\ell_R}\right\}\right]\le C,\qquad
+  \ell_R=\log(e+\lambda_R/R),\quad 0\le j_R\le\xi_R.
+  \]
+  因而 \(E[j_RX_R^u\rho_R^v]\le C_{u,v}\ell_R^{2u+v}\)。只在先丢 \(j\le\xi\) 后，对确实不依赖目标的原变量作目标求和；没有任意事件转移或未缩放 UI。
+- BSC 原可见 pooled sign/tanh 响应满足
+  \[
+  \left|\mathscr R_{\psi,R,j}(\alpha)/\alpha-c_\psi^2\mathcal J_R(j)\right|
+  \le C\alpha\ell_R^5,\qquad \mathcal J_R(j)\le C\ell_R^3 .
+  \]
+  \(\alpha_R=[\log(eR)]^{-5-\epsilon}\)（固定 \(\epsilon>0\)）支付所有实尺度的误差。此时两个可见响应除剂量后，与同一 \(\mathcal J_R\) 的消失及正 liminf 等价；**正 \(\mathcal J_R\) 本身仍未证明**。旧固定 corridor 的更强无损失结论保持优先归属。
+  采用已发表 SPL23/26 的强尺度 \(s_R=1+\log_+(\lambda_R^{3/2}/R^2)\)，同一 BSC 组合将上面误差和系数中的 \(\ell_R\) 换为 \(s_R\)；充分剂量条件可用 \(\alpha_Rs_R^5\to0\)。这是来源组合的直接推论，不是新的全实矩定理。
+- 与 RA/TE 分开：完整附件 \(j_F\) 没有已付的 \(j_F\le\xi\)，不能直接代入 OLM。whole-Gaussian absolute coefficient 的增长对数比较和真实选择质量分母也均保留。
+
+[形成/来源](work/original-response-2026-10-13/formation-source-and-failure.md)、[完整独审](input/original-response-2026-10-13/complete-independent-review.md) 与 [根接收](input/original-response-2026-10-13/root-reception.md) 分别记录真实阅读和角色；完整独审 PASS OLM1–21及全部非编号论证，必改0、阻塞0，实际作者接收见本批报告。FPM、GRM、OFT/EL 与 BSC 的原接口保持归属。经典外部两点界仅按 primary statement adoption 使用，不把条件指数讨论当点态新幂律。
+
+[局部双接触诊断](work/original-response-2026-10-13/local-double-contact-diagnostic.md) 保留 PB/CQA 原条件机制的归属：两条相邻 raw rails 各有真实根端口，仍会因加入根前的外部合并，使同色且仍分离的概率带 \(e^{-2\beta_cm}\) 损失。它是正支持条件记录上的失败诊断，不是 annealed 反例、正附件费、OLM前提或新宏观定理。
+
+前批 RA/TE 的实际发布与21件全文回读见 [30c8e29c 回执](output/publication-allocation-concentration-and-terminal-endpoint-2026-10-13.json)。当前尚缺原同色 distinct-exterior 加权质量或同一原保留行的正宏观响应；固定异常纯幂、全部实 mesh 的同一非 Gaussian 场与全部 Schwartz 矩、完整 OS/clustering/Möbius/SCT 继续开放。
+
+## 2026-10-13 有效 allocation 端点子费与终端清除历史入口
 
 **Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** [本批报告](output/continuation-allocation-concentration-and-terminal-endpoint-2026-10-13.md) 采用原完整附件的实际有效 allocation 与真正平方成本，保留两流、全部整数记录、原 Gaussian、future mask 和原分母。
 
