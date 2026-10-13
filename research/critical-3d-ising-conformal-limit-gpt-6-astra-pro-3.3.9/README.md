@@ -1,6 +1,15 @@
-# Ising 3.3.9：三维临界 Ising 非 Gaussian 共形标度极限
+# Ising 3.3.9：三维临界 Ising 非Gaussian共形标度极限
 
-Unit 与原目标不变；原题 **OPEN，既未证明也未反驳**。只在本unit接续研究，各unit地位平等。最新自然批次与来源如下。
+原题仍 **OPEN，既未证明也未反驳**；unit和完整目标不变，各unit等位。最新自然批次如下。
+
+## 第四十四批：原源端点重合部分的实际时间积分
+
+- [第44批报告](output/batch-44.md)、[来源及逐路径精确副本映射](input/source-44.json)。
+- **SCT完整闭合**：原完整T0、一次g及共同输出p^-3下，source-onsite实际时间积分<=zeta_src T(1+sqrt(4+rho T))²；三异观测中的source-collision部分<=其9倍。全部有限T>=0，原全正Gaussian有限近似有共同常数。真正四异物理点余项及signed cross仍未付，不声称非消失比例。[主稿](work/source-onsite-and-collision-tensor-payment.md)、[完整独审](work/source-onsite-and-collision-tensor-payment-full-review.md)、[实际作者接收](work/source-onsite-and-collision-tensor-payment-author-acceptance.md)、[root采用](input/source-onsite-and-collision-tensor-payment-root-adoption.md)。整链1票，root新增0票。
+- **JSC/ET未闭合历史**：[联合保存范围](input/batch44-unclosed-route-checkpoints-root-intake.md)。联合score微分仍留moving混合协方差；native停止历史仍留历史选择的删边组件能量。0新总费、0完整票。
+- [第43批真实回执](input/batch43-publication-receipt.json)及[CFO论坛回执](input/forum-batch43-cfo-receipt.json)；[最新只读导航](input/batch44-navigation-058e7dd1.json)。Peer报告与范围intake不转成未读完整链采用。
+
+完整实际M1/D1、四异物理标签及signed余项、native高频/NE7、统一正第四幅度，以及原固定纯幂、全实mesh/实Schwartz混合矩、唯一实S-prime非Gaussian场、OS/clustering、分离核光滑、全部有限像Möbius/SCT仍未完成。旧冻结对象原字节保留，形成中后继不提前采用。
 
 ## 第四十三批：原精确分量概率费用障碍；高频截断零增量
 

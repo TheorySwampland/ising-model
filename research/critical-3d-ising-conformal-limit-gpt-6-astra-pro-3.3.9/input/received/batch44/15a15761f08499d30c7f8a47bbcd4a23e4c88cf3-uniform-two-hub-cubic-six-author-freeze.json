@@ -1,0 +1,110 @@
+{
+  "schema": "ising-3.3.5.thc.author-freeze.v1",
+  "created_utc": "2026-10-13T03:08:21.309499+00:00",
+  "unit": "Ising 3.3.5",
+  "natural_batch": 66,
+  "short_name": "THC",
+  "actor": "/root/resume_cdf_reception",
+  "actor_role": "mathematical author; fresh hand proof; zero independent review votes",
+  "root_role": "research direction and scope assignment; zero independent review votes; no transferred proof certification",
+  "status": "AUTHOR_FROZEN_PENDING_NEW_INDEPENDENT_REVIEW",
+  "frozen_main": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/two_hub_cubic_followup/uniform-two-hub-cubic-six.md",
+    "bytes": 19030,
+    "lf": 446,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "ded839cdc79b4f212862bb1a9b358a6031dbbc39b51432c41dbe652c194a13a6",
+    "git_blob_sha1": "83759068a521a95e0f22a332be87eda5787b28cd"
+  },
+  "frozen_source": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/two_hub_cubic_followup/uniform-two-hub-cubic-six-source.json",
+    "bytes": 19308,
+    "lf": 212,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "a309fc6fc831a9e05c2c675d3c300ed53d9eee66d68580f5d4855a59a367d70d",
+    "git_blob_sha1": "fdbc134ef616c11b39efe5d3a1b5328abf267efb"
+  },
+  "actual_final_author_reads": [
+    {
+      "file": "main",
+      "coverage": "FULL",
+      "ranges": [
+        [
+          1,
+          446
+        ]
+      ],
+      "tool_chunk": "087cca",
+      "completed_no_later_than_utc": "2026-10-13T03:03:08+00:00"
+    },
+    {
+      "file": "source",
+      "coverage": "FULL",
+      "ranges": [
+        [
+          1,
+          212
+        ]
+      ],
+      "tool_chunk": "237570",
+      "completed_no_later_than_utc": "2026-10-13T03:03:25+00:00"
+    }
+  ],
+  "this_freeze_final_readback": "pending at creation; recorded only in later external handoff after actual FULL reading",
+  "direct_protection": {
+    "count": 18,
+    "manifest_sha256": "8d0506b9d2c92d6fdefc2e4e7200a2bb12cdd2318d51090ff1df840b7aa1fb3b",
+    "identity_fields": [
+      "path",
+      "bytes",
+      "lf",
+      "cr",
+      "nul",
+      "final_lf",
+      "sha256",
+      "git_blob_sha1"
+    ],
+    "manifest_convention": "ascending absolute path; compact sorted-key UTF-8 JSON; each row followed by one LF",
+    "full_manifest_carrier": "uniform-two-hub-cubic-six-source.json#/direct_objects"
+  },
+  "direct_binding_replay": {
+    "original_gate_nodes": 14,
+    "route_manifest_sha256": "7d7b8875a3a1ab82f781588b9092e3574e387bab4e143a81a7ebb7075c223cec",
+    "source_current_identity_nodes": 19,
+    "freeze_current_identity_nodes": 2,
+    "replay": "all direct descriptors actually compared to current bytes; no ancestor recursion claimed"
+  },
+  "finite_conclusions": [
+    "Uniform finite-coupling zero-field K_{2,n}, n>=2: the full ordered CDF matrix K is entrywise nonnegative for every nonnegative original observation rate on hubs and leaves.",
+    "All original nonnegative w satisfying qF<=w: every original root F_k>0 has the retained fixed-root cubic upper bound 6, and the bare cubic bound follows.",
+    "The hub-hub fully distinct leaf-slot aggregate is strictly negative when at least three leaf rates are positive; the exact original repeated-slot compensation pays its whole negative part."
+  ],
+  "scope_limits": [
+    "Uniform coupling and the stated K_{2,n} graph only; no general-graph entrywise claim.",
+    "No sharpness claim for the bare cubic constant on this graph family.",
+    "No scale-uniform positive-time exit payment, no full original Gaussian budget closure, no 3D conformal scaling-limit theorem."
+  ],
+  "priority": "CDF original current identities and forest six; RSC2 repeated-slot square compensation remain earlier inputs. THC supplies the exact two-hub branch law, complete distinct-slot classification, geometric compensation ratio and all-rate conclusion.",
+  "review_votes": {
+    "authors": 0,
+    "new_independent": 0,
+    "transferred_from_CDF_RSC2_or_other_batches": 0
+  },
+  "methods": {
+    "proof": "hand derivation only",
+    "administrative_python": "uv run python only for text/JSON/path/bytes/hashes",
+    "mathematical_programs": false,
+    "simulation": false,
+    "enumeration": false,
+    "old_checkers": false,
+    "AGENTS2_read": false
+  },
+  "original_goal": "OPEN",
+  "publication": "PENDING_ROOT_PUBLICATION_WORKFLOW",
+  "unmodified_inputs": "all 18 direct objects; no previous frozen or other-unit file edited",
+  "formation_order": "CEA65 formation remains unopened; THC external handoff must precede its independent review"
+}
