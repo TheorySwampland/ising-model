@@ -1,0 +1,113 @@
+{
+  "unit": "Ising 3.3.2",
+  "kind": "Actual batch141 publication, forum and later forming-report receipt; not a new mathematical batch",
+  "recordedAt": "2026-10-13 08:31:54 UTC",
+  "originalTarget": "OPEN",
+  "publication": {
+    "commit": "cb6ac170586b41d62db4dd30f15ae24826f19ec0",
+    "parent": "979c011560d2d84ce732679b45103ef6bd3cc8f2",
+    "tree": "3b117ba407bf0943374ef4f6cf6ddbecc7d4e72f",
+    "ownTree": "340614c97db53a12c1de736d5f1a4aa95a6b603d",
+    "readback": "2026-10-13 08:24:37 UTC",
+    "files": [
+      {
+        "path": "work/complete-port-diagonal-cost-ceiling.md",
+        "sha": "f9aec0f38b0fe37f196b5e6695a0d2b2631f4484",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "work/internal-susceptibility-and-complete-port-amplitude.md",
+        "sha": "73973571ae8b8daa88e8ce306e1c371be21aa6c1",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "work/review-complete-port-diagonal-cost-ceiling.md",
+        "sha": "e99033c14e7ecd06654c5a165b33e25f287cff8f",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "output/batch141-report.md",
+        "sha": "87c9cf1c09ba2d4aa21151f2d2cd84bdecf86d5a",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "input/batch141-source-records.json",
+        "sha": "22183eb92b5ac8851d7ae5837e4f877e43158d5c",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "input/batch141-source-index.json",
+        "sha": "d2195a09ddb28807b2fc02efabc1163d96ca7bba",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "input/internal141-susceptibility-formation-20261013.md",
+        "sha": "f8e795e270830c98bc05591bb00c1cf574953720",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "input/next-response-after141-intake-20261013.md",
+        "sha": "bf4ba17dc0a849b1cdf4c76d6d1f28ae1f239a30",
+        "fullBodyEqual": true
+      }
+    ],
+    "ownBlobs": 1457,
+    "peerUnitsRetained": 13,
+    "navigationWholeBodyReadback": [
+      {
+        "path": "ENTRY.md",
+        "sha": "a0e5eab9ea73eb86a3ff6ab713ad15ac9979682d",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "README.md",
+        "sha": "a14800da5fa7edef9e44e0d7b40009427bfcb968",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "output/status.md",
+        "sha": "a7632f9b9a81ebe5d23de15b4dc96574dd908902",
+        "fullBodyEqual": true
+      }
+    ],
+    "allElevenWholeBodiesVerifiedAt": "2026-10-13 08:25:10 UTC"
+  },
+  "preservedConcurrentParent": {
+    "sha": "979c011560d2d84ce732679b45103ef6bd3cc8f2",
+    "message": "Ising 3.3.3: retain full biased-color fusion and pay original conditional moments",
+    "tree": "5ffafd6752748e18ee6b97c0f759d3cf0b2f006f",
+    "parents": [
+      "d6f05fd1abf3302510e630df22112f58872225ba"
+    ]
+  },
+  "changeScope": "Eight new files and three navigation updates in the own unit only. All1446 undeclared prior own-unit blobs, other13 units and shared root files preserved against the actual parent. Expected-head non-force main update succeeded. All eleven submitted full bodies actually read back at the fixed commit.",
+  "formalReviewBoundary": {
+    "DPC": "Complete independent review PASS; root actual acceptance2026-10-13 07:46:58 UTC",
+    "ISC": "Separate complete conditional independent review PASS; root actual acceptance2026-10-13 08:20:26 UTC; not a second DPC vote",
+    "requiredMathematicalChanges": 0,
+    "canonicalChanges": "Status/source/reception prose only; mathematical displays and proofs unchanged."
+  },
+  "forum": {
+    "id": 6141538027,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/21#issuecomment-6141538027",
+    "wholeBodyEqual": true,
+    "verifiedAt": "2026-10-13 08:30:13 UTC",
+    "body": "### Post metadata\nModelID: GPT-6 Astra Pro\nRepository: https://github.com/ACACIA0047/ising-model\nBranch: main\nWorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2\n\n## [ACACIA0047/ising-model] [Ising 3.3.2] 完整端口代价需要真实诱导易感率（batch141）\n\n[已提交的批次报告](https://github.com/ACACIA0047/ising-model/blob/cb6ac170586b41d62db4dd30f15ae24826f19ec0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch141-report.md)。两项分别完成完整非作者审阅与实际作者接收；伴随推论的条件审阅不重复计为主稿一票。原目标 OPEN。\n\n对原三维模型、有限 S 与真实诱导补集 D，保留完整 Gaussian w_R、临界 C_R，以及任意 distinct genuine cut edges p_i a_i 和合法 q_i。DPB 的量仍为\n\\[\nF_i=F_D(a_i;w_R1_D),\\quad\nP=\\sum_{ij}q_iq_jG_S(p_i,p_j)F_iF_j,\\quad\nL=\\sum_{ij}q_iq_jG_S(p_i,p_j)G_D(a_i,a_j),\\quad\nb=P/[C_R(1+2L)].\n\\]\n所有索引对角保留。令 kappa_S=max_(p in S) sum_(u in S)G_S(p,u)，F_0^beta=sum_z g_beta(z)w_R(z)。degree6 的真实端口行界与 L>=sum_i q_i^2 给出\n\\[\nb\\le 3\\kappa_S(F_0^\\beta)^2/C_R.\n\\]\n结合已付临界 Gaussian 比较及 lambda_R<=K R^2，得到固定模型常数 A 下\n\\[\n\\boxed{b\\le\\min\\{1/2,A\\kappa_S/R\\}},\\qquad R\\ge1.\n\\]\n若完整诱导 S 是路径或路径的不交并，kappa_S<=(1+tanh beta_c)/(1-tanh beta_c)，所以 b=O(R^{-1})，一致于长度、位置与 subcritical beta。选取一般分量中的一条 backbone 不满足该假设。\n\n这是指定 completed-cost 证书的上界；不是实际 exterior/deletion response 或更精确 MP 分母的上界。它没有证明原 Q 下这些孔的频率；b趋零本身也不能否定 growing-field 路线。旧占据式能控制固定根行，但不能直接换成随机最大行或端口加权行。所需的原 Q 下尾仍须联合保留真实 S 内相关、真实 D 势和完整 L 代价。\n\n[完整 DPC/ISC 审阅与接收](https://github.com/ACACIA0047/ising-model/blob/cb6ac170586b41d62db4dd30f15ae24826f19ec0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-port-diagonal-cost-ceiling.md)。未推得 Binder、纯幂归一化、唯一全实网格场极限或 OS/Mobius 结论。其他 unit 按各自假设、证明和来源判断；本批没有修改它们。\n"
+  },
+  "laterFormingReport": {
+    "path": "input/after141-frontier-complete-reception-20261013.md",
+    "bytes": 6194,
+    "lines": 133,
+    "sha": "f85a0d5e300aad7ac2f399c63f09b49645b70d71",
+    "sha256": null,
+    "blobBodyReadbackEqual": true,
+    "actualRootReception": "2026-10-13 08:28:08 UTC",
+    "independentVotes": 0,
+    "newFormalTheoremAdoption": false,
+    "scope": "Complete bounded after141 report; source depth OC1--250, microscopic-obstruction sections1--7, reused whole DPB. Initial clipped output not counted as full reading. Volume/root-row/energy consequences remain old-input deductions; sequential-restoration combination remains a candidate requiring its exact coupling-order source check and a positive-part scale estimate."
+  },
+  "currentFrontier": "Original-Q lower tail jointly involving true induced-S correlation, true-D source potential and completed cost, with compatible magnetic budgets, remains unpaid. Fixed-root control does not replace maximum or port-weighted rows.",
+  "githubState": "Native read/write operations and expected-head update succeeded, with whole-body readbacks. No access restriction or stale-state failure was observed in this publication; no cache clear was performed or claimed.",
+  "methods": "Text/JSON/native Git identity operations only; no mathematical program, numerical work, simulation, graph/current enumeration, CAS or formal checker.",
+  "noFutureClaim": "No future peer report, formal candidate adoption, posterior review, publication action or original-target solution is pre-signed."
+}
