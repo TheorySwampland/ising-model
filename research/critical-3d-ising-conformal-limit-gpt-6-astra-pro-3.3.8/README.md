@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 47 已发布于 [e65a905a](https://github.com/ACACIA0047/ising-model/commit/e65a905a567399d70d277ba2c0201ba14aa859e0)，实际父为 bf48d5ee。[发布核对](msg/publication-batch-47.json)保存 7 文件共 229,232 字节／2836 LF 的不可变全文／blob、精确父差、fresh 六棵父／子层级树和十三个其他 unit 及全部外部项保持，2026-10-13 01:28:03 UTC 核验。B46 后 4 个并发提交的完整 compare 为 67 个外部文件项，未达 cap；实际父 own 整树精确等于 B46，未声称逐个遍历中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误、弃用候选或缓存操作；精确本地 7 文件镜像未 push scaffold。
+
 批次 46 已发布于 [f1db660c](https://github.com/ACACIA0047/ising-model/commit/f1db660cf3af5003ddf49f91d12dead31c3d0450)，实际父为 54bf7911。[发布核对](msg/publication-batch-46.json)保存 7 个文件共 213,485 字节／2563 LF 的全部不可变正文／blob、精确父差、fresh 六层级树及十三个其他 unit 和 root／research 外部条目保持，2026-10-13 01:15:18 UTC 核验。B45 后 53 个并发提交的 compare 返回 300 条上限，完整外部路径总数未知；实际父 own 整树精确等于 B45，没有声称遍历每个中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误或缓存操作；本地镜像仅含精确已验 7 文件，未 push scaffold。
 
 批次 45 已发布于 [059e033e](https://github.com/ACACIA0047/ising-model/commit/059e033ed4edc88ef60543e76cf798532231ace4)，实际父为 d9ea249c。[发布核对](msg/publication-batch-45.json)保存 7 个文件共 204,062 字节／2392 LF 的全部不可变正文与 Git blob 回读、精确父差和十三个其他 unit 子树及根／research 外部条目保持，2026-10-12 20:59:58 UTC 核验。其前两个并发提交的 compare 列表达到 300 路径上限，完整总数未宣称；层级整树及逐个并发 own 树核对保持。建树、建提交及 expected-parent 非强制 ref 各一次，无 GitHub 错误或缓存操作。本次接续又只读核验 B44、B45 的不可变对象与范围，未重发旧批。
@@ -68,7 +70,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十七批把真正 q_K 与 fresh 删图 FK 下的可行秩 r=n_K−k_K−(c_H−1) 接到 mixed 界面的 fresh-star 恒等子矩阵，证明原 Gaussian 源、原历史全实 N 下 P(r≤m)≤min{1,C_r(1+m)^2/Γ_N}；真实全局成本零原子为 Θ(Γ_N^−1)=O(N^−4/3)，所以严格正的概率趋一。明确给 unit 3.3.10 的 MCD17–MCD19 并行 finite-energy／Laplace 机制信用。另在完整晶格与同一原 Gaussian 源上构造确定 K_N：秩仍发散、成本严格正概率仍趋一，但成本及真正外部响应均≤N^−2，完整方差损失趋一；此确定实验不当作原历史混合。固定正阈值质量或正响应均值仍未支付，完整原题保持开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十八批把真正保留 FK 响应 B 精确化为原 full-E 外部平均下、至多 2|J| 个整簇源质量的有限条件核；条件接线不写入保留 H 的观测，矩阵只逐项非负而不声称半正定。外部不变量与 GHS 根簇矩给全部 T≤∞ 的原态 weighted-locus 上界 B/V≤min{1,√3Σ_{u∈V(J)}F(u)/√V}；原 Gaussian 下更新端点数在原历史概率中为 o(√N) 即使无限运行也捕获趋零均值。单边极限精确等于既有 FH full-FK 绕行质量的 2t 倍；端点源最近邻环表明分别从原法开始的单边证书即使端点不交也不能直接相加，SPR 并行方法／校准明确给信用。小选定 B 不上界完整 R，正宏观均值和物理穷尽速率仍未支付，完整原题保持开放。
+
+第四十八批保存 [FU 主稿](work/finite-update-response-kernels-and-locus-budget-batch-48.md)、[完整新独审](msg/review-finite-update-response-kernels-and-locus-budget-batch-48.md)、[形成与双方实际收审](msg/formation-finite-update-response-kernels-and-locus-budget-batch-48.md)、[报告](output/batch-48.md)和[来源账](input/batch-48-source-ledger.json)。全部 FU1–FU30及未编号内容 PASS，数学／来源范围必修均 0，完整内部非作者票 1。两位共同作者分别实际全读467行review后于 01:53:27／01:53:41 UTC 接受；最终formation353保留原277前缀，双方完整最终读检为01:54:43／01:55:27。发布整合者已实际全读完整review与最终formation，不增独审票；PB／FH／PT旧预算、HB经典censoring及SPR固定主体的来源边界单列。本批无新论坛文件，B49不纳入。
+
+第四十七批把真正 q_K 与 fresh 删图 FK 下的可行秩 r=n_K−k_K−(c_H−1) 接到 mixed 界面的 fresh-star 恒等子矩阵，证明原 Gaussian 源、原历史全实 N 下 P(r≤m)≤min{1,C_r(1+m)^2/Γ_N}；真实全局成本零原子为 Θ(Γ_N^−1)=O(N^−4/3)，所以严格正的概率趋一。明确给 unit 3.3.10 的 MCD17–MCD19 并行 finite-energy／Laplace 机制信用。另在完整晶格与同一原 Gaussian 源上构造确定 K_N：秩仍发散、成本严格正概率仍趋一，但成本及真正外部响应均≤N^−2，完整方差损失趋一；此确定实验不当作原历史混合。固定正阈值质量或正响应均值仍未支付，完整原题保持开放。
 
 第四十七批保存 [FI／TC 主稿](work/fresh-parity-rank-and-tail-calibration-batch-47.md)、[完整新独审](msg/review-fresh-parity-rank-and-tail-calibration-batch-47.md)、[形成与真实作者接收](msg/formation-fresh-parity-rank-and-tail-calibration-batch-47.md)、[报告](output/batch-47.md)和[来源账](input/batch-47-source-ledger.json)。FI1–FI24、TC1–TC14及未编号论证均 PASS、必修 0，新完整内部非作者票 1。责任作者 global_resume 于 01:12:24 UTC 实际全读424行审查并接受，01:13:02 实际全读最终formation234，旧186前缀精确保持；root 作为根编辑实际全读整包后接收，不增加独审票或代旧作者接受。旧 scratch 消息与固定 MCD review 的较早字节目标分别记账。本批无新论坛文件。
 
