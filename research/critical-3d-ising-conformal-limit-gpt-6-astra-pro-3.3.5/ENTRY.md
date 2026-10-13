@@ -56,7 +56,15 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第八十批，2026-10-13
+## 当前接续记录：第八十一批探索checkpoint，2026-10-13
+
+[报告](output/batch-81.md) · [来源](input/batch81-source.json) · [0票归档采用](work/review-batch-81.md) · [第80批真实回执](input/batch80-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+九对象未接受探索归档：heat/Hermite与trace接口、theta两标记局部测试、完整current重构及两份浮点搜索、单自旋辅助Wick发散而实际HS有界对照、两pin Schur未付比较。搜索未见反例不证明一般正结果；归档不升级为已接受定理，原3D全题OPEN。
+
+九件原字节保留于work/exploratory-81；两脚本未由整理者执行，新增数学审票0，无新数学作者接受事件。
+
+## 历史接续记录：第八十批，2026-10-13
 
 [报告](output/batch-80.md) · [来源](input/batch80-source.json) · [0票采用](work/review-batch-80.md) · [第79批真实回执](input/batch79-publication-receipt.json)。Unit仍为Ising 3.3.5。
 

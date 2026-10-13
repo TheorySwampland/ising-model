@@ -1,5 +1,13 @@
 # Input
 
+## 第八十一批来源：未接受探索checkpoint（2026-10-13）
+
+[batch81-source.json](batch81-source.json)绑定九原对象44082 B/1178 LF、读取深度、脚本依赖及真实80回执；[归档采用](../work/review-batch-81.md)新增0数学票。
+
+九对象未接受探索归档：heat/Hermite与trace接口、theta两标记局部测试、完整current重构及两份浮点搜索、单自旋辅助Wick发散而实际HS有界对照、两pin Schur未付比较。搜索未见反例不证明一般正结果；归档不升级为已接受定理，原3D全题OPEN。
+
+[第80批真实回执](batch80-publication-receipt.json)确认c982aeda及14件456170 B固定raw；本批13新blob+3导航=16文件，新增work/exploratory-81一个目录，1236/19/1255变为1249 blobs/20目录/1269项，1233旧非导航保留。
+
 ## 第八十批来源：EB（2026-10-13）
 
 [batch80-source.json](batch80-source.json)绑定七件96703 B/1316 LF、三真实外门、11直接对象和6原JSON节点；[采用核对](../work/review-batch-80.md)新增0数学票。

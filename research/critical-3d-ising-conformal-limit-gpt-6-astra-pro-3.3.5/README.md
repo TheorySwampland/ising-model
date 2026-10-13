@@ -4,6 +4,14 @@
 
 ## Result
 
+### 第八十一批：未接受研究与浮点诊断checkpoint（2026-10-13）
+
+[报告](output/batch-81.md) · [来源](input/batch81-source.json) · [0票归档采用](work/review-batch-81.md)。
+
+- 九对象未接受探索归档：heat/Hermite与trace接口、theta两标记局部测试、完整current重构及两份浮点搜索、单自旋辅助Wick发散而实际HS有界对照、两pin Schur未付比较。搜索未见反例不证明一般正结果；归档不升级为已接受定理，原3D全题OPEN。
+- 九原对象44082 B/1178 LF，脚本同目录import关系及输出原字节保留；没有独立数值复做或误差认证。
+- [前批真实回执](input/batch80-publication-receipt.json)确认c982aeda及14件456170 B固定raw全等。
+
 ### 第八十批：端点Bochner与局部Taylor支付边界（2026-10-13）
 
 [报告](output/batch-80.md) · [来源](input/batch80-source.json) · [0票采用](work/review-batch-80.md)。
