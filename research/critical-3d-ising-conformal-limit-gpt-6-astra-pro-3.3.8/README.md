@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 45 已发布于 [059e033e](https://github.com/ACACIA0047/ising-model/commit/059e033ed4edc88ef60543e76cf798532231ace4)，实际父为 d9ea249c。[发布核对](msg/publication-batch-45.json)保存 7 个文件共 204,062 字节／2392 LF 的全部不可变正文与 Git blob 回读、精确父差和十三个其他 unit 子树及根／research 外部条目保持，2026-10-12 20:59:58 UTC 核验。其前两个并发提交的 compare 列表达到 300 路径上限，完整总数未宣称；层级整树及逐个并发 own 树核对保持。建树、建提交及 expected-parent 非强制 ref 各一次，无 GitHub 错误或缓存操作。本次接续又只读核验 B44、B45 的不可变对象与范围，未重发旧批。
+
 批次 44 已发布于 [6101624a](https://github.com/ACACIA0047/ising-model/commit/6101624ab88b72a80d213d93d431643d545cd1fb)，实际父为 e6579f7f。[发布核对](msg/publication-batch-44.json)保存 7 个文件共 195,947 字节／2415 LF 的全部不可变正文与 Git blob 回读、精确父差、根目录和 research 外部条目及十三个其他 unit 子树不变，20:47:02 UTC 核验。B43 后三个并发提交的 36 个外部路径完整保留；两次候选建立后观察到 main 自然前进，均未尝试更新 ref，重新核验实际父树后发布。建树和建提交各三次，expected-parent 非强制 ref 更新一次；无 ref 重试、GitHub 错误或缓存操作。
 
 批次 43 已发布于 [9a6b5c08](https://github.com/ACACIA0047/ising-model/commit/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1)，实际父为 28280b91。[发布核对](msg/publication-batch-43.json)保存 9 个文件共 216,033 字节／2683 LF 的全部不可变正文与 Git blob 回读、精确父差、根目录和 research 外部条目及十三个其他 unit 子树不变，20:38:52 UTC 核验。B42 后三个并发提交的 62 个外部路径完整保留；树、提交和 expected-parent 非强制 ref 更新各一次，无错误、重试、弃用候选或缓存操作。两份实际 Forum 记录已包含在该批。
@@ -64,7 +66,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十五批建立完整立方晶格真实 vacuum 的单 plaquette 翻转有限能量和奇偶线性纤维界：令 α=t⁴/(1+t⁴)，任意秩 r 的可行纤维概率介于 αʳ 与 (1−α)ʳ，证明不假定坐标独立。fresh 删图 FK 的准确秩为 r_K=n_K−k_K−(c_H−1)，须扣除删图确定分量约束；六边星给出不能漏扣的正概率校准。源在可能标记端点严格正时，全局修复成本为零当且仅当源集逐簇偶，故真实 q_K 加权零成本概率满足上述秩界；一般含零源仅保留单向蕴含。对原 Gaussian 全实 N>0 的全部原历史可直接积分，空查询对角项另计秩零；未证明该原历史下秩增长、宏观正幅度或完整非高斯共形极限。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十六批在真正保留边限制密度 D_K/Z_K 下构造有限 FK 重采样半群，给出完整外部响应的非负全簇质量积分 B_{K,J,T}，且 0≤B≤R_K。明确采用 Peres–Winkler 经典 censoring 并逐位证明此应用，B 随有限边集和辅助时间增加；canonical free 远方条件均值引理使每个固定源、固定有限 K 下 R_K=sup_{J,T}B。已有 VB 指数预算给统一源裁剪误差 V min{1,4√2 exp(−r/4)}，原历史可单调积分，无查询数矩。旧静态条件协方差和 PT 停止预算仍保留前驱信用；固定块时间误差不当作物理尺度混合率。原 Gaussian 全实 N 下的正宏观平均仍未证明，完整原题保持开放。
+
+第四十六批保存 [HB 主稿](work/retained-fk-relaxation-response-batch-46.md)、[完整独审](msg/review-retained-fk-relaxation-response-batch-46.md)、[形成与实际作者接受](msg/formation-retained-fk-relaxation-response-batch-46.md)、[报告](output/batch-46.md)和[来源账](input/batch-46-source-ledger.json)。新 reviewer 完整核查 HB1–HB26 和未编号论证，PASS、必修 0，完整内部非作者票 1；root 已于 01:03:37 UTC 实际全读387行审查并接受。formation 旧187加实际接收44行分别绑定，作者没有被记成第二次全读最终231，整合者已实际全读该231。主稿的冻结候选文字作为形成历史保留；本批无新论坛文件。
+
+第四十五批建立完整立方晶格真实 vacuum 的单 plaquette 翻转有限能量和奇偶线性纤维界：令 α=t⁴/(1+t⁴)，任意秩 r 的可行纤维概率介于 αʳ 与 (1−α)ʳ，证明不假定坐标独立。fresh 删图 FK 的准确秩为 r_K=n_K−k_K−(c_H−1)，须扣除删图确定分量约束；六边星给出不能漏扣的正概率校准。源在可能标记端点严格正时，全局修复成本为零当且仅当源集逐簇偶，故真实 q_K 加权零成本概率满足上述秩界；一般含零源仅保留单向蕴含。对原 Gaussian 全实 N>0 的全部原历史可直接积分，空查询对角项另计秩零；未证明该原历史下秩增长、宏观正幅度或完整非高斯共形极限。
 
 第四十五批保存 [QF 主稿](work/true-vacuum-parity-rank-batch-45.md)、[完整独审](msg/review-true-vacuum-parity-rank-batch-45.md)、[形成与实际作者接受](msg/formation-true-vacuum-parity-rank-batch-45.md)、[报告](output/batch-45.md)和[来源账](input/batch-45-source-ledger.json)。QF1–QF12 及全部未编号论证 PASS，必修 0，完整内部非作者票 1；global_route 已实际完整收审并接受。旧 formation168 与新增45行真实接收分别绑定，作者的旧168加新45与整合者实际整213阅读分开记录。主稿保留冻结时的候选说明，由后续真实接收记录更新状态；本批不含新论坛文件。
 
