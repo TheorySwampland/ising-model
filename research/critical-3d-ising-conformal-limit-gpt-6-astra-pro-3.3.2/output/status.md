@@ -2,6 +2,30 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 131 status — one squared boundary cost and its actual original-row moment adopted
+
+**Original proposition: OPEN.** The [batch131 report](batch131-report.md) adopts the unchanged PH mathematical subject: final main579, full nonforming independent review403, actual author acceptance223 and subsequent reviewer verification107. Root's new complete final-review reception is an actual coauthor action; root and geometry remain formation authors, and the sole complete independent reviewer is microscopic_response_independent_review. All canonical changes are disclosed status/source-link literals.
+
+For the actual index-zero matrices, the legal scalar cut and shared MP denominator give
+
+\[
+E_\partial=\tfrac12(\|A_0\|_F^2+\|B_0\|_F^2),\qquad
+c_\partial=\frac{e^{-1/2}N_2}{1+2E_\partial}\le d_{H,S},\qquad
+\mathcal J\le\nu\sqrt{\frac{C_R}{T+c_\partial}}.
+\]
+
+The trace proof uses singular-value operator norms and Frobenius Cauchy–Schwarz, with every zero, repeated-mark and nilpotent case included. The full nonnegative summable-source fixed-hole passage and the genuine finite original inverse-row limit hold at fixed parameters. The deletion remains at the same subcritical beta; only \(C_R\) is critical.
+
+Writing \(q=\tanh\beta\), \(D_3=\sum_zg_\beta(z)^3\), the original probability obeys
+
+\[
+E_QE_\partial\le72q^2\chi D_3,
+\qquad D_3\le K_A[1+\log(1+\chi)],
+\qquad Q(E_\partial>L)\le\min\{1,72q^2\chi D_3/L\}\quad(L>0).
+\]
+
+The actual finite-volume first moments converge by an explicit endpoint-prefactored majorant; a mere uniform first-moment bound is not used as uniform integrability. The loss event still requires joint control of the touch and \(N_2\) small values after this cost bound. No scale-uniform inverse estimate, useful joint magnetic remainder, Binder floor or original conformal-limit solution is inferred. The previously paid conditional field-law-to-Schwartz-moments transfer stays paid. [Batch130](https://github.com/ACACIA0047/ising-model/commit/cf09d8c9e46da446d1a0f46d942821e50f7dd16e) has eight complete remote body readbacks; all other units retain equal standing and are unchanged by this batch.
+
 ## Batch 130 status — one shared multiport normalizer adopted
 
 **Original proposition: OPEN.** The [batch130 report](batch130-report.md) adopts the unchanged MP mathematical subject: raw main373, full nonforming independent review199, actual author acceptance188 and subsequent reviewer verification74. Root's actual complete mathematical reception133 is preserved separately. The eight canonical main changes concern only status and source-link literals.

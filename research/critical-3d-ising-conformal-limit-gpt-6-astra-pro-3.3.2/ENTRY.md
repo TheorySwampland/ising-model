@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 131 — squared boundary cost under the original current row
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch131 report](output/batch131-report.md) adopts [PH](work/port-hilbert-schmidt-loop-cost-and-original-row.md). A singular-value and Frobenius estimate controls MP's complete loop normalizer without a positive-semidefinite assumption. One legal scalar reduction gives the actual response lower bound \(d_{H,S}\ge e^{-1/2}N_2/(1+2E_\partial)\), with the true induced hole and one shared denominator.
+
+The original susceptibility probability satisfies \(E_QE_\partial\le72\tanh^2\!\beta\,\chi\sum_zg_\beta(z)^3\). A uniform strictly subcritical pointwise bound yields a \(\chi[1+\log(1+\chi)]\) upper order. The actual finite-volume first-moment limit is proved by a full endpoint-prefactored summable majorant. This pays the boundary-cost upper tail; the joint response-numerator lower tail and inverse-loss bottom integral remain open. [Complete independent review and actual receptions](work/review-port-hilbert-schmidt-loop-cost-and-original-row.md) preserve the same-beta deletion, critical normalizer only, full Gaussian and actual row mass. [Batch130](https://github.com/ACACIA0047/ising-model/commit/cf09d8c9e46da446d1a0f46d942821e50f7dd16e) has complete remote body readback.
+
 ### Current continuation: batch 130 — a shared multiport normalizer and joint response
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch130 report](output/batch130-report.md) adopts [MP](work/multiport-wick-loop-normalizer-and-response.md). Several actual cut edges may enter the same true complement component. Their two-index covariance responses have one common positive partition denominator. Labelled raw Wick domination bounds that denominator by the alternating-loop series; admissible spectral reduction gives a finite score \(c_{\rm loop}\le d_{H,S}\) and the genuine inverse upper certificate \(\mathcal J\le\nu\sqrt{C_R/(T+c_{\rm loop})}\).
