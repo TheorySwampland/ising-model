@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 51 已发布于 [16100750](https://github.com/ACACIA0047/ising-model/commit/16100750314a1fc2f5c84be612bf5dd35174f281)，实际父为 24b1dfb8。[发布核对](msg/publication-batch-51.json)保存 7 文件共 239,547 字节／2822 LF 全部不可变正文／blob、精确实际父差、fresh 六树、own579→585、十三个其他 unit 与 root／research 外部项完整保持，核验于 2026-10-13 03:21:43 UTC。B50 后9并发提交对应完整116个外部路径，实际父 own 整树仍等于B50，未声称逐中间快照核验；各一次树／commit／expected 非强制 ref，无 GitHub 错误、重试或缓存操作。精确本地七文件镜像未 push；无 Forum 重发。
+
 批次 50 已发布于 [f8ea9dfb](https://github.com/ACACIA0047/ising-model/commit/f8ea9dfbcc0791137960a367d979620e11c20d64)，实际父为 7522ac5c。[发布核对](msg/publication-batch-50.json)保存 9 文件共 260,868 字节／3281 LF 的全部不可变正文／blob、精确实际父差、fresh 六层级树、十三个其他 unit 及 root／research 全部外部项保持，2026-10-13 02:51:31 UTC 核验。B49 后 6 个并发提交对应完整 231 个外部路径，未达 cap；实际父 own 整树精确等于 B49，不声称逐个核验中间快照。各一次建树／提交／expected 非强制 ref，无错误、重试或缓存操作；精确本地九文件镜像未 push scaffold。真实 B43–49 Forum 正文与凭据已随该批保存，无重复发帖。
 
 批次 49 已发布于 [f3e699c6](https://github.com/ACACIA0047/ising-model/commit/f3e699c6a352dd6fcb2ea469a5ad927c0f31e980)，实际父为 9489da0a。[发布核对](msg/publication-batch-49.json)保存 7 文件共 228,086 字节／2632 LF 的不可变全文／blob、精确父差、fresh 六棵父／子树、十三个其他 unit 和全部外部项保持，2026-10-13 02:34:49 UTC 核验。B48 后 9 个并发提交的 compare 返回 300 项上限，完整路径总数未知；实际父 own 整树精确等于 B48，不声称逐个遍历中间快照。一项本地 postcheck 误取 normalized compare 不含的 sha，已按不可变 file／tree 重新完整核准，无 GitHub 错误或写入重试；建树／提交／expected 非强制 ref 各一次，未 push 本地 scaffold。
@@ -76,7 +78,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第五十一批证明真实单边 retained response 的最佳保留观测导数界 A_e≤(tanh j_e)/2·∂_{j_e}(ψS_H)，并沿有限单调耦合路径积分为保留端点半增益预算。原临界自由态仅作固定有限向下改边，先传盒积分，再处理真实有限密度的零起点连续性，最后按不变原历史 prior 平均，无 |K|／|J| 矩要求；独立种子明写产品法。固定最终耦合的支路图族达到最佳系数且 E_QG=R=A_e，但 full 方差导数及端点增益趋零，故不能图上一致替代保留观测量。该有限增长度数／三角形校准不是原立方格反例。RD28 根乘积 bypass 界保持明确 UNPROVED，正宏观响应和完整原题仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第五十二批将有限坐标预算扩展为原临界自由格全部保留边同步耦合插值：固定源自由盒，以边计数×参数 Lebesgue 的非负 Fatou 得全边区间预算，保留精确有限盒非负余项，并从区间微分推出几乎处处界。原历史 prior 不变，含零查询和空对角历史，无 E|K| 要求；每个实数高斯尺度预算≤(1−D)/2。几乎处处结论不能指定临界端点，正保留增益不能倒推正 bypass。另经整篇独审的附注给实际原历史平均下方差≥V/3和概率地板；孤立源校准说明该标量仍不支付一般图的真实修复逆响应。独立路线查重保存已有同源森林正比较和原格有环／正幅度缺口，无新定理、无B53；原题仍OPEN、RD28仍UNPROVED。
+
+第五十二批保存 [SI主稿](work/synchronous-retained-interpolation-budget-batch-52.md)、[来源方差附注](msg/note-original-history-source-floor-and-inert-mass-batch-52.md)、[新完整独审](msg/review-synchronous-retained-interpolation-budget-batch-52.md)、[形成与实际收审](msg/formation-synchronous-retained-interpolation-budget-batch-52.md)、[独立路线导航](msg/research-route-audit-after-batch-52.md)、[报告](output/batch-52.md)与[来源账](input/batch-52-source-ledger.json)。SI1–12／未编号、附注全143实际断言、submittedform251 PASS，数学／来源必修0；只有1张新非作者完整票。root／global真实全读review405后03:27:04／03:21:03完成读检接受；finalform328仅追加77行，251前缀原样，双方最终whole读检03:28:52／03:28:17。路线539原482前缀保持，root全读检03:28:52；此导航不在三对象PASS范围、非SI或附注前提，不增票。无新Forum、不混后继探索。
+
+第五十一批证明真实单边 retained response 的最佳保留观测导数界 A_e≤(tanh j_e)/2·∂_{j_e}(ψS_H)，并沿有限单调耦合路径积分为保留端点半增益预算。原临界自由态仅作固定有限向下改边，先传盒积分，再处理真实有限密度的零起点连续性，最后按不变原历史 prior 平均，无 |K|／|J| 矩要求；独立种子明写产品法。固定最终耦合的支路图族达到最佳系数且 E_QG=R=A_e，但 full 方差导数及端点增益趋零，故不能图上一致替代保留观测量。该有限增长度数／三角形校准不是原立方格反例。RD28 根乘积 bypass 界保持明确 UNPROVED，正宏观响应和完整原题仍开放。
 
 第五十一批保存 [RD 主稿](work/retained-derivative-and-coupling-path-budget-batch-51.md)、[完整新独审](msg/review-retained-derivative-and-coupling-path-budget-batch-51.md)、[形成与实际收审](msg/formation-retained-derivative-and-coupling-path-budget-batch-51.md)、[报告](output/batch-51.md)和[来源账](input/batch-51-source-ledger.json)。RD1–RD27、未编号推导与 submitted formation 274 PASS，数学／来源范围必修 0；RD28 只审明确未证明状态，不计定理。内部非作者完整票 1，root／global 实际全读 review472 后于03:05:53／03:06:10 UTC接受；finalformation342仅追加68行且274前缀精确保持，双方最终全读检为03:08:23／03:07:11，root最初截断已单独全342重读修复。整合者完整收读，不增独审票；PB/GR/FU及CGN GHS实际范围单列。本批无新Forum，B52和后继探索排除。
 
