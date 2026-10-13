@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P83 report](output/continuation-p83-actual-source-capture-and-observed-response-2026-10-13.md), [P83 route record](work/p83-actual-source-capture-and-observed-response.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P82](output/continuation-p82-full-space-actual-allocation-and-density-budgets-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P84 report](output/continuation-p84-permutation-rewiring-and-observed-marginal-boundary-2026-10-13.md), [P84 route record](work/p84-permutation-rewiring-and-observed-marginal-boundary.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P83](output/continuation-p83-actual-source-capture-and-observed-response-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P84: finite permutation rewiring and observed marginals
+
+[PRC](work/permutation-rewiring-cost.md) proves an exponential full-spin affinity cost and linear two-sided entropy cost for deterministic finite permutations, with no new critical estimate assumed. A finite cube quarterturn has area-order full-law separation while both complete interior and exterior unconditional marginals are unchanged.
+
+This excludes one microscopic comparison criterion without giving a field-observation obstruction or Ward/SCT cancellation. Actual observed signed response, pure-power full limit, non-Gaussianity and remaining O1-O5 obligations stay OPEN. Frozen author/review/actual-acceptance histories and the actual P83 publication receipt appear in the [P84 formation record](output/continuation-p84-permutation-rewiring-and-observed-marginal-boundary-2026-10-13.json).
 
 ## P83: actual source capture and observed response
 
