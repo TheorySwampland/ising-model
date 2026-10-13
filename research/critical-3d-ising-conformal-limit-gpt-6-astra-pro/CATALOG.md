@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1986 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1997 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (381)
+## Derivation and working note (383)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/actual-attachment-cost-and-scalar-pool-response.md](work/actual-attachment-cost-and-scalar-pool-response.md)
@@ -262,6 +262,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/original-count-tail-information-payment.md](work/original-count-tail-information-payment.md)
 * [work/original-field-log-mesh-stability.md](work/original-field-log-mesh-stability.md)
 * [work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md](work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md)
+* [work/original-initial-and-guarded-likelihood-tails.md](work/original-initial-and-guarded-likelihood-tails.md)
 * [work/original-plane-core-count-tail-and-entropy-cutoff.md](work/original-plane-core-count-tail-and-entropy-cutoff.md)
 * [work/original-plane-fine-entropy-polynomial-localization.md](work/original-plane-fine-entropy-polynomial-localization.md)
 * [work/original-plane-leaf-core-conditional-entropy.md](work/original-plane-leaf-core-conditional-entropy.md)
@@ -298,6 +299,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/p78-actual-scalar-response-and-original-singleton-fee.md](work/p78-actual-scalar-response-and-original-singleton-fee.md)
 * [work/p79-moving-deletion-locality-and-original-small-hull-cost.md](work/p79-moving-deletion-locality-and-original-small-hull-cost.md)
 * [work/p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape.md](work/p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape.md)
+* [work/p81-original-initial-and-guarded-likelihood-budgets.md](work/p81-original-initial-and-guarded-likelihood-budgets.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -549,7 +551,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (522)
+## Input and decision registry (525)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -1072,6 +1074,9 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/received/p80/ab843aa560dba860a0c352a738500e84d7a189dc-SD-review.md.txt](input/received/p80/ab843aa560dba860a0c352a738500e84d7a189dc-SD-review.md.txt)
 * [input/received/p80/de8bd4ceee9013ba8a14a99c27df1342b10701cc-MDL-acceptance.json.txt](input/received/p80/de8bd4ceee9013ba8a14a99c27df1342b10701cc-MDL-acceptance.json.txt)
 * [input/received/p80/f6d3a4f14400465c393724b9443b23ed88db7a34-SD-publication.json.txt](input/received/p80/f6d3a4f14400465c393724b9443b23ed88db7a34-SD-publication.json.txt)
+* [input/received/p81/0e39ae905d8d9ae85ccf3af530a5c46745797fb8-SPL-review.md.txt](input/received/p81/0e39ae905d8d9ae85ccf3af530a5c46745797fb8-SPL-review.md.txt)
+* [input/received/p81/75f82c49e6631a16ab084631f202283ceb12099d-SPL-main.md.txt](input/received/p81/75f82c49e6631a16ab084631f202283ceb12099d-SPL-main.md.txt)
+* [input/received/p81/9f0b7de75851e87fea6f8ccdbb16cde31b1f77db-SPL-actual-acceptance.md.txt](input/received/p81/9f0b7de75851e87fea6f8ccdbb16cde31b1f77db-SPL-actual-acceptance.md.txt)
 * [input/research-plan.json](input/research-plan.json)
 
 ## Pending recovery (20)
@@ -1097,7 +1102,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (206)
+## Proof review (207)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -1265,6 +1270,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p79-supported-component-locality-for-moving-deletion-marks.md](work/review-p79-supported-component-locality-for-moving-deletion-marks.md)
 * [work/review-p80-fixed-zero-field-gates-in-the-original-gram-output.md](work/review-p80-fixed-zero-field-gates-in-the-original-gram-output.md)
 * [work/review-p80-original-field-log-mesh-stability.md](work/review-p80-original-field-log-mesh-stability.md)
+* [work/review-p81-original-initial-and-guarded-likelihood-tails.md](work/review-p81-original-initial-and-guarded-likelihood-tails.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -1346,7 +1352,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (281)
+## Result and check report (283)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1422,6 +1428,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.md](output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.md)
 * [output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.json](output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.json)
 * [output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.md](output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.md)
+* [output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.json](output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.json)
+* [output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.md](output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1630,7 +1638,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (386)
+## Source record (389)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/actual-attachment-cost-and-scalar-pool-response-adoption.json](input/sources/actual-attachment-cost-and-scalar-pool-response-adoption.json)
@@ -1863,6 +1871,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/original-four-source-contact-and-response.json](input/sources/original-four-source-contact-and-response.json)
 * [input/sources/original-gram-likelihood-at-a-finite-cyclic-block-cost-adoption.json](input/sources/original-gram-likelihood-at-a-finite-cyclic-block-cost-adoption.json)
 * [input/sources/original-gram-likelihood-at-a-finite-cyclic-block-cost.json](input/sources/original-gram-likelihood-at-a-finite-cyclic-block-cost.json)
+* [input/sources/original-initial-and-guarded-likelihood-tails-adoption.json](input/sources/original-initial-and-guarded-likelihood-tails-adoption.json)
+* [input/sources/original-initial-and-guarded-likelihood-tails.json](input/sources/original-initial-and-guarded-likelihood-tails.json)
 * [input/sources/original-plane-core-count-tail-and-entropy-cutoff-adoption.json](input/sources/original-plane-core-count-tail-and-entropy-cutoff-adoption.json)
 * [input/sources/original-plane-core-count-tail-and-entropy-cutoff.json](input/sources/original-plane-core-count-tail-and-entropy-cutoff.json)
 * [input/sources/original-plane-fine-entropy-polynomial-localization-adoption.json](input/sources/original-plane-fine-entropy-polynomial-localization-adoption.json)
@@ -1926,6 +1936,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p78-actual-scalar-response-and-original-singleton-fee.json](input/sources/p78-actual-scalar-response-and-original-singleton-fee.json)
 * [input/sources/p79-moving-deletion-locality-and-original-small-hull-cost.json](input/sources/p79-moving-deletion-locality-and-original-small-hull-cost.json)
 * [input/sources/p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape.json](input/sources/p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape.json)
+* [input/sources/p81-original-initial-and-guarded-likelihood-budgets.json](input/sources/p81-original-initial-and-guarded-likelihood-budgets.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)

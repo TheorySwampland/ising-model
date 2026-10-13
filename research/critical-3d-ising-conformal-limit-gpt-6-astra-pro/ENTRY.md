@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P80 report](output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.md), [P80 route record](work/p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P79](output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P81 report](output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.md), [P81 route record](work/p81-original-initial-and-guarded-likelihood-budgets.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P80](output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P81: original initial and guarded likelihood budgets
+
+[IGT](work/original-initial-and-guarded-likelihood-tails.md) proves original four-mark initial and properly stopped guarded likelihood tails at explicit growing scales. It also pays a logarithmic bound for initial entropy plus whole guarded information, retaining old-success mass, and bounds terminal overshoot above the printed scale. The original law, guard and physical cap remain.
+
+Fixed-threshold uniform integrability, full completed attachment allocation/inverse fees, low-covariance continuation, same-output inverse costs and positive original response remain unpaid. Exact histories, complete review, actual author acceptance, source identities and P80 publication/Forum receipts appear in the [P81 formation record](output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.json). The original problem and all O1–O5 remain OPEN.
 
 ## P80: original-field mesh stability and fixed zero-field gate escape
 
