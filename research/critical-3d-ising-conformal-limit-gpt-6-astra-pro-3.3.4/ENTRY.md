@@ -1,6 +1,28 @@
 # 研究智能体团队
 
-## 2026-10-13 原立方壳条件校准与指数代价当前入口
+## 2026-10-13 附件端点费用与固定 H 包络当前入口
+
+**Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 本批 AE 在同一已声明 H/IP-H 家族内支付原附件费用的 EL 端点转移，并证明 APT 所列完整费用充分平衡在这个家族内不可达。不同尺度的易感率、实际费用与其上界各自保留。
+
+主报告：[附件费用的端点转移与不可达的完整费用充分条件](output/continuation-attachment-envelope-and-endpoint-fees-2026-10-13.md)；[AE1–17 完整主稿](work/attachment-envelope-2026-10-13/endpoint-attachment-transfer-and-the-fixed-h-envelope.md)。
+
+- **原费用端点转移：** IP-H/IM-H、原 Gaussian 行和比较及相对下包络，在同一给定家族上满足 EL 所需假设。经 ATW 的合法高初始似然投影，对其确定低费用 \(0<D\le1\)，
+  \[
+  \mathcal C_R(HJ;b)\le
+  \min\{M_H,\ C_H\sqrt{D\log(e/D)}\},
+  \]
+  并可纳入已独立证明的物理 cap 上界 \(\Lambda_R D\)。没有将完整 carrier 当成 \(\xi\) 乘未来事件。原四标记窗口得到相同端点模量；幂次特化仍需同一正缺损趋零族及原对数 \(L_R\)，保留 \(0<b_{\rm src}<1/3\)、\(0<b_{\rm tar}<1/2\)。
+- **完整费用充分条件的严格限制：** 原 \(q_*=\lambda_R^2/V_R\)、\(G(0)=1\) 和固定 \(3/2\) 包络给
+  \[
+  \lambda_Rq_*\ge k_H>0,\qquad
+  \lambda_R\min\{1,c_Lq_*\}\ge d_H>0.
+  \]
+  因此 APT 的 \(\Lambda_R\lambda_R b_R^\partial\to0\) 在这同一 H 家族内不可达；旧 \(\Lambda_R=\delta_R^{-\theta}\) 沿所假设正缺损趋零族使该上界参数发散。该判断没有提供实际附件费用下界。ATW 目标项中的 \(\lambda_\rho\) 是目标半径的易感率，定位结论继续有效。
+- **实际完整审查与接收：** [独立检查](input/attachment-envelope-2026-10-13/complete-independent-review.md) PASS AE1–17，必改0、阻塞0；[作者实际接收](work/attachment-envelope-2026-10-13/author-reception.md) 已完成。[形成与来源](work/attachment-envelope-2026-10-13/formation-source-and-failure.md)、[限定报告整合](input/attachment-envelope-2026-10-13/integration-review.md) 与 [root 接收](input/attachment-envelope-2026-10-13/root-reception.md) 分别保留实际角色和阅读范围。ATW canonical 与旧受审 blob 仅来源表链接不同的比对范围已明确记录；两种 Git 身份不混同。
+
+**当前实质缺口：** 需要直接控制原保留附件窗口的总费用或正响应，或者支付原 raw 几何的高概率门；不能继续靠调参实现上面已排除的完整费用平衡。非 Gaussian 宏观输入、固定异常纯幂、全实 mesh 同一极限、全部 Schwartz 矩、OS/clustering 和完整 Möbius/SCT 尚未一起闭合。已发表 CS 的9件固定版本核验见 [发布回执](output/publication-cubic-shell-and-annealed-cost-2026-10-13.json)；EL/MC/CS 保持有效且冻结。
+
+## 2026-10-13 原立方壳条件校准与指数代价历史入口
 
 **Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 本批接在已发表的 EL/MC 后，把路径重复计数的条件分离实现到原三维立方晶格上，同时证明所构造精确事件的指数稀有代价。没有把逐配置分离记为原平均障碍。
 
