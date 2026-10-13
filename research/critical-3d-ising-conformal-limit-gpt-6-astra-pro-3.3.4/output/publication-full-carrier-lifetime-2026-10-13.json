@@ -1,0 +1,78 @@
+{
+  "unit": "Ising 3.3.4",
+  "research_commit": "fa0a6d935f02e294a7a5a57d7d304ff6a79dea14",
+  "parent": "32e569891841758e5f6d3daecbde9c505756235a",
+  "root_tree": "ac469edb4eb0404a9095ce43a1ee6ad604b14bec",
+  "branch": "main",
+  "nonforce_expected_parent_update_success": true,
+  "readback_recorded_utc": "2026-10-13T04:37:59.591124+00:00",
+  "status": "LDC author candidate; zero new independent reviews; original target OPEN",
+  "readback_scope": "All five complete bodies returned at the immutable research commit. Main read in ranges 1-108 and 109-240 (209 LF total); other four bodies complete. Each returned whole-file Git blob identity was compared with the locally computed identity. This is content custody, not independent mathematical review.",
+  "file_count": 5,
+  "total_payload_bytes": 35702,
+  "files": [
+    {
+      "path": "CANDIDATE.md",
+      "bytes": 515,
+      "LF": 3,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "be96452127a51f1c67acc7579634ebbee3a442351a0e80376683c0cb6fabbb47",
+      "git_blob": "b256f872e9a86173794ace525108738803567ccc"
+    },
+    {
+      "path": "input/full-carrier-lifetime-afc-attribution-2026-10-13.md",
+      "bytes": 4053,
+      "LF": 25,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "56a64a0c060570d7d23d487916a3f69d582c98402bb13e002434202b7c016526",
+      "git_blob": "3028a724a030f7a7866ebd4d3164764d7a4b4872"
+    },
+    {
+      "path": "input/full-carrier-lifetime-source-2026-10-13.md",
+      "bytes": 8904,
+      "LF": 46,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "83517322d058d3afb6ce3019be2c408ab2e2d9c63c87cdb0c501494eab838119",
+      "git_blob": "7e874bbbe75944a9a1dbcd176984b322001260df"
+    },
+    {
+      "path": "output/continuation-full-carrier-lifetime-2026-10-13.md",
+      "bytes": 4650,
+      "LF": 54,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "54ebd09c60afe70e899c7e76ca50f9c7886e070c1b4e4b721e56e7737fc9e72f",
+      "git_blob": "457f92271e7b57d40ef8b959e37414ea29bf9070"
+    },
+    {
+      "path": "work/full-carrier-lifetime-2026-10-13.md",
+      "bytes": 17580,
+      "LF": 209,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "cfcc39b8dbe9549ac7cefcd0441e6dbec2796cf1229bd1c33818e512bf17e64c",
+      "git_blob": "5349bac625609e9fcf0337ddf2f8133ced02c1ca"
+    }
+  ],
+  "preservation": "The complete compact parent-to-candidate comparison listed exactly these five paths as added, with zero deletions and no modifications. ENTRY, old proofs, peer units and shared files were not changed. No whole historical leaf inventory was re-read or re-hashed in this batch.",
+  "failed_attempt": [
+    {
+      "parent": "790b6c51228d58ef9d1abff30ed1e57a6a2981d3",
+      "unpublished_candidate": "0f6a39786a3c9e241e047014f7e12ecf6e44ade5",
+      "error": "GraphQL UNKNOWN at 2026-10-13T04:34:15Z; DCBA:342603:5A8D2F:12B3F45:6ACDB4C6",
+      "fresh_head_after_error": "83d72523f030282aef0a28b5f305d9c0c2c0bcaf"
+    },
+    {
+      "parent": "83d72523f030282aef0a28b5f305d9c0c2c0bcaf",
+      "unpublished_candidate": "ecbc3d30f0a8794c7fab049ff9e2ab82529a39ae",
+      "error": "GraphQL UNKNOWN at 2026-10-13T04:35:13Z; 4F22:2A9E97:5C6DA7:130B76B:6ACDB500",
+      "fresh_head_after_error": "32e569891841758e5f6d3daecbde9c505756235a"
+    }
+  ],
+  "recovery": "After each error the actual branch head and commit were read before retry. Identical five blobs were overlaid on the new root, and the new parent-to-candidate comparison was checked before the nonforce expected-parent update. Concurrent main advancement was observed; no stronger diagnosis of the service error is asserted. A GitHub tool discovery for cache returned no action, so no cache clearing is claimed.",
+  "attribution": "AFC published the shared full-space density-clock and Holder mechanisms first. Mandatory companion attribution is included. LDC retains the same-H rate, completed-density endpoint-tail and GPC-intersection refinements at author-check level.",
+  "scope": "This receipt attests the research commit and completed readbacks above, not any later commit carrying this receipt. No mathematical program, Git CLI or received helper was run."
+}
