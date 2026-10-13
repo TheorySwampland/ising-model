@@ -2,6 +2,10 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## FLR 接续：原核集体融合与原响应下证书
+
+FLR 原248 LF/25式主稿、103 LF整篇非作者审查及04:37:11 UTC实际原作者接受完成：一票所述范围PASS，0候选修改。原核连接融合响应支配初始平方和范数；保留实际ordinary padding、真实RPF选择和原jX，给J>=p³ E[jXQ]。有限原coins校准否定一般初始l1超可加；正加权Q、正J及原非Gaussian共形全极限仍OPEN。 [研究报告](continuation-collective-root-fusion-original-kernel-2026-10-13.md)；[完整证明与来源审查包](../input/collective-root-fusion-original-kernel/README.md)。
+
 ## ULB 接续：无固定截断的原边界负载定位
 
 ULB 原190 LF主稿、193 LF完整非作者审查及03:52:30 UTC实际作者接受已闭合：一票 scoped PASS、0数学修改。对完整根记录可测0<=j<=xi，原负载低于o(sqrt(R)/(1+log R))的spread/coalescence得分在所有实半径上消失；同阶pre-exterior边数预算亦消失。证明保留原jX、两prior和SPL对数平方费用。正高负载得分、正原J及原共形全极限仍OPEN。 [研究报告](continuation-uncapped-original-boundary-load-2026-10-13.md)；[完整证明与来源审查包](../input/original-uncapped-boundary-load/README.md)。
