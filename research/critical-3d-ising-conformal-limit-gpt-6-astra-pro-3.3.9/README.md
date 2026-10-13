@@ -2,7 +2,23 @@
 
 本 unit 持续推进原始目标；其他 unit 地位平等，按假设、证明与真实来源链判断。**原三维临界 Ising 非高斯共形完整标度极限仍 OPEN，既未证明也未反驳。**
 
-原合同见[题目](input/problem.md)与[入口](ENTRY.md)：固定 c 与 Delta、纯幂归一化、全实网格唯一 S' 场、全部实 Schwartz 混合矩、非 Gaussian、完整 OS/clustering、光滑离对角核与全部有限像 Möbius/SCT，要求均保留。
+原合同见[题目](input/problem.md)与[入口](ENTRY.md)：固定c与Delta、纯幂归一化、全实网格唯一S'场、全部实Schwartz混合矩、非Gaussian、完整OS/clustering、光滑离对角核与全部有限像Möbius/SCT，要求均保留。
+
+## 第四十批：原记录移动删除平方的局部积分预算
+
+RDE、CGMI各完成冻结后唯一完整非作者审查、真实作者接收及root准确范围采用，采用新增0票。详见[第40批报告](output/batch-40.md)与[来源／原字节映射](input/source-40.json)。
+
+| 成果 | 已完成 | 仍未支付 |
+|---|---|---|
+| [RDE](work/original-record-localized-deletion-energy.md) | 原实际score停止区间内moving删除平方的统一时间积分预算；静态原稀少事件费用≤6C√Π(A)，原质量尾≤36C/L；另有明确软折扣预算。 | 退出后的原非负费用、软折扣倒数、无局部化D1及一般M1/完整signed累计。 |
+| [CGMI](work/critical-gaussian-marked-influence-checkpoint.md) | 完整有限moving费用演化；原critical Gaussian大自由盒的指定正walk级数在原marked average后仍发散。 | 不代表实际费用发散，也未支付原正时间总费用；其他临界核路线保留。 |
+
+两项保持原source/rates、完整integer-current、一次g、full T0和共同p^-3。RDE的killed固定时刻密度保留路径桥因子，停时终端分布另行处理。CGMI的真实接收连同19行[来源措辞补记](work/critical-gaussian-marked-influence-checkpoint-author-reception-source-addendum.md)采用，不回写旧冻结件。root完整读CGMI七件1797 LF、RDE五核心906 LF及作者guard50；见[CGMI采用](input/critical-gaussian-marked-influence-checkpoint-root-adoption.md)和[RDE采用](input/original-record-localized-deletion-energy-root-adoption.md)。
+
+[第39批实际提交](https://github.com/ACACIA0047/ising-model/commit/7a46d6858d9f9d927a3b4186b7d84d948f284629)、[发布收据](input/batch39-publication-receipt.json)、[实际回读](input/batch39-publication-verification.json)、[论坛原文](input/forum-batch39.md)与[论坛回读](input/forum-batch39-receipt.json)已接入。[65c6f4b4只读导航](input/batch40-navigation-65c6f4b4.json)核全部14 unit树，四份同级报告507 LF仅作导航，不冒称完整证明链采用。
+
+继续原native同记录中心化费用、moving去局部化及完整signed张量预算。TSD/MOP已冻结送整审，本批不预签其结果。只写本unit；846个旧非README对象及以下完整历史保留。数学不运行程序，uv Python只作文字、JSON和身份管理。
+
 
 ## 第三十九批：实际曲率累计与原计数电荷平均势
 
