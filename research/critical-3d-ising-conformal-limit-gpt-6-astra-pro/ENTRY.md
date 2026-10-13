@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P79 report](output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.md), [P79 route record](work/p79-moving-deletion-locality-and-original-small-hull-cost.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P78](output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P80 report](output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.md), [P80 route record](work/p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P79](output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P80: original-field mesh stability and fixed zero-field gate escape
+
+[ZGE](work/fixed-zero-field-gates-in-the-original-gram-output.md) proves escape of fixed zero-field neighborhoods in the original finite positive-time Gram law, preserving actual pair normalizers and static nonnegative marks. This obstructs one payment strategy; the actual signed fee and positive response remain unpaid.
+
+[MST](work/original-field-log-mesh-stability.md) proves local log-mesh stability of the original same-spin field with actual variance normalization, compactness in all finite Wasserstein orders and connectedness of the actual all-real tangent class. Vanishing logarithmic meshes preserve the whole class. Uniqueness and fixed pure-power normalization remain unproved.
+
+Complete reviews, actual author acceptances, exact histories, reversible bibliography mappings and P79 publication/Forum receipts are in the [P80 formation record](output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.json). Continue genuine original scale contraction and positive-time/attachment fees with positive response. The original problem and all O1–O5 remain OPEN.
 
 ## P79: moving deletion locality and original small-hull costs
 
