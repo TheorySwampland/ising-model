@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第七十二批：悬叶消去与附着树三阶闭包（2026-10-13）
+
+[报告](output/batch-72.md) · [采用核对](work/review-batch-72.md) · [来源](input/batch72-source.json)。原完整3D目标OPEN。
+
+- [PLC七件](work/pendant-leaf-original-cubic-closure.md)获新完整非作者票1，实际写作共同作者接收，发表采用新增0票。
+- 原三阶缺陷的精确悬叶有效率消去及新根raw行；任意核心块修正逐项非负且PSD，核心对全部未适配率的entrywise符号在有限单点附着树下闭合，最终原完整源qF≤w给每个Fₖ>0保留及裸三阶≤6。
+- 精确有效率为沿附树唯一路径的tanh²积；辅助率无需适配，只在完整最终图使用原qF≤w，允许qₖ=0。
+- 任意有环核心的符号假设未证明；多点拼接、正时间协方差次序、原Gram退出/moving Hessian/非线性预算和原三维全题仍OPEN。
+- [前批实际回执](input/batch71-publication-receipt.json)确认866db00b与14件434433 B固定raw全等。
+
 ### 第七十一批：不平衡两枢纽图的根转移与完整三槽六界（2026-10-13）
 
 [报告](output/batch-71.md) · [0票采用](work/review-batch-71.md) · [来源](input/batch71-source.json)。原完整3D目标OPEN。

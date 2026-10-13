@@ -1,5 +1,13 @@
 # Input
 
+## 第七十二批来源：PLC（2026-10-13）
+
+[batch72-source.json](batch72-source.json)绑定原七件、三真实外门/root读取原JSON、19直接对象/15必要原节点及CDF/RSC2门所需原字段；[采用核对](../work/review-batch-72.md)新增0数学票。
+
+原三阶缺陷的精确悬叶有效率消去及新根raw行；任意核心块修正逐项非负且PSD，核心对全部未适配率的entrywise符号在有限单点附着树下闭合，最终原完整源qF≤w给每个Fₖ>0保留及裸三阶≤6。 任意有环核心的符号假设未证明；多点拼接、正时间协方差次序、原Gram退出/moving Hessian/非线性预算和原三维全题仍OPEN。
+
+[前批实际回执](batch71-publication-receipt.json)确认866db00b与14件434433 B固定raw。第72批11新+3导航=14，1137/19/1156变为1148 blobs/19目录/1167项；1134旧非导航及其他unit/根共享项保留。
+
 ## 第七十一批来源：UTH（2026-10-13）
 
 [batch71-source.json](batch71-source.json)绑定真实七件83247 B/1676 LF、作者外门163LF、审者外门168LF和形成门；[采用核对](../work/review-batch-71.md)新增数学票0。

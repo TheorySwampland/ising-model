@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十一批，2026-10-13
+## 当前接续记录：第七十二批，2026-10-13
+
+[报告](output/batch-72.md) · [采用核对](work/review-batch-72.md) · [来源](input/batch72-source.json) · [第71批实际回执](input/batch71-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
+
+[PLC](work/pendant-leaf-original-cubic-closure.md)：原三阶缺陷的精确悬叶有效率消去及新根raw行；任意核心块修正逐项非负且PSD，核心对全部未适配率的entrywise符号在有限单点附着树下闭合，最终原完整源qF≤w给每个Fₖ>0保留及裸三阶≤6。
+
+修正和必须保留原q_c，c=v rank-one项不为0；新根行的t³ raw乘积确保闭包覆盖全部根。任意有环核心的符号假设未证明；多点拼接、正时间协方差次序、原Gram退出/moving Hessian/非线性预算和原三维全题仍OPEN。
+
+新完整非作者非盲数学独审1票，实际共同作者batch59_adoption_resume接收；本人/root作者及发表采用均0新独立票，旧票不转移。来源精确映射见报告与source。
+
+## 历史接续记录：第七十一批，2026-10-13
 
 [报告](output/batch-71.md) · [0票采用](work/review-batch-71.md) · [来源](input/batch71-source.json) · [第70批实际回执](input/batch70-publication-receipt.json)。Unit仍为Ising 3.3.5。
 
