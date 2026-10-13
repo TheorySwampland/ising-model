@@ -1,0 +1,22 @@
+# Complete independent review request: OCP same-color boundary load
+
+Review the entire frozen `checkpoint-02-same-color-boundary-load.md`, OCP5–20 and all unnumbered assumptions, proofs, zero cases, source roles and limits. The earlier unchanged checkpoint01 is formation history with explicitly unpaid OCP1–4; it is not a premise paying the new main and must not be promoted into a critical-lattice diagnostic theorem. Read the source ledger, exact manifest and freeze receipt, and personally read or precisely declare valid same-byte own complete reuse of the eight immediate mathematical bodies: RPF/RPFR, IRM/IRMR, OSF/OSFR and accepted OWC/OWCR. Keep all existing objects immutable and place any report/repair request in a separate reviewer directory chosen by root.
+
+The candidate author is /root/noncollision_response_review. Root supplied the research direction and a bounded PB deduplication check, not a proof step. Both are author-side/direction actors with zero independent votes. There is currently no helper or new whole review. The requested independent vote is for the complete new candidate; no source-author, source-reviewer or earlier OWC vote is inherited.
+
+Please check all of the following, without treating this list or a source PASS label as a proof:
+
+1. Preserve both original ordered priors, source/vacuum integer laws, completed density, cap/guard/late mask, ordinary future and physical kernel. Verify complete-root measurability and that target marks create no exterior source.
+2. Verify the genuine fixed-hole free product-spin marginal, the deletion/convolution bound for `F_H`, and the exact use of the original `lambda`, including the absence of hole translation invariance or current-domain monotonicity assumptions.
+3. Reconstruct every first-spin pairing in OCP8, including equal and distinct augmented components and `u=v`; audit the factors two and the signed `b f_uv` remainder.
+4. Independently check odd coordinatewise monotonicity at fixed raw currents and fixed original coins, the product-color sign and its countable extension. It is not posterior color independence or support association.
+5. Track every real cut edge, repeated exterior endpoints, `n_C n_C'` multiplicity, zero/one-edge cases and the full `Delta` bound for OWC's positive-part score.
+6. Reconstruct actual root-color and boundary-coin averaging, the saturation probabilities and union bound, and all factors in OCP13–15. Check the two averaging levels and the allowance of infinite unrestricted load moments.
+7. Verify original `jX` integrability, the `B/p` factor, and why an analytical complete-root load split does not constitute a new legal mask, observer input, or ordinary-future event probability.
+8. Audit the exact fixed-corridor, fixed-`B`, positive-deficit and conditional collapse scope in OCP16. Check the score-weighted tail conclusion separately for the OWC criterion and actual coalescence; neither pays a tail probability or makes the criteria equivalent.
+9. Check the complete OSF discarded-root estimate used in OCP18, its inherited GRM/CMU scope, and the reason no full `J` upper bound follows.
+10. Verify the retained actual cut-edge construction in OCP19–20, all zero cases, and the restriction to pre-exterior selection. Do not extend it to choosing large observed fragments.
+11. Check finite free algebra, supported fixed-hole construction, countable raw-color association, summable source limits, complete-root/ordered-prior disintegration and only then scale limits; no growing-hole uniformity is presumed.
+12. Check all precise source/copy/receipt bindings, actual OWC reception and historical scope correction, current versus prior whole-reading boundaries, pending checkpoint01, no adopted PB/CS/MP proof, and the OPEN status of high-load payment, any family existence and the original CFT target.
+
+Any mandatory or optional correction must be stated separately against the exact frozen bytes. Do not edit this candidate, alter its source bodies, replace a claimed proof silently, or predeclare its acceptance. A full report with exact reading ledger, bound receipt and actual saved readback is required before the writing author can receive it. Mathematical checking must remain manual; only self-written text/JSON/byte metadata programs are allowed, with no received helpers, numerical/symbolic/enumeration/scan/simulation programs, Actions, AGENTS2 contents or external writes.

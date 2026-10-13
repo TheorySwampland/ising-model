@@ -1,0 +1,51 @@
+# PE-v1 source ledger, formation and actual reading
+
+Actor: /root/conformal_os_bridge, new writing/proof author. Root supplied the full-pool/exterior direction and author-side scope checks. Current PE independent votes: zero. This narrow packet adopts three immediate main/review pairs; BSC is a whole-read observer/duplicate comparison, and OSF/OWC delimit the old root route. No new source copies, remote GETs, raw-response audits or recursive source reception are created.
+
+## 1. Exact mathematical sources
+
+Paths below are relative to /workspace/scratch/99a2c69f634e. Full SHA256/Git-blob/bytes/LF bindings and the few exact copy/paired-target checks are in checkpoint-receipt.json.
+
+| ID | Exact current body | B / LF | SHA256 | Use |
+| --- | --- | ---: | --- | --- |
+| PMS | bounded-response-scalar-comparison-investigation/sources/pms-main.md | 25151 /251 | 1cbfa05304246f025994cea7548a90fa964d7991891dbdc63360373e2c2c40c0 | PMS3–6 complete actual kernel, signed-connectivity product association, coefficient sign and symmetry; PMS9 exact scalar |
+| PMSR | bounded-response-scalar-comparison-investigation/sources/pms-review.md | 30922 /286 | 1a2d8ad9d15b0088ff422bb7ab0d17e0a1c417d7192e9caf14df21ebcd4f69e1 | Complete paired report, actual-law and countable proof verification, no inherited vote |
+| RPF | original-weighted-coalescence-development/sources/rpf-main.md | 34247 /294 | f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc | RPF2–9 actual parity density/padding, raw flip, root route; Section6/9 full-root reconstruction and law/limit boundary |
+| RPFR | original-weighted-coalescence-development/sources/rpf-review.md | 25601 /200 | 4f8a6e6e6109538ddd035d83f943f947fb8e2470dc4098dda4a7e38f8c0b7864 | Exact complete paired report, my own prior whole reading reused |
+| GRM | all-real-root-pool-moments-investigation/all-real-original-root-and-pool-moments.md | 15928 /178 | 128c6dd0695a13736bbc87912c2f6645fc737a92e1a09626e7709b2b820fcd51 | GRM10 fourth root moment188 and GRM13 second pool moment2/p², same original all-real units |
+| GRMR | all-real-root-pool-moments-review/independent-review.md | 36972 /305 | 6854ba9d6a9f05937a3fbdf59c05bbb51a4b86e0760fe5204c492c7c3b2f2c68 | Exact complete paired report, my own prior full source-adoption reading reused |
+| BSC | bounded-response-scalar-comparison-investigation/bounded-response-and-scalar-pool-observer.md | 20700 /224 | c26cedbcfd5dbbd98f08604f156316c6745795c0bb12ba493d83e33e9dde97f8 | Whole-read comparison: actual full-pool sign/tanh coefficient c_psi²J and observer boundary, not a new response theorem |
+| BSCR | bounded-response-scalar-comparison-review/independent-review.md | 29250 /284 | dabab1f974b22c35f89121119f40d4c374e3f9674004c46e4afa53a6557b8520 | Complete paired comparison, not a PE review vote |
+| OSF | original-scalar-floor-investigation/checkpoint-01-exterior-coalescence.md | 16766 /168 | a73b53dfadda19a1b9e07c0a4488f72b9552f7bbb1e250e9d1837df317c419f3 | Prior whole-read comparison: original-root decomposition/sufficient-route boundary; generic flip already appears in RPF |
+| OSFR | original-scalar-floor-review/independent-review.md | 23296 /225 | 148c0abfd3233fb023c6557dead141823bea904ebb2dee80ea6a18484cd7bbbe | My own frozen whole review; not a new vote or independent review of my PE use |
+| OWC | original-weighted-coalescence-development/checkpoint-01-boundary-mass-spread.md | 15024 /152 | cb1f60b8af87141c9040739b40c929704a147a03602d00fc196451a843715fd6 | My immediately preceding whole-review reading; boundary dispersion/weighted transfer are separate and not adopted premises |
+
+The RPF pair retains immutable repository pin130413dc1ac54ffe59042c6835ab98e9beb8eb7a, under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md and its complete review. This task uses the already retained exact bodies; it does not claim a fresh GET. The own PMS/BSC/GRM and review objects are bound by their frozen current bytes, not by an unobserved publication claim. MPC, SSG/CMS, CFK/SP/LH/IRM, OM/AM59 and CMU retain the attribution made by the immediate sources; their remote trees and further ancestors are not newly read in this task.
+
+## 2. My actual reading, including recovered clipping
+
+Fresh complete mathematical reading in this task comprises PMS251, PMSR286, BSC224, BSCR284, RPF294 and GRM178: six bodies totaling1517LF. PMS was read as1–175/176–251; PMSR as1–145/146–286. BSC was read as1–155/156–224. Its review was requested as1–145/146–284; the combined display clipped part of1–145, so I requested and personally read the entire1–145 separately without clipping. The restored union is complete. RPF was wholly reread as1–160/161–294, and GRM as1–178. No clipped or merely fetched portion is counted as read.
+
+RPFR200 reuses my own exact prior full reading documented during OSF and the immediately preceding OWC review. The current retained copy matches that source. The frozen OWC ledger original-weighted-coalescence-review/source-reading-ledger.md, SHA256d6df950d23da8284b06bcb15507fc18dc9fff9d49f04625bc288a56ed44b1b2e,50LF, records that earlier reading and its precise original source locator. I do not inherit NR's, TT's or root's reading.
+
+GRMR305 reuses my own exact complete reading during ATR's actual GRM source adoption. In this task I personally reread my full99LF ATR source ledger and full34LF grm-source-adoption.md. The latter, SHA256ab8786ca19bfaa97bdce10df28dbf6c43fd9abe2977b83578e5d3fda6a15c03c, records my own full GRM305 report, all eleven final nonraw reviewer records, and the actual author-reception records, after root's availability notice. Current main/review identities equal those read copies. This reuse does not constitute a new GRM review or a new semantic reading of every old formation/ancestor record.
+
+OSF168/OSFR225 and OWC152 reuse my own exact prior complete reading as the OSF and OWC nonauthor reviewer, with OSF main also wholly reread during OWC. These are bounded comparisons and source-role disclosure, not sources of a new PE independent vote. I was PB's writing author; the concurrently awaiting PB review and OWC author's later reception are not mathematical prerequisites for PE. No unfrozen peer development is imported.
+
+The root AGENTS.md30LF and own ENTRY.md67LF were also freshly read in full. An early filename search displayed helper filenames; none was opened or executed. A mistaken lookup for ATR source-reading-ledger.md returned no file; the actual source-ledger.md was then found and wholly read. The BSC author ledger was fully read as a scope record, not as a substitute for my complete PMS/BSC body readings.
+
+## 3. What is new and what is paid
+
+PE3 is a direct individual-entry expansion of the old PMS/MPC polynomial. The new subtraction PE4–5 identifies Z_ij=Vk_ij−a_i a_j entrywise nonnegative, with the complete ordered covariance and distinct-component target-mass terms. PE6 credits the old generic component flip. PE9 and PE10 retain all actual raw-component pairs in the whole-pool scalar; PE13 pays only its original-root part with the original RPF padding and leaves the exterior and cross terms in their original joint law. The new single-anchor argument PE14–15 pays a ceiling for the complete raw-product baseline, using old GRM constants. The off-diagonal two-raw-mass boost has the explicitly stated analogous ceiling.
+
+These facts do not prove monotonicity of the full scalar under a current modification, a sign at a fixed colored field, a lower bound by one all-four connection probability, a PSD matrix, or a replacement exterior law. PE11 is a precise nonnegative native certificate with an unpaid original weighted expectation; it is not the boundary-saturation/mass-spread result of PB/OWC. The full enhancement is not proved to have positive mass, and no statement J<=constant times the old original-root route is made.
+
+The all-real constants apply wherever the stipulated original RPF density is defined. No row or mask is extended to a missing radius or a zero-deficit branch, and no collapse family is newly constructed. PE16 explicitly assumes the same family's lambda²/V tends to zero. BSC's observer statement includes its positive c_psi² factor and leaves all Gaussian-dose and uniform-error hypotheses with that source.
+
+## 4. Author formation and whole review request
+
+The first saved complete193LF main was18165B, SHA256d9021bb6d42709b7ec553be079cfbbf50265485f1153106a2335bd8f6d0da842, Git blob22d3565165b2b26ddbc73af7df6d465dd574744e. I personally read the entire saved193LF before two author-prefreeze clarifications: naming BSC's explicit positive Gaussian c_psi² factor and changing “strict additive comparison” to “additive lower comparison” to avoid implying strictness in every configuration. The exact old/new literal strings and reversible identities are in the receipt. They precede any independent review and are not reviewer repairs. No old source, review or frozen candidate was changed.
+
+The complete request is for a single new whole nonauthor review of PE1–16 and every unnumbered claim, covering: original sources/ordinary future/zero-endpoint information; the first-sign entry and ordered factors; Z positivity and all diagonal/off-diagonal identities; countable fixed-source limits; the full exterior and cross decomposition; the exact narrower parity-j padding scope; the individual real anchor bit and repeated-anchor case; constants188,2 and sqrt376; the raw and two-label ceilings and conditional limit; source credit, formation and all unpaid floor/observer boundaries. Root and Bridge are author-side actors, each zero independent votes. Old source verdicts and previous author receptions do not transfer votes.
+
+All mathematics is hand analytic. Self-written uv run --no-project is used only for literal text, paths, JSON, bytes and file hashes. No mathematical/numerical/symbolic program, enumeration, simulation, scan, received helper, Actions, AGENTS2 contents, repository edit or remote write is used. Only this new three-file checkpoint packet is being written. Final saved main and ledger readback and the receipt's saved readback must finish before the external freeze handoff; the receipt's self-identity is supplied externally to avoid circular hashing.

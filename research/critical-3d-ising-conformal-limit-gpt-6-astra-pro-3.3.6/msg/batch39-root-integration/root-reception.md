@@ -1,0 +1,51 @@
+# B39 root reception: PE and OCP
+
+Unit Ising 3.3.6. Actor /root. This is integration and source assessment, with **zero independent votes**. The original critical nonGaussian conformal-limit problem remains **OPEN**.
+
+## 1. Actual adoption decision
+
+I accept PE1–16 and OCP5–20, all their unnumbered arguments and stated restrictions, together with each complete nonauthor report and each actual writing-author reception. PE has one whole vote from /root/two_terminal_review; its writer is /root/conformal_os_bridge. OCP has one whole vote from /root/same_color_load_review; its writer is /root/noncollision_response_review. Root's problem assignments and author-side mathematical checks supply no independent votes. Ancestor report verdicts are not counted again.
+
+Current required mathematical corrections, optional changes requested, blockers, unresolved mathematical objections within the proved scopes, author proof repairs, reviewer proof repairs and frozen candidate edits are zero for each manuscript. The original full problem is outside those proved scopes and remains unresolved.
+
+PE's main is 18213 B /193 LF /CR0, SHA256 12a8d23d847d1e4f4cd89220ce83c744d01c4a67e6ed68fd3848c3111fb970e5, blob 2fdaeeae354fb19b7010d96c9613a3046016d4ed. Its whole report is 23085 B /184 LF, SHA256 cc765539295ff2af2b005706d4a791c915d1c65f5fca788bb26c2cfcecdb0be0. The independently written N1 comparison is 11830 B /101 LF, SHA256 3a1e0a34c2e6b7811a2c8b57a1424ebca6c80761612b06180b654297a96b892d. The actual author reception is 11824 B /59 LF, SHA256 7743b9cf40f972d519de847f9257caa79c73f2946720c6cdd41fc59a95328d39.
+
+Bridge's actual PE decision was 2026-10-13T01:10:00Z, after the frozen eight review files and the appended SR1 were personally read. Its final two saved reception files and the 63-path finite closure were externally confirmed at 2026-10-13T01:17:00.504042+00:00. The identity's earlier pending self-read text is retained as formation history; the later actual reading is recorded separately.
+
+OCP's adopted main is 20810 B /192 LF /CR0, SHA256 1d63725fd440d06554f1ec7774158b938366fc9c401dec92560ecf095ece53de, blob 9ca76e2232f1c135177c2d672908a1c279157425. Its whole report is 22861 B /180 LF, SHA256 f45fb653ab65172f51e5368d030430020f9cbbd093859d4373fdd13b32f7f390. The actual author reception is 11549 B /57 LF, SHA256 e385fa1d7f734f99c4f25bfd96e2b4a95066fd83f1525c4933f92bd9008ea861.
+
+NR's actual OCP decision was 2026-10-13T01:01:39.467657+00:00. Its saved reception and identity were subsequently personally read in full; final preservation was externally confirmed at 2026-10-13T01:04:24.776801+00:00. The eight author objects and four reviewer objects match their accepted bindings. The earlier 77-LF payment checkpoint is preserved as an unpaid historical investigation, not promoted to the current proved result.
+
+## 2. Mathematical reasons for acceptance
+
+PE's component identity is on the actual original pre-color record. For different raw labels the four ordered target pairs, their raw fair-sign probability, and actual connectivity yield the stated product baseline and two-label enhancement. The three explicit residual terms are nonnegative at their proper conditional average. This proves entrywise nonnegativity of the excess matrix, not positive semidefiniteness. The diagonal formula remains the old root-flip formula with its exterior coalescence.
+
+The scalar sum retains every original pool component, the exterior/cross terms and the random pool denominator. The complete identity is J = L + Enh. The genuine padding comparison changes only the appropriate single anchor while retaining other latent clouds, so shared anchors do not require joint independence. GRM's fourth root-mass bound 188 and second pool-mass bound 2/p-squared yield B sqrt(376) lambda-squared/(p-squared V) for the raw baseline. The bound establishes the stated disappearing component; no positive enhancement follows.
+
+I accept the narrow novelty statement fixed by TT's complete N1 source comparison. FCC already supplies the underlying positivity and four-distinct mechanism; PCR already supplies the original random-denominator collision payment and two-way genuine anchor comparison; QPF already supplies the positive actual-prefix and terminal-pair representation and whole-pool localizations. N1's exact nonnegative prefix difference is at most twice L. Its regrouping also places Enh minus PCR's old diagonal-plus-four-distinct response between minus L and the old collision error. The author's separate PC text is preserved without assigning it a whole independent vote.
+
+For OCP, the true-hole two-copy physical spin marginal proves the same-color identity. The endpoint contact is between distinct augmented components of the same overlap sign. The subtraction term is signed pointwise but nonnegative after the specified averaging over raw independent signs with original currents and coins fixed. Odd increasing signed-connectivity functions and product association justify that assertion; independent colors conditional on the augmented graph are not used. The repeated-endpoint case gives zero actual contact and the exact positive remainder.
+
+The cut-edge sum keeps all actual edge incidences and their repeated exterior endpoints. The square minus the diagonal square sum therefore bounds the unordered distinct-component contact without inventing distinct vertices. The original homogeneous comparison gives F_H at most the original convolution lambda. This controls the OWC mass-spread functional and, using actual attachment saturation at most eta times its edge count, the original OSF coalescence functional with the stated eta-squared/8 conditional and eta-squared/4 integrated factors.
+
+The low-load estimates use exactly the original jX law and its paid first moment. Under the already stipulated fixed-B collapse bound kappa-squared at most C_amp delta, the condition delta times L-squared tending to zero makes that sector disappear. The analogous selected-edge bound requires a complete-root-record choice before the exterior experiment and delta times m-squared tending to zero. Neither argument controls the unbounded-load tail. The known small difference between OSF's root score and coalescence gives the stated root-sector consequence; it cannot be reversed into an upper bound on the full scalar J.
+
+Both arguments construct the actual critical free-hole law at each fixed supported complete finite root record, then integrate the original prior/root records, and take the stated radius limit last. The finite cut and summable source justify the indicated sums and dominated passages. No limit uniform in arbitrary growing holes or conditional independence between random augmented fragments is silently inserted.
+
+## 3. Source reading and exact custody
+
+The [personal ledger](source-reading-ledger.md) records my fresh complete readings of both mains, both whole reviews, both author receptions, N1, SR1, the six complete FCC/PCR/QPF source bodies and GRM with its full paired review. Exact personal prior RPF/IRM/OSF/OWC readings are reused as such. The B39 root summaries are integration documents and have no new reviewer vote.
+
+My self-written audit ran successfully once through uv at 2026-10-13T01:33:46.964494+00:00. It checked 3485 identity occurrences across 791 actual local paths, 19 exact copy relations, 13 paired targets, six complete decoded source returns, two embedded navigation bodies, two operative source-acceptance interfaces, four OWC locator rows and three reversible literal histories. All comparisons were exact. The [custody record](intake-custody-checks.json) is 32436 B /852 LF /CR0, SHA256 c9ea76587947c1c491185ee884482b0016d74227e88822145875f7594c4d1c2e, blob 3e28fe4dffa030ee0bc844363c9312a73f9305e2.
+
+The existing WE and OSF contracts contain 499 and 293 distinct paths with a 714-path union; OWC's actual reception closes 732 and OCP's current reception closes 743. PE's four finite JSON selectors bind 49 input paths, and its complete reception, original review, appended SR1 and separate author comparison close 63. These contracts were expanded only in memory for exact preservation, not newly read as 791 mathematical documents.
+
+The five complete current packets contain 29 files: PE author5, PE review9, PE author-comparison3, OCP author8 and OCP review4. All frozen bodies remain unchanged. Full JSON parsing and byte checks are distinct from whole semantic reading of each metadata field. A preliminary schema display and a later old assembly-config display clipped metadata; neither is counted as a complete reading. Operative fields were subsequently retrieved in bounded form or exactly checked by the finite audit. No mathematical main or review reading counted here was clipped.
+
+## 4. Real source-role correction and preserved history
+
+PE review ledger section 2 incorrectly called OWC root-written. Bridge caught this during actual author reception. I requested a correction from that statement's author, TT; TT appended the 29-LF SR1 and preserved all original eight files. OWC's sole writer for its new mass-spread and transfer proof is NR. Root assigned the problem; Bridge performed the complete OWC review. The record is one nonmathematical source-role error occurred, one resolved, zero remaining. This is not a PE proof repair or a second independent vote.
+
+The original PE two prefreeze wording changes, OWC's old sufficient-route scope clarification and the separate comparison's prefreeze wording change are recoverable in both directions from their exact final bodies. The comparison author's older QPF whole reading and older FCC locator-only history remain visible, including the corrected oral overgrouping. APQ remains unread/unadopted. Frozen zero-vote or pending-reception headers remain historical evidence.
+
+No high-load contact or tail investigation is an adopted premise of B39. A positive original scalar or coalescence floor, the stipulated collapse-family existence where required, the prescribed exponent and pure amplitude, full-mesh uniqueness and all moments, actual nonGaussianity, the complete OS/clustering package and special-conformal covariance remain open obligations. This reception and its reading ledger are saved before their actual full readback is recorded separately.

@@ -8,6 +8,10 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-ninth batch](output/batch-39.md) pays an explicit raw-mass baseline ceiling for the whole original pool and proves disappearance of low boundary-load coalescence in the stipulated collapse regime. PE and OCP each have one complete nonauthor PASS and actual writing-author reception. Full-pool positivity and the old surviving response channels retain their peer-source priority; a positive original high-load response remains unpaid. The original critical nonGaussian conformal-limit target remains **OPEN**.
+
+### Previous interface after B38
+
 The [thirty-eighth batch](output/batch-38.md) integrates every original boundary attachment coin exactly and gives a collective exterior mass-spread condition sufficient for a positive original response. PB and OWC each have one complete nonauthor PASS and actual writing-author reception. The original critical nonGaussian conformal-limit target remains **OPEN**.
 
 [PB1–11](work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) retain the actual complete-root vacuum law, arbitrary boundary ports and original convolution unit. The same-sector coalescence score differs from the opposite-sector peer covariance; a direct deterministic CS/MP score lies below the vanishing original deletion budget. [OWC1–13](work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md) turn collective boundary-touching mass and its spread into an explicit jX-weighted lower criterion. The actual geometric mass costs remain unpaid.

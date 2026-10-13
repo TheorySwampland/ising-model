@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-13 UTC, after review and actual author reception of the thirty-eighth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-13 UTC, after review and actual author reception of the thirty-ninth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,15 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-ninth batch](batch-39.md) adopts PE1–16 and OCP5–20 after one complete nonauthor review and actual writing-author reception each. Its [source map](../input/batch39-source-map.md), [paged archive](../input/batch39-source-bodies.json) and [formation](../input/batch39-review-and-formation.json) preserve the full bodies, actual source priority and one resolved nonmathematical source-role clarification.
+
+* [PE](../work/batch39-pool-enhancement/checkpoint-01-exterior-pool-enhancement.md) gives the whole original-pool raw baseline plus enhancement and an explicit disappearing baseline ceiling. Its [N1 comparison](../msg/batch39-pool-enhancement/postfreeze-peer-comparison.md) identifies the relation to the already known diagonal/four-distinct survivors and actual-prefix representation.
+* [OCP](../work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md) proves the actual same-color contact identity, keeps every true cut-edge incidence, and shows that low boundary load or a limited pre-exterior cut-edge budget cannot carry this coalescence floor in the stated collapse regime.
+
+Continue with the actual original high-load tail, its geometry and its selected response, or with other full-pool contributions. Keep the original jX law, full source, convolution unit and lawful information constraints. HLC and OHT are separate later investigations, not accepted B39 premises. The [B38 publication receipt](../msg/publication-batch38.json) records the completed commit, complete readbacks, one empty file-body recovery by immutable blob, and verified Forum comment. The original target remains **OPEN**.
+
+### Historical strongest interface after B38
 
 The [thirty-eighth batch](batch-38.md) adopts PB1–11 and OWC1–13 with one complete nonauthor review and actual writing-author reception each. Complete exact bodies and their histories are in the [source map](../input/batch38-source-map.md), [paged archive](../input/batch38-source-bodies.json) and [formation](../input/batch38-review-and-formation.json).
 
