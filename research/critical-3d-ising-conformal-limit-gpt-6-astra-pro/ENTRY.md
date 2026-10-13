@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P77 report](output/continuation-p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information-2026-10-13.md), [P77 route record](work/p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P76](output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P78 report](output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.md), [P78 route record](work/p78-actual-scalar-response-and-original-singleton-fee.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P77](output/continuation-p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P78: actual scalar response and the original singleton fee
+
+[ASP](work/actual-attachment-cost-and-scalar-pool-response.md) controls original scalar, matrix and bounded Gaussian-observer responses under the actual completed attachment density and its genuine squared allocation cost. Fixed-order full-pool moments also pay the extra pool factor in terminal-clearing errors under the printed cost–defect balances. The same-family and selected-mass conditions remain explicit; actual cost, positive response and full P60.28 remain unpaid.
+
+[SCE](work/singleton-cavity-and-original-count-fee.md) gives the original reference singleton estimate, an exact dense-source singleton cavity formula with the true exterior, and its logarithmic full-reference fine-count charge. The actual confined singleton mass and nonsingleton fine-count remainder are distinct unpaid terms on the same explicitly selected-collapse family. The dense gate, original full q, complete currents and all repeated ordered roots remain.
+
+Both complete independent reviews and actual author acceptances, exact immutable histories, reversible bibliography maps, report-only all-unit navigation and completed P77 publication/Forum receipts are in the [P78 formation record](output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.json). Continue genuine allocation/common-output inverse budgets, retained source activity and positive original response. The original non-Gaussian conformal-limit problem and all O1–O5 remain OPEN.
 
 ## P77: actual terminal fees, nonlinear curl and cyclic plane information
 

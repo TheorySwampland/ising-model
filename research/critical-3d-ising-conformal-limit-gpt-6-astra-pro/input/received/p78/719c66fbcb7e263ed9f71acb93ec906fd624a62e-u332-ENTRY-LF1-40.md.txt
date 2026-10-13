@@ -1,0 +1,39 @@
+# Independent research entry
+
+## Objective and scope
+
+Solve the complete fixed-lattice proposition in [input/problem.md](input/problem.md): a fixed pure-power normalization, a full non-Gaussian scaling limit of the critical free nearest-neighbor Ising state on Z³, all Schwartz mixed moments, the scalar OS axioms, and the specified Möbius covariance. A rigorous negation must address this exact model and its quantifiers.
+
+This independent unit begins at repository commit `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`. The three pre-existing research units are read-only, equal-status sources. An earlier proof or review label is evidence to inspect, not an authority hierarchy. Only `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/` is writable for this task; repository guides and other units stay outside its write scope.
+
+## Resume
+
+### Current continuation: batch 132 — exact hole-current response and the cost of local sources
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch132 report](output/batch132-report.md) adopts [MN](work/hole-current-response-and-local-source-cost.md). The genuine two-port covariance is exactly an expectation under a new source-weighted current law inside the true complement, and the entire MP numerator has the form \(N_2=A_2E_\Pi\mathcal R\). The auxiliary law is conditional on the actual outer component and retains its complete partition weights; it does not replace the original susceptibility probability.
+
+Finite-graph identities pass to full summable sources, fixed holes and the actual original row. Deterministic zero-cut and singleton deletions yield valid local response lower bounds. Their source budget is now quantified: the singleton-based inverse upper certificate grows at least as \(c_s\sqrt R\), and a bounded certificate built from regions of at most \(k_R\) sites requires \(k_R=\Omega(R)\). This lower bound concerns those upper certificates, not the true inverse row. The condition for a proposed response score is \(h\le d\), equivalently \(T+h\le\Delta\). The [complete review and actual receptions](work/review-hole-current-response-and-local-source-cost.md) retain all assumptions and remaining lower-tail gaps. [Batch131](https://github.com/ACACIA0047/ising-model/commit/ecc41f912480a80a4c0854db777fcfdfccc799b3) has eight complete remote body readbacks.
+
+### Current continuation: batch 131 — squared boundary cost under the original current row
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch131 report](output/batch131-report.md) adopts [PH](work/port-hilbert-schmidt-loop-cost-and-original-row.md). A singular-value and Frobenius estimate controls MP's complete loop normalizer without a positive-semidefinite assumption. One legal scalar reduction gives the actual response lower bound \(d_{H,S}\ge e^{-1/2}N_2/(1+2E_\partial)\), with the true induced hole and one shared denominator.
+
+The original susceptibility probability satisfies \(E_QE_\partial\le72\tanh^2\!\beta\,\chi\sum_zg_\beta(z)^3\). A uniform strictly subcritical pointwise bound yields a \(\chi[1+\log(1+\chi)]\) upper order. The actual finite-volume first-moment limit is proved by a full endpoint-prefactored summable majorant. This pays the boundary-cost upper tail; the joint response-numerator lower tail and inverse-loss bottom integral remain open. [Complete independent review and actual receptions](work/review-port-hilbert-schmidt-loop-cost-and-original-row.md) preserve the same-beta deletion, critical normalizer only, full Gaussian and actual row mass. [Batch130](https://github.com/ACACIA0047/ising-model/commit/cf09d8c9e46da446d1a0f46d942821e50f7dd16e) has complete remote body readback.
+
+### Current continuation: batch 130 — a shared multiport normalizer and joint response
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch130 report](output/batch130-report.md) adopts [MP](work/multiport-wick-loop-normalizer-and-response.md). Several actual cut edges may enter the same true complement component. Their two-index covariance responses have one common positive partition denominator. Labelled raw Wick domination bounds that denominator by the alternating-loop series; admissible spectral reduction gives a finite score \(c_{\rm loop}\le d_{H,S}\) and the genuine inverse upper certificate \(\mathcal J\le\nu\sqrt{C_R/(T+c_{\rm loop})}\).
+
+The complete fixed finite-hole, full nonnegative summable-source and original susceptibility-row passages are paid. The random-current law, whole Gaussian source, true denominator and mass \(D_\chi\) remain the original ones. The [full review and actual reception](work/review-multiport-wick-loop-normalizer-and-response.md) accept this scope; the resulting large-loop, strong-reduction and small-numerator event probabilities still need estimates. [Batch129](https://github.com/ACACIA0047/ising-model/commit/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397) has complete remote readback.
+
+### Current continuation: batch 129 — collective restoration across distinct complement components
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch129 report](output/batch129-report.md) adopts [CS](work/distinct-complement-components-collective-restoration.md). Selecting one actual cut edge into each of distinct genuine complement components gives a single jointly restored graph. Its exact spin-flip calculation produces an ordered additive cross-component response below the true surviving-pair loss. Fixed-hole/full-source limits then give the actual original-row comparison \(\mathcal J\le\mathcal B_{\rm comp}\).
+
+The restricted cost on \(\{m(S)\le M\}\) retains its actual probability \(p_M\). A positive lower bound on that probability would force a certificate cost of order \(\sqrt R/M\), but that probability is not proved. The [complete review and actual reception](work/review-distinct-complement-components-collective-restoration.md) preserve the corrected multiple-port conditional-independence boundary and both exact historical version changes. [Batch128](https://github.com/ACACIA0047/ising-model/commit/dc81d8e3c44b9c5ca8157ebb80fe4b46fd362e2d) is now published with complete remote readback, and its sixteen source-recovery contracts are fulfilled.
+
+### Current continuation: batch 128 — scale obstruction for the maximum two-edge certificate
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch128 report](output/batch128-report.md) adopts [ORX](work/maximum-two-cut-edge-certificate-scale-obstruction.md). For the original full Gaussian and susceptibility row, the expression \(\mathcal B=\nu\sqrt{C_R/(T_S+b_S)}\), with \(b_S\) the maximum individual two-cut-edge response score, satisfies \(\mathcal B\ge D_\chi\sqrt{C_R}/(2F_0)\ge\sqrt R/[s\sqrt{32Le^{3/2}}]\) on the fixed-\(s\), all-real-scale tail. Its value therefore cannot remain bounded.
+
+The conclusion concerns this explicit certificate. It gives no lower bound on the actual inverse-loss row. ORX also proves that a pointwise score budget \(h_S\le A_RF_0^2\) needs \(2+A_R\) at least proportional to \(R\) for its associated expression to stay bounded. A joint loss comparison must justify any sum of scores. The [full review and actual reception](work/review-maximum-two-cut-edge-certificate-scale-obstruction.md) preserve the true denominator, original mass and unresolved small-loss problem. [Batch127](https://github.com/ACACIA0047/ising-model/commit/489b36996c61652e8de386bb74502abaa15f3ec9) has complete remote readback.
