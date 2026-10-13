@@ -8,6 +8,10 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| PMS1–20 | Entrywise nonnegative true selected matrix; scalar and entire squared-energy vanishing/liminf equivalence under paid p>2 moments and mass bounds. | [Proof and whole review](batch-37.md) |
+| BSC1–17 | Sharp Gaussian absolute constants; first-moment scalar comparison; actual visible-pool sign/tanh response and weighted-tail error, with exact density/mass scope. | [Proof and whole review](batch-37.md) |
+| OSF1–11 | Distinct-exterior coalescence decomposition; two root remainder terms vanish under stipulated collapse; a positive finite-scale witness leaves the uniform weighted floor unpaid. | [Proof and whole review](batch-37.md) |
+| WE1–24 | Completely positive finite interior-elimination tower and wheel transfer; full attachment/partition constraints and actual post-overlap gate boundary. | [Proof and whole review](batch-37.md) |
 | All-real original root and pool moments | Every real Gaussian radius, all fixed powers and square-root exponential tails; full original likelihood powers theta<1, with genuine unselected padding and fixed-witness limiting passage. | [GRM1–18](../work/batch36-all-real-moments/all-real-original-root-and-pool-moments.md), [whole review](../msg/batch36-all-real-moments/independent-review.md) |
 | All-real response and hidden clipping | Actual j<=B xi^theta for fixed theta<1: uniform weak-dose coefficients/errors, whole nonlinear prediction upper and visible-pool tails. Exact perspective losses pay fixed clipping of a supplied positive corridor family. | [ATR1–31](../work/batch36-all-real-response/all-real-thinned-original-pool-response.md), [whole review](../msg/batch36-all-real-response/independent-review.md) |
 | Arbitrary-strength wheel/grid compensation | All eight finite nonnegative native wheel strengths and all twelve original nine-site grid strengths, explicit four-corner certificate, true original elimination and exact whole-law strictness. | [AW1–36](../work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md), [whole review](../msg/batch36-arbitrary-wheel/independent-review.md) |
@@ -155,7 +159,11 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 36
+## Next estimate after batch 37
+
+Prove a positive original completed-family scalar amount, or pay OSF's distinct-exterior coalescence contribution with the same jX weights and ordinary future. PMS/BSC now transfer that scalar to the whole matrix and explicit bounded observers under their paid moment regimes. The root-only and one-exterior terms cannot supply the residual floor along the stipulated collapse family; finite-scale witnesses and finite wheel signs do not pay persistence. Subsequent boundary-port and collective exterior-mass investigations remain unreviewed candidates at this batch's adoption boundary. The original full-mesh nonGaussian OS/Möbius goal remains OPEN.
+
+### Historical next estimate after batch 36
 
 Establish a positive macroscopic matrix or response lower limit in the same original weighted experiment. GRM removes the all-real moment gap for fixed sublinear likelihood powers; ATR retains the exact hidden posterior, pays its weak-dose and nonlinear upper bounds, and identifies the discarded cost for clipping a supplied corridor family. Neither creates a positive response or pays the full all-real theta=1 endpoint. AW pays arbitrary finite wheel/grid covariance, with the source/selection and exterior passage still separate. The next matrix-to-scalar and weighted embedding candidates require their own whole reviews. Fixed exponent, pure amplitude, full-real-mesh uniqueness and complete OS/Möbius closure remain open. [B36 report](batch-36.md), [source map](../input/batch36-source-map.md), [formation](../input/batch36-review-and-formation.json).
 

@@ -1,0 +1,748 @@
+{
+  "schema": "Ising-3.3.6-B37-review-and-formation-v1",
+  "formed_at_utc": "2026-10-12T23:56:50.155529+00:00",
+  "unit": "Ising 3.3.6",
+  "baseline_commit": "b7b197ccdaaaeedafe16cce4d7114cac7a3e281c",
+  "baseline_own_tree": "563bf8f723405a6aded51610ade35fed9206f649",
+  "manuscripts": [
+    {
+      "label": "PMS",
+      "author": "positive-matrix-scalar-response-investigation",
+      "review": "positive-matrix-scalar-response-review",
+      "author_file_count": 25,
+      "review_file_count": 6,
+      "authors": [
+        "/root"
+      ],
+      "reviewer": "/root/two_terminal_review",
+      "complete_nonauthor_votes": 1,
+      "root_or_developer_extra_votes": 0,
+      "remaining_required": 0,
+      "optional": 0,
+      "blockers": 0,
+      "proof_repairs": 0,
+      "direct_publication": {
+        "main": "work/batch37-positive-matrix/positive-matrix-scalar-response.md",
+        "ledger": "work/batch37-positive-matrix/source-reading-ledger.md",
+        "freeze": "work/batch37-positive-matrix/author-freeze.json",
+        "manifest": "work/batch37-positive-matrix/source-manifest.json",
+        "requests": "work/batch37-positive-matrix/review-requests.md",
+        "report": "msg/batch37-positive-matrix/independent-review.md",
+        "review_ledger": "msg/batch37-positive-matrix/source-reading-ledger.md",
+        "receipt": "msg/batch37-positive-matrix/review-receipt.json",
+        "acceptance": "work/batch37-positive-matrix/author-review-acceptance.md",
+        "acceptance_identity_file": "work/batch37-positive-matrix/author-review-acceptance-identity.json"
+      },
+      "main": "positive-matrix-scalar-response-investigation/positive-matrix-scalar-response.md",
+      "ledger": "positive-matrix-scalar-response-investigation/source-reading-ledger.md",
+      "freeze": "positive-matrix-scalar-response-investigation/author-freeze.json",
+      "manifest": "positive-matrix-scalar-response-investigation/source-manifest.json",
+      "requests": "positive-matrix-scalar-response-investigation/review-requests.md",
+      "report": "positive-matrix-scalar-response-review/independent-review.md",
+      "review_ledger": "positive-matrix-scalar-response-review/source-reading-ledger.md",
+      "receipt": "positive-matrix-scalar-response-review/review-receipt.json",
+      "acceptance": "positive-matrix-scalar-response-investigation/author-review-acceptance.md",
+      "acceptance_identity_file": "positive-matrix-scalar-response-investigation/author-review-acceptance-identity.json",
+      "final_identities": {
+        "main": {
+          "bytes": 25151,
+          "LF": 251,
+          "CR": 0,
+          "sha256": "1cbfa05304246f025994cea7548a90fa964d7991891dbdc63360373e2c2c40c0",
+          "git_blob": "2d2285f6a39696bba86a6d1ba45b722fa7eca75b"
+        },
+        "ledger": {
+          "bytes": 10020,
+          "LF": 50,
+          "CR": 0,
+          "sha256": "3439f0aeba2496dc65af2cb91a380fc13acadfde93479b696431aa7d1d9f795b",
+          "git_blob": "286608f06e5628534a706949da74a0f5e2d2dc97"
+        },
+        "freeze": {
+          "bytes": 8845,
+          "LF": 208,
+          "CR": 0,
+          "sha256": "fe6df75a8b7720432b8f940bb878a07621d7168fe6f454dc066a8261f394f18c",
+          "git_blob": "68ab43386e550289071494f430e1b7ea8500500d"
+        },
+        "manifest": {
+          "bytes": 78856,
+          "LF": 1841,
+          "CR": 0,
+          "sha256": "2f715d2da7517e66936b086f9219cc68be94e6e891d5fa5c83e0623b10f473d6",
+          "git_blob": "da4331b7c37c5c541a04197806bd91a34e9d28c9"
+        },
+        "requests": {
+          "bytes": 4158,
+          "LF": 16,
+          "CR": 0,
+          "sha256": "153997cda5cb6e20713d55ec236370e73bb8814b3c6dbd58e88f35d7b2fc7e45",
+          "git_blob": "0dd784ffefbecc5e424c8af2262a0001ad6fdd9b"
+        },
+        "report": {
+          "bytes": 30922,
+          "LF": 286,
+          "CR": 0,
+          "sha256": "1a2d8ad9d15b0088ff422bb7ab0d17e0a1c417d7192e9caf14df21ebcd4f69e1",
+          "git_blob": "c71e85508d1971e4288648737fd17c8ed3c38daa"
+        },
+        "review_ledger": {
+          "bytes": 20569,
+          "LF": 119,
+          "CR": 0,
+          "sha256": "52cb8b0f1ee07245656b23f47b041d922a05754c7c42d399217290fe40aeab1f",
+          "git_blob": "c290b2b7782256ac6867496326d84f66f857d66b"
+        },
+        "receipt": {
+          "bytes": 86039,
+          "LF": 364,
+          "CR": 0,
+          "sha256": "de4fafa6e29ee50e7e1c73825fea465f9a7f54180a4c88d1ade9379019e0eefe",
+          "git_blob": "b9ac76197fcaac081fc773e3438f97aa5dfeb175"
+        },
+        "acceptance": {
+          "bytes": 9770,
+          "LF": 48,
+          "CR": 0,
+          "sha256": "1b5e4218d2685b47865b30b77ca651784043ced0e50b65d2bfcf1dd8c3704db9",
+          "git_blob": "77816440835ba35f5b8703a0f9f1fe91419cf22e"
+        },
+        "acceptance_identity_file": {
+          "bytes": 7100,
+          "LF": 174,
+          "CR": 0,
+          "sha256": "7dc31321294faa478dda16c52484571f63b86e9055eb436c158f3922d7db1f39",
+          "git_blob": "256e34bdbf68825a6b8a6dc98d26d3c62fb72244"
+        }
+      },
+      "canonical_sources": [
+        {
+          "local": "positive-matrix-scalar-response-investigation/sources/mpc-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/8934ffded918b27d4fc3a64b5fce77f61c405654/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/completed-path-growth-and-native-gaussian-response/author/sources/mpc-main.md"
+        },
+        {
+          "local": "positive-matrix-scalar-response-investigation/sources/mpc-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/8934ffded918b27d4fc3a64b5fce77f61c405654/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/completed-path-growth-and-native-gaussian-response/author/sources/mpc-review.md"
+        },
+        {
+          "local": "positive-matrix-scalar-response-investigation/sources/cmu-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md"
+        },
+        {
+          "local": "positive-matrix-scalar-response-investigation/sources/cmu-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md"
+        }
+      ],
+      "actual_author_reception": "COMPLETE; actual writing-author reception, saved readbacks and exact final bindings received by root. See the unchanged acceptance and actual final root closure."
+    },
+    {
+      "label": "BSC",
+      "author": "bounded-response-scalar-comparison-investigation",
+      "review": "bounded-response-scalar-comparison-review",
+      "author_file_count": 34,
+      "review_file_count": 6,
+      "authors": [
+        "/root"
+      ],
+      "reviewer": "/root/two_terminal_review",
+      "complete_nonauthor_votes": 1,
+      "root_or_developer_extra_votes": 0,
+      "remaining_required": 0,
+      "optional": 0,
+      "blockers": 0,
+      "proof_repairs": 0,
+      "direct_publication": {
+        "main": "work/batch37-bounded-observer/bounded-response-and-scalar-pool-observer.md",
+        "ledger": "work/batch37-bounded-observer/source-reading-ledger.md",
+        "freeze": "work/batch37-bounded-observer/author-freeze.json",
+        "manifest": "work/batch37-bounded-observer/source-manifest.json",
+        "requests": "work/batch37-bounded-observer/review-requests.md",
+        "report": "msg/batch37-bounded-observer/independent-review.md",
+        "review_ledger": "msg/batch37-bounded-observer/source-reading-ledger.md",
+        "receipt": "msg/batch37-bounded-observer/review-receipt.json",
+        "acceptance": "work/batch37-bounded-observer/author-review-acceptance.md",
+        "acceptance_identity_file": "work/batch37-bounded-observer/author-review-acceptance-identity.json"
+      },
+      "main": "bounded-response-scalar-comparison-investigation/bounded-response-and-scalar-pool-observer.md",
+      "ledger": "bounded-response-scalar-comparison-investigation/source-reading-ledger.md",
+      "freeze": "bounded-response-scalar-comparison-investigation/author-freeze.json",
+      "manifest": "bounded-response-scalar-comparison-investigation/source-manifest.json",
+      "requests": "bounded-response-scalar-comparison-investigation/review-requests.md",
+      "report": "bounded-response-scalar-comparison-review/independent-review.md",
+      "review_ledger": "bounded-response-scalar-comparison-review/source-reading-ledger.md",
+      "receipt": "bounded-response-scalar-comparison-review/review-receipt.json",
+      "acceptance": "bounded-response-scalar-comparison-investigation/author-review-acceptance.md",
+      "acceptance_identity_file": "bounded-response-scalar-comparison-investigation/author-review-acceptance-identity.json",
+      "final_identities": {
+        "main": {
+          "bytes": 20700,
+          "LF": 224,
+          "CR": 0,
+          "sha256": "c26cedbcfd5dbbd98f08604f156316c6745795c0bb12ba493d83e33e9dde97f8",
+          "git_blob": "18fb846cd0385a8363b66b0c5cebbe3626af99f3"
+        },
+        "ledger": {
+          "bytes": 10213,
+          "LF": 46,
+          "CR": 0,
+          "sha256": "a2214a9a669291ece99081da20d15b3faba9a1cef2f5d70270d73a681a76ecc9",
+          "git_blob": "d46a675bdc255cce78bd438203fd89b373d844c8"
+        },
+        "freeze": {
+          "bytes": 12153,
+          "LF": 307,
+          "CR": 0,
+          "sha256": "e8ac271c40c1f71e60dc657dda6e29f9a9805bc660dcd22e9a83067ad7cc66e6",
+          "git_blob": "6a1d7944171f0a700bc6e19c195000a4e2973ce8"
+        },
+        "manifest": {
+          "bytes": 27408,
+          "LF": 698,
+          "CR": 0,
+          "sha256": "e303a845b4d1c5dc62361ac60376432a4d1822b5c6960625d8ae305b34646000",
+          "git_blob": "1ee73f37f659ab13ec30bbf03158942d051cef73"
+        },
+        "requests": {
+          "bytes": 3554,
+          "LF": 16,
+          "CR": 0,
+          "sha256": "d68a4a77de5c4106780cc6e2fce564e1e1adc42c1f51518d8d69820d20abfd63",
+          "git_blob": "fbed1913f8d09c3cc802476c9704c75bd41b2b91"
+        },
+        "report": {
+          "bytes": 29250,
+          "LF": 284,
+          "CR": 0,
+          "sha256": "dabab1f974b22c35f89121119f40d4c374e3f9674004c46e4afa53a6557b8520",
+          "git_blob": "7a7334d74c0089664ae21f34d584202de47a5be7"
+        },
+        "review_ledger": {
+          "bytes": 19163,
+          "LF": 105,
+          "CR": 0,
+          "sha256": "a10720b1851b3b2403f833cdab78ff5a3f11cee2a86fefe8af53ce13cb60f576",
+          "git_blob": "ae2024784214190763ff90ef6e34f2f8f842efae"
+        },
+        "receipt": {
+          "bytes": 11785,
+          "LF": 268,
+          "CR": 0,
+          "sha256": "7beb8f19fb0bc185a1c2c82ee407aaafe9fe94f0523d46f730a834cae4ff762d",
+          "git_blob": "1434dd3ac6260c9678a96ccc8b877d199c6c82e7"
+        },
+        "acceptance": {
+          "bytes": 8897,
+          "LF": 41,
+          "CR": 0,
+          "sha256": "434676d60be2cae71841f988480742feb031fd2832ee4f769951634563b98f75",
+          "git_blob": "8e0886dc86a6af891d8c21ded04407e9136b9fdc"
+        },
+        "acceptance_identity_file": {
+          "bytes": 6446,
+          "LF": 163,
+          "CR": 0,
+          "sha256": "8aaa74cd68e70b3254ff624b7804a57e3c551916cfd5e3788149d66e1c00bf24",
+          "git_blob": "8389af1dbbfdd54136d88f83aa9e4dee86b625f0"
+        }
+      },
+      "canonical_sources": [
+        {
+          "local": "bounded-response-scalar-comparison-investigation/sources/cmu-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md"
+        },
+        {
+          "local": "bounded-response-scalar-comparison-investigation/sources/cmu-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md"
+        }
+      ],
+      "actual_author_reception": "COMPLETE; actual writing-author reception, saved readbacks and exact final bindings received by root. See the unchanged acceptance and actual final root closure."
+    },
+    {
+      "label": "OSF",
+      "author": "original-scalar-floor-investigation",
+      "review": "original-scalar-floor-review",
+      "author_file_count": 15,
+      "review_file_count": 5,
+      "authors": [
+        "/root/two_terminal_review"
+      ],
+      "reviewer": "/root/conformal_os_bridge",
+      "complete_nonauthor_votes": 1,
+      "root_or_developer_extra_votes": 0,
+      "remaining_required": 0,
+      "optional": 0,
+      "blockers": 0,
+      "proof_repairs": 0,
+      "direct_publication": {
+        "main": "work/batch37-exterior-coalescence/checkpoint-01-exterior-coalescence.md",
+        "ledger": "work/batch37-exterior-coalescence/source-reading-ledger.md",
+        "freeze": "work/batch37-exterior-coalescence/checkpoint-receipt.json",
+        "manifest": "work/batch37-exterior-coalescence/source-manifest.json",
+        "report": "msg/batch37-exterior-coalescence/independent-review.md",
+        "review_ledger": "msg/batch37-exterior-coalescence/source-reading-ledger.md",
+        "receipt": "msg/batch37-exterior-coalescence/review-receipt.json",
+        "acceptance": "work/batch37-exterior-coalescence/author-review-acceptance.md",
+        "acceptance_identity_file": "work/batch37-exterior-coalescence/author-review-acceptance-identity.json"
+      },
+      "main": "original-scalar-floor-investigation/checkpoint-01-exterior-coalescence.md",
+      "ledger": "original-scalar-floor-investigation/source-reading-ledger.md",
+      "freeze": "original-scalar-floor-investigation/checkpoint-receipt.json",
+      "manifest": "original-scalar-floor-investigation/source-manifest.json",
+      "report": "original-scalar-floor-review/independent-review.md",
+      "review_ledger": "original-scalar-floor-review/source-reading-ledger.md",
+      "receipt": "original-scalar-floor-review/review-receipt.json",
+      "acceptance": "original-scalar-floor-investigation/author-review-acceptance.md",
+      "acceptance_identity_file": "original-scalar-floor-investigation/author-review-acceptance-identity.json",
+      "final_identities": {
+        "main": {
+          "bytes": 16766,
+          "LF": 168,
+          "CR": 0,
+          "sha256": "a73b53dfadda19a1b9e07c0a4488f72b9552f7bbb1e250e9d1837df317c419f3",
+          "git_blob": "7a2f53bc94627f28afde4e9acc39aeac80481372"
+        },
+        "ledger": {
+          "bytes": 15601,
+          "LF": 79,
+          "CR": 0,
+          "sha256": "d6a4be5266cc475300d81b252c5cc17b2a50403dd05ae0b2eb3f010b0149561b",
+          "git_blob": "7332f0d3141ecfdc92f14b4ef42bf839cb1b027c"
+        },
+        "freeze": {
+          "bytes": 10460,
+          "LF": 233,
+          "CR": 0,
+          "sha256": "4ec9c7860ae765c41781dbfb3abec7fecc16e1ac41b41a0dddba46c2d503af3a",
+          "git_blob": "8e59069d955e3e6ae6ebf09e7b1e0ccd51d7a58a"
+        },
+        "manifest": {
+          "bytes": 18620,
+          "LF": 406,
+          "CR": 0,
+          "sha256": "57ddff658350b288591c9a587da0505a2d60f7ab8eac63f4661aea27c60844f3",
+          "git_blob": "d25cd1cda43504b001bd954f28443fe5c27e5fba"
+        },
+        "report": {
+          "bytes": 23296,
+          "LF": 225,
+          "CR": 0,
+          "sha256": "148c0abfd3233fb023c6557dead141823bea904ebb2dee80ea6a18484cd7bbbe",
+          "git_blob": "08a93a85c32ee8df3704e4ea6962a1fb1dd0d0b1"
+        },
+        "review_ledger": {
+          "bytes": 12963,
+          "LF": 69,
+          "CR": 0,
+          "sha256": "91f654925c0c29ff13a490ab53823014fe7c4f4387540d74ecd63b28307da770",
+          "git_blob": "791b7fe99e94debc58327919634aba6cfa65dff2"
+        },
+        "receipt": {
+          "bytes": 17817,
+          "LF": 466,
+          "CR": 0,
+          "sha256": "5f833950cce486cc8791e34de98e2f2f9f6cf78cf1cb66184f75ce2345c1a849",
+          "git_blob": "fb7254bdc453952e15da3e4ab067f09e916b8145"
+        },
+        "acceptance": {
+          "bytes": 10679,
+          "LF": 47,
+          "CR": 0,
+          "sha256": "794c9f7b8663c454382a97d3edf21b74d5bab94dda629b9b3549523f1d811463",
+          "git_blob": "cf224db8feaa967e1961678fd50bbb793987b052"
+        },
+        "acceptance_identity_file": {
+          "bytes": 12495,
+          "LF": 295,
+          "CR": 0,
+          "sha256": "b32175a4c2ba4b5490e311aa15e1148f981f91c8d5113f1020ddbf63b61cdf0d",
+          "git_blob": "bb0f4dea29e731c2dd2bfa796331103ea6756d57"
+        }
+      },
+      "canonical_sources": [
+        {
+          "local": "original-scalar-floor-investigation/sources/rpf-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130413dc1ac54ffe59042c6835ab98e9beb8eb7a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md"
+        },
+        {
+          "local": "original-scalar-floor-investigation/sources/rpf-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/130413dc1ac54ffe59042c6835ab98e9beb8eb7a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-root-fusion-and-parity-measurable-irm-pool-response.md"
+        },
+        {
+          "local": "original-scalar-floor-investigation/sources/irm-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/8934ffded918b27d4fc3a64b5fce77f61c405654/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/completed-path-growth-and-native-gaussian-response/author/sources/irm-main.md"
+        },
+        {
+          "local": "original-scalar-floor-investigation/sources/irm-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/8934ffded918b27d4fc3a64b5fce77f61c405654/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/completed-path-growth-and-native-gaussian-response/author/sources/irm-review.md"
+        },
+        {
+          "local": "original-scalar-floor-investigation/sources/cmu-main.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md"
+        },
+        {
+          "local": "original-scalar-floor-investigation/sources/cmu-review.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md"
+        }
+      ],
+      "actual_author_reception": "COMPLETE; actual writing-author reception, saved readbacks and exact final bindings received by root. See the unchanged acceptance and actual final root closure."
+    },
+    {
+      "label": "WE",
+      "author": "wheel-embedding-development",
+      "review": "wheel-embedding-review",
+      "author_file_count": 26,
+      "review_file_count": 34,
+      "authors": [
+        "/root/noncollision_response_review"
+      ],
+      "reviewer": "/root/native_covariance_development",
+      "complete_nonauthor_votes": 1,
+      "root_or_developer_extra_votes": 0,
+      "remaining_required": 0,
+      "optional": 0,
+      "blockers": 0,
+      "proof_repairs": 0,
+      "direct_publication": {
+        "main": "work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md",
+        "ledger": "work/batch37-wheel-embedding/source-reading-ledger.md",
+        "freeze": "work/batch37-wheel-embedding/author-freeze.json",
+        "manifest": "work/batch37-wheel-embedding/source-manifest.json",
+        "requests": "work/batch37-wheel-embedding/review-requests.md",
+        "report": "msg/batch37-wheel-embedding/independent-review.md",
+        "review_ledger": "msg/batch37-wheel-embedding/source-reading-ledger.md",
+        "receipt": "msg/batch37-wheel-embedding/review-receipt.json",
+        "review_external": "msg/batch37-wheel-embedding/review-external-identity.json",
+        "review_manifest": "msg/batch37-wheel-embedding/source-reading-manifest.json",
+        "acceptance": "work/batch37-wheel-embedding/author-review-acceptance.md",
+        "acceptance_identity_file": "work/batch37-wheel-embedding/author-review-acceptance-identity.json"
+      },
+      "main": "wheel-embedding-development/wheel-embedding-and-overlap-gate.md",
+      "ledger": "wheel-embedding-development/source-reading-ledger.md",
+      "freeze": "wheel-embedding-development/author-freeze.json",
+      "manifest": "wheel-embedding-development/source-manifest.json",
+      "requests": "wheel-embedding-development/review-requests.md",
+      "report": "wheel-embedding-review/independent-review.md",
+      "review_ledger": "wheel-embedding-review/source-reading-ledger.md",
+      "receipt": "wheel-embedding-review/review-receipt.json",
+      "review_external": "wheel-embedding-review/review-external-identity.json",
+      "review_manifest": "wheel-embedding-review/source-reading-manifest.json",
+      "acceptance": "wheel-embedding-development/author-review-acceptance.md",
+      "acceptance_identity_file": "wheel-embedding-development/author-review-acceptance-identity.json",
+      "final_identities": {
+        "main": {
+          "bytes": 28240,
+          "LF": 300,
+          "CR": 0,
+          "sha256": "7117c3361fa04eda3d903a9b26cb68048a06e1bacfb52554c76f8d7ce75a5cd7",
+          "git_blob": "0e9734e9e93fc541a575eb04ce31acc39d73d6c9"
+        },
+        "ledger": {
+          "bytes": 14180,
+          "LF": 72,
+          "CR": 0,
+          "sha256": "4a63994037469426d6f3ffa18b3eb86cd5c8aa1a59dfa839dc02154d6014f613",
+          "git_blob": "7b9f9f8d5c4afb7fabf77d4dfc60cea5db324196"
+        },
+        "freeze": {
+          "bytes": 29995,
+          "LF": 95,
+          "CR": 0,
+          "sha256": "21151e19feec5909c30c574c9c7d638675db863805513072066d2a677de6adee",
+          "git_blob": "ed95c288bda549ee580762c9ea1f02f358946080"
+        },
+        "manifest": {
+          "bytes": 33762,
+          "LF": 95,
+          "CR": 0,
+          "sha256": "1ae8a9986633bcbf27cc3d7ae935e16b7aa9911001fe54550fd7b8073dc680bb",
+          "git_blob": "610f681e41f209dff13aa8f3faefb44d8beace0b"
+        },
+        "requests": {
+          "bytes": 5538,
+          "LF": 22,
+          "CR": 0,
+          "sha256": "2a13eada52d76e87c012046770913887031de15e380faaac7691c47077cb3cfd",
+          "git_blob": "9c29ece8b802ad2b7910653b5ebd9000c9d6f94f"
+        },
+        "report": {
+          "bytes": 40429,
+          "LF": 366,
+          "CR": 0,
+          "sha256": "9ce6a32c0b79922c7b119a36490fb390e5c6b2f5d632c1e2feeedb91d1adfdac",
+          "git_blob": "ccfa2993e44d3e15e695c8a92bafa1da247b48a4"
+        },
+        "review_ledger": {
+          "bytes": 19115,
+          "LF": 101,
+          "CR": 0,
+          "sha256": "c2015e7b3b2300fadf529453a51c558ceeadb4cda3daeeb8e514bb3262145394",
+          "git_blob": "3be80417e80204fcfb8c0973c272be77ab742a39"
+        },
+        "receipt": {
+          "bytes": 24110,
+          "LF": 104,
+          "CR": 0,
+          "sha256": "02a3eda2a06d6bdfa873161639508b3bfe706abad6c985a190ff35a2484bcf58",
+          "git_blob": "8377ca8b1754b71e5171064629c214a710aac14c"
+        },
+        "review_external": {
+          "bytes": 5502,
+          "LF": 28,
+          "CR": 0,
+          "sha256": "dc723bbd4b4cf94a5d9fd829639e1895674704852eda31a243d5266f5995756f",
+          "git_blob": "c023fb9650800697caf5fe43add436269f263239"
+        },
+        "review_manifest": {
+          "bytes": 27362,
+          "LF": 50,
+          "CR": 0,
+          "sha256": "f1a7cbdc0a6b3f949d52ad511b1d76f1a8fa18f2c36138b34d434f849772dc8b",
+          "git_blob": "5ddb0c18519d6ef6309ee326f2f0738ef2321b1a"
+        },
+        "acceptance": {
+          "bytes": 17219,
+          "LF": 115,
+          "CR": 0,
+          "sha256": "e1c75741d2c6a3fa9dd3b3a38b96fb4def22a3ebe25a7115b5205e5e4f6867eb",
+          "git_blob": "ecf03a24f5d2bb1ca64297a4f11e729e4df3ddd9"
+        },
+        "acceptance_identity_file": {
+          "bytes": 75468,
+          "LF": 250,
+          "CR": 0,
+          "sha256": "e5d70fa0c4a25f83ed468065e7d6b115902618bbf1086c32e15c5541ae568a9d",
+          "git_blob": "507a1f1b6442ce98115ca8cd602bd5f4571d3545"
+        }
+      },
+      "canonical_sources": [
+        {
+          "local": "wheel-embedding-development/sources/NQ.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/4286cb6dc07f85934a8f1e381a9a30d622f36933/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-native-kernel-covariance.md"
+        },
+        {
+          "local": "wheel-embedding-development/sources/NQR.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/4286cb6dc07f85934a8f1e381a9a30d622f36933/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch31-review-native-covariance.md"
+        },
+        {
+          "local": "wheel-embedding-development/sources/TI.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-three-terminal/three-terminal-native-refinement.md"
+        },
+        {
+          "local": "wheel-embedding-development/sources/TIR.md",
+          "url": "https://github.com/ACACIA0047/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch33-three-terminal/independent-review.md"
+        }
+      ],
+      "actual_author_reception": "COMPLETE; actual writing-author reception, saved readbacks and exact final bindings received by root. See the unchanged acceptance and actual final root closure."
+    }
+  ],
+  "all_actual_receptions_complete": true,
+  "root_reading": {
+    "PMS": "Root sole mathematical author; own complete current main and exact source scope in original ledger; complete final review286 and ledger119, checkpoint25, receipt selected full protocol/binding scope, actual acceptance48 and identity174 whole saved readbacks. Prior root reception remains exact.",
+    "BSC": "Root sole mathematical author; main224, original ledger46, requests16, formation51 and freeze307 wholly read as recorded; complete final report284, ledger105 and checkpoint21 freshly read; actual receipt and author reception reading scopes in BSC acceptance. Old source readings reused only as personally recorded.",
+    "OSF": "Root integrating reader, not the writing author or an independent vote. Complete main168, report225, author ledger79, reviewer ledger69, original receipt233, source manifest406, reviewer receipt466 and actual acceptance47/identity295 read. Exact immediate source reuse and new RPF/IRM source review readings are scoped in osf-root-reception.md.",
+    "WE": "Root integrating reader, not a mathematical developer or independent vote. Complete main300, report366, ledger101, review receipt104, review external28 and actual author acceptance115 read. Acceptance identity250 was fully parsed and selected complete role/formation fields inspected; no whole250 semantic claim. Exact immediate source reuse and canonical custody are scoped in we-root-reception.md.",
+    "archive": "Complete JSON/content decoding and bytes/digests do not imply semantic whole reading of every ancestor, raw container or identity array. Source author/reviewer votes are not inherited.",
+    "research": "All mathematics hand analytic; no mathematical program, received helper, Actions or AGENTS2 contents."
+  },
+  "root_reception_reports": [
+    "we-root-reception.md",
+    "osf-root-reception.md"
+  ],
+  "final_reception_closure": {
+    "bytes": 227356,
+    "LF": 6179,
+    "CR": 0,
+    "sha256": "2f5395ca0cf8b088af31f01d1387e0a14f44354724111bdc306944a3885cc92e",
+    "git_blob": "3aa751eead3d88ba01702ef9cf1033aba80c72bf"
+  },
+  "source_locators": [
+    {
+      "path": "msg/positive-matrix-scalar-response-investigation/positive-matrix-scalar-response.md",
+      "original": "/workspace/scratch/99a2c69f634e/positive-matrix-scalar-response-investigation/positive-matrix-scalar-response.md",
+      "target": "work/batch37-positive-matrix/positive-matrix-scalar-response.md",
+      "url": null,
+      "bytes": 25151,
+      "LF": 251,
+      "CR": 0,
+      "sha256": "1cbfa05304246f025994cea7548a90fa964d7991891dbdc63360373e2c2c40c0",
+      "git_blob": "2d2285f6a39696bba86a6d1ba45b722fa7eca75b"
+    },
+    {
+      "path": "msg/positive-matrix-scalar-response-investigation/author-freeze.json",
+      "original": "/workspace/scratch/99a2c69f634e/positive-matrix-scalar-response-investigation/author-freeze.json",
+      "target": "work/batch37-positive-matrix/author-freeze.json",
+      "url": null,
+      "bytes": 8845,
+      "LF": 208,
+      "CR": 0,
+      "sha256": "fe6df75a8b7720432b8f940bb878a07621d7168fe6f454dc066a8261f394f18c",
+      "git_blob": "68ab43386e550289071494f430e1b7ea8500500d"
+    },
+    {
+      "path": "work/positive-matrix-scalar-response-review/independent-review.md",
+      "original": "/workspace/scratch/99a2c69f634e/positive-matrix-scalar-response-review/independent-review.md",
+      "target": "msg/batch37-positive-matrix/independent-review.md",
+      "url": null,
+      "bytes": 30922,
+      "LF": 286,
+      "CR": 0,
+      "sha256": "1a2d8ad9d15b0088ff422bb7ab0d17e0a1c417d7192e9caf14df21ebcd4f69e1",
+      "git_blob": "c71e85508d1971e4288648737fd17c8ed3c38daa"
+    },
+    {
+      "path": "work/positive-matrix-scalar-response-review/review-receipt.json",
+      "original": "/workspace/scratch/99a2c69f634e/positive-matrix-scalar-response-review/review-receipt.json",
+      "target": "msg/batch37-positive-matrix/review-receipt.json",
+      "url": null,
+      "bytes": 86039,
+      "LF": 364,
+      "CR": 0,
+      "sha256": "de4fafa6e29ee50e7e1c73825fea465f9a7f54180a4c88d1ade9379019e0eefe",
+      "git_blob": "b9ac76197fcaac081fc773e3438f97aa5dfeb175"
+    },
+    {
+      "path": "work/positive-matrix-scalar-response-review/source-reading-ledger.md",
+      "original": "/workspace/scratch/99a2c69f634e/positive-matrix-scalar-response-review/source-reading-ledger.md",
+      "target": "msg/batch37-positive-matrix/source-reading-ledger.md",
+      "url": null,
+      "bytes": 20569,
+      "LF": 119,
+      "CR": 0,
+      "sha256": "52cb8b0f1ee07245656b23f47b041d922a05754c7c42d399217290fe40aeab1f",
+      "git_blob": "c290b2b7782256ac6867496326d84f66f857d66b"
+    },
+    {
+      "path": "msg/batch37-wheel-embedding/inputs/wheel-embedding-and-overlap-gate.md",
+      "original": "/workspace/scratch/99a2c69f634e/wheel-embedding-review/inputs/wheel-embedding-and-overlap-gate.md",
+      "target": "work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md",
+      "url": null,
+      "bytes": 28240,
+      "LF": 300,
+      "CR": 0,
+      "sha256": "7117c3361fa04eda3d903a9b26cb68048a06e1bacfb52554c76f8d7ce75a5cd7",
+      "git_blob": "0e9734e9e93fc541a575eb04ce31acc39d73d6c9"
+    },
+    {
+      "path": "msg/batch37-wheel-embedding/inputs/author-freeze.json",
+      "original": "/workspace/scratch/99a2c69f634e/wheel-embedding-review/inputs/author-freeze.json",
+      "target": "work/batch37-wheel-embedding/author-freeze.json",
+      "url": null,
+      "bytes": 29995,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "21151e19feec5909c30c574c9c7d638675db863805513072066d2a677de6adee",
+      "git_blob": "ed95c288bda549ee580762c9ea1f02f358946080"
+    },
+    {
+      "path": "msg/batch37-wheel-embedding/inputs/sources/NQ.md",
+      "original": "/workspace/scratch/99a2c69f634e/wheel-embedding-review/inputs/sources/NQ.md",
+      "target": null,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4286cb6dc07f85934a8f1e381a9a30d622f36933/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-native-kernel-covariance.md",
+      "bytes": 29417,
+      "LF": 407,
+      "CR": 0,
+      "sha256": "6b05894258e734b02d9276b2ec3244b495845a9795937494a54ac61318a8dcca",
+      "git_blob": "2931c1ed0f8293da8b9bbaef24fa05f3456e5fb0"
+    },
+    {
+      "path": "msg/batch37-wheel-embedding/inputs/sources/NQR.md",
+      "original": "/workspace/scratch/99a2c69f634e/wheel-embedding-review/inputs/sources/NQR.md",
+      "target": null,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4286cb6dc07f85934a8f1e381a9a30d622f36933/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch31-review-native-covariance.md",
+      "bytes": 37344,
+      "LF": 279,
+      "CR": 0,
+      "sha256": "dfa070aa7d4314a3a562a2551a018b7b7462320405ce4163160104ec445283cd",
+      "git_blob": "bccefb1b1cd94f6077c21d3720cc7958f562a2cc"
+    },
+    {
+      "path": "msg/batch37-wheel-embedding/inputs/sources/TI.md",
+      "original": "/workspace/scratch/99a2c69f634e/wheel-embedding-review/inputs/sources/TI.md",
+      "target": null,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-three-terminal/three-terminal-native-refinement.md",
+      "bytes": 21757,
+      "LF": 302,
+      "CR": 0,
+      "sha256": "9df21f703fee2e96de3ff4d696c64c76322138dd5fe78699bd358bf93018f5e9",
+      "git_blob": "a2e4a2576ab7af95c0d13522fb5214fbab25816d"
+    },
+    {
+      "path": "msg/batch37-wheel-embedding/inputs/sources/TIR.md",
+      "original": "/workspace/scratch/99a2c69f634e/wheel-embedding-review/inputs/sources/TIR.md",
+      "target": null,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch33-three-terminal/independent-review.md",
+      "bytes": 38573,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "be7a11c3600bb32afde5395f1b41ce5b369ca9094812520351928c4963a4970d",
+      "git_blob": "533ee6f85d15e2673a1327a3ac0536977aeaf4b2"
+    },
+    {
+      "path": "msg/batch37-wheel-embedding/inputs/sources/AW.md",
+      "original": "/workspace/scratch/99a2c69f634e/wheel-embedding-review/inputs/sources/AW.md",
+      "target": null,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/b7b197ccdaaaeedafe16cce4d7114cac7a3e281c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md",
+      "bytes": 29264,
+      "LF": 443,
+      "CR": 0,
+      "sha256": "3a3b518b361b2a113ac3586d111d74f696ae526929271b9ae9c550693518ecc9",
+      "git_blob": "4e0b852b31420f9253564a402d92de84e8e9e626"
+    },
+    {
+      "path": "msg/batch37-wheel-embedding/inputs/sources/AWR.md",
+      "original": "/workspace/scratch/99a2c69f634e/wheel-embedding-review/inputs/sources/AWR.md",
+      "target": null,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/b7b197ccdaaaeedafe16cce4d7114cac7a3e281c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch36-arbitrary-wheel/independent-review.md",
+      "bytes": 34239,
+      "LF": 405,
+      "CR": 0,
+      "sha256": "db3229c58def889d808beddd880830931eec9e6a4f3abce180629c9c259317c7",
+      "git_blob": "5f5188f71bd566ecdacbd38fda211564896865e4"
+    }
+  ],
+  "archive": "input/batch37-source-bodies.json",
+  "source_map": "input/batch37-source-map.md",
+  "navigation_baselines": [
+    {
+      "path": "README.md",
+      "bytes": 76116,
+      "LF": 356,
+      "CR": 0,
+      "sha256": "25af706a405488d9a94ab4d4436f4942db0a83b6d0e725ce06dd657da7522b49",
+      "git_blob": "62178a56403d9a28208515855f68698e6946dc59"
+    },
+    {
+      "path": "output/continuation.md",
+      "bytes": 103352,
+      "LF": 584,
+      "CR": 0,
+      "sha256": "90754d1674fd7f8f190a6ec5a3abc3837ba55dec4cf19960095f575712f82dcf",
+      "git_blob": "5fefef8c2547c7cffbaeb520f7f7818abf286bc3"
+    },
+    {
+      "path": "output/status.md",
+      "bytes": 106908,
+      "LF": 372,
+      "CR": 0,
+      "sha256": "66a37f20100c924ae0cfc48b254688a4668995172291333d8ecd697ab2b9245a",
+      "git_blob": "f1606eb8c803385c429fecba01258ddfb0724210"
+    }
+  ],
+  "preservation": "Only selected own-unit paths. Fresh actual root/research trees and nonforce expected-parent update; all other research/root entries and unselected own blobs preserved.",
+  "review_counts": {
+    "whole_manuscripts": 4,
+    "whole_nonauthor_votes_each": 1,
+    "author_root_extra_votes": 0,
+    "current_required": 0,
+    "current_optional": 0,
+    "current_blockers": 0,
+    "current_proof_repairs": 0,
+    "historical_NW_required_resolved_remaining": [
+      1,
+      1,
+      0
+    ]
+  },
+  "execution": "Hand mathematics; root-owned text/JSON/path/byte/hash/link and exact literal scripts through uv. No mathematical programs, received helper, Actions or AGENTS2 contents.",
+  "original_target": "OPEN"
+}

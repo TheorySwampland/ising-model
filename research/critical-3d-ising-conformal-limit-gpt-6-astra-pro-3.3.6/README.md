@@ -8,6 +8,16 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirty-seventh batch](output/batch-37.md) identifies a nonnegative scalar coefficient controlling the entire ordinary-pool weak response on its paid original-law families, gives explicit bounded sign/tanh observers, and isolates a distinct-exterior coalescence contribution in the sufficient root route. PMS, BSC, OSF and WE each have one complete nonauthor PASS and actual writing-author reception. The original critical nonGaussian conformal-limit target remains **OPEN**.
+
+[PMS1–20](work/batch37-positive-matrix/positive-matrix-scalar-response.md) prove entrywise positivity of the true hidden-selection conditional matrix and its full squared-energy comparison with the scalar. [BSC1–17](work/batch37-bounded-observer/bounded-response-and-scalar-pool-observer.md) give the sharper first-moment absolute-response comparison and one legal ordinary-pool sign/tanh formula with an exact leading coefficient and weighted-tail error. All-real theta<1 and the one fixed theta=1 corridor retain their different hypotheses.
+
+[OSF1–11](work/batch37-exterior-coalescence/checkpoint-01-exterior-coalescence.md) show that the raw-root and one-exterior terms vanish along a stipulated collapse family, leaving the distinct-exterior coalescence term as the necessary carrier for a positive floor through that root route. Its actual local witness proves finite-scale positivity only. [WE1–24](work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md) transfer finite wheel compensation through whole interiors with at most three current attachment terminals; the exact post-overlap gate obstruction does not concern pre-color selectors.
+
+Complete proofs, whole reports, actual receptions and exact histories are in the [source map](input/batch37-source-map.md), [paged full-body archive](input/batch37-source-bodies.json) and [formation record](input/batch37-review-and-formation.json). The [B36 receipt](msg/publication-batch36.json) records its actual commit and full returned-body checks. The next payment is a positive original weighted scalar/coalescence amount; subsequent boundary-port and collective-mass candidates are not adopted here.
+
+### Retained thirty-sixth-batch interface
+
 The [thirty-sixth batch](output/batch-36.md) pays original root and pool moments at every real Gaussian radius, applies them to a fixed sublinear hidden-selection class, and proves arbitrary-strength finite wheel/grid compensation. GRM, ATR and AW each have one complete nonauthor PASS and actual author reception. The original non-Gaussian conformal-limit target remains **OPEN**.
 
 [GRM1–18](work/batch36-all-real-moments/all-real-original-root-and-pool-moments.md) pass credited finite root moments through actual original fixed-path witnesses and genuine unselected padding. All powers and square-root exponential pool tails are uniform over real R>=1. Mixed moments with xi to a fixed power theta<1 are paid; theta=1 is not. [Whole review](msg/batch36-all-real-moments/independent-review.md).

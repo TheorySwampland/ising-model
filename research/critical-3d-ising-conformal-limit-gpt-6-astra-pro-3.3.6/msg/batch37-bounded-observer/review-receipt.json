@@ -1,0 +1,268 @@
+{
+  "schema": "ising-3.3.6/BSC-whole-review-receipt/v1",
+  "formed_at_utc": "2026-10-12T23:49:50.367252+00:00",
+  "workspace_base": "/workspace/scratch/99a2c69f634e",
+  "reviewer": "/root/two_terminal_review",
+  "sole_mathematical_author": "/root",
+  "subject": {
+    "main": {
+      "path": "bounded-response-scalar-comparison-investigation/bounded-response-and-scalar-pool-observer.md",
+      "bytes": 20700,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "c26cedbcfd5dbbd98f08604f156316c6745795c0bb12ba493d83e33e9dde97f8",
+      "git_blob": "18fb846cd0385a8363b66b0c5cebbe3626af99f3"
+    },
+    "author_freeze": {
+      "path": "bounded-response-scalar-comparison-investigation/author-freeze.json",
+      "bytes": 12153,
+      "LF": 307,
+      "CR": 0,
+      "sha256": "e8ac271c40c1f71e60dc657dda6e29f9a9805bc660dcd22e9a83067ad7cc66e6",
+      "git_blob": "6a1d7944171f0a700bc6e19c195000a4e2973ce8"
+    },
+    "author_freeze_formed_at_utc": "2026-10-12T23:12:51.605792+00:00",
+    "original_inventory": {
+      "files": 32,
+      "bytes": 1025620,
+      "LF": 18808,
+      "CR": 0,
+      "exact_file_set_unchanged": true
+    }
+  },
+  "decision": {
+    "whole_manuscript": "PASS within its complete stated scope",
+    "numbered_claims": "BSC1–17",
+    "unnumbered_content": "All 224 current main LF, including scope, definitions, arguments, endpoints, countable limits, sharpness, comparison, formation and exclusions",
+    "review_request_groups": 10,
+    "required_changes": 0,
+    "optional_changes_requested": 0,
+    "blockers": 0,
+    "unresolved_objections": 0,
+    "author_proof_repairs": 0,
+    "reviewer_proof_repairs": 0,
+    "candidate_or_source_edits": 0,
+    "original_critical_3D_full_nonGaussian_conformal_limit": "OPEN"
+  },
+  "independence": {
+    "current_whole_nonauthor_votes": 1,
+    "supplemental_votes": 0,
+    "inherited_source_votes": 0,
+    "author_votes": 0,
+    "delegated_checkers": [],
+    "reviewer_BSC_development_role": "none",
+    "prior_roles": "Own PMS whole source review; older QC/MB/CP/UB/JP/NW/AW and other reviews disclosed, no transfer of votes. Historical NW required1/resolved1 stays intact. Separately writing author of OSF, whose actual authorized reception is not a BSC premise or vote."
+  },
+  "companion_bindings": [
+    {
+      "path": "bounded-response-scalar-comparison-review/checkpoint-01.md",
+      "bytes": 5644,
+      "LF": 21,
+      "CR": 0,
+      "sha256": "695affbf727c6b3c9ce0d4a06b3c0ba6f3ff04ff9851cd20d53e8db7a9f30569",
+      "git_blob": "59edb724e8059270d7f016c8efc9774101cbd359"
+    },
+    {
+      "path": "bounded-response-scalar-comparison-review/independent-review.md",
+      "bytes": 29250,
+      "LF": 284,
+      "CR": 0,
+      "sha256": "dabab1f974b22c35f89121119f40d4c374e3f9674004c46e4afa53a6557b8520",
+      "git_blob": "7a7334d74c0089664ae21f34d584202de47a5be7"
+    },
+    {
+      "path": "bounded-response-scalar-comparison-review/intake-inventory.json",
+      "bytes": 114057,
+      "LF": 3028,
+      "CR": 0,
+      "sha256": "3d29fc84503173de71750e5c0bc1c6f15d2ad12cac84ad9c711410aa3050935d",
+      "git_blob": "f9c7412d57456e453b0db38533dfc03dac2f00f4"
+    },
+    {
+      "path": "bounded-response-scalar-comparison-review/metadata-audit.json",
+      "bytes": 54450,
+      "LF": 1278,
+      "CR": 0,
+      "sha256": "70d0a95ebeae398b006c47e82b7e48deab8a684e5d8c94c7bea07f85c7703fc4",
+      "git_blob": "a87de4197fb56a3be192c603c809f170f75d1c99"
+    },
+    {
+      "path": "bounded-response-scalar-comparison-review/source-reading-ledger.md",
+      "bytes": 19163,
+      "LF": 105,
+      "CR": 0,
+      "sha256": "a10720b1851b3b2403f833cdab78ff5a3f11cee2a86fefe8af53ce13cb60f576",
+      "git_blob": "ae2024784214190763ff90ef6e34f2f8f842efae"
+    }
+  ],
+  "binding_schema": {
+    "identity_fields": [
+      "path",
+      "bytes",
+      "LF",
+      "CR",
+      "sha256",
+      "git_blob"
+    ],
+    "path_rule": "All relative paths resolve against workspace_base; every listed identity is the complete saved UTF-8 or raw file object.",
+    "git_blob_rule": "SHA1 of the byte sequence: ASCII blob, one space, decimal byte length, NUL, then complete file bytes.",
+    "input_sets": [
+      {
+        "bound_companion": "intake-inventory.json",
+        "JSON_pointer": "/protected_input_bindings",
+        "entries": 328,
+        "all_fields_recomputed_equal_at_this_formation": true
+      },
+      {
+        "bound_companion": "metadata-audit.json",
+        "JSON_pointer": "/additional_read_only_input_bindings",
+        "entries": 9,
+        "all_fields_recomputed_equal_at_this_formation": true
+      }
+    ],
+    "protected_distinct_input_paths": 337,
+    "author_inventory_set": {
+      "bound_companion": "intake-inventory.json",
+      "JSON_pointer": "/candidate_files",
+      "entries": 32,
+      "exact_file_set_and_all_fields_recomputed_equal": true
+    },
+    "prior_guarded_identity_rows_are_not_whole_semantic_reading_claims": true,
+    "receipt_identity": "This receipt is deliberately not self-hashed inside itself. Its full identity and actual saved readback completion are supplied by the later external final handoff.",
+    "closure": "The five exact companion objects plus the two explicit input-set pointers close the complete337 protected-input universe. No unlisted later source or proof is silently adopted."
+  },
+  "completed_metadata_scope": {
+    "audit_completed_at_utc": "2026-10-12T23:36:34.263415+00:00",
+    "all_author_JSON_documents": 15,
+    "live_full_identity_occurrences": 1630,
+    "unpathed_full_identity_occurrences_resolved": 6,
+    "total_full_identity_occurrences": 1636,
+    "boolean_flags_not_misclassified_as_hashes": true,
+    "current_source_and_support_copy_relations": 24,
+    "retained_PMS_source_copy_relations": 15,
+    "direct_complete_main_review_pairs": 4,
+    "actual_source_acceptance_targets": 3,
+    "literal_history_closures": 7,
+    "entire_old_MPC_decoded_bodies_revalidated": 2,
+    "fresh_network_GETs": 0,
+    "differences": 0,
+    "details_pointer": "metadata-audit.json: declaration_documents, unpathed_resolution_records, original_source_copy_checks, PMS_prior_source_copy_checks, direct_complete_source_pairs, actual_source_acceptance_targets, current_and_retained_source_literal_histories, old_MPC_raw_custody_revalidation."
+  },
+  "personal_source_reading": {
+    "complete_scope_document": "source-reading-ledger.md",
+    "immediate_bodies": 8,
+    "immediate_body_bytes": 230875,
+    "immediate_body_LF": 2093,
+    "whole_reading_basis": "My own exact prior complete PMS/WD/GRM main/review readings and own CP complete CMU main/review readings, all whole byte equalities and my frozen reading evidence rechecked. Not source authors or reviewers reading substituted for mine.",
+    "current_operative_ranges": {
+      "PMS_main": [
+        "30–158"
+      ],
+      "WD_main": [
+        "1–276",
+        "349–386"
+      ],
+      "WD_review": [
+        "258–268"
+      ],
+      "GRM_main": [
+        "120–178"
+      ],
+      "CMU_main": [
+        "120–183"
+      ]
+    },
+    "current_SSG_comparison_ranges": {
+      "main": [
+        "245–335"
+      ],
+      "review": [
+        "1–15",
+        "118–181",
+        "235–247"
+      ],
+      "role": "Probe-history and regularity comparison only; no SSG floor or source theorem adopted."
+    },
+    "current_source_acceptance_reading": "PMS acceptance48, identity174 and final44 wholly read; actual completion22:36:05.196360 UTC precedes candidate. WD acceptance56 and GRM acceptance48 are my exact prior whole PMS readings, with current copy and target checks. All formation JSON parsed, every nonidentity field read, every full identity independently checked.",
+    "old_raw_reading": "Entire old MPC container parsed; every request, root, wrapper, returned nonbody and error field read and both complete bodies newly matched to the exact prior whole-read plaintext. Other ancestor raw-container identities preserved, not new response/body-reading claims.",
+    "no_transitive_whole_ancestor_claim": true,
+    "mathematical_review": "Independent hand derivations are in the complete report. Source receipt metadata and source PASS labels are not proof."
+  },
+  "formation": {
+    "current_candidate_author_operations": 2,
+    "current_candidate_author_byte_change": 473,
+    "current_candidate_author_LF_change": 2,
+    "current_candidate_literal_replay": "Entire forward and reverse byte replay exact; full final main and both changed regions read. No separate current semantic whole first222-LF main reading claimed.",
+    "author_regularization_addition": "The tanh fixed-record Lipschitz addition is genuine prefreeze sole-author mathematics, not a BSC reviewer repair.",
+    "other_six_history_closures": "PMS author1 and reviewer2; WD author7 and reviewer2 plus recorded paragraph; GRM author4 and reviewer4, at the exact scopes and pointers in ledger and audit. Older pending and self-read flags remain historical.",
+    "current_reviewer_companion_modifications_after_first_save": 0
+  },
+  "saved_companion_readbacks_completed_before_this_formation": [
+    {
+      "file": "independent-review.md",
+      "LF": 284,
+      "actual_complete_ranges": [
+        "1–145",
+        "146–284"
+      ]
+    },
+    {
+      "file": "source-reading-ledger.md",
+      "LF": 105,
+      "actual_complete_ranges": [
+        "1–55",
+        "56–105"
+      ]
+    },
+    {
+      "file": "checkpoint-01.md",
+      "LF": 21,
+      "actual_complete_ranges": [
+        "1–21"
+      ]
+    },
+    {
+      "file": "metadata-audit.json",
+      "LF": 1278,
+      "actual_complete_ranges": [
+        "1–426",
+        "427–852",
+        "853–1065",
+        "1066–1278"
+      ],
+      "display_history": "Initial combined853–1278 display clipped; the two full shorter replacement ranges were actually read. No unresolved omitted portion."
+    },
+    {
+      "file": "intake-inventory.json",
+      "LF": 3028,
+      "actual_reading": "Entire JSON parsed; every candidate32 and protected328 full identity row recomputed; all other fields completely displayed and personally read. This is metadata inspection, not a false line-by-line semantic reading claim for repeated hash rows."
+    }
+  ],
+  "self_readback": {
+    "status_at_receipt_formation": "pending",
+    "required_next_action": "Personally display and read the entire saved receipt, then externally recompute its full identity and all five companions plus337 input guards. Publish actual completion and exact identity in final external handoff; do not rewrite this historical field."
+  },
+  "separate_authorized_OSF_action": {
+    "details": "metadata-audit.json /separate_OSF_author_reception; source-reading-ledger.md section6",
+    "actual_completed_at_utc": "2026-10-12T23:25:57.307613+00:00",
+    "new_OSF_author_records": 2,
+    "original_OSF13_and_review5_unchanged": true,
+    "BSC_proof_premise": false,
+    "BSC_votes_added": 0
+  },
+  "execution": {
+    "mathematics": "Hand analytic only",
+    "programs": "Only own fresh inline uv run --no-project text/file/JSON/bytes/hash/literal metadata",
+    "received_helpers_executed": 0,
+    "AGENTS2_contents_read": false,
+    "mathematical_or_numerical_or_symbolic_programs": 0,
+    "enumeration_simulation_parameter_scans_CAS_Actions": 0,
+    "repository_or_external_writes": 0,
+    "BSC_output_directory": "/workspace/scratch/99a2c69f634e/bounded-response-scalar-comparison-review"
+  },
+  "author_reception": {
+    "actual_BSC_writing_author_reception_at_this_formation": "not yet completed or preclaimed",
+    "remaining_author_action": "Actual complete reception and exact binding verification of this final review packet. No candidate/source mathematics or prose changes requested.",
+    "old_source_or_OSF_author_receptions_add_current_votes": 0
+  }
+}

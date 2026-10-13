@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-sixth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-12 UTC, after review of the thirty-seventh mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,17 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [thirty-seventh batch](batch-37.md) adopts PMS1–20, BSC1–17, OSF1–11 and WE1–24 after one complete nonauthor review and actual writing-author reception each. Exact current proofs and histories remain in the [source map](../input/batch37-source-map.md), [paged complete archive](../input/batch37-source-bodies.json) and [formation record](../input/batch37-review-and-formation.json).
+
+* [PMS](../work/batch37-positive-matrix/positive-matrix-scalar-response.md) pays the full selected matrix versus scalar comparison using complete-kernel entry signs and original higher moments.
+* [BSC](../work/batch37-bounded-observer/bounded-response-and-scalar-pool-observer.md) pays an absolute-response comparison with only a first mixed moment, then explicit ordinary-pool sign/tanh tests and a weighted-tail error. The actual likelihood and hidden posterior remain present.
+* [OSF](../work/batch37-exterior-coalescence/checkpoint-01-exterior-coalescence.md) identifies distinct exterior fragments joined through the root as the residual carrier for the existing sufficient root route under collapse. Its local finite-scale lower bound does not provide a positive limiting amount.
+* [WE](../work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md) composes exact three-terminal interior traces, transfers the finite wheel certificate, and distinguishes retained-overlap gates from admissible pre-color weights.
+
+Continue the same actual original-family weighted coalescence/scalar floor. The subsequent port-integration and collective-mass developments are candidates, not accepted B37 premises. No exponent, pure amplitude, full-mesh law, complete OS/clustering package or special-conformal implication has been supplied. The [B36 publication receipt](../msg/publication-batch36.json) preserves its actual remote history. The full original target remains **OPEN**.
+
+### Historical strongest interface after B36
 
 The [thirty-sixth batch](batch-36.md) adopts GRM1–18, ATR1–31 and AW1–36 with one complete nonauthor review and actual author reception each. The [paged archive](../input/batch36-source-bodies.json), [source map](../input/batch36-source-map.md) and [formation](../input/batch36-review-and-formation.json) retain exact proof bodies, paired sources, pending-to-final histories and preserved old required corrections.
 
