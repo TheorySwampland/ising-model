@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第七十批：原Gram正Volterra消衰减与条件障碍（2026-10-13）
+
+[报告](output/batch-70.md) · [采用核对](work/review-batch-70.md) · [来源](input/batch70-source.json)。原完整3D目标OPEN。
+
+- [PVU七件](work/original-gram-positive-volterra-undamping.md)获新完整非作者票1；实际root作者接收，发表采用新增0票。
+- 原同路径一次Gram的正Volterra消衰减级数、非负系数卷积和生成平方；0≤z≤γ的变化幂与质量/衰减率补偿超鞅支付γ加权级数。
+- γ<1的加权界不支付原未加权和；p改变时系数也改变。条件未来插入放大只否定统一逐记录收缩。
+- 原未加权Π平均级数、真正未衰减费用、moving Hessian及非线性预算、原三维非高斯共形全标度极限仍OPEN；条件原支持记录放大不推出Π平均发散。
+- [前批实际回执](input/batch69-publication-receipt.json)记录83d72523及14件422734 B固定raw全等。
+
 ### 第六十九批：组件可预测阻尼与联合质量、阻尼率费用（2026-10-13）
 
 [报告](output/batch-69.md) · [0票采用](work/review-batch-69.md) · [来源](input/batch69-source.json)。原完整3D目标OPEN。

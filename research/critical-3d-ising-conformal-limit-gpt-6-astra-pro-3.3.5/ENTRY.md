@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十九批，2026-10-13
+## 当前接续记录：第七十批，2026-10-13
+
+[报告](output/batch-70.md) · [采用核对](work/review-batch-70.md) · [来源](input/batch70-source.json) · [第69批实际回执](input/batch69-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
+
+[PVU](work/original-gram-positive-volterra-undamping.md)：原同路径一次Gram的正Volterra消衰减级数、非负系数卷积和生成平方；0≤z≤γ的变化幂与质量/衰减率补偿超鞅支付γ加权级数。
+
+带未来K比值的插入在原支持记录上可任意大，去掉该比值后的全时费用仍≤1/γ；故全受帽有限模型类没有统一逐记录严格收缩。原未加权Π平均级数、真正未衰减费用、moving Hessian及非线性预算、原三维非高斯共形全标度极限仍OPEN；条件原支持记录放大不推出Π平均发散。
+
+新完整非作者非盲数学独审1票，实际root作者接收；root与本次写作者/发表采用均0新独立票。前提作者及旧审者关系已披露，原来源路径见报告映射。
+
+## 历史接续记录：第六十九批，2026-10-13
 
 [报告](output/batch-69.md) · [0票采用](work/review-batch-69.md) · [来源](input/batch69-source.json) · [第68批实际回执](input/batch68-publication-receipt.json)。Unit仍为Ising 3.3.5。
 

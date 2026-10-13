@@ -1,5 +1,13 @@
 # Input
 
+## 第七十批来源：PVU（2026-10-13）
+
+[batch70-source.json](batch70-source.json)绑定原七件、完整真实三外门及root作者读取记录、19个直接对象/15个必要原节点与精确发表映射；[采用核对](../work/review-batch-70.md)新增0数学票。
+
+原同路径一次Gram的正Volterra消衰减级数、非负系数卷积和生成平方；0≤z≤γ的变化幂与质量/衰减率补偿超鞅支付γ加权级数。 原未加权Π平均级数、真正未衰减费用、moving Hessian及非线性预算、原三维非高斯共形全标度极限仍OPEN；条件原支持记录放大不推出Π平均发散。
+
+[前批实际回执](batch69-publication-receipt.json)确认83d72523与14件422734 B固定raw。第70批11新+3导航=14，1115/19/1134变为1126 blobs/19目录/1145项；1112旧非导航及其他unit/根共享项保留。
+
 ## 第六十九批来源：CPD（2026-10-13）
 
 [batch69-source.json](batch69-source.json)绑定真实七件、CDF作者外门163LF、审者外门139LF与形成门，记录实际读深及直接MCS/canonical指令映射；[采用核对](../work/review-batch-69.md)新增数学票0。
