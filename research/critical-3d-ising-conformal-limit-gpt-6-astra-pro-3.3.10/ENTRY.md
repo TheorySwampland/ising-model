@@ -939,3 +939,9 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 [完整有限证明](work/frontier-error-absorption-obstruction.md)排除一项统一局部吸收步骤：路径叶前沿的热导数为零，而候选 \(M\) 正；其过去完整费用为零或相对 \(M\) 趋零。严格正 Gaussian 限制、全实数远尾和环图当前度为二的版本都直接计算。
 
 远尾贡献是 \(o(V_R)\)，因此未反驳带该余项的宏观估计，也未提供原模型反例或正预算。[报告](output/batch-49.md)、[完整独审](msg/exploration-frontier-error-absorption-v2-review.md)、[来源](input/batch49-source.json)、[范围](msg/review-batch49-scope.md)。原问题仍 OPEN。
+
+## 57. 第五十批：有限 FK 源质量与响应
+
+[有限图证明](work/fk-source-mass-response.md)给任意pair的精确簇质量/协方差分解、非负源下的正下界、真实边的精确tilt及桥边检验。它适用于实际有限图，无平移不变或bubble假设。不同簇各自携带源质量的联合事件可作为既有邻点对预算的充分输入；原宏观联合概率仍未付。
+
+[报告](output/batch-50.md)、[完整独审](msg/batch50-fk-source-mass-response-review.md)、[来源](input/batch50-source.json)、[scope](msg/review-batch50-scope.md)。条件性KS诊断没有升级成定理，原目标仍 OPEN。

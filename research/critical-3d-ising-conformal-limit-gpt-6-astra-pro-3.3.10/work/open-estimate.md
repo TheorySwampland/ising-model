@@ -5617,3 +5617,16 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 取全实数 \(R\ge1,n=\lceil R^3\rceil\) 的 Gaussian 远尾例，虽然该比值趋零，原单位中的 \(M_e/V_R\le C e^{-R^4}/R^3\to0\)。这明确保留宏观 \(o(V_R)\) 容差的可能性。没有替换完整原模型，没有否定典型RI更新图估计，没有支付第48批正首达概率。
 
 接下来的有效目标应保留可累积的源质量/分离或其他真实几何信息。当前采用及来源范围见[报告](../output/batch-49.md)、[独审](../msg/exploration-frontier-error-absorption-v2-review.md)、[来源](../input/batch49-source.json)、[scope](../msg/review-batch49-scope.md)。原非高斯共形目标仍 OPEN。
+
+## 56. 第五十批：把 pair 响应的源分离写成有限 FK 质量
+
+对实际有限零场图、非负源 \(z\)，[FK主稿](fk-source-mass-response.md)证明
+\[
+ D_H(u,v)=2\phi_H[Z_{C_u}Z_{C_v}1_{\{u\not\leftrightarrow v\}}]
+       +\operatorname{Cov}_{\phi_H}\left(\sum_C Z_C^2,1_{\{u\leftrightarrow v\}}\right).
+\]
+余项由FKG非负；\(u,v\)可以不是实际边。因此 \(D_H(u,v)\ge2mn\,\phi_H(u\not\leftrightarrow v,Z_{C_u}\ge m,Z_{C_v}\ge n)\)。这可以直接代入已证明的邻点对预算；没有删边因子，也未证明它与完整预算等价。
+
+对实际边 \(e\)，删边后 \(t=\tanh\kappa_e,g^-=G_{H\setminus e}(u,v)\) 给 \(D_H(e)=(1-t^2)(1+t g^-)^{-2}D_{H\setminus e}(u,v)\)，因子至少 \(e^{-2\kappa_e}\)。桥边情形恰为 \(2(1-t^2)A_eB_e\)；同侧源势乘积不能替换跨侧源质量。
+
+未付输入仍是这些源质量/不连接联合事件在实际更新图上的累积下界，或有效利用非负协方差余项。不能通过两个质量边缘事件的FKG乘积、访问数量或与源无关的capacity直接支付。KS任意图点式推广仍是未证条件。见[报告](../output/batch-50.md)、[独审](../msg/batch50-fk-source-mass-response-review.md)、[来源](../input/batch50-source.json)、[scope](../msg/review-batch50-scope.md)。原非高斯共形问题 OPEN。

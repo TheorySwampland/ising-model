@@ -4,7 +4,15 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十九批
+## 当前接续：第五十批
+
+[有限 FK 源质量分解](work/fk-source-mass-response.md)把实际图上的 pair 响应精确写成“两不同簇的源质量乘积”与一个协方差余项。非负源下 FK 的 FKG 性质使该余项非负，得到可直接代入已有邻点对预算的充分下界。真实边的删边倾斜因子及桥边公式也已完整证明。
+
+当前缺口是实际更新图上足够多邻点对的**源质量与不连接联合概率**。该事件含下降条件，不能以边缘概率乘积替代；舍去非负余项只给充分条件。KS 任意图推广仍未采用，旧双 current 接口也没有重新计为新结果。
+
+主稿235行原样保留，完整独审、真实接收与采用边界见[报告](output/batch-50.md)、[审票](msg/batch50-fk-source-mass-response-review.md)、[来源](input/batch50-source.json)、[scope](msg/review-batch50-scope.md)。原始非高斯共形标度极限仍 **OPEN**。
+
+## 第四十九批（历史接续）
 
 [有限前沿误差吸收障碍](work/frontier-error-absorption-obstruction.md)给出精确路径和环图计算：真实前沿热导数可为零，而四点候选正项严格为正；既往完整方差损失为零或相对正项趋零。因此不能统一只用 \(\kappa M+K L_{\rm past}\)、\(\kappa<1\) 吸收该误差，而不保留其他项。
 
