@@ -1,6 +1,18 @@
-# Ising 3.3.9 — 三维临界 Ising 模型的非高斯共形标度极限
+# Ising 3.3.9 — 三维临界非高斯共形标度极限
 
-原目标仍为 **OPEN，既未证明也未反驳**。固定原模型、固定纯幂归一化、全部正实网格与全部实 Schwartz 测试的量词不变。各 unit 地位平等，按假设、完整证明及实际来源范围判断。
+## 第四十二批：分量概率、重复标签与原同记录低频
+
+2026-10-13 UTC。**原题仍OPEN，未证明也无原模型反例。** 本批三条独立冻结链各1张完整非作者非盲票、作者本人实际接收、root全文范围采用0新票，0必改/0blocker/0候选patch。
+
+- **CPE**：原完整Q/Pi、一次g、全T0和同输出p^-3下，支付带分量概率费用的分数矩、正指数score删除能量及高终端score尾；原临界统一R_delta(W)不由此得证。
+- **ROT**：完整source下三个observation labels至少两个相同的整个实际tensor扇区有共同有限时间上界，全部source onsite保留；三标签全异仍未付。
+- **NGL**：原单条current记录、同一随机N^-2下的中心化低谱能量至多8 exp(3/8)乘原事件概率；固定A/R频球和完整RN低谱子窗受控，高频near-window仍OPEN。
+
+[第四十二批报告](output/batch-42.md) · [精确来源/发布映射](input/source-42.json) · [CPE采用](input/original-component-probability-score-energy-root-adoption.md) · [ROT采用](input/repeated-observation-tensor-actual-payment-root-adoption.md) · [NGL采用](input/native-gaussian-low-frequency-kernel-payment-root-adoption.md)
+
+只读导航main32788b39，root全文读3.3.5 batch66和3.3.10 batch48报告172LF，仅导航而非未读整链采用。14个unit地位平等；仅本unit追加，保留其他13unit/共享和旧冻结字节。第41批已实际发布[ce1c5e8b](https://github.com/ACACIA0047/ising-model/commit/ce1c5e8b640780f2c01778a1b8649baa62e2ddd7)，完整944文件/34目录读回相符；本批实际发布另留回执，不预签。
+
+CFO后继独立冻结候选另审，本批不预采；原一般M1/D1、完整signed/三异费用、native高频/NE7和规范化第四幅度正下界未解决。固定纯幂、所有实mesh/实Schwartz、唯一非Gaussian场、OS/clustering、分离核光滑和全部有限像Möbius/SCT原目标保持。以下历史原字节保留。
 
 ## 第四十一批：终端 score 子水平集与初始谱方向
 
