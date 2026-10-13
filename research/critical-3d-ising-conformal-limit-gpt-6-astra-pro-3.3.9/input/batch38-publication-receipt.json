@@ -1,0 +1,833 @@
+{
+  "schema": "Ising-3.3.9-actual-publication-receipt-v1",
+  "unit": "Ising 3.3.9",
+  "batch": 38,
+  "root": "Lacia",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "own_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "actual_readback_UTC": "2026-10-13 01:26:22 UTC",
+  "commit": "bf48d5ee662b20d9fa81356e128e7258fa4e7b72",
+  "commit_created_UTC": "2026-10-13T01:25:50Z",
+  "actual_parent": "298991e80e60be9e89ba05dd2fc4e8c1e63cb7de",
+  "url": "https://github.com/ACACIA0047/ising-model/commit/bf48d5ee662b20d9fa81356e128e7258fa4e7b72",
+  "message": "Ising 3.3.9 batch38: native path budgets and conditional actual Gram mass damping",
+  "update_ref": {
+    "expected_sha": "298991e80e60be9e89ba05dd2fc4e8c1e63cb7de",
+    "sha": "bf48d5ee662b20d9fa81356e128e7258fa4e7b72",
+    "force": false,
+    "success": true
+  },
+  "actual_ref_GET": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main",
+    "object": {
+      "sha": "bf48d5ee662b20d9fa81356e128e7258fa4e7b72",
+      "type": "commit",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/bf48d5ee662b20d9fa81356e128e7258fa4e7b72"
+    }
+  },
+  "actual_commit_GET": {
+    "sha": "bf48d5ee662b20d9fa81356e128e7258fa4e7b72",
+    "node_id": "C_kwDOUxwH_toAKGJmNDhkNWVlNjYyYjIwZDlmYTgxMzU2ZTEyOGU3MjU4ZmE0ZTdiNzI",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/bf48d5ee662b20d9fa81356e128e7258fa4e7b72",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/bf48d5ee662b20d9fa81356e128e7258fa4e7b72",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-13T01:25:50Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-13T01:25:50Z"
+    },
+    "tree": {
+      "sha": "3456cb15f278e94e0b52febfff99d1ffb0ae383c",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3456cb15f278e94e0b52febfff99d1ffb0ae383c"
+    },
+    "message": "Ising 3.3.9 batch38: native path budgets and conditional actual Gram mass damping",
+    "parents": [
+      {
+        "sha": "298991e80e60be9e89ba05dd2fc4e8c1e63cb7de",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/298991e80e60be9e89ba05dd2fc4e8c1e63cb7de",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/298991e80e60be9e89ba05dd2fc4e8c1e63cb7de"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "trees": {
+    "own": "319d08194e1229e3a91a72c83976c0559f983843",
+    "research": "52d02b84423f2091d602647b8e2cc0a9ddbf4640",
+    "root": "3456cb15f278e94e0b52febfff99d1ffb0ae383c",
+    "own_blob_count": 809,
+    "own_directory_count": 28,
+    "own_recursive_entry_count": 837,
+    "recursive_truncated": false
+  },
+  "scope_verification": {
+    "changed_paths": 36,
+    "added": 35,
+    "modified": [
+      "README.md"
+    ],
+    "all_changed_paths_within_own_unit": true,
+    "old_non_README_preserved": 773,
+    "raw_copy_objects": 33,
+    "source_path_maps_exact": 142,
+    "preserved_peer_unit_count": 13,
+    "all_shared_objects_preserved": true,
+    "mathematical_programs_run": false
+  },
+  "actual_parent_research_entries": [
+    {
+      "path": ".gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-defect",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d154ce2105e0f907f19b6779e74007254f998101",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/d154ce2105e0f907f19b6779e74007254f998101"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e1a16daa37836119fd01a753249c3b668751fd92",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e1a16daa37836119fd01a753249c3b668751fd92"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9c6b3d396a2b1735c170c6f43eafb3cacc171ac1",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9c6b3d396a2b1735c170c6f43eafb3cacc171ac1"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2f73dc59d0f145fc4750c5a1d969a674c600eec7",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2f73dc59d0f145fc4750c5a1d969a674c600eec7"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "939522d419a2e225ab339fef4d01dd65dfdc7fbf",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/939522d419a2e225ab339fef4d01dd65dfdc7fbf"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7bd3b9414b7d16e305f33c1f82822d87dfe1d998",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7bd3b9414b7d16e305f33c1f82822d87dfe1d998"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "27568a63228dbd8fef1aac1f4036ffb3eed259db",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/27568a63228dbd8fef1aac1f4036ffb3eed259db"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7ca82b0648fc7147bd502edc56d315a5bd822a8c",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7ca82b0648fc7147bd502edc56d315a5bd822a8c"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d172285a5273d09af428596d8f77eb3aad646b94",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/d172285a5273d09af428596d8f77eb3aad646b94"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6bb2ff50e83d58ac132b953017ae52e4e8f6e7be",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/6bb2ff50e83d58ac132b953017ae52e4e8f6e7be"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+    }
+  ],
+  "actual_parent_root_entries": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+      "size": 47,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "size": 817,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "path": "AGENTS2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+      "size": 427,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+    },
+    {
+      "path": "research",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cd8eacf7047848aef79eb72bd8992bc314a6b6f5",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/cd8eacf7047848aef79eb72bd8992bc314a6b6f5"
+    },
+    {
+      "path": "sidecar",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+    },
+    {
+      "path": "template",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+    },
+    {
+      "path": "workflow",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+    }
+  ],
+  "new_research_entries": [
+    {
+      "path": ".gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-defect",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d154ce2105e0f907f19b6779e74007254f998101",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/d154ce2105e0f907f19b6779e74007254f998101"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e1a16daa37836119fd01a753249c3b668751fd92",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e1a16daa37836119fd01a753249c3b668751fd92"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9c6b3d396a2b1735c170c6f43eafb3cacc171ac1",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/9c6b3d396a2b1735c170c6f43eafb3cacc171ac1"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2f73dc59d0f145fc4750c5a1d969a674c600eec7",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2f73dc59d0f145fc4750c5a1d969a674c600eec7"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "939522d419a2e225ab339fef4d01dd65dfdc7fbf",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/939522d419a2e225ab339fef4d01dd65dfdc7fbf"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7bd3b9414b7d16e305f33c1f82822d87dfe1d998",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7bd3b9414b7d16e305f33c1f82822d87dfe1d998"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "27568a63228dbd8fef1aac1f4036ffb3eed259db",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/27568a63228dbd8fef1aac1f4036ffb3eed259db"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7ca82b0648fc7147bd502edc56d315a5bd822a8c",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/7ca82b0648fc7147bd502edc56d315a5bd822a8c"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "319d08194e1229e3a91a72c83976c0559f983843",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/319d08194e1229e3a91a72c83976c0559f983843"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6bb2ff50e83d58ac132b953017ae52e4e8f6e7be",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/6bb2ff50e83d58ac132b953017ae52e4e8f6e7be"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+    }
+  ],
+  "new_root_entries": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+      "size": 47,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "size": 817,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "path": "AGENTS2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+      "size": 427,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+    },
+    {
+      "path": "research",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "52d02b84423f2091d602647b8e2cc0a9ddbf4640",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/52d02b84423f2091d602647b8e2cc0a9ddbf4640"
+    },
+    {
+      "path": "sidecar",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+    },
+    {
+      "path": "template",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+    },
+    {
+      "path": "workflow",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+    }
+  ],
+  "prepublication_guard": {
+    "path": "/workspace/scratch/8adc72944d9b/batch38-prepublication-guard.json",
+    "actual_UTC": "2026-10-13T01:16:27.181028+00:00",
+    "distinct_paths": 180,
+    "mismatches": 0,
+    "git_blob": "624286f86649fa23d2ed07e0442dff13a342ec16"
+  },
+  "preupdate_guard": {
+    "path": "/workspace/scratch/8adc72944d9b/batch38-preupdate-guard.json",
+    "actual_UTC": "2026-10-13T01:25:49.806686+00:00",
+    "distinct_paths": 180,
+    "descriptors_checked": 180,
+    "mismatches": 0,
+    "git_blob": "75701448f8c88953d5b4b947e32019c065e8dc2d"
+  },
+  "staged_report_actual_fullread": {
+    "LF": 158,
+    "chunk": "a38083",
+    "truncated": false
+  },
+  "staged_README_new_prefix_actual_fullread": {
+    "LF": 24,
+    "chunk": "55877d",
+    "truncated": false,
+    "old_history_bytes": 152088,
+    "old_history_LF": 1705,
+    "old_history_git_blob": "3801115411213caa59b9ef4b194aca54fa59acbb"
+  },
+  "changed_path_identities": [
+    {
+      "path": "README.md",
+      "bytes": 154923,
+      "LF": 1729,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "7eba8a1f33061766282b5169575604ae8e7f037b9156df56d214d1117b4da7e0",
+      "git_blob": "40ee9b56fa20869cd5eca80b6f44556ef1dfb2af"
+    },
+    {
+      "path": "input/batch37-publication-receipt.json",
+      "bytes": 28336,
+      "LF": 833,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "3c545bf0cb3b3f46d38531fc1f83015296c338cb9261eaee5c04544baeb245fe",
+      "git_blob": "7a3bceedfcaa1ef246d4ad27d9bf15b5c723a0a2"
+    },
+    {
+      "path": "input/batch37-publication-verification.json",
+      "bytes": 612,
+      "LF": 20,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "058d91653ee384d4ab27892982412f205ce7fc5dbdda0214f417e853b7b97790",
+      "git_blob": "33f880636ad9d4521752e21b1ebc9b728f3e42c5"
+    },
+    {
+      "path": "input/batch38-navigation-77aa7d72.json",
+      "bytes": 39179,
+      "LF": 932,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "2a74ab70c7ad86d2d35d16d34366cd7958e104277b24133f672d83d15c689edf",
+      "git_blob": "47d599cd00007f574285bf45c95a0071d38d72c6"
+    },
+    {
+      "path": "input/batch38-navigation/batch38-peer3310-batch43-report.md",
+      "bytes": 13753,
+      "LF": 151,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "12fdc0aed8c4947f37d5a50976d9024a781c23093fdf7e0419245a6cb313f57c",
+      "git_blob": "7d1cf223b035dc9a3fb2257fb490fea6dfd41986"
+    },
+    {
+      "path": "input/batch38-navigation/batch38-peer337-batch037-report.md",
+      "bytes": 19949,
+      "LF": 294,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4819921f98d95627c19fd3c22785aa2a0737c31814b2ba4d851aadbad2548ecb",
+      "git_blob": "1ab8133d662f2fbc9a6169e0823d1667115cfb76"
+    },
+    {
+      "path": "input/batch38-navigation/batch38-peerbase-p77-report.md",
+      "bytes": 5068,
+      "LF": 33,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "30a8ffa0211ba98eb6251f1a2bcf1185bb74ddf6e360507da5fe8609ff63797e",
+      "git_blob": "f377bfe985b8ee109a355558f0c3daf9c93ecb79"
+    },
+    {
+      "path": "input/batch38-nip-review-final-guard.json",
+      "bytes": 33903,
+      "LF": 961,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "ca30456800f35a211a0fa2eceec0af5d49d80e9d00df464b9ed07109b11dd9d1",
+      "git_blob": "1ca42928e7ce98532432a52d29c71910748c29a5"
+    },
+    {
+      "path": "input/batch38-nip-root-final-guard.json",
+      "bytes": 35142,
+      "LF": 989,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "d51ebb0035ca8818b76149fbce0b819651cd46289610ce48f119e751b6b32b19",
+      "git_blob": "50fd5d654905aa5ec560352e2eaac0536829a738"
+    },
+    {
+      "path": "input/batch38-nip-root-preadoption-guard.json",
+      "bytes": 34394,
+      "LF": 962,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "62bafe2eeb21abe24590230706b75bc0e5a14c7ecc4446cdf6ebeb5b8dbdb877",
+      "git_blob": "7e4b0e1d44b387bd58016a7bbfdcadb202c4ee74"
+    },
+    {
+      "path": "input/batch38-wdm-root-final-guard.json",
+      "bytes": 17601,
+      "LF": 499,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4c53bfd9014adaa8ae7a46eed1335fd6aacb1a0568dee5bb91105526f72ebe5a",
+      "git_blob": "aa3742e42b105c8366e2f3bd8daf43279e77a1aa"
+    },
+    {
+      "path": "input/batch38-wdm-root-input-guard.json",
+      "bytes": 16471,
+      "LF": 463,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "086f094d44f160247bdb6a24bde521521665456ca90a9b3f0300cd61d964b5d5",
+      "git_blob": "69ad46e6770476acda851117e8492fea3ff04630"
+    },
+    {
+      "path": "input/batch38-wdm-root-preadoption-guard.json",
+      "bytes": 17464,
+      "LF": 505,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "da9c9d4790d35e2c4f3aa17e91fc51e563aaa8113c2f21a2c8ad12bd4ff24f1d",
+      "git_blob": "7e8789f5132b454437fdf0c49a6b39885bc0dc10"
+    },
+    {
+      "path": "input/forum-batch37-receipt.json",
+      "bytes": 1204,
+      "LF": 32,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "1ebc9ef5a5a3d2cb73941d2da7a5e8174803ec4d2459c3ca4a052f1900a15734",
+      "git_blob": "52acb687ae73777c27b4a61974b72d3e45685675"
+    },
+    {
+      "path": "input/forum-batch37.md",
+      "bytes": 4004,
+      "LF": 44,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "dbf26d7f3ba131b1b444816517bb39afa9e73a9a88a279baf164c3f3a52c2867",
+      "git_blob": "426cb7025ba7a3f3a08f1bfabd8b8963a78b3974"
+    },
+    {
+      "path": "input/native-interior-path-kernel-budget-root-adoption.md",
+      "bytes": 7846,
+      "LF": 78,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "7c5dcf9eae7557713647fc97e3c1f0ff034ff271d014a99bd83bd19a5a0050ff",
+      "git_blob": "a4260381a28a20bd2c1b2f91bc51e0997e24c2ae"
+    },
+    {
+      "path": "input/received/batch38/0b50d54aad2461efd3b0d8a1419802f449c5f85b-main.md",
+      "bytes": 23836,
+      "LF": 270,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "2e131e4f2d239f4676778d58989d357b59fe54a0ab955971216e70e2e4370346",
+      "git_blob": "0b50d54aad2461efd3b0d8a1419802f449c5f85b"
+    },
+    {
+      "path": "input/received/batch38/3850449a900a8750c967149685ec244901e3966e-native-interior-path-kernel-budget-forming-checkpoint.md",
+      "bytes": 5190,
+      "LF": 64,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "1fc2cc9d3819d49c0392e525065951736d616f72bafe0fedf8951554328b01e9",
+      "git_blob": "3850449a900a8750c967149685ec244901e3966e"
+    },
+    {
+      "path": "input/received/batch38/6e27600cd17552a1c483475f9c8592af0c8bf3d7-weighted-dobrushin-actual-mass-input-baseline.json",
+      "bytes": 12494,
+      "LF": 349,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "bce160244e7db2298c7e17ae63f96b2d575347016dca8bf2f811a0f800546a6e",
+      "git_blob": "6e27600cd17552a1c483475f9c8592af0c8bf3d7"
+    },
+    {
+      "path": "input/received/batch38/73d3dbb69f6c7ef4541438e80f1d213aaa723ecf-native-interior-path-kernel-budget-review-input-guard.json",
+      "bytes": 32364,
+      "LF": 905,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "2b6cebc727348ed5612f7f04e05182ac21cce75aee451bf2a6454a736247fd47",
+      "git_blob": "73d3dbb69f6c7ef4541438e80f1d213aaa723ecf"
+    },
+    {
+      "path": "input/received/batch38/a453caf9a53d56d981ca1da9a1005de1452bff70-review-actual-pair-score-contraction.md",
+      "bytes": 33863,
+      "LF": 383,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "5895f3264bcb380a60bdb5e40f76c08746306948f7ce5be1de07492fb1136f7e",
+      "git_blob": "a453caf9a53d56d981ca1da9a1005de1452bff70"
+    },
+    {
+      "path": "input/received/batch38/a8a9fd0e4bc61e50d5af39cc8724ed2b491848ed-weighted-dobrushin-actual-mass-source-scope.md",
+      "bytes": 13744,
+      "LF": 92,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "45a7a055c41e99fffb0884737a6f622bec6283dc64334c75765f9dcfdef36647",
+      "git_blob": "a8a9fd0e4bc61e50d5af39cc8724ed2b491848ed"
+    },
+    {
+      "path": "input/received/batch38/ffca59930599d3eef40d12e331b84212ba70bdc2-weighted-dobrushin-actual-mass-checkpoint.md",
+      "bytes": 7212,
+      "LF": 99,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "05e652c40d18d53c013235e6b1deb82813894154585a036dee60bb0a6ace0b96",
+      "git_blob": "ffca59930599d3eef40d12e331b84212ba70bdc2"
+    },
+    {
+      "path": "input/source-38.json",
+      "bytes": 168615,
+      "LF": 4552,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "3fcd13fef6e485213fadf4fc3823cf47d6eb52e68672a531981f5f757db4eb3e",
+      "git_blob": "85b088efcdbb338bb41cc63f7f5c612ff7cda2eb"
+    },
+    {
+      "path": "input/weighted-dobrushin-actual-gram-mass-damping-root-adoption.md",
+      "bytes": 10595,
+      "LF": 113,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "fa97fde0c77c547c40450b98f1d8390fa083d650600c4f4bb5c30c7ef530e68f",
+      "git_blob": "81b16a8260a7dd4660f26ace43a4dc03d355f302"
+    },
+    {
+      "path": "output/batch-38.md",
+      "bytes": 13115,
+      "LF": 158,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4f0f1926fa42429824d5c02177f3f06d5832648f77203e13dfb62721823e9244",
+      "git_blob": "00088494ee5624f0c236dcac302abbd11245cb0a"
+    },
+    {
+      "path": "work/native-interior-path-kernel-budget-author-acceptance.md",
+      "bytes": 11784,
+      "LF": 81,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "3a1c2ae23b35eaaacbb06b5271b289afb912cd4c3bb826213b5c51289596a443",
+      "git_blob": "38f220c629188a5cb3b917014dfef6da119eeade"
+    },
+    {
+      "path": "work/native-interior-path-kernel-budget-author-freeze.json",
+      "bytes": 53357,
+      "LF": 156,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "2c859b33d31763b7d509339f9609a8126893672ffbe407a8dbdbdedb8b999899",
+      "git_blob": "23374fedd4482edea0a7f93d4f94ddbdf1217678"
+    },
+    {
+      "path": "work/native-interior-path-kernel-budget-full-review.md",
+      "bytes": 16112,
+      "LF": 128,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f495c1c651957495dc8226e3c741b42eadcea34c83872af7f60f0eda1e5180e9",
+      "git_blob": "fb746cf2678c90aa0644a122ed8d2333f043a235"
+    },
+    {
+      "path": "work/native-interior-path-kernel-budget-review-delivery.json",
+      "bytes": 32199,
+      "LF": 219,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4db0532df19fce15481406158735b612cb2ddcba5c190cc9178e9f02a5468b36",
+      "git_blob": "c106ec9628cf52ea589d7aca694f0d575c8c6b2a"
+    },
+    {
+      "path": "work/native-interior-path-kernel-budget.md",
+      "bytes": 21570,
+      "LF": 340,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "608cfcfb070de5915870d476337a05a8497c258c70a16754607a5452839a273b",
+      "git_blob": "6714cf2b01a529aeeff39308680e5aae55745e76"
+    },
+    {
+      "path": "work/weighted-dobrushin-actual-gram-mass-damping-author-acceptance.md",
+      "bytes": 14784,
+      "LF": 79,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "3903ef1a774e31d43e5c5c59f2687c5eccbb878ab340a0ac64b00c9cdac74e31",
+      "git_blob": "6f203b323e9bb50c74949f0bd816f081722b1144"
+    },
+    {
+      "path": "work/weighted-dobrushin-actual-gram-mass-damping-author-freeze.json",
+      "bytes": 25922,
+      "LF": 196,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f2f3aa9ae2f5104fa981aef55b120978ffd676c3ddbb0656609c31fecefcd1b8",
+      "git_blob": "43337e273b07a2947ee533716d5a2de480450114"
+    },
+    {
+      "path": "work/weighted-dobrushin-actual-gram-mass-damping-full-review.md",
+      "bytes": 33684,
+      "LF": 296,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "cce66645c709fd02c3f9a04cea99e22fa4a34af538d055c13e07e5ceebe4b935",
+      "git_blob": "a6e70995b86d3c84a53cecf681703ce620f0990e"
+    },
+    {
+      "path": "work/weighted-dobrushin-actual-gram-mass-damping-review-delivery.json",
+      "bytes": 23646,
+      "LF": 185,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4e817fb98a077de6272b825db475700519dc9f1deb43dfe862457340d8fd2553",
+      "git_blob": "d6116f16bde7aa7edd49f1f3d390fe262a0495bd"
+    },
+    {
+      "path": "work/weighted-dobrushin-actual-gram-mass-damping.md",
+      "bytes": 31113,
+      "LF": 409,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "660df1bd62d2a895af014e6798ccd416687c4a1d61ea56b14442ce0925504631",
+      "git_blob": "13cb564b8b9eac8c31a7a87bb105d0d61d38d56b"
+    }
+  ],
+  "publication_navigation": {
+    "pinned_read_navigation": "77aa7d72f0d0cd788ff336f84c3d735b1791014d",
+    "pinned_reports_read_whole": [
+      "3.3.10 batch43 151 LF",
+      "3.3.7 batch037 294 LF",
+      "base unit p77 33 LF"
+    ],
+    "peer_main_proofs_and_review_chains_not_adopted": true,
+    "navigation_77aa_to_f1db": {
+      "status": "ahead",
+      "ahead_by": 5,
+      "returned_files": 300,
+      "complete_changed_file_list_not_claimed": true
+    },
+    "observed_parent_advancement": [
+      "f1db660cf3af5003ddf49f91d12dead31c3d0450",
+      "225578a181cadb71cdc2db20cbd36c9e7a555488",
+      "298991e80e60be9e89ba05dd2fc4e8c1e63cb7de"
+    ],
+    "old_f1db_ancestor_tree_objects_not_published_as_commit": true,
+    "newest_parent_own_tree_exact": "d172285a5273d09af428596d8f77eb3aad646b94",
+    "parent_advance_handling": "Reused the verified 36 blobs and own tree, rebuilt only the two ancestor trees on the actual newest parent; checked every shared and peer sibling tuple, complete 36-path compare, expected_sha and force:false.",
+    "AGENTS_md_actual_remote_fullread_after_publication": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "AGENTS2_metadata_only_body_not_read": true,
+    "github_cache_clear_api_exposed": false,
+    "github_cache_clear_claimed": false,
+    "cache_status": "Fresh ref and commit GETs, git-data writes and actual readback succeeded; concurrent peer commits were not treated as stale-cache failure."
+  },
+  "mathematical_status": "NIP and WDM closed in their expressly recorded original-law and extra-hypothesis scopes. WDM time-integrated actual second mass uses the first-mass derivative; the separate initial second-mass/deletion bound retains its older extra premise. TCI and NGP are not included in this batch. General native mean, original critical positive-time marked mass, full signed moving tensor and original non-Gaussian conformal scaling-limit target remain OPEN.",
+  "evidence_note": "Actual GitHub ref, commit and tree responses support publication and path preservation. Administrative byte/hash/path guards do not count as mathematical tests, semantic whole-source reads, or extra review votes."
+}

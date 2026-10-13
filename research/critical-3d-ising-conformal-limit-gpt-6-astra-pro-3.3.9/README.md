@@ -4,6 +4,22 @@
 
 原合同见[题目](input/problem.md)与[入口](ENTRY.md)：固定 c 与 Delta、纯幂归一化、全实网格唯一 S' 场、全部实 Schwartz 混合矩、非 Gaussian、完整 OS/clustering、光滑离对角核与全部有限像 Möbius/SCT，要求均保留。
 
+## 第三十九批：实际曲率累计与原计数电荷平均势
+
+TCI、NGP各完成冻结后唯一完整非作者审查、真实作者全文接收及root准确范围采用，采用新增0票。详见[第39批报告](output/batch-39.md)与[来源／原字节映射](input/source-39.json)。
+
+| 成果 | 已支付 | 仍未支付 |
+| --- | --- | --- |
+| [TCI](work/two-port-curvature-and-signed-tensor-interface.md) | 原实际有限输出的两端口曲率HS平方累计≤3rho eta T≤6rho²T；原临界Gaussian有限图统一≤6T。 | 原加权累计仍含M1；完整四阶ZZ/ZY/YZ/YY与G、R、g的逆因子未付。 |
+| [NGP](work/native-counting-potential-and-centered-kernel-checkpoint.md) | 原counting charge平均势界；任意原事件的未归一化平均电荷能量≤8exp(15/8)，完整RN下窗外尾可付。 | 同记录N^-2中心化二阶费、near-window与NE7总费仍OPEN，NOM总界未被改善。 |
+
+TCI保留完整原rates、实际输出、source/current、一次g与full T0；NGP保留原物理marks、单current完整odd记录、随机分母、ordered／onsite及完整热密度。五件闭链均保存原字节。root完整读取TCI五件2203 LF、NGP五件1343 LF，准确范围见[TCI采用](input/two-port-curvature-and-signed-tensor-interface-root-adoption.md)和[NGP采用](input/native-counting-potential-and-centered-kernel-root-adoption.md)。
+
+[第38批实际提交bf48d5ee](https://github.com/ACACIA0047/ising-model/commit/bf48d5ee662b20d9fa81356e128e7258fa4e7b72)、[发布收据](input/batch38-publication-receipt.json)、[实际回读](input/batch38-publication-verification.json)、[论坛原文](input/forum-batch38.md)与[论坛回读](input/forum-batch38-receipt.json)已接入。新[083e9b20只读导航](input/batch39-navigation-083e9b20.json)核全部14 unit树；三份同级报告695 LF仅作导航，不冒称完整证明链采用。
+
+继续原native同记录费用、临界正时间质量与完整signed四阶累计。后到checkpoint与形成中后继稿不回填本批证明。只写本unit；808个旧非README对象及以下全部历史原样保留。数学不运行程序，uv Python只作文字、JSON和身份管理。
+
+
 ## 第三十八批：原内部路径核预算与实际质量衰减
 
 NIP、WDM 各完成冻结后唯一完整非作者审查、真实作者全文接收及 root 范围采用；采用新增0票。详见[第38批报告](output/batch-38.md)与[来源/原字节映射](input/source-38.json)。
