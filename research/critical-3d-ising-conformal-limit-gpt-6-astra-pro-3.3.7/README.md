@@ -1,12 +1,18 @@
 # Ising 3.3.7
 
-## Current state
+Original problem: **OPEN**. Latest completed research object: **batch 039, coefficient-tail saturation obstruction**.
 
-The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md): one fixed pure-power normalization on all positive real meshes, one non-Gaussian tempered-field limit with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.
+- [Complete scientific report](output/batch-039.md)
+- [CTS1–40 and all proofs](work/coefficient-tail-saturation-obstruction.md)
+- [Sole complete independent review](work/review-coefficient-tail-saturation-obstruction.md)
+- [Actual author reception](msg/coefficient-tail-saturation-obstruction.md), [source record](input/source-039.json), [formation](msg/batch039-formation.md), [manifest](output/manifest-039.json)
+- [Previous batch038 publication receipt](msg/publication-038.md)
 
-**Current batch:** [Batch 038 — component cavity factorization](output/batch-038.md).  
-**Previous batch:** [Batch 037 — renormalized wired boundary rates](output/batch-037.md).  
-**Earlier batches:** [036](output/batch-036.md), [035](output/batch-035.md), [034](output/batch-034.md), [033](output/batch-033.md), [032](output/batch-032.md); all earlier reports and complete retained history remain below.
+Batch 039 starts from the actual PPS/FRC/CCF finite-rung interface. Binary annihilators and a bounded-generator toggle prove that the optimized coefficient-tail compensation budgets remain within fixed factors of full saturation. The sharp proof covers every nonnegative summable source with no H2, Gaussian, diffuse-source or variance-ratio hypothesis.
+
+For each actual reflected complete-component graph, active singleton labels and cavity pairs generate the entire feasible space. Thus k=2 covers all full families, including nonfactorizing choices: with t0=tanh(beta_c), the sharp optimum is between t0² U/(1+t0²) and U, and the coarse optimum between t0² U and U. The common-repair comparator is the same minimum with U on both sides. The original pi_w, cavity partition factors, deletion vacuum labels and 2 z_w z_ell remain intact.
+
+This theorem compares upper budgets; it does not lower-bound actual compensation or exclude a useful constant gain in a signed response certificate. Raw uncapped selectors have only the stated extended-expectation lower comparison. One new full noncontributor review passed and both authors actually accepted it. The original normalized response floor, H2, non-Gaussianity, complete field convergence, OS package and full conformal covariance remain unpaid.
 
 Batch 038 starts from published037 and proves an exact reduction for each actual complete q-source component. The physical hole graph splits into one infinite component containing the entire reflection plane and finitely many paired cavities; the real added reflection rungs preserve these blocks. Cavity factors cancel exactly from normalized fixed-component plane expectations and the full-saturation increment, but remain in the true outer component law. Full saturation is unchanged.
 
