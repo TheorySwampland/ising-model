@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十三批，2026-10-13
+## 当前接续记录：第六十四批，2026-10-13
+
+[报告](output/batch-64.md) · [采用核对](work/review-batch-64.md) · [来源](input/batch64-source.json) · [第63批实际回执](input/batch63-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[STPL](work/original-gram-stopped-two-port-loss.md)：原Π0一次Gram下，MCS正有限配对停时的停止前原K_t加权物理两端相互作用损失，累计≤√6ρT²/4；原全正Gaussian完整ρ≤1，所有有限T可用，无未付L(T)/M1右项。
+
+原K_t加权退出仍未付；配对停止不化为共同组件平方，实际p⁻³和生存核保留。完整signed moving remainder、正时间L/M1、moving H/g与原三维非Gaussian共形全题仍OPEN。
+
+新完整非作者独审1票，resume_slp_reception真实共同作者接收；作者与本批发布采用0新数学票。任意条件适应停止的两端势整数矩已手工证明；全部原Gaussian率与原完整T0/对角不变。
+
+## 历史接续记录：第六十三批，2026-10-13
 
 [报告](output/batch-63.md) · [采用核对](work/review-batch-63.md) · [来源](input/batch63-source.json) · [第62批实际回执](input/batch62-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
 

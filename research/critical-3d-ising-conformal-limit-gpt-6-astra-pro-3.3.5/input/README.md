@@ -1,5 +1,13 @@
 # Input
 
+## 第六十四批来源：STPL（2026-10-13）
+
+[batch64-source.json](batch64-source.json)绑定原七件、真实共同作者门及独立审者外门的完整实际内容、读深和直接接收节点，并明确peer固定commit映射；[采用核对](../work/review-batch-64.md)由真实共同作者完成，0新数学票。
+
+原Π0一次Gram下，MCS正有限配对停时的停止前原K_t加权物理两端相互作用损失，累计≤√6ρT²/4；原全正Gaussian完整ρ≤1，所有有限T可用，无未付L(T)/M1右项。 原K_t加权退出仍未付；配对停止不化为共同组件平方，实际p⁻³和生存核保留。完整signed moving remainder、正时间L/M1、moving H/g与原三维非Gaussian共形全题仍OPEN。
+
+[前批实际回执](batch63-publication-receipt.json)确认1ea984d7及14件550130 B固定raw。第64批11新+3导航=14，1049/19/1068变为1060 blobs/19目录/1079项；1046旧非导航及其他unit/根共享项原样继承。
+
 ## 第六十三批来源：MCS（2026-10-13）
 
 [batch63-source.json](batch63-source.json)绑定原七件、真实root作者门及独立审者外门的完整实际内容、明确的读深与必要原始节点；[采用核对](../work/review-batch-63.md)由共同作者完成，0新数学票。

@@ -1,0 +1,516 @@
+{
+  "schema": "ising335-STPL-complete-independent-review-evidence-v1",
+  "unit": "Ising 3.3.5",
+  "batch": 64,
+  "candidate": "original-gram-stopped-two-port-loss",
+  "created_at_utc": "2026-10-13T02:43:06.747382+00:00",
+  "reviewer": "/root/resume_cdf_reception",
+  "decision": {
+    "status": "PASS exact complete frozen finite scope ST1–27 and every unnumbered proof/definition/endpoint/source/freeze statement",
+    "required_mathematical_changes": 0,
+    "required_source_changes": 0,
+    "blockers": 0,
+    "candidate_patches": 0,
+    "new_complete_independent_STPL_votes": 1,
+    "old_MCS_TPL_RSC2_CDF_votes_transferred": 0,
+    "author_votes": 0,
+    "original_problem": "OPEN"
+  },
+  "qualification": {
+    "mathematical_authors": [
+      "/root",
+      "/root/resume_slp_reception"
+    ],
+    "reviewer_non_author": true,
+    "reviewer_blinded": false,
+    "first_STPL_body_reading": "Only after formal postfreeze assignment; no formation formula/proof/repair supplied or received.",
+    "prior_roles": "Reviewer was independent MCS reviewer and separate RSC2 mathematical author/actual receiver; roles disclosed, no claim of unrelated ancestors.",
+    "separate_research": "Separate deterministic-time weighted-exit research supplied no STPL formation formula, proof or repair; paused when assigned this review. No new theorem or batch65 claimed.",
+    "other_agents_reads_not_transferred": true
+  },
+  "frozen_three": [
+    {
+      "path": "/workspace/scratch/d781838df207/occupation_research/stopped_two_port_followup/original-gram-stopped-two-port-loss.md",
+      "bytes": 23993,
+      "lf": 564,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "85b4585a923cf533686a44dbaa82a552eb92f78b2aed645af28145d9c32c8627",
+      "git_blob_sha1": "2a08e82e9a8ee07df5f2cca52638ffff06f48745"
+    },
+    {
+      "path": "/workspace/scratch/d781838df207/occupation_research/stopped_two_port_followup/original-gram-stopped-two-port-loss-source.json",
+      "bytes": 31637,
+      "lf": 281,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "1c5b5c853fc49069cbb366063ec47f0b5af348ef0f4a316d376bd48862b22804",
+      "git_blob_sha1": "0af75eed23591ebb3ac2218d46582f7272ecbe9a"
+    },
+    {
+      "path": "/workspace/scratch/d781838df207/occupation_research/stopped_two_port_followup/original-gram-stopped-two-port-loss-author-freeze.json",
+      "bytes": 7982,
+      "lf": 154,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "7a1a22e6eee3d5d581d982892a6307ce3ed5cd31f636d871763c9f1b9944d6bd",
+      "git_blob_sha1": "27d8cf730b89c4052fc39ec6bd92de788afc0fac"
+    }
+  ],
+  "formation_external_gate": {
+    "path": "/workspace/scratch/d781838df207/stpl_formation_controls/final-external-handoff.json",
+    "bytes": 5290,
+    "lf": 149,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "9c73dbd6ebff07a39048558622fcaa17c6ac0ccf8c0174e02e6a07db4efe5226",
+    "git_blob_sha1": "5d2a00c0dccdf22d890449edb4efb347b04f6d8b"
+  },
+  "formation_gate_frozen_three_exact_equality_checked": true,
+  "review_body": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/stopped_two_port_followup/review-original-gram-stopped-two-port-loss.md",
+    "bytes": 19765,
+    "lf": 339,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "10b25bd4fc0175d9e2a42b1ed82d64f2c516132e82808399c95166d3d54a4f3a",
+    "git_blob_sha1": "86387369f70ee001e185eec403557c2bf347f2ab"
+  },
+  "actual_read_scope": [
+    {
+      "object": "STPL.main",
+      "mode": "FULL",
+      "lf": 564,
+      "ranges": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          420
+        ],
+        [
+          421,
+          564
+        ]
+      ],
+      "chunks": [
+        "d9f4c6",
+        "1d409c",
+        "ff2fe1"
+      ]
+    },
+    {
+      "object": "STPL.source",
+      "mode": "FULL",
+      "lf": 281,
+      "ranges": [
+        [
+          1,
+          90
+        ],
+        [
+          91,
+          170
+        ],
+        [
+          171,
+          281
+        ]
+      ],
+      "chunks": [
+        "c8d4be",
+        "d00278",
+        "517e05"
+      ]
+    },
+    {
+      "object": "STPL.freeze",
+      "mode": "FULL",
+      "lf": 154,
+      "ranges": [
+        [
+          1,
+          154
+        ]
+      ],
+      "chunks": [
+        "c3aef5"
+      ]
+    },
+    {
+      "object": "STPL.formation_gate",
+      "mode": "FULL",
+      "lf": 149,
+      "ranges": [
+        [
+          1,
+          149
+        ]
+      ],
+      "chunks": [
+        "e3da2a"
+      ]
+    },
+    {
+      "object": "MCS.main/source/freeze",
+      "mode": "Own actual previous same-session FULL462/805/143 during independent MCS review; exact bytes freshly matched. Not claimed newly FULL this STPL stage.",
+      "record": "mcs_review_controls/mcs-review-final-gate.json; MCS review evidence read_scope"
+    },
+    {
+      "object": "MCS.review/review_evidence/reviewer_gate",
+      "mode": "Own previous authored and genuinely final-FULL396/745/195; no old vote transfer. This stage exact input bytes matched."
+    },
+    {
+      "object": "MCS.acceptance",
+      "mode": "New FULL",
+      "lf": 93,
+      "ranges": [
+        [
+          1,
+          93
+        ]
+      ],
+      "chunks": [
+        "4c00f6"
+      ]
+    },
+    {
+      "object": "MCS.acceptance_evidence",
+      "mode": "New FULL",
+      "lf": 356,
+      "ranges": [
+        [
+          1,
+          356
+        ]
+      ],
+      "chunks": [
+        "8d2fdc"
+      ]
+    },
+    {
+      "object": "MCS.author_gate",
+      "mode": "New FULL",
+      "lf": 173,
+      "ranges": [
+        [
+          1,
+          173
+        ]
+      ],
+      "chunks": [
+        "37ef41"
+      ]
+    },
+    {
+      "object": "TPL.main",
+      "mode": "FULL528 across this same actual session; initial two intervals before STPL assignment, final tail during review",
+      "lf": 528,
+      "ranges": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          480
+        ],
+        [
+          481,
+          528
+        ]
+      ],
+      "chunks": [
+        "aafc8f",
+        "ea9686",
+        "1f125e"
+      ]
+    },
+    {
+      "object": "TPL.review",
+      "mode": "New FULL",
+      "lf": 304,
+      "ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          304
+        ]
+      ],
+      "chunks": [
+        "6251f1",
+        "698182"
+      ]
+    },
+    {
+      "object": "TPL.acceptance",
+      "mode": "New FULL",
+      "lf": 90,
+      "ranges": [
+        [
+          1,
+          90
+        ]
+      ],
+      "chunks": [
+        "ddcf4d"
+      ]
+    },
+    {
+      "object": "TPL.adoption",
+      "mode": "New FULL",
+      "lf": 83,
+      "ranges": [
+        [
+          1,
+          83
+        ]
+      ],
+      "chunks": [
+        "af5bce"
+      ]
+    },
+    {
+      "object": "TPL.freeze",
+      "mode": "PARTIAL necessary schema/unit/candidate/scope/sole_mathematical_author/authority_and_roles/proof_and_scope_checks/primary_sources/publication_and_limit_boundaries/pre_freeze_guard/next_required_steps",
+      "chunks": [
+        "2698df"
+      ],
+      "not_FULL": 525
+    },
+    {
+      "object": "TPL.delivery",
+      "mode": "PARTIAL all semantic decision, roles, actual reads, proof/boundary/primary-source/finalization and guards; input_objects not semantically FULL. Original main/free/review identity nodes separately replayed.",
+      "chunks": [
+        "2698df"
+      ],
+      "not_FULL": 89
+    },
+    {
+      "object": "TPL.source37",
+      "mode": "PARTIAL unit/batch/original_problem/actual_root_adoption_complete/votes/receptions/scope/actual_review_and_adoption/external_primary_root_scope/raw_copy_policy/publication_status; exact direct source nodes parsed separately.",
+      "chunks": [
+        "2698df"
+      ],
+      "not_FULL": 3436
+    },
+    {
+      "object": "TPL.guard",
+      "mode": "PARTIAL actual_UTC/distinct_paths/descriptors_checked/mismatches/identity_only_not_semantic_reading; six exact direct nodes separately parsed.",
+      "chunks": [
+        "2698df"
+      ],
+      "not_FULL": 419
+    },
+    {
+      "object": "instruction.AGENTS",
+      "mode": "Own prior FULL31 in same actual session, chunk78f506; exact bytes freshly protected. AGENTS2 never read."
+    },
+    {
+      "object": "instruction.problem",
+      "mode": "Own prior FULL20 during MCS review; exact bytes freshly protected; all original quantifiers retained."
+    }
+  ],
+  "all_claimed_FULL_outputs_untruncated": true,
+  "input_reads_completed_by_utc": "2026-10-13 02:37:07 UTC",
+  "external_primary": {
+    "url": "https://arxiv.org/html/2107.09243v3",
+    "own_actual_tool_reference": "turn104view0",
+    "own_actual_scope": "Finite setup48–52, Theorem1.1 61–66, Corollary1.3 72–78, signed-scaling limits69–81; direct official current opening.",
+    "used": "Finite ferromagnetic arbitrary-real-background mean-difference and covariance comparison, including induced fields/pins.",
+    "not_claimed": "No complete-paper/whole induction reread or new proof; no signed-field scaling monotonicity, current FKG or PSD deletion order.",
+    "FC11_precision": "Peer review9.2 and actual author/root acceptances explicitly limit FC11 to four-weight centering; general two-port maximum uses DSS."
+  },
+  "mathematical_gates": [
+    {
+      "id": "G01",
+      "scope": "ST2–3",
+      "status": "PASS",
+      "manual_verification": "Complete observed rho is explicit. Constant signal norm makes O_t sufficient; its innovation generator is Delta/2+m·grad. Conditional initial U preserves this actual output law; source-free observed blocks are not removed."
+    },
+    {
+      "id": "G02",
+      "scope": "ST4–6",
+      "status": "PASS",
+      "manual_verification": "Zero-field deletion gives symmetric entrywise-nonnegative B, not PSD. Root membership gives B_C(k,k)=q_k and g>=q_k^2. Expanding full T0 normalizes beta*g QxQ exactly once. Complete integer support, repeated endpoints, all ordered indices and common partition power -3 remain."
+    },
+    {
+      "id": "G03",
+      "scope": "ST7–8 potential",
+      "status": "PASS",
+      "manual_verification": "Physical boundary condition makes the four pins genuine conditional B laws. Positive four weights and FKG imply kappa>=0. Endpoint centering followed by DSS Cor1.3 gives kappa<=atanh gamma; finite support yields gamma<1. FC11 supplies centering only, exactly as accepted TPL review9.2."
+    },
+    {
+      "id": "G04",
+      "scope": "ST8 influence",
+      "status": "PASS",
+      "manual_verification": "DSS Theorem1.1 with arbitrary real background and nonnegative endpoint increment yields coordinate pin-mean width<=2 sqrt(q_i)c_i. Original m_B is their exterior-output-dependent mixture. Cov(s_B,sigma_a+sigma_b) Cauchy–Schwarz with complete rho yields eta<=2rho/(1+gamma)."
+    },
+    {
+      "id": "G05",
+      "scope": "ST8–9 derivatives",
+      "status": "PASS",
+      "manual_verification": "Each pin covariance is PSD and has norm<=rho by DSS plus zero-field domain comparison and absolute-vector quadratic form. Four original Hessian signs give upper Hessian rho/2. Global nonnegative e and a Taylor step -2grad(e)/rho give grad self-bound. Trace cancellation and the original four squared distances give Le<=eta/2, without a sign for Le."
+    },
+    {
+      "id": "G06",
+      "scope": "ST10–13 MCS",
+      "status": "PASS",
+      "manual_verification": "For p=2 exact K^2 drift is -2m+6Y+16h<=-2m+14Y. On theta=t wedge sigma, 14J-2m theta<=0. Finite-horizon Novikov and bounded optional sampling yield conditional stopped L2<=1. First positive return is distinct from naive b=0 hit; right-continuous filtration and full finite observation alphabet prove positive finite return only per fixed model."
+    },
+    {
+      "id": "G07",
+      "scope": "ST14–17 stopped integer moments",
+      "status": "PASS",
+      "manual_verification": "Polynomial chain rule yields L e^n<=n(eta+(n-1)rho)e^(n-1)/2. e bounded and grad self-bound justify stopped Ito. Nonnegative killed integrand is bounded by the stopped value; n=1 uses indicator<=1. Integrating the induction cancels n and gives (t/2)^n product_j(eta+jrho), including e=0 and eta=0."
+    },
+    {
+      "id": "G08",
+      "scope": "ST18–20 same-path multiplier",
+      "status": "PASS",
+      "manual_verification": "Conditional Cauchy–Schwarz on the same actual U-path space combines K_theta L2<=1 with stopped second moment<=eta(eta+rho)t^2/4. No independence assumed. eta<=2rho gives sqrt(6)rho t/2 and original probability integration plus Tonelli gives sqrt(6)rho T^2/4 for all finite T."
+    },
+    {
+      "id": "G09",
+      "scope": "ST21–23 genuine alive term",
+      "status": "PASS",
+      "manual_verification": "On t<sigma stopped and original integrands coincide; nonnegative stopped product bounds the alive term pointwise. Tonelli identifies the integral to T wedge sigma. Fixed-time conditional survival S_U(t,z) retains original p_tK_t and common p^-3. No random-time density or survival deletion is used."
+    },
+    {
+      "id": "G10",
+      "scope": "ST24–25 ordered labels",
+      "status": "PASS",
+      "manual_verification": "B_C(i,j)B_D(i,j)/g sums to one over full ordered indices. Multiplication by once-g Pi cancels one g without changing beta/T0. A diagonal zero potential does not remove Gram diagonals. Pair-dependent stopping cannot be factored into a common component-mean square. Different observables require their separate fees."
+    },
+    {
+      "id": "G11",
+      "scope": "ST26 original Gaussian and posterior pair",
+      "status": "PASS",
+      "manual_verification": "Infinite positive spectral measure and nonnegative lattice-Gaussian Fourier transform bound Gcrit*w by its zero value lambda. Finite free-domain comparison then gives qF<=w for unchanged original q. Strictly positive w ensures f>0 in all blocks and weighted Schur gives full rho<=1. The full physical B=V minus two endpoints makes the odds interaction J_ab+kappa; endpoint fields and direct J cancel only in the stated difference."
+    },
+    {
+      "id": "G12",
+      "scope": "all degeneracies",
+      "status": "PASS",
+      "manual_verification": "eta=0 uses nonnegative first moment, rational times and continuity; empty/unobserved/missing-contact/gamma=0 potentials vanish. t=0 treated directly, rho=0 means all q=0, and no-active-root uses raw zero without Pi normalization. Distinct-port claims are empty on fewer than two physical vertices."
+    },
+    {
+      "id": "G13",
+      "scope": "ST27 and original OPEN",
+      "status": "PASS scope",
+      "manual_verification": "Exact un-stopped split retains E[K_t e_t 1_exit]. Stopped K L2 is not an exit-time estimate for deterministic-time K_t. No uniform stopping window, moving signed Hessian/remainder domination, positive-time L/M1 payment or infinite-volume/mesh exchange follows. Complete original nonGaussian conformal target remains OPEN."
+    },
+    {
+      "id": "G14",
+      "scope": "sources and authorship",
+      "status": "PASS",
+      "manual_verification": "Old MCS stopping and peer TPL potential/derivatives remain old inputs. New integer stopped recursion and same-path Gram connection belong to STPL authors. Sole new STPL reviewer was not involved in formation; all old votes and author reception votes transfer zero."
+    }
+  ],
+  "direct_source_replay": {
+    "actual_utc": "2026-10-13T02:36:48.586731+00:00",
+    "record": {
+      "path": "/workspace/scratch/d781838df207/stpl_review_controls/direct-replay.json",
+      "bytes": 13010,
+      "lf": 320,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "2c9b5e6b74cef947d72c4998ed584b896a8297d12711ad70de9de6089894d386",
+      "git_blob_sha1": "e7e967cfc0d79d8ce089d9849501a4c3de43b5e9"
+    },
+    "source_carrier": {
+      "path": "/workspace/scratch/d781838df207/occupation_research/stopped_two_port_followup/original-gram-stopped-two-port-loss-source.json",
+      "bytes": 31637,
+      "lf": 281,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "1c5b5c853fc49069cbb366063ec47f0b5af348ef0f4a316d376bd48862b22804",
+      "git_blob_sha1": "0af75eed23591ebb3ac2218d46582f7272ecbe9a"
+    },
+    "direct_object_pointer": "/direct_objects",
+    "direct_object_count": 19,
+    "direct_manifest_sha256": "c87c4dc63eeeb7e7a53f4e0fd37a5858888399eb42cb8f60e4b26c25fc0f0ee8",
+    "original_routes_pointer": "/necessary_direct_node_bindings",
+    "original_route_count": 50,
+    "route_digest": "cba28e08b361303ad2995b12ee0dd43972685e9f62a2e6f9d1fabe829936d039",
+    "every_original_node_declared_field_matched": true,
+    "current_source_identity_nodes": 20,
+    "current_freeze_identity_nodes": 2,
+    "MCS_embedded_gate_exact": true,
+    "peer_mapping": "Exact historical paths plus explicit archived path; actual source37 copy_objects/source_path_map/guard_objects checked. No assumption foreign absolute path exists here.",
+    "old_1464_ancestor_replay": "Not redone or newly claimed. Accepted exact MCS carrier and prior actual own review retain their true history.",
+    "method": "Fresh own administrative script replay_direct.py; bytes/JSON/path only, no author helper or old checker executed."
+  },
+  "protection": {
+    "reference": {
+      "path": "/workspace/scratch/d781838df207/stpl_review_controls/direct-replay.json",
+      "bytes": 13010,
+      "lf": 320,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "2c9b5e6b74cef947d72c4998ed584b896a8297d12711ad70de9de6089894d386",
+      "git_blob_sha1": "e7e967cfc0d79d8ce089d9849501a4c3de43b5e9"
+    },
+    "records_pointer": "/protected23_records",
+    "count": 23,
+    "manifest_sha256": "02b110004533a12cfe65e28062e76d3bf649e4c02d1e1fe372fd299851e26227",
+    "direct19_plus_frozen3_digest": "48651998a07ac88205b9a8c0a7c67724c4a2b2413dde3cf7deb80bd32f83d20f",
+    "serialization": "Eight standard identity fields, absolute paths sorted; compact sorted-key ensure_ascii=False UTF8 row plus one LF. Routes retain original list order.",
+    "final_extension": "After actual final FULL of the two new review objects, final external gate will add their exact identities and recheck inputs. No future gate preclaimed."
+  },
+  "finite_scope_and_open": {
+    "paid": [
+      "All stopped integer e moments for any conditionally adapted stop under the original output.",
+      "Original MCS p2 stopping yields conditional E[K_theta e_theta]<=t sqrt(eta(eta+rho))/2<=sqrt(6)rho t/2.",
+      "Original once-Gram and ordered-entry alive cumulative two-port loss<=sqrt(6)rho T^2/4 for every finite T.",
+      "Original all-positive Gaussian q=w_R/lambda_R satisfies full rho<=1 on finite critical domains, including all real R>=1."
+    ],
+    "unpaid": [
+      "Deterministic-time original K_t e(O_t)-weighted exit after sigma.",
+      "Model-uniform positive time window, survival lower bound or exit tail.",
+      "Full signed moving Hessian/remainder domination, induced single-site fields, original positive-time L/M1 and H/g.",
+      "Infinite-volume Pi, current/output/volume/mesh exchanges, positive fourth amplitude and original complete 3D nonGaussian conformal limit."
+    ],
+    "all_original_quantifiers_retained": true,
+    "old_TPL_LSI_entropy_PLM_fees_are_not_new_proof_premises": "TPL LSI, entropy multiplier and old residual-fee bounds are not inputs to the stopping proof; their mere appearance in a fully read source does not expand dependency."
+  },
+  "historical_paths_and_publication": {
+    "scratch_paths": "Retain exact formation-time absolute/relative source identities; no assumption they automatically resolve after work publication.",
+    "future_mapping": "Publisher must provide explicit repository mapping without modifying frozen artifacts.",
+    "publication": "Pending; no remote commit, CAS or raw publication is asserted.",
+    "author_acceptance": "Pending for STPL; actual author must independently read and receive this final review. No author reading is signed here."
+  },
+  "methods": {
+    "mathematics": "Manual analytic reconstruction only",
+    "uv_python": "Administrative text/JSON/paths/bytes/LF/hash/time only",
+    "mathematical_programs": 0,
+    "simulations": 0,
+    "CAS": 0,
+    "mathematical_enumerations": 0,
+    "received_helpers": 0,
+    "old_checkers": 0,
+    "AGENTS2_reads": 0,
+    "frozen_candidate_writes": 0,
+    "other_unit_writes": 0,
+    "repo_navigation_remote_writes": 0
+  },
+  "finalization": {
+    "review_and_evidence_final_FULL": "Pending after this save. Reviewer must actually read both exact final saved bodies, then rerun fresh source/input checks and record completion in a separate external handoff gate.",
+    "historical_pending_policy": "Do not edit this save-time statement to pretend a self-read. A later real external gate and actual conversation handoff will close it.",
+    "self_hash": "No self-hash embedded.",
+    "future_author_reception_not_preclaimed": true
+  }
+}

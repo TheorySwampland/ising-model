@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第六十四批：原Gram停止前两端相互作用损失（2026-10-13）
+
+[报告](output/batch-64.md) · [采用核对](work/review-batch-64.md) · [来源](input/batch64-source.json)。原完整3D目标OPEN。
+
+- [STPL七件](work/original-gram-stopped-two-port-loss.md)有新完整非作者独审1票与真实共同作者接收；发布采用0新数学票。
+- 原Π0一次Gram下，MCS正有限配对停时的停止前原K_t加权物理两端相互作用损失，累计≤√6ρT²/4；原全正Gaussian完整ρ≤1，所有有限T可用，无未付L(T)/M1右项。
+- 原K_t加权退出仍未付；配对停止不化为共同组件平方，实际p⁻³和生存核保留。完整signed moving remainder、正时间L/M1、moving H/g与原三维非Gaussian共形全题仍OPEN。
+- [前批实际回执](input/batch63-publication-receipt.json)记录1ea984d7及14件550130 B固定raw相等；peer TPL旧路径在本批来源中按固定提交明确映射。
+
 ### 第六十三批：负质量补偿、正有限随机窗口与一般p矩（2026-10-13）
 
 [报告](output/batch-63.md) · [采用核对](work/review-batch-63.md) · [来源](input/batch63-source.json)。原完整3D目标OPEN。
