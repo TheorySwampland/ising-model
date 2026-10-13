@@ -8,6 +8,14 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: 138 — classical susceptibility control pays the logarithmic window
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** [Batch138](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch138-report.md) records the completely independently reviewed and actually author-accepted [SLW1--16](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/susceptibility-controlled-logarithmic-window.md). The classical bound chi(beta)<=C(beta_c-beta)^(-2), credited to Aizenman--Fernandez and derived from the printed same-beta differential inequality, gives D_chi<=36C lambda/s^2. With H=1+log(lambda)+2log^+(1/s) and ell=1+ceil(2H/a), the full numerical error is bounded by A_0(3+2/a)^2H^2/lambda+36C exp(-2)/lambda.
+
+For fixed positive s and the original critical Gaussian lambda_R=C_R/W_R, the accepted GT divergence and upper bound give ell_R->infinity, ell_R^2/lambda_R->0, D_chi exp[-a(ell_R-1)]->0 and ell_R/R->0 on all real R. The same-beta normalizer is retained. This pays a susceptibility/window premise, not an original-current event theorem, sufficient response amplitude, Binder floor or the full fixed-power/unique/Schwartz/OS/Mobius limit.
+
+The [complete review and actual reception](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-controlled-logarithmic-window.md) give one nonforming mathematical vote; a supplementary posterior record check remains pending actual receipt. Batches134--136 remain unpublished at their recorded offline recovery boundaries. CFR137 and SCW139 are separate candidates, not silently adopted here. The SCW139 prior-source note preserves the already stronger old critical growth contract; its coarse linear lower bound is not counted as a new growth payment.
+
 ### Current continuation: batch 133 — fourth-defect control of the true boundary response
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch133 report](output/batch133-report.md) adopts the fully reviewed [DPB1–33 manuscript](work/fourth-defect-and-boundary-potential-response.md). The true multiport numerator is exactly \(N_2=P-U/2\). A positive-source mixed fourth bound controls \(U\) by the same completed two-point cost that pays the actual loop normalizer, giving \(d\ge N_2/[\sqrt2(1+2L)]\). All port diagonals, repeated physical marks and original current partitions remain present.
