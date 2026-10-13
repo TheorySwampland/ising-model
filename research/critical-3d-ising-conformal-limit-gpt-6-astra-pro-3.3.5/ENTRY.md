@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十批，2026-10-13
+## 当前接续记录：第六十一批，2026-10-13
+
+[报告](output/batch-61.md) · [采用核对](work/review-batch-61.md) · [来源](input/batch61-source.json) · [第60批实际回执](input/batch60-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
+
+[CDF](work/original-current-cubic-deletion-and-forest.md)：一般有限图的余量矩阵是协方差核之和，因而半正定；这支付原双源平均下保留非负费用的三阶上界6。森林中额外逐项非负，把同一保留费用上界6推广到每个原固定根；旧 WPT 全正路径族给裸三阶常数6的尖锐下界。
+
+B_C 是删除差，未假设其半正定；协方差余量矩阵的半正定性不等于逐项非负。所有有序与物理重合槽、q_k=0但F_k>0的根、raw 零渠道与完整 w/q 均保留。
+
+完整非作者独审1票、root实际共同作者接收完成，发布采用0新数学票。一般图固定根的余量总和符号、裸三阶常数6和更弱费用条件仍 OPEN。K₂,₃ 只给负的单项协方差，没有构造总余量或裸三阶反例。原 Pi0 一次 Gram、实际 p⁻³、moving H 和原三维全题仍未支付。
+
+## 历史接续记录：第六十批，2026-10-13
 
 [报告](output/batch-60.md) · [采用核对](work/review-batch-60.md) · [来源](input/batch60-source.json) · [第59批实际回执](input/batch59-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
 

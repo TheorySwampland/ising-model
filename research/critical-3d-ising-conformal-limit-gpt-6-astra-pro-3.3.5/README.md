@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第六十一批：双 current 的三阶删除恒等式、双源平均与森林常数6（2026-10-13）
+
+[报告](output/batch-61.md) · [采用核对](work/review-batch-61.md) · [来源](input/batch61-source.json)。原完整3D目标OPEN。
+
+- [CDF七件](work/original-current-cubic-deletion-and-forest.md)已获完整非作者独审1票及真实作者接收；本批发布采用0新数学票。
+- 一般有限图的余量矩阵是协方差核之和，因而半正定；这支付原双源平均下保留非负费用的三阶上界6。森林中额外逐项非负，把同一保留费用上界6推广到每个原固定根；旧 WPT 全正路径族给裸三阶常数6的尖锐下界。
+- 一般图固定根的余量总和符号、裸三阶常数6和更弱费用条件仍 OPEN。K₂,₃ 只给负的单项协方差，没有构造总余量或裸三阶反例。原 Pi0 一次 Gram、实际 p⁻³、moving H 和原三维全题仍未支付。
+- [前批实际回执](input/batch60-publication-receipt.json)记录 86277f96 及14件525494B固定raw全部相等。
+
 ### 第六十批：原共同输出的停止似然预算与删除分数能量（2026-10-13）
 
 [报告](output/batch-60.md) · [采用核对](work/review-batch-60.md) · [来源](input/batch60-source.json)。原完整3D目标OPEN。
