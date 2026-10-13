@@ -925,3 +925,11 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 本批保留完整冻结正文及来源；当前采用在[报告](output/batch-47.md)、[新独审](msg/batch47-boundary-bfs-critical-thermal-recovery-review.md)、[作者接受](input/batch47-author-review-acceptance.json)、[非嵌套来源索引](input/batch47-source.json)和[范围记录](msg/review-batch47-scope.md)中单独列明。旧不可访问票不由摘要重造，也不与新票叠计。恢复检查点见[真实回执](output/publication-recovery-2026-10-13.json)。
 
 **尚未证明**存在固定 \(\varepsilon,p>0\)，使全部充分大实数 \(R\) 有 \(P(F_{N(R)}\ge\varepsilon V_R)\ge p\)。原三维非高斯共形全标度极限继续 **OPEN**。
+
+## 55. 第四十八批：停止证书与全实数 Gaussian 尺度传递
+
+[冻结主稿](work/stopped-bfs-geometric-transfer-candidate-frozen.md)证明可预测首达停止、完整有限 cylinder 剪枝以及实际热预算的响应下界。以 full-loss 核的单调性和 \(V_{\lambda r}\le\lambda^6V_r\)，把保留较弱强度 \(\alpha/(\lambda r_n)\) 的几何网格证书传递到全部实数 \(R\)。另有一个显式可测事件控制整个 \([r,\lambda r]\)，源费用仅付一次 \(\lambda^6\) 因子。
+
+第47批依赖、当前独审/作者接受与历史 pending 分别记录；冻结131行及来源不改。[报告](output/batch-48.md)、[新完整独审](msg/batch48-stopped-bfs-geometric-transfer-review.md)、[来源索引](input/batch48-source.json)、[采用范围](msg/review-batch48-scope.md)、[第47批实际发布回执](output/publication-batch-47.json)。
+
+**没有证明**一族有限首达证书的概率具有统一正下界。原 RI 宏观响应与原始非高斯共形标度极限仍 **OPEN**。

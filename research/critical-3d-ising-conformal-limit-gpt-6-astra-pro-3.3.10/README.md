@@ -4,7 +4,15 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十七批
+## 当前接续：第四十八批
+
+[停止式 BFS 与尺度传递](work/stopped-bfs-geometric-transfer-candidate-frozen.md)把第47批热预算变成有限首达证书：在累计 proposal 达到 \(\varepsilon V_R\) 的那次查询执行后停止。保留实际更新图、源端点及域误差，得到均值和概率下界；首达概率可由互斥的完整 RI cylinder 求和认证。
+
+本批还证明精确 Gaussian 方差比较 \(V_{\lambda r}\le\lambda^6V_r\)，并利用 full-loss 单调性，将强度 \(\alpha/(\lambda r_n)\) 的几何网格证书传递到所有实数尺度。一个共同源费用上包络给同一事件上的整段尺度区间响应界。**统一正概率的证书族仍未构造。** 这些是严格条件定理，未支付原宏观正响应或非高斯共形场目标。
+
+原冻结131行及来源/冻结记录原样保留。第47批依赖已经单独正式采用；本批的新完整独审与真实作者接收不回填早期 pending 记录。参见[报告](output/batch-48.md)、[完整独审](msg/batch48-stopped-bfs-geometric-transfer-review.md)、[作者接受](input/batch48-author-review-acceptance.json)、[来源索引](input/batch48-source.json)、[范围](msg/review-batch48-scope.md)与[第47批真实回执](output/publication-batch-47.json)。原始问题继续 **OPEN**。
+
+## 第四十七批（历史接续）
 
 [BE 边界探索与临界热预算](work/boundary-bfs-critical-thermal.md)保留原三维临界 Ising、完整 Gaussian、原方差以及全部实数尺度。真实 RI 的每个盒内占据分量都接触盒边界，因此先查边界、再沿已占据点进行 BFS，可以使每个内部 proposal 都有合法的已占据邻点。热权重始终在实际更新图上计算。
 

@@ -5583,3 +5583,27 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 这些估计消除抽样误差，**没有产生固定正概率的宏观预算**。精确有限 cylinder 公式仍须完整保留 signed inclusion-exclusion；诱导路径反例仍禁止用无权 frontier 频率或 pristine 图响应替代实际热预算。
 
 冻结正文、原来源与冻结记录保持不变。当前有界采用及完整新票/真实作者接收见[报告](../output/batch-47.md)、[独审](../msg/batch47-boundary-bfs-critical-thermal-recovery-review.md)、[来源](../input/batch47-source.json)和[范围](../msg/review-batch47-scope.md)。原场的非高斯性、唯一纯幂标度、全 Schwartz 联合矩、OS/clustering 和完整 Möbius/SCT 仍 OPEN。
+
+## 54. 第四十八批：停止式证书与完整尺度区间
+
+[停止式主稿](stopped-bfs-geometric-transfer-candidate-frozen.md)在 proposal 首次达到 \(\varepsilon V_R\) 时包含并执行越界查询，然后停止。令 \(H\) 为命中事件，单步上界 \(\tau_i/V_R\le Uh_R\) 给有限过冲；条件占据下界给 \(E\Theta_{\rm stop}\ge\varepsilon V_RP(H)/36\)。完整方差损失支配该实际部分和，所以
+\[
+ E d_E/V_R\ge\varepsilon P(H)/(36U)-E_N(w_R)/V_R-2p_u.
+\]
+种子损失省略为非负项，不额外扣费。互斥首达查询前 histories 的完整概率 \(\rho(A,B)\) 可有限求和；不得舍弃其 signed inclusion-exclusion 项。命中至少需要 \(\lceil\varepsilon/(Uh_R)\rceil\) 次查询。
+
+对 \(\lambda\ge1,1\le r\le R\le\lambda r\)，Gaussian Poisson 和给 \(V_r\le V_R\le V_{\lambda r}\le\lambda^6V_r\)。full-loss 核逐项非负且切口单调，共同 RI 耦合因而给
+\[
+ E d_E(O^{\alpha/R};w_R)/V_R
+ \ge\lambda^{-6}E d_E(O^{\alpha/(\lambda r)};w_r)/V_r-2p_{\alpha/R}.
+\]
+这项无探索的比较没有域误差，且明确保留网格端较弱强度。
+
+若 \(\lambda>1,r_n=r_0\lambda^n,r_0\ge1\)，在 \(\alpha/(\lambda r_n)\) 的有限停止树上选取 cylinder 家族，使其概率 \(q_n^{\rm cert}\ge q_*>0\) 对所有充分大 \(n\) 成立，并按 ORM 使域误差至多 \(\min\{1/r_n,\varepsilon/(576(\log2)U)\}\)，则全部实数尺度的均值响应 liminf 至少为 \(\varepsilon q_*/(36U\lambda^6)\)。同一源移除包络 \(Q_E(w_{\lambda r},O^{\alpha/r})\) 还给一个可测事件，其概率至少
+\[
+ q_r-e^{-\varepsilon/(288Uh_r)}
+ -1152(\log2)U\lambda^6p_{\alpha/r}/\varepsilon,
+\]
+且其上所有 \(R\in[r,\lambda r]\) 同时有 \(d_R/V_R\ge\varepsilon/(144(\log2)U\lambda^6)\)。这里 \(q_r\) 是弱强度首达概率；域误差满足前述阈值。比较先在未归一化 full loss 层进行，然后只除一次方差。
+
+**没有找到满足统一正概率前提的证书族。** 该网格充分条件不是同一强度下的等价条件，也不是完整非高斯共形场目标的等价刻画。当前采用及独立新票、作者实际接受、第47批依赖见[报告](../output/batch-48.md)、[来源](../input/batch48-source.json)、[范围](../msg/review-batch48-scope.md)。全部原场目标仍 OPEN。
