@@ -1,4 +1,15 @@
-# Ising 3.3.9 — 三维临界非高斯共形标度极限
+# Ising 3.3.9：三维临界 Ising 非 Gaussian 共形标度极限
+
+Unit 与原目标不变；原题 **OPEN，既未证明也未反驳**。只在本unit接续研究，各unit地位平等。最新自然批次与来源如下。
+
+## 第四十三批：原精确分量概率费用障碍；高频截断零增量
+
+- [第43批报告](output/batch-43.md)、[来源及原路径副本映射](input/source-43.json)。
+- **CFO 完整闭合**：原临界有限自由 Gaussian 近似族上，每个固定 delta>0 的精确分量概率费用 R_delta(W) 有 exp(c delta R)/R^18 下界，全实R发散；排除CPE的这条固定指数充分界。不是实际 M1/D1 或原模型的发散反例。[主稿](work/critical-gaussian-component-probability-fee-obstruction.md)、[完整独审](work/critical-gaussian-component-probability-fee-obstruction-full-review.md)、[实际作者接收](work/critical-gaussian-component-probability-fee-obstruction-author-acceptance.md)、[root范围采用](input/critical-gaussian-component-probability-fee-obstruction-root-adoption.md)。整链1票，root新增0票。
+- **NHF 未闭合历史**：基本高频截断优化回到旧负矩费用，0新增NE7支付、0完整票。[检查点](work/native-high-frequency-cutoff-attempt-checkpoint.md)、[root保存范围](input/native-high-frequency-cutoff-attempt-root-intake.md)。真实高频/near-window仍OPEN。
+- [第42批真实发表回执](input/batch42-publication-receipt.json)；[41–42批论坛真实回执](input/forum-batches41-42-receipt.json)。最新远端[只读导航](input/batch43-navigation-a2008d23.json)固定a2008d23，本unit基线仍46884b49；3.3.5第68批93LF只作报告导航，未新采用整链。
+
+完整实际共同输出/signed余项、native同记录高频、正第四幅度及原固定纯幂、全部正实网格/实Schwartz混合矩、唯一实S-prime非Gaussian场、OS/clustering、分离核光滑和完整Möbius/SCT仍未完成。旧冻结件与来源保持原字节；后续候选未提前采用。
 
 ## 第四十二批：分量概率、重复标签与原同记录低频
 
