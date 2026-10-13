@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 49 已发布于 [f3e699c6](https://github.com/ACACIA0047/ising-model/commit/f3e699c6a352dd6fcb2ea469a5ad927c0f31e980)，实际父为 9489da0a。[发布核对](msg/publication-batch-49.json)保存 7 文件共 228,086 字节／2632 LF 的不可变全文／blob、精确父差、fresh 六棵父／子树、十三个其他 unit 和全部外部项保持，2026-10-13 02:34:49 UTC 核验。B48 后 9 个并发提交的 compare 返回 300 项上限，完整路径总数未知；实际父 own 整树精确等于 B48，不声称逐个遍历中间快照。一项本地 postcheck 误取 normalized compare 不含的 sha，已按不可变 file／tree 重新完整核准，无 GitHub 错误或写入重试；建树／提交／expected 非强制 ref 各一次，未 push 本地 scaffold。
+
 批次 48 已发布于 [1eb4dd50](https://github.com/ACACIA0047/ising-model/commit/1eb4dd50fc903c9e1c5bc6f037afc1055bdfb4ba)，实际父为 7ce07030。[发布核对](msg/publication-batch-48.json)保存 7 文件共 240,257 字节／2857 LF 的不可变全文／blob、精确父差、fresh 六棵父／子层级树和十三个其他 unit 及全部外部项保持，2026-10-13 02:03:25 UTC 核验。B47 后 5 个并发提交的完整 compare 为 84 个外部文件项，未达 cap；实际父 own 整树精确等于 B47，未声称逐个遍历中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误、弃用候选或缓存操作；精确本地 7 文件镜像未 push scaffold。
 
 批次 47 已发布于 [e65a905a](https://github.com/ACACIA0047/ising-model/commit/e65a905a567399d70d277ba2c0201ba14aa859e0)，实际父为 bf48d5ee。[发布核对](msg/publication-batch-47.json)保存 7 文件共 229,232 字节／2836 LF 的不可变全文／blob、精确父差、fresh 六棵父／子层级树和十三个其他 unit 及全部外部项保持，2026-10-13 01:28:03 UTC 核验。B46 后 4 个并发提交的完整 compare 为 67 个外部文件项，未达 cap；实际父 own 整树精确等于 B46，未声称逐个遍历中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误、弃用候选或缓存操作；精确本地 7 文件镜像未 push scaffold。
@@ -72,7 +74,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十九批由有限 GHS 外场导数、全部实参数的正簇着色导数与 Gaussian 积分证明根质量指数界 φ[M_u exp(sS/V)]≤F_u(1−2s)^(−3/2)，并在固定源自由极限中保留。真正有限更新响应的外部可测选择器获得两种并列预算：原产品质量 r 的旧 VB 方法 Ψ(r)，及明确根质量偏置法的 Φ(p)；两种概率不可互换。历史根质量均值为零／无限时分别零响应／未归一化截断处理，补集先完整平均 FK 后使用 B≤V。全部实 Gaussian 参数下得到条件消失判据和正响应必要质量阈值；物理加权历史紧性、稀有性及正宏观响应仍未支付，完整原题开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第五十批将 RE49 根指数估计转到真实 vacuum 标签与 fresh lower FK，并用原源求和支付自动有限的 source-square 预算；实际成本倾斜的 Jensen 给平方成本加 lower 源平方加权成本的连续均值模量 Ω(a)=4a log(2√2/a)，保留两种子质量与零值处理。另给有限非均匀完整叶图／强 ghost 图族：真平均修复成本趋零而真实 retained response 保持正极限，严格排除在这整个图类上的无条件逆向消失模量；这不是原临界立方格反例。BJR 主源的随机图组件定理及精确条件明确署源。原历史正加权 witness、正宏观响应与完整原题仍开放。
+
+第五十批保存 [VC 主稿](work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md)、[完整新独审](msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md)、[形成与双方实际收审](msg/formation-true-vacuum-cost-transfer-and-response-calibration-batch-50.md)、[报告](output/batch-50.md)和[来源账](input/batch-50-source-ledger.json)。VC1–VC45、全部未编号内容及 submitted formation 257 PASS，数学／来源范围必修 0，完整内部非作者票 1；共同作者实际全读 review 506 后于 02:42:44／02:42:45 UTC 接受，最终 formation 337 的 257 前缀精确保持，双方完整最终读检为 02:44:55／02:45:34。整合者完整收读，不增加独审票。另逐字携入 root 已真实一次发布且完整回读的 [B43–49 Forum 正文](msg/forum-batches-43-49-body.md)与[凭据](msg/forum-batches-43-49-receipt.json)，评论 6136958304、2026-10-13 02:35:51 UTC；没有 B50 候选内容或重复发帖，B51 排除。
+
+第四十九批由有限 GHS 外场导数、全部实参数的正簇着色导数与 Gaussian 积分证明根质量指数界 φ[M_u exp(sS/V)]≤F_u(1−2s)^(−3/2)，并在固定源自由极限中保留。真正有限更新响应的外部可测选择器获得两种并列预算：原产品质量 r 的旧 VB 方法 Ψ(r)，及明确根质量偏置法的 Φ(p)；两种概率不可互换。历史根质量均值为零／无限时分别零响应／未归一化截断处理，补集先完整平均 FK 后使用 B≤V。全部实 Gaussian 参数下得到条件消失判据和正响应必要质量阈值；物理加权历史紧性、稀有性及正宏观响应仍未支付，完整原题开放。
 
 第四十九批保存 [RE 主稿](work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md)、[完整新独审](msg/review-rooted-fk-exponential-and-exterior-response-budget-batch-49.md)、[形成与双方实际收审](msg/formation-rooted-fk-exponential-and-exterior-response-budget-batch-49.md)、[报告](output/batch-49.md)和[来源账](input/batch-49-source-ledger.json)。全部 RE1–RE29、未编号内容与提交 formation 231 PASS，数学／来源范围必修均 0，完整内部非作者票 1。共同作者分别完整实际读 review 446 后于 02:13:00／02:13:46 UTC 接受；最终 formation 302 精确保留原 231 前缀，双方最终完整读检为 02:19:15／02:19:50。发布整合者完整收读主稿、review 和最终形成，不增独审票；旧 PB/VB/FU 来源与各人实际范围单列。本批无新 Forum 文件，B50 不纳入。
 
