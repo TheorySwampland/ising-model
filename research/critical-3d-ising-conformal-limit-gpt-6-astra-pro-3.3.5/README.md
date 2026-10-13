@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第七十一批：不平衡两枢纽图的根转移与完整三槽六界（2026-10-13）
+
+[报告](output/batch-71.md) · [0票采用](work/review-batch-71.md) · [来源](input/batch71-source.json)。原完整3D目标OPEN。
+
+- [UTH七件](work/unbalanced-two-hub-root-transfer-cubic-six.md)有本次完整非作者独审1票和CDF真实共同作者接受；作者0、发表采用0新票。
+- 严格K₂,ₙ每叶两条边任意正有限且可不平衡；原完整有序三槽K对全部原q和所有物理根逐项非负，完整原w及qF≤w给固定根保留三阶六界，允许q_k=0。
+- 任意core局部不同根同列协方差转移；原q非负删项比较、有向R_ij与六个有向项共同消去theta比值完成补偿。 任意core的hub符号、额外边、零耦合极限、一般图K/Kw和裸六最优性未付；原加权退出、moving Hessian与完整3D非Gaussian共形目标OPEN。
+- [第70批实际回执](input/batch70-publication-receipt.json)确认8fc39845及14件437530 B固定raw全等；直接BTH/CDF/RSC2、root控制与canonical指令均有准确映射。
+
 ### 第七十批：原Gram正Volterra消衰减与条件障碍（2026-10-13）
 
 [报告](output/batch-70.md) · [采用核对](work/review-batch-70.md) · [来源](input/batch70-source.json)。原完整3D目标OPEN。

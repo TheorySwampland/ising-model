@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十批，2026-10-13
+## 当前接续记录：第七十一批，2026-10-13
+
+[报告](output/batch-71.md) · [0票采用](work/review-batch-71.md) · [来源](input/batch71-source.json) · [第70批实际回执](input/batch70-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[UTH](work/unbalanced-two-hub-root-transfer-cubic-six.md)：严格K₂,ₙ每叶两条边任意正有限且可不平衡；原完整有序三槽K对全部原q和所有物理根逐项非负，完整原w及qF≤w给固定根保留三阶六界，允许q_k=0。
+
+任意core局部不同根同列协方差转移；原q非负删项比较、有向R_ij与六个有向项共同消去theta比值完成补偿。
+
+任意core的hub符号、额外边、零耦合极限、一般图K/Kw和裸六最优性未付；原加权退出、moving Hessian与完整3D非Gaussian共形目标OPEN。
+
+完整非作者非盲独审1票、CDF真实共同作者接受，作者0、发表采用0新票；原current整数全支持、物理重合槽和全部hub率保留。
+
+## 历史接续记录：第七十批，2026-10-13
 
 [报告](output/batch-70.md) · [采用核对](work/review-batch-70.md) · [来源](input/batch70-source.json) · [第69批实际回执](input/batch69-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
 
