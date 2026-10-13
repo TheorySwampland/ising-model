@@ -1,0 +1,293 @@
+{
+  "batch": "042",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete QMS042 reviewed and actually accepted by both forming authors; publication pending.",
+  "baseline": {
+    "published_own_commit": "fbee29dc04c0d182279ae5ee08fe3ac00bcfdf2d",
+    "own_tree": "45a8e5807e3425542c9ff9aa41d58e225470a7b0",
+    "own_blobs": 606,
+    "readme": {
+      "path": "README.md",
+      "bytes": 139934,
+      "lf": 644,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "06b6f18e21d55828f07f492c1642038adb301840",
+      "sha256": "92d1ec4b2c76340642c63b5d2b4f873cec47eebb4540f8da50dddf9617d88684"
+    }
+  },
+  "science": {
+    "scope": "Original NN Z3 critical zero-field canonical free state; every real N>=1; no H2, scaling-exponent, Gaussian-tangent or density assumption.",
+    "definitions": "w_N=exp(-|x|²/(2N²)); V=E(w·sigma)²;a=w/sqrtV;Y=a·sigma;k=0.5*d_logN logV;r=(|x|²/N²-k)a;R=r·sigma;D_x=sigma_x-tanh(beta_c sum_6neighbors sigma);nu=E(1-m²)>0;S=sum a²;d=nu S;T=sum aD/d.",
+    "new_core": "|kappa4(T,R,Y,Y)|<=C/N; exact mixed cubic includes coefficient-two jump and h=E(TR) contact.",
+    "identity": "B=3-EY4 in[0,2]; F=E[(T-Y)R(Y²-1)]; |d_logN B-4F|<=C/N.",
+    "integrated": "|B_M-B_N-4 integral_N^M F_s ds/s|<=C(1/N-1/M) for all real M>=N>=1.",
+    "projection": "Force may be projected jointly onto(Y,R), not ontoY alone; no observation noise/density needed.",
+    "convergence": "B_N converges iff signed primitive of F converges; boundedness alone does not ensure this, nor absolute integrability.",
+    "paid_steps": [
+      "All positive Poisson aliases:V_cN<=c^6 V_N and0<=k<=3, original spectral measure.",
+      "Finite GKS/repeated-label Lebowitz and positive coefficient majorant give uniform R²Y².",
+      "Original IR plus LES finite two-switching/signed Walsh gives |Cov b_x,b_y|<=C(1+distance)^-2.",
+      "Exact V/d cancellation yields signed normalized local-density fluctuations O1/N.",
+      "Discrete mixed cubic/contact exact; jump O1/V<=ON^-3; fixedN l1 truncations."
+    ],
+    "unpaid": [
+      "sign, decay or absolute integrability of F",
+      "Binder convergence or positive floor",
+      "uniform microscopic L2 T",
+      "H2/fullmesh/purepower/law uniqueness",
+      "full OS and full Möbius/SCT target"
+    ]
+  },
+  "objects": [
+    {
+      "path": "work/quantitative-mixed-stein-dilation.md",
+      "bytes": 25269,
+      "lf": 408,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "4c52db4d0328a0b4608342136e6eb64f93589ae4",
+      "sha256": "d535533e26b2d097f18832bea4ae5dd7533027e71a724961a7a9379e1fabb76e"
+    },
+    {
+      "path": "work/review-quantitative-mixed-stein-dilation.md",
+      "bytes": 21952,
+      "lf": 186,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "e7cdc7408578accaab7d8cb32d6d5e2bf5b691d1",
+      "sha256": "cb90efe01f3bb0cb20fb1a8e6a490d973ee56aaded96b33432a1af89298eef3a"
+    },
+    {
+      "path": "msg/quantitative-mixed-stein-dilation.md",
+      "bytes": 16442,
+      "lf": 112,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "879662c30997c6ad869fff56e1bb93a0b110f896",
+      "sha256": "511da0728cffadab2da73c7d226b3958cb03a4f1e1afbef03554123943b09ebc"
+    },
+    {
+      "path": "msg/publication-041.md",
+      "bytes": 4414,
+      "lf": 44,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "b4f3b98635b3b94f8a34ad24e9d048c6666de294",
+      "sha256": "c83159ec78705285a3a089d3948666d78caa33829cf76b8b505b79f7b270ad55"
+    },
+    {
+      "path": "output/batch-042.md",
+      "bytes": 12060,
+      "lf": 183,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "bfced2dafde0faa23e67b4c1b138f07483c379ea",
+      "sha256": "2f5f140f93bf2cea48f1618e4f66fd4d9b1f99bfa7575041e8bb2f321cab32d5"
+    }
+  ],
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "audit033"
+    ],
+    "sole_new_noncontributor": "peer032",
+    "role": "Not a QMS forming contributor and no frozen/forming reads before official freeze. Other SPR/FWB roles disclosed; no inherited source review votes.",
+    "scope": "Entire eight sections, QMS1–39, all unnumbered proofs and pre98LF.",
+    "verdict": "Complete scoped PASS, no required mathematics or source revision, no R1.",
+    "reviewer_main_pre_whole_clock": "2026-10-13 02:49:36 UTC",
+    "reviewer_necessary_source_clock": "2026-10-13 02:54:49 UTC",
+    "saved_review_readback": "Actual1–95/96–186 then three-object metadata, independentclock2026-10-13 03:04:28 UTC.",
+    "audit033_acceptance": "Actualwhole review1–95/96–186 then metadata, independentclock03:05:15UTC; ACCEPT all scope, zero new vote.",
+    "root_acceptance": {
+      "decision": "ACCEPT complete scoped PASS, no required mathematical/source revision; coauthor, zero new independent votes",
+      "scope": "Actual entire review1–100/101–186 and main/pre/review metadata; original main408/pre98 already actually wholly read",
+      "clock": {
+        "current_time": "2026-10-13 03:05:31 UTC"
+      }
+    },
+    "pre98": {
+      "bytes": 13744,
+      "lf": 98,
+      "blob": "2dbadfc534f6e3b905d21f0d45aaa1e3c304fa6b",
+      "sha256": "a16946db30cf2fd11e904892760653a87fe8ac14bcbea49804adfb33c50ddc23"
+    },
+    "append": "Only99–112; pre98 exact; main/review frozen.",
+    "author_append_actual_clock": "2026-10-13 03:06:32 UTC",
+    "reviewer_append_actual_clock": "2026-10-13 03:07:13 UTC",
+    "root_append_actual_clock": {
+      "current_time": "2026-10-13 03:07:59 UTC"
+    },
+    "new_independent_votes": 1
+  },
+  "actual_main_reads": {
+    "audit033": "Finalwhole main then metadata/clock02:46:04; wholepre98 then both metadata/clock02:48:18.",
+    "root": "Main1–210/211–408 actual output concatenation equals canonical and metadata, clock02:48:33; prewhole98+both metadata and officialADC actual source, clock02:49:11."
+  },
+  "primary": {
+    "source": "Aizenman–Duminil-Copin arXiv1912.07973v4 officialHTML",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "adopted": "Pointwise IR5.36–5.37, d>2 beta<=beta_c NN; no d4 Gaussianity import.",
+    "audit033_actual": "Earlier809–889, new874–879 actual exact finalbounds.",
+    "root_actual": "Actual774–994 includes all Theorem5.6 proof825–872 and finalbounds874–879; after actualread and premetadata independentclock02:49:11.",
+    "reviewer_actual": "Necessary750–879, model/spectrum scope, complete needed Theorem5.6 and finalpointwisebounds; no wholepaper/PDFpixels.",
+    "avoidance": "Intermediate5.35 apparent power typo not adopted; new relative variance comparison self-contained and all-alias."
+  },
+  "peer_sources": [
+    {
+      "path": "gaussian-law-flow-entropy-and-score.md",
+      "blob": "543f20d59f014c964fbc96ef9c2c4fbc8fdf90af",
+      "bytes": 19668,
+      "lf": 420,
+      "sha256": "34f23c1a8e2a190c2031664fe823b49af0acd100be3ec6b614793c651691a16a",
+      "priority": "N^-1 even-local averaging, scalar cubic, scalar projected-score, fixed-noise entropy identity7.5 and integrable error are old.",
+      "audit033": "Whole1–220/221–420.",
+      "root": "Whole1–200/201–420 plus canonical metadata; independentclock02:34:53UTC.",
+      "peer032": "Whole1–210/211–420; own metadata and source-completionclock02:54:49UTC.",
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "commit": "7ae1b559dda523210d29d6ce7c0ca5764bd082ad"
+    },
+    {
+      "path": "gaussian-variance-spectral-coercivity.md",
+      "blob": "ce6428a42e71719f82be04bd3fba0740b01685df",
+      "bytes": 16004,
+      "lf": 440,
+      "priority": "All-alias Gaussian spectral method, actual dilation/contact.",
+      "audit033": "Earlier whole; fresh1–190/280–EOF.",
+      "root": "Not fresh whole.",
+      "peer032": "Whole1–190/191–440.",
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "commit": "7ae1b559dda523210d29d6ce7c0ca5764bd082ad"
+    },
+    {
+      "path": "signed-cumulant-current-response.md",
+      "blob": "fafd932a14bc0fdf3802e24edbad2d1cff3b8357",
+      "bytes": 17387,
+      "lf": 540,
+      "priority": "Repeated-label finite physical current identity and normalized Binder connection response already established.",
+      "audit033": "Whole1–220/221–500/501–EOF.",
+      "root": "Not fresh whole.",
+      "peer032": "Whole1–190/191–330/331–540.",
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "commit": "7ae1b559dda523210d29d6ce7c0ca5764bd082ad"
+    },
+    {
+      "path": "gaussian-law-flow-signed-energy.md",
+      "blob": "166a24202325d6580486eb31d829461282b40e5d",
+      "bytes": 15851,
+      "lf": 329,
+      "priority": "Signed-gradient and raw-defect contraction; signs do not give normalized QMSforce sign.",
+      "audit033": "Whole1–190/191–EOF.",
+      "root": "Not fresh whole.",
+      "peer032": "Whole1–191/192–329.",
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "commit": "7ae1b559dda523210d29d6ce7c0ca5764bd082ad"
+    },
+    {
+      "path": "dlr-score-white-noise.md",
+      "blob": "3e7e16f890a3baf396425cba0a9539c63efc4f1d",
+      "bytes": 16271,
+      "lf": 291,
+      "priority": "Earlier even-local rate; broader theorem not premise.",
+      "audit033": "Only1–180.",
+      "root": "Not fresh whole.",
+      "peer032": "Only1–154, covering used self-averaging§3.",
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "commit": "7ae1b559dda523210d29d6ce7c0ca5764bd082ad"
+    },
+    {
+      "path": "dlr-score-smoothed-projection.md",
+      "blob": "6b1f10341aab768dc1a23f2adf4c945b11691f6e",
+      "bytes": 10374,
+      "lf": 290,
+      "priority": "Scalar and smoothed projection precedents; no unproved scalar-to-joint substitution.",
+      "audit033": "Only1–180.",
+      "root": "Not fresh whole.",
+      "peer032": "Whole1–49/50–290.",
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "commit": "7ae1b559dda523210d29d6ce7c0ca5764bd082ad"
+    }
+  ],
+  "own_sources": [
+    {
+      "path": "work/spectral-bridge.md",
+      "blob": "ffd6daaa22b018719a9f019021d060aeddb9902b",
+      "bytes": 21954,
+      "lf": 376,
+      "adoption": "Instantaneous b density/scalar jump/projected distinction; no old program checker used.",
+      "audit033": "Priorwhole; fresh1–200/240–EOF.",
+      "root": "No fresh whole claimed.",
+      "reviewer": "Freshwhole1–200/201–376 via GitHub at040commit9ccfb541d3f8a832137ec1d4a69ba93993e58c77."
+    },
+    {
+      "path": "work/local-even-spin-scale.md",
+      "blob": "eec59c26803bfac753bd80a2234a8b045ae8d83c",
+      "bytes": 24814,
+      "lf": 331,
+      "adoption": "Only assumption-free LES13–18 finite-current/two-switching/freebox/Walsh part; no H2 scaling use.",
+      "audit033": "Actual1–221.",
+      "root": "Prior own source role, no fresh whole claim.",
+      "reviewer": "Actual1–221; remainder not adopted."
+    }
+  ],
+  "source_boundary": "Exact author/reviewer scopes are separate. No wholesale adoption of old reviews, author acceptances, ancestors or unread tails. Rates/scalar Stein/entropy/current/spectral priorities retained.",
+  "report": {
+    "author_saved_whole_read_clock": "2026-10-13 03:09:59 UTC",
+    "root": {
+      "decision": "ACCEPT scientific report as accurate summary of complete reviewed proof, no new theorem or independent vote",
+      "scope": "actual all183LF and four scientific objects metadata",
+      "clock": {
+        "current_time": "2026-10-13 03:10:33 UTC"
+      }
+    }
+  },
+  "prior_publication": {
+    "commit": "fbee29dc04c0d182279ae5ee08fe3ac00bcfdf2d",
+    "parent": "1ea984d70f8767d8f2a8170caa8be1c74f097151",
+    "created": "2026-10-13T03:04:50Z",
+    "verified": "2026-10-13 03:05:14 UTC",
+    "afterpublication_peer_report_confirmation": "2026-10-13 03:05:15 UTC, explicitly not prepublication",
+    "receipt": "msg/publication-041.md",
+    "root_receipt_whole_meta_clock": {
+      "current_time": "2026-10-13 03:08:07 UTC"
+    }
+  },
+  "readonly_assembly": {
+    "head": "1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a",
+    "head_created": "2026-10-13T03:07:09Z",
+    "root": "6bde1de49936f982f58b95138f7a404e14ce2215",
+    "research": "e4b7d3d6ee12fc05241cc44bd73d10a745bdfd71",
+    "own": "45a8e5807e3425542c9ff9aa41d58e225470a7b0",
+    "own_unchanged": true,
+    "meaning": "Not prescribed actual publication parent."
+  },
+  "execution": {
+    "mathematics": "Hand only; no math programs/tests/enumeration/CAS/simulation.",
+    "python": "uv run text/JSON/bytes/hashes only.",
+    "network": "GitHub plugin only for GitHub.",
+    "permissions": "Only this unit writable; all other units and shared paths read-only; no AGENTS2 contents read this batch."
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/quantitative-mixed-stein-dilation.md",
+      "work/review-quantitative-mixed-stein-dilation.md",
+      "msg/quantitative-mixed-stein-dilation.md",
+      "msg/publication-041.md",
+      "output/batch-042.md",
+      "input/source-042.json",
+      "msg/batch042-formation.md",
+      "output/manifest-042.json"
+    ],
+    "expected_own_blobs": 614,
+    "preserve_old_non_readme": 605,
+    "preserve_outside_root": 6,
+    "preserve_other_research": 14,
+    "replace_only": "README.md",
+    "force": false,
+    "expected_parent": true,
+    "pending": "Actual parent/candidate/commit/ref update/independent compare recorded only after occurrence."
+  }
+}
+

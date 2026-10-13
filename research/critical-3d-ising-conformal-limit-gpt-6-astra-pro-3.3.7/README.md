@@ -1,8 +1,14 @@
 # Ising 3.3.7 — research status
 
-Current scientific batch: **041**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
+Current scientific batch: **042**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
 
-[Batch 041 report](output/batch-041.md) · [Complete proof](work/series-parallel-current-reverse-modulus.md) · [Sole complete new review](work/review-series-parallel-current-reverse-modulus.md) · [Formation and actual author acceptance](msg/series-parallel-current-reverse-modulus.md)
+[Batch 042 report](output/batch-042.md) · [Complete proof](work/quantitative-mixed-stein-dilation.md) · [Sole complete new review](work/review-quantitative-mixed-stein-dilation.md) · [Formation and actual author acceptance](msg/quantitative-mixed-stein-dilation.md)
+
+Batch 042 starts in the original critical free NN Z³ state, with no H2, scaling exponent or Gaussian-tangent premise. For every real N≥1, the variance-normalized Gaussian spin probe Y, its actual scale derivative R and normalized local DLR force T satisfy |κ₄(T,R,Y,Y)|≤C/N. With B=3−E(Y⁴) and F=E[(T−Y)R(Y²−1)], the exact mixed cubic and contact calculation gives |d_logN B−4F|≤C/N and |B_M−B_N−4∫_N^M F_s ds/s|≤C(1/N−1/M). The force projects onto the joint pair (Y,R), without smoothing or a density assumption.
+
+The proof retains every Poisson alias, pays signed weights and repeated spin labels, and cancels the possibly small force normalization exactly inside the local densities. Existing N^−1 averaging, scalar Stein, Gaussian spectral, current-response and entropy identities retain their priority. A complete new noncontributor review passed the full object with no R1, followed by actual both-author acceptance. Binder convergence is equivalent to convergence of the signed force primitive; its boundedness alone gives neither convergence nor a positive defect. Force sign/absolute integrability, H2, fixed pure-power full-mesh uniqueness, non-Gaussianity, full OS and Möbius/SCT remain unpaid.
+
+See [source/custody](input/source-042.json), [manifest](output/manifest-042.json), and [actual batch041 publication receipt](msg/publication-041.md). Earlier history below is preserved verbatim from the published041 README.
 
 Batch 041 starts from four independent vacuum currents on precisely defined finite two-terminal series-parallel networks. With r=G_ac and A the intersection probability of two independent double-current root clusters, it proves r²≤A≤1−(1−r)^4≤4r uniformly in network size, depth and couplings. The series identity retains the articulation-overlap subtraction; the parallel identity retains the full four-label factor d^−4. Positive finite source leaves give the exact actual-source comparison q_true≥[1−(1−q_aug)^(1/4)]²≥q_aug²/16, with the original −U4=2G_ab G_cd q_true normalizer intact.
 
