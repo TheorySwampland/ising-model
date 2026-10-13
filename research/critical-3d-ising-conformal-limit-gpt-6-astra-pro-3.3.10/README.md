@@ -4,7 +4,15 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十八批
+## 当前接续：第四十九批
+
+[有限前沿误差吸收障碍](work/frontier-error-absorption-obstruction.md)给出精确路径和环图计算：真实前沿热导数可为零，而四点候选正项严格为正；既往完整方差损失为零或相对正项趋零。因此不能统一只用 \(\kappa M+K L_{\rm past}\)、\(\kappa<1\) 吸收该误差，而不保留其他项。
+
+严格正 restricted Gaussian 的全实数大尺度版本也成立，但其远尾贡献除以完整 \(V_R\) 后趋零。**没有排除允许 \(o(V_R)\) 误差的宏观估计，没有原完整晶格的反例。** 下一步仍需控制真实更新图的可累积热预算与源分离。
+
+冻结163行保持原样；一张完整新独审和实际作者接受见[报告](output/batch-49.md)、[审票](msg/exploration-frontier-error-absorption-v2-review.md)、[来源](input/batch49-source.json)、[范围](msg/review-batch49-scope.md)。[第48批发布回执](output/publication-batch-48.json)和[第47—48批论坛回执](output/forum-batches-47-48.json)同时存档。原始非高斯共形标度极限仍 **OPEN**。
+
+## 第四十八批（历史接续）
 
 [停止式 BFS 与尺度传递](work/stopped-bfs-geometric-transfer-candidate-frozen.md)把第47批热预算变成有限首达证书：在累计 proposal 达到 \(\varepsilon V_R\) 的那次查询执行后停止。保留实际更新图、源端点及域误差，得到均值和概率下界；首达概率可由互斥的完整 RI cylinder 求和认证。
 

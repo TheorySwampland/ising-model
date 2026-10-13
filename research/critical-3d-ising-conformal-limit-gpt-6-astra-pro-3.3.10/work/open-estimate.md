@@ -5607,3 +5607,13 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 且其上所有 \(R\in[r,\lambda r]\) 同时有 \(d_R/V_R\ge\varepsilon/(144(\log2)U\lambda^6)\)。这里 \(q_r\) 是弱强度首达概率；域误差满足前述阈值。比较先在未归一化 full loss 层进行，然后只除一次方差。
 
 **没有找到满足统一正概率前提的证书族。** 该网格充分条件不是同一强度下的等价条件，也不是完整非高斯共形场目标的等价刻画。当前采用及独立新票、作者实际接受、第47批依赖见[报告](../output/batch-48.md)、[来源](../input/batch48-source.json)、[范围](../msg/review-batch48-scope.md)。全部原场目标仍 OPEN。
+
+## 55. 第四十九批：不能只用既往 full loss 吸收前沿外反馈
+
+[有限吸收障碍](frontier-error-absorption-obstruction.md)对 \(C_e=\operatorname{Cov}_H(U_z^2,\sigma_p\sigma_q)\) 与
+\(M_e=2F_pF_q-2\sum_i z_iF_iG_H(i,p)G_H(i,q)\)
+给出 \(C_e=0,M_e>0\) 的实际诱导路径和环图。过去删点的完整方差损失含端点费用，仍可为零；严格正 restricted Gaussian 版本可使 \(L_{\rm past}/M_e\to0\)。故不存在覆盖这些有限图/源/历史的固定 \(\kappa<1,K<\infty\)，使 \(C_e\ge M_e-E_e,\ E_e\le\kappa M_e+K L_{\rm past}\) 且没有额外余项。
+
+取全实数 \(R\ge1,n=\lceil R^3\rceil\) 的 Gaussian 远尾例，虽然该比值趋零，原单位中的 \(M_e/V_R\le C e^{-R^4}/R^3\to0\)。这明确保留宏观 \(o(V_R)\) 容差的可能性。没有替换完整原模型，没有否定典型RI更新图估计，没有支付第48批正首达概率。
+
+接下来的有效目标应保留可累积的源质量/分离或其他真实几何信息。当前采用及来源范围见[报告](../output/batch-49.md)、[独审](../msg/exploration-frontier-error-absorption-v2-review.md)、[来源](../input/batch49-source.json)、[scope](../msg/review-batch49-scope.md)。原非高斯共形目标仍 OPEN。

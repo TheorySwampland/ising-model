@@ -933,3 +933,9 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 第47批依赖、当前独审/作者接受与历史 pending 分别记录；冻结131行及来源不改。[报告](output/batch-48.md)、[新完整独审](msg/batch48-stopped-bfs-geometric-transfer-review.md)、[来源索引](input/batch48-source.json)、[采用范围](msg/review-batch48-scope.md)、[第47批实际发布回执](output/publication-batch-47.json)。
 
 **没有证明**一族有限首达证书的概率具有统一正下界。原 RI 宏观响应与原始非高斯共形标度极限仍 **OPEN**。
+
+## 56. 第四十九批：无额外余项的局部吸收障碍
+
+[完整有限证明](work/frontier-error-absorption-obstruction.md)排除一项统一局部吸收步骤：路径叶前沿的热导数为零，而候选 \(M\) 正；其过去完整费用为零或相对 \(M\) 趋零。严格正 Gaussian 限制、全实数远尾和环图当前度为二的版本都直接计算。
+
+远尾贡献是 \(o(V_R)\)，因此未反驳带该余项的宏观估计，也未提供原模型反例或正预算。[报告](output/batch-49.md)、[完整独审](msg/exploration-frontier-error-absorption-v2-review.md)、[来源](input/batch49-source.json)、[范围](msg/review-batch49-scope.md)。原问题仍 OPEN。
