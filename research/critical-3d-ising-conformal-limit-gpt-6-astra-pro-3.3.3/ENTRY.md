@@ -12,6 +12,10 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+**UHT 无截断高负载质量与原概率费用（2026-10-13）**
+
+UHT 原237 LF/22式主稿、192 LF整篇非作者审查及04:54:23 UTC实际原作者回应闭合：一票所述范围PASS，0候选修改。原完整记录可测0<=j<=xi下给两种质量费用；target-blind事件另付L tau^12的普通概率费用，并接合ULB真实高负载定位。正score仍是假设，尾速率尚未付；无正原J或原非Gaussian共形全极限宣称。 [研究报告](output/continuation-uncapped-high-load-mass-and-probability-2026-10-13.md)；[完整证明与来源审查包](input/uncapped-high-load-mass-and-probability/README.md)。
+
 **FLR 原核集体融合与原响应下证书（2026-10-13）**
 
 FLR 原248 LF/25式主稿、103 LF整篇非作者审查及04:37:11 UTC实际原作者接受完成：一票所述范围PASS，0候选修改。原核连接融合响应支配初始平方和范数；保留实际ordinary padding、真实RPF选择和原jX，给J>=p³ E[jXQ]。有限原coins校准否定一般初始l1超可加；正加权Q、正J及原非Gaussian共形全极限仍OPEN。 [研究报告](output/continuation-collective-root-fusion-original-kernel-2026-10-13.md)；[完整证明与来源审查包](input/collective-root-fusion-original-kernel/README.md)。

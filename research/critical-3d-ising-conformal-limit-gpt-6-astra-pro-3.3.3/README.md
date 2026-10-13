@@ -8,6 +8,10 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## UHT 接续：无截断高负载质量与原概率费用
+
+UHT 原237 LF/22式主稿、192 LF整篇非作者审查及04:54:23 UTC实际原作者回应闭合：一票所述范围PASS，0候选修改。原完整记录可测0<=j<=xi下给两种质量费用；target-blind事件另付L tau^12的普通概率费用，并接合ULB真实高负载定位。正score仍是假设，尾速率尚未付；无正原J或原非Gaussian共形全极限宣称。 [研究报告](output/continuation-uncapped-high-load-mass-and-probability-2026-10-13.md)；[完整证明与来源审查包](input/uncapped-high-load-mass-and-probability/README.md)。
+
 ## FLR 接续：原核集体融合与原响应下证书
 
 FLR 原248 LF/25式主稿、103 LF整篇非作者审查及04:37:11 UTC实际原作者接受完成：一票所述范围PASS，0候选修改。原核连接融合响应支配初始平方和范数；保留实际ordinary padding、真实RPF选择和原jX，给J>=p³ E[jXQ]。有限原coins校准否定一般初始l1超可加；正加权Q、正J及原非Gaussian共形全极限仍OPEN。 [研究报告](output/continuation-collective-root-fusion-original-kernel-2026-10-13.md)；[完整证明与来源审查包](input/collective-root-fusion-original-kernel/README.md)。
