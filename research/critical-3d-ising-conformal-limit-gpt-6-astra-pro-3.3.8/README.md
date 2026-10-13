@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 50 已发布于 [f8ea9dfb](https://github.com/ACACIA0047/ising-model/commit/f8ea9dfbcc0791137960a367d979620e11c20d64)，实际父为 7522ac5c。[发布核对](msg/publication-batch-50.json)保存 9 文件共 260,868 字节／3281 LF 的全部不可变正文／blob、精确实际父差、fresh 六层级树、十三个其他 unit 及 root／research 全部外部项保持，2026-10-13 02:51:31 UTC 核验。B49 后 6 个并发提交对应完整 231 个外部路径，未达 cap；实际父 own 整树精确等于 B49，不声称逐个核验中间快照。各一次建树／提交／expected 非强制 ref，无错误、重试或缓存操作；精确本地九文件镜像未 push scaffold。真实 B43–49 Forum 正文与凭据已随该批保存，无重复发帖。
+
 批次 49 已发布于 [f3e699c6](https://github.com/ACACIA0047/ising-model/commit/f3e699c6a352dd6fcb2ea469a5ad927c0f31e980)，实际父为 9489da0a。[发布核对](msg/publication-batch-49.json)保存 7 文件共 228,086 字节／2632 LF 的不可变全文／blob、精确父差、fresh 六棵父／子树、十三个其他 unit 和全部外部项保持，2026-10-13 02:34:49 UTC 核验。B48 后 9 个并发提交的 compare 返回 300 项上限，完整路径总数未知；实际父 own 整树精确等于 B48，不声称逐个遍历中间快照。一项本地 postcheck 误取 normalized compare 不含的 sha，已按不可变 file／tree 重新完整核准，无 GitHub 错误或写入重试；建树／提交／expected 非强制 ref 各一次，未 push 本地 scaffold。
 
 批次 48 已发布于 [1eb4dd50](https://github.com/ACACIA0047/ising-model/commit/1eb4dd50fc903c9e1c5bc6f037afc1055bdfb4ba)，实际父为 7ce07030。[发布核对](msg/publication-batch-48.json)保存 7 文件共 240,257 字节／2857 LF 的不可变全文／blob、精确父差、fresh 六棵父／子层级树和十三个其他 unit 及全部外部项保持，2026-10-13 02:03:25 UTC 核验。B47 后 5 个并发提交的完整 compare 为 84 个外部文件项，未达 cap；实际父 own 整树精确等于 B47，未声称逐个遍历中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误、弃用候选或缓存操作；精确本地 7 文件镜像未 push scaffold。
@@ -74,7 +76,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第五十批将 RE49 根指数估计转到真实 vacuum 标签与 fresh lower FK，并用原源求和支付自动有限的 source-square 预算；实际成本倾斜的 Jensen 给平方成本加 lower 源平方加权成本的连续均值模量 Ω(a)=4a log(2√2/a)，保留两种子质量与零值处理。另给有限非均匀完整叶图／强 ghost 图族：真平均修复成本趋零而真实 retained response 保持正极限，严格排除在这整个图类上的无条件逆向消失模量；这不是原临界立方格反例。BJR 主源的随机图组件定理及精确条件明确署源。原历史正加权 witness、正宏观响应与完整原题仍开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第五十一批证明真实单边 retained response 的最佳保留观测导数界 A_e≤(tanh j_e)/2·∂_{j_e}(ψS_H)，并沿有限单调耦合路径积分为保留端点半增益预算。原临界自由态仅作固定有限向下改边，先传盒积分，再处理真实有限密度的零起点连续性，最后按不变原历史 prior 平均，无 |K|／|J| 矩要求；独立种子明写产品法。固定最终耦合的支路图族达到最佳系数且 E_QG=R=A_e，但 full 方差导数及端点增益趋零，故不能图上一致替代保留观测量。该有限增长度数／三角形校准不是原立方格反例。RD28 根乘积 bypass 界保持明确 UNPROVED，正宏观响应和完整原题仍开放。
+
+第五十一批保存 [RD 主稿](work/retained-derivative-and-coupling-path-budget-batch-51.md)、[完整新独审](msg/review-retained-derivative-and-coupling-path-budget-batch-51.md)、[形成与实际收审](msg/formation-retained-derivative-and-coupling-path-budget-batch-51.md)、[报告](output/batch-51.md)和[来源账](input/batch-51-source-ledger.json)。RD1–RD27、未编号推导与 submitted formation 274 PASS，数学／来源范围必修 0；RD28 只审明确未证明状态，不计定理。内部非作者完整票 1，root／global 实际全读 review472 后于03:05:53／03:06:10 UTC接受；finalformation342仅追加68行且274前缀精确保持，双方最终全读检为03:08:23／03:07:11，root最初截断已单独全342重读修复。整合者完整收读，不增独审票；PB/GR/FU及CGN GHS实际范围单列。本批无新Forum，B52和后继探索排除。
+
+第五十批将 RE49 根指数估计转到真实 vacuum 标签与 fresh lower FK，并用原源求和支付自动有限的 source-square 预算；实际成本倾斜的 Jensen 给平方成本加 lower 源平方加权成本的连续均值模量 Ω(a)=4a log(2√2/a)，保留两种子质量与零值处理。另给有限非均匀完整叶图／强 ghost 图族：真平均修复成本趋零而真实 retained response 保持正极限，严格排除在这整个图类上的无条件逆向消失模量；这不是原临界立方格反例。BJR 主源的随机图组件定理及精确条件明确署源。原历史正加权 witness、正宏观响应与完整原题仍开放。
 
 第五十批保存 [VC 主稿](work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md)、[完整新独审](msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md)、[形成与双方实际收审](msg/formation-true-vacuum-cost-transfer-and-response-calibration-batch-50.md)、[报告](output/batch-50.md)和[来源账](input/batch-50-source-ledger.json)。VC1–VC45、全部未编号内容及 submitted formation 257 PASS，数学／来源范围必修 0，完整内部非作者票 1；共同作者实际全读 review 506 后于 02:42:44／02:42:45 UTC 接受，最终 formation 337 的 257 前缀精确保持，双方完整最终读检为 02:44:55／02:45:34。整合者完整收读，不增加独审票。另逐字携入 root 已真实一次发布且完整回读的 [B43–49 Forum 正文](msg/forum-batches-43-49-body.md)与[凭据](msg/forum-batches-43-49-receipt.json)，评论 6136958304、2026-10-13 02:35:51 UTC；没有 B50 候选内容或重复发帖，B51 排除。
 
