@@ -4,7 +4,31 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十二批
+## 当前接续：第四十三批
+
+[SPR 逐次路径响应证书](work/sequential-path-response-certificate.md)保持原三维临界 NN Ising、原 Gaussian 与原方差。先证明完整有限随机流计数和四标记质量分解，再精确积分原 NN 路径内部自旋，得到每一步实际图上的协方差与正常化分母。对原保留源 \(z=w1_D\)，绝对行列式双和具有精确表达
+
+\[
+{\cal D}_H(z;a,b)
+=2F_aF_b\,\operatorname{TV}(\pi_a\otimes\pi_b,\pi_b\otimes\pi_a),
+\qquad \pi_a(x)=z_xG_H(x,a)/F_a .
+\]
+
+零端点质量单独定义为零。选择原删除集内不交的路径内部点、并使每条路径两端属于同一个原无限保留分量，产生可测证书
+
+\[
+T_w\le B_w\le2T_w,\qquad
+\frac{\mathcal I_w(u)}{V_w}
+\ge\frac{E B_w(\mathcal O^u)}{V_w}-\frac{2u}{\gamma}.
+\]
+
+证书中的每个端点质量、TV 和分母都在实际更新后的图上计算；上确界在样本内，未与期望交换。有限图和单个无限保留分量上的原 Gaussian 校准都严格否定固定初始图的路径估计直接相加。另一个指定非高斯源的正方形例子显示行列式可为零而真实协方差为正。
+
+显式局部下界的归一化期望至多 \(O(u)\)，没有把全部证书或真实响应上界为此量。原尺度 \(u=\alpha/R\) 下、全部实数 R 的正宏观端点 TV 预算 SPR24 仍未支付；它是充分条件，未声称对真实正响应必要。
+
+唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 入口：[报告](output/batch-43.md)、[完整独审](msg/batch43-sequential-path-response-certificate-review.md)、[第 49 节](work/open-estimate.md)、[来源账](input/batch43-source.json)、[范围](msg/review-batch43-scope.md)、[第 42 批发布回执](output/publication-batch-42.json)。无限空域内部的正响应、native 幅度与原始 OS/clustering/Möbius 极限继续 OPEN。
+
+## 第四十二批（历史）
 
 [PAI 绝对轨迹影响与 Gevrey 界](work/poisson-absolute-influences.md)在实际 ordinary rate-one RI 法则中，给出原点不属于任何无限空域分量的概率 \(q(u)\) 的完整无限窗导数公式。写 \(F_\infty\) 为该事件指标，\(\Delta_v\) 为插入整条双向轨迹的差分。对每个固定 \(0<b_0<b\)，选取 DRS 尾界允许的严格 \(0<\eta<1\)，有不依赖阶数与强度的 \(C_0,K\) 使
 

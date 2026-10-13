@@ -868,3 +868,14 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 证明使用非负有限窗差的 Poisson 叠加，先做支持消去再积分闲置坐标；无需差函数对插入单调。精细保留阶数因子后得到 Gevrey 阶 \(1/\eta\)。按强度选择有限 Taylor 截断阶数，余项至多为 \(C\exp[-c u^{-\eta/(1-\eta)}]\)，适用于 \(u=\alpha/R\) 的全部充分大实数 R。有限空腔概率也有同样常数界。这里不证明无限 Taylor 级数收敛、解析性或 Ising 响应可微性。
 
 唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 见[第四十二批报告](output/batch-42.md)、[完整独审](msg/batch42-poisson-absolute-influences-review.md)、[缺口第 48 节](work/open-estimate.md)、[来源账](input/batch42-source.json)、[采用范围](msg/review-batch42-scope.md)与[第 41 批发布回执](output/publication-batch-41.json)。正宏观 Ising 响应、native 幅度及原始非高斯共形极限仍 OPEN。
+
+
+## 第四十三批接续（2026-10-13 UTC）
+
+[SPR 逐次路径的真实响应证书](work/sequential-path-response-certificate.md)在原三维临界 NN 图上精确积分删除点组成的路径，得到带真实分母的方差增量。实际有限随机流的四标记分解证明协方差不小于两点乘积行列式的绝对值；对端点相关概率给出交换乘积的 TV 表达。每一条路径都使用先前恢复后的真实图。
+
+把两端限制在同一原无限保留分量、保持原源 \(z=w1_D\)，得到可测证书 \(T_w\le B_w\le2T_w\) 与 \(\mathcal I_w(u)/V_w\ge E B_w/V_w-2u/\gamma\)。样本内取可数上确界，不假设无限空域分量唯一。原 Gaussian、原 \(V_w\) 和全部实数 \(R\) 的尺度均保留。
+
+两个原 Gaussian 校准严格排除固定初始图上的路径下界直接相加，其中一个保留图只有一个无限分量。另一个明确使用任意非负源的正方形例子表明行列式可漏掉正响应。显式局部下界的期望归一化后至多为 \(O(u)\)；这不界住全部证书或真实响应。SPR24 的正宏观 TV 预算仍未证明。
+
+唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 见[第四十三批报告](output/batch-43.md)、[完整独审](msg/batch43-sequential-path-response-certificate-review.md)、[缺口第 49 节](work/open-estimate.md)、[来源账](input/batch43-source.json)、[采用范围](msg/review-batch43-scope.md)与[第 42 批发布回执](output/publication-batch-42.json)。原始非高斯共形极限继续 OPEN。

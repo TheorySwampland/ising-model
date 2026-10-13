@@ -5220,3 +5220,89 @@ f^{(m)}(u)=q^{(m)}(u)-(-1)^{m+1}\gamma^{-m}e^{-u/\gamma}.
 只采用 primary DRS 和已发布 PWS39 作为数学输入；B38、B40、B41、B43 不作为前提。低强度空域概率的精细展开不提供原 Ising 响应的导数、幅度或正宏观下界。后者仍须在原始 Gaussian、原始方差和临界耦合下另行证明。
 
 唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 见[第四十二批报告](../output/batch-42.md)、[完整独审](../msg/batch42-poisson-absolute-influences-review.md)、[来源账](../input/batch42-source.json)、[范围](../msg/review-batch42-scope.md)与[第 41 批发布回执](../output/publication-batch-41.json)。原题继续 OPEN。
+
+
+## 49. 第四十三批：真实更新图上的路径与端点 TV
+
+### 49.1 先保留实际随机流的两份正质量
+
+[SPR 主稿](sequential-path-response-certificate.md)从有限零场铁磁图的 factorial 流权重出发，完整证明 labelled-copy switching，包括孤立点、零源权重及重复标签。对四个互异标记，使用实际无源/四源流对除以无源分区函数平方所得的有限质量。两份交叉划分质量满足
+
+\[
+\operatorname{Cov}_H(\sigma_x\sigma_y,\sigma_a\sigma_b)
+=m_{xa|yb}+m_{xb|ya}
+\ge |m_{xa|yb}-m_{xb|ya}|
+=|G_H(x,a)G_H(y,b)-G_H(x,b)G_H(y,a)|.
+\tag{49.1}
+\]
+
+所有标签重合情形另行证明。协方差是两份正质量之和，行列式是它们的差；不能据此反向控制真实响应。
+
+### 49.2 每条原路径都支付当前分母
+
+长 \(\ell\ge2\) 的原 NN 路径只在原删除集添加内部点，其内部源为零。精确求和得到 \(\tau=(\tanh\beta_c)^\ell\) 及旧自旋密度 \((1+\tau\sigma_a\sigma_b)/(1+\tau G_H(a,b))\)。固定原源 \(z=w1_D\) 的增量是
+
+\[
+\frac{\tau}{1+\tau G_H(a,b)}
+\operatorname{Cov}_H(M_z^2,\sigma_a\sigma_b)
+\ge\frac{\tau}{1+\tau G_H(a,b)}{\cal D}_H(z;a,b).
+\tag{49.2}
+\]
+
+绝对值必须留在非负源的双和内部。有限路径与有限源先过自由体积极限，再用明确的 \(2WT\)、\(4WT\) 尾界恢复固定可和源；每个实数 R 单独完成这一限序。
+
+写 \(F_a=\sum_xz_xG_H(x,a)\) 和 \(\pi_a=zG_H(\cdot,a)/F_a\)，正质量时有
+
+\[
+{\cal D}_H(z;a,b)
+=2F_aF_b\,\operatorname{TV}(\pi_a\otimes\pi_b,\pi_b\otimes\pi_a),
+\quad
+v\le\operatorname{TV}(\pi_a\otimes\pi_b,\pi_b\otimes\pi_a)
+\le\min(1,2v),
+\quad v=\operatorname{TV}(\pi_a,\pi_b).
+\tag{49.3}
+\]
+
+零质量时对应项为零。对有限有序路径列表，内部点彼此不交但允许共用旧端点；每一步在真实 \(H_{j-1}\) 上计算，真实方差增量才可望远镜求和。不假设行列式或 TV 随恢复单调。
+
+### 49.3 原无限分量与未支付的宏观条件
+
+每条路径的端点属于同一个原无限保留分量；不同路径可属于不同的原无限分量。构造不会合并原分量，也不会改变原有限分量的自由律。固定原 \(z\) 的恢复增量等于辅助无限分量源的增量。因此对所有合格有限列表取可数上确界，得到可测的 \(B_w,T_w\) 与
+
+\[
+0\le T_w\le B_w\le2T_w,\qquad
+B_w\le K_H(w_\infty)\le K_H(z)\le V_w,
+\qquad
+\frac{\mathcal I_w(u)}{V_w}
+\ge\frac{E B_w(\mathcal O^u)}{V_w}-\frac{2u}{\gamma}.
+\tag{49.4}
+\]
+
+源比较依靠逐点 GKS，不是矩阵 Loewner 次序。上确界保留在期望内；无需无限分量唯一性或达到上确界的可测最大列表。ORM 的实际相关障碍法则和先积分后耗尽的响应接口支付最后一步，探针 \(\gamma\) 不与 Ising 相关核混用。
+
+仍需证明的 SPR24 是：存在固定 \(\alpha>0\)，使原 Gaussian、原 \(V_R\) 与全部实数 R 满足
+
+\[
+\liminf_{R\to\infty,\ R\ {\rm real}}
+\frac{E T_{w_R}(\mathcal O^{\alpha/R})}{V_R}>0 .
+\tag{49.5}
+\]
+
+它若成立就给正累计保留响应；行列式可能漏掉平衡的两份正质量，故不声称此条件必要。
+
+### 49.4 局部地板与严格校准
+
+物理图度数至多六，条件自旋界给 \(|G_H(a,b)|\le\tanh(6\beta_c)\)。合法两边中心路径由此给一个显式正局部下界 \(L_w\le B_w\)，但原障碍单点占据概率和 Cauchy–Schwarz 仅给
+
+\[
+E L_w/V_w\le
+\frac{2t^2}{1+t^2}\operatorname{sech}^2(6\beta_c)\,\frac{u}{\gamma},
+\qquad t=\tanh\beta_c .
+\tag{49.6}
+\]
+
+这只是对指定局部下界的上界，不是 \(B_w,T_w\) 或真实物理响应的上界。
+
+主稿的十三点原 NN 高斯例子及其单个无限射线分量延伸，分别算出两个单路径响应之和严格大于它们实际联合部分恢复的响应。另一正方形例子明确采用不同的非负源，行列式为零而协方差为正。三例均按其确定性几何和源范围使用，不被解释为 RI 典型事件或完整全空间损失的反例。
+
+唯一完整非贡献者独审由 /root/protected_patterns_continuation 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 见[第四十三批报告](../output/batch-43.md)、[完整独审](../msg/batch43-sequential-path-response-certificate-review.md)、[来源账](../input/batch43-source.json)、[范围](../msg/review-batch43-scope.md)与[第 42 批发布回执](../output/publication-batch-42.json)。正宏观响应、原始非高斯场及共形极限仍 OPEN。
