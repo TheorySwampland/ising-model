@@ -1,5 +1,13 @@
 # Input
 
+## 第七十九批来源：ZS（2026-10-13）
+
+[batch79-source.json](batch79-source.json)绑定七件67528 B/519 LF、三真实外门、九直接对象和三原JSON节点；[采用核对](../work/review-batch-79.md)新增0数学票。
+
+[原稿](../work/original-current-zero-rate-series-subdivision.md)：有限简单core的零率链细分精确保留完整源、原current组件律、固定B及一次Gram；同输出全过程和未来Kt加权两时刻HS费用精确转移。长度至少5且正观察率顶点至多4的简单环继承旧FC固定标签最大值与Ubar≤1；插入率必须恰为0，原全正Gaussian率及移动HS支付仍OPEN。
+
+[第78批实际回执](batch78-publication-receipt.json)确认970bc1c5及14件449864 B固定raw；本批11新+3导航=14，1214/19/1233变为1225 blobs/19目录/1244项，1211旧非导航继承。
+
 ## 第七十八批来源：DTH（2026-10-13）
 
 [batch78-source.json](batch78-source.json)绑定七件85847 B/1790 LF、三真实外门必要原字段、17直接对象和7原JSON节点；[采用核对](../work/review-batch-78.md)新增0数学票。

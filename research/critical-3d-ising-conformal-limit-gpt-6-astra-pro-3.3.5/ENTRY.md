@@ -56,7 +56,15 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十八批，2026-10-13
+## 当前接续记录：第七十九批，2026-10-13
+
+[报告](output/batch-79.md) · [来源](input/batch79-source.json) · [0票采用](work/review-batch-79.md) · [第78批真实回执](input/batch78-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[ZS七件](work/original-current-zero-rate-series-subdivision.md)：有限简单core的零率链细分精确保留完整源、原current组件律、固定B及一次Gram；同输出全过程和未来Kt加权两时刻HS费用精确转移。长度至少5且正观察率顶点至多4的简单环继承旧FC固定标签最大值与Ubar≤1；插入率必须恰为0，原全正Gaussian率及移动HS支付仍OPEN。
+
+新完整非作者非盲审1票，root实际作者接收；两位共同作者和发表采用0新增独立票，旧票不转移，原3D全题OPEN。
+
+## 历史接续记录：第七十八批，2026-10-13
 
 [报告](output/batch-78.md) · [来源](input/batch78-source.json) · [0票采用](work/review-batch-78.md) · [第77批真实回执](input/batch77-publication-receipt.json)。Unit仍为Ising 3.3.5。
 
