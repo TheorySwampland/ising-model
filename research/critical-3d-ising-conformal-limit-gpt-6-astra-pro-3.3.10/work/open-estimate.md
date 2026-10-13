@@ -5644,3 +5644,11 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 第50批精确 D=2M+Q 中 Q≥0，但[固定耦合诱导梯子](fk-source-mass-upper-comparison-obstruction.md)给 D/(2M)≥ρ^(-⌊N/2⌋)→∞，ρ∈(0,1)。两个目标始终邻近，原图最大度三；κ固定可取βc。严格正源的扩展依赖随N退化的最小系数，没有得到原完整Gaussian源的反例。
 
 故 M 的源分离条件仍只是充分条件，不能由普遍 Q≤CM 升为必要或等价预算。研究应直接保留非负余项或使用原源/实际域信息；原RI历史上的宏观概率仍未付。[报告](../output/batch-52.md)、[独审](../msg/fk-source-mass-upper-comparison-independent-review.md)、[来源](../input/batch52-source.json)、[scope](../msg/review-batch52-scope.md)。原问题 OPEN。
+
+## 59. 第五十三批：整cut接口绕过顺序比较，留下切断几何
+
+[完整证明](whole-cut-fk-severing-capacity.md)在任意有限实际域H、固定删点C、非负保留源z上给 d=φ(A−T_C)−Cov(T_C,1_BC)/φ(BC)，两项非负。第一项逐配置就是被cut真正切断的源对质量。独立RI对内部pivotal集P_xy的充分事件概率精确为 exp(−u cap{x,y})−exp(−u cap({x,y}∪P_xy))，没有端点独立性假设。
+
+自由诱导盒的两个二次型分别收敛，给实际无限域响应≥有限下界的limsup，随机past时先取每个有限期望再limsup。无需差本身单调、无限pivotal律或无限全闭条件事件。枢轴只是充分事件，全开四环已示范多点cut超出它。
+
+未付输入是V_R尺度的真实切断质量；第51批leading事件尚未桥接到此。见[报告](../output/batch-53.md)、[独审](../msg/whole-cut-fk-severing-capacity-independent-review.md)、[来源](../input/batch53-source.json)、[scope](../msg/review-batch53-scope.md)。原目标 OPEN。

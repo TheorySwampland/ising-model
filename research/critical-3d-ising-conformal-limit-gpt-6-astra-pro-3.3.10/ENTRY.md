@@ -957,3 +957,9 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 [固定耦合诱导梯子证明](work/fk-source-mass-upper-comparison-obstruction.md)给精确指数下界 D/(2M)≥ρ^(-⌊N/2⌋)，排除任意非负源上以分离簇质量 M 统一上界完整响应 D 或非负余项 Q。最大度三，目标点距离有界，微观耦合可固定为原 βc；严格正源扰动仍允许最小系数随 N 退化。
 
 未构造原完整 Gaussian 反例，未否定实际 RI 宏观响应，第50批充分下界保留。[报告](output/batch-52.md)、[完整独审](msg/fk-source-mass-upper-comparison-independent-review.md)、[来源](input/batch52-source.json)、[scope](msg/review-batch52-scope.md)。原目标 OPEN。
+
+## 60. 第五十三批：整组删点的真实 FK 切断质量
+
+[整组删点证明](work/whole-cut-fk-severing-capacity.md)把真实有限域保留源损失精确分解为原FK配置实际被切断的源质量与非负条件化项。独立RI的内部枢轴命中给显式容量差下界，完整保留端点vacancy；自由盒极限保持有限FK对象的安全limsup。
+
+这条下界无需逐点热响应比较，但高势采样到宏观切断质量的转换仍未证。[报告](output/batch-53.md)、[独审](msg/whole-cut-fk-severing-capacity-independent-review.md)、[来源](input/batch53-source.json)、[scope](msg/review-batch53-scope.md)。原目标 OPEN。

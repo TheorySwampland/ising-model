@@ -4,7 +4,13 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第五十二批
+## 当前接续：第五十三批
+
+[整组删点的FK恒等式](work/whole-cut-fk-severing-capacity.md)给出两个非负项的精确损失分解，以及独立RI切断源对的容量差充分下界。它保持真实域、最终保留源和端点vacancy；无限域传递只用有限FK对象与受控自由盒极限。
+
+[报告](output/batch-53.md)、[独审](msg/whole-cut-fk-severing-capacity-independent-review.md)、[来源](input/batch53-source.json)、[scope](msg/review-batch53-scope.md)。临界FK的源对加权切断几何仍未付；不能以命中簇或高势点数替代。原非高斯共形目标 OPEN。
+
+## 第五十二批（历史接续）
 
 [有限诱导梯子](work/fk-source-mass-upper-comparison-obstruction.md)证明：固定微观耦合与邻近目标点仍不足以把完整 FK 响应统一上界为分离簇源质量主项；精确比值随梯子长度指数发散。此结论仅针对任意非负源及可退化严格正源，没有构造原 Gaussian 或真实 RI 历史的反例。
 
