@@ -6,6 +6,8 @@
 
 ## 当前接续：第五十五批
 
+**第51—55批已发布接续：**数学结果、实际提交与尚未证明的真实轨迹损失估计集中见[第55批后接续记录](output/continuation-after-batch-55.md)；最近一次研究发布的确切回执见[第55批发布](output/publication-batch-55.json)。原始问题仍OPEN，冻结文件内的待审/待发布句保留其写成时的历史状态。
+
 [系数一热补偿](work/thermal-response-loss-compensation.md)直接微分正restricted-current损失分子，给实际更新图与原图热响应的双向带费用比较。费用由真实过去完整方差损失支付，含原Gaussian删除源项；不假设响应背景单调。
 
 [报告](output/batch-55.md)、[独审](msg/thermal-response-loss-compensation-independent-review.md)、[来源](input/batch55-source.json)、[scope](msg/review-batch55-scope.md)。重复收费仍阻碍宏观累积。前一批已付单轨迹leading事件，整cut FK接口亦已建立，但真实轨迹损失的V_R级下界尚未证明；原共形极限 OPEN。

@@ -975,3 +975,5 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 [有限比较](work/thermal-response-loss-compensation.md)对同步star耦合的两图完整损失L给 −mL≤L'≤m coth(s/2)L，因此实际更新图thermal响应≥原图响应−m coth(β/2)·此前full-loss，响应系数为一，m≤12。正restricted-current分子处理全部Gaussian删源项。
 
 跨查询仍会重复收费过去损失；归一化平均则受单点弥散限制，未付宏观预算。[报告](output/batch-55.md)、[独审](msg/thermal-response-loss-compensation-independent-review.md)、[来源](input/batch55-source.json)、[scope](msg/review-batch55-scope.md)。原目标 OPEN。
+
+第51—55批已发布状态与下一项实际模型估计见[第55批后接续记录](output/continuation-after-batch-55.md)，最近研究提交的实际回读见[第55批发布回执](output/publication-batch-55.json)。这份记录不新增数学结论，原始非高斯共形极限仍OPEN。
