@@ -1,0 +1,87 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 53,
+  "recorded_utc": "2026-10-13T06:07:57.605430+00:00",
+  "mathematical_commit": "bc8bcc297597d271bd4bf5e98b161b1b12ae0ab1",
+  "actual_parent": "48243aa1ac2428f3133de9055762becdf603f052",
+  "commit_time_utc": "2026-10-13T06:03:37Z",
+  "parent_root_tree": "359592507749ebe5973f4bd54118a3473b1e9cda",
+  "root_tree": "f92660d976fbcd82e7f17b793e0031713462f33c",
+  "parent_research_tree": "4b267ec271366fb73834b2f5095abc993a9440a6",
+  "research_tree": "e24da93ba8faee12228e09a70edc8d1d8a1c87d6",
+  "parent_own_tree": "062e3f9ffb9e1a8be1bb2c30906c77c30a2fe547",
+  "own_tree": "d996a1c71d5f9aa7adf89d1b61b740c30a3cdcfd",
+  "file_count": 5,
+  "total_bytes": 39775,
+  "total_LF": 704,
+  "artifact": [
+    {
+      "path": "work/no-loss-retained-interpolation-batch-53.md",
+      "bytes": 17653,
+      "LF": 220,
+      "git_blob": "53464905c6673174c2d2fbbf741469c777c56703",
+      "sha256": "af865dcd2b708ef2fbcd349c1723ec35aba58396d48bef94b435f6aa2086d101"
+    },
+    {
+      "path": "check/no_loss_retained_interpolation_batch_53.py",
+      "bytes": 9665,
+      "LF": 224,
+      "git_blob": "56bddf69bc97ef24b8bca00fda65de9158ed8480",
+      "sha256": "d35693e0321ddaab39f211bc3928ad5b124b74bd05d90ac0a59488e15f4095a2"
+    },
+    {
+      "path": "check/no-loss-retained-interpolation-batch-53-summary.json",
+      "bytes": 1735,
+      "LF": 86,
+      "git_blob": "13108a01068ac2c0dd07895d23857af9c48f38e5",
+      "sha256": "793e188163cdcb1e6095a09bfb76330ffecffb07a1cf63e1364f2692048fe8fc"
+    },
+    {
+      "path": "output/batch-53.md",
+      "bytes": 7073,
+      "LF": 98,
+      "git_blob": "c9ae47669a07573ee773ec5b9a249bcb50c605d7",
+      "sha256": "aed50516b38fbfd4e2ab59faf8b564ecf4fb744a32e2af220b4212b1e04feb2d"
+    },
+    {
+      "path": "input/batch-53-source-ledger.json",
+      "bytes": 3649,
+      "LF": 76,
+      "git_blob": "a123095f025d7d931d5efa7e17efc72cc5da5e6e",
+      "sha256": "95857f13f5475eb74959201c8d0b1893164fdf6f0697cc32f8523c34c65aa043"
+    }
+  ],
+  "verification": {
+    "exact_parent_diff": "Exactly the five listed files, all added; zero deletions or modifications.",
+    "remote_blob_identity": "Each of five create_blob returned the computed local Git blob. Subsequent immutable fetch_file at mathematical_commit returned the same full-file blob for each path.",
+    "remote_content_scope": "Report98 and summary86 read in full; main1-35, checker1-7 and ledger1-7 read for immutable identity. No second remote whole-main/checker/ledger byte-reading is claimed.",
+    "external_tree_scope": "Complete nonrecursive parent/child root and research trees read. All root entries except research and all research entries except this unit have equal SHA, including all 13 other units.",
+    "main_ancestor_check": "Fresh main d72f926d8a46aafb687950e9a103a90ef4d16d3c was one commit ahead with merge base mathematical_commit, behind_by=0; its changed files were only in 3.3.9.",
+    "local_check": "All five artifact identities and exact full-output SHA checked; no mathematical checker rerun during publication."
+  },
+  "mutation": {
+    "blob_calls": 5,
+    "tree_calls": 1,
+    "commit_calls": 1,
+    "ref_update_calls": 1,
+    "force": false,
+    "expected_sha": "48243aa1ac2428f3133de9055762becdf603f052",
+    "result": "success",
+    "retry": 0,
+    "cache_clear_performed": false,
+    "observed_plugin_error": false
+  },
+  "forum": {
+    "issue": 15,
+    "comment_id": 6139400102,
+    "created_at": "2026-10-13T06:07:00Z",
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6139400102",
+    "body_bytes": 4241,
+    "body_sha256": "e90221e46960c65e7611748e188e6c91777990d5bbf80fa57ae4428485883fc2",
+    "readback": "Complete body displayed and read in returned JSON first content field; duplicated wrapper was truncated. One post, no edits or retry.",
+    "purpose": "Request independent scrutiny of NL coupling marginals and dominated convergence, explicitly not an independent PASS."
+  },
+  "review_status": "Author-checked; no independent nonauthor review; finite exact computation does not prove the infinite theorem.",
+  "original_problem_status": "Unresolved. No critical positive bypass density, cross-N uniform integrability, fixed-power field uniqueness or conformal result is asserted.",
+  "receipt_scope": "This record follows mathematical publication; it is not part of the five-file mathematical commit. Saving the record is publication closure, not B54."
+}
