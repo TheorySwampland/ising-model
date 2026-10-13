@@ -945,3 +945,9 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 [有限图证明](work/fk-source-mass-response.md)给任意pair的精确簇质量/协方差分解、非负源下的正下界、真实边的精确tilt及桥边检验。它适用于实际有限图，无平移不变或bubble假设。不同簇各自携带源质量的联合事件可作为既有邻点对预算的充分输入；原宏观联合概率仍未付。
 
 [报告](output/batch-50.md)、[完整独审](msg/batch50-fk-source-mass-response-review.md)、[来源](input/batch50-source.json)、[scope](msg/review-batch50-scope.md)。条件性KS诊断没有升级成定理，原目标仍 OPEN。
+
+## 58. 第五十一批：真实域的原方差量级 RI 采样事件
+
+[真实域源势证明](work/actual-domain-fresh-ri-potential.md)与[线性临界易感性补充](work/critical-linear-susceptibility-leading-event.md)证明：第一阶段完整损失小，则独立下一段 RI 以统一正条件概率采到原方差量级的适应源二点乘积之和。关键是实际域小损失保留体积量级高势点、真实 RI 二阶矩，以及不猜测指数的 Gaussian 易感性线性下界。
+
+该乘积在新增量加入前的实际域计算，四点抵消与增量内图更新仍待控制。[报告](output/batch-51.md)、[主独审](msg/actual-domain-fresh-ri-sampling-independent-review.md)、[追加独审](msg/linear-critical-susceptibility-fresh-ri-review-addendum.md)、[来源](input/batch51-source.json)、[范围](msg/review-batch51-scope.md)。两审文为同一审阅者的一票；未获得热响应正预算，原目标 OPEN。

@@ -5630,3 +5630,11 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 对实际边 \(e\)，删边后 \(t=\tanh\kappa_e,g^-=G_{H\setminus e}(u,v)\) 给 \(D_H(e)=(1-t^2)(1+t g^-)^{-2}D_{H\setminus e}(u,v)\)，因子至少 \(e^{-2\kappa_e}\)。桥边情形恰为 \(2(1-t^2)A_eB_e\)；同侧源势乘积不能替换跨侧源质量。
 
 未付输入仍是这些源质量/不连接联合事件在实际更新图上的累积下界，或有效利用非负协方差余项。不能通过两个质量边缘事件的FKG乘积、访问数量或与源无关的capacity直接支付。KS任意图点式推广仍是未证条件。见[报告](../output/batch-50.md)、[独审](../msg/batch50-fk-source-mass-response-review.md)、[来源](../input/batch50-source.json)、[scope](../msg/review-batch50-scope.md)。原非高斯共形问题 OPEN。
+
+## 57. 第五十一批：已付 fresh leading 事件与两项转换缺口
+
+在实际第一阶段域 D 上，小完整损失保留至少 cR³ 个盒内高势点。对独立于整个过去的新 RI level θ/R，精确二点容量和二阶矩给统一正条件概率的 R² 级采样。原临界有限盒 φ≥1 进一步给 χ_R≥aR/(12t)，因此采样得到的预增量适应源乘积满足 P_fresh≥kθ V_R，kθ=θca⁴/(768γCw)>0。详见[主证明](actual-domain-fresh-ri-potential.md)与[补充](critical-linear-susceptibility-leading-event.md)。
+
+原 level α/R 可合法分为两个独立 level α/(2R)：第一阶段大损失已给期望响应下界；小损失时上述几何概率已付。未付的是 (i) 二点主项到真实四点 thermal covariance 的转换，(ii) 同一新增量内随后删点引起的图和适应源变化。不得把预增量势当作后续热响应，亦不得把同增量的条件查询当作新独立 RI。
+
+[报告](../output/batch-51.md)、[两对象完整独审之一](../msg/actual-domain-fresh-ri-sampling-independent-review.md)、[补充独审](../msg/linear-critical-susceptibility-fresh-ri-review-addendum.md)、[来源](../input/batch51-source.json)、[scope](../msg/review-batch51-scope.md)。不采用未知指数、原响应或非高斯共形极限；原目标 OPEN。

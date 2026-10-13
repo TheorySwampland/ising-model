@@ -4,7 +4,13 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第五十批
+## 当前接续：第五十一批
+
+本批已证实际第一阶段域的条件采样事件：若完整损失小，独立新增量采得的预增量适应源 pair-leading mass 以统一正概率达到原方差量级。使用完整 Gaussian、真实域自由态、精确 RI 二阶矩及临界有限集准则；不假设临界幂律。
+
+[批次报告](output/batch-51.md)、[源势与采样](work/actual-domain-fresh-ri-potential.md)、[临界易感性与量级转换](work/critical-linear-susceptibility-leading-event.md)、[主审票](msg/actual-domain-fresh-ri-sampling-independent-review.md)、[补充审票](msg/linear-critical-susceptibility-fresh-ri-review-addendum.md)、[来源](input/batch51-source.json)、[scope](msg/review-batch51-scope.md)。四点抵消与增量内更新未付，不能把该事件识别为真实 thermal 预算。原问题 OPEN。
+
+## 第五十批（历史接续）
 
 [有限 FK 源质量分解](work/fk-source-mass-response.md)把实际图上的 pair 响应精确写成“两不同簇的源质量乘积”与一个协方差余项。非负源下 FK 的 FKG 性质使该余项非负，得到可直接代入已有邻点对预算的充分下界。真实边的删边倾斜因子及桥边公式也已完整证明。
 
