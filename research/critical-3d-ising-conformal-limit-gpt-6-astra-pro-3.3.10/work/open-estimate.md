@@ -5136,3 +5136,87 @@ CWC37 的有限 P/J 条件预算也可使用同一个源费用：
 最小值仍在障碍期望内，固定源物理截断的标量 liminf 仍在期望后；没有定义无限障碍的条件饱和事件。本批没有使用 B40 部分饱和或 B39 光滑性为前提。
 
 唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 见[第四十一批报告](../output/batch-41.md)、[完整独审](../msg/batch41-infinite-component-response-localization-review.md)、[来源账](../input/batch41-source.json)、[范围](../msg/review-batch41-scope.md)与[第 40 批发布回执](../output/publication-batch-40.json)。当前须控制无限空域源的实际损失或条件增量，才能决定正宏观响应；native 容量、Binder 余量、固定纯幂全实网格标度场、非高斯性及 OS/clustering/Möbius 结论均继续 OPEN。
+
+
+## 48. 第四十二批：绝对轨迹积分、阶数增长与有限截断
+
+### 48.1 先支付无限乘积空间的绝对可积性
+
+[PAI 主稿](poisson-absolute-influences.md)始终使用实际 ordinary 全轨迹 Poisson 法则。\(F_L\) 表示原点在盒内不能连至内边界，\(F_L\uparrow F_\infty\)，\(\delta_L=F_{2L}-F_L\ge0\)。DRS 在统一低强度区间给出 \(E_u\delta_L\le Ae^{-aL^\eta}\)，其中主动固定严格 \(0<\eta<1\)。非负不等于对插入单调，证明没有作这个替换。
+
+令 \(\mu_{2L}\) 为命中较大盒子的有限轨迹强度，质量至多 \(CL\)。真实有限 Poisson 叠加在 \(h_L=HL^{\eta-1}\) 下，逐项给出
+
+\[
+\int E_u\delta_L(\omega+\delta_{v_1}+\cdots+\delta_{v_j})
+\,d\mu_{2L}^{\,j}
+\le A j!H^{-j}L^{j(1-\eta)}e^{-dL^\eta}.
+\tag{48.1}
+\]
+
+\(H\) 固定得足够小以保证 \(u+h_L\) 在原始尾界区间。正强度下保留 \(j=0\) 项。先对任一避开窗口的坐标成对消去，再展开三角不等式并积分其余有限质量坐标，得到
+
+\[
+E_u\int |K_{m,2L}-K_{m,L}|\,d\nu_g^m
+\le Ae^{-dL^\eta}
+\sum_{j=0}^{m}\frac{m!}{(m-j)!}
+C^{m-j}H^{-j}L^{m-\eta j}.
+\tag{48.2}
+\]
+
+每个固定 \(u,m\) 上先在实际 \(P_u\otimes\nu_g^m\) 中证明 dyadic \(L^1\) Cauchy，再由全部有限插入子集的点态极限识别完整核 \(K_{m,\infty}\)。任意整数 L 起步得到全部整数窗口的指数型误差；绝对可积后才使用 Fubini。PWS39 的实际导数极限给出
+
+\[
+q^{(m)}(u)
+=E_u\int K_{m,\infty}\,d\nu_g^m
+=\int E_uK_{m,\infty}\,d\nu_g^m.
+\tag{48.3}
+\]
+
+零强度的无限乘积积分也是绝对的。这里的区间均匀性不声称对不可数 u 共用一个几乎处处集合。
+
+### 48.2 保留细阶数得到 \(1/\eta\) 阶 Gevrey 界
+
+令 \(\rho=1/\eta-1>0\)、\(k=m-j\)。在 (48.2) 的 dyadic 和中保留 \(k!\) 的分母，再对 \(p=\rho m+k\) 的指数最大值估计。主稿证明端点连续的阶乘比界，把所有其余因子吸收到固定常数的 m 次幂，得到
+
+\[
+\sup_{0\le u\le b_0}
+E_u\int |K_{m,\infty}|\,d\nu_g^m
+\le C_0K^m(m!)^{1/\eta}
+\quad(m\ge1).
+\tag{48.4}
+\]
+
+这是所有阶数共同的 \(C_0,K\)，加强了只允许各固定阶常数任意增长的旧结论。Gevrey 阶依赖选定的尾指数；不声称最优，也不声称可取 \(\eta=1\)。
+
+### 48.3 原强度尺度的指数小有限截断误差
+
+对次数 \(n-1\) 的实际无限窗 Taylor 多项式，导数 n 的余项为
+
+\[
+|\mathrm{Rem}_{n-1}(u)|
+\le C_0(Ku)^n(n!)^\rho.
+\tag{48.5}
+\]
+
+取 \(n=\lfloor(2Ku)^{-1/\rho}\rfloor\)，在主稿明确的小强度范围中 \(n\ge2\)，给出
+
+\[
+|\mathrm{Rem}_{n-1}(u)|
+\le C e^{-c u^{-\eta/(1-\eta)}}.
+\tag{48.6}
+\]
+
+故在每个固定 \(\alpha>0\) 下对全部充分大的实数 R 成立，\(u=\alpha/R\)。使用的是实际无限窗导数，不是把固定阶窗口误差未经控制地推广到增长阶数。没有无限 Taylor 级数收敛的结论。
+
+### 48.4 有限空腔与仍然开放的物理缺口
+
+\(F_L^{\rm cav}=F_L-O_0\) 仍是指标，具有相同的 \(\delta_L\)，因而同一组 \(C_0,K\) 直接适用；这不是把两个绝对范数上界相减所得。占据原点项的实际核给出
+
+\[
+f^{(m)}(u)=q^{(m)}(u)-(-1)^{m+1}\gamma^{-m}e^{-u/\gamma}.
+\tag{48.7}
+\]
+
+只采用 primary DRS 和已发布 PWS39 作为数学输入；B38、B40、B41、B43 不作为前提。低强度空域概率的精细展开不提供原 Ising 响应的导数、幅度或正宏观下界。后者仍须在原始 Gaussian、原始方差和临界耦合下另行证明。
+
+唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 见[第四十二批报告](../output/batch-42.md)、[完整独审](../msg/batch42-poisson-absolute-influences-review.md)、[来源账](../input/batch42-source.json)、[范围](../msg/review-batch42-scope.md)与[第 41 批发布回执](../output/publication-batch-41.json)。原题继续 OPEN。

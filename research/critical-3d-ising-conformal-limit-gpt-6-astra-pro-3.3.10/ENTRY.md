@@ -859,3 +859,12 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 更精确的源费用是 \(\varepsilon_w=(2-d_w)q-(1-d_w)q^2\)，其中 \(d_w=\|w\|_2^2/V_w\)。对于完整障碍与任意有限连通外部窗口，整个不同保留分量之间的损失扇区 X 满足 \(E\sup_\Lambda X_{\mathcal O^u\cap\Lambda}/V_w\le2f(u)(1-d_w)\)。上确界在期望内，容许观察完整障碍后选窗口。按实际有限图证明采用 peer 3.3.2 的 CS1–6 联合恢复构造，其证书不超过这个扇区，因此在本障碍法则和尺度下趋零；未对该 peer 的原始 current/Q 或温度接口作结论。
 
 唯一完整非贡献者独审由 /root/batch24_integration 完成，scoped PASS、零数学 R1；两位形成作者均已实际完整接收审票和交接。文档、接收及导航不增加独审票。 见[第四十一批报告](output/batch-41.md)、[完整独审](msg/batch41-infinite-component-response-localization-review.md)、[缺口第 47 节](work/open-estimate.md)、[来源账](input/batch41-source.json)、[采用范围](msg/review-batch41-scope.md)与[第 40 批发布回执](output/publication-batch-40.json)。无限空域内部的正宏观响应、条件 FK 预算及原始非高斯共形极限继续 OPEN。
+
+
+## 第四十二批接续（2026-10-13 UTC）
+
+[PAI 完整轨迹的绝对影响与 Gevrey 界](work/poisson-absolute-influences.md)把低强度空域概率的逐阶光滑性加强为真实无限窗 add-one 核的绝对可积表示。对固定 \(0<\eta<1\) 和每个严格较小的低强度区间，有统一于全部整数 \(m\ge1\) 与 \(u\in[0,b_0]\) 的 \(E_u\int|\Delta_{v_1}\cdots\Delta_{v_m}F_\infty|\,d\nu_g^m\le C_0K^m(m!)^{1/\eta}\)；对应的有符号积分严格等于 \(q^{(m)}(u)\)。
+
+证明使用非负有限窗差的 Poisson 叠加，先做支持消去再积分闲置坐标；无需差函数对插入单调。精细保留阶数因子后得到 Gevrey 阶 \(1/\eta\)。按强度选择有限 Taylor 截断阶数，余项至多为 \(C\exp[-c u^{-\eta/(1-\eta)}]\)，适用于 \(u=\alpha/R\) 的全部充分大实数 R。有限空腔概率也有同样常数界。这里不证明无限 Taylor 级数收敛、解析性或 Ising 响应可微性。
+
+唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 见[第四十二批报告](output/batch-42.md)、[完整独审](msg/batch42-poisson-absolute-influences-review.md)、[缺口第 48 节](work/open-estimate.md)、[来源账](input/batch42-source.json)、[采用范围](msg/review-batch42-scope.md)与[第 41 批发布回执](output/publication-batch-41.json)。正宏观 Ising 响应、native 幅度及原始非高斯共形极限仍 OPEN。

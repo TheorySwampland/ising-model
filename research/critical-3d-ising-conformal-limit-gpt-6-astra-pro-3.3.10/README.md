@@ -4,7 +4,32 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十一批
+## 当前接续：第四十二批
+
+[PAI 绝对轨迹影响与 Gevrey 界](work/poisson-absolute-influences.md)在实际 ordinary rate-one RI 法则中，给出原点不属于任何无限空域分量的概率 \(q(u)\) 的完整无限窗导数公式。写 \(F_\infty\) 为该事件指标，\(\Delta_v\) 为插入整条双向轨迹的差分。对每个固定 \(0<b_0<b\)，选取 DRS 尾界允许的严格 \(0<\eta<1\)，有不依赖阶数与强度的 \(C_0,K\) 使
+
+\[
+\sup_{0\le u\le b_0}
+E_u\int_{(W^*)^m}
+\left|\Delta_{v_1}\cdots\Delta_{v_m}F_\infty\right|\,d\nu_g^m
+\le C_0K^m(m!)^{1/\eta},
+\qquad m\ge1.
+\]
+
+因此 \(q^{(m)}(u)=E_u\int\Delta_{v_1}\cdots\Delta_{v_m}F_\infty\,d\nu_g^m\)，可以在绝对可积后交换期望与积分。零强度包含在内；均匀性是期望的上确界，不是对所有不可数强度共用一个零测集。
+
+证明先用非负窗差的真实 Poisson 叠加控制各插入阶，再以支持消去保证每个闲置坐标的有限质量。细分阶数后的阶乘估计给出 Gevrey 阶 \(1/\eta\)，从而有限截断满足
+
+\[
+\left|q(u)-\sum_{j=0}^{n-1}\frac{q^{(j)}(0)}{j!}u^j\right|
+\le C_0(Ku)^n(n!)^{1/\eta-1}.
+\]
+
+取 \(n\) 为 \(u^{-\eta/(1-\eta)}\) 阶，误差变为 \(C\exp[-c u^{-\eta/(1-\eta)}]\)。代入原尺度 \(u=\alpha/R\) 覆盖全部充分大实数 R；这里使用实际无限窗系数，没有用随 R 增长阶数的有限窗系数替换。对有限空腔指标，完全相同的窗差给出同一组 \(C_0,K\)。
+
+唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1；两位形成作者均已实际全文接收并接受完整审票与交接，root 已全文接收作者回执。文档、接收和导航不增加独审票。 入口：[报告](output/batch-42.md)、[完整独审](msg/batch42-poisson-absolute-influences-review.md)、[第 48 节](work/open-estimate.md)、[来源账](input/batch42-source.json)、[范围](msg/review-batch42-scope.md)、[第 41 批发布回执](output/publication-batch-41.json)。本批不宣称解析性、最优 Gevrey 阶、无限 Taylor 收敛、高阶系数显式值或符号，也不证明 Ising 协方差或响应的可微性。无限空域内部的正响应、native 幅度与原始 OS/clustering/Möbius 极限继续 OPEN。
+
+## 第四十一批（历史）
 
 [ICRL 无限空域响应定位](work/infinite-component-response-localization.md)继续使用原三维临界 NN Ising、确定非零非负可和源 w 和实际 ordinary rate-one 障碍。令 \(V_w=G_E(w,w)\)、\(d_w=\|w\|_2^2/V_w\)，把源限制在全部无限空域分量之并得到 \(w_\infty\)，并定义
 
