@@ -1,0 +1,425 @@
+{
+  "batch": "038",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete frozen CCF1–38, one complete noncontributor PASS, actual reception by all three coauthors, and full scientific report reception. This record does not anticipate publication.",
+  "baseline": {
+    "published_own_commit": "0ce96c54e1d580eac86416dd41d0aad557d091e7",
+    "own_tree": "08528fb78283ecc79997f4b070ab51c15f962d0a",
+    "own_blobs": 573,
+    "readme": {
+      "path": "README.md",
+      "bytes": 134463,
+      "lf": 622,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "33f9a9b58d7522dfdd2c06be40837feeb280ad76",
+      "sha256": "9e080383007fe383856f04dc2abcceba8cec4f7343f2c273e92a3970f2f5eb96"
+    }
+  },
+  "science": {
+    "object": "Entire component-cavity-factorization manuscript, all CCF1–38 and every unnumbered proof.",
+    "hypotheses": "Original zero-field canonical free critical nearest-neighbor Ising on Z^3; each physical edge carries beta_c once. Fixed nonzero nonnegative w in ell1(H) and ell in ell1(P), and actual finite complete q-source component C.",
+    "original_source_law": "The FCS ordered marks, repeated marks, activity indicator and z_w=mu Q_w^2 give pi_w(C)=W_C^2 B(E_C)/z_w, with total mass one. This is the actual complete-component law, not independent dilution or a coefficient prior. Integrating fair q colors does not keep them fair under the full Q_w^2 spin tilt.",
+    "geometry": "H_C=Z^3 minus (C union theta C) has one infinite component H0 containing the entire intact reflection plane P, preserved by theta. All other components are finitely many pairs D_r,theta D_r contained in a finite cube.",
+    "physical_rungs": "Every actual rung joins y to theta y within H0 or within one paired cavity block; h_y=beta_c times the original contact multiplicity. No plane rung, self-loop, plane field, 2beta_c replacement, or coupling between different blocks.",
+    "exact_spin_cancellation": "Original canonical free product factors and the bounded finite e^F tilt factor blockwise. Every bounded plane W has nu_C^h W−nu_C^0 W=nu_0^h W−nu_0^0 W exactly.",
+    "outer_factors": "The paired-cavity partition and tilt factors remain in B(E_C) and pi_w(C). No factor is canceled from the component sampling law; no infinite partition function is defined.",
+    "parity": "D,Z,d* factor over blocks and J_C=J0 intersection J_pairs. Every H0 label is feasible. Cavity-pair labels are feasible exactly when even; d_pair*=one-half times [product(1+t)+product(1−t)]. Actual Z_pair is the even-label sum of t_B times the square of the original D_r spin correlation.",
+    "full_saturation": "J0 connects each rung's own endpoints, not all endpoints in a single cluster. Since the plane square depends only on H0, U_C=U0 exactly. Cavity reduction does not improve the old full-saturation value.",
+    "partial_method": "PPS40's finite color-numerator and actual full-FK association argument is credited and applied directly to K0. A deterministic pre-FK family F contains the empty label; dF=sum selected coefficients, T=d*−dF, EF=intersection of selected parity events.",
+    "sharp_denominator": "D_tail stays random. tau=E(D_tail|EF), sF=E(S_off|EF), s0=E S_off. V_F=(dF sF+T Q)/(dF+tau)−s0, where Q=L^2−sum ell_i^2, 0<=tau<=T and 0<=sF<=Q. This uses the true conditional denominator.",
+    "coarse_and_sign": "C_F=sF−s0>=0. Actual c_(T_ell^2) lies between zero and V_F, and V_F<=C_F+(T/dF)Q. The proof applies association before conditioning in the actual full FK law; no association of its conditioned law is asserted.",
+    "optimization": "The full family attains U0. Finite-family minimization with the common all-open repair yields an upper budget between actual compensation and U0<=Q. Only optimized/clipped budgets have this bound; raw partial budgets can exceed Q.",
+    "full_graph_lift": "For alpha=product of cavity d_pair*, lifting F0 by all feasible cavity labels multiplies dF,T,tau by alpha and leaves both sharp and coarse budgets exactly equal to their H0 values. The extra naive empty-cavity coarse cost is (alpha−1)d0*Q/dF. No comparison with every unrestricted full-graph family is claimed.",
+    "deletion": "The GR42/FRC035 spanning deleted graph retains every removed vertex as isolated, all original incident-edge labels, all feasibility constraints, and the actual vacuum normalizer. Restoring original edges can reconnect cavity blocks through the removed set, so rung cancellation is not applied to this deletion law.",
+    "complete_signed_certificate": "B/(2 z_w z_ell)>=max{0,E_pi_w[P_del−optimized_compensation]/z_ell}. The maximum is after the entire signed average. The old CC sign is used only in its nonnegative plane-square class.",
+    "canonical_limits": "At fixed C, finite free cutoffs include all cavities, rungs, repairs and finite-mark witnesses. Canonical free spin/FK exhaustion passes bounded cylinders and conditioning at fixed positive probabilities; ell1 tails are controlled by L^2−L_A^2.",
+    "outer_limit": "FCS fixed-component atoms and limiting mass one give countable total-variation convergence at fixed source. The true marked upper-source restriction has TV=1−z_(w^A)/z_w. Each real mesh is treated separately; no mesh-uniform repair/exhaustion rate is claimed.",
+    "remaining_cost": "The signed normalized gap and the coefficient-tail cost Q/z_ell are unpaid. The lower certificate is no smaller than the old full-saturation certificate, but neither strict improvement nor positive macroscopic value follows.",
+    "excluded": "No H2 or exponent assumption is needed for CCF. No original H2 proof, Gaussian exclusion, non-Gaussian amplitude, fixed-power all-real-mesh field limit, all-Schwartz moments, full OS/clustering, separated-kernel regularity, or full Mobius/SCT covariance is proved."
+  },
+  "objects": {
+    "main": {
+      "path": "work/component-cavity-factorization.md",
+      "bytes": 36092,
+      "lf": 434,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "87d2388a033a18f31d540b76737f7a43aaf147eb",
+      "sha256": "3f2a29c46e0df0afaf5655fbc76d179cee2b330ffe5316d78295848a1316dd2a"
+    },
+    "review": {
+      "path": "work/review-component-cavity-factorization.md",
+      "bytes": 27845,
+      "lf": 180,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "05e404fbc73201532cad3ab19c41fa25e0a3af9e",
+      "sha256": "030be2e10948ba660b012526a25aec624b1df93c280b97c5b4e9f2aaa5b52ba3"
+    },
+    "accepted_handoff": {
+      "path": "msg/component-cavity-factorization.md",
+      "bytes": 20802,
+      "lf": 139,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "2b9d35b645ba3d4ed229f8bf62a990fc818eec11",
+      "sha256": "acd203ea15b83b6da8175aa321a0807eb3874d4eaae18d9fe57c619d8317075c"
+    },
+    "pre_review_handoff": {
+      "path": "msg/component-cavity-factorization.md",
+      "bytes": 18278,
+      "lf": 125,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "b9ed75b664b081ce85c01653cbdb4733bf739a6b",
+      "sha256": "75938a86f23a18e2e18944aad65a73b15b38a6fdafaad9650edef716435c9d02"
+    },
+    "report": {
+      "path": "output/batch-038.md",
+      "bytes": 24258,
+      "lf": 261,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "67c08b292d82ec066792c6c01b5d319fa767b9aa",
+      "sha256": "96aa0a4a0bb6de7f820679cd01a7392d06b0a5a1df6fbb2f66fbf57682532bf8"
+    },
+    "publication037_receipt": {
+      "path": "msg/publication-037.md",
+      "bytes": 6095,
+      "lf": 48,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "c85837324d610ea91cf727cbd864f85ac4807fe1",
+      "sha256": "475fd7ef9d5134951a334a6f162a1eb66d357b3f4f14fdef32447bea455f2597"
+    }
+  },
+  "review": {
+    "contributors": [
+      "root / Lacia",
+      "audit_response",
+      "peer032"
+    ],
+    "reviewer": "audit033",
+    "nonblind": true,
+    "new_complete_noncontributor_votes": 1,
+    "mathematical_revision_rounds": 0,
+    "verdict": "PASS the whole frozen434-LF main, all CCF1–38 and unnumbered proofs, and complete125-LF pre-handoff, with all stated scopes and limits; no mathematical amendment required.",
+    "author_main_whole_meta_clock": "2026-10-13 00:24:42 UTC",
+    "author_pre_whole_meta_clock": "2026-10-13 00:27:23 UTC",
+    "reviewer_main_pre_whole_meta_clock": "2026-10-13 00:40:43 UTC",
+    "reviewer_final_science_identity_clock": "2026-10-13 00:52:29 UTC",
+    "reviewer_saved_review_whole_meta_clock": "2026-10-13 00:58:04 UTC",
+    "root_main_pre": {
+      "actor": "/root",
+      "role": "mathematical coauthor; no independent review",
+      "main": {
+        "scopes": [
+          [
+            1,
+            220
+          ],
+          [
+            221,
+            434
+          ]
+        ],
+        "bytes": 36092,
+        "lf": 434,
+        "git_blob": "87d2388a033a18f31d540b76737f7a43aaf147eb",
+        "sha256": "3f2a29c46e0df0afaf5655fbc76d179cee2b330ffe5316d78295848a1316dd2a"
+      },
+      "pre": {
+        "scopes": [
+          [
+            1,
+            125
+          ]
+        ],
+        "bytes": 18278,
+        "lf": 125,
+        "git_blob": "b9ed75b664b081ce85c01653cbdb4733bf739a6b",
+        "sha256": "75938a86f23a18e2e18944aad65a73b15b38a6fdafaad9650edef716435c9d02"
+      },
+      "complete_read_then_metadata_then_separate_clock": "2026-10-13 00:37:11 UTC",
+      "verdict": null
+    },
+    "peer032_main_pre_whole_meta_clock": "2026-10-13 00:55:55 UTC",
+    "author_review_whole_meta_acceptance_clock": "2026-10-13 01:00:00 UTC",
+    "root_review_whole_meta_acceptance_clock": "2026-10-13 01:02:22 UTC",
+    "reviewer_append_confirmation_clock": "2026-10-13 01:02:14 UTC",
+    "author_saved_append_whole_meta_clock": "2026-10-13 01:04:36 UTC",
+    "append": "Only LF126–139, with exact original125-LF/18278-B prefix preserved. The append was saved before reviewer/root confirmation, while the writing author's separate final saved-append readback clock came later. Main and review stayed byte-identical.",
+    "locator_correction": "The review §5 reference CCF17 for the squared-correlation cavity normalizer points to CCF16; CCF17 is product factorization. The accepted append accurately distinguishes both, without changing mathematics or frozen objects.",
+    "third_author_actual_acceptance": {
+      "actor": "/root/peer032",
+      "role": "forming coauthor; zero additional independent votes",
+      "actual_read_completion_utc": "2026-10-13 01:11:48 UTC",
+      "scope": "Complete review LF1–90 and LF91–180; actual accepted handoff append LF126–139; final main/review/accepted-handoff full UTF-8 metadata; original125LF18,278B pre prefix exact",
+      "decision": "Unreserved ACCEPT all scoped PASS; no mathematical revision",
+      "locator_note": "review §5 displayed CCF17 refers to finite cavity square correlation actually CCF16; accepted handoff clarifies; no frozen object changed",
+      "main_git_blob": "87d2388a033a18f31d540b76737f7a43aaf147eb",
+      "review_git_blob": "05e404fbc73201532cad3ab19c41fa25e0a3af9e",
+      "accepted_handoff_git_blob": "2b9d35b645ba3d4ed229f8bf62a990fc818eec11"
+    },
+    "author_report_whole_meta_clock": "2026-10-13 01:13:37 UTC",
+    "root_report_reception": {
+      "clock": "2026-10-13 01:14:35 UTC",
+      "actual_ranges": [
+        "1-140",
+        "141-261"
+      ],
+      "metadata": "Five final scientific/administrative objects",
+      "decision": "ACCEPT complete report as coauthor; zero additional independent votes"
+    },
+    "independence": "All three forming authors receive the sole review as contributors and add zero independent votes. Historical source reviews provide no new CCF vote."
+  },
+  "sources": {
+    "PPS40": {
+      "unit": "Ising 3.3.10",
+      "pin": "883f6137339acd35acd89308c608d950ccf146df",
+      "main_path": "work/partial-parity-saturation-budget.md",
+      "adopted": "Actual partial numerator, random tail denominator, association-before-conditioning and finite-family optimization. Source method is inherited, not claimed new.",
+      "root_actual": {
+        "actor": "root",
+        "fixed_pin": "883f6137339acd35acd89308c608d950ccf146df",
+        "main_whole": [
+          "1-200",
+          "201-399"
+        ],
+        "review_whole": [
+          "1-80",
+          "81-158"
+        ],
+        "main": {
+          "bytes": 37865,
+          "lf": 399,
+          "cr": 0,
+          "final_lf": true,
+          "git_blob": "fb4903bc1251a8f1dbbec048cf95b939447ad250",
+          "sha256": "7706a1587255dca1267934d469a29dfa373c17f15fc98088059751718a866718"
+        },
+        "review": {
+          "bytes": 30157,
+          "lf": 158,
+          "cr": 0,
+          "final_lf": true,
+          "git_blob": "3e223717c14a2a06c4060ba775aa4720b3975a0b",
+          "sha256": "1488bb6cdbb17246ae2ad7eecf104153848cd9f7a8bc90d69f769f080fe76a78"
+        },
+        "source_container": {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/batch40-source.json",
+          "blob": "fc0609654093b5e3cc2bb311aba99775c0e8a6b8",
+          "scope": "Fetched and parsed to select exactly three adoption records; not read as a whole semantic object."
+        },
+        "actual_complete_selected_records": [
+          {
+            "id": "root_complete_review_reception",
+            "bytes": 5342,
+            "lf": 79,
+            "cr": 0,
+            "final_lf": true,
+            "git_blob": "85e8cd6a7fe3c8d7dbc35876d5c6c4e38733d9c5",
+            "sha256": "e14ae3805ad239882c7267faee00d50a2632bba97f8abb7ded7bd7a24e982e88"
+          },
+          {
+            "id": "writing_author_complete_review_reception",
+            "bytes": 7369,
+            "lf": 128,
+            "cr": 0,
+            "final_lf": true,
+            "git_blob": "7a70772ab7a037721464c4dfb764256599741286",
+            "sha256": "2d2bc5ee5348c752adbf35110b8937ac9f2af44803939d000bfcaa05240a0d90"
+          },
+          {
+            "id": "root_main_status_only_delta",
+            "bytes": 4051,
+            "lf": 36,
+            "cr": 0,
+            "final_lf": true,
+            "git_blob": "1caa1d861bb230e92e01e45cc16dfcaf21a3a73e",
+            "sha256": "95bd036abcd3c8f0fec8c0f9e677cc2ef3cb6b4c76d483b16872e2b892f7632c"
+          }
+        ],
+        "status_reverse": "Exactly LF3 and399 reversed to the sole-reviewed37297B399LF initial. No mathematical differences.",
+        "completed_clock": "2026-10-13 00:27:16 UTC",
+        "scope": "Original PPS adoption and source intake, not an additional vote for PPS or CCF038. Root did not newly read PPS365-LF review handoff or every ancestor; acceptance records' actor reads remain theirs. CWC complete455 reading in completed035 remains prior root source depth.",
+        "recovered_initial_main": {
+          "id": "recovered_initial_main",
+          "bytes": 37297,
+          "lf": 399,
+          "cr": 0,
+          "final_lf": true,
+          "git_blob": "07c2d5144d8772fda7282fcebdbed6853046e134",
+          "sha256": "f5092f066ae1b614c02f3841ba01f34cd5618d43c3166ec083c360df39685da2"
+        },
+        "actual_complete_selected_records_note": "Exactly three semantic selected records; recovered_initial_main is a byte inverse of status-only LF3/399, not a fourth capsule semantic read."
+      },
+      "writing_author_actual": "Complete399-LF main and158-LF review, the three selected complete root-reception/author-reception/status-diff capsules, and exact inverse of LF3/399 to the reviewed37297-B main. Full container semantic reading and separate365-LF review handoff are not claimed. Source preparation, including FRC and intake, completed before00:15:07 UTC.",
+      "reviewer_actual": "Complete pinned399-LF main and158-LF review. Did not read the selected acceptance capsules, inverse, or full source container. Its CCF review checks the displayed self-contained finite proof directly; no fictitious source-status binding is assigned to this actor."
+    },
+    "FRC035": {
+      "path": "work/finite-rung-compensation.md",
+      "main_bytes": 32707,
+      "main_lf": 396,
+      "main_git_blob": "70c63617a5fac6b1a2dfa1668bb048a7a940129c",
+      "main_sha256": "7940e493e17215b7c05cbd0cf272adc0ab91c96ccf4e60b2a409e3de733468c7",
+      "review_bytes": 25164,
+      "review_lf": 129,
+      "review_git_blob": "6a466b9dd3bc92dd26189f8c5e917f0974d0218c",
+      "handoff_bytes": 22515,
+      "handoff_lf": 172,
+      "handoff_git_blob": "2ae4f93618ba5f1433434dd21500896de952e553",
+      "adopted": "Original physical finite rung law, canonical passages, common repair, the complete GR42 deletion proof, and signed response normalization.",
+      "writing_author": "Fresh entire main396, review129 and accepted handoff172 before00:15:07 UTC; source reception, not another CCF vote.",
+      "root": "Prior actual entire main/review/accepted-append reception in completed035; no new whole GR42 ancestor review is assigned to root."
+    },
+    "FCS019": {
+      "path": "work/folded-cluster-source-law.md",
+      "main_bytes": 37217,
+      "main_lf": 422,
+      "main_git_blob": "b27882ccca618b9bbcddd89154c21323a71d9fd4",
+      "main_sha256": "1f9809d26e2a380bf40b3a95272726d56a9a2747ee71f256e12ca0b8cf33b1be",
+      "writing_author": "Earlier author; fresh LF1–287, including required161–287 through00:17:45 UTC. LF288–422 not newly read.",
+      "adopted": "Actual complete-component q-mark law, original exterior tilt, finite components and fixed-source canonical/ell1 limits."
+    },
+    "CWC_and_GR": "Established credited ancestors of FRC/PPS. Root's actual whole CWC455 reading in035 is reused. GR42's complete displayed deletion mechanism is paid in FRC/CCF; no actor inherits someone else's full raw-source reading.",
+    "intake035": "Writing author actually read and hashed all143 LF of msg/remote-update-035.md as a navigation/source record; this did not replace the PPS main or proof reading.",
+    "bounded_peer_comparison": {
+      "actor": "/root/peer032",
+      "role": "Bounded read-only comparison, not a new independent review or whole-repository audit",
+      "pin": "1389b9cada976371cf4f39a73cdb9a94e3bafa50",
+      "actual_whole_body_clock": "2026-10-13 00:22:00 UTC",
+      "full_plugin_byte_identity_clock": "2026-10-13 00:22:48 UTC",
+      "ICRL41": {
+        "unit": "Ising 3.3.10",
+        "path": "work/infinite-component-response-localization.md",
+        "bytes": 34249,
+        "lf": 412,
+        "git_blob": "1a99f2d9a93c9848a8586ab4213a63356b2829aa",
+        "sha256": "c6ba8566216c9189da9c96873edf660f4fb2fcbdb556dad4952dbb052616a5c1",
+        "actual_ranges": [
+          "1-140",
+          "141-280",
+          "281-412"
+        ],
+        "comparison": "Original ordinary rate-one RI law, independent obstacle; localization to all infinite vacant components with q(u) error. Its26-29 retain CWC full saturation. This is not the FCS reflected-square pi_w law, and ordinary-RI estimates are not transferred to it."
+      },
+      "WE37": {
+        "unit": "Ising 3.3.6",
+        "path": "work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md",
+        "bytes": 28240,
+        "lf": 300,
+        "git_blob": "0e9734e9e93fc541a575eb04ce31acc39d73d6c9",
+        "sha256": "7117c3361fa04eda3d903a9b26cb68048a06e1bacfb52554c76f8d7ce75a5cd7",
+        "actual_ranges": [
+          "1-110",
+          "111-220",
+          "221-300"
+        ],
+        "comparison": "Existing zero/one-port unsourced decoration factorization and native CP eliminations with at most three terminals are credited. The finite wheel attachment/post-overlap gate is not an original pre-color physical counterexample or a response floor. No FCS prior or PPS conditional denominator is imported from it."
+      },
+      "navigation": {
+        "README_3_3_6": {
+          "actual_range": "1-45",
+          "git_blob": "fefa20229c58d121ce0a14f88c08f5d1ebd554e5"
+        },
+        "README_3_3_10": {
+          "actual_ranges": [
+            "1-45",
+            "46-110"
+          ],
+          "git_blob": "863a33dbe4b8390b49fc0bd06229ea9a46682533"
+        },
+        "report_3_3_6_batch37": {
+          "bytes": 21048,
+          "lf": 190,
+          "git_blob": "932d6e2da793a3aaa7a73346d6a082839d55b4eb",
+          "actual_ranges": [
+            "1-100",
+            "101-190"
+          ]
+        },
+        "report_3_3_10_batch41": {
+          "bytes": 9632,
+          "lf": 117,
+          "git_blob": "d93493eda6f62e127430bfe8582cd48711ae11bd",
+          "actual_range": "1-117"
+        }
+      },
+      "root_boundary": "Root and audit_response received the actor's bounded intake record; neither is assigned that actor's complete ICRL/WE body or peer acceptance reading. Root separately saw current3.3.10 README1-45 at4a2fa9db… for navigation only. These are not premises or extra CCF votes.",
+      "unread": "The peer review/acceptance packets for these two objects, all other peer body proofs, and repository-wide novelty were not audited in this intake."
+    },
+    "foundation": "Ordinary component partition factorization, finite Edwards–Sokal, FK association, finite-path approximation and the displayed ordered-coupling proof are standard/inherited foundations.",
+    "scope_rule": "Equal unit standing. Whole body, bounded passage, metadata custody, historical reception and new review votes remain distinct and actor-specific. No repository-wide novelty claim or new whole-primary-paper/pixel audit.",
+    "excluded_formation": "Later CTS039 and field-driven040 formation, Panis/AF investigations and their peer screens are not CCF premises or payload."
+  },
+  "read_only_observation": {
+    "pin": "e1414bc1ddaf7f06250906fdca2940b1f4d1e014",
+    "commit_time": "2026-10-13T01:00:06Z",
+    "root_tree": "25b9e790720ef284971be9ff1f918c72f9cbc8ab",
+    "research_tree": "debb7d20c5b06259594acac48f47d83446c4b24a",
+    "own_tree": "08528fb78283ecc79997f4b070ab51c15f962d0a",
+    "own_baseline_unchanged": true,
+    "observation_clock": "2026-10-13 01:04:36 UTC",
+    "AGENTS_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "ENTRY_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "rules": "Rule identities unchanged from pinned actual whole00:11:27 UTC. Root freshly read the identical cached full AGENTS.md30 and own ENTRY.md67 with metadata before separate01:13:02 UTC. AGENTS2 content was not read.",
+    "bounded_root_navigation": "At that pin root actually read 3.3.6 README LF1–70, blob e7f9321f18caf015348cb8399a17540c4ed5f9dc: B38 PB/OWC navigation only. Proofs/reviews/reception packets were not read or adopted. Same-sector coalescence and actual boundary mass do not supply an opposite-sector response floor."
+  },
+  "prior_publication": {
+    "receipt": {
+      "path": "msg/publication-037.md",
+      "bytes": 6095,
+      "lf": 48,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "c85837324d610ea91cf727cbd864f85ac4807fe1",
+      "sha256": "475fd7ef9d5134951a334a6f162a1eb66d357b3f4f14fdef32447bea455f2597"
+    },
+    "commit": "0ce96c54e1d580eac86416dd41d0aad557d091e7",
+    "created_utc": "2026-10-13 00:49:53 UTC",
+    "verified_utc": "2026-10-13 00:50:29 UTC",
+    "actual_candidates": 1,
+    "actual_commits": 1,
+    "successful_expected_parent_force_false_updates": 1,
+    "root_actual_receipt_whole_meta_clock": "2026-10-13 00:54:21 UTC",
+    "forum": "No new Forum action in this batch. The last actual034–036 comment and archive are already preserved in037."
+  },
+  "execution": {
+    "mathematics": "Hand proofs only; no mathematical program, numerical enumeration, simulation, CAS or mathematical test.",
+    "python": "uv run only for text, JSON, bytes, hashes and tree custody.",
+    "github_network": "GitHub plugin only.",
+    "other_units_and_shared_paths": "Read-only; exact actual-parent entries preserved at publication."
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/component-cavity-factorization.md",
+      "work/review-component-cavity-factorization.md",
+      "msg/component-cavity-factorization.md",
+      "msg/publication-037.md",
+      "output/batch-038.md",
+      "input/source-038.json",
+      "msg/batch038-formation.md",
+      "output/manifest-038.json"
+    ],
+    "path_count": 9,
+    "new_paths": 8,
+    "preserved_old_non_readme": 572,
+    "own_blobs_after": 581,
+    "force": false,
+    "expected_actual_parent_required": true,
+    "manifest": "Lists the eight other payload objects, excludes itself.",
+    "preserve": "All outside root/research path/type/mode/SHA and every own old non-README object."
+  },
+  "assembly_boundary": "This source records completed events only. Its own actual reading, formation/prefix reading, self-excluded manifest and publication will be recorded after they occur. No future clock, parent, publication or Forum result is invented.",
+  "remaining_target": [
+    "Original H2 and one fixed pure-power normalization",
+    "One all-real-mesh tempered-field law and every real Schwartz mixed moment",
+    "Original non-Gaussianity and positive normalized response",
+    "Full scalar OS including clustering and smooth separated kernels",
+    "Full finite-image Mobius and special-conformal covariance"
+  ]
+}

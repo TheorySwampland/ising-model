@@ -4,9 +4,15 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md): one fixed pure-power normalization on all positive real meshes, one non-Gaussian tempered-field limit with all real Schwartz mixed moments, full scalar OS including clustering, smooth separated kernels, unit Riesz covariance and all finite-image Möbius/SCT covariance.
 
-**Current batch:** [Batch 037 — renormalized wired boundary rates](output/batch-037.md).  
-**Previous batch:** [Batch 036 — sparse source likelihood](output/batch-036.md).  
-**Earlier batches:** [035](output/batch-035.md), [034](output/batch-034.md), [033](output/batch-033.md), [032](output/batch-032.md), [031](output/batch-031.md); all earlier reports and complete retained history remain below.
+**Current batch:** [Batch 038 — component cavity factorization](output/batch-038.md).  
+**Previous batch:** [Batch 037 — renormalized wired boundary rates](output/batch-037.md).  
+**Earlier batches:** [036](output/batch-036.md), [035](output/batch-035.md), [034](output/batch-034.md), [033](output/batch-033.md), [032](output/batch-032.md); all earlier reports and complete retained history remain below.
+
+Batch 038 starts from published037 and proves an exact reduction for each actual complete q-source component. The physical hole graph splits into one infinite component containing the entire reflection plane and finitely many paired cavities; the real added reflection rungs preserve these blocks. Cavity factors cancel exactly from normalized fixed-component plane expectations and the full-saturation increment, but remain in the true outer component law. Full saturation is unchanged.
+
+The credited peer PPS40 partial-saturation method is applied on the infinite component with its actual random-tail denominator. Lifting by every feasible cavity label gives exactly the same sharp and coarse full-graph budgets. The optimized budget enters the complete original deletion-minus-compensation formula with every deletion label, vacuum normalizer and outer pi_w retained; the maximum is after the entire signed average. No strict improvement or positive macroscopic gap is proved. The identities hold for fixed nonnegative summable sources without an H2 assumption.
+
+The [complete CCF proof](work/component-cavity-factorization.md), [sole complete noncontributor PASS](work/review-component-cavity-factorization.md), [accepted handoff](msg/component-cavity-factorization.md), [source ledger](input/source-038.json) and [formation record](msg/batch038-formation.md) preserve assumptions and actual three-author reception, with zero mathematical revision rounds. The [prior037 receipt](msg/publication-037.md) records already verified commit `0ce96c54e1d580eac86416dd41d0aad557d091e7`. This prefix does not anticipate batch038 publication. The original H2, non-Gaussianity and full conformal field target remain open.
 
 Batch 037 starts from published036 and proves the general conditional implication M(u) ≤ C u^e and chi(beta_c-delta) ≤ C delta^(-s) imply a_R ≤ C R^(-e/[s(1-e)]) for every real R≥1. The proof retains the original physical edge coefficients, actual plus-boundary field, dimensionless field parameter, strict interior exit margin and every dyadic base scale. The finite comparison and interpolation method are credited to EGPS; the shell estimate and general-exponent implementation are proved here.
 
