@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第六十七批：组件杀死的原Gram平方与全时间鞅包络（2026-10-13）
+
+[报告](output/batch-67.md) · [0票采用](work/review-batch-67.md) · [来源](input/batch67-source.json)。原完整3D目标OPEN。
+
+- [CKG七件](work/original-gram-component-killing-martingale-envelope.md)已有新完整非作者独审1票及root真实共同作者接收；发布采用0新票。
+- 逐组件首次正时回返与最小配对窗恢复同一完整路径上的原一次Gram平方；其p次方受连续正真鞅包络，所有时间最大尾≤min(1,u⁻ᵖ)，仅0<r<p最大矩≤p/(p−r)，固定有限模型最终杀死。
+- 原full−killed仍是原K_t加权非负退出差且未付；无endpoint生存因子化、统一窗口、r=p界或杀死量自身超鞅宣称。原正时间预算、signed moving remainder与完整3D非Gaussian共形目标OPEN。
+- [第66批实际回执](input/batch66-publication-receipt.json)确认fa6a4517及14件419478 B固定raw相等；直接MCS与原指令缓存均准确映射。
+
 ### 第六十六批：均匀双枢纽图完整三阶保留费用（2026-10-13）
 
 [报告](output/batch-66.md) · [采用核对](work/review-batch-66.md) · [来源](input/batch66-source.json)。原完整3D目标OPEN。

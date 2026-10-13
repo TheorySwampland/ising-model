@@ -1,5 +1,13 @@
 # Input
 
+## 第六十七批来源：CKG（2026-10-13）
+
+[batch67-source.json](batch67-source.json)绑定实际七件、真实作者126 LF外门、审者155 LF外门和形成门，记录实际读深、直接MCS及canonical指令映射；[采用核对](../work/review-batch-67.md)新增数学票0。
+
+逐组件首次正时回返与最小配对窗恢复同一完整路径上的原一次Gram平方；其p次方受连续正真鞅包络，所有时间最大尾≤min(1,u⁻ᵖ)，仅0<r<p最大矩≤p/(p−r)，固定有限模型最终杀死。 原full−killed仍是原K_t加权非负退出差且未付；无endpoint生存因子化、统一窗口、r=p界或杀死量自身超鞅宣称。原正时间预算、signed moving remainder与完整3D非Gaussian共形目标OPEN。
+
+[第66批实际回执](batch66-publication-receipt.json)确认fa6a4517及14件419478 B固定raw。11新+3导航=14；1082 blobs/19目录/1101项变为1093/19/1112，1079旧非导航及其他unit/根共享项继承。
+
 ## 第六十六批来源：THC（2026-10-13）
 
 [batch66-source.json](batch66-source.json)绑定原七件、完整真实形成/审查/作者外门与直接前提映射；[采用核对](../work/review-batch-66.md)新增0数学票。

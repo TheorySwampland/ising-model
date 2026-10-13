@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十六批，2026-10-13
+## 当前接续记录：第六十七批，2026-10-13
+
+[报告](output/batch-67.md) · [0票采用](work/review-batch-67.md) · [来源](input/batch67-source.json) · [第66批实际回执](input/batch66-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[CKG](work/original-gram-component-killing-martingale-envelope.md)：逐组件首次正时回返与最小配对窗恢复同一完整路径上的原一次Gram平方；其p次方受连续正真鞅包络，所有时间最大尾≤min(1,u⁻ᵖ)，仅0<r<p最大矩≤p/(p−r)，固定有限模型最终杀死。
+
+原full−killed仍是原K_t加权非负退出差且未付；无endpoint生存因子化、统一窗口、r=p界或杀死量自身超鞅宣称。原正时间预算、signed moving remainder与完整3D非Gaussian共形目标OPEN。
+
+完整非作者非盲独审1票、root真实共同作者接收；本批发布采用0新数学票。已披露审者为MCS/STPL作者，未参与CKG形成；完整原T0/对角/率及实际p⁻³保留。
+
+## 历史接续记录：第六十六批，2026-10-13
 
 [报告](output/batch-66.md) · [采用核对](work/review-batch-66.md) · [来源](input/batch66-source.json) · [第65批实际回执](input/batch65-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
 
