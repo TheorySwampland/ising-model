@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第七十四批：单顶点拼接的原三槽分解与闭包（2026-10-13）
+
+[报告](output/batch-74.md) · [0票采用](work/review-batch-74.md) · [来源](input/batch74-source.json)。原完整3D目标OPEN。
+
+- [OG七件](work/one-vertex-gluing-original-cubic-closure.md)获新完整非作者票1，root实际作者接收，发表采用新增0票。
+- 任意有限单顶点附着块的原三槽核心与跨根精确分解；核心有效率比较的余量逐项非负且PSD，全率符号性质P在两侧满足P的单点拼接下闭合，最终原完整源qF≤w给每个Fₖ>0保留及裸三阶≤6。
+- 核心比较无需P；全图闭包需两侧全部未适配率的P，辅助有效率不提前适配；允许未观测根qₖ=0。
+- 任意两连通核心符号、多端口拼接、三维临界格子的K或Kw正号、原正时间预算/moving Hessian/非线性余项及原三维全题仍OPEN。
+- [前批实际回执](input/batch73-publication-receipt.json)确认1278e930与14件438533 B固定raw全等。
+
 ### 第七十三批：铁磁枢纽边、完整三槽补偿与度三转移边界（2026-10-13）
 
 [报告](output/batch-73.md) · [0票采用](work/review-batch-73.md) · [来源](input/batch73-source.json)。原完整3D目标OPEN。

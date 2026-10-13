@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十三批，2026-10-13
+## 当前接续记录：第七十四批，2026-10-13
+
+[报告](output/batch-74.md) · [0票采用](work/review-batch-74.md) · [来源](input/batch74-source.json) · [第73批实际回执](input/batch73-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
+
+[OG](work/one-vertex-gluing-original-cubic-closure.md)：任意有限单顶点附着块的原三槽核心与跨根精确分解；核心有效率比较的余量逐项非负且PSD，全率符号性质P在两侧满足P的单点拼接下闭合，最终原完整源qF≤w给每个Fₖ>0保留及裸三阶≤6。
+
+核心比较本身不要求任一块P；全图闭包要求两块对所有有限未适配率的P。修正保留原q_c，D_L先置q_v=0，跨根式保留原q_H/q_L。任意两连通核心符号、多端口拼接、三维临界格子的K或Kw正号、原正时间预算/moving Hessian/非线性余项及原三维全题仍OPEN。
+
+root独著并实际接受；新完整非作者非盲审票1，审者相邻PLC作者关系已披露，PLC不是数学前提，发表采用新增0票。
+
+## 历史接续记录：第七十三批，2026-10-13
 
 [报告](output/batch-73.md) · [0票采用](work/review-batch-73.md) · [来源](input/batch73-source.json) · [第72批实际回执](input/batch72-publication-receipt.json)。Unit仍为Ising 3.3.5。
 

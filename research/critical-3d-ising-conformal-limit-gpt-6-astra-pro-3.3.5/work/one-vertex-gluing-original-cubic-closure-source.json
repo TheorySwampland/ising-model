@@ -1,0 +1,564 @@
+{
+  "schema": "ising335-OG-one-vertex-gluing-author-source-v1",
+  "created_at_utc": "2026-10-13T05:04:12.120930+00:00",
+  "unit": "Ising 3.3.5",
+  "natural_batch": 74,
+  "mathematical_authors": [
+    "/root"
+  ],
+  "writing_author": "/root",
+  "independent_votes": 0,
+  "old_transferred_votes": 0,
+  "main": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/one_vertex_gluing_followup/one-vertex-gluing-original-cubic-closure.md",
+    "bytes": 13334,
+    "lf": 338,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "6f1838ac7026153286aa3dd4c54190276acdb2f891a3fc87b18fda34ba0f7198",
+    "git_blob_sha1": "899ee4f80e0e3b8477de636d02107e5043f2bc43"
+  },
+  "scope": {
+    "graphs": "Finite loopless zero-field free ferromagnetic H and L, finite nonnegative edge couplings, sharing exactly v and no cross edges; disconnected and zero channels allowed.",
+    "rates": "All finite original q>=0 for identities and graph sign property P; effective core rate not assumed adapted.",
+    "new": "Exact core-block decomposition with effective rate r_L and nonnegative entrywise/PSD correction B_L and D_L; exact cross-block-root formula; all-rate P closed under one-vertex sums; finite iteration and final complete-source retained cubic six.",
+    "not_proved": [
+      "Sign for arbitrary biconnected cores",
+      "Two-or-more-port gluing",
+      "General3D lattice K or Kw sign",
+      "Bare six sharpness",
+      "Original positive-time Pi-weighted undamped cost",
+      "NonGaussian conformal full scaling limit"
+    ]
+  },
+  "direct_objects": [
+    {
+      "id": "CDF.main",
+      "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest.md",
+      "bytes": 38793,
+      "lf": 934,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "851470723941e71b8ab0b7a4799fba31eb1f6dc955b82caf39c5a99a1ba88d8f",
+      "git_blob_sha1": "daa397e9af57b2cf2cd9290fde491ee1c718bb7c"
+    },
+    {
+      "id": "CDF.source",
+      "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-source.json",
+      "bytes": 51538,
+      "lf": 1324,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "c4fb8ce9063f84aafd6d170b73305a3a84d548c682ddb7300c1bb762eb5b3623",
+      "git_blob_sha1": "586c2f36ae48dd60c3196eb13aa09ecdbf35ef32"
+    },
+    {
+      "id": "CDF.freeze",
+      "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-freeze.json",
+      "bytes": 10405,
+      "lf": 243,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "b02146f1808f282543d39e9ec491884e605a635eba939272d23d2a3f889e71f8",
+      "git_blob_sha1": "65e4a6fc111998fb729d501fb83312e6a68093d2"
+    },
+    {
+      "id": "CDF.review",
+      "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/review-original-current-cubic-deletion-and-forest.md",
+      "bytes": 21061,
+      "lf": 392,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "cada18e49a8a7cd2f61fa53d49505db785f7a11d302b2c49306c4ef5eb0f4c8f",
+      "git_blob_sha1": "19d8f8d6b8f2e80245d59b983ef46184bcc1fc9a"
+    },
+    {
+      "id": "CDF.review_evidence",
+      "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/review-original-current-cubic-deletion-and-forest-evidence.json",
+      "bytes": 69475,
+      "lf": 1640,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "a89f5d8bc25b24b8a7b9b9cfb3f230606afc23b80d263b7b39b730b89451f96c",
+      "git_blob_sha1": "552fc722a27124cf32c7c272234b1c87d75b0370"
+    },
+    {
+      "id": "CDF.acceptance",
+      "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-acceptance.md",
+      "bytes": 5125,
+      "lf": 59,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "cad070bf8f032d9657366dc1a9d58932dee707157ca0b6068c5ec46c084830b1",
+      "git_blob_sha1": "4710603ae5e14bf71e306f365e424401bf601254"
+    },
+    {
+      "id": "CDF.acceptance_evidence",
+      "path": "/workspace/scratch/d781838df207/occupation_research/cubic_forest_followup/original-current-cubic-deletion-and-forest-author-acceptance-evidence.json",
+      "bytes": 36744,
+      "lf": 549,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "597dfc1353b9d35b8e424d8fe52785b6851a0d76a0dbce06e22d164284255114",
+      "git_blob_sha1": "20813bea45c75f4b55fe8acaf832e6f9ab21d252"
+    },
+    {
+      "id": "CDF.gate",
+      "path": "/workspace/scratch/d781838df207/batch61/author-acceptance-final-gate.json",
+      "bytes": 4618,
+      "lf": 131,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "d52e301de8a1963d6ed53cb98a955149b23d05d3909736fd585449404e7338fd",
+      "git_blob_sha1": "6019278d982a9f12dfc5726717f15c04c4d0ba61"
+    },
+    {
+      "id": "RSC2.main",
+      "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/repeated-slot-deletion-covariance-cubic-six.md",
+      "bytes": 18096,
+      "lf": 437,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "08949e820ba918d1ba33f95d67c60a4d727368d71c03102e8b7d94981c84981f",
+      "git_blob_sha1": "d2193d701b8dc80aea70331f9ecd2b6e81a20b37"
+    },
+    {
+      "id": "RSC2.source",
+      "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/repeated-slot-deletion-covariance-cubic-six-source.json",
+      "bytes": 46488,
+      "lf": 371,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "8096afbee815cffd0e5f5aab75f5b9076676b7a912e5b8e233ac0ba8dbbcb1c6",
+      "git_blob_sha1": "5db3cf0a441ae7f52ae0ea3dc5973ebf8de483c6"
+    },
+    {
+      "id": "RSC2.freeze",
+      "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/repeated-slot-deletion-covariance-cubic-six-author-freeze.json",
+      "bytes": 10305,
+      "lf": 201,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "e6526119496f8de33828f2f4bcdc5af4ccd4e22ca25d29d0bca2b3eff1f0d294",
+      "git_blob_sha1": "e8e8710d522dc95e532cc0fcdc2cbc95bf385576"
+    },
+    {
+      "id": "RSC2.review",
+      "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/review-repeated-slot-deletion-covariance-cubic-six.md",
+      "bytes": 18375,
+      "lf": 383,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "38a59dc3cd708180b05ac72a331a95c3c9d6ce7867c4b6cb34260d84b28f5155",
+      "git_blob_sha1": "44170ed7fbac45f10d0ad1037d159208282155c9"
+    },
+    {
+      "id": "RSC2.review_evidence",
+      "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/review-repeated-slot-deletion-covariance-cubic-six-evidence.json",
+      "bytes": 103168,
+      "lf": 492,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "f1e91fddb92532ea21c33728d157f5400590204a3af77d43e9ca1c4befaf3b61",
+      "git_blob_sha1": "80d1449159c37a43b3d2f474f383b138528fbfe6"
+    },
+    {
+      "id": "RSC2.acceptance",
+      "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/repeated-slot-deletion-covariance-cubic-six-author-acceptance.md",
+      "bytes": 8209,
+      "lf": 141,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "e2b96484b08c37729b20f4b55315da3269bc27b48a85254bc9ce7518bbe7076d",
+      "git_blob_sha1": "0035ef95060c7d82a0ff19a1043e9c79f81d6158"
+    },
+    {
+      "id": "RSC2.acceptance_evidence",
+      "path": "/workspace/scratch/d781838df207/occupation_research/repeated_slot_followup/repeated-slot-deletion-covariance-cubic-six-author-acceptance-evidence.json",
+      "bytes": 27738,
+      "lf": 395,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "2141fe0423b263d9859f03a56f2a5b51be88222d41387b7d21be3323fac9c9fc",
+      "git_blob_sha1": "9947d6078fb6fe1bbc78713c79ad6830b792bf91"
+    },
+    {
+      "id": "RSC2.gate",
+      "path": "/workspace/scratch/d781838df207/batch62/author-acceptance-final-gate.json",
+      "bytes": 9491,
+      "lf": 199,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "254679c7f0ded022797545bdac47458dd5073bf6a51e90d55ae44cedafdcc239",
+      "git_blob_sha1": "08f8dbb175f914ab367393d0b98126915c65a28f"
+    },
+    {
+      "id": "instruction.AGENTS",
+      "path": "/workspace/scratch/d781838df207/ising-model/AGENTS.md",
+      "bytes": 818,
+      "lf": 31,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "146f5a47e93f9dd0211e0f20a4b670cbebf694ac12c00a6583cb0f1156fcb333",
+      "git_blob_sha1": "2307fb700e652810a5d9f9ca85c3753a826bf24f"
+    },
+    {
+      "id": "instruction.problem",
+      "path": "/workspace/scratch/d781838df207/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "bytes": 2305,
+      "lf": 20,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "8c3ee8807f1bc07ca1e65bb12d6164369ae87946d41243e0ae56a62e9630cd2f",
+      "git_blob_sha1": "6ea591be991a23159781de1a2ecdda2912ed3514"
+    }
+  ],
+  "necessary_original_bindings": [
+    {
+      "carrier": "CDF.gate",
+      "pointer": "/actual_final_seven/0",
+      "target": "CDF.main",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "final_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob_sha1"
+      }
+    },
+    {
+      "carrier": "CDF.gate",
+      "pointer": "/actual_final_seven/1",
+      "target": "CDF.source",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "final_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob_sha1"
+      }
+    },
+    {
+      "carrier": "CDF.gate",
+      "pointer": "/actual_final_seven/2",
+      "target": "CDF.freeze",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "final_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob_sha1"
+      }
+    },
+    {
+      "carrier": "CDF.gate",
+      "pointer": "/actual_final_seven/3",
+      "target": "CDF.review",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "final_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob_sha1"
+      }
+    },
+    {
+      "carrier": "CDF.gate",
+      "pointer": "/actual_final_seven/4",
+      "target": "CDF.review_evidence",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "final_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob_sha1"
+      }
+    },
+    {
+      "carrier": "CDF.gate",
+      "pointer": "/actual_final_seven/5",
+      "target": "CDF.acceptance",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "final_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob_sha1"
+      }
+    },
+    {
+      "carrier": "CDF.gate",
+      "pointer": "/actual_final_seven/6",
+      "target": "CDF.acceptance_evidence",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "final_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob_sha1"
+      }
+    },
+    {
+      "carrier": "RSC2.gate",
+      "pointer": "/actual_final_seven/0",
+      "target": "RSC2.main",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "ends_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob"
+      }
+    },
+    {
+      "carrier": "RSC2.gate",
+      "pointer": "/actual_final_seven/1",
+      "target": "RSC2.source",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "ends_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob"
+      }
+    },
+    {
+      "carrier": "RSC2.gate",
+      "pointer": "/actual_final_seven/2",
+      "target": "RSC2.freeze",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "ends_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob"
+      }
+    },
+    {
+      "carrier": "RSC2.gate",
+      "pointer": "/actual_final_seven/3",
+      "target": "RSC2.review",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "ends_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob"
+      }
+    },
+    {
+      "carrier": "RSC2.gate",
+      "pointer": "/actual_final_seven/4",
+      "target": "RSC2.review_evidence",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "ends_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob"
+      }
+    },
+    {
+      "carrier": "RSC2.gate",
+      "pointer": "/actual_final_seven/5",
+      "target": "RSC2.acceptance",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "ends_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob"
+      }
+    },
+    {
+      "carrier": "RSC2.gate",
+      "pointer": "/actual_final_seven/6",
+      "target": "RSC2.acceptance_evidence",
+      "target_to_declared_field_map": {
+        "path": "path",
+        "bytes": "bytes",
+        "lf": "lf",
+        "cr": "cr",
+        "nul": "nul",
+        "final_lf": "ends_lf",
+        "sha256": "sha256",
+        "git_blob_sha1": "git_blob"
+      }
+    }
+  ],
+  "actual_dependency_reception": {
+    "CDF": {
+      "gate_identity": {
+        "id": "CDF.gate",
+        "path": "/workspace/scratch/d781838df207/batch61/author-acceptance-final-gate.json",
+        "bytes": 4618,
+        "lf": 131,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "d52e301de8a1963d6ed53cb98a955149b23d05d3909736fd585449404e7338fd",
+        "git_blob_sha1": "6019278d982a9f12dfc5726717f15c04c4d0ba61"
+      },
+      "actual_required_fields": {
+        "author": "/root",
+        "decision": "ACCEPT within the frozen finite scope; final byte gate PASS",
+        "received_complete_independent_mathematical_votes": 1,
+        "new_author_independent_votes": 0,
+        "required_math_changes": 0,
+        "required_source_changes": 0
+      },
+      "gate_actual_root_FULL": "c4186f, CDF131 and RSC2 199LF; not a new review of old mathematics"
+    },
+    "RSC2": {
+      "gate_identity": {
+        "id": "RSC2.gate",
+        "path": "/workspace/scratch/d781838df207/batch62/author-acceptance-final-gate.json",
+        "bytes": 9491,
+        "lf": 199,
+        "cr": 0,
+        "nul": 0,
+        "final_lf": true,
+        "sha256": "254679c7f0ded022797545bdac47458dd5073bf6a51e90d55ae44cedafdcc239",
+        "git_blob_sha1": "08f8dbb175f914ab367393d0b98126915c65a28f"
+      },
+      "actual_required_fields": {
+        "author": "/root/resume_cdf_reception",
+        "decision": "ACCEPT within the frozen finite scope; actual author reception and final byte gate complete",
+        "received_complete_independent_mathematical_votes": 1,
+        "new_author_independent_votes": 0,
+        "required_math_changes": 0,
+        "required_source_changes": 0
+      },
+      "gate_actual_root_FULL": "c4186f, CDF131 and RSC2 199LF; not a new review of old mathematics"
+    }
+  },
+  "direct_protection": {
+    "count": 18,
+    "manifest_sha256": "8d0506b9d2c92d6fdefc2e4e7200a2bb12cdd2318d51090ff1df840b7aa1fb3b",
+    "convention": "Ascending absolute path; compact sorted-key ensure_asciiFalse standard eight-field JSON row plus LF."
+  },
+  "actual_author_reading": {
+    "main": {
+      "FULL": true,
+      "lf": 338,
+      "range": [
+        1,
+        338
+      ],
+      "chunk": "53d829",
+      "post_read_edits": 0
+    },
+    "CDF_necessary": [
+      {
+        "range": [
+          1,
+          170
+        ],
+        "chunk": "46e4fa"
+      },
+      {
+        "range": [
+          310,
+          455
+        ],
+        "chunk": "4def94"
+      }
+    ],
+    "RSC2_necessary": [
+      {
+        "range": [
+          1,
+          225
+        ],
+        "chunk": "7a111e"
+      }
+    ],
+    "actual_author_gates_FULL": {
+      "CDF131": "c4186f",
+      "RSC2_199": "c4186f"
+    },
+    "instructions": "AGENTS FULL47c007 and ENTRY first58 f5e9cf; original problem retained from actual prior task reading; no AGENTS2.",
+    "other_depth": "Actual direct bytes and fourteen actual accepted-author gate nodes only; no claim of fresh FULL of all historical source/review/evidence/freeze."
+  },
+  "proof_map": {
+    "OG1-9": "Original laws, all-rate property, exact single-vertex partition factorization and nonnegative block quantities.",
+    "OG10-15": "Exhaustive ordered source locations and core/decorating columns; marked-v vacuum mixtures; original q_c correction and diagonal decoration variance.",
+    "OG16-17": "Both-source block decomposition; conditional repeated-source mean removes the cross-root covariance; cross-block sources and overlapping vv slot zero.",
+    "OG18-21": "All-rate entrywise closure, PSD core comparison, finite iteration, original two-vertex Bernoulli check and forbidden q-prime substitution.",
+    "OG22-23": "Accepted CDF identity plus original final full-source adaptation; all roots with Fk>0 including qk0."
+  },
+  "priority_and_relation": {
+    "CDF": "Adopted original current/raw/hitting and cubic matrix identity, no new vote.",
+    "RSC2": "Adopted repeated-source same-column covariance sign, no new vote.",
+    "PLC72": "Root coauthored adjacent pendant result. OG proof is newly written directly from CDF/RSC2; no PLC pending verdict or source adopted as mathematical premise. Administrative dependency descriptor schema reused with fresh bytes/actual nodes, not a checker or author reading record.",
+    "review": "No other agent has participated in this OG formation; future reviewer relation must be disclosed; no verdict presigned."
+  },
+  "methods": {
+    "mathematics": "Hand proof only",
+    "uv_python": "Administrative text/JSON/path/byte/hash/time only",
+    "mathematical_programs": 0,
+    "AGENTS2_reads": 0,
+    "other_unit_writes": 0
+  },
+  "status": "AUTHOR_COMPLETE_PENDING_NEW_NONAUTHOR_REVIEW",
+  "source_freeze_FINAL_FULL": "Pending post-save actual reads, closed by external gate",
+  "original_goal": "OPEN"
+}
