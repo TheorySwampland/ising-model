@@ -2,6 +2,30 @@
 
 Updated: 2026-10-12. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 132 status — exact nested response and quantified local-source cost adopted
+
+**Original proposition: OPEN.** The [batch132 report](batch132-report.md) adopts unchanged MN main733, the complete nonforming review609, actual author acceptance233 and reviewer verification129. The actual sole reviewer is `/root/inverse_loss_frontier/mn_independent_review`; the formerly planned reviewer has no MN vote. Root and inverse_loss_frontier remain coformers. Root's actual complete reception is separately retained.
+
+The polarized fourth-cumulant identity is an explicit use of the accepted ND19 source contract. The new decomposition resolves the true two-port numerator into a positive mixture over ordered port pairs and complete currents in the same induced complement:
+
+\[
+N_2=A_2E_\Pi\mathcal R\ge\tau A_2\Pi(\mathcal R\ge\tau),
+\qquad 0\le\mathcal R\le1.
+\]
+
+All nested partition ratios and endpoint weights remain present. The original outer current law is unchanged, and no independence between its touch, port cost, amplitude or survival factors is assumed. Fixed-hole full-source and actual finite original-row passages are proved with their own domination, including repeated labels and vacuum channels.
+
+Zero-cut and singleton-source scores satisfy the actual response direction \(h\le d\). Within the stated family, a score using at most \(k_R\) source sites obeys the finite source budget, which implies
+
+\[
+\mathcal J\le\mathcal B_h
+ =D_\chi E_Q\sqrt{\frac{C_R}{T+h}},\qquad
+\mathcal B_h^2\ge c_s\frac{R}{2+A_R},
+\qquad h\le A_RF_0|S|.
+\]
+
+The first inequality additionally requires \(h\le d\), equivalently \(T+h\le\Delta\); the displayed growth lower bound concerns \(\mathcal B_h\) itself. The singleton family has bounded \(A_R\) and hence \(\mathcal B_h\ge c_s\sqrt R\). For the stated larger-region family, a bounded certificate requires \(k_R=\Omega(R)\). This does not prove an actual inverse-row lower bound or exclude an admissible growing magnetic budget. Same-beta deletion, critical external normalization, the full Gaussian and full original measure mass stay exact. The genuine nested survival/boundary-amplitude lower tail and original conformal-limit target remain open; the previously paid conditional Schwartz mixed-moment transfer remains paid. [Batch131](https://github.com/ACACIA0047/ising-model/commit/ecc41f912480a80a4c0854db777fcfdfccc799b3) has full eight-body remote readback.
+
 ## Batch 131 status — one squared boundary cost and its actual original-row moment adopted
 
 **Original proposition: OPEN.** The [batch131 report](batch131-report.md) adopts the unchanged PH mathematical subject: final main579, full nonforming independent review403, actual author acceptance223 and subsequent reviewer verification107. Root's new complete final-review reception is an actual coauthor action; root and geometry remain formation authors, and the sole complete independent reviewer is microscopic_response_independent_review. All canonical changes are disclosed status/source-link literals.

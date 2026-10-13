@@ -8,6 +8,12 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 132 — exact hole-current response and the cost of local sources
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** The [batch132 report](output/batch132-report.md) adopts [MN](work/hole-current-response-and-local-source-cost.md). The genuine two-port covariance is exactly an expectation under a new source-weighted current law inside the true complement, and the entire MP numerator has the form \(N_2=A_2E_\Pi\mathcal R\). The auxiliary law is conditional on the actual outer component and retains its complete partition weights; it does not replace the original susceptibility probability.
+
+Finite-graph identities pass to full summable sources, fixed holes and the actual original row. Deterministic zero-cut and singleton deletions yield valid local response lower bounds. Their source budget is now quantified: the singleton-based inverse upper certificate grows at least as \(c_s\sqrt R\), and a bounded certificate built from regions of at most \(k_R\) sites requires \(k_R=\Omega(R)\). This lower bound concerns those upper certificates, not the true inverse row. The condition for a proposed response score is \(h\le d\), equivalently \(T+h\le\Delta\). The [complete review and actual receptions](work/review-hole-current-response-and-local-source-cost.md) retain all assumptions and remaining lower-tail gaps. [Batch131](https://github.com/ACACIA0047/ising-model/commit/ecc41f912480a80a4c0854db777fcfdfccc799b3) has eight complete remote body readbacks.
+
 ### Current continuation: batch 131 — squared boundary cost under the original current row
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** The [batch131 report](output/batch131-report.md) adopts [PH](work/port-hilbert-schmidt-loop-cost-and-original-row.md). A singular-value and Frobenius estimate controls MP's complete loop normalizer without a positive-semidefinite assumption. One legal scalar reduction gives the actual response lower bound \(d_{H,S}\ge e^{-1/2}N_2/(1+2E_\partial)\), with the true induced hole and one shared denominator.

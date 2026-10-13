@@ -2,6 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
+## Latest research batch: 132 — true hole-current numerator and the local-source budget
+
+The [batch132 report](output/batch132-report.md) adopts the fully reviewed [MN manuscript](work/hole-current-response-and-local-source-cost.md). A complete marked-current decomposition gives
+
+\[
+\operatorname{Cov}_{D}(X_w^2,\sigma_a\sigma_b)
+ =2F_D(a)\,E_{Q^D_{a,w}}
+   [\mathbf1_{b\notin K}F_{D\setminus K}(b)],
+\qquad N_2=A_2E_\Pi\mathcal R.
+\]
+
+All repeated marks and zero-denominator cases are treated before normalization. The finite laws use physical vacuum roots and actual source partitions. Full-source covariance tails and complete-component convergence justify the fixed-parameter passage to the original row. Deterministic local cuts provide genuine lower response scores but pay their partition and source costs. The best singleton-based inverse upper certificate is at least \(c_s\sqrt R\); a bounded version of the stated finite-region family requires its source budget to grow at least linearly in \(R\). These are limitations of the explicitly bounded certificate families. They neither lower-bound the actual inverse row nor rule out growing-field estimates with a growing certificate.
+
+The [full independent report, actual author acceptance and verification](work/review-hole-current-response-and-local-source-cost.md) preserve the exact frozen bodies. For any proposed score, the sufficient condition is \(h\le d\), equivalently \(T+h\le\Delta\); \(h\le\Delta\) alone does not justify the claimed inverse upper direction. Original-law joint lower tails, an admissible growing magnetic window, fixed power, a unique full-sequence non-Gaussian law and the required conformal hierarchy remain open.
+
 ## Latest research batch: 131 — original-row boundary cost and a joint response lower bound
 
 The [batch131 report](output/batch131-report.md) adopts the fully reviewed [PH manuscript](work/port-hilbert-schmidt-loop-cost-and-original-row.md). For the actual finite cut indices, set \(E_\partial=(\|A_0\|_F^2+\|B_0\|_F^2)/2\), using the index-zero internal and complement correlation matrices. Frobenius Cauchy–Schwarz bounds every alternating-loop trace without assuming the matrices are positive semidefinite. The admissible scalar cut gives \(c_\partial=e^{-1/2}N_2/(1+2E_\partial)\le d\); hence \(T+c_\partial\le\Delta\) and the original inverse row has the corresponding upper certificate.
