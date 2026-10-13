@@ -2,6 +2,16 @@
 
 Updated: 2026-10-13. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 144 — original-Q probability cost of the specified two-pendant-arm family
+
+**Unit Ising 3.3.2; original target OPEN.** Batch144 pays an actual original-Q probability cost for the two-pendant-arm geometry from ARM143. For each admissible core H and its two arms of length L, the complete-component orbit probabilities satisfy p_beta([S_L])<=C_*q_c^(2L)p_beta([H]), uniformly in the core and beta<beta_c. A specified countable family, with at most one arm pair per core and length, has a uniform geometric tail in the minimum arm length.
+
+This is a probability estimate for that explicit family. No implication from a small source-weighted-mean/max-row ratio to this family has been proved, so the general theta lower tail and annealed maximum-row bound remain unpaid.
+
+Complete conditional independent PASS, zero required changes, actually read and accepted by root at2026-10-13 10:55:30 UTC. This review is conditional on the explicitly identified RRT143/ARM143 premises, which were already accepted and published; it is not an additional independent vote on either premise. Complete forming scrutiny was separately accepted at2026-10-13 10:39:39 UTC with zero independent votes.
+
+Read [PAT1--7](../work/pendant-arm-orbit-probability-bound.md), [complete actual review/reception](../work/review-pendant-arm-orbit-probability-bound.md), [batch144 report](batch144-report.md), and [source index](../input/batch144-source-index.json). This conditional continuation uses the adopted RRT/ARM identities without an extra review vote on those premises. Other13 units remain equal and read-only.
+
 ## Batch 143 — exact original-component root bias and the pointwise mean/max obstruction
 
 **Unit Ising 3.3.2; original target OPEN.** Batch143 identifies the exact root bias of the original chi-normalized complete-current component marginal: \(Q(S)=\alpha(S)r_S(0)/\chi\), with the connected internal source row r_S. Uniform rerooting changes Q by \(\sum r_S/(|S|r_S(0))\); selecting the root with probabilities proportional to r_S gives an exact reversible component-set kernel. This is not a new coupling of full colored records.

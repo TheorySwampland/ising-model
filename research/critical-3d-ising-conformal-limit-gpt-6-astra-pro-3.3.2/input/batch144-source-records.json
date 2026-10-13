@@ -1,0 +1,266 @@
+{
+  "unit": "Ising 3.3.2",
+  "batch": 144,
+  "originalTarget": "OPEN",
+  "status": "Complete conditional independent PASS actually accepted; mathematical text unchanged in canonicalization",
+  "raw": {
+    "path": "input/pendant144-probability-formation-20261013.md",
+    "bytes": 7032,
+    "lines": 111,
+    "sha": "db77d685b3eef74ceca79a183683393895450d15",
+    "sha256": null,
+    "blobBodyReadbackEqual": true
+  },
+  "formationCheckpoint": {
+    "commit": "a8cf84a1d752b4cd4065f72508eaa5005922ee22",
+    "parent": "172796f5396c38748fcbc905a9de1b6077fad68b",
+    "tree": "924897391aaf96e5c5394587167e69c8d9b10f42",
+    "ownTree": "242976d7a25ff6ebede00138be307fb426c28ba1",
+    "readback": "2026-10-13 10:13:10 UTC",
+    "files": [
+      {
+        "path": "input/pendant144-probability-formation-20261013.md",
+        "sha": "db77d685b3eef74ceca79a183683393895450d15",
+        "fullBodyEqual": true
+      },
+      {
+        "path": "input/pendant144-probability-intake-20261013.json",
+        "sha": "10f009162150f0a9db1a50f1d62509c5f9a2b897",
+        "fullBodyEqual": true
+      }
+    ],
+    "ownBlobs": 1472,
+    "peerUnitsRetained": 13
+  },
+  "historicalFormationIntake": {
+    "unit": "Ising 3.3.2",
+    "prospectiveBatch": 144,
+    "originalTarget": "OPEN",
+    "status": "Complete author candidate with conditional RRT143/ARM143 premises; forming and independent review pending",
+    "recordedAt": "2026-10-13 10:13:00 UTC",
+    "raw": {
+      "path": "input/pendant144-probability-formation-20261013.md",
+      "bytes": 7032,
+      "lines": 111,
+      "sha": "db77d685b3eef74ceca79a183683393895450d15",
+      "sha256": null,
+      "blobBodyReadbackEqual": true
+    },
+    "authors": [
+      "/root"
+    ],
+    "formingActor": "/root/forest_response_frontier",
+    "independentConditionalReviewer": "/root/remote_after133_delta",
+    "independentVotes": 0,
+    "rootActualAuthorCheck": {
+      "at": "2026-10-13 10:13:00 UTC",
+      "wholeObject": true,
+      "scope": "Analytic reconstruction of original component-orbit probability and absence of finite translation stabilizers; complete external arm partition cosh(beta)^(2(L-1)), zero-field Jensen inequality and squared alpha ratio; complete ARM ordered sum, nonnegative row/diagonal/pair budgets, U<=T^2 and geometric estimate; uniform beta_c constant; countable disjoint core-orbit sum with specified-arm multiplicity and no claim for all small-theta sets.",
+      "requiredChanges": 0
+    },
+    "premises": [
+      {
+        "object": "15e179be6ac101d4e091834f3d8e7509f8ec8c1a",
+        "scope": "RRT5--6 exact alpha and component law; still awaiting separate actual independent adoption at this freeze."
+      },
+      {
+        "object": "bd082a204ea61de083ae4fd45fb7990cb7270a4f",
+        "scope": "ARM1--2 full connected-source bridge matrix; still awaiting separate actual independent adoption at this freeze."
+      }
+    ],
+    "claimBoundary": "Uniform exponential probability bound for specified two-pendant-arm orbit families under the actual original Q. No implication from small theta to this family; no general theta tail, annealed maximum-row bound or response closure.",
+    "noMathematicalPrograms": true,
+    "noFutureReception": "No complete forming or independent PAT report or root reception has occurred or is prefilled."
+  },
+  "premiseAdoption": {
+    "commit": "26d4cbe15b0d4dcd51595edfdf5af7a486bb0339",
+    "actualRootAcceptance": "2026-10-13 10:45:16 UTC",
+    "all11WholeBodiesVerifiedAt": "2026-10-13 10:49:17 UTC",
+    "RRTCanonical": {
+      "path": "work/original-component-root-bias-and-rerooting.md",
+      "bytes": 10359,
+      "lines": 122,
+      "sha": "b553e8642eabcdd0ebe118ac2cc46494534c8d22",
+      "sha256": null,
+      "blobBodyReadbackEqual": true
+    },
+    "ARMCanonical": {
+      "path": "work/source-root-mean-and-pendant-arm-obstruction.md",
+      "bytes": 7914,
+      "lines": 90,
+      "sha": "62afe4c6da60d55570c7fc416749e82ff3b98ac8",
+      "sha256": null,
+      "blobBodyReadbackEqual": true
+    },
+    "mathematicsUnchangedFromRaw": true
+  },
+  "roles": {
+    "authors": [
+      "/root"
+    ],
+    "formingScrutiny": "/root/forest_response_frontier",
+    "independentConditionalReviewer": "/root/remote_after133_delta",
+    "voteBoundary": "PAT review is conditional on explicit RRT143/ARM143; no extra independent vote on either premise"
+  },
+  "formingReport": {
+    "actor": "/root/forest_response_frontier",
+    "role": "Joint formation, zero independent votes",
+    "fullReport": "## PAT144 完整共同形成核对\n\n**实际阅读：**已完整读取冻结 blob `db77d685b3eef74ceca79a183683393895450d15`，7032 ASCII bytes／111 LF，逐式核对 PAT1–7、示例和范围说明。使用本人上一轮已完整核对的 RRT／ARM 明确公式；本轮未新增来源阅读，未写文件或运行数学程序。\n\n**结论：未发现数学错误，0 处必需修改。**该稿给出了真实但范围有限的原 \\(Q\\) 形状族概率上界，超出了先前单纯的点态反例；它没有支付一般 \\(\\theta_S\\) 下尾。以下为共同形成反馈，**0 独立审阅票**。\n\n### 1. PAT1：原律轨道概率正确\n\n对于固定有限非空 \\(H\\)，含根 \\(0\\) 的不同平移恰为 \\(H-u\\)，\\(u\\in H\\)。这些集合互异，因为有限非空集合不可能有非零平移周期。由 RRT 的\n\\[\nQ(H-u)=\\frac{\\alpha(H)r_H(u)}{\\chi_\\beta}\n\\]\n逐项求和，得到\n\\[\np_\\beta([H])=\\frac{\\alpha(H)R_H}{\\chi_\\beta}.\n\\]\n这里是在同一个原概率 \\(Q\\) 中合并互斥事件，没有换根倾斜或另行归一化。\n\n### 2. PAT2–3：外部两臂分区及 Jensen 方向正确\n\n删除核心 \\(H\\) 后，两臂分别留下 \\(L\\) 个顶点、\\(L-1\\) 条内部边。自由零场树的 vacuum current partition 为各边 \\(\\cosh\\beta\\) 的乘积，所以\n\\[\nz_{\\rm arms}^{\\varnothing}=(\\cosh\\beta)^{2(L-1)}.\n\\]\n\\(L=1\\) 时两条臂各自成为孤点，分区为 \\(1\\)，也正确。\n\n将 \\(D_H\\) 中连接臂与 \\(D_S\\) 的边删去，得到文中三个自由零场自旋系统的乘积。重新加入的每条边连接不同因子，各端点均值为零，故指数中相互作用和的期望为零。Jensen 因而确实给出\n\\[\nz_{D_H}^{\\varnothing}\n\\ge z_{\\rm arms}^{\\varnothing}z_{D_S}^{\\varnothing}.\n\\]\n没有遗漏 spin/current partition 间的参考测度因子：这些都是同一顶点分割下的归一化零场恒等式。\n\n除以共同的 \\(z_\\Lambda^\\varnothing\\)，再取固定 \\(H,L,\\beta\\) 极限并平方，得到\n\\[\n\\alpha(S_L)\\le\n\\frac{\\alpha(H)}{(\\cosh\\beta)^{4(L-1)}}.\n\\]\n不等式方向和分母指数均正确。\n\n### 3. PAT4–6：有序源和、常数及参数统一性正确\n\nARM 的精确源和保留了公共因子\n\\[\n(\\sinh\\beta)^{4L}.\n\\]\n与 PAT3 合并时，\n\\[\n\\frac{(\\sinh\\beta)^{4L}}\n     {(\\cosh\\beta)^{4(L-1)}}\n=(\\cosh\\beta)^4q^{4L},\n\\]\n因此 PAT5 前因子正确。\n\n对于互异的附着点 \\(a,b\\)，由完整源矩阵非负性，\n\\[\nr_H(a)+r_H(b)\\le R_H,\\qquad\n2d\\le R_H,\\qquad 2h\\le R_H.\n\\]\n这三个不等式分别使用两条不同的行、至少两个对角项，以及两项有序交叉项。没有把物理点重数或索引对角丢掉。\n\n又因 \\(c>1\\)、\\(|i-j|\\le i+j\\)，\n\\[\nU_L\\le T_L^2.\n\\]\n所以\n\\[\n\\begin{aligned}\n\\frac{p_\\beta([S_L])}{p_\\beta([H])}\n&\\le(\\cosh\\beta)^4q^{4L}\n       (1+2T_L+U_L+T_L^2)\\\\\n&\\le2(\\cosh\\beta)^4q^{4L}(1+T_L)^2\\\\\n&\\le\\frac{2(\\cosh\\beta)^4}{(1-q)^2}q^{2L}.\n\\end{aligned}\n\\]\n最后一步的几何级数方向正确。RRT 的严格正性保证被除的 \\(p_\\beta([H])>0\\)。\n\n由于 \\(q\\le q_c<1\\)、\\(\\cosh\\beta\\le\\cosh\\beta_c\\)，PAT6 的常数\n\\[\nC_*=\\frac{2(\\cosh\\beta_c)^4}{(1-q_c)^2}\n\\]\n确实同时独立于核心、核心大小、臂长及严格次临界温度。\n\n### 4. PAT7：可数族、重数及两个示例界均正确\n\n输入核心的平移轨道互异，故\n\\[\n\\sum_jp_\\beta([H_j])\\le1.\n\\]\n每个核心、每个长度至多指定一对臂，因而可以先用 PAT6，再作非负可数求和：\n\\[\n\\begin{aligned}\nQ\\!\\left(\\bigcup_{j,L\\ge\\ell}\n          \\{[C_0]=[S_{j,L}]\\}\\right)\n&\\le\\sum_{L\\ge\\ell}\\sum_j\n C_*q_c^{2L}p_\\beta([H_j])\\\\\n&\\le\\frac{C_*q_c^{2\\ell}}{1-q_c^2}.\n\\end{aligned}\n\\]\n不同输入产生相同输出不构成问题：并集上界允许重复计数。真正必须控制的是一个输入核心和长度所允许的构造数量；稿中明确保留了这一限制。\n\n规定奇数边长立方核心及固定两面中心向外臂，是合法的指定族。若每个核心只取一个 \\(L_j\\ge\\ell\\)，不再需要对所有长度求和，故更强的\n\\[\nC_*q_c^{2\\ell}\n\\]\n上界也正确。\n\n### 5. 实质增量及停止边界\n\n本稿证明：ARM 的点态反例族虽然具有严格正的原 \\(Q\\) 概率，但在规定的核心／附着规则下，长双臂的**整个形状轨道族**具有统一指数概率代价。这个结论保留了真实外部分区因子，是实际原律概率信息。\n\n它没有证明\n\\[\n\\{\\theta_S<t\\}\n\\]\n包含在上述族中。因此不能从 PAT7 推出一般 \\(\\theta_S\\) 尾界，也不能升级为 \\(E_Q\\kappa_S\\le C B\\)。\n\n一般路线仍缺少一个明确的新输入：**把小 \\(\\theta_S\\) 事件控制在一组具有可求和概率代价的几何事件中，并支付该覆盖的实际重数。**本轮没有得到这个覆盖，不再继续扩张或将其包装为新定理。原目标仍为 **OPEN**。",
+    "capture": {
+      "path": "capture/pat144-complete-forming-report.txt",
+      "bytes": 4793,
+      "lines": 117,
+      "sha": "532a660bd1aefa4f64fd99280729b552438341e1",
+      "sha256": null,
+      "blobBodyReadbackEqual": true
+    }
+  },
+  "independentReport": {
+    "actor": "/root/remote_after133_delta",
+    "interval": [
+      "2026-10-13 10:32:48 UTC",
+      "2026-10-13 10:43:24 UTC"
+    ],
+    "fullReport": "BEGIN COMPLETE CONDITIONAL INDEPENDENT REVIEW — PAT144\nReviewer: /root/remote_after133_delta. Actual reading began 2026-10-13 10:32:48 UTC; mathematical and scope checks completed 10:43:24 UTC. I directly read all three complete GitHub-returned bodies: RRT143 blob 15e179be6ac101d4e091834f3d8e7509f8ec8c1a (9674 ASCII B, 122 LF); ARM143 blob bd082a204ea61de083ae4fd45fb7990cb7270a4f (7214 ASCII B, 90 LF); and the sole review target PAT144 blob db77d685b3eef74ceca79a183683393895450d15 (7032 ASCII B, 111 LF). PAT's fixed carrier is https://github.com/ACACIA0047/ising-model/blob/a8cf84a1d752b4cd4065f72508eaa5005922ee22/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/pendant144-probability-formation-20261013.md . I had no formation role in PAT. My earlier capacity-direction coformation is a different object.\n\nVERDICT: conditional PASS, zero required mathematical changes. I checked every PAT1–7 assertion and unnumbered mathematical consequence. Conditions are the explicitly identified RRT connected-source/component factorization, positive alpha and fixed-finite-set limits, and ARM's exact pendant-bridge ordered-source factors. Reading those two complete drafts does not constitute an additional independent vote on their proofs. No ancestor, peer or primary-paper audit was added.\n\nPAT1: the rooted translates H-u are distinct because a nonempty finite set has no nonzero translational period. Summing the original-Q probabilities supplied by RRT6 gives alpha(H)R_H/chi exactly. Translation invariance supplies the same alpha; there is no missing |H| factor, endpoint weight or re-rooting tilt. Positivity makes the later ratio legitimate.\n\nPAT2–3: D_H partitions into D_S and the two L-vertex paths, each with L-1 internal edges. The normalized zero-source current partition of those two free paths is cosh(beta)^(2(L-1)). Spin/current normalization factors cancel because the vertex sets form a disjoint partition. Every restored exterior edge joins different free zero-field factors; hence each spin product has zero product-law mean. Jensen therefore gives the displayed partition ratio >=1. This includes L=1 and an empty exterior factor. Dividing by the same containing-box partition and using the stated fixed-beta, fixed-H,L limits yields alpha(S_L)<=alpha(H)cosh(beta)^(-4(L-1)), in the correct direction. No infinite-volume partition quotient or uniform limit over varying cores is needed.\n\nPAT4–5: the ARM bridge argument depends on the stated pendant geometry, not on a cubic core. Its full ordered-source sum has the displayed four sectors. Distinct a,b justify r_H(a)+r_H(b)<=R_H, 2d<=R_H and 2h<=R_H separately; repetitions on the diagonal remain included. Termwise |i-j|<=i+j gives U_L<=T_L^2. Combining the external factor with sinh(beta)^(4L) produces precisely cosh(beta)^4 q^(4L). The bound 1+2T+U+T^2<=2(1+T)^2 and the finite geometric sum 1+T<=q^(-L)/(1-q) prove PAT5. The constants have no dependence on core size, its connected-source entries or arm orientation beyond admissibility.\n\nPAT6: beta_c is finite and q_c=tanh(beta_c)<1. Monotonicity bounds the PAT5 prefactor by C_*=2cosh(beta_c)^4/(1-q_c)^2 and q^(2L) by q_c^(2L). Thus the same constant works for every stated subcritical beta, core and integer L>=1; this uniform bound follows after the fixed-object partition limits, without interchanging those limits.\n\nPAT7 and examples: distinct core-orbit events are disjoint, so their original-Q masses sum to at most one. Nonnegative countable summation and the union bound give C_* q_c^(2ell)/(1-q_c^2), clipped at one. Repeated output orbits only overcount and cause no defect. The condition of at most one prescribed arm pair per core and length is essential and correctly exposed. With one prescribed L_j>=ell per core, summation gives the sharper C_*q_c^(2ell) bound; an additional clipping at one is optional. Centered odd cubes with straight outward face-center arms satisfy the stated induced-graph geometry. Enlarging the centered cube preserves the availability of the ARM core selection, while the subsequent required arm lengths can depend on that fixed core.\n\nScope: the result bounds actual original-Q masses of these specified translation-orbit families. It is not a law tilted by connected-source weights, a count of arbitrary arm placements, a bound for every small-theta component, or a proof of E_Q kappa<=constant B. It supplies no joint lower estimate for induced-S correlations, true-D potential and completed cost, no magnetic closure, and no original-target closure. Historical pending statements in the frozen texts remain historical; this review does not independently verify subsequent acceptance records. No mathematical program, numerical work, simulation, graph/current enumeration, CAS, formal checker, file write or publication action was used. The original target remains OPEN; no extra posterior review is required by this report.\nEND COMPLETE CONDITIONAL INDEPENDENT REVIEW — PAT144",
+    "capture": {
+      "path": "capture/pat144-complete-independent-review.txt",
+      "bytes": 4989,
+      "lines": 16,
+      "sha": "9f87eca6477c1636d0bf8a14c156c503a0b431f4",
+      "sha256": null,
+      "blobBodyReadbackEqual": true
+    },
+    "requiredChanges": 0
+  },
+  "actualAuthorReceptions": {
+    "forming": {
+      "at": "2026-10-13 10:39:39 UTC",
+      "actualWholeReportRead": true,
+      "role": "Joint formation with root, zero independent votes",
+      "object": "db77d685b3eef74ceca79a183683393895450d15",
+      "verdict": "No mathematical defect; zero required changes",
+      "rootCheck": "Reconstructed orbit counting, true exterior partition split/Jensen/reference normalization/L=1, alpha square and sign, full ARM ordered sum and source row/diagonal/pair budgets, q powers and uniform beta_c constant, countable core-orbit sum and actual multiplicity restrictions. No small-theta classification is inferred.",
+      "sourceBoundary": "Forming actor uses previously actually checked RRT/ARM; no new source audit.",
+      "independentReview": "Pending actual complete conditional independent report."
+    },
+    "independent": {
+      "unit": "Ising 3.3.2",
+      "batch": 144,
+      "at": "2026-10-13 10:55:30 UTC",
+      "actualWholeReportRead": true,
+      "reviewer": "/root/remote_after133_delta",
+      "reviewInterval": [
+        "2026-10-13 10:32:48 UTC",
+        "2026-10-13 10:43:24 UTC"
+      ],
+      "object": {
+        "blob": "db77d685b3eef74ceca79a183683393895450d15",
+        "bytes": 7032,
+        "lines": 111
+      },
+      "verdict": "Complete conditional independent PASS, zero required changes",
+      "rootCheck": "Reconstructed original orbit normalization and positivity; exterior arms vertex/edge counts and normalized Jensen identity including L=1/empty factor; fixed-object alpha squared inequality; extension of bridge sum to every admitted core; ordered row/diagonal/pair budgets, U<=T^2, q powers and core-independent constant; beta_c uniformity without exchanged limits; disjoint input core events/countable union and multiplicity; examples and no general theta-tail conclusion.",
+      "premiseBoundary": "Conditional on explicit RRT143/ARM143; no extra independent vote on either. Their actual acceptance and publication precede this root reception:26d4cbe15b0d4dcd51595edfdf5af7a486bb0339, acceptance10:45:16 UTC, all11bodyreadbacks10:49:17 UTC.",
+      "sourceDepth": "Reviewer freshly read all3specified bodies, fully reviewed PAT1--7 and all unnumbered claims. No added ancestor, peer or primary-paper audit.",
+      "decision": "Accept at the stated scope. Canonicalization changes only status/source/reception prose. No extra posterior gate.",
+      "originalTarget": "OPEN",
+      "noMathematicalPrograms": true
+    },
+    "independentCapture": {
+      "path": "capture/pat144-actual-root-acceptance.json",
+      "bytes": 1545,
+      "lines": 23,
+      "sha": "1eff1a476e97f82fcd52f055453e0d7eeb5d6559",
+      "sha256": null,
+      "blobBodyReadbackEqual": true
+    }
+  },
+  "noMathematicalPrograms": true,
+  "scope": "Original-Q uniform probability bound for specified two-pendant-arm orbit families; not a general theta lower tail or annealed maximum-row bound.",
+  "boundedLiteratureOrientation": {
+    "at": "2026-10-13 10:20:49 UTC",
+    "scope": "Bounded public search-result orientation only; no new proof premise",
+    "queries": [
+      "site.arxiv.org three dimensional critical Ising non Gaussian conformal scaling limit 2026",
+      "site.arxiv.org 3D Ising scaling limit rigorous conformal invariance"
+    ],
+    "provider": "system1, recency365",
+    "results": [
+      {
+        "url": "https://arxiv.org/abs/2608.18862",
+        "scopeSeen": "Search-result abstract describes RG flow away from criticality, explicit two-dimensional results and discussion of higher dimensions."
+      },
+      {
+        "url": "https://arxiv.org/abs/2607.07776",
+        "scopeSeen": "Search-result abstract describes resummation of seven/eight-loop series and estimates of three-dimensional exponents."
+      },
+      {
+        "url": "https://arxiv.org/abs/2603.07420",
+        "scopeSeen": "Search-result abstract describes qubit extraction of scaling dimensions with conformal assumptions."
+      }
+    ],
+    "directVersionedAbstractFetch": "All three v1 open attempts returned DisabledError. No successful direct page/full-paper read or source adoption claimed.",
+    "conclusion": "These returned scopes do not supply the requested original theorem. Search absence is not evidence of an exhaustive negative claim.",
+    "githubConnection": "Unaffected; no GitHub permission/cache issue observed."
+  },
+  "nextAuthorFrontier": {
+    "status": "Unadopted author-only next research input, outside PAT proof",
+    "record": {
+      "at": "2026-10-13 10:26:51 UTC",
+      "status": "Author-only conditional research direction; no new theorem adopted",
+      "sourceRead": "Root freshly reread stored exact OC477LF object c4cbc0c1d3b02cab35718207508a6427d76f2d9a, lines81--172 and236--477. OC8--13 pay only one/two-visit bounds; no higher-chain theorem is attributed to them. Fresh OC26--82 additionally read at2026-10-13 10:27:49 UTC: OC4--7 prove a single-visited-vertex common-root inequality; no multi-visit extension or iteration is supplied.",
+      "unpaidInput": "For every k and all marked vertices, an original-Q k-visit bound by the sum over ordered Hamiltonian chains g(v_pi1) product_j g(v_pi(j+1)-v_pi(j)), with valid repeated vertices and fixed-beta passage. This is an unproved candidate interface, not an assumption known for the actual Q.",
+      "conditionalDeduction": "If that k-visit inequality were established, expanding sum_(p in S) a_S(p)^m, using induced GKS, and applying it for k=m+1 would give E sum_p a_S(p)^m <= (m+1)! chi B^m. For each ordered chain, translation sums its initial g to chi. Cutting the chain at p gives two arms; successively integrating an outer variable costs at most (g*g)(z)<=B by Cauchy--Schwarz, hence total B^m. Then kappa^m<=sum_p a_S(p)^m and integer m comparable to log(e chi) would yield E kappa<=constant B log(e chi).",
+      "boundary": "No proof of the higher-visit inequality has been obtained, no general Markov property of the covariance or current law is assumed, and no bound on E kappa is adopted. The two-visit OC formula alone does not authorize iteration.",
+      "noMathematicalPrograms": true
+    }
+  },
+  "previousPublicationReceipt": {
+    "path": "input/batch143-publication-receipt-20261013.json",
+    "bytes": 4916,
+    "lines": 121,
+    "sha": "0abb5a64e3e7ea50932b51c5e65726c758e8cef4",
+    "sha256": null,
+    "blobBodyReadbackEqual": true
+  },
+  "additionalSearchBoundary": {
+    "at": "2026-10-13 10:42:44 UTC",
+    "queries": [
+      "\"random currents\" \"tree-graph\" inequality",
+      "\"random current\" \"moments\" \"cluster\" susceptibility"
+    ],
+    "domains": [
+      "arxiv.org"
+    ],
+    "provider": "system2",
+    "result": "Empty search results; not evidence that such a theorem is absent. No primary result read or adopted."
+  },
+  "nextGeometryQuestion": {
+    "status": "Question only, not a proposed theorem",
+    "question": "Can a small source-weighted-mean/max-row ratio be linked to a graph bottleneck or a controlled detachable decoration, with attachment multiplicity paid under the original orbit weight alpha(S)R_S/chi? PAT only controls a specified family after such a decomposition is given; it proves no such classification.",
+    "boundary": "No classification theorem, conditional law comparison, inverse-correlation bound for A_S, or general probability tail is assumed."
+  },
+  "canonical": {
+    "path": "work/pendant-arm-orbit-probability-bound.md",
+    "bytes": 7563,
+    "lines": 111,
+    "sha": "156949aa1c9f828c4a4b237f8f694c471aa141f4",
+    "sha256": null,
+    "blobBodyReadbackEqual": true
+  },
+  "exactRawToCanonical": {
+    "exactReconstruction": true,
+    "substitutions": [
+      {
+        "oldText": "Unit Ising 3.3.2. Author-side next formation, 2026-10-13 UTC. This conditional companion uses the explicit RRT143 and ARM143 statements; neither their pending independent adoption nor an independent review of this note is prefilled. Original target OPEN.",
+        "newText": "Unit Ising 3.3.2. Batch144, 2026-10-13 UTC. The complete PAT1--7 manuscript received conditional independent nonauthor PASS with zero required changes; root actually read and accepted that report at2026-10-13 10:55:30 UTC. Its explicit RRT143/ARM143 premises were accepted and published at26d4cbe15b0d4dcd51595edfdf5af7a486bb0339. Original target OPEN.",
+        "role": "Actual status/source/reception prose only"
+      },
+      {
+        "oldText": "Root formed PAT1--7 analytically from the exact RRT143 component factor and the ARM143 bridge sum. /root/forest_response_frontier has been asked to scrutinize the external-partition step, the uniform constant and the orbit-family multiplicity as a forming participant; no report or reception is prefilled. Any later independent review of this note is conditional on the explicit RRT/ARM premises and is not a new independent vote on either earlier proof.",
+        "newText": "Root formed PAT1--7 analytically from the exact RRT143 component factor and the ARM143 bridge sum. /root/forest_response_frontier supplied complete joint forming scrutiny; root actually read and accepted the full report at2026-10-13 10:39:39 UTC, with zero required changes and zero independent votes. /root/remote_after133_delta independently reviewed the complete111-LF object during2026-10-13 10:32:48--10:43:24 UTC and returned conditional PASS with zero required changes; root actually read and accepted the complete report at2026-10-13 10:55:30 UTC. That review uses the explicit RRT/ARM premises and is not a new independent vote on either earlier proof. The [complete review reader](review-pendant-arm-orbit-probability-bound.md) and [source records](../input/batch144-source-records.json) preserve the actual messages, objects and receptions. No extra posterior gate is imposed.",
+        "role": "Actual status/source/reception prose only"
+      }
+    ]
+  }
+}
