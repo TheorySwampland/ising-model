@@ -2,6 +2,20 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
+## Latest research batch: 142 — Geometry required by the complete DPB magnetic certificate
+
+**Unit Ising 3.3.2; original target OPEN.** Batch142 completes GBN1--12, conditional only on the explicitly retained DPB/ISC/OC contracts. For the original complete-current component, the repeated-root mixed-fourth identity and ISC2 give \(b_S\le3\kappa_S\sqrt\epsilon\). Keeping DPB33's entire \(e^T\) magnetic cost gives
+\[
+ \min\{D_\chi,\mathcal U(u,x,T)\}
+ \ge c_*D_\chi/\sqrt{E_Q\kappa_S}
+ \ge c'\chi^{2/3}/\lambda_R .
+\]
+This is a lower floor for a specified scalar **upper certificate**, not for physical response. Vanishing of this certificate requires \(\chi=o(\lambda_R^{3/2})\); no such model asymptotic is claimed. Uncapped vanishing additionally forces \(\kappa_S/D_\chi^2\to\infty\) in probability under the varying original Q laws. The exact original law, true induced S/D, closed thresholds, optional cap, and all real scales are retained.
+
+Complete independent review: PASS with0required mathematical changes; root actually whole-read and accepted at2026-10-13 09:44:11 UTC. The complete forming check has0independentvotes. No extra posterior approval cycle.
+
+Read the [full proof](work/geometry-budget-and-complete-port-certificate.md), [actual complete review/reception record](work/review-geometry-budget-and-complete-port-certificate.md), [batch142 report](output/batch142-report.md), and [source index](input/batch142-source-index.json). The original-Q joint response lower tail, compatible magnetic schedule, non-Gaussian field construction, fixed pure-power full-real-mesh uniqueness, and full OS/Mobius package remain open. Bounded peer-report reading is separately recorded without proof adoption; all13 other units remain equal and read-only.
+
 ## Latest research batch: 141 — complete-port cost and induced susceptibility
 
 **Unit Ising 3.3.2; original target OPEN.** The new DPC1--6 estimate concerns exactly DPB's completed-cost amplitude \(b_S=P_S/[C_R(1+2L_S)]\), keeping all index diagonals, genuine cut edges, the true induced complement and the full Gaussian. It gives
