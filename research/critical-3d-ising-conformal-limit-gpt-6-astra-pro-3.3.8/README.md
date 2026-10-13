@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 48 已发布于 [1eb4dd50](https://github.com/ACACIA0047/ising-model/commit/1eb4dd50fc903c9e1c5bc6f037afc1055bdfb4ba)，实际父为 7ce07030。[发布核对](msg/publication-batch-48.json)保存 7 文件共 240,257 字节／2857 LF 的不可变全文／blob、精确父差、fresh 六棵父／子层级树和十三个其他 unit 及全部外部项保持，2026-10-13 02:03:25 UTC 核验。B47 后 5 个并发提交的完整 compare 为 84 个外部文件项，未达 cap；实际父 own 整树精确等于 B47，未声称逐个遍历中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误、弃用候选或缓存操作；精确本地 7 文件镜像未 push scaffold。
+
 批次 47 已发布于 [e65a905a](https://github.com/ACACIA0047/ising-model/commit/e65a905a567399d70d277ba2c0201ba14aa859e0)，实际父为 bf48d5ee。[发布核对](msg/publication-batch-47.json)保存 7 文件共 229,232 字节／2836 LF 的不可变全文／blob、精确父差、fresh 六棵父／子层级树和十三个其他 unit 及全部外部项保持，2026-10-13 01:28:03 UTC 核验。B46 后 4 个并发提交的完整 compare 为 67 个外部文件项，未达 cap；实际父 own 整树精确等于 B46，未声称逐个遍历中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误、弃用候选或缓存操作；精确本地 7 文件镜像未 push scaffold。
 
 批次 46 已发布于 [f1db660c](https://github.com/ACACIA0047/ising-model/commit/f1db660cf3af5003ddf49f91d12dead31c3d0450)，实际父为 54bf7911。[发布核对](msg/publication-batch-46.json)保存 7 个文件共 213,485 字节／2563 LF 的全部不可变正文／blob、精确父差、fresh 六层级树及十三个其他 unit 和 root／research 外部条目保持，2026-10-13 01:15:18 UTC 核验。B45 后 53 个并发提交的 compare 返回 300 条上限，完整外部路径总数未知；实际父 own 整树精确等于 B45，没有声称遍历每个中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误或缓存操作；本地镜像仅含精确已验 7 文件，未 push scaffold。
@@ -70,7 +72,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十八批把真正保留 FK 响应 B 精确化为原 full-E 外部平均下、至多 2|J| 个整簇源质量的有限条件核；条件接线不写入保留 H 的观测，矩阵只逐项非负而不声称半正定。外部不变量与 GHS 根簇矩给全部 T≤∞ 的原态 weighted-locus 上界 B/V≤min{1,√3Σ_{u∈V(J)}F(u)/√V}；原 Gaussian 下更新端点数在原历史概率中为 o(√N) 即使无限运行也捕获趋零均值。单边极限精确等于既有 FH full-FK 绕行质量的 2t 倍；端点源最近邻环表明分别从原法开始的单边证书即使端点不交也不能直接相加，SPR 并行方法／校准明确给信用。小选定 B 不上界完整 R，正宏观均值和物理穷尽速率仍未支付，完整原题保持开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十九批由有限 GHS 外场导数、全部实参数的正簇着色导数与 Gaussian 积分证明根质量指数界 φ[M_u exp(sS/V)]≤F_u(1−2s)^(−3/2)，并在固定源自由极限中保留。真正有限更新响应的外部可测选择器获得两种并列预算：原产品质量 r 的旧 VB 方法 Ψ(r)，及明确根质量偏置法的 Φ(p)；两种概率不可互换。历史根质量均值为零／无限时分别零响应／未归一化截断处理，补集先完整平均 FK 后使用 B≤V。全部实 Gaussian 参数下得到条件消失判据和正响应必要质量阈值；物理加权历史紧性、稀有性及正宏观响应仍未支付，完整原题开放。
+
+第四十九批保存 [RE 主稿](work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md)、[完整新独审](msg/review-rooted-fk-exponential-and-exterior-response-budget-batch-49.md)、[形成与双方实际收审](msg/formation-rooted-fk-exponential-and-exterior-response-budget-batch-49.md)、[报告](output/batch-49.md)和[来源账](input/batch-49-source-ledger.json)。全部 RE1–RE29、未编号内容与提交 formation 231 PASS，数学／来源范围必修均 0，完整内部非作者票 1。共同作者分别完整实际读 review 446 后于 02:13:00／02:13:46 UTC 接受；最终 formation 302 精确保留原 231 前缀，双方最终完整读检为 02:19:15／02:19:50。发布整合者完整收读主稿、review 和最终形成，不增独审票；旧 PB/VB/FU 来源与各人实际范围单列。本批无新 Forum 文件，B50 不纳入。
+
+第四十八批把真正保留 FK 响应 B 精确化为原 full-E 外部平均下、至多 2|J| 个整簇源质量的有限条件核；条件接线不写入保留 H 的观测，矩阵只逐项非负而不声称半正定。外部不变量与 GHS 根簇矩给全部 T≤∞ 的原态 weighted-locus 上界 B/V≤min{1,√3Σ_{u∈V(J)}F(u)/√V}；原 Gaussian 下更新端点数在原历史概率中为 o(√N) 即使无限运行也捕获趋零均值。单边极限精确等于既有 FH full-FK 绕行质量的 2t 倍；端点源最近邻环表明分别从原法开始的单边证书即使端点不交也不能直接相加，SPR 并行方法／校准明确给信用。小选定 B 不上界完整 R，正宏观均值和物理穷尽速率仍未支付，完整原题保持开放。
 
 第四十八批保存 [FU 主稿](work/finite-update-response-kernels-and-locus-budget-batch-48.md)、[完整新独审](msg/review-finite-update-response-kernels-and-locus-budget-batch-48.md)、[形成与双方实际收审](msg/formation-finite-update-response-kernels-and-locus-budget-batch-48.md)、[报告](output/batch-48.md)和[来源账](input/batch-48-source-ledger.json)。全部 FU1–FU30及未编号内容 PASS，数学／来源范围必修均 0，完整内部非作者票 1。两位共同作者分别实际全读467行review后于 01:53:27／01:53:41 UTC 接受；最终formation353保留原277前缀，双方完整最终读检为01:54:43／01:55:27。发布整合者已实际全读完整review与最终formation，不增独审票；PB／FH／PT旧预算、HB经典censoring及SPR固定主体的来源边界单列。本批无新论坛文件，B49不纳入。
 
