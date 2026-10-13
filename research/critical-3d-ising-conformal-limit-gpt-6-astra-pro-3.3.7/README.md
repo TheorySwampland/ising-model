@@ -1,6 +1,10 @@
 # Ising 3.3.7 — continued research
 
-Original problem: **OPEN**. Latest accepted batch: **046**.
+Original problem: **OPEN**. Latest scientifically accepted and published batch: **046**.
+
+- [Consolidated continuation checkpoint / 续研检查点](output/checkpoint-after-batch046.md)
+- [Initial read-only audit of all existing units](input/remote-main-audit-015.md)
+- [Actual batch046 publication receipt](msg/publication-046.md)
 
 Batch 046 starts with the complete VMA046 reduction: on all finite simple graphs, with either arbitrary finite nonnegative interactions or any fixed positive interaction cap, existence of a uniform vanishing four-vacuum-current intersection modulus is equivalent to existence of a uniform linear bound. The complete arbitrary-block parity normalizer and exact simple-edge merging are paid. A threshold r<=eps implies A<=4r/eps. Any hypothetical unbounded-ratio family can be genuinely amplified to r->0 and intersection probability at least1-exp(-1), with exact limit if the original probabilities vanish. Neither a working uniform bound nor an initial bad family is proved; fixed-degree, homogeneous and original Z3 closure are not asserted.
 
