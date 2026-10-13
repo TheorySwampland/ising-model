@@ -2,11 +2,21 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P76 report](output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.md), [P76 route record](work/p76-original-gram-magnetization-and-sourced-plane-tail-payments.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P75](output/continuation-p75-global-hit-time-boundary-and-original-count-tail-payment-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P77 report](output/continuation-p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information-2026-10-13.md), [P77 route record](work/p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P76](output/continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P77: actual terminal fees, nonlinear curl and cyclic plane information
+
+[TCL](work/terminal-clearing-under-actual-attachment-densities.md) controls terminal-clearing errors under the actual completed original attachment density, at its true Lq norm or squared allocation cost. Its full priors, both complete currents, physical cap, future mask, original normalization and exterior square remain. Actual allocation cost, the full response and normalized selected-mass conditions are unpaid; the critical application keeps its exact stipulated H/IP-H collapse family.
+
+[NCD](work/small-magnetization-signs-after-linear-curl-vanishes.md) gives an exact finite original two-spin example whose initial linear curl vanishes at every physical root, while the complete nonlinear remainder has both signs arbitrarily near zero physical magnetization and the nonlinear curl is positive there. Its actual signed small-time average is negative. This identifies a boundary for the stated pointwise or initial-curl-only shortcuts; it does not supply a critical-uniform Gram estimate.
+
+[CPG](work/cyclic-plane-grafts-and-original-core-information.md) pays bounded discarded conditional information for cyclic plane grafts under the original positive-contact finite-box record indicator. It keeps the true conditional exterior, all integer counts, ordered repeated plane roots, the full original reference q and overflow/cemetery records. Only on the same explicitly selected-collapse family does the exact original count/bin chain reduce PS16 to the retained signed hull information. That retained activity, signed gap and positive original response are unpaid.
+
+The three complete independent reviews, actual author acceptances, immutable histories, confirmed TCL provenance recovery, bounded earlier source preparations and completed P76 publication/Forum receipts are in the [P77 formation record](output/continuation-p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information-2026-10-13.json). Continue the genuine original allocation, moving Gram and retained activity budgets. The original non-Gaussian three-dimensional conformal-limit problem and all O1-O5 remain OPEN.
 
 ## P76: original Gram magnetization and sourced plane tail payments
 
