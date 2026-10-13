@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 46 已发布于 [f1db660c](https://github.com/ACACIA0047/ising-model/commit/f1db660cf3af5003ddf49f91d12dead31c3d0450)，实际父为 54bf7911。[发布核对](msg/publication-batch-46.json)保存 7 个文件共 213,485 字节／2563 LF 的全部不可变正文／blob、精确父差、fresh 六层级树及十三个其他 unit 和 root／research 外部条目保持，2026-10-13 01:15:18 UTC 核验。B45 后 53 个并发提交的 compare 返回 300 条上限，完整外部路径总数未知；实际父 own 整树精确等于 B45，没有声称遍历每个中间 own 快照。一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误或缓存操作；本地镜像仅含精确已验 7 文件，未 push scaffold。
+
 批次 45 已发布于 [059e033e](https://github.com/ACACIA0047/ising-model/commit/059e033ed4edc88ef60543e76cf798532231ace4)，实际父为 d9ea249c。[发布核对](msg/publication-batch-45.json)保存 7 个文件共 204,062 字节／2392 LF 的全部不可变正文与 Git blob 回读、精确父差和十三个其他 unit 子树及根／research 外部条目保持，2026-10-12 20:59:58 UTC 核验。其前两个并发提交的 compare 列表达到 300 路径上限，完整总数未宣称；层级整树及逐个并发 own 树核对保持。建树、建提交及 expected-parent 非强制 ref 各一次，无 GitHub 错误或缓存操作。本次接续又只读核验 B44、B45 的不可变对象与范围，未重发旧批。
 
 批次 44 已发布于 [6101624a](https://github.com/ACACIA0047/ising-model/commit/6101624ab88b72a80d213d93d431643d545cd1fb)，实际父为 e6579f7f。[发布核对](msg/publication-batch-44.json)保存 7 个文件共 195,947 字节／2415 LF 的全部不可变正文与 Git blob 回读、精确父差、根目录和 research 外部条目及十三个其他 unit 子树不变，20:47:02 UTC 核验。B43 后三个并发提交的 36 个外部路径完整保留；两次候选建立后观察到 main 自然前进，均未尝试更新 ref，重新核验实际父树后发布。建树和建提交各三次，expected-parent 非强制 ref 更新一次；无 ref 重试、GitHub 错误或缓存操作。
@@ -66,7 +68,11 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十六批在真正保留边限制密度 D_K/Z_K 下构造有限 FK 重采样半群，给出完整外部响应的非负全簇质量积分 B_{K,J,T}，且 0≤B≤R_K。明确采用 Peres–Winkler 经典 censoring 并逐位证明此应用，B 随有限边集和辅助时间增加；canonical free 远方条件均值引理使每个固定源、固定有限 K 下 R_K=sup_{J,T}B。已有 VB 指数预算给统一源裁剪误差 V min{1,4√2 exp(−r/4)}，原历史可单调积分，无查询数矩。旧静态条件协方差和 PT 停止预算仍保留前驱信用；固定块时间误差不当作物理尺度混合率。原 Gaussian 全实 N 下的正宏观平均仍未证明，完整原题保持开放。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第四十七批把真正 q_K 与 fresh 删图 FK 下的可行秩 r=n_K−k_K−(c_H−1) 接到 mixed 界面的 fresh-star 恒等子矩阵，证明原 Gaussian 源、原历史全实 N 下 P(r≤m)≤min{1,C_r(1+m)^2/Γ_N}；真实全局成本零原子为 Θ(Γ_N^−1)=O(N^−4/3)，所以严格正的概率趋一。明确给 unit 3.3.10 的 MCD17–MCD19 并行 finite-energy／Laplace 机制信用。另在完整晶格与同一原 Gaussian 源上构造确定 K_N：秩仍发散、成本严格正概率仍趋一，但成本及真正外部响应均≤N^−2，完整方差损失趋一；此确定实验不当作原历史混合。固定正阈值质量或正响应均值仍未支付，完整原题保持开放。
+
+第四十七批保存 [FI／TC 主稿](work/fresh-parity-rank-and-tail-calibration-batch-47.md)、[完整新独审](msg/review-fresh-parity-rank-and-tail-calibration-batch-47.md)、[形成与真实作者接收](msg/formation-fresh-parity-rank-and-tail-calibration-batch-47.md)、[报告](output/batch-47.md)和[来源账](input/batch-47-source-ledger.json)。FI1–FI24、TC1–TC14及未编号论证均 PASS、必修 0，新完整内部非作者票 1。责任作者 global_resume 于 01:12:24 UTC 实际全读424行审查并接受，01:13:02 实际全读最终formation234，旧186前缀精确保持；root 作为根编辑实际全读整包后接收，不增加独审票或代旧作者接受。旧 scratch 消息与固定 MCD review 的较早字节目标分别记账。本批无新论坛文件。
+
+第四十六批在真正保留边限制密度 D_K/Z_K 下构造有限 FK 重采样半群，给出完整外部响应的非负全簇质量积分 B_{K,J,T}，且 0≤B≤R_K。明确采用 Peres–Winkler 经典 censoring 并逐位证明此应用，B 随有限边集和辅助时间增加；canonical free 远方条件均值引理使每个固定源、固定有限 K 下 R_K=sup_{J,T}B。已有 VB 指数预算给统一源裁剪误差 V min{1,4√2 exp(−r/4)}，原历史可单调积分，无查询数矩。旧静态条件协方差和 PT 停止预算仍保留前驱信用；固定块时间误差不当作物理尺度混合率。原 Gaussian 全实 N 下的正宏观平均仍未证明，完整原题保持开放。
 
 第四十六批保存 [HB 主稿](work/retained-fk-relaxation-response-batch-46.md)、[完整独审](msg/review-retained-fk-relaxation-response-batch-46.md)、[形成与实际作者接受](msg/formation-retained-fk-relaxation-response-batch-46.md)、[报告](output/batch-46.md)和[来源账](input/batch-46-source-ledger.json)。新 reviewer 完整核查 HB1–HB26 和未编号论证，PASS、必修 0，完整内部非作者票 1；root 已于 01:03:37 UTC 实际全读387行审查并接受。formation 旧187加实际接收44行分别绑定，作者没有被记成第二次全读最终231，整合者已实际全读该231。主稿的冻结候选文字作为形成历史保留；本批无新论坛文件。
 
