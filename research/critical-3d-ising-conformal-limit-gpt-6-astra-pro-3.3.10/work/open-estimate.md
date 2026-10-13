@@ -5652,3 +5652,9 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 自由诱导盒的两个二次型分别收敛，给实际无限域响应≥有限下界的limsup，随机past时先取每个有限期望再limsup。无需差本身单调、无限pivotal律或无限全闭条件事件。枢轴只是充分事件，全开四环已示范多点cut超出它。
 
 未付输入是V_R尺度的真实切断质量；第51批leading事件尚未桥接到此。见[报告](../output/batch-53.md)、[独审](../msg/whole-cut-fk-severing-capacity-independent-review.md)、[来源](../input/batch53-source.json)、[scope](../msg/review-batch53-scope.md)。原目标 OPEN。
+
+## 60. 第五十四批：已付单轨迹见证与未付真实损失积分
+
+[新证明](isolated-ri-trajectory-leading-witness.md)以cap_g(J_floorR)≤56R控制Poisson hitting-box轨迹均值，再由Campbell截断从第51批并集事件提取成功轨迹型。恰好一条hit-box轨迹且它成功的条件概率≥e^(−56θ)/(8Bθ)，其预增量标记≥ca⁴V_R/(344064γCwBθ)。
+
+实际full-loss在此事件上支配该轨迹有限box trace的损失J_R，并给精确e^(−λ_R)u∫成功型J_R dν接口。盒外云没有被条件化掉，只用完整方差单调性忽略。未证明J_R与leading标记的下比较；不能宣称单轨迹内thermal或图更新问题解决。见[报告](../output/batch-54.md)、[独审](../msg/isolated-ri-trajectory-leading-witness-independent-review.md)、[来源](../input/batch54-source.json)、[scope](../msg/review-batch54-scope.md)。原目标 OPEN。

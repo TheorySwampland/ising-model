@@ -4,7 +4,13 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第五十三批
+## 当前接续：第五十四批
+
+[单轨迹证明](work/isolated-ri-trajectory-leading-witness.md)已付出统一正概率事件：恰有一条新RI完整轨迹进入原尺度盒，并承载V_R量级的实际预增量leading质量。保持完整轨迹、盒外云、wholepast条件与原Gaussian；附真实有限trace损失积分。
+
+[报告](output/batch-54.md)、[独审](msg/isolated-ri-trajectory-leading-witness-independent-review.md)、[来源](input/batch54-source.json)、[scope](msg/review-batch54-scope.md)。尚无从leading标记到真实损失的下界，单轨迹内的抵消与图变化未付。原非高斯共形目标 OPEN。
+
+## 第五十三批（历史接续）
 
 [整组删点的FK恒等式](work/whole-cut-fk-severing-capacity.md)给出两个非负项的精确损失分解，以及独立RI切断源对的容量差充分下界。它保持真实域、最终保留源和端点vacancy；无限域传递只用有限FK对象与受控自由盒极限。
 

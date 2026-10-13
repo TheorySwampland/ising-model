@@ -963,3 +963,9 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 [整组删点证明](work/whole-cut-fk-severing-capacity.md)把真实有限域保留源损失精确分解为原FK配置实际被切断的源质量与非负条件化项。独立RI的内部枢轴命中给显式容量差下界，完整保留端点vacancy；自由盒极限保持有限FK对象的安全limsup。
 
 这条下界无需逐点热响应比较，但高势采样到宏观切断质量的转换仍未证。[报告](output/batch-53.md)、[独审](msg/whole-cut-fk-severing-capacity-independent-review.md)、[来源](input/batch53-source.json)、[scope](msg/review-batch53-scope.md)。原目标 OPEN。
+
+## 61. 第五十四批：单条原 RI 轨迹的主项承载事件
+
+[完整证明](work/isolated-ri-trajectory-leading-witness.md)把第51批并集事件提取为：独立新增量中恰有一条完整轨迹进入原尺度盒，且其预增量leading标记≥κθV_R，条件概率≥e^(−56θ)/(8Bθ)>0。显式box容量界与Campbell截断给常数；不改变原轨迹律。
+
+真实有限trace full-loss另有精确单轨迹积分，但该积分的宏观下界仍未证。见[报告](output/batch-54.md)、[独审](msg/isolated-ri-trajectory-leading-witness-independent-review.md)、[来源](input/batch54-source.json)、[scope](msg/review-batch54-scope.md)。原目标 OPEN。
