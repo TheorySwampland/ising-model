@@ -4,6 +4,14 @@
 
 ## Result
 
+### 第八十批：端点Bochner与局部Taylor支付边界（2026-10-13）
+
+[报告](output/batch-80.md) · [来源](input/batch80-source.json) · [0票采用](work/review-batch-80.md)。
+
+- [EB七件](work/endpoint-bochner-local-taylor-payment-boundaries.md)：原端点Bochner残差平方精确表示移动HS，保留原标记均值与方差；DTH支付统一正半径场球，真实K加权固定球覆盖随维数退化。指定正项Taylor/Wick上界证书零半径不证明实际费用发散；统一正时间HS/退出预算仍OPEN。
+- 固定模型G(t)→2H_d(0)只核归一化；原完整源和一次Gram权重未替换，真实Hermite热平移不能换成初始导数。新独审1票、root接受，作者与采用0票。
+- [前批真实回执](input/batch79-publication-receipt.json)确认d6f05fd1及14件418875 B固定raw全等。
+
 ### 第七十九批：零率链细分保留原current与Gram（2026-10-13）
 
 [报告](output/batch-79.md) · [来源](input/batch79-source.json) · [0票采用](work/review-batch-79.md)。

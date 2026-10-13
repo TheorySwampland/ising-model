@@ -1,5 +1,13 @@
 # Input
 
+## 第八十批来源：EB（2026-10-13）
+
+[batch80-source.json](batch80-source.json)绑定七件96703 B/1316 LF、三真实外门、11直接对象和6原JSON节点；[采用核对](../work/review-batch-80.md)新增0数学票。
+
+[原稿](../work/endpoint-bochner-local-taylor-payment-boundaries.md)：原端点Bochner残差平方精确表示移动HS，保留原标记均值与方差；DTH支付统一正半径场球，真实K加权固定球覆盖随维数退化。指定正项Taylor/Wick上界证书零半径不证明实际费用发散；统一正时间HS/退出预算仍OPEN。
+
+[第79批实际回执](batch79-publication-receipt.json)确认d6f05fd1及14件418875 B固定raw；本批11新+3导航=14，1225/19/1244变为1236 blobs/19目录/1255项，1222旧非导航继承。
+
 ## 第七十九批来源：ZS（2026-10-13）
 
 [batch79-source.json](batch79-source.json)绑定七件67528 B/519 LF、三真实外门、九直接对象和三原JSON节点；[采用核对](../work/review-batch-79.md)新增0数学票。

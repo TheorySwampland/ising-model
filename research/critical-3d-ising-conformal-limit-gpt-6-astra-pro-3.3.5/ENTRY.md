@@ -56,7 +56,15 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十九批，2026-10-13
+## 当前接续记录：第八十批，2026-10-13
+
+[报告](output/batch-80.md) · [来源](input/batch80-source.json) · [0票采用](work/review-batch-80.md) · [第79批真实回执](input/batch79-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[EB七件](work/endpoint-bochner-local-taylor-payment-boundaries.md)：原端点Bochner残差平方精确表示移动HS，保留原标记均值与方差；DTH支付统一正半径场球，真实K加权固定球覆盖随维数退化。指定正项Taylor/Wick上界证书零半径不证明实际费用发散；统一正时间HS/退出预算仍OPEN。
+
+新完整非作者非盲审1票，root实际作者接收；共同作者与发表采用0新增独立票，旧票不转移，原3D全题OPEN。
+
+## 历史接续记录：第七十九批，2026-10-13
 
 [报告](output/batch-79.md) · [来源](input/batch79-source.json) · [0票采用](work/review-batch-79.md) · [第78批真实回执](input/batch78-publication-receipt.json)。Unit仍为Ising 3.3.5。
 
