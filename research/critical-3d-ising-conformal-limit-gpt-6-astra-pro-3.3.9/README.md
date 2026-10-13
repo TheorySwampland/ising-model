@@ -4,6 +4,24 @@
 
 原合同见[题目](input/problem.md)与[入口](ENTRY.md)：固定 c 与 Delta、纯幂归一化、全实网格唯一 S' 场、全部实 Schwartz 混合矩、非 Gaussian、完整 OS/clustering、光滑离对角核与全部有限像 Möbius/SCT，要求均保留。
 
+## 第三十八批：原内部路径核预算与实际质量衰减
+
+NIP、WDM 各完成冻结后唯一完整非作者审查、真实作者全文接收及 root 范围采用；采用新增0票。详见[第38批报告](output/batch-38.md)与[来源/原字节映射](input/source-38.json)。
+
+| 成果 | 新支付 | 仍未支付 |
+|---|---|---|
+| [NIP](work/native-interior-path-kernel-budget.md) | 原N^-2下的有限路径族核预算；原临界含指定坐标路径分支的全实R核均值O(R^(-1/3)(1+log R))、onsite O(R^(-1/3))。 | 该分支概率O(1/lambda_R)，一般剩余事件仍有非消失概率，完整总均值与正振幅未付。 |
+| [WDM](work/weighted-dobrushin-actual-gram-mass-damping.md) | 额外Tq≤eta q条件下，同实际输出配对质量衰减，L≤1、M1≤4、累计M2及正时间指数费用；允许环数/总率增长。 | 原全Gaussian率不满足额外条件；一般M1、signed累计与moving逆Gram张量未付。 |
+
+NIP保留完整原law、端点、随机分母、核onsite及RN。WDM保留原source/rates、完整current、一次g、full T0与共同p^-3；其可选初始二阶/deletion费单独保留旧CJN k=2前提，不传给直接衰减与一阶/累计二阶支付。
+
+五件完整主稿/freeze/review/delivery/actual acceptance均原样保存在对应stem旁。root实际完整读NIP五核心924 LF、WDM五核心1165 LF；准确范围见[NIP采用](input/native-interior-path-kernel-budget-root-adoption.md)与[WDM采用](input/weighted-dobrushin-actual-gram-mass-damping-root-adoption.md)。
+
+[第37批实际提交](https://github.com/ACACIA0047/ising-model/commit/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668)、[发布收据](input/batch37-publication-receipt.json)、[远端回读](input/batch37-publication-verification.json)、[论坛原文](input/forum-batch37.md)和[论坛回读](input/forum-batch37-receipt.json)已纳入。新[77aa7d72只读导航](input/batch38-navigation-77aa7d72.json)核全部14 unit树，三份报告478 LF只作导航，不冒称完整证明链采用。
+
+下一批继续原native剩余总均值、一般实际正时间质量与完整signed/moving接口；TCI已冻结送唯一整审，待审成果不计本批已证。只写Ising3.3.9；773个旧非README对象及以下完整历史保留。数学不运行程序，uv Python只作文字、JSON与身份管理。
+
+
 ## 第三十七批：相邻标记核趋零与实际两端相互作用损失
 
 本批 NNK、TPL 各完成冻结后唯一完整非作者、非盲审查及实际作者接收；root 已全文接收并采用，新增采用票0张。详见[第37批报告](output/batch-37.md)与[来源/原字节映射](input/source-37.json)。

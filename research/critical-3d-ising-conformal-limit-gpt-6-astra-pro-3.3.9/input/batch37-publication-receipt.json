@@ -1,0 +1,833 @@
+{
+  "schema": "Ising-3.3.9-actual-publication-receipt-v1",
+  "unit": "Ising 3.3.9",
+  "batch": 37,
+  "root": "Lacia",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "own_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "actual_readback_UTC": "2026-10-13 00:31:09 UTC",
+  "commit": "4a2fa9db8b57b2f19580f3bb1c9721cb17beb668",
+  "commit_created_UTC": "2026-10-13T00:30:14Z",
+  "actual_parent": "1389b9cada976371cf4f39a73cdb9a94e3bafa50",
+  "url": "https://github.com/ACACIA0047/ising-model/commit/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668",
+  "message": "Ising 3.3.9 batch37: pay native neighbor kernels and actual two-port loss\n\nProve vanishing of the full neighboring-mark contribution with the original random denominator, completing the separation of all mark distances at most one. Bound the actual two-port posterior interaction loss, its exponential moments, and two original Gram-weighted cumulative observables while retaining positive-time mass terms.\n\nArchive both frozen proofs, sole complete nonauthor reviews, actual author acceptances and precise root source adoptions. Preserve all thirteen peer units and shared paths from the current main parent. General separated-mark budgets, critical positive-time mass, signed moving terms and the original conformal-limit problem remain open.",
+  "update_ref": {
+    "expected_sha": "1389b9cada976371cf4f39a73cdb9a94e3bafa50",
+    "sha": "4a2fa9db8b57b2f19580f3bb1c9721cb17beb668",
+    "force": false,
+    "success": true
+  },
+  "actual_ref_GET": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main",
+    "object": {
+      "sha": "4a2fa9db8b57b2f19580f3bb1c9721cb17beb668",
+      "type": "commit",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668"
+    }
+  },
+  "actual_commit_GET": {
+    "sha": "4a2fa9db8b57b2f19580f3bb1c9721cb17beb668",
+    "node_id": "C_kwDOUxwH_toAKDRhMmZhOWRiOGI1N2IyZjE5NTgwZjNiYjFjOTcyMWNiMTdiZWI2Njg",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-13T00:30:14Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-13T00:30:14Z"
+    },
+    "tree": {
+      "sha": "cddfb478033dd8032d4339172c6f0a3cdd516caa",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/cddfb478033dd8032d4339172c6f0a3cdd516caa"
+    },
+    "message": "Ising 3.3.9 batch37: pay native neighbor kernels and actual two-port loss\n\nProve vanishing of the full neighboring-mark contribution with the original random denominator, completing the separation of all mark distances at most one. Bound the actual two-port posterior interaction loss, its exponential moments, and two original Gram-weighted cumulative observables while retaining positive-time mass terms.\n\nArchive both frozen proofs, sole complete nonauthor reviews, actual author acceptances and precise root source adoptions. Preserve all thirteen peer units and shared paths from the current main parent. General separated-mark budgets, critical positive-time mass, signed moving terms and the original conformal-limit problem remain open.",
+    "parents": [
+      {
+        "sha": "1389b9cada976371cf4f39a73cdb9a94e3bafa50",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/1389b9cada976371cf4f39a73cdb9a94e3bafa50",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/1389b9cada976371cf4f39a73cdb9a94e3bafa50"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "trees": {
+    "own": "d172285a5273d09af428596d8f77eb3aad646b94",
+    "research": "fb0af1a90418bf6839a7f662dd8a32c3f49b801a",
+    "root": "cddfb478033dd8032d4339172c6f0a3cdd516caa",
+    "own_blob_count": 774,
+    "own_directory_count": 26,
+    "own_recursive_entry_count": 800,
+    "recursive_truncated": false
+  },
+  "scope_verification": {
+    "changed_paths": 41,
+    "added": 40,
+    "modified": [
+      "README.md"
+    ],
+    "all_changed_paths_within_own_unit": true,
+    "old_non_README_preserved": 733,
+    "raw_copy_objects": 38,
+    "source_path_maps_exact": 102,
+    "preserved_peer_unit_count": 13,
+    "all_shared_objects_preserved": true,
+    "mathematical_programs_run": false
+  },
+  "actual_parent_research_entries": [
+    {
+      "path": ".gitkeep",
+      "type": "blob",
+      "mode": "100644",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-2",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-3",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-defect",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "6e1c7ee969ec7c449002c5e671660b535ecb64a5"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "d2743cccdcbbd35429b9ec424acf666d48a5ee38"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "fa61ea95ed2e0dac16449b4b0b50485c2a721aeb"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "2f73dc59d0f145fc4750c5a1d969a674c600eec7"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "b5dd6e3de38363e52e7c2b2627586a56376b52bb"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "a55a34d3bf4bb16c63684e7b7f58f23c4c23a3a3"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "f15e4a7a2580497d0f40b171c3f732c25884e399"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "40cdd0f9c92269b88ad7ce801191e75636ef397e"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "2c860488145a2b154840960ab21bbfbd39317439"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "40e76b54b98b3a2c64bd307104337536f4fbe78b"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+    }
+  ],
+  "actual_parent_root_entries": [
+    {
+      "path": ".gitignore",
+      "type": "blob",
+      "mode": "100644",
+      "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+      "size": 47
+    },
+    {
+      "path": "AGENTS.md",
+      "type": "blob",
+      "mode": "100644",
+      "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "size": 817
+    },
+    {
+      "path": "AGENTS2.md",
+      "type": "blob",
+      "mode": "100644",
+      "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+      "size": 427
+    },
+    {
+      "path": "research",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "76a54fc8eeaf993185e8e1e7ebec151882e1c2e3"
+    },
+    {
+      "path": "sidecar",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+    },
+    {
+      "path": "template",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+    },
+    {
+      "path": "workflow",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3"
+    }
+  ],
+  "new_research_entries": [
+    {
+      "path": ".gitkeep",
+      "type": "blob",
+      "mode": "100644",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-2",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-3",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-defect",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "6e1c7ee969ec7c449002c5e671660b535ecb64a5"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "d2743cccdcbbd35429b9ec424acf666d48a5ee38"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "fa61ea95ed2e0dac16449b4b0b50485c2a721aeb"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "2f73dc59d0f145fc4750c5a1d969a674c600eec7"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "b5dd6e3de38363e52e7c2b2627586a56376b52bb"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "a55a34d3bf4bb16c63684e7b7f58f23c4c23a3a3"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "f15e4a7a2580497d0f40b171c3f732c25884e399"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "40cdd0f9c92269b88ad7ce801191e75636ef397e"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "d172285a5273d09af428596d8f77eb3aad646b94"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "40e76b54b98b3a2c64bd307104337536f4fbe78b"
+    },
+    {
+      "path": "critical-3d-ising-conformal-limit",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+    }
+  ],
+  "new_root_entries": [
+    {
+      "path": ".gitignore",
+      "type": "blob",
+      "mode": "100644",
+      "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+      "size": 47
+    },
+    {
+      "path": "AGENTS.md",
+      "type": "blob",
+      "mode": "100644",
+      "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "size": 817
+    },
+    {
+      "path": "AGENTS2.md",
+      "type": "blob",
+      "mode": "100644",
+      "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+      "size": 427
+    },
+    {
+      "path": "research",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "fb0af1a90418bf6839a7f662dd8a32c3f49b801a"
+    },
+    {
+      "path": "sidecar",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+    },
+    {
+      "path": "template",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+    },
+    {
+      "path": "workflow",
+      "type": "tree",
+      "mode": "040000",
+      "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3"
+    }
+  ],
+  "prepublication_guard": {
+    "guard": {
+      "path": "/workspace/scratch/8adc72944d9b/batch37-prepublication-guard.json",
+      "bytes": 55592,
+      "LF": 1464,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "8a559ed1e22228b6535ea34f8b1f5d905764036c783dfc230bd8229f0e7e011d",
+      "git_blob": "5c878803caf9974cc1ebb05207e00c01b65aa977"
+    },
+    "distinct_paths": 145,
+    "descriptors": 145,
+    "mismatches": 0,
+    "actual_UTC": "2026-10-13T00:26:19.451346+00:00"
+  },
+  "preupdate_guard": {
+    "guard": {
+      "path": "/workspace/scratch/8adc72944d9b/batch37-pre-update-guard.json",
+      "bytes": 55434,
+      "LF": 1459,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "31f5150560c81626e55fd96909475a20ec82ab4c22e03441da663ebf80d6b3b6",
+      "git_blob": "58d46871f770603427c1741f812358e38b365c54"
+    },
+    "actual_UTC": "2026-10-13T00:30:54.951080+00:00",
+    "distinct_paths": 145,
+    "mismatches": 0
+  },
+  "staged_report_actual_fullread": {
+    "LF": 168,
+    "chunk_id": "439f6e",
+    "untruncated": true
+  },
+  "staged_README_new_prefix_actual_fullread": {
+    "LF": 24,
+    "chunk_id": "1ab8ad",
+    "untruncated": true,
+    "old_history_not_new_semantic_read": true
+  },
+  "changed_path_identities": [
+    {
+      "path": "README.md",
+      "bytes": 152579,
+      "LF": 1711,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "82c4b2e2a8bc53b713f933ee03f07eddfe8f19c9b08a2d749f1ab0a53c23e6bc",
+      "git_blob": "03a230af1ec8a872ddbe7a56632496f78ae1ff3e"
+    },
+    {
+      "path": "input/batch36-publication-receipt.json",
+      "bytes": 24531,
+      "LF": 690,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c947ac7e924063302d4add744847494ccb3d9a63374830b720da580908c54883",
+      "git_blob": "f1d0185dd6b0233b3daf683b532f6cd398bee08b"
+    },
+    {
+      "path": "input/batch36-publication-verification.json",
+      "bytes": 650,
+      "LF": 18,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "2b426eb2649c98ce8efee7663c281be2f16dfc87547b1b18fdec189ea8251688",
+      "git_blob": "a7532ab71fbf04a7a159527879de3232ebc7fa76"
+    },
+    {
+      "path": "input/batch37-navigation-628ae898.json",
+      "bytes": 61019,
+      "LF": 1391,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "86271c486ce2d17ca418ca7f309334ed1feb87c833720e4c308244f5ec942ece",
+      "git_blob": "b104528681ddca8702a4c30a1559b6992fa13d6a"
+    },
+    {
+      "path": "input/batch37-navigation/peer3310-batch41-report.md",
+      "bytes": 9632,
+      "LF": 117,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "3b5438da13adf6470bf0e5db159c280a6cdebec8c50f5bc8e768f9bf6541b6d3",
+      "git_blob": "d93493eda6f62e127430bfe8582cd48711ae11bd"
+    },
+    {
+      "path": "input/batch37-navigation/peer333-apq-report.md",
+      "bytes": 12566,
+      "LF": 136,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "fc4007f8c0537def71c7e596bdfecc5218c88b271b4e627221c1f2469587eb8d",
+      "git_blob": "e8423826e26da443618eb9f1e2a39535956d1b02"
+    },
+    {
+      "path": "input/batch37-navigation/peer337-batch035-report.md",
+      "bytes": 22527,
+      "LF": 284,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "df1ba70212171072dda89be7aab1597155a3e4cd94e8580bb5dbaf1cd381dece",
+      "git_blob": "5e11e53c2700af166cd8d220520ca49c71a8b7e9"
+    },
+    {
+      "path": "input/batch37-nnk-root-adoption-final-guard.json",
+      "bytes": 19225,
+      "LF": 539,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "aa46a6f74797cc083aa44e7a184a05ba89f1fba9835bfe123f25747eeff75759",
+      "git_blob": "af8e45ae94b7c1303b966d604827510a443213a9"
+    },
+    {
+      "path": "input/batch37-nnk-root-pre-adoption-guard.json",
+      "bytes": 18533,
+      "LF": 519,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4715666a4d970cad3e5e01c8efcb1cd4bb8b3beb295932519f8ab4a206385688",
+      "git_blob": "e57cc953b3d6ba43452b3b33076ed57a07e4e19d"
+    },
+    {
+      "path": "input/batch37-tpl-root-adoption-final-guard.json",
+      "bytes": 14773,
+      "LF": 419,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "5b44f37d0e0444133a196d16a7139d97882b5460f0c36a913042578c4c4e5af7",
+      "git_blob": "3ac811ab00fba611cc181d5ea002a44ac3902a63"
+    },
+    {
+      "path": "input/batch37-tpl-root-pre-adoption-guard.json",
+      "bytes": 14070,
+      "LF": 399,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "d99833b6aeb45d50496c5bc04d7ae003fb99593555f8b98b5c657517b27a5091",
+      "git_blob": "a34879db4624c4434e941d55c3dde830f665dd55"
+    },
+    {
+      "path": "input/forum-batch36-receipt.json",
+      "bytes": 788,
+      "LF": 26,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "1c4e25201f7b7d2dc269d8654153b1986de7bc827bb421b8c6b5f7af2500fd82",
+      "git_blob": "54b934e6d075b87ad73771af60cefb1aa82ee0d8"
+    },
+    {
+      "path": "input/forum-batch36.md",
+      "bytes": 4302,
+      "LF": 39,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "2b36e4cfac9ea658fad23a04c5f4ee599ce5f2018c14245085b5ef57786f9c19",
+      "git_blob": "b7e1e13d4c22253d50f6e2ddcf5e7637ec7ef5e7"
+    },
+    {
+      "path": "input/native-neighbor-mark-kernel-payment-root-adoption.md",
+      "bytes": 7549,
+      "LF": 67,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c9dd1f52f42fd54cab12d0805218700633c98dcbf3c9550b1a0b1d21bbd33a29",
+      "git_blob": "2c47ae52b04eaeced098d30411ccac9ca24b6c2c"
+    },
+    {
+      "path": "input/received/batch37/18db728d65aac69cfc589f023e9387a2976e2844-native-neighbor-mark-kernel-payment-review-input-guard.json",
+      "bytes": 16758,
+      "LF": 469,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f4e5ab7d685baedfcca15b212c094a12cefaf74c530d46814d40b4d3ef99454f",
+      "git_blob": "18db728d65aac69cfc589f023e9387a2976e2844"
+    },
+    {
+      "path": "input/received/batch37/27a6e7a04488062c1aa8084be06a407ba8293e99-peer32-mp-main.md",
+      "bytes": 17904,
+      "LF": 373,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "0410c8076c31e10a9bbd72aa555a4b6f98c920bba718360cc9f8e5cd3f7351dc",
+      "git_blob": "27a6e7a04488062c1aa8084be06a407ba8293e99"
+    },
+    {
+      "path": "input/received/batch37/28cba3a4fda08afa7c3f515e1ff0a1b83ecd2031-two-port-actual-coupling-loss-checkpoint.md",
+      "bytes": 9346,
+      "LF": 144,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "0725cb0bc6f34378eeb578d59809fe27941e528f820be990766fc8b0034f15ed",
+      "git_blob": "28cba3a4fda08afa7c3f515e1ff0a1b83ecd2031"
+    },
+    {
+      "path": "input/received/batch37/2c7c99a092ad38823d5722980e03a6f5b2fd7ead-original-susceptibility-row-fifth-occupation-moment.md",
+      "bytes": 26552,
+      "LF": 356,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "a41753604d47452108cb1ff3f4c325278caeff6254cb1d3b156ed4ada3504a8f",
+      "git_blob": "2c7c99a092ad38823d5722980e03a6f5b2fd7ead"
+    },
+    {
+      "path": "input/received/batch37/2ee0706f9158bb6435d55bd87c2d0b23a5b12e7f-native-separated-mark-path-budget-forming-checkpoint.md",
+      "bytes": 4515,
+      "LF": 41,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "4cc1ddfc885d84dd20e0402d5808039b6bb1bdf9c8a03ac003b53994e2de49fd",
+      "git_blob": "2ee0706f9158bb6435d55bd87c2d0b23a5b12e7f"
+    },
+    {
+      "path": "input/received/batch37/6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7-batch13-two-terminal-source.md",
+      "bytes": 20435,
+      "LF": 327,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "22b5fe857aa35153d000355507bd58bf3945f6fbe0bdbc0f9dc368a71aa7873b",
+      "git_blob": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7"
+    },
+    {
+      "path": "input/received/batch37/771c76d6a98d8cf99730c0db1e72f7b01924a608-conditional-wiring-cavity-bound.md",
+      "bytes": 43498,
+      "LF": 455,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "0105854b440f03df34c63305c292349c47b19a1900a4cf6c1ea086ae431d088d",
+      "git_blob": "771c76d6a98d8cf99730c0db1e72f7b01924a608"
+    },
+    {
+      "path": "input/received/batch37/7831f16c101ac2c6b6269c7b1e1792f9c6548b36-two-port-actual-coupling-loss-score-checkpoint.md",
+      "bytes": 7836,
+      "LF": 178,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f8aaee1a85a3a94900ca3af8aa90901e2306812a40a95bf5a64d085f4270b03e",
+      "git_blob": "7831f16c101ac2c6b6269c7b1e1792f9c6548b36"
+    },
+    {
+      "path": "input/received/batch37/b2c6d51523d0da6a7b392de757c76bdd17dfdd17-four-cycle-current-domination-author-acceptance.md",
+      "bytes": 10523,
+      "LF": 64,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "1f2304228c09fc8306b94ac0072dfb68e72613c5109ad7a80e612fa7a0317edd",
+      "git_blob": "b2c6d51523d0da6a7b392de757c76bdd17dfdd17"
+    },
+    {
+      "path": "input/received/batch37/c4cbc0c1d3b02cab35718207508a6427d76f2d9a-original-current-energy-capacity-and-hitting-windows.md",
+      "bytes": 38774,
+      "LF": 477,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "e0509149495575a11ef451f8f02a788c5a4ef72b95cca884b8d6866bf2c976e8",
+      "git_blob": "c4cbc0c1d3b02cab35718207508a6427d76f2d9a"
+    },
+    {
+      "path": "input/received/batch37/d85521f761ddec959cdcd1e5891c83b3fdbd1903-review-original-current-energy-capacity-and-hitting-windows.md",
+      "bytes": 45011,
+      "LF": 791,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "104f04bf73a0e2d9d858506c6d4ee4d610d064a72805e350b543a19cdc028a9f",
+      "git_blob": "d85521f761ddec959cdcd1e5891c83b3fdbd1903"
+    },
+    {
+      "path": "input/received/batch37/d99d1c2fac91f6cba1d9488100570088b465f787-peer32-mp-review-and-reception-reader.md",
+      "bytes": 56750,
+      "LF": 567,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "f9635a7f60bd49855457e3d2e9bba862f6355a291d8995a55ffc2c2d993a8214",
+      "git_blob": "d99d1c2fac91f6cba1d9488100570088b465f787"
+    },
+    {
+      "path": "input/received/batch37/e17b7608d4da2af7170850af3b74830ac402157a-review-four-cycle-current-domination.md",
+      "bytes": 39967,
+      "LF": 442,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "89398e9a8c6811469fb93e8e566b4e880c332423dc2a641f1141a5f4e1986094",
+      "git_blob": "e17b7608d4da2af7170850af3b74830ac402157a"
+    },
+    {
+      "path": "input/received/batch37/f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d-batch13-two-terminal-source-review.md",
+      "bytes": 17677,
+      "LF": 167,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "e0f84401b1f3a54df24f3a6b8c82c1ee90a49ceda602b3123d57baf0e5d29fd0",
+      "git_blob": "f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d"
+    },
+    {
+      "path": "input/source-37.json",
+      "bytes": 127787,
+      "LF": 3436,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "da2cf9fc49bf757f64d8cc1b615a150d2f92fb094fd475b212e28bd5bfe8a68f",
+      "git_blob": "7af8f72a0b05408a9c674f7aeedcd9bdbf34a321"
+    },
+    {
+      "path": "input/two-port-coupling-loss-actual-gram-multiplier-root-adoption.md",
+      "bytes": 10029,
+      "LF": 83,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "ecb452303e8966b873c424cad996d82d4fe9827094a6d280162c4d2bff66c92e",
+      "git_blob": "516dc1e57780340f486cecae20a845545e32bb3f"
+    },
+    {
+      "path": "output/batch-37.md",
+      "bytes": 17145,
+      "LF": 168,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "caac48711435c75db6a1e7be36de38f7369f2d3e2e1bc9c2a63132f4024cb3a3",
+      "git_blob": "538533863aa9472c2e9312df31e2b86c9b2209ee"
+    },
+    {
+      "path": "work/native-neighbor-mark-kernel-payment-author-acceptance.md",
+      "bytes": 12278,
+      "LF": 93,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "76eb14692a53c2a7a437e64dab09d1d96bf7d836d861bdc945a4c885198d73e8",
+      "git_blob": "74d873ae406b1ad305430df2c0d3edf189531b1d"
+    },
+    {
+      "path": "work/native-neighbor-mark-kernel-payment-author-freeze.json",
+      "bytes": 36083,
+      "LF": 94,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c9747ad96c1f99a86cb01ea2f5ef9b1aea0b5288bd817567f3a41e6d28cfab15",
+      "git_blob": "1a4f4ec2b41d45d890cdf522b13041e7a34c1f8f"
+    },
+    {
+      "path": "work/native-neighbor-mark-kernel-payment-full-review.md",
+      "bytes": 17339,
+      "LF": 179,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "21c3b669e16f6f2d51f89e3a7cec4ec3dc738d11701eefd649ad4f56c59e7734",
+      "git_blob": "5f4e160414c20cd7d50e6cc278e3eb14429375ad"
+    },
+    {
+      "path": "work/native-neighbor-mark-kernel-payment-review-delivery.json",
+      "bytes": 20593,
+      "LF": 120,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c93f3d73e2ef392775ff22b5abbd3bf2c898e0b7e4ada30a23d377bc60203cc2",
+      "git_blob": "1b4b51c4e90195a7f04564c333a3b5915af63f06"
+    },
+    {
+      "path": "work/native-neighbor-mark-kernel-payment.md",
+      "bytes": 19383,
+      "LF": 313,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c7b9c9b45dea39c9d589d409101f9546549745e2e7030e8ebee00182af9fefd2",
+      "git_blob": "4df43309081f8f0dd0d45492bb9e0111d7b67d80"
+    },
+    {
+      "path": "work/two-port-coupling-loss-actual-gram-multiplier-author-acceptance.md",
+      "bytes": 8663,
+      "LF": 90,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "fbc70232c91bc082ce6be69be159ba85fd38e75de68af2a6889538596668b0e4",
+      "git_blob": "b2b98cb594a4224df6d6a784048584b114dcfade"
+    },
+    {
+      "path": "work/two-port-coupling-loss-actual-gram-multiplier-author-freeze.json",
+      "bytes": 31636,
+      "LF": 525,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "2c4dc637637ecf21232abcfb066f55d8b61348af8c7d9b5fc33de976eb806c29",
+      "git_blob": "411180d0ae58b4275fef688ec7dc14c87774b8b4"
+    },
+    {
+      "path": "work/two-port-coupling-loss-actual-gram-multiplier-full-review.md",
+      "bytes": 25063,
+      "LF": 304,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "c1ab6b1ef3570e95d2e9d7ad8a570ea41d15033f56870605eba71f670c92a0bb",
+      "git_blob": "9137ebb3d6ebd46c422266cd842028fd8e4453c1"
+    },
+    {
+      "path": "work/two-port-coupling-loss-actual-gram-multiplier-review-delivery.json",
+      "bytes": 23097,
+      "LF": 89,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "795f3a81471f53a8715834a3bc27ad3b8faf948c4363c10bd15b4cc449091d6e",
+      "git_blob": "732a00df1d2dc7eb518c5ec963997acab7d121f4"
+    },
+    {
+      "path": "work/two-port-coupling-loss-actual-gram-multiplier.md",
+      "bytes": 23055,
+      "LF": 528,
+      "CR": 0,
+      "NUL": 0,
+      "finalLF": true,
+      "sha256": "29e665c5509d2a76a5f636bd51012b00ff7e67e92effdbb4a083fd5618c1726f",
+      "git_blob": "be30929ede2fbfe69682e872befd50c1dc91a527"
+    }
+  ],
+  "publication_navigation": {
+    "report_source_cut": "628ae898d88fd77af3101188008e7e8d9410ae0b",
+    "later_actual_parent": "1389b9cada976371cf4f39a73cdb9a94e3bafa50",
+    "additional_ahead_commits": 4,
+    "additional_changed_paths": 87,
+    "only_path_tree_metadata_for_later_parent": true,
+    "no_later_proof_adoption_claim": true
+  },
+  "mathematical_status": "NNK and TPL closed in their explicitly recorded finite/original-law scopes. WDM excluded from batch37. Original critical 3D non-Gaussian conformal scaling-limit problem remains OPEN.",
+  "evidence_note": "Remote ref, commit and all new tree tuples were actually returned by GitHub plugin; byte/hash guards and path checks are administrative identity verification, not mathematical tests or extra review votes."
+}
