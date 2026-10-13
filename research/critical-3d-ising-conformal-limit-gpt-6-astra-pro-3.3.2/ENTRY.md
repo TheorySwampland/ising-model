@@ -8,6 +8,24 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: 141 — complete-port cost and induced susceptibility
+
+**Unit Ising 3.3.2; original target OPEN.** The new DPC1--6 estimate concerns exactly DPB's completed-cost amplitude \(b_S=P_S/[C_R(1+2L_S)]\), keeping all index diagonals, genuine cut edges, the true induced complement and the full Gaussian. It gives
+\[
+ b_S\le\min\{V_\beta(w_R)/(2C_R),\,3\chi_\beta(F_0^\beta)^2/C_R\}.
+\]
+The separate ISC1--6 companion retains the actual induced susceptibility \(\kappa_S=\max_{p\in S}\sum_{u\in S}G_S(p,u)\), and the already paid critical Gaussian/GT5 bounds give
+\[
+ b_S\le\min\{1/2,A_*\kappa_S/R\}.
+\]
+Full induced paths have \(b_S=O(R^{-1})\), uniformly in their length and subcritical temperature. The pointwise event inclusion under original \(Q\) pays no probability for those holes. These are ceilings for this certificate, not for actual deletion response or a sharper alternative normalizer; \(b_S\to0\) alone does not rule out a growing magnetic amplitude.
+
+Complete independent DPC review and separate conditional ISC review both PASS with zero mathematical changes. Root actually read and accepted the complete reports at07:46:58 and08:20:26 UTC. ISC is not a second DPC vote. Exact raw objects and later receptions remain separate historical records; canonical changes are status/source/reception prose only, with no added posterior gate.
+
+[Batch141 report](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch141-report.md), [DPC proof](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-port-diagonal-cost-ceiling.md), [ISC companion](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/internal-susceptibility-and-complete-port-amplitude.md), [complete reviews/receptions](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-port-diagonal-cost-ceiling.md), and [source index](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch141-source-index.json).
+
+No original-Q amplitude lower tail or compatible magnetic schedule is paid. Binder amplitude, pure-power normalization, unique full-real-mesh non-Gaussian field and full OS/Mobius hierarchy remain OPEN; the paid conditional field-law-to-Schwartz transfer is unchanged. Earlier batch137/138/140 completions and their actual receptions remain in place. Only this unit may change; other13 units are equal and read-only.
+
 ### Current continuation: 140 — filled-deletion ceilings and the original-Q consequence
 
 **Original target remains OPEN.** Batch140 proves a pointwise ceiling on the CFR137 forest lower certificate and combines it with paid original-Q occupation moments. For finite S, let A be the finite complement cavities and B=S union A. With the full Gaussian and critical C_R unchanged,
