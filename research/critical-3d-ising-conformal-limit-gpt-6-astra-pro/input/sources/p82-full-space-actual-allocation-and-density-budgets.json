@@ -1,0 +1,492 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P82",
+  "scope": "Bounded AEL/AFC synthesis, no additional theorem or vote. RA/TE comparison only; later candidates excluded.",
+  "internal_inputs": [
+    {
+      "path": "work/full-space-actual-allocation-logarithmic-cost.md",
+      "bytes": 19672,
+      "lf_count": 204,
+      "sha256": "22bf606d0f2dc2478d1704a9f42da6e17bed41f0a72f682ba9a24d293d54c9cf",
+      "git_blob": "1e319e4458905cd4d6e6469ec61f20434e67b8de",
+      "scope": "Exact original all-real completed-law and growing-scale scope."
+    },
+    {
+      "path": "work/review-p82-full-space-actual-allocation-logarithmic-cost.md",
+      "bytes": 20595,
+      "lf_count": 105,
+      "sha256": "d4a242c90b9c6b33bd205c64da3c9e9fd44197bf9c89605a8f2b143efd376cd8",
+      "git_blob": "03e7d1644a8fe4db4c4215c2e28683865cce9c90",
+      "scope": "Exact original all-real completed-law and growing-scale scope."
+    },
+    {
+      "path": "input/sources/full-space-actual-allocation-logarithmic-cost-adoption.json",
+      "bytes": 29878,
+      "lf_count": 551,
+      "sha256": "be8dc71b25a60a85652a7c12b2df6c5e6e8c19221303aea9588894a2ea6938e7",
+      "git_blob": "a51537a8d247b3207ca911863e798dc206d09c50",
+      "scope": "Exact original all-real completed-law and growing-scale scope."
+    },
+    {
+      "path": "work/full-space-fractional-allocation-and-density-cost.md",
+      "bytes": 16941,
+      "lf_count": 208,
+      "sha256": "3f3772bcce432470fd9c18a6a1047cc9e12aa21d38888ac99d5e76cf959ab412",
+      "git_blob": "f4ed5cbfc4b3f776ee75c811ef6e2531220fab9d",
+      "scope": "Exact original all-real completed-law and growing-scale scope."
+    },
+    {
+      "path": "work/review-p82-full-space-fractional-allocation-and-density-cost.md",
+      "bytes": 20084,
+      "lf_count": 121,
+      "sha256": "a37db85914935207db64eb33695d8edfd6bb07a0fb7c9b27fe8aa3a626e0cf46",
+      "git_blob": "cf38d466d348148fbbaa37eb50f8d673649224b6",
+      "scope": "Exact original all-real completed-law and growing-scale scope."
+    },
+    {
+      "path": "input/sources/full-space-fractional-allocation-and-density-cost-adoption.json",
+      "bytes": 23225,
+      "lf_count": 460,
+      "sha256": "0789e32df78bb0382877b11bc0b0f786aec3e5e19288829965e4041fe2e0f2d3",
+      "git_blob": "a62fdb8bb85328cf6f59e4915c3fd42b577b2283",
+      "scope": "Exact original all-real completed-law and growing-scale scope."
+    }
+  ],
+  "root_adoption": {
+    "schema": "P82-root-closed-source-adoption-v1",
+    "actor": "/root",
+    "unit": "Ising 3.3.1",
+    "actual_UTC": "2026-10-13T04:17:47.207058+00:00",
+    "decision": "Adopt both exact completed deductions after their separate complete independent reviews and actual author acceptances. Root reception and synthesis add0votes.",
+    "accepted_subjects": {
+      "AEL": {
+        "id": "AEL",
+        "author": "/root/peer_audit_c",
+        "reviewer": "/root/peer_audit_b",
+        "author_dir": "p81-actual-allocation-log-cost-c0325",
+        "review_dir": "peer_audit_b/ael-review",
+        "acceptance_dir": "p81-actual-allocation-log-cost-c0325/author-acceptance",
+        "stem": "full-space-actual-allocation-logarithmic-cost",
+        "author_ledger_name": "personal-source-ledger.json",
+        "review_main_name": "independent-review.md",
+        "scope": "AEL1-20 and every unnumbered statement. Full-space original actual allocation logarithm and actual completed-density entropy paid at O(1+log R), with initial-event c_A/entropy, old-success m_A and actual m_F distinct. Correlated initial-tilt full-clock logarithm is paid by entropy variation and strict QH fractional moments; the finite loss-partition mechanism retains EL credit. Valid future-score removal precedes pre-answer integration. Original all-real law, finite physical cap and full completion retained. No allocation square, uniform all-scale entropy, inverse budget, positive mass/response or O1-O5 conclusion.",
+        "root_current_core_LF": 2233,
+        "actual_author_acceptance_UTC": "2026-10-13T03:59:49.619727+00:00",
+        "complete_new_noncontributor_reviews": 1,
+        "root_reception_new_votes": 0,
+        "new_ancestor_votes": 0,
+        "required_revisions": 0,
+        "optional_mathematical_revisions": 0,
+        "repairs": 0,
+        "new_assumptions": 0,
+        "unresolved_objections": 0,
+        "roles": "c sole author; b completed noncontributor/nonblind review. Root prior P60/QH/GI source author and current navigation/reception only; no new AEL formula, parameter, proof or repair. Root reception0votes. Earlier stage role wording remains historical in its unchanged receipt."
+      },
+      "AFC": {
+        "id": "AFC",
+        "author": "/root/peer_audit_c",
+        "reviewer": "/root/peer_audit_b",
+        "author_dir": "p82-full-space-fractional-cost-c0342",
+        "review_dir": "peer_audit_b/afc-review",
+        "acceptance_dir": "p82-full-space-fractional-cost-c0342/author-acceptance",
+        "stem": "full-space-fractional-allocation-and-density-cost",
+        "author_ledger_name": "personal-source-ledger.json",
+        "review_main_name": "independent-review.md",
+        "scope": "AFC1-20 and every unnumbered statement. Full-space original actual allocation powers0<alpha<1/2 and actual completed-density Lq for1<q<3/2, with fixed2alpha<v<1 and explicit growing K=C_*R²lambda and lambda budgets. Original QH clock and IGT initial moments jointly bounded after legal projection/restoration; no independence or selected-clock substitution. EL/RADM predecessor credit retained; complete RA/TE/AGO-attribution comparison not a premise. No endpoint or uniform-scale norm, allocation square, deficit-rate balance, inverse cost, positive mass/response or O1-O5 conclusion.",
+        "root_current_core_LF": 2792,
+        "actual_author_acceptance_UTC": "2026-10-13T04:13:57.331396+00:00",
+        "complete_new_noncontributor_reviews": 1,
+        "root_reception_new_votes": 0,
+        "new_ancestor_votes": 0,
+        "required_revisions": 0,
+        "optional_mathematical_revisions": 0,
+        "repairs": 0,
+        "new_assumptions": 0,
+        "unresolved_objections": 0,
+        "roles": "c sole author; b complete noncontributor/nonblind reviewer with prior IGT/AEL reviews. Root prior P60/QH/GI source author and current source navigation/reception only. No new AFC formula, parameter, proof or repair supplied by root; reception0votes."
+      }
+    },
+    "readonly_intake": {
+      "head": "32788b3938e140caaa23b3b9cd8ef5a00e78824c",
+      "own_tree": "85f99c7d52e52bcf577ba198dbc364f005871399",
+      "whole_own_files": 1997,
+      "tree_scope": "Exact P81 recursive own baseline1997blobs verified.14other research entries=13peer-unit directories plus placeholder,not14other units. Read-only intake is metadata only; actual publication parent to be refreshed."
+    },
+    "administrative_reading_boundary": "Root personally read28current author/reviewer/acceptance cores5025LF.22unique direct/comparison source bodies4089LF:19fresh bodies3668LF in this P82 source phase and3IGT own prior whole bodies421LF retained at exact bytes. AEL uses14bodies2941LF;AFC22bodies4089LF. Source main/review/reception readings do not transfer deep ancestry; P60/QH legacy adoption is not rewritten as modern reception. Hash/API/guard inventories are metadata where stated. No new primary-paper read or ancestor vote. Only reversible literal bibliography substitutions allowed.",
+    "actual_root_reception_records": [
+      "p82-ael-root-reception/complete-core-reading-and-preservation.json",
+      "p82-ael-root-reception/author-stage-reading.json",
+      "p82-afc-root-reception/complete-core-reading-and-preservation.json",
+      "p82-afc-root-reception/author-stage-reading.json"
+    ],
+    "prior_batch": "P81 published5619032f05118497d1093ebed6934100b1557c44;actual receipt349LF personally read d6f47b. No separate P81Forum post.",
+    "not_adopted": "Later AOC/source-marginal exploration, scale-transfer or earlier failed exploratory checkpoints and O5 intake are not P82 premises.",
+    "original_obligations": {
+      "O1": "OPEN",
+      "O2": "OPEN",
+      "O3": "OPEN",
+      "O4": "OPEN",
+      "O5": "OPEN"
+    },
+    "next": "Control original high-allocation carrier jointly with terminal clearing or positive restoration, actual common-output inverse costs and positive response. Continue original full-limit/scale and conformal gaps separately; growing budgets do not pay the missing deficit relation.",
+    "self_read": "New adoption/register/receipt await complete root display; publication not preclaimed."
+  },
+  "formation_record": "output/continuation-p82-full-space-actual-allocation-and-density-budgets-2026-10-13.json",
+  "previous_batch_publication": {
+    "batch": "P81",
+    "unit": "Ising 3.3.1",
+    "repository": "ACACIA0047/ising-model",
+    "branch": "main",
+    "scope": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+    "published_commit": "5619032f05118497d1093ebed6934100b1557c44",
+    "actual_parent": "8561c346c96b1815655858cf61e913950c831a4e",
+    "published_root_tree": "4fdd257f9dab6ba1300e7eb71e49a9c3c7de791c",
+    "published_research_tree": "b5209246a87cbfac35125a9d744c4a57f67a85fb",
+    "published_unit_tree": "85f99c7d52e52bcf577ba198dbc364f005871399",
+    "actual_commit_time": "2026-10-13T03:50:32Z",
+    "readback_clock": {
+      "current_time": "2026-10-13 03:50:59 UTC"
+    },
+    "main_readback": "5619032f05118497d1093ebed6934100b1557c44",
+    "own_tree_verification": {
+      "baseline": "4740ff6da5a1d42f5cd59c17fb29d0a95eec3ddc",
+      "all_blob_count": 1997,
+      "all_entry_count": 2033,
+      "all_expected_blob_shas_exact": true,
+      "changed_paths": 16,
+      "new_paths": 11,
+      "deleted_paths": 0
+    },
+    "preserved_other_research_entries": [
+      {
+        "path": ".gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+        "size": 1,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bbcfaca3220980c8ce1f1e4f2207b812918a2b75",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bbcfaca3220980c8ce1f1e4f2207b812918a2b75"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-defect",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5ceebfcac4bdd2d2cb291f053341d9cd70136b14"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "594f85a68a7bd0a83a7401552c38b99316622288",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/594f85a68a7bd0a83a7401552c38b99316622288"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8aee4ed67866d389422435477dcdb81ff14ac4ee",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/8aee4ed67866d389422435477dcdb81ff14ac4ee"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b30b33a95b9d5cf051bad7e3470adfa2b9631dcf",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/b30b33a95b9d5cf051bad7e3470adfa2b9631dcf"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "78f5b702c8d2bfd721e7c86f6056eb8c39b98df3",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/78f5b702c8d2bfd721e7c86f6056eb8c39b98df3"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "14d3d3342506b5452c7deca16ed75fe681a69bb5",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/14d3d3342506b5452c7deca16ed75fe681a69bb5"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "602d0d45589a35c706942bbec91dc0d3a9237543",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/602d0d45589a35c706942bbec91dc0d3a9237543"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b240ac3f0026d6a0f8243b4c52e5fad86206cd87",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/b240ac3f0026d6a0f8243b4c52e5fad86206cd87"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "062e3f9ffb9e1a8be1bb2c30906c77c30a2fe547",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/062e3f9ffb9e1a8be1bb2c30906c77c30a2fe547"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "91812007e8c8a93b808e7f1a4c27f16968447b17",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/91812007e8c8a93b808e7f1a4c27f16968447b17"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+      }
+    ],
+    "preserved_other_root_entries": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "570745c9fa967b108c760a90f3f2c779b60f9dd0",
+        "size": 47,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/570745c9fa967b108c760a90f3f2c779b60f9dd0"
+      },
+      {
+        "path": "AGENTS.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+        "size": 817,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+      },
+      {
+        "path": "AGENTS2.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56cca75a30673ca4b940d95ccf2e9fd6162b5bcd",
+        "size": 427,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56cca75a30673ca4b940d95ccf2e9fd6162b5bcd"
+      },
+      {
+        "path": "sidecar",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/5bfad2b3f8e483b6b173d8aaff19597e84626f15"
+      },
+      {
+        "path": "template",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c4ff5dc42ceb9875aff2808d9969cd7f1e37af6e"
+      },
+      {
+        "path": "workflow",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3884326cea32b88aa5a5434a7ab38d437ad603b3",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/3884326cea32b88aa5a5434a7ab38d437ad603b3"
+      }
+    ],
+    "manifest": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+        "unit_path": "CATALOG.md",
+        "old_blob": "edf7032e3c392ed467317541ec03b7c0a808fc94",
+        "bytes": 223770,
+        "lf_count": 2054,
+        "sha256": "41d7c998d26d0911916773430238fd5c4347fd9f61dfb392cc127900002f8e81",
+        "git_blob": "466e9571a7920763d6c831ad74a259ece2ce818b"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "unit_path": "ENTRY.md",
+        "old_blob": "f68262c0b75e7cdb3b4f7f1be716d58a23ecbc66",
+        "bytes": 98004,
+        "lf_count": 496,
+        "sha256": "8ff551c6945034f9c45cccc804ae6b1b98ce183da76c2d6a12478a82f0a49e94",
+        "git_blob": "01de37b3e9a12532e449cbe9138db6502f017035"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+        "unit_path": "README.md",
+        "old_blob": "40990ef4845dfc5701759b5f33b5cce357bfc9b4",
+        "bytes": 3463,
+        "lf_count": 44,
+        "sha256": "f4d01ae150882ffd7781c678bb55e8d9c2a6f9b4231a65a499654062fb8cba50",
+        "git_blob": "81959e05adf4ecec70f7181e5a8ac9ded4083b52"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p81/0e39ae905d8d9ae85ccf3af530a5c46745797fb8-SPL-review.md.txt",
+        "unit_path": "input/received/p81/0e39ae905d8d9ae85ccf3af530a5c46745797fb8-SPL-review.md.txt",
+        "old_blob": null,
+        "bytes": 19911,
+        "lf_count": 141,
+        "sha256": "131e842cc63b5f115bb5cc52a1276da81f282f01e26abe61fbbe181d040b89e5",
+        "git_blob": "0e39ae905d8d9ae85ccf3af530a5c46745797fb8"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p81/75f82c49e6631a16ab084631f202283ceb12099d-SPL-main.md.txt",
+        "unit_path": "input/received/p81/75f82c49e6631a16ab084631f202283ceb12099d-SPL-main.md.txt",
+        "old_blob": null,
+        "bytes": 22848,
+        "lf_count": 348,
+        "sha256": "58ccec5efb35ef2a1be5f03d179263b670ea8b76fc9d9d8100e9000e9f7b8668",
+        "git_blob": "75f82c49e6631a16ab084631f202283ceb12099d"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p81/9f0b7de75851e87fea6f8ccdbb16cde31b1f77db-SPL-actual-acceptance.md.txt",
+        "unit_path": "input/received/p81/9f0b7de75851e87fea6f8ccdbb16cde31b1f77db-SPL-actual-acceptance.md.txt",
+        "old_blob": null,
+        "bytes": 10582,
+        "lf_count": 62,
+        "sha256": "6d955dc91e7ccb3cf6bfb3565cabb6d006a48dfec3463e0da89e3d0fd102c715",
+        "git_blob": "9f0b7de75851e87fea6f8ccdbb16cde31b1f77db"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+        "unit_path": "input/research-plan.json",
+        "old_blob": "1d29973036cda90d5a04003e8c3768c6b17f8c47",
+        "bytes": 739913,
+        "lf_count": 10068,
+        "sha256": "c5c75dc55b74b3e44603fb452db35eb86fb0224de39bdb56e52fe641c7b9a8ef",
+        "git_blob": "9214f181a7a859b2ea5701f1ee00dd1ff7f17d87"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/original-initial-and-guarded-likelihood-tails-adoption.json",
+        "unit_path": "input/sources/original-initial-and-guarded-likelihood-tails-adoption.json",
+        "old_blob": null,
+        "bytes": 18237,
+        "lf_count": 352,
+        "sha256": "51384e85e3a81db66e6f79749cbdc8444c8a35faaaeeb1005c341d854b7a0f77",
+        "git_blob": "ef8ca7e9a887756f86b15d8d02c39f9c8862ccc8"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/original-initial-and-guarded-likelihood-tails.json",
+        "unit_path": "input/sources/original-initial-and-guarded-likelihood-tails.json",
+        "old_blob": null,
+        "bytes": 15456,
+        "lf_count": 214,
+        "sha256": "d704c4f1e21d4a028ae929d97a25ef6595e6aafbb38dee1280006c2cce77fb33",
+        "git_blob": "4c9c583baf31b483d35629ff27d16ff8ac77abc8"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p81-original-initial-and-guarded-likelihood-budgets.json",
+        "unit_path": "input/sources/p81-original-initial-and-guarded-likelihood-budgets.json",
+        "old_blob": null,
+        "bytes": 34122,
+        "lf_count": 627,
+        "sha256": "d0c803c05b69251160b488911f9b5b14dbf69a3791699c9ddf92a3adf48c50a6",
+        "git_blob": "58d0a0020fe1ff034102d6e18d9d4a2fc3ad99f2"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.json",
+        "unit_path": "output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.json",
+        "old_blob": null,
+        "bytes": 1182037,
+        "lf_count": 1518,
+        "sha256": "75421cf541680d87a18ed0d094da6ade35b6354a09a4056ffe2a906cb05dbc7e",
+        "git_blob": "8718ae7fbcbb3666a8757655dcb54e56ab101ef6"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.md",
+        "unit_path": "output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.md",
+        "old_blob": null,
+        "bytes": 2403,
+        "lf_count": 19,
+        "sha256": "736ddd38e2c08f7100643f51dc36f741ffb2356e60c13ddb816fdaafeb989666",
+        "git_blob": "3fd3c3b90fa705c53a4164dbe392fd674893db09"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+        "unit_path": "output/status.md",
+        "old_blob": "b24cbe273a116748ac7fdabec51c07c39ad497cd",
+        "bytes": 264659,
+        "lf_count": 1571,
+        "sha256": "78a6e780d31b32b846549fff303a18099d119d7f1eae0a4a30a05e0efe38b8cd",
+        "git_blob": "07030016235ffa6a0d8c7b1e3928b6609cdfee28"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-initial-and-guarded-likelihood-tails.md",
+        "unit_path": "work/original-initial-and-guarded-likelihood-tails.md",
+        "old_blob": null,
+        "bytes": 17135,
+        "lf_count": 239,
+        "sha256": "bf14940df25109fb586e6ebae1809d459f3412dc779c0f294cc0b0a3156202d2",
+        "git_blob": "0e51de1da77b6db051761b102c16e9e095051e46"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p81-original-initial-and-guarded-likelihood-budgets.md",
+        "unit_path": "work/p81-original-initial-and-guarded-likelihood-budgets.md",
+        "old_blob": null,
+        "bytes": 5412,
+        "lf_count": 55,
+        "sha256": "6a4c9f1d48af1c4715bfbc0fac3265834043c81a3c8030cefa7e2c0ca6ab38c5",
+        "git_blob": "45fa5a9c1b342b0015c2bc97fbd75226cff0fcee"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p81-original-initial-and-guarded-likelihood-tails.md",
+        "unit_path": "work/review-p81-original-initial-and-guarded-likelihood-tails.md",
+        "old_blob": null,
+        "bytes": 17861,
+        "lf_count": 93,
+        "sha256": "1a133601b0748530ad39e75c93df4ba612739bb97cac3e532b0f9a5613501c4a",
+        "git_blob": "aa5e4bbcee3661f555c663e12236206e2ae6439f"
+      }
+    ],
+    "scope_of_checks": "Metadata, exact bytes, and Git object identity only; theorem reading is separately recorded in frozen formation.",
+    "consistency": {
+      "assembly_chunk": "f04f4f",
+      "readonly_chunk": "2916d1",
+      "status": "PASS",
+      "files": 1997,
+      "blob_pins": 2163,
+      "dependency_paths": 2168,
+      "records": 219,
+      "links": 4881,
+      "markdown_files": 706,
+      "edges": 1080,
+      "path_references": 1362
+    },
+    "publication_race": {
+      "first_parent": "c0575259ca6d9813eee88afee08eeb01223f1638",
+      "first_unpublished_commit": "5bad2138eee0c3855f891326689c15bfcdf3aafa",
+      "first_update_result": {
+        "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-13T03:49:58Z. Please include `5D21:102C7F:93F4B:1E7A58:6ACDAA65` when reporting this issue.'}]",
+        "error_code": "UNKNOWN"
+      },
+      "immediate_ref_readback": "8561c346c96b1815655858cf61e913950c831a4e",
+      "retry_parent_own_tree_unchanged": true,
+      "retry_update_result": {
+        "success": true
+      },
+      "force": false
+    },
+    "original_problem_and_O1_O5": "OPEN"
+  },
+  "previous_batch_forum": "No separate P81 Forum post was made; no receipt is invented.",
+  "original_obligations": {
+    "O1": "OPEN",
+    "O2": "OPEN",
+    "O3": "OPEN",
+    "O4": "OPEN",
+    "O5": "OPEN"
+  }
+}

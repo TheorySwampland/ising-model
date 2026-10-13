@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P81 report](output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.md), [P81 route record](work/p81-original-initial-and-guarded-likelihood-budgets.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P80](output/continuation-p80-original-field-mesh-stability-and-fixed-zero-field-gate-escape-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P82 report](output/continuation-p82-full-space-actual-allocation-and-density-budgets-2026-10-13.md), [P82 route record](work/p82-full-space-actual-allocation-and-density-budgets.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P81](output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P82: full-space actual allocation and density budgets
+
+[AEL](work/full-space-actual-allocation-logarithmic-cost.md) pays the original full-space allocation logarithm and actual completed-density entropy. [AFC](work/full-space-fractional-allocation-and-density-cost.md) pays strict fractional allocation powers and density Lq for 1<q<3/2 with explicit scale growth. Both retain original currents/marks, physical cap and future-sensitive masks.
+
+The actual allocation square, deficit-scale balance, same-output inverse cost, whole fee and positive response remain unpaid. Exact histories, separate complete reviews, actual author acceptances, personal source scopes and P81 publication receipt appear in the [P82 formation record](output/continuation-p82-full-space-actual-allocation-and-density-budgets-2026-10-13.json). The original problem and all O1-O5 remain OPEN.
 
 ## P81: original initial and guarded likelihood budgets
 
