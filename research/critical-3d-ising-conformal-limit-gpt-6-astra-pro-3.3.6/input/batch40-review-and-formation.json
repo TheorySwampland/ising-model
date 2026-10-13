@@ -1,0 +1,249 @@
+{
+  "schema": "Ising-3.3.6-B40-review-and-formation-v1",
+  "formed_at_utc": "2026-10-13T02:29:43.729168+00:00",
+  "base_own_tree": "deab1bb00b821889c18bb4a69146b2ce45ca072b",
+  "prior_publication_commit": "bb79581dda8211fc456e6a0e07ce45c12f681a09",
+  "accepted": [
+    "HLC1–12 whole",
+    "OHT1–11 whole plus clarification"
+  ],
+  "independent_votes": {
+    "HLC": 1,
+    "OHT": 1,
+    "root": 0
+  },
+  "actual_author_receptions_complete": true,
+  "author_final_saved_closure": {
+    "HLC": "2026-10-13T02:09:30.338776+00:00",
+    "OHT": "2026-10-13T02:04:06.409668+00:00"
+  },
+  "root_current_reading": {
+    "schema": "Ising-3.3.6-B40-root-actual-readings-v1",
+    "recorded_at": {
+      "current_time": "2026-10-13 02:26:36 UTC"
+    },
+    "root_votes": 0,
+    "complete_current": [
+      "HLC main152",
+      "HLC review157",
+      "HLC actual author reception54",
+      "HLC author ledger47",
+      "HLC reviewer ledger60",
+      "OHT main142",
+      "OHT review200",
+      "OHT requests27",
+      "OHT actual author reception39",
+      "OHT author ledger46",
+      "OHT reviewer ledger53",
+      "Root reception complete",
+      "Root reading ledger complete"
+    ],
+    "completion_evidence": {
+      "hlc_review": {
+        "current_time": "2026-10-13 02:17:18 UTC"
+      },
+      "hlc_reception_ledgers": {
+        "current_time": "2026-10-13 02:17:26 UTC"
+      },
+      "oht_main": {
+        "current_time": "2026-10-13 02:17:30 UTC"
+      },
+      "oht_review": {
+        "current_time": "2026-10-13 02:17:44 UTC"
+      },
+      "oht_requests_reception": {
+        "current_time": "2026-10-13 02:18:01 UTC"
+      },
+      "oht_ledgers": {
+        "current_time": "2026-10-13 02:18:23 UTC"
+      }
+    },
+    "report": "First saved complete draft read; two forthcoming prefinal summary clarifications require actual final readback; not yet claimed here.",
+    "truncation": "One combined OHT request/reception/ledger display clipped ledgers; both full ledgers separately recovered and actually read.",
+    "metadata": "Full parse/hash plus selected operative fields only; no blanket semantic whole reading of long JSON or guard containers.",
+    "authors_final_saved_events": {
+      "HLC": "2026-10-13T02:09:30.338776+00:00",
+      "OHT": "2026-10-13T02:04:06.409668+00:00"
+    },
+    "original_target": "OPEN"
+  },
+  "root_text_history": {
+    "schema": "Ising-3.3.6-B40-text-formation-v1",
+    "at_utc": "2026-10-13T02:26:39.062006+00:00",
+    "report": {
+      "before": {
+        "bytes": 12945,
+        "LF": 106,
+        "CR": 0,
+        "sha256": "02ad0d240b3e6f87b44ce7cb0c78efa84c44956b0fac38e5a4855ca334625b12",
+        "git_blob": "27322781db47724a1b85cff028b7f37e7fbb0eef"
+      },
+      "after": {
+        "bytes": 12984,
+        "LF": 106,
+        "CR": 0,
+        "sha256": "c8bc03b59c19bf858749165afa37efd347f288b977dd7c511b1c76c3c220dfdf",
+        "git_blob": "5847c714c7f6464a8c30dadf1c9ff568c49f7502"
+      },
+      "changes": [
+        {
+          "old": "The uniform rule \\(r_e=[1-(1-\\eta)^{m_D}]/m_D\\) attains the budget",
+          "new": "For \\(m_D\\ge1\\), the uniform rule \\(r_e=[1-(1-\\eta)^{m_D}]/m_D\\) attains the budget",
+          "offset": 4351
+        },
+        {
+          "old": "the author is preserving the original freeze and preparing an explicit revised version.",
+          "new": "the author has preserved the original freeze and supplied an explicit revised version for complete rereading.",
+          "offset": 12415
+        }
+      ],
+      "exact_reverse": true,
+      "scope": "Root summary only: explicit positive m_D guard and accurate already-reported NS revision status. No frozen candidate or reviewed proof changed."
+    },
+    "navigation": [
+      {
+        "path": "README.md",
+        "before": {
+          "bytes": 80325,
+          "LF": 378,
+          "CR": 0,
+          "sha256": "eb425c6d7a9c7e22af448b0f367c578151e707996ac1c3099738e062db7f3ab1",
+          "git_blob": "42ae8b841b2cece6a382fe070d579d78072b7708"
+        },
+        "after": {
+          "bytes": 80834,
+          "LF": 382,
+          "CR": 0,
+          "sha256": "ed254afae378a53a87476883a74f846ff4d6c39ddd04d25b758e80fe9e99d300",
+          "git_blob": "304f7dc14c37d1020d1d2d6609a0d0a3dfe5f160"
+        },
+        "needle": "## Current result\n\n",
+        "insert": "The [fortieth batch](output/batch-40.md) proves the sharp unit budget for pre-exterior linear attachment minorants on one connected true hole component, and converts a hypothesized coalescence floor into nonvanishing original high-load probability and weighted mass. HLC1–12 and OHT1–11 each have one whole nonauthor review and actual writing-author reception. Actual high-load payment, full scalar positivity and the original critical conformal target remain **OPEN**.\n\n### Previous interface after B39\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "output/status.md",
+        "before": {
+          "bytes": 109342,
+          "LF": 384,
+          "CR": 0,
+          "sha256": "b3e3a624ea3405b672fadd3b0f32e41e632d88e219a6a2feaf32423e819d8eaa",
+          "git_blob": "e45cc5d2da103b76106b19f38cb368e1839f53b8"
+        },
+        "after": {
+          "bytes": 109901,
+          "LF": 386,
+          "CR": 0,
+          "sha256": "df8946a0f93409848618582ef59321de16d244800a6add21a5a17c119d22fd53",
+          "git_blob": "38d36d01dab5aea37fd3623ec0865b65343c615e"
+        },
+        "needle": "| --- | --- | --- |\n",
+        "insert": "| HLC1–12 | Sharp single-connected-hole linear-minorant budget; its entire lower certificate vanishes under the stipulated collapse assumptions; basic contraction/Cauchy template is zero. Actual coalescence is not bounded above. | [Proof and whole review](batch-40.md) |\n| OHT1–11 | Same-kernel moments transfer a hypothesized coalescence floor into nonvanishing original high-load masses/probability; conditional tightness exclusion and exact unit-cut energy cost. No actual load tightness or full-scalar bound. | [Proof and whole review](batch-40.md) |\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "output/continuation.md",
+        "before": {
+          "bytes": 108392,
+          "LF": 613,
+          "CR": 0,
+          "sha256": "102f87f461c33d797c86272db727979a8b4f8af80557434729242b8ec6e792cf",
+          "git_blob": "228cc9d61bcb6df419adc45d8d41eb1276afd2aa"
+        },
+        "after": {
+          "bytes": 109454,
+          "LF": 619,
+          "CR": 0,
+          "sha256": "b3738bbeca87d9d3d6134cb2498ad0f9d1429cf5c9050e9a29b38c33982ea2f4",
+          "git_blob": "7490b0f86b1db3e28dbe4f8238c09788b3aa296e"
+        },
+        "needle": "## Strongest accepted interface\n\n",
+        "insert": "The [fortieth batch](batch-40.md) adopts HLC1–12 and OHT1–11 after complete nonauthor review and actual author reception. The [finite source index](../input/batch40-source-index.json) binds their complete frozen packets and necessary exact sources. HLC rules out the single-connected-hole pre-exterior linear-minorant route and the crude Cauchy remainder template. OHT proves that a positive coalescence floor forces nonvanishing high-load mass under original jX, j and ordinary probability; actual tightness remains unpaid.\n\nContinue with the genuine nonlinear attachment law and original boundary-current geometry, keeping both original priors, full source and normalizers. NS has an explicitly recorded touching-domain revision pending whole review; BG is a separate unadopted current-insertion candidate with its delta R³ cost retained. Neither is a B40 premise. The [B39 publication receipt](../msg/publication-batch39.json) records its completed immutable readbacks and Forum post. The original target remains **OPEN**.\n\n### Previous interface after B39\n\n",
+        "exact_inverse": true,
+        "additional_literal": {
+          "old": "after review and actual author reception of the thirty-ninth mathematical batch.",
+          "new": "after review and actual author reception of the fortieth mathematical batch."
+        }
+      }
+    ],
+    "old_source_edits": 0
+  },
+  "concurrent_status_scope_history": {
+    "at_utc": "2026-10-13T02:27:10.085626+00:00",
+    "scope": "Neutral scope language avoids reporting concurrent NS work as a fixed pending state. No mathematical claim or frozen candidate changed.",
+    "changes": [
+      {
+        "path": "batch40-report-draft.md",
+        "old_literal": "the author has preserved the original freeze and supplied an explicit revised version for complete rereading.",
+        "new_literal": "the author has preserved the original freeze and supplied an explicit revised version. That separate review and reception process is outside this batch’s adoption.",
+        "before": {
+          "bytes": 12984,
+          "LF": 106,
+          "CR": 0,
+          "sha256": "c8bc03b59c19bf858749165afa37efd347f288b977dd7c511b1c76c3c220dfdf",
+          "git_blob": "5847c714c7f6464a8c30dadf1c9ff568c49f7502"
+        },
+        "after": {
+          "bytes": 13040,
+          "LF": 106,
+          "CR": 0,
+          "sha256": "fc4db46287735866128f58baa1fe43af5ba42534640245c65f29186b2e030205",
+          "git_blob": "78b357f20b3ea90f5b054adbabfd5ade96f54da9"
+        },
+        "exact_reverse": true
+      },
+      {
+        "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/continuation.md",
+        "old_literal": "NS has an explicitly recorded touching-domain revision pending whole review;",
+        "new_literal": "NS has an explicitly recorded touching-domain revision outside this batch’s adoption;",
+        "before": {
+          "bytes": 109454,
+          "LF": 619,
+          "CR": 0,
+          "sha256": "b3738bbeca87d9d3d6134cb2498ad0f9d1429cf5c9050e9a29b38c33982ea2f4",
+          "git_blob": "7490b0f86b1db3e28dbe4f8238c09788b3aa296e"
+        },
+        "after": {
+          "bytes": 109465,
+          "LF": 619,
+          "CR": 0,
+          "sha256": "5514dfef29e05cf4ac6ee9297e6bdd6718209082789125c43eadc5762869454b",
+          "git_blob": "9add3d3ec4fdf90e89fe9ef1d154b2504b9b1d53"
+        },
+        "exact_reverse": true
+      }
+    ]
+  },
+  "custody": {
+    "identity_occurrences": 118,
+    "necessary_paths": 51,
+    "copies": 8,
+    "pairs": 5,
+    "literal_histories": 5,
+    "differences": 0
+  },
+  "source_index": {
+    "bytes": 33710,
+    "LF": 833,
+    "CR": 0,
+    "sha256": "7dcd6e54ab4603f558c32282685f0a5e5c8fb51acdfcf8816face8f2d0188632",
+    "git_blob": "5c2bbfd107c001745a7147338327d50145dac97b"
+  },
+  "formation_page": {
+    "bytes": 36766,
+    "LF": 60,
+    "CR": 0,
+    "sha256": "89c905ab0d8e664f2c050683e302c775a625e9c262a4d52a4c8d71cf23a02418",
+    "git_blob": "5ae12150ac4afee7afcd828bb967bb79ce7e807f"
+  },
+  "new_architecture": "Finite index to exact direct current files and previously verified immutable archive bodies; old archives and unselected trees retained, no recursive guard recopy.",
+  "excluded": [
+    "OHT12–20/DSS unadopted history",
+    "NS and mixed-sixth-moment research",
+    "BG current-insertion candidate"
+  ],
+  "original_target": "OPEN",
+  "mathematical_programs": 0,
+  "received_helper_execution": 0,
+  "AGENTS2_contents_read": false
+}

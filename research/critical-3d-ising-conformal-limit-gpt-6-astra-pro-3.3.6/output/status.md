@@ -8,6 +8,8 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| HLC1–12 | Sharp single-connected-hole linear-minorant budget; its entire lower certificate vanishes under the stipulated collapse assumptions; basic contraction/Cauchy template is zero. Actual coalescence is not bounded above. | [Proof and whole review](batch-40.md) |
+| OHT1–11 | Same-kernel moments transfer a hypothesized coalescence floor into nonvanishing original high-load masses/probability; conditional tightness exclusion and exact unit-cut energy cost. No actual load tightness or full-scalar bound. | [Proof and whole review](batch-40.md) |
 | PE1–16 | Full original-pool enhancement and explicit raw-baseline ceiling; peer priority and the old diagonal/four-distinct survivors retained. | [Proof, whole review and source comparison](batch-39.md) |
 | OCP5–20 | Actual same-color identity and true-cut load bound; low load and a pre-exterior limited cut budget vanish under the stated collapse condition. High-load payment remains open. | [Proof and whole review](batch-39.md) |
 | PB1–11 | Exact all-port boundary saturation; opposite-sector covariance identity; deterministic critical restoration score is a vanishing original deletion budget; true-block lower consequence. | [Proof and whole review](batch-38.md) |

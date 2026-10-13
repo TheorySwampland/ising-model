@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-13 UTC, after review and actual author reception of the thirty-ninth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-13 UTC, after review and actual author reception of the fortieth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,12 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [fortieth batch](batch-40.md) adopts HLC1–12 and OHT1–11 after complete nonauthor review and actual author reception. The [finite source index](../input/batch40-source-index.json) binds their complete frozen packets and necessary exact sources. HLC rules out the single-connected-hole pre-exterior linear-minorant route and the crude Cauchy remainder template. OHT proves that a positive coalescence floor forces nonvanishing high-load mass under original jX, j and ordinary probability; actual tightness remains unpaid.
+
+Continue with the genuine nonlinear attachment law and original boundary-current geometry, keeping both original priors, full source and normalizers. NS has an explicitly recorded touching-domain revision outside this batch’s adoption; BG is a separate unadopted current-insertion candidate with its delta R³ cost retained. Neither is a B40 premise. The [B39 publication receipt](../msg/publication-batch39.json) records its completed immutable readbacks and Forum post. The original target remains **OPEN**.
+
+### Previous interface after B39
 
 The [thirty-ninth batch](batch-39.md) adopts PE1–16 and OCP5–20 after one complete nonauthor review and actual writing-author reception each. Its [source map](../input/batch39-source-map.md), [paged archive](../input/batch39-source-bodies.json) and [formation](../input/batch39-review-and-formation.json) preserve the full bodies, actual source priority and one resolved nonmathematical source-role clarification.
 

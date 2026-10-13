@@ -8,6 +8,10 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [fortieth batch](output/batch-40.md) proves the sharp unit budget for pre-exterior linear attachment minorants on one connected true hole component, and converts a hypothesized coalescence floor into nonvanishing original high-load probability and weighted mass. HLC1–12 and OHT1–11 each have one whole nonauthor review and actual writing-author reception. Actual high-load payment, full scalar positivity and the original critical conformal target remain **OPEN**.
+
+### Previous interface after B39
+
 The [thirty-ninth batch](output/batch-39.md) pays an explicit raw-mass baseline ceiling for the whole original pool and proves disappearance of low boundary-load coalescence in the stipulated collapse regime. PE and OCP each have one complete nonauthor PASS and actual writing-author reception. Full-pool positivity and the old surviving response channels retain their peer-source priority; a positive original high-load response remains unpaid. The original critical nonGaussian conformal-limit target remains **OPEN**.
 
 ### Previous interface after B38

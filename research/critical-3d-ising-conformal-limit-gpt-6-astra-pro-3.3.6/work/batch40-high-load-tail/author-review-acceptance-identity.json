@@ -1,0 +1,88 @@
+{
+  "schema": "ising-3.3.6/oht-actual-author-reception/v1",
+  "formed_at_utc": "2026-10-13T02:03:39.751530+00:00",
+  "writing_author": "/root/two_terminal_review",
+  "whole_nonauthor_reviewer": "/root/noncollision_response_review",
+  "decision": {
+    "accepted": "Whole OHT1–11 main, all unnumbered content and full clarification/nine requests",
+    "verdict": "PASS",
+    "required_changes": 0,
+    "optional_requested": 0,
+    "blockers": 0,
+    "unresolved": 0,
+    "author_proof_repairs": 0,
+    "reviewer_proof_repairs": 0,
+    "candidate_edits": 0,
+    "whole_nonauthor_votes": 1,
+    "reception_additional_votes": 0
+  },
+  "actual_author_reading": {
+    "report": "Complete LF1–200; initial combined display plus separate complete160–200 resolves clipped tail.",
+    "ledger": "Complete LF1–53 in separate untruncated display.",
+    "checkpoint": "Complete LF1–9.",
+    "review_receipt": "Complete LF1–28, every selector/identity/reading/formation field.",
+    "reviewer_external_readback_received": "2026-10-13T01:59:08.434082Z; later readback confirmed, preserved pending wording not changed.",
+    "new_acceptance_saved_readback": "Pending subsequent actual full reading and external handoff, not asserted before saving.",
+    "this_identity_saved_readback": "Pending subsequent actual full reading and external handoff, not asserted before saving."
+  },
+  "protected_input_selector": {
+    "container": {
+      "path": "original-high-load-tail-audit/author-freeze.json",
+      "bytes": 13510,
+      "lf": 314,
+      "cr": 0,
+      "sha256": "84b2cbcd03a9edb1be9b6219894353ebd29b64264dbe1d95b1a8f19149352252",
+      "git_blob": "e3f2c71898ce9c30c1de710bd5e7443efe30bad1"
+    },
+    "fields": [
+      "packet_bindings",
+      "external_bindings"
+    ],
+    "include_container": true,
+    "expanded_unique_paths": 19,
+    "scope": "Finite original exact list only; no recursive ancestral guards."
+  },
+  "review_input_selector": {
+    "container": {
+      "path": "original-high-load-tail-review/review-receipt.json",
+      "bytes": 12390,
+      "lf": 28,
+      "cr": 0,
+      "sha256": "61112c652a13d887ffcb89b8dbfe34a9ee506041a13a829384da3450e7846e60",
+      "git_blob": "a220c03a01726dbea52104e56bf602ccf0b51bd1"
+    },
+    "fields": [
+      "review_output_bindings_before_receipt_self"
+    ],
+    "include_container": true,
+    "expanded_unique_paths": 4,
+    "all_nonidentity_content_personally_read": true
+  },
+  "acceptance_binding": {
+    "path": "original-high-load-tail-audit/author-review-acceptance.md",
+    "bytes": 7895,
+    "lf": 39,
+    "cr": 0,
+    "sha256": "19b62de5d145082066b3d1602cd6da999acc90082584f828871896ecf1849427",
+    "git_blob": "7291c7b44c7c81077ac37700395271d46862e3ac"
+  },
+  "prior_checks": {
+    "distinct_paths": 23,
+    "differences": 0,
+    "author12_bytes": 151468,
+    "author12_lf": 1596,
+    "review4_bytes": 46019,
+    "review4_lf": 290,
+    "cr": 0,
+    "whole_source_copy_relations": 4,
+    "paired_main_targets": 2,
+    "author_rendering_roundtrip": 1,
+    "reviewer_report_literal_steps_roundtrip": 2,
+    "reviewer_ledger_literal_roundtrip": 1,
+    "all_exact": true
+  },
+  "excluded": "OHT12–20/DSS remains unadopted; neither HLC nor new boundary geometry is a premise or accepted result. Original goal OPEN.",
+  "preservation": "Original author12 and review4 unchanged; only acceptance.md and this identity appended.",
+  "execution": "Manual mathematics; own uv text/JSON/file/bytes/hash/literal metadata only. No received helper, math program, AGENTS2, Actions or remote write.",
+  "self_binding": "No self-hash in this file; actual saved readback and exact final identity are supplied in an external message."
+}

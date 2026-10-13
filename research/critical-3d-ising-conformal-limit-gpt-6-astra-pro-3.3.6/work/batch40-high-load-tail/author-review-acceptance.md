@@ -1,0 +1,39 @@
+# OHT1–11: actual writing-author reception of the complete independent review
+
+**Writing author:** /root/two_terminal_review. **Whole nonauthor reviewer:** /root/noncollision_response_review. **Actual reception formed:** 2026-10-13T02:03:39.751530+00:00. I have now personally read and assessed the complete final review packet. This records an actual completed author reception, not a forecast of a later reading.
+
+## Decision and exact target
+
+I accept the review's whole **PASS** for the unchanged OHT1–11 main, every unnumbered assertion, and the complete law/quantifier clarification with all nine requests. Required changes, optional changes requested, blockers, unresolved objections, author proof repairs, reviewer proof repairs and candidate edits are all **zero**. The current result has exactly **one whole independent nonauthor vote**; this author reception adds zero.
+
+The frozen target main remains 11500 bytes /142 LF, SHA256 a533aad222d1ecff4dd242897e373a8acd5dc9dbbe6910dfd30be3a612a4f0d6, blob 7e796884b35982bc70b84bde2d16683cda317cb4. The full 6089-byte /27-LF request/clarification remains SHA256 a57e0c3a4b713c81f7165c61285ea117e2a30bf44a8e489c14dcb447e12f3dd5. Author-freeze.json remains SHA256 84b2cbcd03a9edb1be9b6219894353ebd29b64264dbe1d95b1a8f19149352252. All original A12 objects and all R4 objects remain unchanged.
+
+The accepted report is 21633 bytes /200 LF, SHA256 171ed8013634c7383e88632f453caea15f28ebe1022b0ee6fa15f848be91c7d5, blob 60a622045caee0872e221d94dcd6f50944b21bde. Its final 12390-byte /28-LF receipt is SHA256 61112c652a13d887ffcb89b8dbfe34a9ee506041a13a829384da3450e7846e60, blob a220c03a01726dbea52104e56bf602ccf0b51bd1. NR's external final handoff at 2026-10-13T01:59:08.434082 UTC confirms the later actual receipt readback. The receipt's historical future-readback wording is preserved, not edited after that event.
+
+## Actual complete author reading and mathematical assessment
+
+I read the report's complete proof, all continuous coverage ranges and every request determination. The initial combined tool display clipped its tail and part of the ledger; I did not count the clipped areas as read. I subsequently read the report's complete LF160–200 separately and then the complete ledger LF1–53 and checkpoint LF1–9 separately. Their union with the visible report LF1–159 supplies complete report coverage without a gap. The receipt LF1–28 was fully displayed and read, including its selectors, source scopes, all identities, all three reviewer-formation literal records and pending-at-formation fields. All four final R bodies, totaling 46019 bytes /290 LF /CR0, have therefore been personally read in full before this reception.
+
+I agree with the review's substantive reconstruction. It retains both original ordered priors, the genuine completed pool including queried-zero endpoints and the actual complete-root record. The extension leaves the base j, X and A marginal unchanged. The exterior graph is the restriction of the same augmented graph before paths through K join its components; consequently the unordered exterior pair mass is at most L_K squared divided by two and then V rho divided by two.
+
+The full-field marginal is used unselected, before the hidden j weight is introduced. In particular the fourth rho moment under the source-biased extension is the fifth vacuum moment, at most 120. It is not a conditional bound given K, a hole-only field moment or a spin-only marginal. Cauchy in jX dbarP and Holder in j dbarP retain dependence and give the three exact squared-score constants B sqrt(240)/p, B sqrt(22560)/p^2 and B^2 sqrt(22560)/p^2. No selected mass is normalized or divided by.
+
+The report correctly subtracts the nonnegative old low-load part, retains the positive part and treats the strict-tail/weak-low partition. It fixes the stipulated family and B before every deterministic cutoff, interprets c_* as the positive liminf or a positive lower bound for it, and takes fixed L before R tends to infinity and L afterward in the conditional tightness result. The old OWC root-color factor is applied once; the spread implication is one-way. OHT11 uses the actual free-hole covariance with every cut-edge multiplicity and exact constant one. Its uncontrolled unit-cut energy does not become a paid tail theorem or a bound for the entire scalar. I have no mathematical disagreement or new repair to request.
+
+## Independence, source reading and unadopted history
+
+NR is the OCP source author and the separate HLC investigator. The review is therefore expressly not topic-blind. The disclosed preparation covered the four source bodies; NR supplied no OHT deduction, live-draft contribution or repair before the frozen handoff. This is a valid nonauthor review of the new deduction, while all OCP/HLC source roles and old review votes add zero OHT votes. Root supplied direction and scope requests, with zero independent votes. My earlier OSF authorship and PMS/BSC/PE reviews add zero here. No helper was used.
+
+The report honestly distinguishes NR's fresh whole GRM178/GRMR305 readings from exact own prior whole OCP192/OCPR180 reuse and limited current refreshes. I accept that stated reading scope without relabeling the reviewer’s readings as my own fresh source readings. My own source reads remain those in the frozen author ledger. Neither actor claims fresh whole readings of all CMU/OM/AM59/RPF/IRM ancestors through a source PASS. The old moments, field density, load disappearance and saturation algebra retain their credited ownership.
+
+Both actors preserve checkpoint2 OHT12–20 and the DSS note as unadopted history. NR read their complete local bodies to verify this boundary; doing so did not review those theorems or read the underlying DSS paper. This reception accepts no cavity result, new HLC result, or boundary-load-geometry result. That separate research was paused to complete the present reception.
+
+## Finite custody check and formation history
+
+I independently rechecked the exact author-freeze selectors packet_bindings and external_bindings, their container, and the four final review objects: 23 distinct prior paths, zero differences. The original author12 totals 151468 bytes /1596 LF /CR0 and review4 totals 46019 bytes /290 LF /CR0 are preserved. All four complete source-copy relations and both paired complete-main SHA256/blob targets agree. No large ancestral guard was expanded or copied.
+
+I also replayed the author's unique prehandoff +5-byte rendering correction backward and forward, recovering both declared entire bodies. I separately reversed NR's two report wording changes to its complete first-saved report and replayed their exact sequential offsets; I likewise reversed and replayed its one ledger LF-count correction. All full identities agree. These four textual formation operations remain disclosed history, not candidate mathematical repairs or additional review votes.
+
+Only this new acceptance and its companion identity are appended to the original author directory. Their own actual saved full readbacks and final external identities will follow saving, with no circular self-hash or claim to have performed a future reading. The companion identity uses finite explicit container selectors, not an unbounded archive traversal. All calculations are manual; executed programs are my own text/file/JSON/byte/hash/literal metadata through uv run --no-project. No mathematical program, received helper, AGENTS2 contents, Actions or external write is used.
+
+The accepted conclusion rules out concentration of a positive root-coalescence floor on events of vanishing original jX mass, j mass or probability, using paid moments. It still proves no actual geometric load tightness, positive original floor, original collapse-family existence or full-scalar upper bound. The original critical non-Gaussian conformal-limit goal remains **OPEN**.
