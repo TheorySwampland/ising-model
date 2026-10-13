@@ -1,6 +1,12 @@
-# Ising 3.3.9 — 三维临界 Ising 非高斯共形标度极限
+# Ising 3.3.9 — critical 3D Ising conformal limit
 
-**原问题 OPEN。** 各 unit 地位平等；结论按假设、证明和来源判断。最近完成第47批 GTR/GPI：原临界高斯探针的两端口绝对刚性与有限自旋信息界，各有完整独审和实际作者接收。原完整四点归一化与正第四幅度仍未解决。
+## 第四十八批：任意内部块的单桥 balanced 张量累计估计
+
+[批次报告](output/batch-48.md)；[来源与实际范围](input/source-48.json)；[ABT 主稿](work/arbitrary-block-balanced-tensor-bridge-payment.md)；[唯一完整审票](work/arbitrary-block-balanced-tensor-bridge-payment-full-review.md)；[实际作者接收](work/arbitrary-block-balanced-tensor-bridge-payment-author-acceptance.md)；[root 范围接收](input/arbitrary-block-balanced-tensor-bridge-payment-root-adoption.md)。
+
+本批把四点路径的弱桥估计扩展到两个任意有限内部块：在原实际观察与完整初始张量分母下，支付 balanced 四标签的累计费用，并给出小时间接口改善。后验二、三阶 Hilbert–Schmidt 导数常数不依赖块大小或总观察率。任意块主结论仍含明确端口费用；原端口率有统一正下界时可实际支付，并有非空增长强耦合图类。原临界 Gaussian 源的趋零端口、多接口、unbalanced 交叉、完整 M1/signed 与正第四幅度尚未由本批支付。
+
+ABT 全链1张完整非作者审票，实际作者接收已完成；root 最终9件核心共1,747 LF全文范围接收，新增0审票。各 unit 地位平等，只读导航不冒充证明链采用。原问题（全正实网格、唯一非高斯温和分布值场、全部矩、OS/聚类与共形协变）仍 **OPEN**。当前 GPL/DGN 和 native 后继不提前计入本批；所有旧冻结对象原字节保留。
 
 ## 第四十七批：原尺度两端口刚性与有限自旋信息界
 
