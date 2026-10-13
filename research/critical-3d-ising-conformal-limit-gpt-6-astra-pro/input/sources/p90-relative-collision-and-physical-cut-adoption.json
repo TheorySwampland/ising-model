@@ -1,0 +1,727 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P90",
+  "scope": "RCT1-27 complete exact printed scope: original collision-conditioned full colored integer record, true D and V/exterior normalizers, source-row-dominated signed perturbations. Same-event unconditioned error <=10epsilon delta and native relative error <=15epsilon; full Gaussian and fixed macroscopic core all-real h_R chi_floorR ->0. No homogeneous infinite-lattice conditional comparison, positive collision amplitude, unbounded-cost or signed-remainder payment. ICQ1-13: every original fixed sourced-plus-vacuum generating pair has infinite full-root cut-size and free-hole cut-variance moments at q>=3/2, and all positive physical cavity-partition moments. Same under any finite-valued nonnegative initial-mark-only weight of finite positive mean. No current-dependent selector statement or actual nonlinear-error divergence; B41 comparison remains conditional and independent of ICQ1-12.",
+  "internal_inputs": [
+    {
+      "path": "work/relative-collision-thermal-transport.md",
+      "bytes": 23057,
+      "lf_count": 259,
+      "cr_count": 0,
+      "sha256": "01744681a60ed022a188c33b522e6933706e7156060254a1122a2ca7e67e5104",
+      "git_blob": "e224ef8885564b2db79a9b1cf1509c7d49eec6eb"
+    },
+    {
+      "path": "work/review-p90-relative-collision-thermal-transport.md",
+      "bytes": 24647,
+      "lf_count": 103,
+      "cr_count": 0,
+      "sha256": "56817cd5d49bbbf64d37df0a4e87bb7cdec2ef9a05373f7b28e03eb77179fd42",
+      "git_blob": "e3b60316fd4fc18b52f1a4fa9fdad607a481afda"
+    },
+    {
+      "path": "input/received/p90/rct-author-acceptance.json",
+      "bytes": 6460,
+      "lf_count": 68,
+      "cr_count": 0,
+      "sha256": "be8d13119be8e65a00cefb1b80d7f7edd898a41bda04ef5bd04fab716b78c423",
+      "git_blob": "077a02627a4f566c894e7fa3bcbd9c5137feb9fc"
+    },
+    {
+      "path": "work/original-root-cut-variance-and-cavity-normalizer.md",
+      "bytes": 13323,
+      "lf_count": 134,
+      "cr_count": 0,
+      "sha256": "cad07f1fda911327b8a4e045aa5de5e5d613b5ab34fb6585bbbf3ddae7eb997f",
+      "git_blob": "700e54a8037d8c3b5de1ce3609adc52865f34d2f"
+    },
+    {
+      "path": "work/review-p90-original-root-cut-variance-and-cavity-normalizer.md",
+      "bytes": 16335,
+      "lf_count": 83,
+      "cr_count": 0,
+      "sha256": "de76ded73b277e7d3c14612f4ea0b43bdec9effae2fc9b491a42ac0a592a4bae",
+      "git_blob": "14855a33198f74b918852e6b78821d7bdd0d48f4"
+    },
+    {
+      "path": "input/received/p90/icq-author-acceptance-and-erratum.json",
+      "bytes": 3121,
+      "lf_count": 62,
+      "cr_count": 0,
+      "sha256": "8c68072077c0d25afabbcf41f3aff7adc7fd1487fdd6a12ce1a8ca746e265656",
+      "git_blob": "8e61007058af457e04b402dc985789fab9ed1aac"
+    },
+    {
+      "path": "input/received/p90/icq-bibliographic-ledger-v2.json",
+      "bytes": 14235,
+      "lf_count": 234,
+      "cr_count": 0,
+      "sha256": "c95cae7dce7ee6f433b52d28d026c50753328a650400cbf9199a0641314e4a6c",
+      "git_blob": "fcf950427e9b37f09ae6763e4c54d8fbd33744a7"
+    },
+    {
+      "path": "input/received/p90/icq-reviewer-closure.json",
+      "bytes": 4021,
+      "lf_count": 49,
+      "cr_count": 0,
+      "sha256": "defc4c5cc7a34b570983a4e1c8bb6dbaabeaf247dbb92fc5468a3ffe8da513a0",
+      "git_blob": "c0ba838e9c9644b5c4fb930f90c1d9ce3ea3d5e1"
+    },
+    {
+      "path": "work/p90-relative-collision-and-physical-cut-cost.md",
+      "bytes": 6800,
+      "lf_count": 46,
+      "cr_count": 0,
+      "sha256": "a55961446208687ca4a832cc946ba5bd8e5eb8d5e109700a9fa51a7849bbfc56",
+      "git_blob": "177ffbd448165163449cf374793434b747e8d72b"
+    },
+    {
+      "path": "input/received/p90/rct-history.json",
+      "bytes": 270941,
+      "lf_count": 359,
+      "cr_count": 0,
+      "sha256": "f2690d693b9bf5b35c7de6990411e92cb81bdcc2dfc85475fcd47a437e10ef69",
+      "git_blob": "10fee23fe147266e3fc0d9595ced406d9ffb54e0"
+    },
+    {
+      "path": "input/received/p90/icq-history.json",
+      "bytes": 220136,
+      "lf_count": 500,
+      "cr_count": 0,
+      "sha256": "47674dff61279c171622f875b22193e7704c3689d01ab667b193ec20f196722c",
+      "git_blob": "a70de21b1e6c19a0ce95844a1cbe9fddcf9d6c08"
+    },
+    {
+      "path": "input/received/p90/rct-source-custody.json",
+      "bytes": 262082,
+      "lf_count": 333,
+      "cr_count": 0,
+      "sha256": "d125e035989642dc94124fb4b7b335395a47ebebc1c3584a4218be5f0ad19ff6",
+      "git_blob": "299a6ecb8cd26d1efcc2391eb25676ccb788fc5f"
+    },
+    {
+      "path": "input/received/p90/icq-source-custody.json",
+      "bytes": 76788,
+      "lf_count": 62,
+      "cr_count": 0,
+      "sha256": "a6bc88cdca986e950f3b0946d36b3f8a981e167c811ca6f6aa269263f826689b",
+      "git_blob": "ea0f7353000f46229daa03293167b27c9e8b906e"
+    },
+    {
+      "path": "input/received/p90/previous-publication-history.json",
+      "bytes": 17735,
+      "lf_count": 25,
+      "cr_count": 0,
+      "sha256": "e02d8cf4bdb2eed03d25a631a9c68fc5c309c4081ffc30dcd8f573fe9880cbe2",
+      "git_blob": "0e78742049e2124c091d065181ec7d5d90a54124"
+    },
+    {
+      "path": "output/continuation-p90-relative-collision-and-physical-cut-2026-10-13.md",
+      "bytes": 1758,
+      "lf_count": 11,
+      "cr_count": 0,
+      "sha256": "3345290694b7ba437f0952168eb9888ed06f15ac32cb15e783a8011affaa4458",
+      "git_blob": "556e38489cdd3ec8bc073248b4c8ecdc0656a90d"
+    }
+  ],
+  "actual_root_adoptions": {
+    "RCT": {
+      "actor": "/root",
+      "candidate": "RCT-v1",
+      "actual_adoption_UTC": "2026-10-13T08:18:21.532099+00:00",
+      "decision": "ADOPT complete exact printed RCT1-27 scope after full candidate, full independent review, actual author reception and own operative source reading.",
+      "root_contribution": "Task/navigation and reception only; no new mathematical proof, parameter or repair supplied.",
+      "votes": {
+        "c_complete_RCT_independent": 1,
+        "root_extra": 0,
+        "author_extra": 0,
+        "ancestor_extra": 0
+      },
+      "core_objects": [
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/relative-collision-thermal-v1.md",
+          "bytes": 23057,
+          "LF": 259,
+          "sha256": "01744681a60ed022a188c33b522e6933706e7156060254a1122a2ca7e67e5104",
+          "git_blob": "e224ef8885564b2db79a9b1cf1509c7d49eec6eb"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/personal-source-ledger.json",
+          "bytes": 16952,
+          "LF": 286,
+          "sha256": "6ddb067a8a5e0ca7cd8417665ac2356768e795dc1120da25297ecf2fd1a9d359",
+          "git_blob": "01f627e0b2fa4a5a623a5e962ebf0598c7ca3563"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/source-body-verification.json",
+          "bytes": 41663,
+          "LF": 769,
+          "sha256": "3540ef8dd95a97e48c511daac7c85de2f3d355ea68082d61c35625f41dc103ef",
+          "git_blob": "977952983db857593d33f9fc581642e4dfb8b7cd"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/author-freeze.json",
+          "bytes": 3848,
+          "LF": 59,
+          "sha256": "be736ecb150271ccf73623f51ec51943879ea3b92e6bb60a2eb40d3338de3ffe",
+          "git_blob": "6263a58348e037720f95ad09820c4b65c8b77f2c"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/post-freeze-self-read-receipt.json",
+          "bytes": 3399,
+          "LF": 57,
+          "sha256": "07f8cfcf5eb0e10fc09e780ca780a7173ed7138d70e0732c756b20c874cfdd46",
+          "git_blob": "6e6e5da1e7450360dec6787cad22e2bbe441cf5f"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/rct-review-c0749/independent-review.md",
+          "bytes": 24647,
+          "LF": 103,
+          "sha256": "56817cd5d49bbbf64d37df0a4e87bb7cdec2ef9a05373f7b28e03eb77179fd42",
+          "git_blob": "e3b60316fd4fc18b52f1a4fa9fdad607a481afda"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/rct-review-c0749/personal-source-ledger.json",
+          "bytes": 29139,
+          "LF": 494,
+          "sha256": "caf34e95217ee628b266738e87721b71423f95ead5f4c97b6208c7141b874516",
+          "git_blob": "d03fcfa0d7fa9db8f8d59a302131f987467e359d"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/rct-review-c0749/source-body-verification.json",
+          "bytes": 25475,
+          "LF": 443,
+          "sha256": "0949d616e26295903ecb1cbc4e43117dee8c7bbe5401cc7f3d1dd2266fe6d7b5",
+          "git_blob": "a667b4fa2bd64c9ff129c78d1bf075a299ffc0e0"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/rct-review-c0749/review-freeze.json",
+          "bytes": 4305,
+          "LF": 94,
+          "sha256": "06b2c320ebf57aaa46c216d42108b7ffa1fb689ed7b8e92c4a9816bbe849efd0",
+          "git_blob": "2455abc5bb8ad3ddc894a7fb6638617e51314fbb"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/rct-review-c0749/post-freeze-self-read-receipt.json",
+          "bytes": 2481,
+          "LF": 69,
+          "sha256": "a2229d3f78a4d7d90e496b67ac8831f649fc167cd3c5a124bf621d8b2856fb10",
+          "git_blob": "2ad3bcf0d9519c4abb41d0b1a7323de4a99805b8"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/author-acceptance/author-acceptance.json",
+          "bytes": 6460,
+          "LF": 68,
+          "sha256": "be8d13119be8e65a00cefb1b80d7f7edd898a41bda04ef5bd04fab716b78c423",
+          "git_blob": "077a02627a4f566c894e7fa3bcbd9c5137feb9fc"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/author-acceptance/source-and-preservation-verification.json",
+          "bytes": 38409,
+          "LF": 16,
+          "sha256": "b0b9837567c3c9232717e2a9d844adf8f8206654d58d24b54a94313ac73a143e",
+          "git_blob": "52a5525b4f1f46fa1e88f0b4944aacbb466a3426"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/author-acceptance/acceptance-freeze.json",
+          "bytes": 2197,
+          "LF": 38,
+          "sha256": "def5583437c8f45a8c907b543c3070565d3443776c6ff5b44935e872f9ead36f",
+          "git_blob": "7db86cc5c483f8dea78e4097f2662865ce1fd19e"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/thermal-fourth-response-bridge/author-acceptance/post-freeze-self-read-receipt.json",
+          "bytes": 2055,
+          "LF": 44,
+          "sha256": "cb48433661f46c26ca9f43aeaf107ad2aa6c2f8e3862ad1641865107522e61e2",
+          "git_blob": "c6367d3640485dda5997f816182a42664b865351"
+        }
+      ],
+      "root_whole_core_files": 14,
+      "root_whole_core_LF": 2799,
+      "root_reading_receipts": [
+        "p90-rct-root/root-author-reading.json",
+        "p90-rct-root/root-review-reception.json",
+        "p90-rct-root/root-source-reading.json"
+      ],
+      "actual_author_acceptance": "2026-10-13T08:14:48.753026+00:00",
+      "root_whole_acceptance_reading": {
+        "files": 4,
+        "LF": 166,
+        "evidence": [
+          "c68c99 all acceptance68/freeeze38/post44 and verification1-8",
+          "123707 verification9",
+          "9c69b3 verification10-16"
+        ]
+      },
+      "root_operative_sources": {
+        "fresh_whole_bodies": 10,
+        "LF": 1811,
+        "math_main_review_bodies": 7,
+        "math_LF": 1649,
+        "additional_LQ_embedded_raw_carrier": "Metadata plus byte mapping only, no raw full semantic read",
+        "earlier_PC_CT": "Own P89 complete operative main/review reads and exact API identity reused, not new reading or vote"
+      },
+      "math_repairs": 0,
+      "new_assumptions": 0,
+      "unresolved_objections": 0,
+      "scope": "Complete original collision-conditioned colored integer record under printed source-dominated perturbations; actual delta rare-mass error and relative native intersection comparison. Full Gaussian and fixed macroscopic core all-real window h_R chi_floorR ->0; fixed summable source/edge perturbation limit order.",
+      "excluded": "No homogeneous whole-lattice collision comparison, positive collision mass, relative arbitrarily smaller selected-event bound, unbounded cost transfer, model-dependent response reset, signed-remainder estimate or O1-O5/PS16 closure.",
+      "preservation": "All14 formally handed-off cores unchanged; no recursive guards, live drafts, forbidden originals or mathematical programs.",
+      "original_obligations": {
+        "O1": "OPEN",
+        "O2": "OPEN",
+        "O3": "OPEN",
+        "O4": "OPEN",
+        "O5": "OPEN"
+      }
+    },
+    "ICQ": {
+      "actor": "/root",
+      "candidate": "ICQ-v1 with separately preserved R1 bibliography erratum",
+      "actual_adoption_UTC": "2026-10-13T08:29:38.337173+00:00",
+      "decision": "ADOPT complete exact ICQ1-13 printed scope after complete independent review, actual author response, actual reviewer closure and own operative source reception.",
+      "ICQ_R1": "CLOSED after actual author correction and independent reviewer reception",
+      "votes": {
+        "plane_complete_independent_ICQ": 1,
+        "continuation_extra": 0,
+        "root_extra": 0,
+        "author_extra": 0,
+        "ancestor_extra": 0
+      },
+      "core_objects": [
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/original-root-cut-variance-and-cavity-normalizer.md",
+          "bytes": 13323,
+          "LF": 134,
+          "sha256": "cad07f1fda911327b8a4e045aa5de5e5d613b5ab34fb6585bbbf3ddae7eb997f",
+          "git_blob": "700e54a8037d8c3b5de1ce3609adc52865f34d2f"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/personal-source-ledger.json",
+          "bytes": 14241,
+          "LF": 234,
+          "sha256": "f4360359d0133a14d73a520685438543cb7be5f0020f0f801acfa0df0888209b",
+          "git_blob": "7425bd53676efe337d98220589f2482c3b95d034"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/source-body-verification.json",
+          "bytes": 9309,
+          "LF": 216,
+          "sha256": "772ad57f699b240b7890b218d96e27c3aed684beebbd658a605f837ab046415d",
+          "git_blob": "74c02430efb2f7e47e4fbf64ef91040226093ac6"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-freeze.json",
+          "bytes": 5381,
+          "LF": 104,
+          "sha256": "691943d6d63d489434d50d2f470fe86890d4b7bfca2728ef850d6eeef8fde8db",
+          "git_blob": "433aaa78a91571dbf9414318fc9f42e5cd671368"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/post-freeze-self-read-receipt.json",
+          "bytes": 2751,
+          "LF": 63,
+          "sha256": "8e6edb080736489dbf244a5466c3c6be99c794c02a0596c6d2dd4b0f567d01e9",
+          "git_blob": "11c4cb142889f12c4e332c800086370581443b86"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/independent-review.md",
+          "bytes": 16335,
+          "LF": 83,
+          "sha256": "de76ded73b277e7d3c14612f4ea0b43bdec9effae2fc9b491a42ac0a592a4bae",
+          "git_blob": "14855a33198f74b918852e6b78821d7bdd0d48f4"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/personal-source-ledger.json",
+          "bytes": 13624,
+          "LF": 406,
+          "sha256": "7f53ab67ee07ded3445772436f9b3d72bdde030aa2a75d8dc6d52437f3913882",
+          "git_blob": "9eb1fc82f29d38ad801daf761256899b48844cad"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/source-body-verification.json",
+          "bytes": 24743,
+          "LF": 548,
+          "sha256": "77b09c689f8ed87e7ca2813fb51c8af309d55e3f93fcca13c51afa1d2eca095f",
+          "git_blob": "be829fe0d8cb2366d1249e5d8cbd2ccb3a0482f5"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/review-freeze.json",
+          "bytes": 3350,
+          "LF": 68,
+          "sha256": "652810f969588ea10795552bc36d2f29b05b7b4a329e5c075113cd91d8f66687",
+          "git_blob": "d92ac4a206a1948bfad34eb4b2841facf406f0f8"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/post-freeze-self-read-receipt.json",
+          "bytes": 2512,
+          "LF": 53,
+          "sha256": "8541df7f38f0c4bff35e730d0a4f69224067da9ebef7950bb8a1df82dd6bc2d4",
+          "git_blob": "970aed1a660ff4895e7d11b151a560a67927c055"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-response-r1/author-acceptance-and-erratum.json",
+          "bytes": 3121,
+          "LF": 62,
+          "sha256": "8c68072077c0d25afabbcf41f3aff7adc7fd1487fdd6a12ce1a8ca746e265656",
+          "git_blob": "8e61007058af457e04b402dc985789fab9ed1aac"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-response-r1/reception-verification.json",
+          "bytes": 8844,
+          "LF": 214,
+          "sha256": "a3e805f9a1d34a114e5a81618b863b4b0c0f1e1d85a56a6245054f439f5103eb",
+          "git_blob": "c3c30bba3e622832f51b521f402bdaf09ca80850"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-response-r1/personal-source-ledger-v2.json",
+          "bytes": 14235,
+          "LF": 234,
+          "sha256": "c95cae7dce7ee6f433b52d28d026c50753328a650400cbf9199a0641314e4a6c",
+          "git_blob": "fcf950427e9b37f09ae6763e4c54d8fbd33744a7"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-response-r1/exact-bibliography-diff.patch",
+          "bytes": 454,
+          "LF": 11,
+          "sha256": "bfc91adc6ad86ae3b89b422b5ce13e3954df47186e63ae66c242273fcc4791ee",
+          "git_blob": "a179e7b90c6c1fee1fd2363cd7e5fe940dc7d551"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-response-r1/acceptance-freeze.json",
+          "bytes": 2707,
+          "LF": 64,
+          "sha256": "5b79ffb2dfd2de4da8d927ba1fc734129d6470d89d2e6a2afc36ed65793069b3",
+          "git_blob": "81812b4448f311cc7a6898c6f6af498d71bafba2"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-response-r1/post-freeze-self-read-receipt.json",
+          "bytes": 2517,
+          "LF": 55,
+          "sha256": "fd9fc32e6387458f792e700215b5666b92bbe687c43e87f3215c1ec25e963e9a",
+          "git_blob": "47c2a268ef3f1c04e36ea9e564a861c66c543b69"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-response-r1/final-read-clarification.json",
+          "bytes": 1257,
+          "LF": 44,
+          "sha256": "349d9c66b5372fefaa5f2fd6b05dc01c446efc6e6d1e7abd7c13b25af73c6db7",
+          "git_blob": "5d2fee770f5f9f04400f9ce3b2532086c76b3edb"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/r1-closure/continued-review-decision.json",
+          "bytes": 4021,
+          "LF": 49,
+          "sha256": "defc4c5cc7a34b570983a4e1c8bb6dbaabeaf247dbb92fc5468a3ffe8da513a0",
+          "git_blob": "c0ba838e9c9644b5c4fb930f90c1d9ce3ea3d5e1"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/r1-closure/continuation-verification.json",
+          "bytes": 17163,
+          "LF": 14,
+          "sha256": "1cdc5d7678592c30e8cd28406317f1809dcb1f0f26b7a869756a9b6608afe048",
+          "git_blob": "cb67d66ab47e5594fb82a7958a55ac4381541d82"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/r1-closure/continuation-freeze.json",
+          "bytes": 1739,
+          "LF": 39,
+          "sha256": "d5e1814ba10579a13262bb467cf025888c029ec9506bc2b2a25486bbc446cf4f",
+          "git_blob": "3b3f7c9bd62fa8caa9483a7417f02b98e53c907b"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/r1-closure/post-freeze-self-read-receipt.json",
+          "bytes": 1663,
+          "LF": 39,
+          "sha256": "fa3e0acb133cf316a84b98f08f2ca09dd344c06cd48660c74ef3c5d54f8f7f69",
+          "git_blob": "4a06de3a881011240c833334cabbaa087df9e50e"
+        },
+        {
+          "path": "/workspace/scratch/feb981e0eb0a/peer_audit_b/original-physical-cut-cost-2026-10-13/author-response-r1/actual-r1-closure-reception.json",
+          "bytes": 2078,
+          "LF": 43,
+          "sha256": "3a9b0a3211cea96ab51af91a80ca69daaa3ab82279be7a711d584a64a7fd5f7c",
+          "git_blob": "bf39185c2215812f9476e1f730488455bb9e10be"
+        }
+      ],
+      "root_whole_core_files": 22,
+      "root_whole_core_LF": 2777,
+      "reviewer_closure_primary_path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/icq-review/r1-closure/continued-review-decision.json",
+      "actual_author_acceptance_UTC": "2026-10-13T08:13:50.140088+00:00",
+      "actual_reviewer_closure_UTC": "2026-10-13T08:18:44.236747+00:00",
+      "actual_author_closure_reception_UTC": "2026-10-13T08:24:27.970803+00:00",
+      "root_actual_closure_reads": [
+        "b775a2 complete decision49/freeze39/post39 and author closure reception43LF",
+        "add16a complete continuation verification14LF"
+      ],
+      "prior_root_whole_reading_receipts": [
+        "root-candidate-and-source-reading.json",
+        "root-review-reception.json",
+        "root-author-response-reception.json"
+      ],
+      "operative_source_scope": "Own fresh GN main468 and whole review342LF, selected actual historical coauthor reception147LF bound to own exact baseline carrier. DCP official bounded title/model/Th1.3/Th1.8 proof scope, no full primary paper or inherited comparison/ancestor reading.",
+      "root_contribution": "Navigation and source identity corroboration only; zero mathematical contribution, proof repairs or added assumptions.",
+      "scope": "Every fixed original generating pair: full positive root cut and physical free-hole cut-variance moments diverge at q>=3/2, all positive cavity partition moments diverge; same for finite-valued nonnegative initial-mark-only weights with finite positive mean. No current-dependent retained selector claim. ICQ13 B41 comparison conditional; external B41 original-author reception remains PENDING and ICQ1-12 independent.",
+      "math_repairs": 0,
+      "new_assumptions": 0,
+      "unresolved_objections": 0,
+      "preservation": "Frozen originals and chronological OPEN/PENDING remain unchanged; separate exact first-name-only v2 and two descriptive count clarifications preserved. No recursive guard traversal.",
+      "original_obligations": "O1-O5 OPEN"
+    }
+  },
+  "roles": {
+    "RCT_author": "/root/plane_core_successor",
+    "RCT_reviewer": "/root/peer_audit_c",
+    "ICQ_author": "/root/peer_audit_b",
+    "ICQ_reviewer": "/root/plane_core_successor",
+    "nonblind": true,
+    "complete_independent_votes": 2,
+    "root_extra_votes": 0,
+    "author_extra_votes": 0,
+    "ancestor_extra_votes": 0
+  },
+  "mathematical_changes": 0,
+  "new_assumptions": 0,
+  "unresolved_mathematical_objections": 0,
+  "ICQ_R1": "Actual separate author correction and actual reviewer closure; one first-name replacement, frozen v1 and all chronological statements preserved. Author line-count clarification also preserved.",
+  "canonical_four_main_review": "Exact frozen bytes; zero bibliography transformations.",
+  "RCT_sources": "Bounded operative old LQ clearing first moment, PB two-thirds pairing comparison and finite fourth clock. Root whole10 bodies1811LF, plus one LQ raw carrier metadata/byte mapping only; earlier PC/CT whole reading retained in P89.",
+  "ICQ_sources": "Root freshly read GN main468 and full review342 and selected historical coauthor reception147LF; old DCP bubble input checked in official bounded primary proof/model scope. No new full primary or ancestor vote.",
+  "B41": "External original-author reception remains PENDING, no B41 claim/source adopted.",
+  "previous_publication": {
+    "batch": "P89",
+    "unit": "Ising 3.3.1",
+    "commit": "4ac4be076939a456a800f799513fa6d54d1d50f6",
+    "commit_date_UTC": "2026-10-13T07:48:30Z",
+    "parent": "970bc1c57b855e9285662b861ce295ec32c7dd1d",
+    "root_tree": "bdc719fe3f1799956a660e6816c098ce743ffe86",
+    "research_tree": "70150a7a685a6f998e08f5bd9d626344b351f2b4",
+    "own_tree": "74d92811ca9364e4e2e74bcd9a7fc998494d3ccd",
+    "own_verification": {
+      "sha": "74d92811ca9364e4e2e74bcd9a7fc998494d3ccd",
+      "blobs": 2127,
+      "entries": 2171,
+      "all_exact": true,
+      "truncated": false
+    },
+    "other_tree_verification": {
+      "research_other_entries": 14,
+      "root_other_entries": 6,
+      "all_identical": true
+    },
+    "readback_clock": {
+      "current_time": "2026-10-13 07:48:46 UTC"
+    },
+    "ref_points_to_commit": true,
+    "update": {
+      "success": true
+    },
+    "changes": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+        "unit_path": "CATALOG.md",
+        "old_blob": "d6342e2ed0d7cf0be4bad8ab414447e91326dcfa",
+        "bytes": 242406,
+        "lf_count": 2184,
+        "sha256": "8a134cd6d6ae2f0cecf1af179444821a872be4a13012ea8c70b1fb89f0b9bdcc",
+        "git_blob": "2c6d7d92f2c946a750db1bd6afd50a7e89bfbee0"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "unit_path": "ENTRY.md",
+        "old_blob": "f5d1abd85d779e0573462634810e4172a2576f97",
+        "bytes": 104695,
+        "lf_count": 544,
+        "sha256": "7b4bf530dc388b2968e7af77e7bb3300e4414a384a2c75cbc21fcaf67d893a22",
+        "git_blob": "682bbf5c3e136c7a985c78dfb3a69f1f9d2490c8"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+        "unit_path": "README.md",
+        "old_blob": "01f936264ca9df3cf056dbf95f4a1ab62f06d06b",
+        "bytes": 3450,
+        "lf_count": 44,
+        "sha256": "dce3832260d1c65d3b786149c9d893b7f5d718b00546068d27bab768a45a0e99",
+        "git_blob": "50b8aec2cc8b5417db3ad656d740791cbe285112"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p89/bibliography-mapping.json",
+        "unit_path": "input/received/p89/bibliography-mapping.json",
+        "old_blob": null,
+        "bytes": 9120,
+        "lf_count": 141,
+        "sha256": "2965dbae675e2c5543fe7330688eb8bd6a6f7b9366f2002c677dee2837c76bc1",
+        "git_blob": "dad892f027a9c2834059a0de177e9f2c88df71cd"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p89/mc-review-history.json",
+        "unit_path": "input/received/p89/mc-review-history.json",
+        "old_blob": null,
+        "bytes": 196494,
+        "lf_count": 275,
+        "sha256": "1557a13f6cecebe23fb6bd8106641f57ed5f3e43856a863f81125d66e6ddc6ba",
+        "git_blob": "636e0737a548c7247db47debdd3dfe18b5d3cd07"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p89/mc-root-reception.json",
+        "unit_path": "input/received/p89/mc-root-reception.json",
+        "old_blob": null,
+        "bytes": 3256,
+        "lf_count": 62,
+        "sha256": "0745b995bc9868bdba0c45d36cd7f8cbde8647ae60da41fdaf24508b6a9357ec",
+        "git_blob": "8ba27bf4146aab2977579e489aa0ff122204997a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p89/o2-failed-history.json",
+        "unit_path": "input/received/p89/o2-failed-history.json",
+        "old_blob": null,
+        "bytes": 72057,
+        "lf_count": 67,
+        "sha256": "8a3f3b6eabe8211181cb1ba63f9b0deb0f095c41e54671fc20ae6703d7dd5080",
+        "git_blob": "41bc66e9225d3585d322a51a90b8521aaaaf49b4"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p89/pct-author-acceptance.json",
+        "unit_path": "input/received/p89/pct-author-acceptance.json",
+        "old_blob": null,
+        "bytes": 6138,
+        "lf_count": 62,
+        "sha256": "80c4ad515c5e5611bfa7a197e881a184530426523e8be7888bfb111264843499",
+        "git_blob": "24d169b832929bd4d3d2031aa506e3f00a9f4466"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p89/pct-history.json",
+        "unit_path": "input/received/p89/pct-history.json",
+        "old_blob": null,
+        "bytes": 208291,
+        "lf_count": 582,
+        "sha256": "b101a45839b4540e75fbd5d46e3dbd5c9f5cfa9ca53da16f5a1635b3d5107309",
+        "git_blob": "ccde87ee8e9dd20fc56cce79787d3c48b00c03ab"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p89/pct-source-bodies.json",
+        "unit_path": "input/received/p89/pct-source-bodies.json",
+        "old_blob": null,
+        "bytes": 381996,
+        "lf_count": 520,
+        "sha256": "9217bada36e33d40c709ea3a3f1f8e6a2281cbc613b7ffc212366f499dd5a83d",
+        "git_blob": "17197fd244fb7339516e2936fdcd6f88d79be931"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+        "unit_path": "input/research-plan.json",
+        "old_blob": "ada13e2a840802c9021adbc3c062cec8786f1983",
+        "bytes": 765767,
+        "lf_count": 10247,
+        "sha256": "51c7cf0bf41dd5ae4857b5dd027e9892acce9946df7b783e9bf9afce967a7dc7",
+        "git_blob": "0c3a9c5ee2d20c2b4ffd05265b99b0232771a15a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p89-positive-current-thermal-adoption.json",
+        "unit_path": "input/sources/p89-positive-current-thermal-adoption.json",
+        "old_blob": null,
+        "bytes": 40272,
+        "lf_count": 891,
+        "sha256": "64ea810e023d43ac542a7538264399ff4c9ac978b0cc05366dc6d5378fec1441",
+        "git_blob": "601c367bb2676c98daac0a9000c7ffb270870424"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p89-positive-current-thermal-transport-2026-10-13.json",
+        "unit_path": "output/continuation-p89-positive-current-thermal-transport-2026-10-13.json",
+        "old_blob": null,
+        "bytes": 120394,
+        "lf_count": 1224,
+        "sha256": "9257ff18cd560f440657d5f9a89f06dd4036991fe4bd0d7b85448ff254882b44",
+        "git_blob": "06c3d6565b1ea4c52f503637c3f8e14ae10ada55"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p89-positive-current-thermal-transport-2026-10-13.md",
+        "unit_path": "output/continuation-p89-positive-current-thermal-transport-2026-10-13.md",
+        "old_blob": null,
+        "bytes": 1041,
+        "lf_count": 9,
+        "sha256": "384f412328df00208d22db037b4ea28cf19a9eb5288bbc392bbdd65e140acca6",
+        "git_blob": "232f7ea2df7822726d4158b7d128e6dcc6dcd84a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+        "unit_path": "output/status.md",
+        "old_blob": "9d07cda44cdbc1d00b7a1c697796e1b1c1232b10",
+        "bytes": 285268,
+        "lf_count": 1698,
+        "sha256": "dddec2c6e506812ffd4f952d6cbb025092358a88feb09b7000f8e17818ee8841",
+        "git_blob": "1ba1aacc6f3aa743bb018e75e3dd24681f7f16d5"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p89-o2-white-boundary-failed-checkpoint.md",
+        "unit_path": "work/p89-o2-white-boundary-failed-checkpoint.md",
+        "old_blob": null,
+        "bytes": 15153,
+        "lf_count": 166,
+        "sha256": "b6ac4f06586b0c7e9940f8101c07925542600ab9ddb7d0938bd730bef28b9f92",
+        "git_blob": "db7a365afb9dae4639668c912359d83a563b35b4"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p89-positive-current-thermal-adoption.md",
+        "unit_path": "work/p89-positive-current-thermal-adoption.md",
+        "old_blob": null,
+        "bytes": 5073,
+        "lf_count": 33,
+        "sha256": "9dafa1577af97188c50999c47383a3464366c6d64b7a9594966855a139ba83a6",
+        "git_blob": "39cc6893b94c19259cd8a535767fda79050bd1f9"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-current-component-thermal-window.md",
+        "unit_path": "work/positive-current-component-thermal-window.md",
+        "old_blob": null,
+        "bytes": 20858,
+        "lf_count": 245,
+        "sha256": "85b84c3629a0789fc4f5f2e4f0e53795e6d0ed8bf7be0706797b6ae35f340e84",
+        "git_blob": "f423d14e6dce73f4b9890192308fc55cd757fede"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p89-peer336-mixed-cavity-response.md",
+        "unit_path": "work/review-p89-peer336-mixed-cavity-response.md",
+        "old_blob": null,
+        "bytes": 21293,
+        "lf_count": 107,
+        "sha256": "d33fbb41e625d6cde1f4a4211bb11de149fea6bcf1f7a5005357a46f90795b30",
+        "git_blob": "1a6fb57f671901e5bbb12c82f7f3aacddf0c57e4"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p89-positive-current-component-thermal-window.md",
+        "unit_path": "work/review-p89-positive-current-component-thermal-window.md",
+        "old_blob": null,
+        "bytes": 23227,
+        "lf_count": 105,
+        "sha256": "791a454aca5243b1004000dec1564727a424f4964ed621bd9948ff0d4fb98bc9",
+        "git_blob": "c81b86b43cb02435928714a7a27c5d7ca56414f4"
+      }
+    ],
+    "mutation_scope": "20 changed own-unit files;15 new;5 mutable navigation/metadata;0 deletions;other14research and6root entries unchanged. One nonforced expected-head attempt.",
+    "adoption": "PCT1-22 one full noncontributor review and actual author/root reception. External MC complete review published; actual external author acceptance PENDING, no adoption. O2 failed checkpoint0theorem/vote.",
+    "votes": {
+      "PCT": 1,
+      "external_MC_review_only": 1,
+      "root_extra": 0,
+      "ancestor": 0
+    },
+    "checks": {
+      "assembly": "2dcdd1",
+      "readonly": "4d4d8b",
+      "root_final_readback": "3108ce",
+      "analytic_certification": false
+    },
+    "O1_O5": "OPEN",
+    "forum_event": "No P89 Forum comment at this receipt creation.",
+    "receipt_written_UTC": "2026-10-13T07:49:12.361783+00:00"
+  },
+  "original_obligations": {
+    "O1": "OPEN",
+    "O2": "OPEN",
+    "O3": "OPEN",
+    "O4": "OPEN",
+    "O5": "OPEN"
+  }
+}

@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P89 report](output/continuation-p89-positive-current-thermal-transport-2026-10-13.md), [P89 adoption note](work/p89-positive-current-thermal-adoption.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P90 report](output/continuation-p90-relative-collision-and-physical-cut-2026-10-13.md), [P90 adoption note](work/p90-relative-collision-and-physical-cut-cost.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P90: relative collision transport and physical-cut costs
+
+[RCT](work/relative-collision-thermal-transport.md) controls the actual collision-conditioned complete integer record and gives same-event error proportional to its original rare mass. The source-dominated full-Gaussian/core thermal window keeps true source and exterior factors. [ICQ](work/original-root-cut-variance-and-cavity-normalizer.md) proves divergent full-root cut3/2 and cavity-partition moments under original and initial-mark-only weights; it does not settle current-dependent selected costs.
+
+Both have complete independent reviews and actual author receptions. The ICQ bibliography erratum was separately checked and closed, with original v1 preserved. Four canonical main/review files are exact copies. Positive amplitude, selected response and O1-O5 remain OPEN; see the [formation record](output/continuation-p90-relative-collision-and-physical-cut-2026-10-13.json).
 
 ## P89: complete positive-current thermal transport
 

@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 2127 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 2144 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (409)
+## Derivation and working note (412)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/actual-attachment-cost-and-scalar-pool-response.md](work/actual-attachment-cost-and-scalar-pool-response.md)
@@ -274,6 +274,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/original-plane-leaf-core-conditional-entropy.md](work/original-plane-leaf-core-conditional-entropy.md)
 * [work/original-plane-leaf-flux-and-bounded-source-cost.md](work/original-plane-leaf-flux-and-bounded-source-cost.md)
 * [work/original-pool-optimal-prediction.md](work/original-pool-optimal-prediction.md)
+* [work/original-root-cut-variance-and-cavity-normalizer.md](work/original-root-cut-variance-and-cavity-normalizer.md)
 * [work/original-sourced-plane-exponential-tails.md](work/original-sourced-plane-exponential-tails.md)
 * [work/overlap-buffer-saturation.md](work/overlap-buffer-saturation.md)
 * [work/overlap-covariance-inflation.md](work/overlap-covariance-inflation.md)
@@ -324,6 +325,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/p88-peer-source-checkpoint.md](work/p88-peer-source-checkpoint.md)
 * [work/p89-o2-white-boundary-failed-checkpoint.md](work/p89-o2-white-boundary-failed-checkpoint.md)
 * [work/p89-positive-current-thermal-adoption.md](work/p89-positive-current-thermal-adoption.md)
+* [work/p90-relative-collision-and-physical-cut-cost.md](work/p90-relative-collision-and-physical-cut-cost.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -349,6 +351,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/rare-dense-cores-and-conditional-count-information.md](work/rare-dense-cores-and-conditional-count-information.md)
 * [work/raw-degree-operator-intake-publication.md](work/raw-degree-operator-intake-publication.md)
 * [work/reassessment-2026-10-04.md](work/reassessment-2026-10-04.md)
+* [work/relative-collision-thermal-transport.md](work/relative-collision-thermal-transport.md)
 * [work/removing-the-pool-gate-at-quadratic-observation-scale.md](work/removing-the-pool-gate-at-quadratic-observation-scale.md)
 * [work/replica-deletion-iteration.md](work/replica-deletion-iteration.md)
 * [work/replica-zero-constraint.md](work/replica-zero-constraint.md)
@@ -577,7 +580,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (584)
+## Input and decision registry (593)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -1162,6 +1165,15 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/received/p89/pct-author-acceptance.json](input/received/p89/pct-author-acceptance.json)
 * [input/received/p89/pct-history.json](input/received/p89/pct-history.json)
 * [input/received/p89/pct-source-bodies.json](input/received/p89/pct-source-bodies.json)
+* [input/received/p90/icq-author-acceptance-and-erratum.json](input/received/p90/icq-author-acceptance-and-erratum.json)
+* [input/received/p90/icq-bibliographic-ledger-v2.json](input/received/p90/icq-bibliographic-ledger-v2.json)
+* [input/received/p90/icq-history.json](input/received/p90/icq-history.json)
+* [input/received/p90/icq-reviewer-closure.json](input/received/p90/icq-reviewer-closure.json)
+* [input/received/p90/icq-source-custody.json](input/received/p90/icq-source-custody.json)
+* [input/received/p90/previous-publication-history.json](input/received/p90/previous-publication-history.json)
+* [input/received/p90/rct-author-acceptance.json](input/received/p90/rct-author-acceptance.json)
+* [input/received/p90/rct-history.json](input/received/p90/rct-history.json)
+* [input/received/p90/rct-source-custody.json](input/received/p90/rct-source-custody.json)
 * [input/research-plan.json](input/research-plan.json)
 
 ## Pending recovery (20)
@@ -1187,7 +1199,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (216)
+## Proof review (218)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -1365,6 +1377,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p88-native-row-energy-and-capacity-quantiles.md](work/review-p88-native-row-energy-and-capacity-quantiles.md)
 * [work/review-p89-peer336-mixed-cavity-response.md](work/review-p89-peer336-mixed-cavity-response.md)
 * [work/review-p89-positive-current-component-thermal-window.md](work/review-p89-positive-current-component-thermal-window.md)
+* [work/review-p90-original-root-cut-variance-and-cavity-normalizer.md](work/review-p90-original-root-cut-variance-and-cavity-normalizer.md)
+* [work/review-p90-relative-collision-thermal-transport.md](work/review-p90-relative-collision-thermal-transport.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -1446,7 +1460,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (299)
+## Result and check report (301)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1540,6 +1554,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p88-native-row-energy-and-capacity-2026-10-13.md](output/continuation-p88-native-row-energy-and-capacity-2026-10-13.md)
 * [output/continuation-p89-positive-current-thermal-transport-2026-10-13.json](output/continuation-p89-positive-current-thermal-transport-2026-10-13.json)
 * [output/continuation-p89-positive-current-thermal-transport-2026-10-13.md](output/continuation-p89-positive-current-thermal-transport-2026-10-13.md)
+* [output/continuation-p90-relative-collision-and-physical-cut-2026-10-13.json](output/continuation-p90-relative-collision-and-physical-cut-2026-10-13.json)
+* [output/continuation-p90-relative-collision-and-physical-cut-2026-10-13.md](output/continuation-p90-relative-collision-and-physical-cut-2026-10-13.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1748,7 +1764,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (409)
+## Source record (410)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/actual-attachment-cost-and-scalar-pool-response-adoption.json](input/sources/actual-attachment-cost-and-scalar-pool-response-adoption.json)
@@ -2065,6 +2081,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p87-bounded-failed-routes.json](input/sources/p87-bounded-failed-routes.json)
 * [input/sources/p88-native-row-energy-adoption.json](input/sources/p88-native-row-energy-adoption.json)
 * [input/sources/p89-positive-current-thermal-adoption.json](input/sources/p89-positive-current-thermal-adoption.json)
+* [input/sources/p90-relative-collision-and-physical-cut-adoption.json](input/sources/p90-relative-collision-and-physical-cut-adoption.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)
