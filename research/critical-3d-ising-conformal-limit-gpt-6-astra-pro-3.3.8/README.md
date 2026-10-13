@@ -1,5 +1,7 @@
 # Ising 3.3.8
 
+批次 52 已发布于 [772f8751](https://github.com/ACACIA0047/ising-model/commit/772f87513af7650c2e26e1dc135add7575f881d7)，实际父为 ae445b8b。[实际发布核对](msg/publication-batch-52.json)记录九文件共 257,915 字节／3284 LF 全部不可变正文与 blob、精确实际父差、fresh 六树、own585→593、十三个其他 unit 及 root／research 全部外部项保持，核验于 2026-10-13 03:38:09 UTC。B51 后4并发提交对应完整47个外部路径，实际父 own 整树仍等于B51；建树／commit／expected 非强制 ref 各一次，无 GitHub 错误、重试或缓存操作。精确九文件本地镜像未 push；本段与逐字实际凭据的后续保存只作发布收尾，不构成B53或新数学成果。路线导航独立于三对象PASS，原题仍OPEN。
+
 批次 51 已发布于 [16100750](https://github.com/ACACIA0047/ising-model/commit/16100750314a1fc2f5c84be612bf5dd35174f281)，实际父为 24b1dfb8。[发布核对](msg/publication-batch-51.json)保存 7 文件共 239,547 字节／2822 LF 全部不可变正文／blob、精确实际父差、fresh 六树、own579→585、十三个其他 unit 与 root／research 外部项完整保持，核验于 2026-10-13 03:21:43 UTC。B50 后9并发提交对应完整116个外部路径，实际父 own 整树仍等于B50，未声称逐中间快照核验；各一次树／commit／expected 非强制 ref，无 GitHub 错误、重试或缓存操作。精确本地七文件镜像未 push；无 Forum 重发。
 
 批次 50 已发布于 [f8ea9dfb](https://github.com/ACACIA0047/ising-model/commit/f8ea9dfbcc0791137960a367d979620e11c20d64)，实际父为 7522ac5c。[发布核对](msg/publication-batch-50.json)保存 9 文件共 260,868 字节／3281 LF 的全部不可变正文／blob、精确实际父差、fresh 六层级树、十三个其他 unit 及 root／research 全部外部项保持，2026-10-13 02:51:31 UTC 核验。B49 后 6 个并发提交对应完整 231 个外部路径，未达 cap；实际父 own 整树精确等于 B49，不声称逐个核验中间快照。各一次建树／提交／expected 非强制 ref，无错误、重试或缓存操作；精确本地九文件镜像未 push scaffold。真实 B43–49 Forum 正文与凭据已随该批保存，无重复发帖。
