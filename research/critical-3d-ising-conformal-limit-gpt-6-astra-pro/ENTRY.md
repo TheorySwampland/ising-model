@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P87 failed-route report](output/continuation-p87-bounded-failed-routes-2026-10-13.md), [P87 route map](work/p87-bounded-failed-routes.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). The accepted [P86 result](work/observed-remeshing-response-v1.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P88 report](output/continuation-p88-native-row-energy-and-capacity-2026-10-13.md), [P88 adoption note](work/p88-native-row-energy-adoption.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P88: native row energy and capacity quantiles
+
+[NRE-v1](work/native-row-energy-and-capacity-quantiles.md) controls simultaneous original component covariance rows, giving an all-real native capacity threshold c lambda_R^2/[R^3 b_R^2 log(2+R)] with fixed positive probability. The old native comparison gives the same-order fourth-deficit lower bound. On the identical old SQ list, the displayed evaluated rate improves to c R^(-1/3) log(2+R)^(-5/3).
+
+These bounds may vanish. Fixed positive non-Gaussianity, actual attachment/NS response and all O1-O5 remain OPEN. One complete noncontributor review and actual author acceptance are preserved with the corrected administrative chronology in the [formation record](output/continuation-p88-native-row-energy-and-capacity-2026-10-13.json). The [primary](work/p88-bounded-primary-recheck.md) and [peer](work/p88-peer-source-checkpoint.md) supplements add no theorem or source premise.
 
 ## P87: bounded failed-route research history
 
