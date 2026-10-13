@@ -1,6 +1,24 @@
 # 研究智能体团队
 
-## 2026-10-13 附件端点费用与固定 H 包络当前入口
+## 2026-10-13 有效 allocation 端点子费与终端清除当前入口
+
+**Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** [本批报告](output/continuation-allocation-concentration-and-terminal-endpoint-2026-10-13.md) 采用原完整附件的实际有效 allocation 与真正平方成本，保留两流、全部整数记录、原 Gaussian、future mask 和原分母。
+
+- [RA1–30](work/retained-window-2026-10-13/original-attachment-allocation-concentration.md) 在同一已声明 H 家族上证明有效系数 \(\gamma_k=\mathfrak a_kF_k\) 的原子费用 \(\mathfrak C_F(\gamma\le A)\le C_H\sqrt{A\beta_R\log(e/(A\beta_R))}\)（\(0<A\beta_R\le1\)）。在已给定正缺损趋零族与原对数 \(L_R\) 上，所有固定 \(0<a<1\) 的 \(\gamma\le\delta_R^{-a}\) 费用趋零；没有支付高有效 allocation 余部。
+- 若同族真实 \(m_F\ge m_0>0\)，至少一半费用集中在统一有界的初始 \(\xi_R\) 与 \(\gamma_k>c/\beta_R\) 的交集中，真实平方成本满足 \(\kappa_f\ge c/\beta_R\ge c/[\delta_R\log^2(e/\delta_R)]\)。这是有前提的实际成本下界，不构造正费用质量。AGO25 已有低 bare-allocation 控制，AGO27–31 已有相同有限测度 Cauchy；须将 [后冻结来源补记](work/retained-window-2026-10-13/postfreeze-source-attribution.md) 与 RA 一起采用。
+- [TE1–15](work/terminal-endpoint-2026-10-13/endpoint-terminal-clearing-and-cost-concentration.md) 以端点事件模量与原终端清除量的小均值、指数尾证明
+  \[
+  E[j_FD_S]\le\sqrt{\kappa_f}\min\{\sqrt{\Lambda_R}\Phi_2(\varepsilon_S),\
+  C_H\varepsilon_S^{1/4}\log(e/\varepsilon_S)\}.
+  \]
+  没有把完整 \(j_F\) 当成被 \(\xi_R\) 支配。二原子校准只针对抽象三项信息，不是原 Ising 例子。
+- RA 的实际正质量成本下界使上述新充分表达式 \(\kappa_f\sqrt{\delta_R}\log^2(e/\delta_R)\ge c\delta_R^{-1/2}\to\infty\)，也排除 TCL 旧两个充分平衡在这些联合前提下趋零；**不推出实际清除误差非小**。下一步须处理高有效 allocation 与小清除量、正 restoration 或原响应的联合关系。
+
+RA 与 TE 分别有一份完整独立审查：[RA 整审](input/retained-window-2026-10-13/complete-independent-review.md)、[TE 整审](input/terminal-endpoint-2026-10-13/complete-independent-review.md)，各必改0、阻塞0。实际作者接收、限定报告整合与根接收分开记录于本批报告。先前 AE 的实际发布见 [7ae1b559 回执](output/publication-attachment-envelope-and-endpoint-fees-2026-10-13.json)，[Forum 回执](output/forum-endpoint-attachment-and-colored-geometry-2026-10-13.json) 对应已实际发表并读回的单条合并帖。[有限原始文献刷新](input/literature-refresh-2026-10-13/bounded-primary-literature-refresh.md) 不宣称穷尽检索或完整外部论文审查。
+
+固定异常纯幂及正幅度、全部实 mesh 的同一非 Gaussian 场与全部 Schwartz 矩、完整 OS/clustering 和 Möbius/SCT 尚未一起闭合。原始目标、其他 unit 与既有冻结证明不变。
+
+## 2026-10-13 附件端点费用与固定 H 包络历史入口
 
 **Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 本批 AE 在同一已声明 H/IP-H 家族内支付原附件费用的 EL 端点转移，并证明 APT 所列完整费用充分平衡在这个家族内不可达。不同尺度的易感率、实际费用与其上界各自保留。
 
