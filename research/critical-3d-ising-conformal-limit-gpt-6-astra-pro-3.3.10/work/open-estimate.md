@@ -5420,3 +5420,68 @@ MP130 的有限多端口正常化与交替环估计归功于 3.3.2。本批从�
 主稿同时检查严格亚临界磁化率流混合 \(\mathbb Q_\beta^\chi\)：双 vacuum 的根点 singleton 原子至少 \(e^{-12\beta}/\chi_\beta\)。普通 RI 的 root-star 窗口不会只有一个孤立根点，故得到明确 TV 下界及指定方向的绝对连续性失败；未声称互相奇异或排除所有带误差的近似。临界 \(\chi=\infty\) 不能通过令亚临界参数为零得到归一化概率。固定非负电荷下的 Ising-kernel 容量随 \(\beta\) 的比较方向也不能把亚临界正下界直接转移到临界。
 
 唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1。root 与可用恢复作者均已实际全文接收并接受审票及交接，root 已全文接收恢复作者回执。原写作会话不可用，不假定其完成最终版本或审票接收；形成、接收和文档不增加独审票。 见[报告](../output/batch-44.md)、[完整独审](../msg/batch44-critical-full-cut-restoration-review.md)、[来源账](../input/batch44-source.json)、[范围](../msg/review-batch44-scope.md)与[第 43 批发布回执](../output/publication-batch-43.json)。正宏观预算、native 幅度、非高斯场、全部 Schwinger/OS/clustering 与 Möbius 联合命题仍 OPEN。
+
+## 51. 第四十五批：真实邻点对预算与三种距离的分离
+
+### 51.1 精确删星与实际可数孔洞
+
+[CP 主稿](critical-neighbor-pair-response-budget.md)固定原临界最近邻耦合，令 \(t=\tanh\beta_c\)、
+\[
+ q_6=1+15t^2+15t^4+t^6,\qquad q_4=1+6t^2+t^4,\qquad
+ c_-=\frac{t^2}{q_6},\quad c_+=t^2q_4.
+\]
+有限图中，先证明偶集合 \(A\) 的协方差不超过其全部无序二点协方差之和，系数恰为一。证明中的双倍耦合只属于有限复制分解。积分删去顶点 \(v\) 后，完整星形正常化 \(Q\) 保留在分母；固定 \(z_v=0\) 时，单步响应与删后图中所有实际邻点对的 \(\operatorname{Cov}(U_z^2,\sigma_a\sigma_b)\) 之和落在常数 \(c_-,c_+\) 之间。度数零或一及单源常数平方情形均正确给零。
+
+任意有限或可数 \(S\) 先固定最终源 \(z=w1_{\mathbb Z^3\setminus S}\)，再按每点具有有限前驱的径向顺序逐点删除。每个旧预算项的图与源保持不变，非负预算随前缀增加；固定源的 ORM14–15 一致诱导域逼近把望远镜极限识别为真正临界补域响应。因此
+\[
+ c_-\,\mathcal B(S;w)\le d_S(w)\le c_+\,\mathcal B(S;w).
+\]
+有限二源代入又给逐项核界 \(0\le K_F(x,y)\le c_-^{-1}(G_E(x,y)-G_{E\setminus F}(x,y))\le c_-^{-1}G_E(x,y)\)，且对角为零。这是逐项比较，不是协方差差的 PSD 断言。替换有限窗口源与最终源的误差至多 \(2c_-^{-1}\|w\|_1\sum_{x\notin J_N}w_x\)，没有乘上删点个数。
+
+### 51.2 两类短距离贡献可以明确去掉
+
+以下距离均为 \(\ell^1\)，\(\chi_L=\sum_{|h|_1\le L}G_E(0,h)\)。在每个实际删后图中先对四点协方差作两通道上界、再对两点因子作 GKS 上界，最后才对普通 RI 取期望。平移源协方差的 Cauchy–Schwarz 与原边际 \(p_u=1-e^{-u/\gamma}\) 给
+\[
+ \frac{E\mathcal B_{\mathrm{near},L}}{V_w}\le60p_u\chi_{L+1}.
+\]
+这里没有独立删点、条件占据率下界或自适应图上的协方差单调性假设。
+
+对任意删点实现，源对近对角块满足
+\[
+ \frac{\mathcal B_{\mathrm{diag},M}}{V_R}
+ \le\frac{\chi_M}{c_-v_R},\qquad
+ v_R=\frac{V_R}{\|w_R\|_2^2}.
+\]
+临界磁化率发散是明确引用的经典输入。完整 Gaussian 的移位重叠
+\[
+ A_R(h)=e^{-|h|^2/(4R^2)}
+          \sum_xe^{-|x+h/2|^2/R^2}
+\]
+通过全实 \(R\) 的移位 Riemann 和证明 \(A_R(h)/A_R(0)\to1\)，再以固定有限正项部分和证明 \(v_R\to\infty\)。不假定任何临界指数、幅度或 \(v_R\) 的单调性。
+
+### 51.3 剩余正预算的明确形式
+
+令 \(u_R=\alpha/R\)，取
+\[
+ M_R=\left\lfloor\min(R^{1/4},v_R^{1/6})\right\rfloor\to\infty.
+\]
+以 \(\mathfrak t_R\) 表示 \(\mathcal B/V_R\) 中同时满足
+\[
+ \min(|x-v|_1,|y-v|_1,|x-y|_1)>M_R
+\]
+的真实逐步删点协方差和的期望。CP43–44证明
+\[
+ 0\le\frac{E\mathcal B}{V_R}-\mathfrak t_R
+ \le\varepsilon_R
+ :=\frac{7500\alpha}{\gamma}R^{-1/4}
+   +\frac{27}{c_-\sqrt{v_R}}\to0,
+\]
+\[
+ c_-\mathfrak t_R\le\mathfrak d_R
+ \le c_+\mathfrak t_R+c_+\varepsilon_R.
+\]
+完整方差损失与保留对响应 \(\mathfrak d_R\) 的差另由 \(2\alpha/(\gamma R)\) 控制。于是同一原模型、原源、原方差与全部实尺度上的正 liminf，等价于实际余项 \(\mathfrak t_R\) 的正 liminf。**这一正性仍未支付。** \(M_R\to\infty\) 不意味着三种距离达到固定倍数 \(R\)。
+
+有限 switching 为每个余项提供两配对避连质量，但无限图陈述只使用加权有限自旋协方差极限，不臆造无限 current 全局事件极限。联合距离条件耦合 \(x,y\)，不能写成两个独立截断 profiles 的乘积。TV 仅是充分证书；七顶点图上的真实六循环给 TV 为零而响应严格正的校准，不作原 RI 平均的反例。另一指定有限 cut 证书保留同一顶点集、平方配分函数比与 cut 图自己的两个势，其中平方配分函数比至少为 \(\operatorname{sech}^2(\sum_{\rm cross}J)\)；没有获得低费用且两势足够大的典型 RI 事件。
+
+[唯一完整独审](../msg/batch45-critical-neighbor-pair-response-budget-review.md)覆盖全部559行、CP0–47、CP26a/b/c及所有无编号部分；root与主要作者已实际完整接收并接受。主稿仅第3行状态变化，其余558行与独审初冻相同；中断的旧审阅不计票，形成/接收/文档均不加票。[来源账](../input/batch45-source.json)、[报告](../output/batch-45.md)、[采用范围](../msg/review-batch45-scope.md)与[第44批发布回执](../output/publication-batch-44.json)保留完整边界。B44不是本批数学前提；全部非高斯场、实网格/混合矩、OS/clustering与Möbius结论仍 OPEN。

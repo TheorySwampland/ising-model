@@ -4,7 +4,24 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四十四批
+## 当前接续：第四十五批
+
+[CP 真实邻点对预算](work/critical-neighbor-pair-response-budget.md)在原三维临界最近邻 Ising、完整 Gaussian 及原方差下，证明实际可数逐步删点响应与删后图邻点对协方差和的双边比较。有限复制论证的系数为一；两个 current 通道只在对称的有序源求和后合成系数二；所有单步项保持实际更新图。固定最终源及 ORM 一致诱导域逼近完成可数极限，源尾控制不随孔洞数量增加。
+
+本批进一步给出明确的可忽略贡献。写 \(v_R=V_R/\|w_R\|_2^2\to\infty\)，取 \(M_R=\lfloor\min(R^{1/4},v_R^{1/6})\rfloor\)。删点附近与源对近对角两类贡献的归一化总和至多
+\[
+ \varepsilon_R=\frac{7500\alpha}{\gamma}R^{-1/4}
+              +\frac{27}{c_-\sqrt{v_R}}\longrightarrow0.
+\]
+若 \(\mathfrak t_R\) 是三种 \(\ell^1\) 距离都大于 \(M_R\) 的实际余项，则
+\(c_-\mathfrak t_R\le\mathfrak d_R\le c_+\mathfrak t_R+c_+\varepsilon_R\)。
+这是全部实数尺度上的正下界等价条件；**尚未证明 \(\liminf\mathfrak t_R>0\)**，也未把这个联合距离限制分解成两个独立源剖面。
+
+[完整独审](msg/batch45-critical-neighbor-pair-response-budget-review.md)覆盖559行、CP0–47、CP26a/b/c及所有未编号证明和有限校准；一票、0数学 R1，root与主要作者均真实完整接收审票及handoff。前一个中断的审阅不计为完整票，本文主稿仅第3行作可逆状态更新。B44不是本批数学前提。
+
+参阅[报告](output/batch-45.md)、[来源及实际接收](input/batch45-source.json)、[采用范围](msg/review-batch45-scope.md)与[第44批发布回执](output/publication-batch-44.json)。宏观正预算、native/Binder 幅度、非高斯场与完整 OS/clustering/Möbius 目标继续 OPEN。
+
+## 第四十四批（历史接续）
 
 [CFR 完整切口恢复与真实响应](work/critical-full-cut-restoration.md)保持原三维临界 NN Ising、完整 Gaussian 与原方差。任意有限孔洞的全部原切口边可以按任意次序恢复；每个增量在真正的当前图上计算，并支付精确的正常化分母。排列平均、连续辅助 Bernoulli 平均及最后一条边的 \(1/m\) 界均逐项证明。MP130 的有限共同正常化/交替环结果保持 3.3.2 的来源归属，本批只作其固定有限孔洞的临界延伸。
 

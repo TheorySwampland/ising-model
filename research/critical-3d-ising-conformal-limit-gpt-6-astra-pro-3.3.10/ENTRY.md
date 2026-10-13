@@ -893,3 +893,11 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 严格局部下界的归一化期望仅为 \(O(u)\)，不能据此上界全部真实响应。另由根点 singleton 事件给出按磁化率归一化的亚临界随机流分布与普通 RI 的明确 TV/绝对连续性边界。正宏观完整删点预算仍未证明，原始非高斯共形极限仍 OPEN。
 
 唯一完整非贡献者独审由 /root/batch42_independent_review 完成，scoped PASS、零数学 R1。root 与可用恢复作者均已实际全文接收并接受审票及交接，root 已全文接收恢复作者回执。原写作会话不可用，不假定其完成最终版本或审票接收；形成、接收和文档不增加独审票。 见[第四十四批报告](output/batch-44.md)、[完整独审](msg/batch44-critical-full-cut-restoration-review.md)、[缺口第 50 节](work/open-estimate.md)、[来源账](input/batch44-source.json)、[采用范围](msg/review-batch44-scope.md)与[第 43 批发布回执](output/publication-batch-43.json)。
+
+## 第四十五批接续（2026-10-13 UTC）
+
+[CP 真实邻点对预算](work/critical-neighbor-pair-response-budget.md)证明有限偶乘积协方差由无序邻点对协方差以系数一控制，进而把真实删星损失与删后图上的邻点对预算作一致双边比较。固定最终保留源、ORM 一致域逼近及逐项非负性支付任意可数删点集；源尾费用没有孔洞数量因子。
+
+对普通 RI 强度 \(u=\alpha/R\)、原完整 Gaussian 和全部实数 \(R\)，近删点贡献至多 \(60(1-e^{-u/\gamma})\chi_{L+1}\)，源对近对角贡献至多 \(\chi_M/(c_-v_R)\)。临界不可求和与全实 Gaussian 重叠证明 \(v_R\to\infty\)；选择 \(M_R=\lfloor\min(R^{1/4},v_R^{1/6})\rfloor\) 后，总去除误差至多 \(7500\alpha R^{-1/4}/\gamma+27/(c_-\sqrt{v_R})\to0\)。剩余量要求两源分别远离删点且彼此远离，其正下界仍未证明。有限六循环与指定 cut 分别校准 TV 的非必要性和真实共同正常化费用。
+
+主稿全部 CP0–47、CP26a/b/c 及所有无编号内容获[唯一完整独审](msg/batch45-critical-neighbor-pair-response-budget-review.md)，root 与主要作者已实际完整接收；0数学 R1，主稿仅第3行更新状态。[本批报告](output/batch-45.md)、[来源账](input/batch45-source.json)、[采用范围](msg/review-batch45-scope.md)及[第44批发布回执](output/publication-batch-44.json)保留精确范围。原始非高斯共形极限继续 OPEN。
