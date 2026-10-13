@@ -1,5 +1,13 @@
 # Input
 
+## 第六十批来源：SLP（2026-10-13）
+
+[batch60-source.json](batch60-source.json)绑定七件冻结数学与实际接收材料，保留旧pending的历史性、各实际读者归属和唯一完整非作者数学票；[发布采用核对](../work/review-batch-60.md)0新数学票。
+
+对 J=∫(||d_C||²+||d_D||²)、σ_b=inf{J≥b}，证明 E_actual[K(t∧σ_b)|k,C,D]≤exp(3b)。原 PT 联合矩支付 trace^(1/3) 与 sqrt(mass) 的明确随机预算，所有非负参数、半径及严格端点均按正文。 确定时间的原似然加权退出项 E[K(t)1_{σ_b≤t}]、moving H 的带符号 Gram 因子、统一正时间删除 HS 能量及原三维全题仍 OPEN。单独退出概率、初始矩或停止值不能代替它们。
+
+[前批实际回执](batch59-publication-receipt.json)确认3084716f与14件481520B固定raw。第60批11新+3导航=14，1005/19/1024变为1016 blobs/19目录/1035项；1002旧非导航、其他13unit及根/共享项原样继承，执行时仍取最新main。
+
 ## 第五十九批来源：CAH全更新曲率（2026-10-13）
 
 [batch59-source.json](batch59-source.json)绑定CAH七原件、精确副本、RCO完整非作者独审与MM主要作者接收。RCO一张CAH数学票；MM/root作者侧和[发布采用核对](../work/review-batch-59.md)均0新数学票，历史pending不回写。

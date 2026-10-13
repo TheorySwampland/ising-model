@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第五十九批，2026-10-13
+## 当前接续记录：第六十批，2026-10-13
+
+[报告](output/batch-60.md) · [采用核对](work/review-batch-60.md) · [来源](input/batch60-source.json) · [第59批实际回执](input/batch59-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
+
+[SLP](work/original-gram-stopped-likelihood-budget.md)：对 J=∫(||d_C||²+||d_D||²)、σ_b=inf{J≥b}，证明 E_actual[K(t∧σ_b)|k,C,D]≤exp(3b)。原 PT 联合矩支付 trace^(1/3) 与 sqrt(mass) 的明确随机预算，所有非负参数、半径及严格端点均按正文。
+
+创新 Brownian 与 raw noise 区分；有限 qΣ 只验证有限模型鞅合法性；没有给 source-free 独立观察块增加谱帽。停止依赖组件对，未把停止输出写成 p_σ 的 Lebesgue 密度或共同输出处的组件均值平方。
+
+完整非作者独审1票、root实际共同作者接收完成，发布采用0新数学票。确定时间的原似然加权退出项 E[K(t)1_{σ_b≤t}]、moving H 的带符号 Gram 因子、统一正时间删除 HS 能量及原三维全题仍 OPEN。单独退出概率、初始矩或停止值不能代替它们。
+
+## 历史接续记录：第五十九批，2026-10-13
 
 [报告](output/batch-59.md) · [采用核对](work/review-batch-59.md) · [来源](input/batch59-source.json) · [第58批实际回执](input/batch58-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
 

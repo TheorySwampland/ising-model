@@ -1,0 +1,163 @@
+{
+  "schema": "ising335-SLP-original-gram-stopped-likelihood-budget-author-freeze-v1",
+  "title": "SLP author freeze: stopped original-output likelihood with an initial Gram budget",
+  "date_utc": "2026-10-12",
+  "candidate": "SLP-author-v1",
+  "status": "AUTHOR FROZEN. The exact main/source below have completed actual author full readback and are handed off for a fresh complete nonauthor review. This freeze supplies zero independent mathematical votes.",
+  "mathematical_authors": [
+    "/root",
+    "/root/review_current_occupation",
+    "/root/stopped_likelihood_resume"
+  ],
+  "original_writing_author": "/root/review_current_occupation",
+  "continuation_writing_author": "/root/stopped_likelihood_resume",
+  "main": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/stopped_likelihood_followup/original-gram-stopped-likelihood-budget.md",
+    "bytes": 19706,
+    "lf": 439,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "a91d6d7c939927d42549261662808bb0aee65f9cfa209b9f8b4cdaa90be51645",
+    "git_blob_sha1": "6ccd923c6c2809e675a37f4493e82d5aa0a72ee0"
+  },
+  "source": {
+    "path": "/workspace/scratch/d781838df207/occupation_research/stopped_likelihood_followup/original-gram-stopped-likelihood-budget-source.json",
+    "bytes": 56931,
+    "lf": 782,
+    "cr": 0,
+    "nul": 0,
+    "final_lf": true,
+    "sha256": "813f6e8f5699b7d127778e1e870ffce757f61a3855785eed87983870b7ddc684",
+    "git_blob_sha1": "47638c0bd12d067a84f7097bb1af2d823c4b35ea"
+  },
+  "recovery": "SLP-R resumed only a then-unfrozen 383-LF RCO main; source/freeze were absent. This is the first SLP author freeze, with root/RCO historical contributions retained and SLP-R added as a substantive continuation author.",
+  "completed_author_readback": {
+    "reader": "/root/stopped_likelihood_resume",
+    "main_LF": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        439
+      ]
+    ],
+    "source_LF": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        440
+      ],
+      [
+        441,
+        630
+      ],
+      [
+        631,
+        670
+      ],
+      [
+        671,
+        782
+      ]
+    ],
+    "all_outputs_untruncated": true,
+    "after_last_main_edit": true,
+    "after_source_write": true,
+    "main_scope": "All SLP1-18 and every unnumbered proof, full source/current/Gram conventions, enlarged filtration, likelihood direction, exact shared-noise drift, conditional true martingale, random PT budgets, exit boundary, score energy and fixed finite asymptotics.",
+    "source_scope": "Entire 782-LF source including all 17 direct dependency entries and all 75 protected identity records. This does not imply body reading all protected files.",
+    "new_independent_votes_from_author_reads": 0
+  },
+  "retained_result": {
+    "model": "Finite loopless free zero-field +/-1 pair ferromagnet, finite J>=0, full finite w>=0 and original finite q>=0, F=G w, qF<=w. All observations I={q>0} retained.",
+    "original_law": "Exactly Pi0(k,C,D)=4 f_k^2 Q_k(C)Q_k(D)g_k(C,D)/T0 with f_k=sqrt(q_k)F_k, original complete source-plus-vacuum integer-current components and all ordered/repeated labels.",
+    "initial_matrices": "B_C=A-C_C(0), M_C=tr B_C=sum_C q, tau_C=tr(B_C^2)=||B_C||HS^2. B is symmetric and entrywise nonnegative; no PSD deletion difference.",
+    "source_free_boundary": "Independent blocks with F=0 have no positive source, do not meet supported source-root components, and cancel from R_C and d_C with zero B_C rows. PT's source-active fees agree with the full-I definitions without a new full-I spectral cap.",
+    "original_experiment": "U=(k,C,D)~Pi0 is independent at time zero of the one original spin and raw noise. O_t=t s+Braw_t; W=O-integral m(O) is Brownian in the usual completed enlarged observation filtration.",
+    "likelihood_direction": "Lambda_C=e^(t M_C/2) R_C(O_t) is the deleted-output law relative to the original-output law on the deterministic-time observation filtration. Both densities use the full observation space.",
+    "pair_drift": "For K_CD=R_C(O_t)^2 R_D(O_t)^2, dK/K=(-M_C-M_D+||d_C||^2+||d_D||^2+4 d_C.d_D)dt-2(d_C+d_D).dW.",
+    "stopping": "J_CD(t)=integral_0^t (||d_C||^2+||d_D||^2), sigma_b=inf{t>=0:J_CD(t)>=b(U)}, theta=t wedge sigma_b; inf(empty)=infinity and b=0 gives sigma_b=0.",
+    "conditional_bound": "For every finite nonnegative initial b(U) and finite t, E_actual[K_CD(theta)|U]<=exp(3b(U)). Thus S_b(t)<=E_Pi0 exp(3b).",
+    "trace_budget": "b=b0+[eta tau_C^(1/3)+zeta tau_D^(1/3)]/3; b0>=0, 0<=eta,zeta<eta*; S_b(t)<=25 exp(3b0) B_r(eta)B_s(zeta).",
+    "mixed_budget": "b=b0+u_C sqrt(M_C)+u_D sqrt(M_D)+v_C tau_C^(1/3)+v_D tau_D^(1/3); b0>=0, 0<=u_C,u_D<pi/(6sqrt2), 0<=v_C,v_D<eta*/6; S_b(t)<=10 exp(3b0) sec^2(3sqrt2 u_C)sec^2(3sqrt2 u_D) sqrt[B_r(6v_C)B_s(6v_D)].",
+    "trace_fee_parameters": "eta*=(pi^4/12)^(1/3); a_r(eta)=3eta^3/(4r^4); B_r(eta)=1+2sec^4(r)a_r/(1-a_r); eta>=0, 0<r<pi/2 and a_r<1. Each component has its separately admissible radius.",
+    "score_energy": "B_C,h=C-C_C; dd_C=B_C,h dW-C_C d_C dt. E||d_C(t)||^2+2E integral d_C^T C_C d_C=E integral ||B_C,h||HS^2.",
+    "fixed_finite_asymptotics": "At zero field, E||d_C(t)||^2=t tau_C+o_C(t); E[J_CD(t)|U]=t^2(tau_C+tau_D)/2+o_CD(t^2). The finite graph, source and rates remain fixed.",
+    "zero_budget": "If b=0, sigma_b=0 and the stopped factor equals1, irrespective of the looseness of displayed general fees.",
+    "no_component_independence_under_Pi0": true,
+    "no_PSD_deletion_order": true
+  },
+  "author_checks": [
+    "Finite spin Bayes likelihoods preserve the deleted/original direction on the full observation path; independent initial enlargement leaves the innovation Brownian.",
+    "Each component square has noise -2d_C, so the pair cross variation is4 d_C.d_D and the drift is bounded by minus total mass plus3 times the self-score sum.",
+    "J is continuous and increasing; b is initial and finite; t wedge sigma_b is bounded. Conditional Novikov is paid only by finite qSigma on each finite time interval, giving mean-one optional stopping.",
+    "Exactly the original Pi0 trace/mass exponential fees PT25/PT27 pay exp(3b). All nonnegative lower bounds, strict upper ranges and separate radius constraints remain.",
+    "Different component pairs have different stopping times. No stopped endpoint density p_sigma or shared component-mean-square representation is inferred; the weighted exit term remains unpaid.",
+    "The full and deleted quotient generators give dd_C=B_C,h dW-C_Cd_Cdt; bounded finite signals justify the expectation energy identity and retain its nonnegative covariance dissipation.",
+    "Dominated convergence gives t tau_C and t^2(tau_C+tau_D)/2 only for each fixed finite model. PT initial moments provide no uniform positive-time HS or Taylor remainder."
+  ],
+  "priority_and_roles": {
+    "root": "Likelihood/score stopping direction, random PT application, score-energy continuation and deterministic-time/stopping boundary.",
+    "RCO": "Recovered original 383-LF author manuscript and recorded likelihood/stochastic/PT checks.",
+    "SLPR": "Actual fresh proof/source reading, independent author-side reconstruction, SLP15-18 completion, finite-integrability/nonuniformity proof, source and first freeze preparation.",
+    "all_three_are_mathematical_authors": true,
+    "RP_MC_AC_MCC_priority": "Their original likelihood, quotient-generator and innovation-path formulas remain old. Standard stochastic-exponential stopping and finite score energy are not claimed as new uniform likelihood theorems.",
+    "PT_priority": "PT25/PT27 supply the unchanged-Pi0 initial budget fee. PT's existing CO review and RCO acceptance retain PT-only scope.",
+    "new_complete_independent_SLP_reviews": 0,
+    "old_votes_transferred": 0,
+    "author_acceptance_of_new_SLP_review": false
+  },
+  "prefreeze_protection": {
+    "checked_at_utc": "2026-10-12 21:26:44 UTC",
+    "protected_distinct_files": 75,
+    "inherited_PT_records": 61,
+    "direct_records": 17,
+    "overlap": "AGENTS, problem and RP",
+    "unchanged_since_SLPR_baseline": true,
+    "guard_differences": [],
+    "manifest_location": "source.protected_inputs.records",
+    "manifest_sha256": "31895315687b7620c9c623ad6c39488b3621a61a8a817c8b1667bcc8048bceae",
+    "PT61_manifest_sha256": "75ae3689d0727e1e0c3d66bed3b20875bcf87857c509c09d674cdcfd4c7a286e",
+    "old_JSON_objects_scanned": 8,
+    "old_complete_embedded_identity_descriptions_checked": 268,
+    "old_binding_distinct_paths": 84,
+    "SLP_source_identity_descriptions_checked": 93,
+    "SLP_source_binding_distinct_paths": 76,
+    "all_bindings_match": true,
+    "binding_errors": [],
+    "canonical_plus_one_terminal_LF_checks": 4,
+    "all_canonical_relations_match": true,
+    "relative_main_links_checked": 1,
+    "relative_main_links_exist": true,
+    "identity_checks_are_not_mathematical_proof": true
+  },
+  "reading_boundary": "Current complete RP267, MC408, AC-v2431, PTmain587/source694/freeze137/COreview484/RCOacceptance135, MCsource138/freeze89 and AC-v2source163/freeze55; AGENTS31/problem20. MCC only450-548. PT review/acceptance evidence received identity/JSON-binding inspection, not full body reading. No RCO or other agent's read is claimed as SLP-R's. Exact ranges are in source.",
+  "methods": {
+    "mathematics": "Manual finite Bayes sums, quotient differentiation, stochastic Ito identities, scalar inequalities and exact PT substitution.",
+    "mathematical_programs": 0,
+    "enumeration_programs": 0,
+    "simulations": 0,
+    "symbolic_software": 0,
+    "old_checker_runs": 0,
+    "runtime": "uv run python only for bytes, hashes, JSON and link/file identity administration.",
+    "frozen_predecessor_writes": 0,
+    "other_unit_writes": 0,
+    "root_shared_writes": 0,
+    "remote_writes": 0
+  },
+  "retained_OPEN": [
+    "Fixed-time likelihood-only L(t)=E_Pi0,actual K_CD(t) on the general finite class. K_CD here is the defined pair likelihood, not a companion manuscript's different notation.",
+    "Weighted exit E_Pi0,actual[K_CD(t)1_{sigma_b<=t}] and removal of stopping.",
+    "Uniform positive-time deletion HS energy and uniform Taylor remainder from initial trace moments.",
+    "Signed moving H_C/H_D divided by original g, even at a stopped time; actual fourth-tensor relative upper.",
+    "MC9 mass-curl sign and AC23 actual Bochner residual in their recorded scopes.",
+    "General synchronous-clock, complete-observation and infinite-volume passage; original full 3D non-Gaussian conformal scaling limit."
+  ],
+  "review_required": "A fresh complete nonauthor review of this exact main/source/freeze trio, SLP1-18 and all unnumbered arguments before mathematical adoption. No reviewer PASS or author acceptance of an unseen SLP review has been recorded.",
+  "final_protocol": "After saving, actually read the entire freeze. Recompute all three identities, the75-file protection,268 old JSON bindings,93 source bindings and both freeze bindings; check all four canonical-LF relations and the main relative link. Report the freeze's self identity only in the final handoff. Do not overwrite this first freeze or the frozen main/source; any correction needs a separately identified successor or addendum."
+}

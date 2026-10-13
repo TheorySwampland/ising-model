@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第六十批：原共同输出的停止似然预算与删除分数能量（2026-10-13）
+
+[报告](output/batch-60.md) · [采用核对](work/review-batch-60.md) · [来源](input/batch60-source.json)。原完整3D目标OPEN。
+
+- [SLP七件](work/original-gram-stopped-likelihood-budget.md)已获完整非作者独审1票及真实作者接收；本批发布采用0新数学票。
+- 对 J=∫(||d_C||²+||d_D||²)、σ_b=inf{J≥b}，证明 E_actual[K(t∧σ_b)|k,C,D]≤exp(3b)。原 PT 联合矩支付 trace^(1/3) 与 sqrt(mass) 的明确随机预算，所有非负参数、半径及严格端点均按正文。
+- 确定时间的原似然加权退出项 E[K(t)1_{σ_b≤t}]、moving H 的带符号 Gram 因子、统一正时间删除 HS 能量及原三维全题仍 OPEN。单独退出概率、初始矩或停止值不能代替它们。
+- [前批实际回执](input/batch59-publication-receipt.json)记录 3084716f 及14件481520B固定raw全部相等。
+
 ### 第五十九批：割集与单环全更新曲率（2026-10-13）
 
 [报告](output/batch-59.md) · [采用核对](work/review-batch-59.md) · [来源](input/batch59-source.json)。原完整3D目标OPEN。
