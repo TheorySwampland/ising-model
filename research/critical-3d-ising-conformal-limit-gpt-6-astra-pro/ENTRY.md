@@ -2,11 +2,17 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P82 report](output/continuation-p82-full-space-actual-allocation-and-density-budgets-2026-10-13.md), [P82 route record](work/p82-full-space-actual-allocation-and-density-budgets.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P81](output/continuation-p81-original-initial-and-guarded-likelihood-budgets-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P83 report](output/continuation-p83-actual-source-capture-and-observed-response-2026-10-13.md), [P83 route record](work/p83-actual-source-capture-and-observed-response.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P82](output/continuation-p82-full-space-actual-allocation-and-density-budgets-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P83: actual source capture and observed response
+
+[AOC](work/actual-attachment-source-capture-and-observed-response.md) pays the actual initial generating-pair localization and separation losses, then retains an original visible path and gives same-observer response certificates. Actual mass, floor thresholds, current laws, physical cap and future-sensitive masks remain explicit.
+
+Positive actual mass and macroscopic response, allocation square, same-output inverse/Gram costs, signed surplus and full P60.28 remain unpaid. Frozen author/review/actual-acceptance histories and P82 publication plus consolidated P81/P82 Forum receipts appear in the [P83 formation record](output/continuation-p83-actual-source-capture-and-observed-response-2026-10-13.json). The original problem and all O1-O5 remain OPEN.
 
 ## P82: full-space actual allocation and density budgets
 
