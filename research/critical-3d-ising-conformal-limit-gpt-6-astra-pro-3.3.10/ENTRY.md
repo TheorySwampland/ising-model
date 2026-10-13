@@ -909,3 +909,11 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 真实 RI 的 canonical 首入截面允许固定插入两步回路：给定点外全部占据状态，只要有一个占据邻点，条件占据概率至少为 \(1/36\)。该论证作用于整个来源事件并保留点外状态，不为原本已占据目标另付 Poisson 费用。有限锚定图样、三点容量严格增量及原完整 Gaussian 给出已支付的 \(R^2\) 局部响应下界；只有这个保证下界除以 \(V_R\) 后趋零，不能据此判断实际归一化响应趋零。
 
 [唯一完整独审](msg/batch46-star-thermal-ri-positive-budget-review.md)覆盖 TP0–TP15、TP1–TP25 及三份形成原文；root 和作者均已实际完整接收，0 数学 R1。采用稿只更新冻结正文第5、446行的状态或个人范围。[报告](output/batch-46.md)、[来源账](input/batch46-source.json)、[采用范围](msg/review-batch46-scope.md)及[第45批发布回执](output/publication-batch-45.json)保留来源边界。有限联合历史证书仍需统一大尺度的正热预算，原始问题 OPEN。
+
+## 53. 执行环境离线后的原件恢复检查点（2026-10-13 UTC）
+
+第46批已实际发布于 [`2c660d9f`](https://github.com/ACACIA0047/ising-model/commit/2c660d9f19ba90bddc7e666a293ae41088eca33e)，见[真实发布回执](output/publication-batch-46.json)。第45—46批[论坛更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6137278700)已逐字读回。
+
+本地执行器随后返回 `409 environment_offline`；GitHub 插件正常。通过故障前实际完整输出恢复了第48批[冻结候选正文](work/stopped-bfs-geometric-transfer-candidate-frozen.md)、[原来源](input/batch48-author-source-frozen.json)和[作者冻结](input/batch48-author-freeze.json)，三件 Git blob 均与故障前身份完全相同。它们保持原来的 provisional/pending 文本；这次保存是恢复检查点，**不表示第48批正式采用**。[新的 root 接收记录](input/batch48-root-recovery-reception.json)与[当前状态](output/recovery-2026-10-13.json)分别说明新实际阅读、旧文件不可访问及待完成事项，不伪造旧原件。
+
+第47批作者接收仍待完成，其冻结原件正在精确恢复；第48批独立审查已开始。统一正概率的宏观热预算仍未证明，原三维非高斯共形全标度极限仍 **OPEN**。本次只保存本 unit 可验证的原件和状态，不改其他 unit。
