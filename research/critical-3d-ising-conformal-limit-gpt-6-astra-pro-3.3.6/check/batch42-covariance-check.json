@@ -1,0 +1,78 @@
+{
+  "status": "all finite checks passed",
+  "review_status": "author calibration; independent nonauthor review pending",
+  "critical_model_claim": false,
+  "exact_arithmetic": "Fraction; rational Boltzmann weights and rigorous log(2) lower bound",
+  "log_two_lower": "9443662622785393135066238615529291327296/13624325233720948163518982443619506174725",
+  "log_two_upper": "29380283715332334197983861603998305670257/42386789616020727619836834269038463654700",
+  "log_two_interval_width": "1/5211407614355670644406252",
+  "model": [
+    {
+      "name": "disjoint_independent",
+      "vertices": 2,
+      "states": 4,
+      "exact_covariance_bound": 64,
+      "exact_ghs_auxiliary_check": 64,
+      "exact_signed_domination": 4
+    },
+    {
+      "name": "single_spin",
+      "vertices": 1,
+      "states": 2,
+      "exact_covariance_bound": 64,
+      "exact_ghs_auxiliary_check": 64,
+      "exact_signed_domination": 4
+    },
+    {
+      "name": "edge_zero_field_coordinate",
+      "vertices": 2,
+      "states": 4,
+      "exact_covariance_bound": 64,
+      "exact_ghs_auxiliary_check": 64,
+      "exact_signed_domination": 4
+    },
+    {
+      "name": "inhomogeneous_path",
+      "vertices": 4,
+      "states": 16,
+      "exact_covariance_bound": 64,
+      "exact_ghs_auxiliary_check": 64,
+      "exact_signed_domination": 4
+    },
+    {
+      "name": "four_cycle",
+      "vertices": 4,
+      "states": 16,
+      "exact_covariance_bound": 64,
+      "exact_ghs_auxiliary_check": 64,
+      "exact_signed_domination": 4
+    },
+    {
+      "name": "cube",
+      "vertices": 8,
+      "states": 256,
+      "exact_covariance_bound": 64,
+      "exact_ghs_auxiliary_check": 64,
+      "exact_signed_domination": 4
+    }
+  ],
+  "total_exact_covariance_bound": 384,
+  "total_exact_ghs_auxiliary_check": 384,
+  "total_exact_signed_domination": 24,
+  "hole": {
+    "true_cut_multiplicity": [
+      2,
+      1,
+      1,
+      0,
+      1
+    ],
+    "V_original": "8729375/67337",
+    "delta_original": "1206973990223/2438463612500",
+    "Q_hole": "2303/257",
+    "exact_original_unit_bound": 3,
+    "log_mgf_80_digit_noninterval_diagnostic": 12
+  },
+  "checker_sha256": "01ed398b2b1a3004a66ec32c2c54eb83ff2b025296c3ef1d8a52869b128d8d8f",
+  "dependency_sha256": "e8d5f149371c86860526667e90801e1bd58d6bfa7244c0716d7927f2165b9af9"
+}
