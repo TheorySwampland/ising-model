@@ -1,0 +1,136 @@
+{
+  "schema": "ising335-CAH-author-freeze-v1",
+  "date_utc": "2026-10-12",
+  "candidate": "CAH-author-v1",
+  "unit": "Ising 3.3.5",
+  "author": "/root/advance_matrix_marks",
+  "formed_after_utc": "2026-10-12T20:33:44.702124+00:00",
+  "status": {
+    "author_hand_derivation": "Complete, with actual full author readback of the final main and source before this freeze.",
+    "independent_review": "Pending this candidate's own complete independent nonauthor review.",
+    "new_independent_mathematical_votes": 0,
+    "new_adoption_votes": 0,
+    "root_author_side_independent_votes": 0,
+    "predecessor_votes_transferred": 0,
+    "original_problem": "OPEN"
+  },
+  "frozen_objects": [
+    {
+      "path": "/workspace/scratch/d781838df207/matrix_mark_research/cycle_arbitrary_update_followup/cycle-arbitrary-update-hitting-curvature.md",
+      "bytes": 23813,
+      "lf": 386,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "f8542217f04b48d180d4ed152bd2dbb4de295da3bd8dbac1d6498b7ac285934f",
+      "git_blob_sha1": "ab65c8d526496a98afa4fb7d0dfc548ab950f07c"
+    },
+    {
+      "path": "/workspace/scratch/d781838df207/matrix_mark_research/cycle_arbitrary_update_followup/cycle-arbitrary-update-hitting-curvature-source.json",
+      "bytes": 16833,
+      "lf": 321,
+      "cr": 0,
+      "nul": 0,
+      "final_lf": true,
+      "sha256": "33e86df19eda528f5d8637dd22cb54be5ac0e473da1b0d3e44bb5dd6e7c7cc0e",
+      "git_blob_sha1": "ba0264916e10c7b193da52dd0770c008182118bd"
+    }
+  ],
+  "actual_completed_author_reading": {
+    "main": {
+      "ranges_lf": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          386
+        ]
+      ],
+      "all_386_lf": true,
+      "untruncated": true,
+      "after_last_edit": true
+    },
+    "source": {
+      "ranges_lf": [
+        [
+          1,
+          321
+        ]
+      ],
+      "all_321_lf": true,
+      "untruncated": true,
+      "after_last_edit": true
+    },
+    "completed_by_utc": "2026-10-12T20:33:44.702124+00:00",
+    "own_input_new_body_ranges": "MCC1-180 and358-506 (329 distinct LF); CSH1-62 and364-434 (133 distinct LF); total462. Historical full author reception is separately recorded in source, not recounted as a new read."
+  },
+  "author_self_check": {
+    "role": "Author self-check only, not a mathematical independent review.",
+    "constant_mark": "Re-derived MCC9 using p=(1+m_i)/2, conditional covariance and both affine slopes, including every repeated label. Strict covariance current uses 2 only on positive-coupling edges, 0 on zero edges.",
+    "general_graph_separator": "If phi=1 on i-containing support and 0<=phi<=1, subtracting constant1 gives the nonnegative (1-phi) deletion-score square; the r-i separator condition supplies that exact support fact.",
+    "cycle_cases": "Root/source updates, endpoint hits and empty set handled explicitly. Two-sided hits use the separator theorem. One-sided hits equal the nearest-to-r singleton on every avoiding-i interval; only the nonnegative containing-i remainder is added. No OR-product closure assumption.",
+    "full_source": "Exactly w_x G_xr/F_r, all original sources including x=r, unchanged q/w and full denominator. Zero channels use raw weights.",
+    "B_Gram": "Deleted-root path, endpoints, diagonal empty-edge product, root row/column constants and all ordered Gram terms retained. Same-root D fixed during differentiation. No B PSD assumption.",
+    "score_pairing": "First each i and fixedD, then q_i sum. d already contains sqrt(q). Only then multiply Q_r(D)R_D^2, sum D and original root weights, and exchange C/D. Original T0/Pi and component mean square retained.",
+    "actual_output": "One original sample and all original clocks; same full observation space for p and both deleted zero-signal densities; exact common p_t^-3 and every N_CD retained. Gaussian bounds justify finite integrals.",
+    "zero_boundary": "Endpoint normalization only G_xr>0, mixed normalization only F_r>0, original pair raw identity q_r Qhat_r(C)Qhat_r(D), Pi ratio only T0>0; finite-coupling and Gaussian continuity. Source-free blocks get no extra spectral cap."
+  },
+  "author_attribution": {
+    "MM": "New separator comparison and cycle all-update classification/extension.",
+    "MCC": "Original current and curvature identities, constant formula, contained-update support, original Gram post-pairing/gradient/density algebra retain priority.",
+    "CSH": "The already reviewed complete-source singleton theorem A is a premise; its independent vote remains attached only to CSH.",
+    "root": "Disclosed Gram-cone author; author-side direction, manual separator/cycle confirmation and precise original pairing/scope feedback. Zero independent CAH votes."
+  },
+  "pre_freeze_administrative_verification": {
+    "checked_at_utc": "2026-10-12T20:33:44.702124+00:00",
+    "new_source_identity_descriptors": 11,
+    "all_new_source_bindings_match": true,
+    "protected_old_objects": 61,
+    "protected_manifest_sha256": "1d0a9d06345686d9a2a6380df7f14105ce7c38ffe5ec3d1ec5e4d80128b7ab53",
+    "inherited_original_source_recheck_at_utc": "2026-10-12T20:30:52.861499+00:00",
+    "five_original_carrier_descriptor_counts": {
+      "cycle-source-complete-hitting-curvature-source.json": 14,
+      "cycle-source-complete-hitting-curvature-author-freeze.json": 15,
+      "cycle-neighbor-source-hitting-curvature-source.json": 10,
+      "cycle-neighbor-source-hitting-curvature-author-freeze.json": 11,
+      "theta-uniform-slice-hitting-curvature-author-freeze.json": 19
+    },
+    "all_69_original_source_bindings_match": true,
+    "failure_count": 0,
+    "mathematical_programs": 0
+  },
+  "old_protection_reproduction": {
+    "source_field": "protected_baseline",
+    "carrier": "The source binds CSH-author-acceptance-evidence, whose protection.protected_records lists58 exact old identities.",
+    "construction": "Union those58 with all nine source direct_inputs identities and the source-bound final batch56 adoption review, deduplicate absolute paths:61 old objects.",
+    "digest": "1d0a9d06345686d9a2a6380df7f14105ce7c38ffe5ec3d1ec5e4d80128b7ab53",
+    "serialization": "Standard path/bytes/lf/cr/nul/final_lf/sha256/git_blob_sha1 identity records, sorted by absolute path, compact JSON sort_keys=True with one LF per record, UTF-8.",
+    "no_old_objects_modified": true
+  },
+  "precise_limits": [
+    "General graphs: only the stated separator/support lemma, not all hitting or all B/g.",
+    "Cycle class: all updates, all sources, coverage and fixed B/fixed-D Gram; no mark-product or arbitrary-upset closure and no gluing theorem.",
+    "Actual score-to-mass comparison and fixed-B gradient bound retain K(t)=E_Pi0 N_CD(M_C+M_D). K(t) has no uniform/small-time payment here.",
+    "No TG/DC numerical tail bound, PG zero-field-to-positive-time substitution, or SAT single-clock restart is used.",
+    "No moving deletion covariance/fourth-tensor budget or original critical3D full-limit theorem is proved.",
+    "The general all-mark curvature obstruction and the distinct unresolved fixed-mark global domination statement are not conflated."
+  ],
+  "writes": [
+    "matrix_mark_research/cycle_arbitrary_update_followup/cycle-arbitrary-update-hitting-curvature.md",
+    "matrix_mark_research/cycle_arbitrary_update_followup/cycle-arbitrary-update-hitting-curvature-source.json",
+    "matrix_mark_research/cycle_arbitrary_update_followup/cycle-arbitrary-update-hitting-curvature-author-freeze.json"
+  ],
+  "postfreeze_policy": "Do not overwrite these identified main/source bytes or the inherited frozen inputs. Any required mathematical correction must be separately identified. New nonauthor review and later author reception are separate records with their own actual reading and votes.",
+  "finalization_boundary": "This freeze does not claim its own future readback or recursively hash itself. After saving, its full body must be actually read, all source/freeze descriptors and61 old identities rechecked, original69 descriptors reconfirmed, and the exact three-file directory and intended texts verified. Only then supply the final three identities and completion time in the handoff.",
+  "methods": {
+    "python": "uv run, file identity and JSON administration only",
+    "math_programs": 0,
+    "old_diagnostic_reruns": 0,
+    "remote_reads": 0,
+    "remote_writes": 0,
+    "other_unit_writes": 0,
+    "AGENTS2_body_reads": 0
+  }
+}

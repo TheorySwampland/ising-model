@@ -1,5 +1,13 @@
 # Input
 
+## 第五十九批来源：CAH全更新曲率（2026-10-13）
+
+[batch59-source.json](batch59-source.json)绑定CAH七原件、精确副本、RCO完整非作者独审与MM主要作者接收。RCO一张CAH数学票；MM/root作者侧和[发布采用核对](../work/review-batch-59.md)均0新数学票，历史pending不回写。
+
+一般图只采用割集/支持条件；正单环采用全部source/更新下的命中、B条目与fixed-D原Gram。MCC及CSH的旧代数/单点定理保留优先权，原实际N、K(t)、共同p⁻³和移动H仍未支付。
+
+[第58批实际回执](batch58-publication-receipt.json)确认f85562e9与14件501273B固定raw。第59批11新+3导航=14，994/19/1013变为1005 blobs/19目录/1024项；991旧非导航、其他13unit及根/共享项原样继承，执行时仍取最新main。
+
 ## 第五十八批来源：PT完整独审与真实作者接收（2026-10-12）
 
 [batch58-source.json](batch58-source.json)逐件绑定PT七原件、精确work副本、CO完整独审及RCO实际作者接收。CO一张PT非作者票，root/RCO作者侧与[发布采用核对](../work/review-batch-58.md)均0新数学票，历史pending不回写。

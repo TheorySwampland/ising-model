@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第五十九批：割集与单环全更新曲率（2026-10-13）
+
+[报告](output/batch-59.md) · [采用核对](work/review-batch-59.md) · [来源](input/batch59-source.json)。原完整3D目标OPEN。
+
+- [CAH七件](work/cycle-arbitrary-update-hitting-curvature.md)完成接收：一般有限图割集/支持比较，正单环任意source、任意更新和命中mark，随之得到原B与fixed-D完整Gram。
+- 先对固定D逐更新使用曲率，再用原D/root权配对，得到原Pi0固定场score-to-mass界；不对R_D²求导，不改原组件法则，不假设B为PSD。
+- 实际输出保留N_CD与共同p⁻³，梯度费用≤2K(t)仅是有限模型比较。统一K(t)、moving Hessian和原第四张量尚未支付。
+- RCO完整非作者CAH独审1票、MM实际作者接收完成；[第58批实际回执](input/batch58-publication-receipt.json)记录f85562e9及14件501273B固定raw全部相等。
+
 ### 第五十八批：原 Gram 质量／迹全阶联合矩（2026-10-12）
 
 [报告](output/batch-58.md) · [采用核对](work/review-batch-58.md) · [来源](input/batch58-source.json)。原完整3D目标OPEN。

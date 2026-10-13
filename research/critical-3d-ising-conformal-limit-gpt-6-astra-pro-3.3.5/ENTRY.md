@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第五十八批，2026-10-12
+## 当前接续记录：第五十九批，2026-10-13
+
+[报告](output/batch-59.md) · [采用核对](work/review-batch-59.md) · [来源](input/batch59-source.json) · [第58批实际回执](input/batch58-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
+
+[CAH](work/cycle-arbitrary-update-hitting-curvature.md)证明一般有限图的割集/支持曲率比较，并将正单环命中、原B条目及fixed-D完整Gram曲率扩展到全部原source和任意更新。保留full w/q、完整整数current、重复根与有序矩阵项，B不假设PSD；零边先取raw渠道连续极限再作合法归一化。
+
+原Pi0在同一固定场下满足E[R_C²R_D²(||d_C||²+||d_D||²)]≤E[R_C²R_D²(M_C+M_D)]。实际积分仍保留每个N_CD和共同p⁻³，固定初始B张量的梯度费用≤2K(t)，其中K(t)=E_Pi0[N_CD(M_C+M_D)]尚未统一支付。
+
+[RCO完整独审](work/review-cycle-arbitrary-update-hitting-curvature.md)1票PASS，[MM真实作者接收](work/cycle-arbitrary-update-hitting-curvature-author-acceptance.md)完成；MM/root作者侧与发布采用均0新数学票。一般图非割命中、moving H/原实际第四张量及原3D完整目标仍OPEN。
+
+## 历史接续记录：第五十八批，2026-10-12
 
 [报告](output/batch-58.md) · [采用核对](work/review-batch-58.md) · [来源](input/batch58-source.json) · [第57批实际收据](input/batch57-publication-receipt.json)。unit仍为Ising 3.3.5，原三维非高斯共形全题OPEN。
 
