@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第六十九批：组件可预测阻尼与联合质量、阻尼率费用（2026-10-13）
+
+[报告](output/batch-69.md) · [0票采用](work/review-batch-69.md) · [来源](input/batch69-source.json)。原完整3D目标OPEN。
+
+- [CPD七件](work/original-gram-component-predictable-damping.md)有新完整非作者独审1票及CDF真实共同作者接受；作者0、发布采用0新票。
+- 组件可预测正部阻尼保留同一完整路径的原一次Gram平方；固定p>1时其p次幂自身为超鞅，给出有界停止条件重启、全时最大尾及0<r<p最大矩。 联合质量与阻尼率费用≤(4p−1)/(4(p−1))、评分能量费用≤1/(4(p−1))；p=2时分别7/4、1/4，最大一阶矩≤2。
+- 原未阻尼差额含未来K_t/K_v且未付；无原未阻尼超鞅、统一下比较或原正时间预算宣称。完整3D非Gaussian共形目标OPEN。
+- [第68批实际回执](input/batch68-publication-receipt.json)确认2357f8fb及14件419418 B固定raw全等；直接MCS、原阅读控制与canonical指令准确映射。
+
 ### 第六十八批：逐叶平衡的非均匀双枢纽图三阶界（2026-10-13）
 
 [报告](output/batch-68.md) · [采用核对](work/review-batch-68.md) · [来源](input/batch68-source.json)。原完整3D目标OPEN。

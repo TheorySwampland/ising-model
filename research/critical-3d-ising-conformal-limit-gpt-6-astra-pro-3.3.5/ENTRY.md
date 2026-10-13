@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十八批，2026-10-13
+## 当前接续记录：第六十九批，2026-10-13
+
+[报告](output/batch-69.md) · [0票采用](work/review-batch-69.md) · [来源](input/batch69-source.json) · [第68批实际回执](input/batch68-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[CPD](work/original-gram-component-predictable-damping.md)：组件可预测正部阻尼保留同一完整路径的原一次Gram平方；固定p>1时其p次幂自身为超鞅，给出有界停止条件重启、全时最大尾及0<r<p最大矩。
+
+联合质量与阻尼率费用≤(4p−1)/(4(p−1))、评分能量费用≤1/(4(p−1))；p=2时分别7/4、1/4，最大一阶矩≤2。
+
+原未阻尼差额含未来K_t/K_v且未付；无原未阻尼超鞅、统一下比较或原正时间预算宣称。完整3D非Gaussian共形目标OPEN。
+
+完整非作者非盲独审1票、CDF真实共同作者接收，作者0、发布采用0新数学票；审者MCS/STPL作者关系已披露，原完整源/率/T0/对角/p⁻³保留。
+
+## 历史接续记录：第六十八批，2026-10-13
 
 [报告](output/batch-68.md) · [采用核对](work/review-batch-68.md) · [来源](input/batch68-source.json) · [第67批实际回执](input/batch67-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
 
