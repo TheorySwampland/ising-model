@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P78 report](output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.md), [P78 route record](work/p78-actual-scalar-response-and-original-singleton-fee.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P77](output/continuation-p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
+Start with the [current research plan](input/research-plan.json), [P79 report](output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.md), [P79 route record](work/p79-moving-deletion-locality-and-original-small-hull-cost.md), and [P62 all-unit audit](work/continuation-audit-p62-2026-10-12.md). Published [P78](output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.md) and earlier batches retain their historical scopes. See the [generated status](output/status.md) and [catalogue](CATALOG.md).
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P79: moving deletion locality and original small-hull costs
+
+[MDL](work/supported-component-locality-for-moving-deletion-marks.md) proves exact finite moving-deletion locality on one-attachment decompositions with positive original observation rates. Its five/eight/twelve-label signed transports retain complete currents, original source weights, likelihood factors, normalization and the same Gaussian output. Uniform growing-core fees and positive response remain unproved.
+
+[SHM](work/small-plane-hull-mass-and-original-fine-count-cost.md) pays a fixed protected-hull/count logarithmic allowance and gives necessary original fine-count costs for actual dense/spatial small-hull mass, with singleton coefficient one. The same selected-collapse family, full q, ambient dense gate and true exterior remain. Actual source masses and residual information are unpaid.
+
+Complete reviews, actual author acceptances, exact histories, reversible bibliography mappings and P78 publication/Forum receipts are in the [P79 formation record](output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.json). Continue the genuine original fees, joint cavity/source masses and positive response. The original problem and all O1–O5 remain OPEN.
 
 ## P78: actual scalar response and the original singleton fee
 

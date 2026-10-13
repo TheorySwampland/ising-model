@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1945 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1968 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (375)
+## Derivation and working note (378)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/actual-attachment-cost-and-scalar-pool-response.md](work/actual-attachment-cost-and-scalar-pool-response.md)
@@ -294,6 +294,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/p76-original-gram-magnetization-and-sourced-plane-tail-payments.md](work/p76-original-gram-magnetization-and-sourced-plane-tail-payments.md)
 * [work/p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information.md](work/p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information.md)
 * [work/p78-actual-scalar-response-and-original-singleton-fee.md](work/p78-actual-scalar-response-and-original-singleton-fee.md)
+* [work/p79-moving-deletion-locality-and-original-small-hull-cost.md](work/p79-moving-deletion-locality-and-original-small-hull-cost.md)
 * [work/parallel-augmentation-modulus.md](work/parallel-augmentation-modulus.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
@@ -342,6 +343,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/single-stop-prediction-budget.md](work/single-stop-prediction-budget.md)
 * [work/singleton-cavity-and-original-count-fee.md](work/singleton-cavity-and-original-count-fee.md)
 * [work/small-magnetization-signs-after-linear-curl-vanishes.md](work/small-magnetization-signs-after-linear-curl-vanishes.md)
+* [work/small-plane-hull-mass-and-original-fine-count-cost.md](work/small-plane-hull-mass-and-original-fine-count-cost.md)
 * [work/source-averaged-current-transfer.md](work/source-averaged-current-transfer.md)
 * [work/source-cluster-capacity-and-deletion.md](work/source-cluster-capacity-and-deletion.md)
 * [work/source-cluster-collision.md](work/source-cluster-collision.md)
@@ -358,6 +360,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/star-overlap-information.md](work/star-overlap-information.md)
 * [work/stopped-source-hit-comparison.md](work/stopped-source-hit-comparison.md)
 * [work/strip-binary-even-gap.md](work/strip-binary-even-gap.md)
+* [work/supported-component-locality-for-moving-deletion-marks.md](work/supported-component-locality-for-moving-deletion-marks.md)
 * [work/survival-weighted-occupation-transport.md](work/survival-weighted-occupation-transport.md)
 * [work/terminal-clearing-under-actual-attachment-densities.md](work/terminal-clearing-under-actual-attachment-densities.md)
 * [work/terminal-compression-comparison.md](work/terminal-compression-comparison.md)
@@ -543,7 +546,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (505)
+## Input and decision registry (516)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -1049,6 +1052,17 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/received/p78/c71e85508d1971e4288648737fd17c8ed3c38daa-PMS-review.md.txt](input/received/p78/c71e85508d1971e4288648737fd17c8ed3c38daa-PMS-review.md.txt)
 * [input/received/p78/ccfa2993e44d3e15e695c8a92bafa1da247b48a4-WE-review-comparison.md.txt](input/received/p78/ccfa2993e44d3e15e695c8a92bafa1da247b48a4-WE-review-comparison.md.txt)
 * [input/received/p78/f7f1063fedcbc6adc4824f937328c9744f0cd159-u332-batch131-report.md.txt](input/received/p78/f7f1063fedcbc6adc4824f937328c9744f0cd159-u332-batch131-report.md.txt)
+* [input/received/p79/14c93b27f3375e854137ecf19b4badb4954aef1a-CPG-main.md.txt](input/received/p79/14c93b27f3375e854137ecf19b4badb4954aef1a-CPG-main.md.txt)
+* [input/received/p79/1637f967ac17b20b6308e44c0d37e44ca7573943-PLM-review.md.txt](input/received/p79/1637f967ac17b20b6308e44c0d37e44ca7573943-PLM-review.md.txt)
+* [input/received/p79/56b9dd015ad2906e521e6d72ad2b51f6b31df7b8-PLM-acceptance.md.txt](input/received/p79/56b9dd015ad2906e521e6d72ad2b51f6b31df7b8-PLM-acceptance.md.txt)
+* [input/received/p79/75f6e61810fb2ac41a9925ea6ce5fd6dd7057b76-SCE-main.md.txt](input/received/p79/75f6e61810fb2ac41a9925ea6ce5fd6dd7057b76-SCE-main.md.txt)
+* [input/received/p79/7b86bad6a3e9f81259296abd23afc89583b0c770-cyclic-hub-original-energy-compatibility.md.txt](input/received/p79/7b86bad6a3e9f81259296abd23afc89583b0c770-cyclic-hub-original-energy-compatibility.md.txt)
+* [input/received/p79/8c86b76df22054731c68e5fd9e2e4d2f97f86e85-SCE-acceptance-postread.json.txt](input/received/p79/8c86b76df22054731c68e5fd9e2e4d2f97f86e85-SCE-acceptance-postread.json.txt)
+* [input/received/p79/bf939dec9397befb654c8ad36ddb4e7ed5fcdbb2-CPG-acceptance-postread.json.txt](input/received/p79/bf939dec9397befb654c8ad36ddb4e7ed5fcdbb2-CPG-acceptance-postread.json.txt)
+* [input/received/p79/c394cc5f70b8627e97dd762c4d628d035344bf08-SCE-actual-author-acceptance.json.txt](input/received/p79/c394cc5f70b8627e97dd762c4d628d035344bf08-SCE-actual-author-acceptance.json.txt)
+* [input/received/p79/cdb45568a6c5dd68422686d28fac4b62ace1d351-PLM-main.md.txt](input/received/p79/cdb45568a6c5dd68422686d28fac4b62ace1d351-PLM-main.md.txt)
+* [input/received/p79/dd240eb85103b7007cb0d0a6d3af94126124c547-CPG-actual-author-acceptance.json.txt](input/received/p79/dd240eb85103b7007cb0d0a6d3af94126124c547-CPG-actual-author-acceptance.json.txt)
+* [input/received/p79/e002db91564e7e4b7198ffd03ecbd46c686763b7-two-terminal-current-pushforward.md.txt](input/received/p79/e002db91564e7e4b7198ffd03ecbd46c686763b7-two-terminal-current-pushforward.md.txt)
 * [input/research-plan.json](input/research-plan.json)
 
 ## Pending recovery (20)
@@ -1074,7 +1088,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (202)
+## Proof review (204)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -1238,6 +1252,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p77-terminal-clearing-under-actual-attachment-densities.md](work/review-p77-terminal-clearing-under-actual-attachment-densities.md)
 * [work/review-p78-actual-attachment-cost-and-scalar-pool-response.md](work/review-p78-actual-attachment-cost-and-scalar-pool-response.md)
 * [work/review-p78-singleton-cavity-and-original-count-fee.md](work/review-p78-singleton-cavity-and-original-count-fee.md)
+* [work/review-p79-small-plane-hull-mass-and-original-fine-count-cost.md](work/review-p79-small-plane-hull-mass-and-original-fine-count-cost.md)
+* [work/review-p79-supported-component-locality-for-moving-deletion-marks.md](work/review-p79-supported-component-locality-for-moving-deletion-marks.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -1319,7 +1335,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (277)
+## Result and check report (279)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1391,6 +1407,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/continuation-p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information-2026-10-13.md](output/continuation-p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information-2026-10-13.md)
 * [output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.json](output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.json)
 * [output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.md](output/continuation-p78-actual-scalar-response-and-original-singleton-fee-2026-10-13.md)
+* [output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.json](output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.json)
+* [output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.md](output/continuation-p79-moving-deletion-locality-and-original-small-hull-cost-2026-10-13.md)
 * [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
 * [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -1599,7 +1617,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (376)
+## Source record (381)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/actual-attachment-cost-and-scalar-pool-response-adoption.json](input/sources/actual-attachment-cost-and-scalar-pool-response-adoption.json)
@@ -1889,6 +1907,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p76-original-gram-magnetization-and-sourced-plane-tail-payments.json](input/sources/p76-original-gram-magnetization-and-sourced-plane-tail-payments.json)
 * [input/sources/p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information.json](input/sources/p77-actual-terminal-fees-nonlinear-curl-and-cyclic-plane-information.json)
 * [input/sources/p78-actual-scalar-response-and-original-singleton-fee.json](input/sources/p78-actual-scalar-response-and-original-singleton-fee.json)
+* [input/sources/p79-moving-deletion-locality-and-original-small-hull-cost.json](input/sources/p79-moving-deletion-locality-and-original-small-hull-cost.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)
@@ -1938,6 +1957,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/singleton-cavity-and-original-count-fee.json](input/sources/singleton-cavity-and-original-count-fee.json)
 * [input/sources/small-magnetization-signs-after-linear-curl-vanishes-adoption.json](input/sources/small-magnetization-signs-after-linear-curl-vanishes-adoption.json)
 * [input/sources/small-magnetization-signs-after-linear-curl-vanishes.json](input/sources/small-magnetization-signs-after-linear-curl-vanishes.json)
+* [input/sources/small-plane-hull-mass-and-original-fine-count-cost-adoption.json](input/sources/small-plane-hull-mass-and-original-fine-count-cost-adoption.json)
+* [input/sources/small-plane-hull-mass-and-original-fine-count-cost.json](input/sources/small-plane-hull-mass-and-original-fine-count-cost.json)
 * [input/sources/source-averaged-current-transfer.json](input/sources/source-averaged-current-transfer.json)
 * [input/sources/source-cluster-collision.json](input/sources/source-cluster-collision.json)
 * [input/sources/source-free-articulation-and-original-core-information-adoption.json](input/sources/source-free-articulation-and-original-core-information-adoption.json)
@@ -1951,6 +1972,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/sq-h-common-scale-geometry.json](input/sources/sq-h-common-scale-geometry.json)
 * [input/sources/squarefree-cosh-product.json](input/sources/squarefree-cosh-product.json)
 * [input/sources/stopped-source-hit-comparison.json](input/sources/stopped-source-hit-comparison.json)
+* [input/sources/supported-component-locality-for-moving-deletion-marks-adoption.json](input/sources/supported-component-locality-for-moving-deletion-marks-adoption.json)
+* [input/sources/supported-component-locality-for-moving-deletion-marks.json](input/sources/supported-component-locality-for-moving-deletion-marks.json)
 * [input/sources/survival-weighted-occupation-transport.json](input/sources/survival-weighted-occupation-transport.json)
 * [input/sources/terminal-clearing-under-actual-attachment-densities-adoption.json](input/sources/terminal-clearing-under-actual-attachment-densities-adoption.json)
 * [input/sources/terminal-clearing-under-actual-attachment-densities.json](input/sources/terminal-clearing-under-actual-attachment-densities.json)

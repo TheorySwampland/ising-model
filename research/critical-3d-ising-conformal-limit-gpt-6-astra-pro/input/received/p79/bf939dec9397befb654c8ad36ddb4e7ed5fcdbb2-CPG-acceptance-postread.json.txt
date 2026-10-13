@@ -1,0 +1,111 @@
+{
+  "schema": "ising331-CPG-author-acceptance-actual-post-freeze-selfread-v1",
+  "actor": "/root/plane_core_successor",
+  "unit": "Ising 3.3.1",
+  "created_after_actual_full_reads_utc": "2026-10-13T00:11:19.036076+00:00",
+  "actual_acceptance_utc": "2026-10-13T00:10:08.681039+00:00",
+  "actual_freeze_utc": "2026-10-13T00:10:54.602855+00:00",
+  "three_core_identities": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/retained-small-middle/author-acceptance/author-acceptance.json",
+      "bytes": 18297,
+      "lf": 350,
+      "sha256": "a3857bed0d8e595a2824872c5933ea9c5f20e5d74dc7a25daa7d90ef8ffdcd66",
+      "git_blob": "dd240eb85103b7007cb0d0a6d3af94126124c547"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/retained-small-middle/author-acceptance/source-and-preservation-verification.json",
+      "bytes": 32485,
+      "lf": 756,
+      "sha256": "c474b7e76e0ed0b203d9a654078c69c84d6ec0287e487992661807229da8a739",
+      "git_blob": "07b0e2a3d7b38b0fa8c78868fae2a9816ecd661a"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/plane_core_successor/retained-small-middle/author-acceptance/acceptance-freeze.json",
+      "bytes": 11314,
+      "lf": 269,
+      "sha256": "6eed29092a1a7f3cb3e6f0c384cd50137900172af532f51352c3fdc5926ac5f8",
+      "git_blob": "75e4de2e402754e3cb9b683499b6f59f9eff121c"
+    }
+  ],
+  "actual_complete_selfreads": [
+    {
+      "name": "author-acceptance.json",
+      "LF": 350,
+      "ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          350
+        ]
+      ],
+      "chunks": [
+        "514ee4",
+        "74cd23"
+      ]
+    },
+    {
+      "name": "source-and-preservation-verification.json",
+      "LF": 756,
+      "ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          756
+        ]
+      ],
+      "chunks": [
+        "47bdb1",
+        "c54c4b",
+        "97ca5a"
+      ]
+    },
+    {
+      "name": "acceptance-freeze.json",
+      "LF": 269,
+      "ranges": [
+        [
+          1,
+          269
+        ]
+      ],
+      "chunks": [
+        "8b09e4"
+      ]
+    }
+  ],
+  "three_core_total_LF": 1375,
+  "all_three_actually_read_in_full_before_this_record": true,
+  "unrecovered_gap": 0,
+  "clock_after_freeze_fullread": "2026-10-13 00:10:58 UTC",
+  "final_preservation": {
+    "distinct_paths": 284,
+    "all_match": true,
+    "original_author_five_and_review_five_unchanged": true,
+    "all_successor_checkpoints_unchanged": true,
+    "no_frozen_source_or_review_edit": true,
+    "metadata_not_mathematical_reading": true
+  },
+  "actual_received_read_totals": {
+    "review_four_cores": 2106,
+    "review_additional_receipt": 138,
+    "review_total": 2244,
+    "author_main_fresh_full": 454,
+    "fresh_bounded_direct_source_refresh": 476,
+    "same_actor_historical_complete_direct_bodies": 16,
+    "same_actor_historical_complete_direct_LF": 3589
+  },
+  "verdict": "Full exact printed-scope PASS accepted; zero author objections, revisions, repairs, added assumptions or independent votes. One existing CPG noncontributor review by b, zero ancestor votes.",
+  "future_work": "The original retained activity and signed information gap, singleton successor mass/fee budget, PS16 and O1-O5 remain open. Resume the separately preserved successor after this atomic handoff.",
+  "receipt_selfread_status": "This newly created receipt is still to be actually read; its subsequent full reading will be reported outside this immutable record without backfilling."
+}
