@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第六十七批，2026-10-13
+## 当前接续记录：第六十八批，2026-10-13
+
+[报告](output/batch-68.md) · [采用核对](work/review-batch-68.md) · [来源](input/batch68-source.json) · [第67批实际回执](input/batch67-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
+
+[BTH](work/balanced-leaf-two-hub-cubic-six.md)：对恰为K₂,ₙ（n≥2）、每叶两边具有相同有限Jᵢ>0而叶间可不等的零场自由边界图，保留全部原枢纽和叶率，证明完整有序三槽矩阵逐项非负；完整qF≤w给每个Fₖ>0原固定根的保留与裸三阶矩上界6，允许qₖ=0。
+
+新的重复槽系数有源/列方向；共同三叶权的六项比较支付完整互异槽负项，枢纽率全部保留。同叶两边不平衡、额外边、一般图总符号、本图族裸界尖锐性、原Pi₀共同输出正时间退出/moving Hessian和原三维全题仍OPEN；本批没有新增零耦合极限定理。
+
+新完整非作者数学独审1票，resume_cdf_reception实际作者接收；共同作者root及本次发布采用0新数学票。旧THC票不转移，形成路径映射见报告与来源。
+
+## 历史接续记录：第六十七批，2026-10-13
 
 [报告](output/batch-67.md) · [0票采用](work/review-batch-67.md) · [来源](input/batch67-source.json) · [第66批实际回执](input/batch66-publication-receipt.json)。Unit仍为Ising 3.3.5。
 

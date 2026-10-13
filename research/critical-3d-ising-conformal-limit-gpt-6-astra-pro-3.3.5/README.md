@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第六十八批：逐叶平衡的非均匀双枢纽图三阶界（2026-10-13）
+
+[报告](output/batch-68.md) · [采用核对](work/review-batch-68.md) · [来源](input/batch68-source.json)。原完整3D目标OPEN。
+
+- [BTH七件](work/balanced-leaf-two-hub-cubic-six.md)获新完整非作者数学票1，实际作者resume_cdf_reception接收；发布采用新增0票。
+- 对恰为K₂,ₙ（n≥2）、每叶两边具有相同有限Jᵢ>0而叶间可不等的零场自由边界图，保留全部原枢纽和叶率，证明完整有序三槽矩阵逐项非负；完整qF≤w给每个Fₖ>0原固定根的保留与裸三阶矩上界6，允许qₖ=0。
+- 有向重复槽公式与共同三叶权六项比较给出完整全率补偿；至少三个叶率正时互异扇区两枢纽条目仍严格负，与完整矩阵非负相容。
+- 同叶两边不平衡、额外边、一般图总符号、本图族裸界尖锐性、原Pi₀共同输出正时间退出/moving Hessian和原三维全题仍OPEN；本批没有新增零耦合极限定理。
+- [前批实际回执](input/batch67-publication-receipt.json)记录777d0e22及14件411420 B固定raw全等。
+
 ### 第六十七批：组件杀死的原Gram平方与全时间鞅包络（2026-10-13）
 
 [报告](output/batch-67.md) · [0票采用](work/review-batch-67.md) · [来源](input/batch67-source.json)。原完整3D目标OPEN。
