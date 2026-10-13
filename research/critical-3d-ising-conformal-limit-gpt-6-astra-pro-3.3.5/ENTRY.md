@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十五批，2026-10-13
+## 当前接续记录：第七十六批，2026-10-13
+
+[报告](output/batch-76.md) · [0票采用](work/review-batch-76.md) · [来源](input/batch76-source.json) · [第75批实际回执](input/batch75-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[BSR](work/original-gram-bridge-score-reduction.md)：原current端点权与同输出Brownian桥的精确正系数表示；源正耦合分量严格消去后以ρ_*≤1作终端K_t加权两时刻score–HS归约，并给原系数第一指标矩和尾费用。
+
+端点/桥恒等式为有限时精确式；Poincaré归约仅0≤v≤t<1/(4ρ_*)。完整原W_k(C)W_k(D)、一次g/T0、两份外部partition平方和Z(h)逆三次均保留。
+
+正时间原平均对角/两时刻HS仍未付，吸收与Gronwall仅条件判据；初始14/28保留DC/PT旧优先权，原未阻尼/非线性预算和完整3D目标OPEN。
+
+root与CDF共同作者0票，b59新完整非作者非盲独审1票（旧PVU作者关系已披露），root实际作者接受，发表采用0新票。
+
+## 历史接续记录：第七十五批，2026-10-13
 
 [报告](output/batch-75.md) · [0票采用](work/review-batch-75.md) · [来源](input/batch75-source.json) · [第74批实际回执](input/batch74-publication-receipt.json)。Unit仍为Ising 3.3.5。
 

@@ -1,5 +1,13 @@
 # Input
 
+## 第七十六批来源：BSR（2026-10-13）
+
+[batch76-source.json](batch76-source.json)绑定真实七件、三实际外门必要字段、17直接对象/7原节点、两个已发表前提门及只读WDM固定commit；[采用核对](../work/review-batch-76.md)新增0数学票。
+
+原current端点权与同输出Brownian桥的精确正系数表示；源正耦合分量严格消去后以ρ_*≤1作终端K_t加权两时刻score–HS归约，并给原系数第一指标矩和尾费用。 正时间原平均对角/两时刻HS仍未付，吸收与Gronwall仅条件判据；初始14/28保留DC/PT旧优先权，原未阻尼/非线性预算和完整3D目标OPEN。
+
+[前批实际回执](batch75-publication-receipt.json)确认d1c5ec75与14件450654 B固定raw。第76批11新+3导航=14，1181/19/1200变为1192 blobs/19目录/1211项；1178旧非导航及其他unit/根共享项保留。
+
 ## 第七十五批来源：LDR（2026-10-13）
 
 [batch75-source.json](batch75-source.json)绑定真实七件76994 B/1462 LF、作者外门148LF、审者外门108LF和形成门；[采用核对](../work/review-batch-75.md)新增数学票0。

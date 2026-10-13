@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第七十六批：原Gram桥表示与两时刻HS归约（2026-10-13）
+
+[报告](output/batch-76.md) · [0票采用](work/review-batch-76.md) · [来源](input/batch76-source.json)。原完整3D目标OPEN。
+
+- [BSR七件](work/original-gram-bridge-score-reduction.md)：原current端点权与同输出Brownian桥的精确正系数表示；源正耦合分量严格消去后以ρ_*≤1作终端K_t加权两时刻score–HS归约，并给原系数第一指标矩和尾费用。
+- 0≤v≤t<1/(4ρ_*)内保留真正未来K_t，外源自由观察块仅严格独立因子消去，不强加完整谱帽。
+- 正时间原平均对角/两时刻HS仍未付，吸收与Gronwall仅条件判据；初始14/28保留DC/PT旧优先权，原未阻尼/非线性预算和完整3D目标OPEN。
+- 新完整非作者非盲票1，root真实共同作者接收，发表采用新增0；[前批实际回执](input/batch75-publication-receipt.json)确认d1c5ec75与14件450654 B固定raw全等。
+
 ### 第七十五批：低度根归约、有限环与完整原三槽六界（2026-10-13）
 
 [报告](output/batch-75.md) · [0票采用](work/review-batch-75.md) · [来源](input/batch75-source.json)。原完整3D目标OPEN。
