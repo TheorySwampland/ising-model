@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第七十三批：铁磁枢纽边、完整三槽补偿与度三转移边界（2026-10-13）
+
+[报告](output/batch-73.md) · [0票采用](work/review-batch-73.md) · [来源](input/batch73-source.json)。原完整3D目标OPEN。
+
+- [HET七件](work/ferromagnetic-hub-edge-cubic-six.md)有本次完整非作者独审1票和root真实共同作者接受；作者0、发表采用0新票。
+- 严格K₂,ₙ加有限非负枢纽边、每条叶边任意正有限；原完整有序K对全部原q和所有物理根逐项非负，完整原w及qF≤w给固定根保留三阶六界，允许q_k=0。
+- 跨组件枢纽边双current计数为零；重复源精确e^(4J0)因子保留新增P余量，六个有向项完成补偿。度三条件均值及保留根有效边明确局部转移边界。 不推跨J0单调性、负枢纽边、额外边、零叶耦合极限、任意core全局符号或裸六最优性；原加权退出、未阻尼恢复、moving Hessian与完整3D目标OPEN。
+- [第72批实际回执](input/batch72-publication-receipt.json)确认a8ffec3c及14件451660 B固定raw全等；直接UTH/CDF/RSC2、root控制与canonical指令均有准确映射。
+
 ### 第七十二批：悬叶消去与附着树三阶闭包（2026-10-13）
 
 [报告](output/batch-72.md) · [采用核对](work/review-batch-72.md) · [来源](input/batch72-source.json)。原完整3D目标OPEN。

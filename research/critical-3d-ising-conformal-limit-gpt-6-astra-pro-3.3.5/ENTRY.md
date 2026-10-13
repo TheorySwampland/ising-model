@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第七十二批，2026-10-13
+## 当前接续记录：第七十三批，2026-10-13
+
+[报告](output/batch-73.md) · [0票采用](work/review-batch-73.md) · [来源](input/batch73-source.json) · [第72批实际回执](input/batch72-publication-receipt.json)。Unit仍为Ising 3.3.5。
+
+[HET](work/ferromagnetic-hub-edge-cubic-six.md)：严格K₂,ₙ加有限非负枢纽边、每条叶边任意正有限；原完整有序K对全部原q和所有物理根逐项非负，完整原w及qF≤w给固定根保留三阶六界，允许q_k=0。
+
+跨组件枢纽边双current计数为零；重复源精确e^(4J0)因子保留新增P余量，六个有向项完成补偿。度三条件均值及保留根有效边明确局部转移边界。
+
+不推跨J0单调性、负枢纽边、额外边、零叶耦合极限、任意core全局符号或裸六最优性；原加权退出、未阻尼恢复、moving Hessian与完整3D目标OPEN。
+
+完整非作者非盲独审1票、root真实共同作者接受，作者0、发表采用0新票；原current整数全支持、物理重合槽和全部hub率保留。
+
+## 历史接续记录：第七十二批，2026-10-13
 
 [报告](output/batch-72.md) · [采用核对](work/review-batch-72.md) · [来源](input/batch72-source.json) · [第71批实际回执](input/batch71-publication-receipt.json)。unit仍为Ising 3.3.5，原三维全题OPEN。
 
