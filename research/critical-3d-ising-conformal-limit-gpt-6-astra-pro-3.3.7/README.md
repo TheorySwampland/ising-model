@@ -1,8 +1,14 @@
-# Ising 3.3.7 — research status
+# Ising 3.3.7 — continued research
 
-Current scientific batch: **045**. Original nearest-neighbor three-dimensional critical non-Gaussian conformal scaling-limit problem: **OPEN**.
+Original problem: **OPEN**. Latest accepted batch: **046**.
 
-[Batch 045 report](output/batch-045.md) · [Complete proof](work/vacuum-cost-retained-response-cycle-calibration.md) · [Sole complete new review](work/review-vacuum-cost-retained-response-cycle-calibration.md) · [Formation and actual author acceptance](msg/vacuum-cost-retained-response-cycle-calibration.md)
+Batch 046 starts with the complete VMA046 reduction: on all finite simple graphs, with either arbitrary finite nonnegative interactions or any fixed positive interaction cap, existence of a uniform vanishing four-vacuum-current intersection modulus is equivalent to existence of a uniform linear bound. The complete arbitrary-block parity normalizer and exact simple-edge merging are paid. A threshold r<=eps implies A<=4r/eps. Any hypothetical unbounded-ratio family can be genuinely amplified to r->0 and intersection probability at least1-exp(-1), with exact limit if the original probabilities vanish. Neither a working uniform bound nor an initial bad family is proved; fixed-degree, homogeneous and original Z3 closure are not asserted.
+
+The entire object received one new complete scoped PASS, no required correction and no revision round; both contributors actually read and accepted it. Original non-Gaussianity, fixed pure-power normalization, all-real-mesh field and Schwartz-moment convergence, full OS/clustering/regularity and finite-image conformal covariance remain unproved.
+
+- [Scientific report](output/batch-046.md) · [Complete proof](work/vacuum-intersection-modulus-amplification.md) · [Sole complete independent review](work/review-vacuum-intersection-modulus-amplification.md)
+- [Accepted handoff](msg/vacuum-intersection-modulus-amplification.md) · [Formation and actual reception](msg/batch046-formation.md) · [Source custody](input/source-046.json) · [Manifest](output/manifest-046.json)
+- [Actual batch045 publication receipt](msg/publication-045.md) · [Already posted044–045 forum archive](msg/forum-batches044-045.md)
 
 Batch 045 starts with a fixed-coupling degree-two cycle calibration. On a length-m path plus an endpoint chord, r=tanhJ, g=r^m and t=tanhh, the true vacuum-label mass tg/(1+tg) is followed by a fresh lower FK sample. Repair mean and retained response equal tg(1-g)/(2(1+tg)), while full compensation is t(1-g²)/(2(1+tg)). The full variance is (1+g)(1+t)/(2(1+tg)). Exact optimization covers both allowed coefficient families and every bounded selector: normalized repair and all joint witnesses vanish as m grows, while full compensation and optimized budgets retain the positive limit t/(1+t).
 

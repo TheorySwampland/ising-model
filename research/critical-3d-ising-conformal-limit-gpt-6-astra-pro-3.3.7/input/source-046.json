@@ -1,0 +1,257 @@
+{
+  "batch": "046",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Complete VMA046 accepted after one new whole noncontributor review and actual both-author reception. Root accepted whole report. Publication pending.",
+  "baseline": {
+    "commit": "a2008d23d75eeb4d05c72d4729a20e9940b93199",
+    "own_tree": "b0d5efb15046cc303e2acf9d681911b8af31f430",
+    "own_blobs": 640,
+    "readme": {
+      "path": "README.md",
+      "bytes": 146320,
+      "lf": 672,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "4f0dd26a7b39391745d1be1daaec7cb252e61c4a",
+      "sha256": "69c0d281c8ff0f757639e9b3fbd917bd86466bb2956ff492cbcfc8d9f35954c2"
+    }
+  },
+  "science": {
+    "model": "Four independent zero-field/free vacuum currents at the same finite nonnegative interactions on a finite simple graph with distinct terminals; r=Gac, A=root-cluster intersection probability of the two double-current groups.",
+    "classes": "All finite simple graphs, or any fixed B>0 subclass 0<=Je<=B; size and degree unrestricted.",
+    "equivalence": "Existence of a graph-uniform vanishing modulus A<=eta(r), existence of a small-r threshold A<=1/2, existence of some finite uniform linear constant A<=Cr, and existence of some positive-power uniform bound are equivalent.",
+    "threshold": "Reduce eps<=1/2, and eps<=B in capped class. Then threshold implies A<=4r/eps. No actual threshold or linear constant existence is proved.",
+    "parallel": "Arbitrary blocks with only two shared terminals: Z0=product Zi0*d, Zac=product Zi0*o, R=o/d, 1-Aparallel=d^-4 product(1-Ai), retaining every parity label and exact normalizer. No internal series-parallel hypothesis.",
+    "copies": "For m copies, Rm=tanh(m atanhr), dm=((1+r)^m+(1-r)^m)/2>=1, 1-Am=dm^-4(1-A)^m.",
+    "simple": "Only repeated direct ac edges need merging. Per-color multinomial identity gives exact aggregated count weight (sumJ)^N/N!, preserves parity and all four current/root-cluster laws. No FK premise.",
+    "cap": "Direct-edge tilt gives Jdir<=atanhr<=2r forr<=1/2. Chosen floor replication has merged interaction<=eps<=B; ceiling amplification tends tozero. No arbitrary-m cap closure claimed.",
+    "arithmetic": "For0<r<=eps/4 setm=floor(eps/(2r))>=eps/(4r), Rm<=eps, then(1-A)^m>=1/2 givesA<=4(log2)r/eps. Larger r usesA<=1; r0 impliesA0 by positive-edge components.",
+    "conditional_amplification": "IfAk/rk->infinity, rk->0 andmk=ceil(1/Ak) yieldsmkrk<=rk/Ak+rk->0. Legitimate simple graph copies giveRk->0 andAtildek>=1-exp(-1). IfAk->0, mAk->1,d_m->1 andAtildek->1-exp(-1) exactly. No unbounded-ratio family constructed.",
+    "unpaid": [
+      "Existence of any uniform modulus or linear constant",
+      "The specific bound A<=1-(1-r)^4 or coefficient4",
+      "An actual counterexample family",
+      "Fixed-degree/homogeneous/Z3 closure",
+      "Arbitrary four-source and original FCS/response/full conformal target"
+    ]
+  },
+  "formation_reads": {
+    "contributors": [
+      "root / Lacia",
+      "peer032"
+    ],
+    "peer_main": "Actualwhole1–145/146–244 and complete identity, then separateclock04:33:48UTC.",
+    "peer_pre": "Actualwhole81LF and dual identities, then separateclock04:36:05UTC.",
+    "root": {
+      "scope": "Actually mainLF1–145/146–244 whole, allpre81LF, dual exact identities; forming author, zero independent votes",
+      "decision": "Complete author reception; no mathematical/source amendment requested; independent whole review still pending",
+      "clock": {
+        "current_time": "2026-10-13 04:37:35 UTC"
+      }
+    },
+    "pre": {
+      "path": "msg/vacuum-intersection-modulus-amplification.md",
+      "bytes": 10462,
+      "lf": 81,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "b068e6b59d884d6b2a156f6c4e778188993ba23e",
+      "sha256": "c2ec4cfa8f3fcfbf063c92a1a093961e4018e2dcf52be39db796f29fa6c3c9fc"
+    }
+  },
+  "source": {
+    "direct_antecedent": "Own SPR041 parallel-label/current-disjointness formula; priority retained. Every needed argument is fully reproved for arbitrary blocks here.",
+    "objects": [
+      {
+        "path": "work/series-parallel-current-reverse-modulus.md",
+        "bytes": 21703,
+        "lf": 337,
+        "cr": 0,
+        "final_lf": true,
+        "git_blob": "bc76ec3d01d0689bdb8b4fa58a651eb5efa188fd",
+        "sha256": "b7c95c49278054fbb354bde98b35da842c2147f48fc5a53a144593cf4a45f878"
+      },
+      {
+        "path": "work/review-series-parallel-current-reverse-modulus.md",
+        "bytes": 17782,
+        "lf": 121,
+        "cr": 0,
+        "final_lf": true,
+        "git_blob": "d909c7556672cfcc6503794cb70f53ff38af93ff",
+        "sha256": "241014ca4329eb223554080e9667e27ef6847371ba108070feed22393f8c743b"
+      },
+      {
+        "path": "msg/series-parallel-current-reverse-modulus.md",
+        "bytes": 14189,
+        "lf": 146,
+        "cr": 0,
+        "final_lf": true,
+        "git_blob": "be6ded53e360cdb1880cb44d82ffc2b133018bc5",
+        "sha256": "f29fc4386b8c928630f587a577efae06c55cc3fc869ab43f737e5ccb2a174ff8"
+      }
+    ],
+    "peer_actual": "FreshSPR1–215 with an overlappingLF160 across two displayed ranges; no new whole337 read. Personally earlier SPR coauthor/full reception history reused, not expanded.",
+    "root_actual": {
+      "scope": "Fresh mainLF1–230, including complete current normalizers, two-color switching proof, general algebra of parallel labels/nonmeeting and series-parallel envelope proof; partial start of source-leaf section only. Fullmain/review/finalhandoff identities checked. Reuses own earlier whole SPR formation/review reception; no new whole337/121/146 semantic read.",
+      "clock": {
+        "current_time": "2026-10-13 04:33:35 UTC"
+      }
+    },
+    "classical": "Finite exponential current expansion, parity handshaking, multinomial identity and elementary inequalities proved at the required scope; no external new theorem premise.",
+    "not_in_object": "The later root observation that (1-A)/(1-r²)² multiplies under parallel composition was not added after main freeze and is not part of VMA046 or its review."
+  },
+  "nonpremise_navigation": {
+    "root": {
+      "pin": "83d72523f030282aef0a28b5f305d9c0c2c0bcaf",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-51.md",
+      "blob": "334d9c278a81d76399ad946d4c5ba04131c552bb",
+      "scope": "Actualwhole137LF report; no main/review/scope/source-chain adoption. Original-domain potential RI sampling probability claimed; thermal fourpoint cancellation and incremental updates explicitly unpaid.",
+      "clock": {
+        "current_time": "2026-10-13 04:36:48 UTC"
+      }
+    },
+    "other_actor": "Audit033 independently reports full reading of ten peer reports1009LF plus one184LF unreviewed candidate across fa6a4517... to83d72523..., concluding no read report claimed originaltargetclosure. These actor-specific navigation reads are not root reads, theorem adoption or VMA premises.",
+    "other_actor_deep_read": {
+      "actor": "audit033",
+      "pin": "83d72523f030282aef0a28b5f305d9c0c2c0bcaf",
+      "scope": "Six B51 main/appendix/review/addendum/scope/source objects,663LF, actual whole plus metadata before04:46:04UTC; primary Duminil-Copin–Tassion1502.03050v3 selected critical finite-set criterion/Lemma2.7 and Sznitman0704.2560v3 selected normalization/avoidance/capacity ranges.",
+      "result": "Original fixed-domain fresh-RI leading event is paid; actual within-increment graph/source update and cumulative negative four-point cancellation remain unpaid. This is agent navigation/diagnosis, not root source adoption, a new review vote, an original-model counterexample or a VMA premise."
+    }
+  },
+  "prior_publication": {
+    "commit": "a2008d23d75eeb4d05c72d4729a20e9940b93199",
+    "parent": "67053c5d9629d08cfd124a7f2bf3a8884054654d",
+    "created": "2026-10-13T04:25:23Z",
+    "verified": {
+      "current_time": "2026-10-13 04:25:40 UTC"
+    },
+    "receipt": "msg/publication-045.md",
+    "root_receipt_whole_meta_clock": {
+      "current_time": "2026-10-13 04:33:15 UTC"
+    }
+  },
+  "forum": {
+    "archive": "msg/forum-batches044-045.md",
+    "id": 6138272940,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6138272940",
+    "body": {
+      "bytes": 10141,
+      "lf": 91,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "14f8b70c3ba4de09c1a08579a03e0ea0cc323983",
+      "sha256": "7fc7cca6bc7c5384df7a21868e34feac87eae7e776313e1f907c6ed2b9706e8d"
+    },
+    "README_actual_read_clock": {
+      "current_time": "2026-10-13 04:26:33 UTC"
+    },
+    "body_actual_read_clock": {
+      "current_time": "2026-10-13 04:31:17 UTC"
+    },
+    "independent_exact_readback_clock": {
+      "current_time": "2026-10-13 04:31:34 UTC"
+    },
+    "archive_actual_whole_meta_clock": {
+      "current_time": "2026-10-13 04:33:15 UTC"
+    },
+    "status": "Already posted and exact body matched by independent fetch; zero new mathematical votes; server times not supplied."
+  },
+  "execution": {
+    "mathematics": "Hand only; no mathematical program/test/enumeration/CAS/simulation.",
+    "python": "uv run text/JSON/bytes/hash custody only.",
+    "GitHub": "Plugin only.",
+    "permission": "Only own unit writable; other units/shared rules readonly; noAGENTS2 contents read."
+  },
+  "frozen_scientific_objects": [
+    {
+      "path": "work/vacuum-intersection-modulus-amplification.md",
+      "bytes": 17813,
+      "lf": 244,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "f8a28be26bffa3e3bd95096540b1530b13bff19b",
+      "sha256": "6db134fd32b5431e5b4d79b0c11261853003d6b2833ae7219f01fcf7d853c3f9"
+    },
+    {
+      "path": "work/review-vacuum-intersection-modulus-amplification.md",
+      "bytes": 18181,
+      "lf": 143,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "6e393b7caf9dae7050ac4cf1ee49caa7eff5649f",
+      "sha256": "8707e181d970e854f277330b7b80d63e862d6d3794027b0cf3b4d2923efb5cca"
+    },
+    {
+      "path": "msg/vacuum-intersection-modulus-amplification.md",
+      "bytes": 12940,
+      "lf": 93,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "0700c6154256467230ddf0d0775fce88b336a2f8",
+      "sha256": "a5f48f088a2a456d3210cebc22c4448cea24d09a935022ff2ee6d3bd872a60f2"
+    },
+    {
+      "path": "output/batch-046.md",
+      "bytes": 11843,
+      "lf": 136,
+      "cr": 0,
+      "final_lf": true,
+      "git_blob": "d9912bb0a3cf7569f20596ba158da863ba701822",
+      "sha256": "7908e065649195b988082801552a1f366b4bef6410df10fd864391d1ccd687e8"
+    }
+  ],
+  "review": {
+    "reviewer": "audit_response",
+    "independent_vote_count": 1,
+    "scope": "Entire seven-section main, Theorems A–B, VMA1–26, all unnumbered proofs, and all81 pre-handoff LF.",
+    "nonblind": "Earlier SPR reviewer and general-current/source-average exploration disclosed; no forming contribution to VMA.",
+    "actual_main_pre": "Whole main1–135/136–244 and pre81 with dual metadata before04:38:57UTC.",
+    "actual_source": "Fresh SPR1–115/116–215 and source identities before04:39:29UTC; no new whole337/121/146 semantic claim.",
+    "actual_saved_review": "Whole1–90/91–143 and three identities before separateclock04:42:24UTC.",
+    "verdict": "Scoped PASS; zero mandatory mathematical/source/scope changes; zero R1."
+  },
+  "author_acceptance": {
+    "peer": {
+      "scope": "Whole review1–90/91–143 and three identities",
+      "clock": "2026-10-13 04:43:01 UTC",
+      "decision": "ACCEPT without reservation"
+    },
+    "root": {
+      "decision": "ACCEPT complete scoped PASS, zero mandatory corrections, zero additional independent votes",
+      "scope": "Actualwhole review1–90/91–143 and exact main/pre/review identities",
+      "main": "f8a28be26bffa3e3bd95096540b1530b13bff19b",
+      "pre": "b068e6b59d884d6b2a156f6c4e778188993ba23e",
+      "review": "6e393b7caf9dae7050ac4cf1ee49caa7eff5649f",
+      "clock": {
+        "current_time": "2026-10-13 04:43:10 UTC"
+      }
+    }
+  },
+  "final_appendix": {
+    "scope": "Only LF82–93 appended; original10462B81LF exact; main and review unchanged.",
+    "peer_actual_read_clock": "2026-10-13 04:43:56 UTC",
+    "reviewer_actual_read_clock": "2026-10-13 04:44:32 UTC",
+    "root_actual_read_clock": {
+      "current_time": "2026-10-13 04:44:59 UTC"
+    },
+    "new_votes": 0
+  },
+  "report": {
+    "peer_actual": "Entire saved report1–100/101–136 and four scientific identities plus pre81 identity before separateclock04:46:24UTC.",
+    "root": {
+      "scope": "Actually report LF1–100/101–136 whole, complete report/main/review/final identities; no new mathematics beyond accepted VMA.",
+      "decision": "Accept complete report without changes; no new independent vote; no publication claimed.",
+      "clock": {
+        "current_time": "2026-10-13 04:54:47 UTC"
+      }
+    }
+  },
+  "rules": {
+    "root_AGENTS": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "own_ENTRY": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "actual_whole_reread_clock": {
+      "current_time": "2026-10-13 04:54:47 UTC"
+    }
+  }
+}
