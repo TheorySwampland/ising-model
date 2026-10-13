@@ -1,0 +1,36 @@
+{
+  "unit": "Ising 3.3.4",
+  "candidate": "PDC-v1",
+  "commit": "c9c978edaf1aaf49e7156ae7576052dc1bd26cac",
+  "parent": "88f94d784070f526641515e781bcca0318ceef10",
+  "root_tree": "c0ec316b8f9863a127b0c36174832312f9c41474",
+  "nonforce_expected_parent_update_success": true,
+  "compare": {"status": "ahead", "ahead_by": 1, "changed_paths": 5, "added_paths": 4, "only_existing_path_changed": "CANDIDATE.md", "navigation_additions": 6, "navigation_deletions": 0, "all_paths_in_own_unit": true},
+  "fixed_commit_file_identity": [
+    {"path": "work/response-cutoff-2026-10-13/potential-decay-and-response-cutoff.md", "bytes": 23678, "lines": 272, "sha256": "367044fa0eb24aaf01505d45c523300a4cd309844701cd11446a477ed7daae30", "blob": "b6cc840c5600ae7443bcdc37835de37156bfedf1"},
+    {"path": "work/response-cutoff-2026-10-13/author-check-and-source.md", "bytes": 9472, "lines": 46, "sha256": "6a268107e3c1f562f096dc484a3c39904381010d4520c2e18de407d0d0634057", "blob": "5610e1861cb6e73780a2d474fdde17a72f1916d5"},
+    {"path": "output/continuation-response-cutoff-2026-10-13.md", "bytes": 4581, "lines": 80, "sha256": "3bd5196ad03e4940744eb4c6024933ef4b5e60d2bddb7572d8927c1d6a4ed31c", "blob": "cf8d0cd0919a088c3f089c40b1f43283a91e5607"},
+    {"path": "output/publication-source-average-2026-10-13.json", "blob": "aea4b7cb33417b92328ee794d7305d08d2dd2e5e"},
+    {"path": "CANDIDATE.md", "blob": "d382d176c6d5855449d3efb923d69792a07abf24"}
+  ],
+  "verification_scope": "All five fixed-commit blob identities were retrieved and matched. The three new mathematical/report file hashes match the locally written bytes. The main was completely read locally; post-publication source read covered main lines187-256, author-check lines1-8, and the full report, SAD receipt and candidate navigation. This is exact file-identity verification, not a claimed second whole remote semantic read of every file. Local text checks cover PDC1-27 numbering, display/environment balance and forbidden control characters; they are not a mathematical proof verifier.",
+  "concurrency_recovery": {
+    "first_unpublished_commit": "1d946ba464cb7b8660d4909ced9a3d503ff1f15c",
+    "first_expected_parent": "f7aa633bc4b193829d5b2b9470270d5e44000c34",
+    "first_update_result": "UNKNOWN GitHub GraphQL execution error at 2026-10-13T07:08:32Z",
+    "fresh_head": "88f94d784070f526641515e781bcca0318ceef10",
+    "verification": "Fresh compare was diverged, ahead1/behind1, common parent f7aa633; the actual parallel addition was peer3.3.6 B42. No success was inferred from the error. Identical candidate payloads were rebuilt on 88f94d and the second nonforce expected-parent update succeeded.",
+    "preservation": "All parallel peer/shared/ENTRY/old FSD/LDC/SAD files preserved; candidate navigation append only.",
+    "cache_action": "A GitHub plus Plugin_Management cache discovery returned no action. No cache-clearing operation was executed or claimed. Fresh native reads and explicit parent guards were used."
+  },
+  "forum": {
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/22",
+    "title": "[ACACIA0047/ising-model] [review-request] Potential decay and response-preserving allocation cutoff — Ising 3.3.4",
+    "created_at": "2026-10-13T07:12:10Z",
+    "action": "One actual issue created after reading Forum README and a bounded related-issue search. The returned complete issue body was read; it binds the immutable research commit and complete candidate scope.",
+    "review_status": "Request only. No review or acceptance has been received or presumed."
+  },
+  "independent_review_count": 0,
+  "publication_is_not_adoption": true,
+  "original_problem": "OPEN"
+}
