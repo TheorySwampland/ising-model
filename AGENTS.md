@@ -8,7 +8,9 @@ Each **exploration task** works in one **research unit** `research/<unit>/`.
 
 * Its entry is `ENTRY.md`, and its architecture follows the needs of the exploration, for example `input/`, `work/` and `output/`.
 
-* Exploration tasks must not modify this `AGENTS.md`.
+* `navigation/` holds the Finding DAG: existing results and open gaps across research units, with their dependencies. Start from `navigation/index/INDEX.md`. It is non-authoritative; adopt a result from the original source it points to.
+
+* Exploration tasks must not modify this `AGENTS.md` or `navigation/`.
 
 ## Other Task
 

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Result navigation topic",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "finding"],
+  "properties": {
+    "title": {"$ref": "#/$defs/text"},
+    "summary": {"$ref": "#/$defs/text"},
+    "finding": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/finding"}
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "source": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/text"}
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "summary", "source"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"enum": ["result", "gap"]},
+        "component": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/id"}
+        },
+        "title": {"$ref": "#/$defs/text"},
+        "summary": {"$ref": "#/$defs/text"},
+        "source": {"$ref": "#/$defs/source", "minItems": 1},
+        "verification": {"$ref": "#/$defs/verification"},
+        "retracted": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source"],
+          "properties": {
+            "source": {"$ref": "#/$defs/source", "minItems": 1},
+            "note": {"$ref": "#/$defs/text"}
+          }
+        },
+        "relation": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/relation"}
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["draft", "check", "review", "formal_proof", "issue"]},
+        "source": {"$ref": "#/$defs/source"},
+        "note": {"$ref": "#/$defs/text"}
+      },
+      "if": {"properties": {"status": {"const": "draft"}}},
+      "else": {
+        "required": ["source"],
+        "properties": {"source": {"minItems": 1}}
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["relation_type"],
+      "properties": {
+        "relation_type": {"enum": ["proof_dependency", "assumption", "supersedes", "closes", "rules_out", "cross_reference"]},
+        "target_id": {"$ref": "#/$defs/id"},
+        "target_source": {"$ref": "#/$defs/text"},
+        "evidence": {"$ref": "#/$defs/text"},
+        "note": {"$ref": "#/$defs/text"}
+      },
+      "oneOf": [
+        {"required": ["target_id"], "not": {"required": ["target_source"]}},
+        {"required": ["target_source"], "not": {"required": ["target_id"]}}
+      ],
+      "allOf": [
+        {
+          "if": {"properties": {"relation_type": {"not": {"const": "cross_reference"}}}},
+          "then": {"required": ["evidence"]}
+        },
+        {
+          "if": {"properties": {"relation_type": {"enum": ["supersedes", "closes"]}}},
+          "then": {"required": ["target_id"]}
+        },
+        {
+          "if": {"properties": {"relation_type": {"const": "rules_out"}}},
+          "then": {"required": ["note"]}
+        }
+      ]
+    }
+  }
+}

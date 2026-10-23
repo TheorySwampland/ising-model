@@ -1,0 +1,9 @@
+# 供 generic/script/build.py 使用。所有路径相对本配置文件所在目录解析，
+# 与命令运行目录无关。主题数据中的路径（source、evidence、target_source）相对 repository_root。
+repository_root: ../../..
+unit_root: ../../../research
+input_dir: ../input/topic
+component_file: component.yaml
+index_dir: ../../index
+artifact_dir: ../../artifact
+schema_file: ../generic/schema/topic.schema.json

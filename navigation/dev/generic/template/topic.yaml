@@ -1,0 +1,45 @@
+# Copy to the configured input_dir with a lowercase-hyphen topic filename.
+# Replace every placeholder. This template is not an input record.
+title: 主题名称
+# Optional shared conventions; do not repeat complete statements here.
+# summary: 本主题共同使用的约定。
+finding:
+  - id: result-name
+    # kind: result is the default; write kind: gap for an open target named by the original.
+    title: Short title in the language of the summary
+    summary: The statement excerpted in the original language, verbatim where possible, with the conditions that fix its scope.
+    # Repository-relative file path, optionally with a Markdown heading anchor,
+    # or an http(s) URL. The first source is the primary statement.
+    source:
+      - path/to/original.md#statement
+    # Omit verification when no status has been registered. Omission is not draft.
+    # verification:
+    #   status: check  # draft | check | review | formal_proof | issue
+    #   source:
+    #     - path/to/check.md#conclusion
+    #   note: Only the actual scope of the check.
+    # Only when the original withdraws this entry.
+    # retracted:
+    #   source:
+    #     - path/to/original.md#withdrawal
+    #   note: Scope of the withdrawal.
+    # Relations belong to the entry that records them. Use exactly one target form.
+    # relation:
+    #   - relation_type: proof_dependency  # proof_dependency | assumption | supersedes | closes | rules_out | cross_reference
+    #     target_id: upstream-result
+    #     # target_source: path/to/unregistered-upstream.md#statement
+    #     evidence: path/to/original.md#where-this-entry-states-the-relation
+    #     note: Scope of the relation; required for rules_out, where it names the route.
+  - id: gap-name
+    kind: gap
+    component: [component-id]  # ids from component_file; the first is the primary one
+    title: The open target as the original names it
+    summary: What remains to be proved, what is already available, in the original language.
+    source:
+      - path/to/original.md#where-the-gap-is-named
+    # relation:
+    #   - relation_type: supersedes  # a later continuation restates an earlier gap
+    #     target_id: earlier-gap
+    #     evidence: path/to/original.md#where-the-gap-is-restated
+    #   - relation_type: cross_reference  # results that bound the current state
+    #     target_id: strongest-known-result
