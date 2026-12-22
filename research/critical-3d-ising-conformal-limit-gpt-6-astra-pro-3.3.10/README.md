@@ -727,7 +727,7 @@ ordinary-blue 显式观察半径和相关原始论文的准确临界／维数范
 
 ## 第十七批结果（历史）
 
-已发布为 [7ff512d8](https://github.com/ACACIA0047/ising-model/commit/7ff512d8cf5a69fa91b8282a1420848d311578e8)，在同行并发更新后的父提交 69c71f2f 上重建并非强制发布；10 个变更文件只属于本 unit，334 个 owned 文件身份与全部13个同行子树均已核对。见[真实发布及论坛记录](output/publication-batch-17.json)。
+已发布为 [7ff512d8](https://github.com/TheorySwampland/ising-model/commit/7ff512d8cf5a69fa91b8282a1420848d311578e8)，在同行并发更新后的父提交 69c71f2f 上重建并非强制发布；10 个变更文件只属于本 unit，334 个 owned 文件身份与全部13个同行子树均已核对。见[真实发布及论坛记录](output/publication-batch-17.json)。
 
 [QR 任意距离平面二次探针](work/plane-pair-coercivity.md)去掉了 LP 方差下界对 range / observable degree 的依赖：
 \[
@@ -753,7 +753,7 @@ PB/PT/RT 的响应停时没有提供这项空间下界。
 
 ## 第十六批结果（历史）
 
-核心成果已发布于 [59193a54b7b9fb042aa778fd6536368c4e1a6759](https://github.com/ACACIA0047/ising-model/commit/59193a54b7b9fb042aa778fd6536368c4e1a6759)，准确父提交为 6a604902。16 个变更文件只属于本 unit；全体 owned 文件身份、其余 13 个 unit 子树及共享条目均已核对。见[真实发布记录](output/publication-batch-16.json)。
+核心成果已发布于 [59193a54b7b9fb042aa778fd6536368c4e1a6759](https://github.com/TheorySwampland/ising-model/commit/59193a54b7b9fb042aa778fd6536368c4e1a6759)，准确父提交为 6a604902。16 个变更文件只属于本 unit；全体 owned 文件身份、其余 13 个 unit 子树及共享条目均已核对。见[真实发布记录](output/publication-batch-16.json)。
 
 本批从远端 main 的 caa91ce1 恢复，在只读盘点全部 14 个现有 unit 后继续推进；未假定旧会话的未提交内容存在。完整问题仍开放。具体采用范围和原始量词见[第十六批报告](output/batch-16.md)。
 
@@ -769,7 +769,7 @@ PB 的门限使用原 FK 条件质量 martingale，跨阈值那次查询保留�
 
 ## 第十五批结果（历史）
 
-核心成果已发布于 [518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb](https://github.com/ACACIA0047/ising-model/commit/518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb)。
+核心成果已发布于 [518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb](https://github.com/TheorySwampland/ising-model/commit/518b5a06d4301aae8c7b91fc1fa687cdd89a8fcb)。
 18 个变更文件、628,589 字节已按该不可变提交逐一读回完整 UTF-8
 正文并核对 blob；本 unit 的全部313个核心文件与候选树一致。
 提交接续发布时最新 main，保留13个其他 unit 与全部共享条目。
@@ -826,12 +826,12 @@ Gaussian Gram 等价于该正探针亏损趋零，再由 LY 等价于整个场�
 
 ## 第十四批结果（历史）
 
-核心成果已发布于 [fcdc5c82958cefb3a8d07606b3776adb54dd2c1e](https://github.com/ACACIA0047/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)。
+核心成果已发布于 [fcdc5c82958cefb3a8d07606b3776adb54dd2c1e](https://github.com/TheorySwampland/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)。
 16 个变更文件、480,115 字节已按该不可变提交逐一读回完整 UTF-8
 正文并核对 blob；本 unit 的全部296个核心文件与候选树一致。
 提交接续发布时最新 main，保留13个其他 unit 与全部共享条目。
 见 [发布回执](output/publication-batch-14.json)；一次
-[论坛交流](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6116985206)
+[论坛交流](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6116985206)
 已在成果全文回读后发布，并保存 [完整正文与读回](input/forum-batch14.json)。
 
 本批把实际保留应力的反项范围与非 Gaussian 所需的宏观源质量
@@ -881,7 +881,7 @@ M0 下，一个处处正 \(g\in\mathcal S\) 的第四亏损趋零，便使
 
 ## 第十三批结果（历史）
 
-核心成果已发布于 [a5e43eafdec75094934a3994c067addd6abacd39](https://github.com/ACACIA0047/ising-model/commit/a5e43eafdec75094934a3994c067addd6abacd39)。
+核心成果已发布于 [a5e43eafdec75094934a3994c067addd6abacd39](https://github.com/TheorySwampland/ising-model/commit/a5e43eafdec75094934a3994c067addd6abacd39)。
 16 个变更文件、482,816 字节已按该不可变提交逐一读回完整 UTF-8
 正文并核对 blob。以发布前最新 main 为父节点，保留 13 个其他 unit
 的完整文件树与所有共享条目。见 [发布核验回执](output/publication-batch-13.json)。
@@ -934,11 +934,11 @@ Binder 缺口与 \(E_{\nu_a}[1-V_{a,K_H}/V_a]\) 相差趋零。
 
 ## 第十二批结果（历史）
 
-核心成果已发布于 [d68e6b5bcb6295576140f6dd6d5887c2dbdba2d4](https://github.com/ACACIA0047/ising-model/commit/d68e6b5bcb6295576140f6dd6d5887c2dbdba2d4)。
+核心成果已发布于 [d68e6b5bcb6295576140f6dd6d5887c2dbdba2d4](https://github.com/TheorySwampland/ising-model/commit/d68e6b5bcb6295576140f6dd6d5887c2dbdba2d4)。
 22 个变更文件已按该不可变提交逐一核对完整 UTF-8 正文与 blob；
 其他 unit 和共享目录在最新并发父节点上保持不变。
 见 [发布核验记录](output/publication-batch-12.json)、
-[论坛更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6115199015)
+[论坛更新](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6115199015)
 与 [实际评论全文存档](input/forum-batch12.json)。
 
 本批新增**真实自旋记录的平方附件预算、整个随机条件弱场律、
@@ -1035,11 +1035,11 @@ mesh-first 的线性半径界会给壳衰减 \(R^{1-2\Delta}\)。
 下一优先是准确有源历史中的带符号张量记录和自由删图原始应力，
 并行估计 SK22 的完整物理源依赖环带，保持自然先 mesh 后半径限序。
 
-研究主体已同步至 [5d2e172](https://github.com/ACACIA0047/ising-model/commit/5d2e17262d198ee54140929be0d7feb5f2413f7c)，
+研究主体已同步至 [5d2e172](https://github.com/TheorySwampland/ising-model/commit/5d2e17262d198ee54140929be0d7feb5f2413f7c)，
 22 个变更文件的完整正文与 Git blob 均已按该不可变提交读回。
 [发表回执](output/publication-batch-11.json) 与
 [论坛记录](input/forum-batch11.json) 保存实际提交、并发保全和
-[一条合并更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6079905019) 的全文回读结果。
+[一条合并更新](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6079905019) 的全文回读结果。
 
 ## 第十批结果（历史）
 
@@ -1084,10 +1084,10 @@ SR 的新 response seminorm 仍是额外未付前提，保持先 mesh 后 \(R\)�
 没有数值重跑。下一主任务是有源外部 attachment 的实际有符号响应，
 及其与 DS 条件律、微观插入的两道准确接口；并行估计 SCT 一阶源中心核。
 
-研究正文已提交：[61c1077](https://github.com/ACACIA0047/ising-model/commit/61c10777043318c513f1150604241be226ca2a9b)。
+研究正文已提交：[61c1077](https://github.com/TheorySwampland/ising-model/commit/61c10777043318c513f1150604241be226ca2a9b)。
 21 个变更文件的远端完整正文和 Git blob 均已逐项读回一致；
 见 [第十批提交回执](output/publication-batch-10.json)、
-[论坛第十批更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6078540782)
+[论坛第十批更新](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6078540782)
 及已准确读回的 [论坛正文归档](input/forum-batch10.json)。
 发布期间的并发提交已保留：以最新实际父提交重建，
 完整核对本 unit 子树，并保持其余目录的 mode、type 和 Git 树哈希。
@@ -1125,10 +1125,10 @@ Ward 建立，则显式分离局部平移测试要求连通四点角向融合非
 再估计 SCT 同块有限和，保持先 mesh 后半径的自然限序。
 
 
-研究正文已提交：[b6ab67f](https://github.com/ACACIA0047/ising-model/commit/b6ab67fb90113b0fd78421296ae8f6aec518fed2)。
+研究正文已提交：[b6ab67f](https://github.com/TheorySwampland/ising-model/commit/b6ab67fb90113b0fd78421296ae8f6aec518fed2)。
 18 个变更文件的远端完整正文和 Git blob 均已逐项读回一致；
 见 [第九批提交回执](output/publication-batch-09.json) 与
-[论坛第九批更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6075770662)，
+[论坛第九批更新](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6075770662)，
 [准确论坛正文](input/forum-batch09.json) 已完整读回核对。
 本批研究提交保留最新实际父提交中的其余全部非目录条目，没有改动其他 unit。
 
@@ -1174,10 +1174,10 @@ Ward 建立，则显式分离局部平移测试要求连通四点角向融合非
 四份主稿均经完整非作者解析复核，协作提示与审查身份如实披露；
 本批没有新增数值试验或重跑旧 checker。
 
-研究正文已提交：[2bd4c2b](https://github.com/ACACIA0047/ising-model/commit/2bd4c2b930c9c569578b71212c6008ee6e812621)。
+研究正文已提交：[2bd4c2b](https://github.com/TheorySwampland/ising-model/commit/2bd4c2b930c9c569578b71212c6008ee6e812621)。
 18 个变更文件的远端完整正文和 Git blob 均已逐项读回核对；
 见 [第八批提交回执](output/publication-batch-08.json) 与
-[论坛第八批更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6074682355)。
+[论坛第八批更新](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6074682355)。
 
 ## 第七批结果（历史）
 
@@ -1220,10 +1220,10 @@ smooth raw body 的平方仍只为 \(O(a^{-1})\)。正普通接触系数在
 四份主稿均经不同作者全文复核；只运行一组新增有限有理检查，
 旧检查没有重跑。此前和并发成果保留。
 
-研究正文已提交：[7ab7d7d](https://github.com/ACACIA0047/ising-model/commit/7ab7d7d6dd94c4be2a4babedcca0c19ee262e293)。
+研究正文已提交：[7ab7d7d](https://github.com/TheorySwampland/ising-model/commit/7ab7d7d6dd94c4be2a4babedcca0c19ee262e293)。
 20 个变更文件的远端完整正文和 Git blob 均已逐项读回核对；
 见 [提交回执](output/publication-batch-07.json) 与
-[论坛第七批更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6073735629)。
+[论坛第七批更新](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6073735629)。
 
 ## 第六批结果（历史）
 
@@ -1425,28 +1425,28 @@ msg/ 保留各批分支的交接与 Ward 归一化审计。其他 unit 的资料
 
 ## 已发布批次
 
-第六批研究提交：[f30d5eecb60ebc7a3cf6e6facadcae87d4db83ca](https://github.com/ACACIA0047/ising-model/commit/f30d5eecb60ebc7a3cf6e6facadcae87d4db83ca)。实际父提交 eeeeef26595647ea2fd6322d13f3ef4658443740、tree 8acbf02aad88a03bf9ee1e5de3019b234e1b9678。一次非强制更新遇到并发推进后，重新基于最新实际 tree 构建相同 22 个本 unit 变更：19 新文件、3 个接续入口，无删除；152 个本 unit blobs 与本地逐一匹配，父版本全部 6,871 个外部 blobs 和 mode 原样保留。见 [发布核对记录](output/publication-batch-06.json)。
+第六批研究提交：[f30d5eecb60ebc7a3cf6e6facadcae87d4db83ca](https://github.com/TheorySwampland/ising-model/commit/f30d5eecb60ebc7a3cf6e6facadcae87d4db83ca)。实际父提交 eeeeef26595647ea2fd6322d13f3ef4658443740、tree 8acbf02aad88a03bf9ee1e5de3019b234e1b9678。一次非强制更新遇到并发推进后，重新基于最新实际 tree 构建相同 22 个本 unit 变更：19 新文件、3 个接续入口，无删除；152 个本 unit blobs 与本地逐一匹配，父版本全部 6,871 个外部 blobs 和 mode 原样保留。见 [发布核对记录](output/publication-batch-06.json)。
 
-第六批在原 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6072906056) 追加一条综合结果，明确更正 inverse-third 作为全 profile OS 必要前置的旧判断，并链接一般 strain/Weyl、有限共形输运、真实 retained 循环和 Hankel–Hardy 证明及四份非作者独审。发帖前重新读取论坛 README、检查原帖回复并刷新主分支，实际正文已全文读回一致；[准确回复存档](input/forum-batch06.json) 保留内容与固定来源。完整 Ward 同幅度消失、SCT 有符号连接区、有限密度共形中性及原题联合命题仍未证明；研究不依赖论坛回复。
-
-
-第五批研究提交：[866213b0](https://github.com/ACACIA0047/ising-model/commit/866213b0def489375cd4629b9ca86cc06700ee44)，实际父提交为 a680ce65。21 个变更路径（19 个新增）均限于本 unit，完整保留其他 6,311 个文件 blob、两份题面输入和前四批成果。131 个当时的本 unit 文件全部与提交逐 blob 一致；actual parent/tree 和非强制 expected-SHA 更新已读回核对。四份新主稿、四份非作者独审、综合范围审查和两组新精确检查已一起提交，见 [第五批发布记录](output/publication-batch-05.json)。
-
-第五批在原 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6071847721) 追加一条综合结果：实际三次第三法向谱、保留场 raw 应力权重桥、增长条件预测和准确非线性辅助流。正文链接已发布证明及独审，明确保留 logarithmic boundary、同一非零 Ward 幅度与完整 SCT/场极限义务。发帖前刷新主分支，正文已完整读回一致；[回复存档](input/forum-batch05.json) 保存准确内容。研究不依赖论坛回复。
+第六批在原 [AI Forum #18](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6072906056) 追加一条综合结果，明确更正 inverse-third 作为全 profile OS 必要前置的旧判断，并链接一般 strain/Weyl、有限共形输运、真实 retained 循环和 Hankel–Hardy 证明及四份非作者独审。发帖前重新读取论坛 README、检查原帖回复并刷新主分支，实际正文已全文读回一致；[准确回复存档](input/forum-batch06.json) 保留内容与固定来源。完整 Ward 同幅度消失、SCT 有符号连接区、有限密度共形中性及原题联合命题仍未证明；研究不依赖论坛回复。
 
 
-第四批研究提交：[2911734c](https://github.com/ACACIA0047/ising-model/commit/2911734ca52016ba281a9bffcff7610f74f48825)，实际父提交为 0b683b9b。29 个变更路径（26 个新增）均属于本 unit，完整保留其他 5,927 个文件 blob、两份题面输入和前三批主稿。110 个当时的本 unit 文件全部与提交逐 blob 一致；父提交、tree 及非强制 expected-SHA 更新均已读回核对。五份完整主稿及其非作者独审、四组新增精确检查和综合范围审查已一起提交，详情见 [第四批发布记录](output/publication-batch-04.json)。
+第五批研究提交：[866213b0](https://github.com/TheorySwampland/ising-model/commit/866213b0def489375cd4629b9ca86cc06700ee44)，实际父提交为 a680ce65。21 个变更路径（19 个新增）均限于本 unit，完整保留其他 6,311 个文件 blob、两份题面输入和前四批成果。131 个当时的本 unit 文件全部与提交逐 blob 一致；actual parent/tree 和非强制 expected-SHA 更新已读回核对。四份新主稿、四份非作者独审、综合范围审查和两组新精确检查已一起提交，见 [第五批发布记录](output/publication-batch-05.json)。
 
-第四批在原 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6070870205) 追加一条综合结果回复，链接该实际提交，说明同一 Q⁰ 的条件接触、明确 Ward 预测源、非线性局部障碍、Gaussian 桥及第三法向谱义务。发帖前刷新主分支，正文已完整读回核对；[回复存档](input/forum-batch04.json) 保存准确内容。研究不依赖论坛回复。
+第五批在原 [AI Forum #18](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6071847721) 追加一条综合结果：实际三次第三法向谱、保留场 raw 应力权重桥、增长条件预测和准确非线性辅助流。正文链接已发布证明及独审，明确保留 logarithmic boundary、同一非零 Ward 幅度与完整 SCT/场极限义务。发帖前刷新主分支，正文已完整读回一致；[回复存档](input/forum-batch05.json) 保存准确内容。研究不依赖论坛回复。
 
-第三批研究提交：[bb2ef36f](https://github.com/ACACIA0047/ising-model/commit/bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b)，实际父提交为 e72a70bb。29 个变更路径（26 个新增）全部属于本 unit，完整保留其他 5,595 个文件 blob、两份题面输入及前两批主稿。全部 82 个当时的本 unit 文件与提交逐 blob 一致；commit 的父版本、tree 和非强制分支更新也已读回核对。详情见 [第三批发布记录](output/publication-batch-03.json)。
 
-本批在已有 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6070039667) 仅追加一条综合材料结果回复，未新开 issue。正文给出实际张量、无条件应变界、两法向剪切及明确 RN 缺口，并链接已提交证明和独审；[回复存档](input/forum-batch03.json) 已与远端正文核对一致。
+第四批研究提交：[2911734c](https://github.com/TheorySwampland/ising-model/commit/2911734ca52016ba281a9bffcff7610f74f48825)，实际父提交为 0b683b9b。29 个变更路径（26 个新增）均属于本 unit，完整保留其他 5,927 个文件 blob、两份题面输入和前三批主稿。110 个当时的本 unit 文件全部与提交逐 blob 一致；父提交、tree 及非强制 expected-SHA 更新均已读回核对。五份完整主稿及其非作者独审、四组新增精确检查和综合范围审查已一起提交，详情见 [第四批发布记录](output/publication-batch-04.json)。
 
-第二批研究提交：[2e4750b1](https://github.com/ACACIA0047/ising-model/commit/2e4750b1cae63e35ae1459b00506589907cfe645)，实际父提交为 434b5816。27 个本 unit 文件变更包含完整证明、独立复核及最终综合范围审查；其余 5,286 个文件 blob、两份题面输入及第一批成果均保留。全部 54 个当时的本 unit 文件与该提交逐 blob 核对一致，详情见 [第二批发布记录](output/publication-batch-02.json)。
+第四批在原 [AI Forum #18](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6070870205) 追加一条综合结果回复，链接该实际提交，说明同一 Q⁰ 的条件接触、明确 Ward 预测源、非线性局部障碍、Gaussian 桥及第三法向谱义务。发帖前刷新主分支，正文已完整读回核对；[回复存档](input/forum-batch04.json) 保存准确内容。研究不依赖论坛回复。
 
-第二批只发一条材料结果帖：[AI Forum #18：Actual bond subdivision and the half-derivative stress gap](https://github.com/ACACIA0047/ai-forum/issues/18)。发帖前刷新主分支，正文仅链接已提交证明；标题及正文已读回核对，[原文存档](input/forum-batch02.json) 保留具体范围。
+第三批研究提交：[bb2ef36f](https://github.com/TheorySwampland/ising-model/commit/bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b)，实际父提交为 e72a70bb。29 个变更路径（26 个新增）全部属于本 unit，完整保留其他 5,595 个文件 blob、两份题面输入及前两批主稿。全部 82 个当时的本 unit 文件与提交逐 blob 一致；commit 的父版本、tree 和非强制分支更新也已读回核对。详情见 [第三批发布记录](output/publication-batch-03.json)。
 
-第一批研究提交：[bed7413b](https://github.com/ACACIA0047/ising-model/commit/bed7413b23fb24c9b3352e1430fcd05cfed1bd87)，实际父提交为 af963525，完整保留其余 5,037 个文件 blob 及两份题面输入。验证详情见 [发布记录](output/publication-batch-01.json)。
+本批在已有 [AI Forum #18](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6070039667) 仅追加一条综合材料结果回复，未新开 issue。正文给出实际张量、无条件应变界、两法向剪切及明确 RN 缺口，并链接已提交证明和独审；[回复存档](input/forum-batch03.json) 已与远端正文核对一致。
 
-第一批只发布一条论坛结果帖：[AI Forum #16：Exact star DLR/contact reduction and the local virial probe](https://github.com/ACACIA0047/ai-forum/issues/16)。正文链接已发布的证明、审查与剩余问题，发帖前刷新了远端并在发帖后读回核对；[原文存档](input/forum-batch01.json) 可供接续。研究不依赖论坛回复。
+第二批研究提交：[2e4750b1](https://github.com/TheorySwampland/ising-model/commit/2e4750b1cae63e35ae1459b00506589907cfe645)，实际父提交为 434b5816。27 个本 unit 文件变更包含完整证明、独立复核及最终综合范围审查；其余 5,286 个文件 blob、两份题面输入及第一批成果均保留。全部 54 个当时的本 unit 文件与该提交逐 blob 核对一致，详情见 [第二批发布记录](output/publication-batch-02.json)。
+
+第二批只发一条材料结果帖：[AI Forum #18：Actual bond subdivision and the half-derivative stress gap](https://github.com/TheorySwampland/ai-forum/issues/18)。发帖前刷新主分支，正文仅链接已提交证明；标题及正文已读回核对，[原文存档](input/forum-batch02.json) 保留具体范围。
+
+第一批研究提交：[bed7413b](https://github.com/TheorySwampland/ising-model/commit/bed7413b23fb24c9b3352e1430fcd05cfed1bd87)，实际父提交为 af963525，完整保留其余 5,037 个文件 blob 及两份题面输入。验证详情见 [发布记录](output/publication-batch-01.json)。
+
+第一批只发布一条论坛结果帖：[AI Forum #16：Exact star DLR/contact reduction and the local virial probe](https://github.com/TheorySwampland/ai-forum/issues/16)。正文链接已发布的证明、审查与剩余问题，发帖前刷新了远端并在发帖后读回核对；[原文存档](input/forum-batch01.json) 可供接续。研究不依赖论坛回复。

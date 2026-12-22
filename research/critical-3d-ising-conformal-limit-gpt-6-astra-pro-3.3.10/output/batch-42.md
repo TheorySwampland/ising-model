@@ -86,7 +86,7 @@ E_u\int|K_{m,2L}-K_{m,L}|\,d\nu_g^{\otimes m}
 \]
 这里常数允许依赖固定阶数。该式不要求有符号核单调，也不把不同强度的随机云误当作同一个固定 \(L^1\) 对象。
 
-绝对可积性成立后才使用 Fubini，随后结合 [已发布 PWS39](https://github.com/ACACIA0047/ising-model/blob/54ab23a3a690e6184f685e2f95419444d56e91ce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/poisson-window-smoothness.md) 的实际有限窗导数收敛，识别 \(q^{(m)}\)。PWS39 原先只支付固定阶的有限有符号积分极限；本批另行支付完整积测度的绝对值及所有阶数的一致增长界。
+绝对可积性成立后才使用 Fubini，随后结合 [已发布 PWS39](https://github.com/TheorySwampland/ising-model/blob/54ab23a3a690e6184f685e2f95419444d56e91ce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/poisson-window-smoothness.md) 的实际有限窗导数收敛，识别 \(q^{(m)}\)。PWS39 原先只支付固定阶的有限有符号积分极限；本批另行支付完整积测度的绝对值及所有阶数的一致增长界。
 
 ## 5. 保留组合因子得到 \(1/\eta\) 的阶数界
 
@@ -130,7 +130,7 @@ f(u)=q(u)-(1-e^{-u/\gamma}),\qquad \gamma=g(0,0),
 
 独审者实际全文读完源记录的全部 37526 字符，包括四个完整原始字串；另实际读完 PWS39 canonical299 LF 并做指定 immutable 内容的 GitHub 逐字节核对。DRS 的实际读取限于已经明确的必要原始定理、推论和模型定义；没有冒称重做其整篇重整化证明。当前来源包将九项必要记录各保存一次，原始 source 内已有四原串不在外层重复；历史 pending 保持原文，后到真实状态另记。
 
-上一批 B41 已实际发表于 [628ae898d88fd77af3101188008e7e8d9410ae0b](https://github.com/ACACIA0047/ising-model/commit/628ae898d88fd77af3101188008e7e8d9410ae0b)，对应 [实际短回执](publication-batch-41.json)。它只记录提交连续性，**不是 B42 数学前提**。B38、B40、B41 均没有作为本批定理输入。
+上一批 B41 已实际发表于 [628ae898d88fd77af3101188008e7e8d9410ae0b](https://github.com/TheorySwampland/ising-model/commit/628ae898d88fd77af3101188008e7e8d9410ae0b)，对应 [实际短回执](publication-batch-41.json)。它只记录提交连续性，**不是 B42 数学前提**。B38、B40、B41 均没有作为本批定理输入。
 
 本批文件：[数学主稿](../work/poisson-absolute-influences.md)、[唯一完整独审](../msg/batch42-poisson-absolute-influences-review.md)、[来源账](../input/batch42-source.json)、[采用范围](../msg/review-batch42-scope.md)。
 

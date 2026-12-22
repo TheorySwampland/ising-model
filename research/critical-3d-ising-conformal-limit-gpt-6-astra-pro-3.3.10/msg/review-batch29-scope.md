@@ -60,4 +60,4 @@ root 已实际完整接收报告／来源账／本记录共 518 LF，且亲自�
 
 真正未付的是 OP4 或 OP20 中固定正的实际期望，或另一条正的原 retained-response mass 下界。原 native 接口保留，但 probe-capacity 分位界尚不支付 native source-amplitude、pointwise/comparison 与 weighted-capacity 结论。固定纯幂、全实网格 tempered-field／Schwartz 矩、非高斯性、完整 scalar OS/clustering、离对角正则性、两点归一化与全有限像 Möbius/SCT 原题仍 OPEN。身份、JSON、链接与精确反向恢复是 bookkeeping，不是数学证明。
 
-[PM]: https://github.com/ACACIA0047/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
+[PM]: https://github.com/TheorySwampland/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md

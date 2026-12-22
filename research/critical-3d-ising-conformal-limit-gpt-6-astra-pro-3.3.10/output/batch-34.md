@@ -4,7 +4,7 @@
 
 **已完成数学接收：**[UMT 主稿](../work/uniform-matching-transfer.md) 的唯一 [非贡献者转移独审](../msg/batch34-uniform-matching-transfer-review.md) 给出 scoped PASS、无数学 R1；两位转移作者均已实际全文接收全部审票与交接记录。主稿只更新首尾两处状态，数学内容精确保持初冻。root 已于21:03:31 UTC实际全文接收本报告105 LF、来源账1278 LF、范围说明44 LF及224-LF最终交接记录；导航新块及两处格式修正也已完整接收。发布仍待实际写入与回读。
 
-本批把同伴 Ising 3.3.8 的 [UG41](https://github.com/ACACIA0047/ising-model/blob/2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniform-parity-matching-collapse-batch-41.md) 统一定理逐项接到本 unit 的原始 vacuum / fresh 删图 FK / retained-source 最小匹配证书。UG 的证明与原创归属于其来源作者，本批不把该结果当作自己的新发现。已审转移结论覆盖所有有限删点集合及障碍可观测之后、fresh FK 之前的任意有限选择，Gaussian 情形不需要先前 RWM32 的额外方差幅度假设。
+本批把同伴 Ising 3.3.8 的 [UG41](https://github.com/TheorySwampland/ising-model/blob/2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniform-parity-matching-collapse-batch-41.md) 统一定理逐项接到本 unit 的原始 vacuum / fresh 删图 FK / retained-source 最小匹配证书。UG 的证明与原创归属于其来源作者，本批不把该结果当作自己的新发现。已审转移结论覆盖所有有限删点集合及障碍可观测之后、fresh FK 之前的任意有限选择，Gaussian 情形不需要先前 RWM32 的额外方差幅度假设。
 
 ## 1. 完整源、真实归一化与统一结论
 

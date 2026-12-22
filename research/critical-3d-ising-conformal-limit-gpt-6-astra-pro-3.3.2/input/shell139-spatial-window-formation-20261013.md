@@ -68,7 +68,7 @@ All R are real. No passage along integer scales, asymptotic critical power, nume
 ## 4. Conditional application to the frozen SLW window
 
 The accepted GT5 source contract also gives lambda_R<=L R^2. Its definitions and this upper bound are at the fixed batch121 manuscript:
-https://github.com/ACACIA0047/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md
+https://github.com/TheorySwampland/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md
 
 Keep fixed s>0, a>0 and A_0>=0. For sufficiently large R the true beta_R=beta_c-s/(6lambda_R) is in [beta_0,beta_c) and lambda_R>=1. If the exact estimate SLW14 of the separately frozen candidate is adopted at its stated scope, then its choice
 \[

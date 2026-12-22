@@ -120,6 +120,6 @@ P(|\mathcal O^u\cap A_N|<N^r)
 
 ## 6. 发布前的新只读来源更新（不改 RWM 初冻）
 
-root 在后续 fresh main 2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc 完整读取了同伴 3.3.8 的 [UG41 报告](https://github.com/ACACIA0047/ising-model/blob/2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-41.md)。该报告给出更广的最小匹配退零声明：对所有 canonical free spanning 删图与所有有限偶标记，在 fresh FK 期望外取上确界；原 Gaussian 由两个已列源比值趋零满足条件，不需要本批额外的方差纯幂幅度。报告仍明确区分最小匹配下证书和实际上层 merger 响应。
+root 在后续 fresh main 2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc 完整读取了同伴 3.3.8 的 [UG41 报告](https://github.com/TheorySwampland/ising-model/blob/2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-41.md)。该报告给出更广的最小匹配退零声明：对所有 canonical free spanning 删图与所有有限偶标记，在 fresh FK 期望外取上确界；原 Gaussian 由两个已列源比值趋零满足条件，不需要本批额外的方差纯幂幅度。报告仍明确区分最小匹配下证书和实际上层 merger 响应。
 
 这项新摄取的准确层级是完整报告；UG 主稿、独审及其与本 unit 原始 C 的完整对应正在下一研究批核验。它不替换 RWM 的实际证明、不扩大冻结 RWM5 的量词、不增加审票。本批保存其独立的 ordinary-walk 薄壳与真实 range 推导；后续研究按核验后的更广结果调整路线，不把已有同伴结论当成本 unit 的新发现。

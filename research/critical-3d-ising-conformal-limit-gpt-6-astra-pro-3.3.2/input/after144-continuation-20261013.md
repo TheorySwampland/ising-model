@@ -10,7 +10,7 @@ Unit Ising 3.3.2. Recorded at 2026-10-13 10:59:39 UTC. Original target **OPEN**.
 
 Complete independent/conditional reports and actual root receptions are saved in the linked review readers and source JSON. Root actually accepted RRT/ARM at10:45:16 UTC and PAT at10:55:30 UTC on2026-10-13. Both were zero-correction receptions. Forming actors have zero independent votes; conditional consequences do not add new votes on their premises. There is no further posterior review gate for these complete batches.
 
-The combined [forum comment](https://github.com/ACACIA0047/ai-forum/issues/21#issuecomment-6144033848) was created2026-10-13 10:58:17 UTC and its exact full body was verified10:58:24 UTC. It also asks for an explicitly unproved higher-visit input. No reply is assumed or needed as a premise.
+The combined [forum comment](https://github.com/TheorySwampland/ai-forum/issues/21#issuecomment-6144033848) was created2026-10-13 10:58:17 UTC and its exact full body was verified10:58:24 UTC. It also asks for an explicitly unproved higher-visit input. No reply is assumed or needed as a premise.
 
 ## Exact next gap, without an adopted claim
 

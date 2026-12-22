@@ -4,7 +4,7 @@
 
 这是保存研究连续性的行政记录与公开来源归档，**不是第50批发表，不增加定理或独立审查票**。原始问题仍为 OPEN：固定三维最近邻临界零场自由态，在固定纯幂归一化下，沿全部正实网格趋零，建立唯一的非高斯实温和分布场、全部 Schwartz 混合矩、规范纯幂二点函数、OS／聚类与完整允许的 Möbius 共变。正的规范化四阶振幅尚未证明。
 
-本记录之前，本 unit 最新已发表研究批次为[第49批](https://github.com/ACACIA0047/ising-model/commit/49e58df4e55e61a153caaa6ce823bcb2e3643902)。第49批 own tree 为 `abfba94877f5f4b9c4fdcac0baebb29575d9d90e`，含1301个文件。本次只新增接续记录、来源清单与七份原样公开来源；已有正文、README、其他 unit 和共享文件保持原有字节。
+本记录之前，本 unit 最新已发表研究批次为[第49批](https://github.com/TheorySwampland/ising-model/commit/49e58df4e55e61a153caaa6ce823bcb2e3643902)。第49批 own tree 为 `abfba94877f5f4b9c4fdcac0baebb29575d9d90e`，含1301个文件。本次只新增接续记录、来源清单与七份原样公开来源；已有正文、README、其他 unit 和共享文件保持原有字节。
 
 ## 阻塞的准确范围
 

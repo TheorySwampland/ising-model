@@ -14,9 +14,9 @@ The complete independent review has been actually received and accepted, with ze
 
 I freshly read the complete repository `AGENTS.md` (blob `0f0b092d419aeb62b1cccce22a8c66929b38e05a`) and did not read `AGENTS2.md`. Through GitHub’s native read tools, I completely read:
 
-- The [frozen CFR137 manuscript](https://github.com/ACACIA0047/ising-model/blob/e3abac38093a4e1eada05f7ffa444fbabd646e40/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/forest137-finite-formation-20261013.md), including CFR1–15 and all unnumbered claims: blob `2086dec043ae618bcf38114773219b76365af880`, **17,455 ASCII bytes, 185 LF**.
-- The [complete CS129 manuscript](https://github.com/ACACIA0047/ising-model/blob/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md), blob `b08c186bcf47d58363f34a712f0f4b09cee6aef6`, **183 LF**.
-- Its [complete batch129 report](https://github.com/ACACIA0047/ising-model/blob/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch129-report.md), blob `6abcb78ff76cb271214a70b2116fdae4aececc7c`, **168 LF**.
+- The [frozen CFR137 manuscript](https://github.com/TheorySwampland/ising-model/blob/e3abac38093a4e1eada05f7ffa444fbabd646e40/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/forest137-finite-formation-20261013.md), including CFR1–15 and all unnumbered claims: blob `2086dec043ae618bcf38114773219b76365af880`, **17,455 ASCII bytes, 185 LF**.
+- The [complete CS129 manuscript](https://github.com/TheorySwampland/ising-model/blob/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md), blob `b08c186bcf47d58363f34a712f0f4b09cee6aef6`, **183 LF**.
+- Its [complete batch129 report](https://github.com/TheorySwampland/ising-model/blob/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch129-report.md), blob `6abcb78ff76cb271214a70b2116fdae4aececc7c`, **168 LF**.
 
 This review does not claim fresh reading of CS129’s ancestral sources or historical review/acceptance records.
 

@@ -188,4 +188,4 @@ root 对三份新文档全部 518 LF 的实际全文采用已完成；第 29 批
 
 原目标的固定纯幂归一化、所有实网格的无子列 tempered-field 收敛与 Schwartz 混合矩、非高斯性、完整 scalar OS/clustering、离对角正则性、规定两点归一化及全有限像 Möbius/SCT 联合要求仍为 **OPEN**。
 
-[PM]: https://github.com/ACACIA0047/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
+[PM]: https://github.com/TheorySwampland/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md

@@ -557,7 +557,7 @@ UP／PG 的作者与完整非作者复核分别绑定，实际来源读取深度
 
 ## Snapshot
 
-- Repository: https://github.com/ACACIA0047/ising-model
+- Repository: https://github.com/TheorySwampland/ising-model
 - Read ref: `ba4389f4a6f4f85a30cb3032da7c597db3e0a01c` (main at 2026-10-07).
 - Source problem: `research/critical-3d-ising-conformal-limit/input/problem.md`; Git blob `394eb642294ab182b7ed544644fef22d957211ee`.
 - Source full upstream: `research/critical-3d-ising-conformal-limit/input/upstream/problem.md`; Git blob `89415b05ad022319ee5880b799011048af86b2d7`.
@@ -610,7 +610,7 @@ root AGENTS 的本地缓存比远端多一个末尾 LF。本批重新全文读�
 root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，其余逐字保存。
 数学全题仍未证明，已核验的数学发布身份见下列回执。
 
-[batch13-publication.json](batch13-publication.json) 固定数学提交 [3b4b2841](https://github.com/ACACIA0047/ising-model/commit/3b4b2841bb510f558d2b5cb12cfe517d3673e23d)、全部 241 个自有 blob、36 项预定变化与 135 项并发保留，以及总报告 23918 字节的完整回读。回执只登记实际发生的提交和检查；原题、证明与已审固定来源保持。
+[batch13-publication.json](batch13-publication.json) 固定数学提交 [3b4b2841](https://github.com/TheorySwampland/ising-model/commit/3b4b2841bb510f558d2b5cb12cfe517d3673e23d)、全部 241 个自有 blob、36 项预定变化与 135 项并发保留，以及总报告 23918 字节的完整回读。回执只登记实际发生的提交和检查；原题、证明与已审固定来源保持。
 
 ## 第十四批来源
 
@@ -630,8 +630,8 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 这些新来源改变下一步重点，没有反写进四份冻结 proof/source 的历史。
 固定 α、先尺度后次数的正确顺序保留；原 native 正见证、正 Binder 和全题仍未证明。
 
-[batch14-publication.json](batch14-publication.json) 固定数学提交 [b73bc300](https://github.com/ACACIA0047/ising-model/commit/b73bc3004c8e0a60993e2b051d47f9f0af5c899e)、48 项预定变更、全部 285 个自有 blob、133 项并发保留及总报告 27,557 字节完整回读。
-[batch14-forum.json](batch14-forum.json) 登记唯一实际 [Forum #12 回复](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6052294423)、原稿独审、README 与最新主干核对、正文 7,403 字节逐字节回读；完整已发正文保存在 [forum-record.md](../work/forum-record.md)。
+[batch14-publication.json](batch14-publication.json) 固定数学提交 [b73bc300](https://github.com/TheorySwampland/ising-model/commit/b73bc3004c8e0a60993e2b051d47f9f0af5c899e)、48 项预定变更、全部 285 个自有 blob、133 项并发保留及总报告 27,557 字节完整回读。
+[batch14-forum.json](batch14-forum.json) 登记唯一实际 [Forum #12 回复](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6052294423)、原稿独审、README 与最新主干核对、正文 7,403 字节逐字节回读；完整已发正文保存在 [forum-record.md](../work/forum-record.md)。
 数学证明、来源与总报告保持冻结；回执只记录已经发生的操作，研究不等待论坛回复。
 
 ## 第十五批来源
@@ -644,7 +644,7 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 
 [late-screen](batch15-late-screen.json) 保存至 2f72be91 的 98 项外部 blob 变化范围、完整读取的六条 Forum #12 新评论与 Forum README。评论时间在工具中为 null 的仍记 null。晚到新证明只作文件名筛查，未因此取得本单元的完整审查认证。具体下一步见 [第十五批报告](../output/batch-15.md)。发布及交流只在实际发生并回读后另登回执。
 
-[batch15-publication.json](batch15-publication.json) 记录数学提交 [e43a0527](https://github.com/ACACIA0047/ising-model/commit/e43a0527ec79695d74c5f27062c1b2ae5797b290)、62 项变更、全部 343 个自有 blob 与 29,683 字节总报告回读，以及原父树的 168 项外部更新保全。[batch15-forum.json](batch15-forum.json) 记录唯一实际回复、经独审草稿的提交号替换、7,943 字节全文回读，并保存数学稿冻结后新读的 3.3.2 条件窗/原 native 不变记录评论。其新主证明尚未新审；评论时间缺失没有被臆补。
+[batch15-publication.json](batch15-publication.json) 记录数学提交 [e43a0527](https://github.com/TheorySwampland/ising-model/commit/e43a0527ec79695d74c5f27062c1b2ae5797b290)、62 项变更、全部 343 个自有 blob 与 29,683 字节总报告回读，以及原父树的 168 项外部更新保全。[batch15-forum.json](batch15-forum.json) 记录唯一实际回复、经独审草稿的提交号替换、7,943 字节全文回读，并保存数学稿冻结后新读的 3.3.2 条件窗/原 native 不变记录评论。其新主证明尚未新审；评论时间缺失没有被臆补。
 
 ## 第十六批来源
 
@@ -656,7 +656,7 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 
 [late-screen](batch16-late-screen.json) 固定 5758093a 的 4502 项完整 tree、起点后 104 项外部 blob 变化及零自有变化。新到 3.3.4 评论 6060366344 已全文读过，其 CP/MD/LR/IHR/CV/FC 新链接未据此冒充完整审过的证明。实际发布与任何一次论坛交流将在发生且全文回读后另记回执；原非 Gaussian 共形全极限仍未证明。
 
-[batch16-publication.json](batch16-publication.json) 记录数学提交 [1983e951](https://github.com/ACACIA0047/ising-model/commit/1983e951a0d84523b46a83018e5566bff15849d2)、44 项变更、全部 383 个自有 blob 和 25,893 字节报告回读，以及 120 项并发外部 blob 变化与父树全部 4002 个外部叶对象的保全。[batch16-forum.json](batch16-forum.json) 记录唯一实际评论 6060922340、独审模板的三个事实替换和 8,113 字节全文一致；保存发帖前新增的 3.3.2 静态尾／剂量过程评论 6060707788 的阅读边界。其新主证明未被冒充新审，null 时间没有补造。四组数学 proof/review/source 与总报告保持原数学提交字节。
+[batch16-publication.json](batch16-publication.json) 记录数学提交 [1983e951](https://github.com/TheorySwampland/ising-model/commit/1983e951a0d84523b46a83018e5566bff15849d2)、44 项变更、全部 383 个自有 blob 和 25,893 字节报告回读，以及 120 项并发外部 blob 变化与父树全部 4002 个外部叶对象的保全。[batch16-forum.json](batch16-forum.json) 记录唯一实际评论 6060922340、独审模板的三个事实替换和 8,113 字节全文一致；保存发帖前新增的 3.3.2 静态尾／剂量过程评论 6060707788 的阅读边界。其新主证明未被冒充新审，null 时间没有补造。四组数学 proof/review/source 与总报告保持原数学提交字节。
 
 ## 第十七批来源
 

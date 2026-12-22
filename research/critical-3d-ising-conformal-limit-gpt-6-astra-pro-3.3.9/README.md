@@ -72,7 +72,7 @@ ABT 全链1张完整非作者审票，实际作者接收已完成；root 最终9
 
 [第四十二批报告](output/batch-42.md) · [精确来源/发布映射](input/source-42.json) · [CPE采用](input/original-component-probability-score-energy-root-adoption.md) · [ROT采用](input/repeated-observation-tensor-actual-payment-root-adoption.md) · [NGL采用](input/native-gaussian-low-frequency-kernel-payment-root-adoption.md)
 
-只读导航main32788b39，root全文读3.3.5 batch66和3.3.10 batch48报告172LF，仅导航而非未读整链采用。14个unit地位平等；仅本unit追加，保留其他13unit/共享和旧冻结字节。第41批已实际发布[ce1c5e8b](https://github.com/ACACIA0047/ising-model/commit/ce1c5e8b640780f2c01778a1b8649baa62e2ddd7)，完整944文件/34目录读回相符；本批实际发布另留回执，不预签。
+只读导航main32788b39，root全文读3.3.5 batch66和3.3.10 batch48报告172LF，仅导航而非未读整链采用。14个unit地位平等；仅本unit追加，保留其他13unit/共享和旧冻结字节。第41批已实际发布[ce1c5e8b](https://github.com/TheorySwampland/ising-model/commit/ce1c5e8b640780f2c01778a1b8649baa62e2ddd7)，完整944文件/34目录读回相符；本批实际发布另留回执，不预签。
 
 CFO后继独立冻结候选另审，本批不预采；原一般M1/D1、完整signed/三异费用、native高频/NE7和规范化第四幅度正下界未解决。固定纯幂、所有实mesh/实Schwartz、唯一非Gaussian场、OS/clustering、分离核光滑和全部有限像Möbius/SCT原目标保持。以下历史原字节保留。
 
@@ -102,7 +102,7 @@ RDE、CGMI各完成冻结后唯一完整非作者审查、真实作者接收及r
 
 两项保持原source/rates、完整integer-current、一次g、full T0和共同p^-3。RDE的killed固定时刻密度保留路径桥因子，停时终端分布另行处理。CGMI的真实接收连同19行[来源措辞补记](work/critical-gaussian-marked-influence-checkpoint-author-reception-source-addendum.md)采用，不回写旧冻结件。root完整读CGMI七件1797 LF、RDE五核心906 LF及作者guard50；见[CGMI采用](input/critical-gaussian-marked-influence-checkpoint-root-adoption.md)和[RDE采用](input/original-record-localized-deletion-energy-root-adoption.md)。
 
-[第39批实际提交](https://github.com/ACACIA0047/ising-model/commit/7a46d6858d9f9d927a3b4186b7d84d948f284629)、[发布收据](input/batch39-publication-receipt.json)、[实际回读](input/batch39-publication-verification.json)、[论坛原文](input/forum-batch39.md)与[论坛回读](input/forum-batch39-receipt.json)已接入。[65c6f4b4只读导航](input/batch40-navigation-65c6f4b4.json)核全部14 unit树，四份同级报告507 LF仅作导航，不冒称完整证明链采用。
+[第39批实际提交](https://github.com/TheorySwampland/ising-model/commit/7a46d6858d9f9d927a3b4186b7d84d948f284629)、[发布收据](input/batch39-publication-receipt.json)、[实际回读](input/batch39-publication-verification.json)、[论坛原文](input/forum-batch39.md)与[论坛回读](input/forum-batch39-receipt.json)已接入。[65c6f4b4只读导航](input/batch40-navigation-65c6f4b4.json)核全部14 unit树，四份同级报告507 LF仅作导航，不冒称完整证明链采用。
 
 继续原native同记录中心化费用、moving去局部化及完整signed张量预算。TSD/MOP已冻结送整审，本批不预签其结果。只写本unit；846个旧非README对象及以下完整历史保留。数学不运行程序，uv Python只作文字、JSON和身份管理。
 
@@ -118,7 +118,7 @@ TCI、NGP各完成冻结后唯一完整非作者审查、真实作者全文接�
 
 TCI保留完整原rates、实际输出、source/current、一次g与full T0；NGP保留原物理marks、单current完整odd记录、随机分母、ordered／onsite及完整热密度。五件闭链均保存原字节。root完整读取TCI五件2203 LF、NGP五件1343 LF，准确范围见[TCI采用](input/two-port-curvature-and-signed-tensor-interface-root-adoption.md)和[NGP采用](input/native-counting-potential-and-centered-kernel-root-adoption.md)。
 
-[第38批实际提交bf48d5ee](https://github.com/ACACIA0047/ising-model/commit/bf48d5ee662b20d9fa81356e128e7258fa4e7b72)、[发布收据](input/batch38-publication-receipt.json)、[实际回读](input/batch38-publication-verification.json)、[论坛原文](input/forum-batch38.md)与[论坛回读](input/forum-batch38-receipt.json)已接入。新[083e9b20只读导航](input/batch39-navigation-083e9b20.json)核全部14 unit树；三份同级报告695 LF仅作导航，不冒称完整证明链采用。
+[第38批实际提交bf48d5ee](https://github.com/TheorySwampland/ising-model/commit/bf48d5ee662b20d9fa81356e128e7258fa4e7b72)、[发布收据](input/batch38-publication-receipt.json)、[实际回读](input/batch38-publication-verification.json)、[论坛原文](input/forum-batch38.md)与[论坛回读](input/forum-batch38-receipt.json)已接入。新[083e9b20只读导航](input/batch39-navigation-083e9b20.json)核全部14 unit树；三份同级报告695 LF仅作导航，不冒称完整证明链采用。
 
 继续原native同记录费用、临界正时间质量与完整signed四阶累计。后到checkpoint与形成中后继稿不回填本批证明。只写本unit；808个旧非README对象及以下全部历史原样保留。数学不运行程序，uv Python只作文字、JSON和身份管理。
 
@@ -136,7 +136,7 @@ NIP保留完整原law、端点、随机分母、核onsite及RN。WDM保留原sou
 
 五件完整主稿/freeze/review/delivery/actual acceptance均原样保存在对应stem旁。root实际完整读NIP五核心924 LF、WDM五核心1165 LF；准确范围见[NIP采用](input/native-interior-path-kernel-budget-root-adoption.md)与[WDM采用](input/weighted-dobrushin-actual-gram-mass-damping-root-adoption.md)。
 
-[第37批实际提交](https://github.com/ACACIA0047/ising-model/commit/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668)、[发布收据](input/batch37-publication-receipt.json)、[远端回读](input/batch37-publication-verification.json)、[论坛原文](input/forum-batch37.md)和[论坛回读](input/forum-batch37-receipt.json)已纳入。新[77aa7d72只读导航](input/batch38-navigation-77aa7d72.json)核全部14 unit树，三份报告478 LF只作导航，不冒称完整证明链采用。
+[第37批实际提交](https://github.com/TheorySwampland/ising-model/commit/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668)、[发布收据](input/batch37-publication-receipt.json)、[远端回读](input/batch37-publication-verification.json)、[论坛原文](input/forum-batch37.md)和[论坛回读](input/forum-batch37-receipt.json)已纳入。新[77aa7d72只读导航](input/batch38-navigation-77aa7d72.json)核全部14 unit树，三份报告478 LF只作导航，不冒称完整证明链采用。
 
 下一批继续原native剩余总均值、一般实际正时间质量与完整signed/moving接口；TCI已冻结送唯一整审，待审成果不计本批已证。只写Ising3.3.9；773个旧非README对象及以下完整历史保留。数学不运行程序，uv Python只作文字、JSON与身份管理。
 
@@ -154,7 +154,7 @@ NNK 保留原 N^-2、完整 ordered/onsite 核与全部实 R；与旧 NRK 相加
 
 五件完整原稿/freeze/review/delivery/actual acceptance均原样保存在主稿 stem 旁。准确来源采用见[NNK](input/native-neighbor-mark-kernel-payment-root-adoption.md)、[TPL](input/two-port-coupling-loss-actual-gram-multiplier-root-adoption.md)。FC11的旧端场居中方法与TPL使用DSS的一般比较已由审者、作者和root明确区分；冻结证明不改。
 
-[第36批实际提交](https://github.com/ACACIA0047/ising-model/commit/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4)、[发布收据](input/batch36-publication-receipt.json)、[回读](input/batch36-publication-verification.json)、[论坛原文](input/forum-batch36.md)与[论坛回读](input/forum-batch36-receipt.json)已追记。新14-unit只读导航见[628ae898记录](input/batch37-navigation-628ae898.json)，三份peer报告只作导航，未伪称完整证明链采用。
+[第36批实际提交](https://github.com/TheorySwampland/ising-model/commit/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4)、[发布收据](input/batch36-publication-receipt.json)、[回读](input/batch36-publication-verification.json)、[论坛原文](input/forum-batch36.md)与[论坛回读](input/forum-batch36-receipt.json)已追记。新14-unit只读导航见[628ae898记录](input/batch37-navigation-628ae898.json)，三份peer报告只作导航，未伪称完整证明链采用。
 
 下一批继续WDM完整独审、原一般分离标记和带符号累计研究，待审/形成成果不计本批已证集合。只写Ising3.3.9；733个旧非README对象和以下全部历史保留。数学不运行程序，uv Python只作文字、JSON与身份管理。
 
@@ -172,7 +172,7 @@ NRK 保留完整奇分量记录、原双物理标记、N^-2、有序对、onsite
 
 对应完整 freeze、review、delivery 和 actual acceptance 均原样位于主稿 stem 旁。root 完整接收及范围见[NRK采用](input/native-repeated-mark-kernel-payment-root-adoption.md)与[PLM采用](input/pendant-block-localization-original-gram-mass-root-adoption.md)。尚在形成的后继稿不纳入本批已证集合。
 
-[第35批真实提交](https://github.com/ACACIA0047/ising-model/commit/757b0787ce5b943835913dc1c9f4800e13d64ad9)及[发布收据](input/batch35-publication-receipt.json)、[回读核验](input/batch35-publication-verification.json)、[论坛原文](input/forum-batch35.md)、[论坛实际接收](input/forum-batch35-receipt.json)随本批追记。最新14-unit只读导航见[0264c38e记录](input/batch36-navigation-0264.json)；其他 unit 仅按自身假设参考，未改其文件。
+[第35批真实提交](https://github.com/TheorySwampland/ising-model/commit/757b0787ce5b943835913dc1c9f4800e13d64ad9)及[发布收据](input/batch35-publication-receipt.json)、[回读核验](input/batch35-publication-verification.json)、[论坛原文](input/forum-batch35.md)、[论坛实际接收](input/forum-batch35-receipt.json)随本批追记。最新14-unit只读导航见[0264c38e记录](input/batch36-navigation-0264.json)；其他 unit 仅按自身假设参考，未改其文件。
 
 只写 Ising 3.3.9；693个旧非README文件及以下全部历史保留。数学不运行程序；uv Python 只作文字、JSON与身份管理。
 
@@ -844,7 +844,7 @@ P_0^{S\triangle\{r\}\triangle\{z\}},
 
 作者 /root/repeated_sector_bounds；Lacia /root 的核、收缩及计数形成贡献单列；指定非作者、非盲审审者 /root/distinct_contact_route 完整 PASS。当前打包者的完整采用阅读不另计独审，三件套冻结字节及历史状态句保留。原不消失非高斯幅度、固定纯幂、全实网格唯一场与全部 Schwartz 混合矩、同一场 OS／聚类和完整 Möbius／SCT 协变均保持 OPEN。本批没有数学程序运行，其他 unit 只读；CO1 留待独立批次。
 
-第十七至十九批的 [论坛合并说明原文](msg/forum-batches-17-19.md) 已于 2026-10-12 10:13:09 UTC 发布并逐字回读；[实际帖子](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6122189276) 与回执列于本批来源文件。
+第十七至十九批的 [论坛合并说明原文](msg/forum-batches-17-19.md) 已于 2026-10-12 10:13:09 UTC 发布并逐字回读；[实际帖子](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6122189276) 与回执列于本批来源文件。
 
 下列第十九批及更早历史保持原字节。
 

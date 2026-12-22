@@ -4,7 +4,7 @@ Recorded 2026-10-13 UTC. This is a preservation checkpoint, **not** a claim that
 
 ## Last completed remote batch
 
-B40 was published at commit `9489da0a4d949991122b091235c35012c0336f4d`. All 41 selected files were fetched completely and verified byte-for-byte, and its 62 finite source aliases were checked against complete current or previously verified bodies. Forum comment [6136942738](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6136942738) was posted and its complete body read back. The carried [actual B40 receipt](publication-batch40.json) preserves those observations.
+B40 was published at commit `9489da0a4d949991122b091235c35012c0336f4d`. All 41 selected files were fetched completely and verified byte-for-byte, and its 62 finite source aliases were checked against complete current or previously verified bodies. Forum comment [6136942738](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6136942738) was posted and its complete body read back. The carried [actual B40 receipt](publication-batch40.json) preserves those observations.
 
 ## B41 work completed locally before the outage
 
