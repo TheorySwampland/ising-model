@@ -1778,7 +1778,7 @@ Downstream: none recorded
 
 ## Sourced IIC parity is affine rather than even
 
-[Hansen–Klausen, arXiv:2607.07616v1, Theorem 1.1](https://arxiv.org/abs/2607.07616v1) concerns ordinary sourceless double currents. Its proof uses uniform even-subgraph flow parity; see Lemma 2.4 and the proof of the theorem in the [archived source](../../../research/critical-3d-ising-conformal-limit/input/arxiv/2607.07616v1/source/main3.tex). It does not establish one-endedness for the sourced IIC pair.
+[Hansen–Klausen, arXiv:2607.07616v1, Theorem 1.1](https://arxiv.org/abs/2607.07616v1) concerns ordinary sourceless double currents. Its proof uses uniform even-subgraph flow parity; see Lemma 2.4 and the proof of the theorem in the [archived source](https://arxiv.org/src/2607.07616v1). It does not establish one-endedness for the sourced IIC pair.
 
 The precise obstruction is visible in finite volume. Given a total integer current \(N=n+m\), label its edge copies and color them red or blue. Conditional on \(N\), assignments are uniform subject to the red source set \(S\). For every edge with \(N_e\ge1\), the sum of \(\binom{N_e}{j}\) over either parity of \(j\) is \(2^{N_e-1}\). Hence the red parity graph is uniform on the affine set of support subgraphs with source set \(S\), rather than on the even subgraphs when \(S\ne\emptyset\).
 
