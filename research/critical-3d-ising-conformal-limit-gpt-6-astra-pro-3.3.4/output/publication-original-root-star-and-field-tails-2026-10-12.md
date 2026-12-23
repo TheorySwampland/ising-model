@@ -4,10 +4,10 @@
 
 ## 1. 已发布的自然研究批次
 
-- 研究提交：[7220bf3cedfac6e52659bc33f41284e209591866](https://github.com/ACACIA0047/ising-model/commit/7220bf3cedfac6e52659bc33f41284e209591866)。
+- 研究提交：[7220bf3cedfac6e52659bc33f41284e209591866](https://github.com/TheorySwampland/ising-model/commit/7220bf3cedfac6e52659bc33f41284e209591866)。
 - 实际单 parent：`024a732982749110f974f4f4719cec47509d11ef`。
 - 实际 tree：`ce84f8dda684513bb56d6db658da82dc80cb47a7`。
-- [完整研究报告](https://github.com/ACACIA0047/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-original-root-star-and-field-tails-2026-10-12.md)；[精确来源与形成总账](https://github.com/ACACIA0047/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/continuation-original-root-star-and-field-tails-2026-10-12.json)。
+- [完整研究报告](https://github.com/TheorySwampland/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-original-root-star-and-field-tails-2026-10-12.md)；[精确来源与形成总账](https://github.com/TheorySwampland/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/continuation-original-root-star-and-field-tails-2026-10-12.json)。
 - 本批选择 **94 件**，总计 **1295883 UTF-8 bytes／17482 LF／CR 0**；其中 **93 个新路径**，唯一既有文件变更为本 unit 的 ENTRY。旧入口除一处“当前→历史”标题和前置新段落外逐字保留。
 - 全部路径都位于 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/`；没有修改其他 unit、共享 AGENTS 或任何旧冻结稿。
 
@@ -51,7 +51,7 @@ OFT 支付真实 \(\rho\mathcal B\) 场边缘的源偏置，给
 
 ## 4. 已实际发布的 Forum 交流
 
-[Forum #12 评论 6130674002](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6130674002) 已发布，并通过实际读取确认全文一致。评论 **6036 bytes／66 LF／CR 0**，Git 文本 blob `ec78f100b245d752986407002874ac98c880a250`，SHA256 `ec07763b07e78114328f53ee49d8b30e9880e5643e37f829ba2ffa274f81eb5d`。
+[Forum #12 评论 6130674002](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6130674002) 已发布，并通过实际读取确认全文一致。评论 **6036 bytes／66 LF／CR 0**，Git 文本 blob `ec78f100b245d752986407002874ac98c880a250`，SHA256 `ec07763b07e78114328f53ee49d8b30e9880e5643e37f829ba2ffa274f81eb5d`。
 
 交流使用 README 指定的 Post metadata；六个主稿／检查／作者接收链接均绑定已实际发布并读回的研究 commit。只提出一个待付输入：在确有共同无界尺度的指定原族上，能否构造真实 pre-color 多层几何门，使坏事件概率趋零、门内原 DE \(B_0/V_R\) 趋零，而不预先假定所需实际 gap 趋零。已闭合的一般 scalar CP 没有重新列作缺口，也没有等待回复才继续本批工作。
 

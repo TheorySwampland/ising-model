@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**; original problem **OPEN**. This file records a completed p
 
 ## Actual commit and independent readback
 
-- Commit: [60f8b943aa8cfc55d08949391bc8aaaca3cff94c](https://github.com/ACACIA0047/ising-model/commit/60f8b943aa8cfc55d08949391bc8aaaca3cff94c).
+- Commit: [60f8b943aa8cfc55d08949391bc8aaaca3cff94c](https://github.com/TheorySwampland/ising-model/commit/60f8b943aa8cfc55d08949391bc8aaaca3cff94c).
 - Sole actual parent: da8d190575335d2fe2d5493365914d18cd1562e4, server2026-10-13T04:57:24Z.
 - Commit server time: **2026-10-13T04:58:46Z**.
 - Independent live-main, immutable-commit and parent-to-commit comparison were actually read; separate post-read clock: **2026-10-13 04:59:10 UTC**.
