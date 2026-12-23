@@ -10,3 +10,4 @@ Files whose SHA-256 or Git blob hash is recorded elsewhere keep their original b
 
 * Copies under `input/` keep the links of their originals. Read such a link from the folder of the original, which the `README.md` or the manifest of that input names.
 * Links to removed copies of papers, such as `input/<paper>/….tex`: the `README.md` in that paper's folder, or its parent, names the source and the commit that still holds the copy.
+* Some notes under `work/` keep the links of the package in which they were written. Look for the file of that name in `input/` or `work/` of the same unit; some of these files were never stored here.
